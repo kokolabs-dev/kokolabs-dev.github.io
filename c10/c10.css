@@ -1,0 +1,99 @@
+/* C10 store-page test (Arabic, RTL). Own stylesheet: no web fonts, no external resources. */
+:root {
+  --fg: #1d1d1f;
+  --muted: #5a5a60;
+  --bg: #ffffff;
+  --card: #f5f5f7;
+  --line: #d9d9de;
+  --accent: #2d5bd7;
+  --accent-ink: #ffffff;
+  --note-bg: #fff7e0;
+  --note-line: #e6c56a;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  font: 17px/1.7 "Geeza Pro", "SF Arabic", "Noto Naskh Arabic", "Noto Sans Arabic", "Segoe UI", Tahoma, system-ui, sans-serif;
+  color: var(--fg);
+  background: var(--bg);
+  text-align: right;
+}
+main, header.site, footer.site { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+header.site { padding-top: 20px; }
+header.site a.brand { font-weight: 700; color: var(--fg); text-decoration: none; font-size: 1rem; }
+a { color: var(--accent); }
+
+.prelaunch {
+  background: var(--note-bg); border: 1px solid var(--note-line); border-radius: 10px;
+  padding: 10px 14px; margin: 16px 0 0; font-size: 0.95rem;
+}
+
+/* App header, store style */
+.app-head { display: flex; gap: 16px; align-items: flex-start; margin: 24px 0 8px; }
+.icon-slot {
+  flex: 0 0 auto; width: 112px; height: 112px; border-radius: 24px;
+  background: var(--card); border: 2px dashed var(--line);
+  display: flex; align-items: center; justify-content: center;
+  color: var(--muted); font-size: 0.85rem; text-align: center;
+}
+.app-meta { min-width: 0; }
+.app-meta h1 { font-size: 1.55rem; line-height: 1.35; margin: 0 0 4px; }
+.app-meta .subtitle { color: var(--muted); margin: 0 0 4px; font-size: 1.05rem; }
+.app-meta .dev { color: var(--muted); margin: 0; font-size: 0.9rem; }
+
+.availability { font-weight: 600; margin: 14px 0 10px; }
+.cta { margin: 6px 0 20px; }
+.btn {
+  display: inline-block; background: var(--accent); color: var(--accent-ink); text-decoration: none;
+  padding: 13px 26px; border-radius: 999px; font-weight: 700; font-size: 1.1rem; line-height: 1.4;
+  min-height: 48px;
+}
+.btn:focus-visible { outline: 3px solid #0b2f8a; outline-offset: 3px; }
+.cta .hint { display: block; margin-top: 8px; color: var(--muted); font-size: 0.9rem; }
+
+/* Screenshots: horizontal row, swipeable on phones */
+h2 { font-size: 1.2rem; margin: 28px 0 10px; }
+.shots {
+  display: flex; gap: 12px; overflow-x: auto; padding: 4px 2px 12px;
+  scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch;
+  list-style: none; margin: 0;
+}
+.shot { flex: 0 0 auto; width: 46%; max-width: 220px; margin: 0; scroll-snap-align: start; }
+.shot .frame {
+  aspect-ratio: 1290 / 2796; width: 100%; border-radius: 18px;
+  background: var(--card); border: 1px solid var(--line);
+  display: flex; align-items: center; justify-content: center;
+  color: var(--muted); font-size: 0.9rem;
+}
+.shot img { display: block; width: 100%; height: auto; border-radius: 18px; border: 1px solid var(--line); }
+.shot figcaption {
+  text-align: center; font-size: 0.85rem; color: var(--muted); margin-top: 6px;
+}
+.shot figcaption .tag {
+  display: inline-block; background: var(--card); border: 1px solid var(--line);
+  border-radius: 999px; padding: 0 10px;
+}
+
+.desc ul { padding-right: 1.2em; padding-left: 0; margin: 8px 0; }
+.desc li { margin: 6px 0; }
+
+.safety {
+  background: var(--card); border: 1px solid var(--line); border-radius: 10px;
+  padding: 12px 16px; margin: 24px 0; font-size: 0.95rem;
+}
+.safety p { margin: 6px 0; }
+
+footer.site {
+  border-top: 1px solid var(--line); margin-top: 40px; padding-top: 14px; padding-bottom: 32px;
+  font-size: 0.88rem; color: var(--muted);
+}
+footer.site p { margin: 6px 0; }
+.ltr { direction: ltr; unicode-bidi: isolate; }
+footer.site .en { direction: ltr; text-align: left; }
+
+@media (min-width: 640px) {
+  .icon-slot { width: 128px; height: 128px; border-radius: 28px; }
+  .app-meta h1 { font-size: 1.8rem; }
+  .shot { width: 30%; }
+}

@@ -1,0 +1,98 @@
+{
+  "base": "http://127.0.0.1:8000/",
+  "pages": [
+    {
+      "page": "/",
+      "viewport": "desktop",
+      "console": [],
+      "pageErrors": [],
+      "failed": [],
+      "overflowPx": 0,
+      "screenshots": [
+        "home__desktop.png"
+      ]
+    },
+    {
+      "page": "/",
+      "viewport": "mobile",
+      "console": [],
+      "pageErrors": [],
+      "failed": [],
+      "overflowPx": 0,
+      "screenshots": [
+        "home__mobile.png"
+      ]
+    },
+    {
+      "page": "/c11/",
+      "viewport": "desktop",
+      "console": [],
+      "pageErrors": [],
+      "failed": [],
+      "overflowPx": 0,
+      "screenshots": [
+        "c11__desktop.png",
+        "c11__desktop__results.png"
+      ]
+    },
+    {
+      "page": "/c11/",
+      "viewport": "mobile",
+      "console": [],
+      "pageErrors": [],
+      "failed": [],
+      "overflowPx": 0,
+      "screenshots": [
+        "c11__mobile.png",
+        "c11__mobile__results.png"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "href": "/",
+      "from": "/, /c11/",
+      "status": 200,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "href": "/c11/",
+      "from": "/",
+      "status": 200,
+      "ok": true,
+      "note": ""
+    }
+  ],
+  "external": [
+    {
+      "href": "https://apps.apple.com/us/app/cleanstreak-sober-reboot/id6759622418",
+      "from": "/"
+    },
+    {
+      "href": "https://apps.apple.com/us/app/mishmish-prayer-tracker/id6788795610",
+      "from": "/"
+    },
+    {
+      "href": "https://developer.android.com/distribute/age-appropriate-experiences/regional-protections",
+      "from": "/c11/"
+    },
+    {
+      "href": "https://developer.android.com/google/play/billing/deprecation-faq",
+      "from": "/c11/"
+    },
+    {
+      "href": "https://developer.android.com/google/play/requirements/target-sdk",
+      "from": "/c11/"
+    },
+    {
+      "href": "https://developer.android.com/guide/practices/page-sizes",
+      "from": "/c11/"
+    },
+    {
+      "href": "https://play.google.com/store/apps/details?id=com.sahar.app",
+      "from": "/"
+    }
+  ],
+  "findings": []
+}

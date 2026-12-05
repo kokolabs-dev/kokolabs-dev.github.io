@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Google Play deadline checker for Android apps (free) | Kokolabs</title>
+<meta name="description" content="Free checker: which Google Play requirements apply to your Android app (target API level, Play Billing Library version, 16 KB page size), with dates and links to Google's official pages.">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="site"><a class="brand" href="/">Kokolabs</a></header>
+<main>
+  <h1>Google Play deadline checker for Android apps</h1>
+  <p class="lead">Answer five questions and see which Google Play requirements apply to your app's next update, how many days are left, and where Google states each rule.</p>
+  <p class="small">Free. No sign-up. No file upload. Your answers stay in your browser: the checker sends nothing anywhere and stores nothing. Rules checked against Google's pages on 5 December 2026. This is an unofficial tool and is not affiliated with Google. Always confirm against the linked official page and your Play Console.</p>
+
+  <form id="checker" autocomplete="off">
+    <fieldset>
+      <legend>1. What kind of app is it?</legend>
+      <label><select id="formfactor" name="formfactor">
+        <option value="phone">Phone / tablet app (most apps)</option>
+        <option value="wear">Wear OS app</option>
+        <option value="auto">Android Automotive OS app</option>
+        <option value="tv">Android TV app</option>
+        <option value="xr">Android XR app</option>
+      </select></label>
+    </fieldset>
+
+    <fieldset>
+      <legend>2. What is your app's <code>targetSdkVersion</code>?</legend>
+      <label><input type="number" id="target" name="target" min="1" max="99" step="1" placeholder="e.g. 35"></label>
+      <p class="small">Find it in your module's <code>build.gradle</code> / <code>build.gradle.kts</code> (<code>targetSdk</code>), or in <code>android/app/build.gradle</code> for Flutter and React Native projects.</p>
+    </fieldset>
+
+    <fieldset>
+      <legend>3. Which Google Play Billing Library version does your release use?</legend>
+      <label><select id="billing" name="billing">
+        <option value="none">My app has no in-app purchases or subscriptions through Google Play</option>
+        <option value="5">5.x or older</option>
+        <option value="6">6.x</option>
+        <option value="7">7.x</option>
+        <option value="8">8.x</option>
+        <option value="9">9.x</option>
+        <option value="unknown">I sell in-app purchases but don't know the version</option>
+      </select></label>
+      <p class="small">If you use a plugin (for example a Flutter, React Native or Unity purchases plugin), the Billing Library version is the one the plugin bundles, not the plugin's own version number.</p>
+    </fieldset>
+
+    <fieldset>
+      <legend>4. Does your app contain native code (<code>.so</code> files)?</legend>
+      <label><select id="native" name="native">
+        <option value="unknown">I don't know</option>
+        <option value="no">No: only Java/Kotlin code, including all libraries and SDKs</option>
+        <option value="yes">Yes</option>
+      </select></label>
+      <p class="small">Apps built with Flutter, React Native or Unity include native libraries. To check any app: Android Studio → Build → Analyze APK, then look for a <code>lib</code> folder with <code>.so</code> files.</p>
+      <div id="native-details">
+        <label>Android Gradle Plugin (AGP) version
+          <select id="agp" name="agp">
+            <option value="unknown">Don't know</option>
+            <option value="new">8.5.1 or higher</option>
+            <option value="old">Lower than 8.5.1</option>
+          </select></label>
+        <label>NDK version used to build your own native code
+          <select id="ndk" name="ndk">
+            <option value="unknown">Don't know / not applicable</option>
+            <option value="new">r28 or higher</option>
+            <option value="old">r27 or lower</option>
+          </select></label>
+      </div>
+    </fieldset>
+
+    <fieldset>
+      <legend>5. Where is your app distributed? (optional)</legend>
+      <label><input type="checkbox" id="region-ca" name="region-ca"> Users in California, United States</label>
+      <label><input type="checkbox" id="region-br" name="region-br"> Users in Brazil</label>
+    </fieldset>
+
+    <p><button type="submit" class="btn">Check my app</button></p>
+  </form>
+
+  <noscript><p class="small">The interactive checker needs JavaScript. The full rule table below works without it.</p></noscript>
+
+  <section id="results" aria-live="polite"></section>
+
+  <div class="card" id="notify">
+    <h3>Get notified when we add more checks</h3>
+    <p>We plan to add more checks, for example one that reads your APK or AAB file locally in your browser and verifies the 16 KB alignment for you. Leave your email and we'll tell you when new checks are live. It's free; reply "stop" at any time and we'll delete your address.</p>
+    <p><a class="btn secondary" id="notify-link" href="mailto:ope.kokolabs@gmail.com?subject=c11%20get%20notified">Get notified</a></p>
+    <p class="small">Until our sign-up form is ready, this opens an email to ope.kokolabs@gmail.com. We only use your address to tell you about new checks.</p>
+  </div>
+
+  <h2>The rules this checker uses</h2>
+  <p class="small">Each line quotes or summarises Google's page as read on 5 December 2026. Google can change these pages; the linked page always wins.</p>
+  <table>
+    <thead><tr><th>Requirement</th><th>Date</th><th>What Google says</th><th>Official source</th></tr></thead>
+    <tbody>
+      <tr>
+        <td>Target API level: new apps and app updates</td>
+        <td>Since 31 Aug 2026 (extension to 1 Nov 2026)</td>
+        <td>Must target API 36 or higher; Wear OS and Android Automotive OS apps API 35+; Android TV and Android XR apps API 34+.</td>
+        <td><a href="https://developer.android.com/google/play/requirements/target-sdk">developer.android.com/google/play/requirements/target-sdk</a></td>
+      </tr>
+      <tr>
+        <td>Target API level: existing apps, visibility to new users</td>
+        <td>Since 31 Aug 2026</td>
+        <td>Existing apps must target API 35+ to stay available to new users on devices running a newer Android version. Apps targeting API 34 or lower (33 or lower for Wear OS, TV and XR; 31 or lower for Automotive) are only available on devices running the same or a lower Android version.</td>
+        <td><a href="https://developer.android.com/google/play/requirements/target-sdk">developer.android.com/google/play/requirements/target-sdk</a></td>
+      </tr>
+      <tr>
+        <td>Play Billing Library 7</td>
+        <td>31 Aug 2026 (extension 1 Nov 2026)</td>
+        <td>New apps and updates must use a supported version. Existing apps still work.</td>
+        <td><a href="https://developer.android.com/google/play/billing/deprecation-faq">developer.android.com/google/play/billing/deprecation-faq</a></td>
+      </tr>
+      <tr>
+        <td>Play Billing Library 8</td>
+        <td>31 Aug 2027 (extension 1 Nov 2027)</td>
+        <td>Same two-year deprecation cycle.</td>
+        <td><a href="https://developer.android.com/google/play/billing/deprecation-faq">developer.android.com/google/play/billing/deprecation-faq</a></td>
+      </tr>
+      <tr>
+        <td>Play Billing Library 9</td>
+        <td>31 Aug 2028 (extension 1 Nov 2028)</td>
+        <td>Same two-year deprecation cycle.</td>
+        <td><a href="https://developer.android.com/google/play/billing/deprecation-faq">developer.android.com/google/play/billing/deprecation-faq</a></td>
+      </tr>
+      <tr>
+        <td>16 KB memory page size</td>
+        <td>1 Feb 2027</td>
+        <td>"All apps targeting Android 15 (API level 35) and higher must support 16 KB memory page sizes on 64-bit devices on Google Play. Starting February 1, 2027, if your app updates don't support 16 KB memory page sizes, you won't be able to release these updates." Java/Kotlin-only apps already support 16 KB. With AGP 8.5.1+ and NDK r28+ and 16 KB-compatible prebuilt dependencies, apps are 16 KB compatible by default.</td>
+        <td><a href="https://developer.android.com/guide/practices/page-sizes">developer.android.com/guide/practices/page-sizes</a></td>
+      </tr>
+      <tr>
+        <td>Play Age Signals API: California and Brazil</td>
+        <td>Starting January 2027</td>
+        <td>Google says the Play Age Signals API returns age range (California) or age (Brazil) information for users on a mandatory basis. Whether and how a law applies to your app is a legal question this tool does not answer.</td>
+        <td><a href="https://developer.android.com/distribute/age-appropriate-experiences/regional-protections">developer.android.com/distribute/age-appropriate-experiences/regional-protections</a></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>Limits of this checker</h2>
+  <ul>
+    <li>It works only from your answers. It does not inspect your app, so a wrong answer gives a wrong result.</li>
+    <li>It covers the requirements listed above, not every Google Play policy.</li>
+    <li>It gives technical information, not legal advice, and it cannot guarantee that Google will accept an update.</li>
+  </ul>
+</main>
+<footer class="site">
+  <p>Kokolabs is an independent project by Karim Krayem, Belgium. Contact: <a href="mailto:ope.kokolabs@gmail.com">ope.kokolabs@gmail.com</a>.</p>
+  <p>Google Play and Android are trademarks of Google LLC. This tool is not affiliated with or endorsed by Google. No cookies, no analytics, no third-party scripts. <a href="/">Kokolabs home</a></p>
+</footer>
+<script src="/c11/checker.js"></script>
+</body>
+</html>

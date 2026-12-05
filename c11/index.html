@@ -6,15 +6,15 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Google Play deadline checker for Android apps (free) | Kokolabs</title>
-<meta name="description" content="Free checker: which Google Play requirements apply to your Android app (target API level, Play Billing Library version, 16 KB page size), with dates and links to Google's official pages.">
+<meta name="description" content="Free checker: which Google Play requirements apply to your Android app (target API level, Play Billing Library version, 16 KB page size, developer verification), with dates and links to Google's official pages.">
 <link rel="stylesheet" href="/style.css">
 </head>
 <body>
 <header class="site"><a class="brand" href="/">Kokolabs</a></header>
 <main>
   <h1>Google Play deadline checker for Android apps</h1>
-  <p class="lead">Answer five questions and see which Google Play requirements apply to your app's next update, how many days are left, and where Google states each rule.</p>
-  <p class="small">Free. No sign-up. No file upload. Your answers stay in your browser: the checker sends nothing anywhere and stores nothing. Rules checked against Google's pages on 5 December 2026. This is an unofficial tool and is not affiliated with Google. Always confirm against the linked official page and your Play Console.</p>
+  <p class="lead">Answer six questions and see which Google Play requirements apply to your app's next update, how many days are left, and where Google states each rule.</p>
+  <p class="small">Free. No sign-up. No file upload. Your answers stay in your browser: the checker sends nothing anywhere and stores nothing. Rules checked against Google's pages on 5 December 2026 (developer verification on 6 December 2026). This is an unofficial tool and is not affiliated with Google. Always confirm against the linked official page and your Play Console.</p>
 
   <form id="checker" autocomplete="off">
     <fieldset>
@@ -78,6 +78,16 @@
       <label><input type="checkbox" id="region-br" name="region-br"> Users in Brazil</label>
     </fieldset>
 
+    <fieldset>
+      <legend>6. Do you distribute outside Google Play (website, F-Droid, other stores)?</legend>
+      <label><select id="offplay" name="offplay">
+        <option value="no">No, only on Google Play</option>
+        <option value="both">Yes, and also on Google Play</option>
+        <option value="only">Yes, only outside Google Play</option>
+      </select></label>
+      <p class="small">This is about Android developer verification: certified Android devices are starting to require that apps come from registered developers, wherever the app is installed from.</p>
+    </fieldset>
+
     <p><button type="submit" class="btn">Check my app</button></p>
   </form>
 
@@ -93,7 +103,7 @@
   </div>
 
   <h2>The rules this checker uses</h2>
-  <p class="small">Each line quotes or summarises Google's page as read on 5 December 2026. Google can change these pages; the linked page always wins.</p>
+  <p class="small">Each line quotes or summarises Google's page as read on 5 December 2026 (developer verification: 6 December 2026). Google can change these pages; the linked page always wins.</p>
   <table>
     <thead><tr><th>Requirement</th><th>Date</th><th>What Google says</th><th>Official source</th></tr></thead>
     <tbody>
@@ -138,6 +148,12 @@
         <td>Starting January 2027</td>
         <td>Google says the Play Age Signals API returns age range (California) or age (Brazil) information for users on a mandatory basis. Whether and how a law applies to your app is a legal question this tool does not answer.</td>
         <td><a href="https://developer.android.com/distribute/age-appropriate-experiences/regional-protections">developer.android.com/distribute/age-appropriate-experiences/regional-protections</a></td>
+      </tr>
+      <tr>
+        <td>Android developer verification</td>
+        <td>Since 30 Sep 2026 in Brazil, Indonesia, Singapore and Thailand; global rollout in 2027 (no date announced)</td>
+        <td>On certified devices running Android 8 (API 26) or higher, apps installed from participating stores (Google Play, Galaxy Store, Xiaomi GetApps, OPPO App Market, vivo V-Appstore, HONOR App Market, Palm Store) in these four countries must come from verified developers with registered package names and signing keys. Google Play registers 99% of Play apps automatically. Apps on and outside Play: register them in Play Console. Apps only outside Play: Android Developer Console account. Limited distribution accounts let students and hobbyists share with up to 50 devices without ID verification. Read on 6 December 2026.</td>
+        <td><a href="https://developer.android.com/developer-verification">developer.android.com/developer-verification</a><br><a href="https://developer.android.com/developer-verification/guides/faq">developer.android.com/developer-verification/guides/faq</a></td>
       </tr>
     </tbody>
   </table>

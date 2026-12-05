@@ -9,7 +9,9 @@
     target: 'https://developer.android.com/google/play/requirements/target-sdk',
     billing: 'https://developer.android.com/google/play/billing/deprecation-faq',
     pages: 'https://developer.android.com/guide/practices/page-sizes',
-    age: 'https://developer.android.com/distribute/age-appropriate-experiences/regional-protections'
+    age: 'https://developer.android.com/distribute/age-appropriate-experiences/regional-protections',
+    // Read 2026-12-06, with its FAQ: https://developer.android.com/developer-verification/guides/faq
+    verify: 'https://developer.android.com/developer-verification'
   };
 
   // Minimum target API for new apps and app updates, since 2026-08-31.
@@ -198,6 +200,31 @@
     return out;
   }
 
+  // Android developer verification (Google's pages read 2026-12-06). Enforced since 2026-09-30 for
+  // installs from participating stores in Brazil, Indonesia, Singapore and Thailand on certified
+  // devices (Android 8+). Google plans the global rollout for 2027 without a fixed date, so the
+  // checker shows no countdown for it.
+  function checkVerification(v) {
+    var regional = 'Since 30 September 2026, certified Android devices (Android 8 or higher) in Brazil, Indonesia, Singapore and Thailand ' +
+      'only install apps from participating stores if they come from verified developers with registered package names and signing keys. ' +
+      'Google plans to roll this out globally in 2027 and has not announced a date.';
+    if (v === 'both') {
+      return [item('warn', 'Check', 'Developer verification: register the app and signing key',
+        regional + ' Google says Play registers 99% of Play apps automatically, but copies you distribute outside Play may use other keys. ' +
+        'Because you also publish on Play, Google says to use your Play Console account (Android developer verification page) to register ' +
+        'those apps and signing keys, and to check that each package shows as registered.', SRC.verify)];
+    }
+    if (v === 'only') {
+      return [item('warn', 'Check', 'Developer verification: register the app and signing key in the Android Developer Console',
+        regional + ' Sideloads and stores outside Google\'s list (for example F-Droid or your website) are not enforced yet, but will be ' +
+        'from the global rollout. Create an Android Developer Console account, verify your identity, and register each package name with ' +
+        'its signing key. Google offers free limited distribution accounts (up to 50 devices, no ID) for students and hobbyists.', SRC.verify)];
+    }
+    return [item('info', 'Know about', 'Developer verification',
+      regional + ' Google says Play registers 99% of Play apps automatically (apps using Play App Signing are claimed automatically). ' +
+      'Check the registration status on the Android developer verification page in Play Console.', SRC.verify)];
+  }
+
   function run(ev) {
     if (ev) ev.preventDefault();
     var ff = $('formfactor').value;
@@ -206,7 +233,8 @@
       .concat(checkTarget(ff, t))
       .concat(checkBilling($('billing').value))
       .concat(checkPageSize(ff, t, $('native').value, $('agp').value, $('ndk').value))
-      .concat(checkAge());
+      .concat(checkAge())
+      .concat(checkVerification($('offplay').value));
 
     var order = { bad: 0, warn: 1, info: 2, ok: 3 };
     items.sort(function (a, b) { return order[a.level] - order[b.level]; });

@@ -1,0 +1,50 @@
+{
+  "schema": 1,
+  "app": "cleanstreak",
+  "id": "cs-sample-001",
+  "lang": "en",
+  "notes": "Pipeline sample. Screens are CleanStreak's own public App Store screenshots (US listing, v3.0.8, from https://itunes.apple.com/lookup?id=6759622418&country=us on 2026-12-06), requested at 1290x2796. Store screenshots show demo content, not user recovery entries; the design review must confirm no personal data is visible. No 'free' claim: new users need a subscription to finish setup, so the end card says it is a subscription app. Google Play is not live, so App Store only. Not for posting until the poster design review passes.",
+  "brand": {
+    "bg": "#1c1917",
+    "accent": "#c2410c"
+  },
+  "shots": [
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2a/87/15/2a8715ea-28f3-8d71-7ff3-1222c145bb55/1-Streak.jpg/1290x2796bb.jpg",
+      "duration": 3.2,
+      "text": "Quitting vaping?\nCount every clean day.",
+      "text_position": "bottom",
+      "zoom": { "from": 1.0, "to": 1.08 },
+      "pan": { "from": [0.5, 0.5], "to": [0.5, 0.42] }
+    },
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/45/bc/c3/45bcc373-f8cb-05ec-4bab-da17f5586c11/2-Milestones.jpg/1290x2796bb.jpg",
+      "duration": 3.0,
+      "text": "Milestones to aim for",
+      "text_position": "bottom",
+      "zoom": { "from": 1.05, "to": 1.0 },
+      "pan": { "from": [0.5, 0.35], "to": [0.5, 0.5] }
+    },
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/46/83/e1/4683e19b-4423-95d1-713a-05fb088a65b3/2026-11-16-en-GB-05-ai-coach.png/1290x2796bb.jpg",
+      "duration": 3.0,
+      "text": "Talk a craving through with the AI coach",
+      "text_position": "bottom",
+      "zoom": { "from": 1.0, "to": 1.07 }
+    },
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/69/e6/83/69e6832b-a9e1-0f39-ab2c-cb8d37f98bd0/2026-11-16-en-GB-06-savings-and-reasons.png/1290x2796bb.jpg",
+      "duration": 3.0,
+      "text": "See what you save and why you quit",
+      "text_position": "bottom",
+      "zoom": { "from": 1.0, "to": 1.06 },
+      "pan": { "from": [0.5, 0.4], "to": [0.5, 0.6] }
+    }
+  ],
+  "end_card": {
+    "app_name": "CleanStreak",
+    "store_line": "On the App Store · subscription app",
+    "duration": 2.6
+  },
+  "music": null
+}

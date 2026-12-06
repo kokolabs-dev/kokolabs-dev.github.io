@@ -1,0 +1,70 @@
+{
+  "app": "cleanstreak",
+  "id": "cs-en-003",
+  "lang": "en",
+  "storyboard": "content/cleanstreak/cs-en-003/storyboard.json",
+  "storyboard_sha256": "8eacdc322d198551bae330808bf2e2000b81dc8de6af635acffc75fb65e6f258",
+  "renderer_version": "1",
+  "rendered_at_utc": "2026-12-06T13:25:56Z",
+  "rendered_from_branch": "operator/content-render-batch1-2026-12-06",
+  "font": "NotoSans-Bold.ttf",
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_s": 16.3,
+    "video_codec": "h264",
+    "size_bytes": 3150647,
+    "crf": 21,
+    "poster_bytes": 148580
+  },
+  "shots": [
+    {
+      "source": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2a/87/15/2a8715ea-28f3-8d71-7ff3-1222c145bb55/1-Streak.jpg/1290x2796bb.jpg",
+        "sha256": "0764cb0d629efb970bce50eac1eda7cf4dfb966b54eb55dd1297bbab56e128c0"
+      },
+      "duration_s": 3.2,
+      "text": "Counting days isn't the hard part."
+    },
+    {
+      "source": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fb/a1/4e/fba14ee2-3b7f-fb97-ae83-5a8e8e0eefcd/3-Daily.jpg/1290x2796bb.jpg",
+        "sha256": "5e9c3804819fe3a6fdb22941fa87e1ec53d5351087f27ed0b7a0d9795885f5d3"
+      },
+      "duration_s": 3.0,
+      "text": "Check in with your mood, add notes"
+    },
+    {
+      "source": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bf/8e/37/bf8e376c-af93-23c3-3d59-960342c05f8e/2026-11-16-en-GB-07-daily-workbook.png/1290x2796bb.jpg",
+        "sha256": "7e825913f563ad5b823d1a77dd3a74fa907959b557ee9d7b13c9da4c1c2b5263"
+      },
+      "duration_s": 3.0,
+      "text": "Work through practical daily exercises"
+    },
+    {
+      "source": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/36/2b/4c/362b4ca4-25a2-987a-f6ee-e9f6abb7fd3c/2026-11-16-en-GB-04-books.png/1290x2796bb.jpg",
+        "sha256": "e27c22fe5f2781001edc8c8b8c6661a77f2c2e47246cca296640c0293f3ddede"
+      },
+      "duration_s": 2.8,
+      "text": "Explore books and guided content"
+    },
+    {
+      "source": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/46/83/e1/4683e19b-4423-95d1-713a-05fb088a65b3/2026-11-16-en-GB-05-ai-coach.png/1290x2796bb.jpg",
+        "sha256": "b456dacd38deaab711b56563c0af54902d9831f17ac50c20febc916466ca80d9"
+      },
+      "duration_s": 3.0,
+      "text": "AI coach suggestions based on your recent urges"
+    }
+  ],
+  "end_card": {
+    "app_name": "CleanStreak",
+    "store_line": "On the App Store · subscription app"
+  },
+  "music": null,
+  "site_url": "https://kokolabs-dev.github.io/media/cleanstreak/cs-en-003.mp4",
+  "poster_url": "https://kokolabs-dev.github.io/media/cleanstreak/cs-en-003.jpg"
+}

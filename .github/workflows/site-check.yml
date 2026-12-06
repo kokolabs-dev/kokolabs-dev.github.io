@@ -1,0 +1,144 @@
+# Kokolabs site-check: screenshots, console errors, failed requests and link check
+# for every index.html, published to branch operator/ci-results under
+# ci-results/<branch with / replaced by ->/ (summary.md, report.json, screenshots/).
+# No secrets. The only credential used is the job's own GITHUB_TOKEN (contents: write),
+# and only in the publish step. Pushes made with GITHUB_TOKEN do not trigger workflows,
+# and operator/ci-results + operator/pages are excluded below, so there is no push loop.
+name: site-check
+
+on:
+  push:
+    branches:
+      - 'operator/**'
+      - '!operator/ci-results'
+      - '!operator/pages'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: site-check-${{ github.ref }}
+  cancel-in-progress: true
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  site-check:
+    # Pinned (not ubuntu-latest) so the pinned Playwright's --with-deps knows the OS.
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      PLAYWRIGHT_VERSION: '1.49.1'
+    steps:
+      - name: Set paths
+        # The runner context is not available in job-level env, so set the paths here.
+        run: |
+          echo "OUT=$RUNNER_TEMP/site-check-out" >> "$GITHUB_ENV"
+          echo "TOOLS=$RUNNER_TEMP/site-check-tools" >> "$GITHUB_ENV"
+
+      - name: Check out the pushed commit
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Install Playwright (Chromium) outside the repo
+        run: |
+          set -euo pipefail
+          mkdir -p "$TOOLS" "$OUT"
+          cp .github/site-check/check.cjs "$TOOLS/check.cjs"
+          cd "$TOOLS"
+          npm init -y >/dev/null
+          npm install --no-audit --no-fund --silent "playwright@${PLAYWRIGHT_VERSION}"
+          npx --no-install playwright install --with-deps chromium
+
+      - name: Serve the repo root and run the check
+        run: |
+          set -uo pipefail
+          python3 -m http.server 8000 --bind 127.0.0.1 --directory "$GITHUB_WORKSPACE" >"$RUNNER_TEMP/http.log" 2>&1 &
+          for i in $(seq 1 30); do
+            curl -fsS -o /dev/null http://127.0.0.1:8000/ && break
+            sleep 1
+          done
+          cd "$TOOLS"
+          node check.cjs "$GITHUB_WORKSPACE" "http://127.0.0.1:8000/" "$OUT"
+
+      - name: Write summary
+        if: always()
+        env:
+          JOB_STATUS: ${{ job.status }}
+          BRANCH: ${{ github.ref_name }}
+          SHA: ${{ github.sha }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}/attempts/${{ github.run_attempt }}
+        run: |
+          mkdir -p "$OUT"
+          if [ "$JOB_STATUS" = "success" ]; then STATUS=success; else STATUS=failure; fi
+          {
+            echo "# site-check: \`$BRANCH\`"
+            echo
+            echo "- Branch: \`$BRANCH\`"
+            echo "- Commit: \`$SHA\`"
+            echo "- Run: $RUN_URL"
+            echo "- Time (UTC): $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            echo "- Job status at summary time: $STATUS"
+            echo
+            if [ -f "$OUT/body.md" ]; then
+              cat "$OUT/body.md"
+            else
+              echo "## No check output"
+              echo
+              echo "The check did not produce body.md (setup or install failed before it ran). See the run log."
+            fi
+          } > "$OUT/summary.md"
+          cat "$OUT/summary.md" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: site-check
+          path: ${{ runner.temp }}/site-check-out
+          retention-days: 14
+          if-no-files-found: warn
+
+      - name: Publish results to operator/ci-results
+        # Not on cancellation: a run superseded by a newer push must not overwrite its result.
+        if: ${{ !cancelled() }}
+        env:
+          TOKEN: ${{ github.token }}
+          BRANCH: ${{ github.ref_name }}
+          SHA: ${{ github.sha }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          DIR="ci-results/${BRANCH//\//-}"
+          AUTH="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)"
+          echo "::add-mask::$(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)"
+          URL="https://github.com/${REPO}.git"
+          W="$RUNNER_TEMP/ci-results-repo"
+          rm -rf "$W"
+          if git -c http.extraheader="$AUTH" ls-remote --exit-code --heads "$URL" operator/ci-results >/dev/null 2>&1; then
+            git -c http.extraheader="$AUTH" clone --quiet --depth 1 --single-branch --branch operator/ci-results "$URL" "$W"
+          else
+            git init --quiet "$W"
+            git -C "$W" checkout --quiet --orphan operator/ci-results
+            git -C "$W" remote add origin "$URL"
+          fi
+          cd "$W"
+          git config user.name "kokolabs-site-check"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          rm -rf "$DIR"
+          mkdir -p "$DIR/screenshots"
+          cp "$OUT/summary.md" "$DIR/summary.md"
+          [ -f "$OUT/report.json" ] && cp "$OUT/report.json" "$DIR/report.json"
+          if compgen -G "$OUT/screenshots/*.png" >/dev/null; then cp "$OUT"/screenshots/*.png "$DIR/screenshots/"; fi
+          git add -A "$DIR"
+          if git diff --cached --quiet; then echo "nothing to publish"; exit 0; fi
+          git commit --quiet -m "site-check: ${BRANCH} @ ${SHA::12}"
+          if ! git -c http.extraheader="$AUTH" push --quiet origin HEAD:operator/ci-results; then
+            git -c http.extraheader="$AUTH" pull --quiet --rebase origin operator/ci-results
+            git -c http.extraheader="$AUTH" push --quiet origin HEAD:operator/ci-results
+          fi
+          echo "published to operator/ci-results:${DIR}/summary.md"

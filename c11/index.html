@@ -5,8 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#fbf7f0">
 <title>Google Play deadline checker for Android apps (free) | Kokolabs</title>
 <meta name="description" content="Free checker: which Google Play requirements apply to your Android app (target API level, Play Billing Library version, 16 KB page size), with dates and links to Google's official pages.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/style.css">
 </head>
 <body>
@@ -37,25 +40,25 @@
     <fieldset>
       <legend>3. Which Google Play Billing Library version does your release use?</legend>
       <label><select id="billing" name="billing">
-        <option value="none">My app has no in-app purchases or subscriptions through Google Play</option>
+        <option value="none">None (no in-app purchases)</option>
         <option value="5">5.x or older</option>
         <option value="6">6.x</option>
         <option value="7">7.x</option>
         <option value="8">8.x</option>
         <option value="9">9.x</option>
-        <option value="unknown">I sell in-app purchases but don't know the version</option>
+        <option value="unknown">Has purchases, version unknown</option>
       </select></label>
-      <p class="small">If you use a plugin (for example a Flutter, React Native or Unity purchases plugin), the Billing Library version is the one the plugin bundles, not the plugin's own version number.</p>
+      <p class="small">If you use a plugin (for example a Flutter, React Native or Unity purchases plugin), the Billing Library version is the one the plugin bundles, not the plugin's own version number. If you sell in-app purchases but don't know the version, choose "Has purchases, version unknown".</p>
     </fieldset>
 
     <fieldset>
       <legend>4. Does your app contain native code (<code>.so</code> files)?</legend>
       <label><select id="native" name="native">
         <option value="unknown">I don't know</option>
-        <option value="no">No: only Java/Kotlin code, including all libraries and SDKs</option>
+        <option value="no">No (Java/Kotlin only)</option>
         <option value="yes">Yes</option>
       </select></label>
-      <p class="small">Apps built with Flutter, React Native or Unity include native libraries. To check any app: Android Studio → Build → Analyze APK, then look for a <code>lib</code> folder with <code>.so</code> files.</p>
+      <p class="small">Choose "No (Java/Kotlin only)" only if the app has only Java/Kotlin code, including all libraries and SDKs. Apps built with Flutter, React Native or Unity include native libraries. To check any app: Android Studio → Build → Analyze APK, then look for a <code>lib</code> folder with <code>.so</code> files.</p>
       <div id="native-details">
         <label>Android Gradle Plugin (AGP) version
           <select id="agp" name="agp">
@@ -72,7 +75,7 @@
       </div>
     </fieldset>
 
-    <fieldset>
+    <fieldset class="distribution">
       <legend>5. Where is your app distributed? (optional)</legend>
       <label><input type="checkbox" id="region-ca" name="region-ca"> Users in California, United States</label>
       <label><input type="checkbox" id="region-br" name="region-br"> Users in Brazil</label>
@@ -94,7 +97,7 @@
 
   <h2>The rules this checker uses</h2>
   <p class="small">Each line quotes or summarises Google's page as read on 5 December 2026. Google can change these pages; the linked page always wins.</p>
-  <table>
+  <table class="stack rules">
     <thead><tr><th>Requirement</th><th>Date</th><th>What Google says</th><th>Official source</th></tr></thead>
     <tbody>
       <tr>

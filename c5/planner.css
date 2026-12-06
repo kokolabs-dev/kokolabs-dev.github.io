@@ -7,9 +7,11 @@
 .print-only { display: none; }
 
 .lang-switch { margin: 10px 0 0; font-size: 0.95rem; }
-.lang-switch a[aria-current="page"] { color: var(--fg); font-weight: 700; text-decoration: none; }
+/* Standalone links (language switch, MishMish store links): 44 px tap target (BRAND.md checklist 1). */
+.lang-switch a, #mishmish p a { display: inline-flex; align-items: center; min-height: 44px; }
+.lang-switch a[aria-current="page"] { color: var(--ink); font-weight: 700; text-decoration: none; }
 
-.date-note { border-left: 4px solid var(--accent); background: var(--card); padding: 10px 14px; border-radius: 0 8px 8px 0; }
+.date-note { border-left: 4px solid var(--accent); background: var(--surface); padding: 10px 14px; border-radius: 0 8px 8px 0; }
 .actions { margin: 14px 0; }
 .actions .btn { margin: 0 0 8px; }
 

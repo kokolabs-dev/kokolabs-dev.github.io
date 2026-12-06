@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "app": "cleanstreak",
+  "id": "cs-en-003",
+  "lang": "en",
+  "notes": "Third CleanStreak short. Hook: 'counting days isn't the hard part', i.e. the daily work behind the streak (cs-sample-001 hooked on quitting vaping / counting clean days, cs-en-002 on alcohol-free January). Screens: CleanStreak's own public App Store screenshots (US listing, v3.0.8 released 2026-12-03, from https://itunes.apple.com/lookup?id=6759622418&country=us on 2026-12-06), requested at 1290x2796; they show demo content, never user recovery entries. Caption sources (US description, exact fragments): shot 1 is an opinion hook, no feature claim; shot 2 'Check in with your mood, add notes, and work through practical daily exercises.'; shot 3 same sentence; shot 4 'Explore books and guided content.'; shot 5 'Talk with an AI coach that uses your habit, progress, and recent urges to offer personalized suggestions.' No 'free' (listing: 'New users need a subscription to complete setup.'), so the end card says subscription app. App Store only (Google Play not live). No habit named in captions, so the demo habit shown on screen cannot contradict them. The session that wrote this could not view the images: the review must confirm each caption matches its screen (1-Streak, 3-Daily, 07-daily-workbook, 04-books, 05-ai-coach) and that no personal-looking data is visible. Not for posting until the poster design review passes.",
+  "brand": {
+    "bg": "#1c1917",
+    "accent": "#c2410c"
+  },
+  "shots": [
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2a/87/15/2a8715ea-28f3-8d71-7ff3-1222c145bb55/1-Streak.jpg/1290x2796bb.jpg",
+      "duration": 3.2,
+      "text": "Counting days isn't the hard part.",
+      "text_position": "bottom",
+      "zoom": { "from": 1.0, "to": 1.08 },
+      "pan": { "from": [0.5, 0.4], "to": [0.5, 0.45] }
+    },
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fb/a1/4e/fba14ee2-3b7f-fb97-ae83-5a8e8e0eefcd/3-Daily.jpg/1290x2796bb.jpg",
+      "duration": 3.0,
+      "text": "Check in with your mood, add notes",
+      "text_position": "bottom",
+      "zoom": { "from": 1.0, "to": 1.06 },
+      "pan": { "from": [0.5, 0.4], "to": [0.5, 0.45] }
+    },
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bf/8e/37/bf8e376c-af93-23c3-3d59-960342c05f8e/2026-11-16-en-GB-07-daily-workbook.png/1290x2796bb.jpg",
+      "duration": 3.0,
+      "text": "Work through practical daily exercises",
+      "text_position": "bottom",
+      "zoom": { "from": 1.0, "to": 1.06 },
+      "pan": { "from": [0.5, 0.35], "to": [0.5, 0.45] }
+    },
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/36/2b/4c/362b4ca4-25a2-987a-f6ee-e9f6abb7fd3c/2026-11-16-en-GB-04-books.png/1290x2796bb.jpg",
+      "duration": 2.8,
+      "text": "Explore books and guided content",
+      "text_position": "bottom",
+      "zoom": { "from": 1.05, "to": 1.0 },
+      "pan": { "from": [0.5, 0.4], "to": [0.5, 0.5] }
+    },
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/46/83/e1/4683e19b-4423-95d1-713a-05fb088a65b3/2026-11-16-en-GB-05-ai-coach.png/1290x2796bb.jpg",
+      "duration": 3.0,
+      "text": "AI coach suggestions based on your recent urges",
+      "text_position": "bottom",
+      "zoom": { "from": 1.0, "to": 1.07 },
+      "pan": { "from": [0.5, 0.3], "to": [0.5, 0.35] }
+    }
+  ],
+  "end_card": {
+    "app_name": "CleanStreak",
+    "store_line": "On the App Store · subscription app",
+    "duration": 2.8
+  },
+  "music": null,
+  "_tracking": {
+    "ct": "cs-en-003-tt",
+    "src": "cs-en-003-tt",
+    "link": "https://apps.apple.com/us/app/apple-store/id6759622418?pt={PROVIDER_TOKEN}&ct=cs-en-003-tt&mt=8",
+    "account": "tiktok:@cleanstreak8"
+  }
+}

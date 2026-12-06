@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "cs-ar-002",
+  "app": "cleanstreak",
+  "lang": "ar",
+  "market": "SA",
+  "platform": "tiktok",
+  "account": "tiktok:@cleanstreak8",
+  "status": "draft: do not post or schedule until the poster design review writes PASS for this clip",
+  "video": "media/cleanstreak/cs-ar-002.mp4",
+  "poster": "media/cleanstreak/cs-ar-002.jpg",
+  "hook": "تركت الدخان وتبغى ما ترجع له؟",
+  "hook_source": {
+    "url": "https://altibbi.com/اسئلة-طبية/%D8%A7%D8%AF%D9%85%D8%A7%D9%86/%D8%A7%D8%A7%D9%86%D8%A7-%D9%83%D9%86%D8%AA-%D8%A7%D8%AF%D8%AE%D9%86-%D8%B3%D8%AC%D8%A7%D9%8A%D8%B1-%D9%88%D8%AA%D8%B1%D9%83%D8%AA-%D8%A7%D9%84%D8%AA%D8%AF%D8%AE%D9%8A%D9%86-%D9%88%D8%B9%D8%A7%D9%8A%D8%B2-%D9%86%D8%B5%D8%A7%D9%8A%D8%AD-%D8%AE%D9%84%D8%A7%D9%84-%D9%87%D8%B0%D8%A7-%D8%A7%D9%84%D9%85%D9%88%D8%B6%D9%88%D8%B9-1777880",
+    "quote": "أنا كنت ادخن سجاير وتركت التدخين وعايز نصايح لتساعدني ما أرجع أدخن",
+    "date": "2024-04-08",
+    "note": "Real public question (Egyptian wording); the hook is rewritten in Gulf wording."
+  },
+  "caption": "تركت الدخان وتبغى ما ترجع له؟\nخلّ لك روتين يومي: تعهّد يومي تجدده، تمارين يومية عملية مثل تمارين التنفس، وكتب تحفيزية تقرأ منها فكرة وحدة في كل مرة.\n\nلقطات من التطبيق ببيانات توضيحية.\nCleanStreak على App Store، الرابط في البايو.\nيتطلب اشتراك لإكمال الإعداد للمستخدمين الجدد، مع تجربة 3 أيام للمشتركين الجدد المؤهلين في الخطة السنوية. يتجدد الاشتراك تلقائيًا ما لم يُلغَ.",
+  "hashtags": ["#ترك_التدخين", "#الإقلاع_عن_التدخين", "#بدون_دخان", "#السعودية"],
+  "cta": "الرابط في البايو",
+  "disclosure": "يتطلب اشتراك لإكمال الإعداد للمستخدمين الجدد، مع تجربة 3 أيام للمشتركين الجدد المؤهلين في الخطة السنوية. يتجدد الاشتراك تلقائيًا ما لم يُلغَ.",
+  "tracking": {
+    "ct": "tiktok-cs-ar-002",
+    "src": "tiktok-cs-ar-002",
+    "link": "https://apps.apple.com/sa/app/apple-store/id6759622418?pt={PROVIDER_TOKEN}&ct=tiktok-cs-ar-002&mt=8"
+  },
+  "claims": [
+    {
+      "caption": "تعهّد يومي تجدده",
+      "listing": "سجّل مزاجك وملاحظاتك، وجرّب تمارين يومية عملية.",
+      "screen": "ar-SA-02: «جدّد عهدك اليومي»، «تحدّي التعهّد لـ 7 أيام»"
+    },
+    {
+      "caption": "تمارين يومية عملية مثل تمارين التنفس",
+      "listing": "سجّل مزاجك وملاحظاتك، وجرّب تمارين يومية عملية.",
+      "screen": "ar-SA-07: «تمارين اليوم»، «التنفس المربع»، «تنفس 4-7-8»، «التنفس البطني»",
+      "note": "Feature statement only, no health or craving-reduction claim."
+    },
+    {
+      "caption": "كتب تحفيزية تقرأ منها فكرة وحدة في كل مرة",
+      "listing": "استكشف الكتب والمحتوى الإرشادي.",
+      "screen": "ar-SA-04: «الكتب التحفيزية»، «أول 30 يومًا لك، فكرة واحدة في كل مرة»"
+    },
+    {
+      "caption": "يتطلب اشتراك لإكمال الإعداد للمستخدمين الجدد",
+      "listing": "يلزم الاشتراك لإكمال الإعداد للمستخدمين الجدد."
+    },
+    {
+      "caption": "تجربة 3 أيام للمشتركين الجدد المؤهلين في الخطة السنوية",
+      "listing": "تتوفر خطط شهرية وسنوية، ويحصل المشتركون الجدد المؤهلون في الخطة السنوية على تجربة مجانية لمدة 3 أيام.",
+      "note": "The word مجانية from the listing is deliberately not used."
+    },
+    {
+      "caption": "يتجدد الاشتراك تلقائيًا ما لم يُلغَ",
+      "listing": "تتجدد الاشتراكات تلقائيًا بالسعر المعروض ما لم تُلغَ."
+    }
+  ],
+  "listing_checked": "https://itunes.apple.com/lookup?id=6759622418&country=sa&lang=ar on 2026-12-06 (version 3.0.8)"
+}

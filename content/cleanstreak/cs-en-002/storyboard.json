@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "app": "cleanstreak",
+  "id": "cs-en-002",
+  "lang": "en",
+  "notes": "Seasonal short for alcohol-free January. Screens are CleanStreak's own public App Store screenshots (US listing, v3.0.8 released 2026-12-03, from https://itunes.apple.com/lookup?id=6759622418&country=us on 2026-12-06), requested at 1290x2796; they show demo content, not user recovery entries. Claim sources (live listing): 'alcohol' = subtitle 'Quit vaping, alcohol & urges' on https://apps.apple.com/us/app/cleanstreak-sober-reboot/id6759622418; shot 3 = 'Follow your streak, celebrate milestones, and keep your reasons for change close.'; shot 4 = 'Talk with an AI coach that uses your habit, progress, and recent urges...'; shot 5 = same sentence as shot 3. 'Set it up before Jan 1' is a call to act, not a feature claim; the listing does not describe a future start date, so no caption says one can be set. No 'free' (listing: 'New users need a subscription to complete setup.'), so the end card says subscription app. App Store only (Google Play not live). Shot 5 is zoomed so the demo 'Cigarettes' header is cropped out; the review must confirm it is not visible. Added by prop:ops:render-batch1-ship (2026-12-06): the review must also check shots 1-3 for any visible vaping/cigarette demo label, which would contradict the alcohol hook; the US description itself never names alcohol (only the subtitle does). Not for posting until the poster design review passes.",
+  "brand": {
+    "bg": "#1c1917",
+    "accent": "#c2410c"
+  },
+  "shots": [
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/45/bc/c3/45bcc373-f8cb-05ec-4bab-da17f5586c11/2-Milestones.jpg/1290x2796bb.jpg",
+      "duration": 3.2,
+      "text": "Doing an alcohol-free January?",
+      "text_position": "bottom",
+      "zoom": { "from": 1.0, "to": 1.08 },
+      "pan": { "from": [0.5, 0.3], "to": [0.5, 0.35] }
+    },
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fb/a1/4e/fba14ee2-3b7f-fb97-ae83-5a8e8e0eefcd/3-Daily.jpg/1290x2796bb.jpg",
+      "duration": 2.8,
+      "text": "Set it up\nbefore Jan 1.",
+      "text_position": "bottom",
+      "zoom": { "from": 1.0, "to": 1.06 },
+      "pan": { "from": [0.5, 0.4], "to": [0.5, 0.45] }
+    },
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/45/bc/c3/45bcc373-f8cb-05ec-4bab-da17f5586c11/2-Milestones.jpg/1290x2796bb.jpg",
+      "duration": 3.0,
+      "text": "Follow your streak, celebrate milestones",
+      "text_position": "bottom",
+      "zoom": { "from": 1.15, "to": 1.25 },
+      "pan": { "from": [0.5, 0.5], "to": [0.5, 0.6] }
+    },
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/46/83/e1/4683e19b-4423-95d1-713a-05fb088a65b3/2026-11-16-en-GB-05-ai-coach.png/1290x2796bb.jpg",
+      "duration": 3.0,
+      "text": "Talk with an AI coach",
+      "text_position": "bottom",
+      "zoom": { "from": 1.0, "to": 1.07 },
+      "pan": { "from": [0.5, 0.3], "to": [0.5, 0.3] }
+    },
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/69/e6/83/69e6832b-a9e1-0f39-ab2c-cb8d37f98bd0/2026-11-16-en-GB-06-savings-and-reasons.png/1290x2796bb.jpg",
+      "duration": 3.0,
+      "text": "Keep your reasons for change close",
+      "text_position": "bottom",
+      "zoom": { "from": 1.25, "to": 1.3 },
+      "pan": { "from": [0.5, 0.65], "to": [0.5, 0.65] }
+    }
+  ],
+  "end_card": {
+    "app_name": "CleanStreak",
+    "store_line": "On the App Store · subscription app",
+    "duration": 2.8
+  },
+  "music": null,
+  "_tracking": {
+    "ct": "cs-en-002-tt",
+    "src": "cs-en-002-tt",
+    "link": "https://apps.apple.com/us/app/apple-store/id6759622418?pt={PROVIDER_TOKEN}&ct=cs-en-002-tt&mt=8",
+    "account": "tiktok:@cleanstreak8"
+  }
+}

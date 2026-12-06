@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "app": "cleanstreak",
+  "id": "cs-ar-001",
+  "lang": "ar",
+  "notes": "First Arabic short (Saudi Arabia). Hook from a real quitter's question (altibbi.com Q 811608, Gulf dialect: wants to quit smoking but could not). Screens are CleanStreak's own LIVE Saudi App Store screenshots for v3.0.8 (ar-SA-01, -03, -02; Arabic shaped by Flutter in the app itself; demo data). No overlay text on purpose: the renderer refuses Arabic overlays until RAQM/harfbuzz shaping exists, so the hook and the subscription disclosure live in post.json's caption. Excluded: ar-SA-05 (AI-coach chat mentions friends drinking = alcohol wording) and ar-SA-06 (USD amounts on the Saudi page). Do not post before the poster design review passes.",
+  "brand": {
+    "bg": "#1c1917",
+    "accent": "#c2410c"
+  },
+  "shots": [
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/ab/95/8dab9504-1169-fe51-2893-7a893eee8051/2026-11-16-ar-SA-01-progress.png/1290x2796bb.jpg",
+      "duration": 3.4,
+      "zoom": { "from": 1.25, "to": 1.35 },
+      "pan": { "from": [0.5, 0.68], "to": [0.5, 0.68] }
+    },
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/ab/95/8dab9504-1169-fe51-2893-7a893eee8051/2026-11-16-ar-SA-01-progress.png/1290x2796bb.jpg",
+      "duration": 3.0,
+      "zoom": { "from": 1.0, "to": 1.06 },
+      "pan": { "from": [0.5, 0.4], "to": [0.5, 0.45] }
+    },
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/d3/dc/6bd3dcfb-8978-eab8-b1be-5fc243b44ab9/2026-11-16-ar-SA-03-milestones.png/1290x2796bb.jpg",
+      "duration": 3.2,
+      "zoom": { "from": 1.0, "to": 1.08 },
+      "pan": { "from": [0.5, 0.3], "to": [0.5, 0.4] }
+    },
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d2/46/68/d24668d0-c098-87ae-b635-5d1ebacea694/2026-11-16-ar-SA-02-daily.png/1290x2796bb.jpg",
+      "duration": 3.0,
+      "zoom": { "from": 1.0, "to": 1.07 },
+      "pan": { "from": [0.5, 0.3], "to": [0.5, 0.35] }
+    }
+  ],
+  "end_card": {
+    "app_name": "CleanStreak",
+    "store_line": "On the App Store · subscription app",
+    "duration": 2.8
+  },
+  "music": null,
+  "_tracking": {
+    "ct": "tiktok-cs-ar-001",
+    "src": "tiktok-cs-ar-001",
+    "link": "https://apps.apple.com/sa/app/apple-store/id6759622418?pt={PROVIDER_TOKEN}&ct=tiktok-cs-ar-001&mt=8",
+    "account": "tiktok:@cleanstreak8"
+  }
+}

@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#fbf7f0">
+<title>Alcohol-free January 2027: savings calculator and 31-day plan | Kokolabs</title>
+<meta name="description" content="Free alcohol-free January calculator: enter your drinks per week and price per drink to estimate the money and drinks not bought over 31 days. Plus a simple week-by-week plan. No sign-up, nothing leaves your browser.">
+<link rel="canonical" href="https://kokolabs-dev.github.io/cs-january/">
+<link rel="alternate" hreflang="en" href="https://kokolabs-dev.github.io/cs-january/">
+<link rel="alternate" hreflang="fr" href="https://kokolabs-dev.github.io/cs-january/fr/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kokolabs">
+<meta property="og:locale" content="en_GB">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:url" content="https://kokolabs-dev.github.io/cs-january/">
+<meta property="og:title" content="Alcohol-free January 2027: savings calculator and 31-day plan">
+<meta property="og:description" content="Estimate the money and drinks not bought over 31 days, and follow a simple week-by-week plan. Free, no sign-up.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="site"><a class="brand" href="/">Kokolabs</a></header>
+<main>
+  <p><a class="card-link" href="/cs-january/" aria-current="page">English</a> · <a class="card-link" href="/cs-january/fr/" hreflang="fr" lang="fr">Français</a></p>
+
+  <h1>Alcohol-free January: what a month off could save you</h1>
+  <p class="lead">A free calculator and a simple 31-day plan for anyone taking January 2027 off alcohol. Enter two numbers and see an estimate of the money and drinks you won't buy. No sign-up, and nothing you type leaves your browser.</p>
+  <p><strong>If you drink heavily every day, talk to a doctor before stopping: stopping suddenly can be dangerous.</strong></p>
+
+  <h2>Savings calculator</h2>
+  <fieldset>
+    <legend>Your usual drinking</legend>
+    <label for="cs-drinks">Drinks in a usual week
+      <input type="number" id="cs-drinks" inputmode="decimal" min="0" max="200" step="0.5" value="10">
+    </label>
+    <label for="cs-price">Average price per drink (in your currency)
+      <input type="number" id="cs-price" inputmode="decimal" min="0" max="1000" step="0.01" value="5">
+    </label>
+    <p class="small">The numbers filled in are only an example: change them to yours.</p>
+  </fieldset>
+  <div class="card">
+    <h3>Your estimate for 31 days</h3>
+    <p id="cs-result" aria-live="polite"
+       data-ok="About {drinks} drinks not bought and about {money} not spent, in the currency you entered."
+       data-ok-one="About {drinks} drink not bought and about {money} not spent, in the currency you entered."
+       data-invalid="Enter a number of drinks between 0 and 200 and a price between 0 and 1000 to see your estimate.">Work it out by hand: drinks per week × 31 ÷ 7 = drinks not bought; multiply by the price per drink for the money not spent.</p>
+    <p class="small">How it's worked out: drinks per week × 31 ÷ 7, times the price per drink. It's an estimate from what you enter; it doesn't count drinks bought for others, rounds, or anything you spend instead.</p>
+  </div>
+
+  <div class="card feature">
+    <h3>Count your alcohol-free days on your iPhone</h3>
+    <p>CleanStreak: Sober &amp; Reboot is an app by the maker of this page. Its App Store listing describes a streak counter, an estimate of money saved based on the spending you enter, a mood check-in and an urge log.</p>
+    <p class="small">New users need a subscription to complete setup. Eligible new annual subscribers receive a 3-day free trial. For iPhone and iPad only; it is not on Google Play.</p>
+    <p><a class="btn" href="https://apps.apple.com/app/cleanstreak-sober-reboot/id6759622418?ct=cs-jan27-web-en">See CleanStreak on the App Store</a></p>
+  </div>
+
+  <h2>A simple 31-day plan</h2>
+  <p>General tips, one week at a time. Take what helps and skip the rest.</p>
+
+  <h3>Before 1 January</h3>
+  <ul>
+    <li>Write down why you're doing it, in one sentence, somewhere you'll see it.</li>
+    <li>Tell one or two people who will back you up.</li>
+    <li>Choose what you'll drink instead and have it at home before the 1st.</li>
+    <li>Look at your January calendar and mark the evenings that could be tricky.</li>
+  </ul>
+
+  <h3>Week 1 (1–7 January): replace the moment</h3>
+  <ul>
+    <li>Keep the moment you usually have a drink, and put something else in the glass.</li>
+    <li>Keep the first evenings simple: plans that don't revolve around drinks.</li>
+    <li>Count each day. Seeing the number go up is part of the point.</li>
+  </ul>
+
+  <h3>Week 2 (8–14 January): notice the patterns</h3>
+  <ul>
+    <li>When you want a drink, note the time, the place, who you're with and how you feel.</li>
+    <li>Have a short answer ready for when someone offers: "I'm not drinking this month."</li>
+    <li>Plan the hardest evening of the week ahead of time: what you'll order and when you'll leave.</li>
+  </ul>
+
+  <h3>Week 3 (15–21 January): keep it interesting</h3>
+  <ul>
+    <li>The novelty wears off around now. Try an alcohol-free drink or a place you haven't tried.</li>
+    <li>Look at the money you haven't spent and decide what to do with it.</li>
+    <li>Reread the sentence you wrote before the 1st.</li>
+  </ul>
+
+  <h3>Week 4 and the last days (22–31 January): look ahead</h3>
+  <ul>
+    <li>Write down what was easier, and what was harder, than you expected.</li>
+    <li>Decide calmly what February looks like for you.</li>
+    <li>If you had a drink at some point, the month isn't lost: note what happened and carry on the next day.</li>
+  </ul>
+
+  <h2>What this page is and isn't</h2>
+  <ul class="small">
+    <li>It's general information and a calculator, not medical advice. If you're worried about your drinking, talk to a doctor or a local support service.</li>
+    <li>The calculator only uses the two numbers you type. Nothing is saved or sent anywhere.</li>
+    <li>The app details above come from CleanStreak's App Store listing (version 3.0.8), checked on 6 December 2026.</li>
+  </ul>
+</main>
+<footer class="site">
+  <p>Kokolabs is an independent project by Karim Krayem, Belgium. Contact: <a href="mailto:ope.kokolabs@gmail.com">ope.kokolabs@gmail.com</a>.</p>
+  <p>No cookies, no analytics, no third-party scripts. App Store is a trademark of Apple Inc. <a href="/">Kokolabs home</a></p>
+</footer>
+<script src="/cs-january/calc.js"></script>
+</body>
+</html>

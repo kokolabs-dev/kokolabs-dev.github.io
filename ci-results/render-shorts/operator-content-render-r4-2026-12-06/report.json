@@ -1,0 +1,75 @@
+{
+  "renderer_version": "2",
+  "ok": false,
+  "results": [
+    {
+      "storyboard": "content/cleanstreak/cs-ar-001/storyboard.json",
+      "status": "invalid",
+      "error": "shots[0]: ['pan', 'zoom'] removed in renderer 2 (r3): use crop, caption_band and hook_visual (content/README.md)"
+    },
+    {
+      "storyboard": "content/cleanstreak/cs-ar-002/storyboard.json",
+      "status": "invalid",
+      "error": "shots[0]: ['pan', 'zoom'] removed in renderer 2 (r3): use crop, caption_band and hook_visual (content/README.md)"
+    },
+    {
+      "storyboard": "content/cleanstreak/cs-ar-003/storyboard.json",
+      "status": "invalid",
+      "error": "shots[0]: ['pan', 'zoom'] removed in renderer 2 (r3): use crop, caption_band and hook_visual (content/README.md)"
+    },
+    {
+      "app": "cleanstreak",
+      "id": "cs-en-002",
+      "storyboard": "content/cleanstreak/cs-en-002/storyboard.json",
+      "video": "media/cleanstreak/cs-en-002.mp4",
+      "poster": "media/cleanstreak/cs-en-002.jpg",
+      "status": "rendered",
+      "size_bytes": 554024,
+      "duration_s": 14.0,
+      "contact_sheet": "cleanstreak-cs-en-002.contact.png"
+    },
+    {
+      "app": "cleanstreak",
+      "id": "cs-en-003",
+      "storyboard": "content/cleanstreak/cs-en-003/storyboard.json",
+      "video": "media/cleanstreak/cs-en-003.mp4",
+      "poster": "media/cleanstreak/cs-en-003.jpg",
+      "status": "rendered",
+      "size_bytes": 597867,
+      "duration_s": 14.0,
+      "contact_sheet": "cleanstreak-cs-en-003.contact.png"
+    },
+    {
+      "storyboard": "content/cleanstreak/cs-sample-001/storyboard.json",
+      "status": "invalid",
+      "error": "shots[0]: ['pan', 'text_position', 'zoom'] removed in renderer 2 (r3): use crop, caption_band and hook_visual (content/README.md)"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-fr-001",
+      "storyboard": "content/mishmish/mm-fr-001/storyboard.json",
+      "video": "media/mishmish/mm-fr-001.mp4",
+      "poster": "media/mishmish/mm-fr-001.jpg",
+      "status": "rendered",
+      "size_bytes": 754188,
+      "duration_s": 13.8,
+      "contact_sheet": "mishmish-mm-fr-001.contact.png"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-fr-002",
+      "storyboard": "content/mishmish/mm-fr-002/storyboard.json",
+      "video": "media/mishmish/mm-fr-002.mp4",
+      "poster": "media/mishmish/mm-fr-002.jpg",
+      "status": "rendered",
+      "size_bytes": 904958,
+      "duration_s": 15.6,
+      "contact_sheet": "mishmish-mm-fr-002.contact.png"
+    },
+    {
+      "storyboard": "content/mishmish/mm-sample-001/storyboard.json",
+      "status": "invalid",
+      "error": "shots[0]: ['pan', 'text_position', 'zoom'] removed in renderer 2 (r3): use crop, caption_band and hook_visual (content/README.md)"
+    }
+  ]
+}

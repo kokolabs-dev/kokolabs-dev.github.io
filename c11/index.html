@@ -46,19 +46,19 @@
         <option value="7">7.x</option>
         <option value="8">8.x</option>
         <option value="9">9.x</option>
-        <option value="unknown">I sell in-app purchases but don't know the version</option>
+        <option value="unknown">Has purchases, version unknown</option>
       </select></label>
-      <p class="small">If you use a plugin (for example a Flutter, React Native or Unity purchases plugin), the Billing Library version is the one the plugin bundles, not the plugin's own version number.</p>
+      <p class="small">If you use a plugin (for example a Flutter, React Native or Unity purchases plugin), the Billing Library version is the one the plugin bundles, not the plugin's own version number. If you sell in-app purchases but don't know the version, choose "Has purchases, version unknown".</p>
     </fieldset>
 
     <fieldset>
       <legend>4. Does your app contain native code (<code>.so</code> files)?</legend>
       <label><select id="native" name="native">
         <option value="unknown">I don't know</option>
-        <option value="no">No: only Java/Kotlin code, including all libraries and SDKs</option>
+        <option value="no">No (Java/Kotlin only)</option>
         <option value="yes">Yes</option>
       </select></label>
-      <p class="small">Apps built with Flutter, React Native or Unity include native libraries. To check any app: Android Studio → Build → Analyze APK, then look for a <code>lib</code> folder with <code>.so</code> files.</p>
+      <p class="small">Choose "No (Java/Kotlin only)" only if the app has only Java/Kotlin code, including all libraries and SDKs. Apps built with Flutter, React Native or Unity include native libraries. To check any app: Android Studio → Build → Analyze APK, then look for a <code>lib</code> folder with <code>.so</code> files.</p>
       <div id="native-details">
         <label>Android Gradle Plugin (AGP) version
           <select id="agp" name="agp">

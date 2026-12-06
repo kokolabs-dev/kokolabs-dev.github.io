@@ -163,6 +163,8 @@ input[type=checkbox] { width: 20px; height: 20px; margin: 0 var(--s2) 0 0; verti
 }
 .result p { margin: var(--s1) 0 var(--s2); }
 .result p:last-child { margin-bottom: 0; }
+/* "Official source" links in result cards: 44 px tap target (BRAND.md checklist 1). */
+.result a { display: inline-block; padding-block: 10px; min-height: 44px; overflow-wrap: anywhere; }
 .result.bad { border-left-color: var(--bad); }
 .result.warn { border-left-color: var(--warn); }
 .result.ok { border-left-color: var(--ok); }

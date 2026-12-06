@@ -22,11 +22,17 @@
 .sheet-foot { font-size: 0.8rem; color: var(--muted); }
 
 .scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+/* Hint shown only when a planner table can be wider than the screen (design review 2026-12-06:
+ * on 390 px phones 4 of 10 tracker columns sat off-screen with no cue). Tracker scrolls below ~728 px. */
+.scroll-hint { display: none; margin: 0 0 6px; }
+@media (max-width: 727px) { .scroll-hint { display: block; } }
 table.plan { table-layout: fixed; }
 table.plan th, table.plan td { height: 32px; padding: 4px 6px; }
 table.plan thead th { font-size: 0.8rem; line-height: 1.25; text-align: center; vertical-align: middle; }
 table.plan tbody td:first-child { text-align: center; color: var(--muted); font-weight: 600; }
-table.tracker { min-width: 600px; }
+/* Prayer-name headers must never break mid-word ("Maghri/b", "Tarawe/eh" in the 2026-12-06 screenshots). */
+table.tracker thead th { font-size: 0.7rem; padding: 4px 2px; overflow-wrap: normal; word-break: normal; }
+table.tracker { min-width: 680px; }
 table.tracker tbody td { text-align: center; }
 table.wide { min-width: 520px; }
 table.quran td:nth-child(2) { text-align: center; font-weight: 600; }

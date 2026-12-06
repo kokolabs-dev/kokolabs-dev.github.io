@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#fbf7f0">
+<title>Janvier sans alcool 2027 : calculateur d'économies et plan de 31 jours | Kokolabs</title>
+<meta name="description" content="Calculateur gratuit pour un janvier sans alcool : indiquez vos verres par semaine et le prix d'un verre pour estimer l'argent et les verres non achetés en 31 jours. Avec un plan simple semaine par semaine. Sans inscription, rien ne quitte votre navigateur.">
+<link rel="canonical" href="https://kokolabs-dev.github.io/cs-january/fr/">
+<link rel="alternate" hreflang="en" href="https://kokolabs-dev.github.io/cs-january/">
+<link rel="alternate" hreflang="fr" href="https://kokolabs-dev.github.io/cs-january/fr/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kokolabs">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:url" content="https://kokolabs-dev.github.io/cs-january/fr/">
+<meta property="og:title" content="Janvier sans alcool 2027 : calculateur d'économies et plan de 31 jours">
+<meta property="og:description" content="Estimez l'argent et les verres non achetés en 31 jours, et suivez un plan simple semaine par semaine. Gratuit, sans inscription.">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="site"><a class="brand" href="/">Kokolabs</a></header>
+<main>
+  <p><a class="card-link" href="/cs-january/" hreflang="en" lang="en">English</a> · <a class="card-link" href="/cs-january/fr/" aria-current="page">Français</a></p>
+
+  <h1>Janvier sans alcool : ce qu'un mois sans verre peut vous faire économiser</h1>
+  <p class="lead">Un calculateur gratuit et un plan simple de 31 jours pour celles et ceux qui passent janvier 2027 sans alcool. Indiquez deux chiffres et obtenez une estimation de l'argent et des verres que vous n'achèterez pas. Sans inscription, et rien de ce que vous tapez ne quitte votre navigateur.</p>
+  <p><strong>Si vous buvez beaucoup tous les jours, parlez-en à un médecin avant d'arrêter : un arrêt brutal peut être dangereux.</strong></p>
+
+  <div class="card feature">
+    <h3>Comptez vos jours sans alcool sur votre iPhone</h3>
+    <p>CleanStreak : Sobriété est une application du créateur de cette page. Sa fiche App Store décrit un compteur de série, une estimation de vos économies à partir des dépenses que vous indiquez, un point sur votre humeur et un journal des envies.</p>
+    <p class="small">Les nouveaux utilisateurs doivent souscrire un abonnement pour terminer la configuration. Les nouveaux abonnés annuels éligibles bénéficient de 3 jours d’essai gratuit. Uniquement sur iPhone et iPad ; l'application n'est pas sur Google Play.</p>
+    <p><a class="btn" href="https://apps.apple.com/app/cleanstreak-sober-reboot/id6759622418?ct=cs-jan27-web-fr">Voir CleanStreak sur l'App Store</a></p>
+  </div>
+
+  <h2>Calculateur d'économies</h2>
+  <fieldset>
+    <legend>Votre consommation habituelle</legend>
+    <label for="cs-drinks">Verres pendant une semaine habituelle
+      <input type="number" id="cs-drinks" inputmode="decimal" min="0" max="200" step="0.5" value="10">
+    </label>
+    <label for="cs-price">Prix moyen d'un verre (dans votre monnaie)
+      <input type="number" id="cs-price" inputmode="decimal" min="0" max="1000" step="0.01" value="5">
+    </label>
+    <p class="small">Les chiffres déjà remplis ne sont qu'un exemple : remplacez-les par les vôtres.</p>
+  </fieldset>
+  <div class="card">
+    <h3>Votre estimation sur 31 jours</h3>
+    <p id="cs-result" aria-live="polite"
+       data-ok="Environ {drinks} verres non achetés et environ {money} non dépensés, dans la monnaie que vous avez indiquée."
+       data-ok-one="Environ {drinks} verre non acheté et environ {money} non dépensés, dans la monnaie que vous avez indiquée."
+       data-invalid="Indiquez un nombre de verres entre 0 et 200 et un prix entre 0 et 1000 pour voir votre estimation.">Calcul à la main : verres par semaine × 31 ÷ 7 = verres non achetés ; multipliez par le prix d'un verre pour l'argent non dépensé.</p>
+    <p class="small">Comment c'est calculé : verres par semaine × 31 ÷ 7, multiplié par le prix d'un verre. C'est une estimation à partir de ce que vous indiquez ; elle ne compte ni les verres offerts aux autres, ni les tournées, ni ce que vous dépensez à la place.</p>
+  </div>
+
+  <h2>Un plan simple de 31 jours</h2>
+  <p>Des conseils généraux, une semaine à la fois. Gardez ce qui vous aide, laissez le reste.</p>
+
+  <h3>Avant le 1er janvier</h3>
+  <ul>
+    <li>Écrivez en une phrase pourquoi vous le faites, à un endroit où vous la verrez.</li>
+    <li>Prévenez une ou deux personnes qui vous soutiendront.</li>
+    <li>Choisissez ce que vous boirez à la place et ayez-le chez vous avant le 1er.</li>
+    <li>Regardez votre agenda de janvier et repérez les soirées qui pourraient être difficiles.</li>
+  </ul>
+
+  <h3>Semaine 1 (1er–7 janvier) : remplacer le moment</h3>
+  <ul>
+    <li>Gardez le moment où vous prenez d'habitude un verre, et mettez autre chose dedans.</li>
+    <li>Faites simple pour les premières soirées : des projets qui ne tournent pas autour de l'alcool.</li>
+    <li>Comptez chaque jour. Voir le chiffre monter fait partie du jeu.</li>
+  </ul>
+
+  <h3>Semaine 2 (8–14 janvier) : repérer les habitudes</h3>
+  <ul>
+    <li>Quand l'envie d'un verre arrive, notez l'heure, le lieu, avec qui vous êtes et comment vous vous sentez.</li>
+    <li>Préparez une réponse courte pour quand on vous propose un verre : « Je ne bois pas ce mois-ci. »</li>
+    <li>Préparez à l'avance la soirée la plus difficile de la semaine : ce que vous commanderez et quand vous partirez.</li>
+  </ul>
+
+  <h3>Semaine 3 (15–21 janvier) : garder l'intérêt</h3>
+  <ul>
+    <li>L'effet de nouveauté s'estompe vers ce moment-là. Essayez une boisson sans alcool ou un endroit que vous ne connaissez pas.</li>
+    <li>Regardez l'argent que vous n'avez pas dépensé et décidez ce que vous en ferez.</li>
+    <li>Relisez la phrase écrite avant le 1er.</li>
+  </ul>
+
+  <h3>Semaine 4 et derniers jours (22–31 janvier) : regarder devant</h3>
+  <ul>
+    <li>Notez ce qui a été plus facile, et plus difficile, que prévu.</li>
+    <li>Décidez calmement à quoi ressemblera février pour vous.</li>
+    <li>Si vous avez bu un verre à un moment, le mois n'est pas perdu : notez ce qui s'est passé et continuez le lendemain.</li>
+  </ul>
+
+  <h2>Ce que cette page est, et ce qu'elle n'est pas</h2>
+  <ul class="small">
+    <li>Ce sont des informations générales et un calculateur, pas un avis médical. Si votre consommation vous inquiète, parlez-en à un médecin ou à un service d'aide près de chez vous.</li>
+    <li>Le calculateur utilise seulement les deux chiffres que vous tapez. Rien n'est enregistré ni envoyé.</li>
+    <li>Les informations sur l'application viennent de la fiche App Store de CleanStreak (version 3.0.8), vérifiée le 6 décembre 2026.</li>
+  </ul>
+</main>
+<footer class="site">
+  <p>Kokolabs is an independent project by Karim Krayem, Belgium. Contact: <a href="mailto:ope.kokolabs@gmail.com">ope.kokolabs@gmail.com</a>.</p>
+  <p>Kokolabs est un projet indépendant de Karim Krayem, Belgique. Pas de cookies, pas de statistiques, pas de scripts tiers. App Store est une marque d'Apple Inc. <a href="/">Accueil Kokolabs</a></p>
+</footer>
+<script src="/cs-january/calc.js"></script>
+</body>
+</html>

@@ -3,6 +3,11 @@
 Written 2026-12-06 by Windows session `prop:ops:render-batch1-ship:2026-12-06`. **Nothing here is posted or
 scheduled.** Posting belongs to the publishing side (Mac / brand-account lanes).
 
+**Review result (2026-12-06, `prop:ops:render-batch1-review-and-handoff`, render run 47654826108):** cs-en-002 and
+cs-en-003 PASS. mm-fr-001 and mm-fr-002 FAIL: the hook caption overlaps the screenshot headline. Do not post the batch-1
+MishMish files. Their storyboards are fixed for the r2 render on `operator/content-render-batch1-r2-2026-12-06` and
+need their own poster review.
+
 **Do not post until both of these are true:**
 1. The render run exists for `operator/content-render-batch1-2026-12-06`. Files are at
    `media/<app>/<id>.mp4` on that branch, or at `https://kokolabs-dev.github.io/media/<app>/<id>.mp4` after integration.

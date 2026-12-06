@@ -76,6 +76,10 @@ Accent on `--tint` is 4.47 : 1, just below AA: **never put orange text on the ti
 
 ## 9. Tables on phones
 - Add `class="stack"` to a data table. Under 640 px each row becomes a card and each cell gets a small uppercase label (from `data-label`, or for the c11 table `class="rules"` from CSS; keep those labels in sync with the `<thead>`).
+- The first cell of each row is the card title (bold, body size) and never gets a label. In a two-column name/value table (terms, legal notice) the value cell gets **no** `data-label` either: the title already names it, and a label would repeat it ("Prix pilote" / "PRIX PILOTE").
+
+## 9a. Language switcher
+- Pages that exist in two languages put `<nav class="lang" aria-label="…">` in the header and add `has-lang` to `header.site`. The other language is a link (`hreflang` + `lang`), the current one is `<span aria-current="page">`; each item is at least 44 px tall and the switcher is vertically centred on the wordmark.
 
 ## 10. Design-review checklist
 

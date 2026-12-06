@@ -13,7 +13,7 @@
 <link rel="stylesheet" href="/style.css">
 </head>
 <body>
-<header class="site"><a class="brand" href="/">Kokolabs</a> <span class="small"><a href="/c7/" hreflang="fr" lang="fr">Français</a> · English</span></header>
+<header class="site has-lang"><a class="brand" href="/">Kokolabs</a> <nav class="lang" aria-label="Language"><a href="/c7/" hreflang="fr" lang="fr">Français</a> <span aria-hidden="true">·</span> <span aria-current="page">English</span></nav></header>
 <main>
   <h1>Is your online shop accessible under the European Accessibility Act?</h1>
   <p class="lead">I check your homepage for free. If you want to go further, I run a full fixed-price audit with a prioritised list of fixes.</p>
@@ -56,10 +56,10 @@
     <table class="stack">
       <thead><tr><th scope="col">Terms</th><th scope="col">Details</th></tr></thead>
       <tbody>
-        <tr><td>Pilot price</td><td data-label="Pilot price"><strong>EUR 390</strong> for the first 5 clients, then EUR 690</td></tr>
-        <tr><td>VAT</td><td data-label="VAT">No VAT is charged. Belgian special exemption scheme for small enterprises (régime particulier de franchise des petites entreprises). Business clients established in another EU country: reverse charge, VAT to be accounted for by the customer.</td></tr>
-        <tr><td>Timeline</td><td data-label="Timeline">Start within 5 working days of your go-ahead; report delivered 10 working days after the start</td></tr>
-        <tr><td>Payment</td><td data-label="Payment">By invoice, after the report is delivered. Nothing to pay upfront.</td></tr>
+        <tr><td>Pilot price</td><td><strong>EUR 390</strong> for the first 5 clients, then EUR 690</td></tr>
+        <tr><td>VAT</td><td>No VAT is charged. Belgian special exemption scheme for small enterprises (régime particulier de franchise des petites entreprises). Business clients established in another EU country: reverse charge, VAT to be accounted for by the customer.</td></tr>
+        <tr><td>Timeline</td><td>Start within 5 working days of your go-ahead; report delivered 10 working days after the start</td></tr>
+        <tr><td>Payment</td><td>By invoice, after the report is delivered. Nothing to pay upfront.</td></tr>
       </tbody>
     </table>
     <p><a class="btn secondary" href="mailto:ope.kokolabs@gmail.com?subject=c7%20full%20audit&amp;body=Website%20address%3A%20">Request the full audit</a></p>
@@ -76,16 +76,19 @@
   <p>Karim Krayem, an independent developer in Belgium (mobile apps and web tools). I answer every email myself, in French or English.</p>
 
   <h2 id="legal">Legal information</h2>
+  <!-- TRADER FIELDS: the [[...]] tokens below are placeholders. Their values, the source to check and the
+       one-line command that fills them on activation day are documented in ONE place: /c7/TRADER.md. -->
   <table class="stack legal">
     <thead><tr><th scope="col">Item</th><th scope="col">Information</th></tr></thead>
     <tbody>
-      <tr><td>Service provider</td><td data-label="Service provider">Karim Krayem, sole trader (Kokolabs)</td></tr>
-      <tr><td>Enterprise number (CBE/BCE)</td><td data-label="Enterprise number (CBE/BCE)">[[ENTERPRISE_NUMBER_ACTIVE]]</td></tr>
-      <tr><td>Geographic address</td><td data-label="Geographic address">[[GEOGRAPHIC_ADDRESS]]</td></tr>
-      <tr><td>Email</td><td data-label="Email"><a href="mailto:ope.kokolabs@gmail.com">ope.kokolabs@gmail.com</a></td></tr>
-      <tr><td>VAT</td><td data-label="VAT">VAT-registered under the Belgian special exemption scheme for small enterprises: no VAT charged. VAT number: BE [[ENTERPRISE_NUMBER_ACTIVE]]</td></tr>
+      <tr><td>Service provider</td><td>Karim Krayem, sole trader (Kokolabs)</td></tr>
+      <tr><td>Enterprise number (CBE/BCE)</td><td>[[ENTERPRISE_NUMBER_ACTIVE]]</td></tr>
+      <tr><td>Geographic address</td><td>[[GEOGRAPHIC_ADDRESS]]</td></tr>
+      <tr><td>Email</td><td><a href="mailto:ope.kokolabs@gmail.com">ope.kokolabs@gmail.com</a></td></tr>
+      <tr><td>VAT</td><td>VAT-registered under the Belgian special exemption scheme for small enterprises: no VAT charged. VAT number: BE [[ENTERPRISE_NUMBER_ACTIVE]]</td></tr>
     </tbody>
   </table>
+  <!-- /TRADER FIELDS -->
 </main>
 <footer class="site">
   <p>Kokolabs is an independent project by Karim Krayem, Belgium. Contact: <a href="mailto:ope.kokolabs@gmail.com">ope.kokolabs@gmail.com</a>.</p>

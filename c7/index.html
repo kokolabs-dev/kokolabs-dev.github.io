@@ -13,7 +13,7 @@
 <link rel="stylesheet" href="/style.css">
 </head>
 <body>
-<header class="site"><a class="brand" href="/">Kokolabs</a> <span class="small">Français · <a href="/c7/en/" hreflang="en" lang="en">English</a></span></header>
+<header class="site has-lang"><a class="brand" href="/">Kokolabs</a> <nav class="lang" aria-label="Langue"><span aria-current="page">Français</span> <span aria-hidden="true">·</span> <a href="/c7/en/" hreflang="en" lang="en">English</a></nav></header>
 <main>
   <h1>Votre site e-commerce est-il accessible au sens de l'European Accessibility Act&nbsp;?</h1>
   <p class="lead">Je vérifie gratuitement votre page d'accueil. Si vous voulez aller plus loin, je réalise un audit complet à prix fixe, avec une liste de corrections classées par priorité.</p>
@@ -56,10 +56,10 @@
     <table class="stack">
       <thead><tr><th scope="col">Conditions</th><th scope="col">Détail</th></tr></thead>
       <tbody>
-        <tr><td>Prix pilote</td><td data-label="Prix pilote"><strong>390&nbsp;€</strong> pour les 5 premiers clients, puis 690&nbsp;€</td></tr>
-        <tr><td>TVA</td><td data-label="TVA">Aucune TVA n'est facturée. Régime particulier de franchise des petites entreprises (Belgique). Pour un client professionnel établi dans un autre pays de l'UE&nbsp;: autoliquidation par le preneur.</td></tr>
-        <tr><td>Délai</td><td data-label="Délai">Démarrage sous 5 jours ouvrables après votre accord, rapport livré 10 jours ouvrables après le démarrage</td></tr>
-        <tr><td>Paiement</td><td data-label="Paiement">Sur facture, après la livraison du rapport. Rien à payer à l'avance.</td></tr>
+        <tr><td>Prix pilote</td><td><strong>390&nbsp;€</strong> pour les 5 premiers clients, puis 690&nbsp;€</td></tr>
+        <tr><td>TVA</td><td>Aucune TVA n'est facturée. Régime particulier de franchise des petites entreprises (Belgique). Pour un client professionnel établi dans un autre pays de l'UE&nbsp;: autoliquidation par le preneur.</td></tr>
+        <tr><td>Délai</td><td>Démarrage sous 5 jours ouvrables après votre accord, rapport livré 10 jours ouvrables après le démarrage</td></tr>
+        <tr><td>Paiement</td><td>Sur facture, après la livraison du rapport. Rien à payer à l'avance.</td></tr>
       </tbody>
     </table>
     <p><a class="btn secondary" href="mailto:ope.kokolabs@gmail.com?subject=c7%20audit%20complet&amp;body=Adresse%20du%20site%20%3A%20">Demander l'audit complet</a></p>
@@ -76,16 +76,19 @@
   <p>Karim Krayem, développeur indépendant en Belgique (applications mobiles et outils web). Je réponds moi-même à chaque e-mail, en français ou en anglais.</p>
 
   <h2 id="mentions">Mentions légales</h2>
+  <!-- TRADER FIELDS: the [[...]] tokens below are placeholders. Their values, the source to check and the
+       one-line command that fills them on activation day are documented in ONE place: /c7/TRADER.md. -->
   <table class="stack legal">
     <thead><tr><th scope="col">Rubrique</th><th scope="col">Information</th></tr></thead>
     <tbody>
-      <tr><td>Prestataire</td><td data-label="Prestataire">Karim Krayem, entreprise personne physique (Kokolabs)</td></tr>
-      <tr><td>Numéro d'entreprise (BCE)</td><td data-label="Numéro d'entreprise (BCE)">[[ENTERPRISE_NUMBER_ACTIVE]]</td></tr>
-      <tr><td>Adresse géographique</td><td data-label="Adresse géographique">[[GEOGRAPHIC_ADDRESS]]</td></tr>
-      <tr><td>E-mail</td><td data-label="E-mail"><a href="mailto:ope.kokolabs@gmail.com">ope.kokolabs@gmail.com</a></td></tr>
-      <tr><td>TVA</td><td data-label="TVA">Assujetti soumis au régime particulier de franchise des petites entreprises&nbsp;: TVA non facturée. Numéro de TVA&nbsp;: BE [[ENTERPRISE_NUMBER_ACTIVE]]</td></tr>
+      <tr><td>Prestataire</td><td>Karim Krayem, entreprise personne physique (Kokolabs)</td></tr>
+      <tr><td>Numéro d'entreprise (BCE)</td><td>[[ENTERPRISE_NUMBER_ACTIVE]]</td></tr>
+      <tr><td>Adresse géographique</td><td>[[GEOGRAPHIC_ADDRESS]]</td></tr>
+      <tr><td>E-mail</td><td><a href="mailto:ope.kokolabs@gmail.com">ope.kokolabs@gmail.com</a></td></tr>
+      <tr><td>TVA</td><td>Assujetti soumis au régime particulier de franchise des petites entreprises&nbsp;: TVA non facturée. Numéro de TVA&nbsp;: BE [[ENTERPRISE_NUMBER_ACTIVE]]</td></tr>
     </tbody>
   </table>
+  <!-- /TRADER FIELDS -->
 </main>
 <footer class="site">
   <p>Kokolabs is an independent project by Karim Krayem, Belgium. Contact: <a href="mailto:ope.kokolabs@gmail.com">ope.kokolabs@gmail.com</a>.</p>

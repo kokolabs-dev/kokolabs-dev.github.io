@@ -99,6 +99,17 @@ a.brand::before {
     var(--accent);
 }
 a.brand:hover { color: var(--ink); }
+/* Language switcher (pages in two languages): <header class="site has-lang"> + <nav class="lang">.
+   Flex centring puts both 44 px boxes on one axis; in plain inline flow the switcher sat on the
+   brand box's synthesized baseline (the tile's bottom edge), a few px below the wordmark text. */
+header.site.has-lang {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  column-gap: var(--s4);
+}
+.lang { display: flex; align-items: center; gap: var(--s1); font-size: var(--fs-small); color: var(--muted); }
+/* Tap targets >= 44 px tall (BRAND.md checklist 1); the current language is plain text, same box. */
+.lang a, .lang [aria-current] { display: inline-flex; align-items: center; min-height: 44px; padding: 0 var(--s2); }
+.lang [aria-current] { color: var(--ink); font-weight: 700; }
 
 /* ---------- 4. Buttons ---------- */
 .btn {

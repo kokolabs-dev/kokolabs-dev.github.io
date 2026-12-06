@@ -233,9 +233,22 @@
 
   // Per-channel attribution: ?src=<channel> (letters, digits, dash; max 32) is added to the notify link subject.
   // Nothing about the user's answers is included.
+  // Cookie-free fallback when no ?src= is given: derive the channel from document.referrer's
+  // host only (search-google, search-bing, search-duckduckgo, other-<host>, or direct). Nothing is stored or sent.
+  function srcFromReferrer() {
+    var r = /^[a-z][a-z0-9+.-]*:\/\/([^\/?#:]+)/i.exec(document.referrer || '');
+    if (!r) return 'direct';
+    var host = r[1].toLowerCase().replace(/^www\./, '');
+    if (/(^|\.)google\.[a-z.]+$/.test(host) || /^com\.google\.android\./.test(host)) return 'search-google';
+    if (/(^|\.)bing\.com$/.test(host)) return 'search-bing';
+    if (/(^|\.)duckduckgo\.com$/.test(host)) return 'search-duckduckgo';
+    var h = host.replace(/[^a-z0-9-]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 26).replace(/-+$/, '');
+    return h ? 'other-' + h : 'direct';
+  }
+
   function tagNotifyLink() {
     var m = /[?&]src=([A-Za-z0-9-]{1,32})(?:&|$)/.exec(window.location.search);
-    var src = m ? m[1].toLowerCase() : 'direct';
+    var src = m ? m[1].toLowerCase() : srcFromReferrer();
     var link = $('notify-link');
     var href = link.getAttribute('href');
     if (href.indexOf('mailto:') === 0) {

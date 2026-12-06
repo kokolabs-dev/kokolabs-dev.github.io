@@ -1,0 +1,15 @@
+/* C16 mini examen blanc: page-specific additions to /style.css (no external resources). */
+.c16-q { margin: 18px 0; }
+.c16-q legend { font-weight: 600; padding: 0 6px; }
+.c16-q .c16-text { margin: 4px 0 10px; }
+.c16-opt { display: flex; align-items: flex-start; gap: 10px; margin: 6px 0; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px; background: #fff; cursor: pointer; }
+.c16-opt input { margin-top: 4px; flex: 0 0 auto; width: 18px; height: 18px; }
+.c16-opt label { margin: 0; cursor: pointer; flex: 1 1 auto; }
+.c16-score { font-size: 2rem; font-weight: 700; margin: 4px 0; }
+.c16-submit { display: block; width: 100%; max-width: 360px; padding: 14px 16px; }
+#notify .btn { padding: 14px 18px; }
+details { margin: 10px 0; }
+summary { cursor: pointer; font-weight: 600; }
+@media (min-width: 600px) {
+  .c16-submit { width: auto; }
+}

@@ -9,7 +9,10 @@ Output per storyboard (repo-relative):
 Unchanged storyboards (same storyboard sha256 and renderer version, files present)
 are skipped, so re-runs do not add new binaries to git history. --force re-renders.
 
-Stdlib only. Needs ffmpeg, ffprobe (and fc-match, optional) on PATH.
+Stdlib only for left-to-right text. Needs ffmpeg, ffprobe (and fc-match, optional) on PATH.
+Right-to-left (Arabic) storyboards additionally need Pillow built with libraqm (HarfBuzz +
+FriBiDi): their captions and end-card text are shaped into transparent PNGs and composited
+with ffmpeg overlay. Without raqm (and without drawtext text_shaping) they fail closed.
 Storyboard format: content/README.md.
 
 Usage:
@@ -30,10 +33,13 @@ import subprocess
 import sys
 import textwrap
 import time
+import unicodedata
 import urllib.parse
 import urllib.request
 
 RENDERER_VERSION = "1"
+# Cache-key salt for right-to-left storyboards only (Latin keeps RENDERER_VERSION "1").
+RTL_RENDER_SALT = "rtl-raqm-1"
 
 W, H, FPS = 1080, 1920, 30
 SS = 2                       # supersampling of the still before zoompan (smoother motion)
@@ -357,6 +363,256 @@ def drawtext_supports_shaping() -> bool:
     return "text_shaping" in (p.stdout + p.stderr)
 
 
+# --------------------------------------------------------------------------- right-to-left text (Pillow + raqm)
+# Used only when a storyboard contains right-to-left text. The Latin path never imports Pillow.
+
+RTL_LANGS = {"ar", "fa", "ur", "he", "yi", "ps", "ckb", "sd", "ug", "dv"}
+DEJAVU_BOLD = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
+CAPTION_BOX_ALPHA = round(0.85 * 255)  # same 85% opacity as the drawtext caption box
+END_PAD = 4                            # transparent margin around end-card text PNGs
+
+
+def renderer_version(rtl: bool) -> str:
+    """Cache key version: unchanged ("1") for Latin storyboards, salted for right-to-left ones."""
+    return f"{RENDERER_VERSION}+{RTL_RENDER_SALT}" if rtl else RENDERER_VERSION
+
+
+def rtl_language(lang) -> str:
+    primary = lang.split("-")[0].lower() if isinstance(lang, str) else ""
+    return primary if primary in RTL_LANGS else "ar"
+
+
+def hex_rgb(hex_color: str) -> tuple[int, int, int]:
+    return tuple(int(hex_color[k:k + 2], 16) for k in (1, 3, 5))
+
+
+def pillow_raqm_available() -> bool:
+    """True only if Pillow is importable and reports libraqm (and FriBiDi/HarfBuzz where it lists them)."""
+    try:
+        from PIL import features
+    except Exception:
+        return False
+    try:
+        if not features.check("raqm"):
+            return False
+        listed = getattr(features, "features", {})
+        for extra in ("fribidi", "harfbuzz"):
+            if extra in listed and features.check_feature(extra) is False:
+                return False
+        return True
+    except Exception:
+        return False
+
+
+class RtlText:
+    """Shapes text lines with Pillow's RAQM layout engine and writes them as transparent PNGs."""
+
+    def __init__(self, rtl_fonts: list[str], ltr_fonts: list[str], language: str):
+        from PIL import Image, ImageDraw, ImageFont
+        self.Image, self.ImageDraw, self.ImageFont = Image, ImageDraw, ImageFont
+        self.rtl_fonts = list(dict.fromkeys(f for f in rtl_fonts if f))
+        self.ltr_fonts = list(dict.fromkeys(f for f in ltr_fonts if f))
+        self.language = language
+        self.used: list[str] = []
+        self._fonts: dict = {}
+        self._notdef: dict = {}
+
+    def font(self, path: str, size: int):
+        key = (path, size)
+        if key not in self._fonts:
+            self._fonts[key] = self.ImageFont.truetype(path, size, layout_engine=self.ImageFont.Layout.RAQM)
+        return self._fonts[key]
+
+    def self_test(self) -> None:
+        """Fail closed unless Arabic letters really join: raqm output must differ from unshaped output."""
+        path = self.rtl_fonts[0]
+        sample = "ببب"  # three beh: initial/medial/final forms differ from isolated ones
+
+        def ink(f, **kw) -> bytes:
+            im = self.Image.new("L", (400, 160), 0)
+            self.ImageDraw.Draw(im).text((20, 20), sample, font=f, fill=255, **kw)
+            return im.tobytes()
+
+        shaped = ink(self.font(path, 48), direction="rtl", language=self.language)
+        basic = ink(self.ImageFont.truetype(path, 48, layout_engine=self.ImageFont.Layout.BASIC))
+        if shaped == basic or not any(shaped):
+            raise RuntimeError(f"Pillow raqm did not join Arabic letters with {os.path.basename(path)}")
+
+    def _sig(self, f, ch: str) -> bytes:
+        im = self.Image.new("L", (3 * f.size + 8, 3 * f.size + 8), 0)
+        self.ImageDraw.Draw(im).text((f.size, f.size), ch, font=f, fill=255)
+        box = im.getbbox()
+        return im.crop(box).tobytes() if box else b""
+
+    def covers(self, path: str, f, text: str) -> bool:
+        """False if any visible character would be drawn as the font's .notdef box (tofu)."""
+        key = (path, f.size)
+        if key not in self._notdef:
+            self._notdef[key] = self._sig(f, "\U000F0000")  # private use: no font maps it
+        ref = self._notdef[key]
+        for ch in sorted(set(text)):
+            if ch.isspace() or unicodedata.category(ch) in ("Mn", "Me", "Cf"):
+                continue  # marks and format characters cannot be checked in isolation
+            if self._sig(f, ch) == ref:
+                return False
+        return True
+
+    def pick(self, line: str, size: int, what: str):
+        """Font and base direction for one line: the Arabic font first for RTL lines, the Latin
+        font first for lines without RTL characters (app name, URL)."""
+        direction = "rtl" if RTL.search(line) else "ltr"
+        for path in (self.rtl_fonts if direction == "rtl" else self.ltr_fonts):
+            f = self.font(path, size)
+            if self.covers(path, f, line):
+                name = os.path.basename(path)
+                if name not in self.used:
+                    self.used.append(name)
+                return f, direction
+        raise StoryboardError(f"{what}: no installed font has every character of {line!r}; "
+                              "remove the unsupported characters")
+
+    def ink_box(self, f, line: str, direction: str) -> tuple[int, int, int, int]:
+        d = self.ImageDraw.Draw(self.Image.new("L", (1, 1)))
+        return tuple(int(v) for v in d.textbbox((0, 0), line, font=f, anchor="ls", direction=direction,
+                                                 language=self.language if direction == "rtl" else None))
+
+    def write_png(self, path: pathlib.Path, line: str, f, direction: str, size: tuple[int, int],
+                  baseline: tuple[int, int], fill: tuple[int, int, int], box: tuple[int, int, int] | None = None) -> None:
+        # Text layer starts as the text colour at alpha 0, so antialiased edges carry no dark fringe.
+        layer = self.Image.new("RGBA", size, fill + (0,))
+        self.ImageDraw.Draw(layer).text(baseline, line, font=f, fill=fill + (255,), anchor="ls", direction=direction,
+                                        language=self.language if direction == "rtl" else None)
+        if box is not None:
+            layer = self.Image.alpha_composite(self.Image.new("RGBA", size, box + (CAPTION_BOX_ALPHA,)), layer)
+        layer.save(path, format="PNG")
+
+
+def make_rtl_text(font: str, language: str) -> RtlText | None:
+    """An RtlText ready to use, or None if Pillow/raqm is missing or does not actually shape."""
+    if not pillow_raqm_available():
+        log("  Pillow raqm: not available")
+        return None
+    try:
+        latin = find_font(False, None)
+    except RuntimeError:
+        latin = ""
+    dejavu = DEJAVU_BOLD if os.path.isfile(DEJAVU_BOLD) else ""
+    try:
+        rt = RtlText([font, dejavu], [latin, font, dejavu], language)
+        rt.self_test()
+    except Exception as exc:
+        log(f"  Pillow raqm: unusable ({exc})")
+        return None
+    log("  Pillow raqm: available, Arabic joining verified")
+    return rt
+
+
+def overlay_graph(head: list[str], items: list[dict], tail: list[str]) -> tuple[list[str], str]:
+    """ffmpeg input args and filter_complex: [0:v] -> head filters -> one overlay per PNG item
+    (looped still, alpha fade-in from fade_st over fade_d seconds, at x/y) -> tail filters -> [out]."""
+    inputs: list[str] = []
+    parts = [f"[0:v]{','.join(head) if head else 'null'}[base]"]
+    cur = "base"
+    for k, it in enumerate(items):
+        inputs += ["-loop", "1", "-framerate", str(FPS), "-i", str(it["png"])]
+        parts.append(f"[{k + 1}:v]format=rgba,fade=t=in:st={it['fade_st']:g}:d={it['fade_d']:g}:alpha=1[t{k}]")
+        parts.append(f"[{cur}][t{k}]overlay=x={it['x']}:y={it['y']}[v{k}]")
+        cur = f"v{k}"
+    parts.append(f"[{cur}]{','.join(tail) if tail else 'null'}[out]")
+    return inputs, ";".join(parts)
+
+
+def rtl_caption_items(lines: list[str], position: str, rt: RtlText, brand: dict, work: pathlib.Path, tag: str) -> list[dict]:
+    """Caption lines as PNGs (box included), placed like the drawtext captions: centred in the
+    safe area, box top = text top - CAPTION_BW, fade-in min(1, t/0.35)."""
+    if not lines:
+        return []
+    shaped = []
+    for li, line in enumerate(lines):
+        f, direction = rt.pick(line, CAPTION_FS, f"shot {tag} caption line {li + 1}")
+        shaped.append((line, f, direction, rt.ink_box(f, line, direction)))
+    asc = max(1, max(-bb[1] for *_, bb in shaped))   # same box height for every line of the block
+    desc = max(0, max(bb[3] for *_, bb in shaped))
+    box_h = asc + desc + 2 * CAPTION_BW
+    pitch = max(CAPTION_PITCH, box_h + 8)             # Arabic ascenders/descenders: never overlap boxes
+    n = len(lines)
+    block = n * pitch
+    if position == "top":
+        y0 = SAFE_T + CAPTION_BW
+    elif position == "middle":
+        y0 = (H - block) // 2
+    else:
+        y0 = H - SAFE_B - block
+    max_w = W - SAFE_L - SAFE_R
+    items = []
+    for li, (line, f, direction, (l, t, r, b)) in enumerate(shaped):
+        box_w = (r - l) + 2 * CAPTION_BW
+        if box_w > max_w:
+            raise StoryboardError(f"shot {tag} caption line {li + 1} is {box_w}px wide with its box "
+                                  f"(safe area {max_w}px); shorten it")
+        png = work / f"cap-{tag}-{li}.png"
+        rt.write_png(png, line, f, direction, (box_w, box_h), (CAPTION_BW - l, CAPTION_BW + asc),
+                     hex_rgb(brand["text"]), box=hex_rgb(brand["caption_bg"]))
+        items.append({"png": png, "x": max(SAFE_L, CX - box_w // 2), "y": y0 - CAPTION_BW + li * pitch,
+                      "fade_st": 0.0, "fade_d": 0.35})
+    return items
+
+
+def render_end_card_rtl(end: dict, work: pathlib.Path, brand: dict, rt: RtlText) -> tuple[pathlib.Path, float]:
+    """Same layout, sizes, colours and fades as render_end_card, with shaped PNG text overlays."""
+    n = max(2, round(end["duration"] * FPS))
+    name_fs, name_pitch = 92, 112
+    store_fs, store_pitch = 44, 62
+    url_fs, url_pitch = 36, 52
+    bar_gap, bar_h = 40, 8
+    height = (len(end["name"]) * name_pitch + bar_gap + bar_h + bar_gap
+              + len(end["store"]) * store_pitch + (20 + len(end["url"]) * url_pitch if end["url"] else 0))
+    y = (SAFE_T + (H - SAFE_B)) // 2 - height // 2
+    items, spans = [], []
+    max_w = W - SAFE_L - SAFE_R
+
+    def add(line: str, fs: int, color: str, y_top: int, fade_st: float, png: pathlib.Path, what: str) -> None:
+        f, direction = rt.pick(line, fs, what)
+        l, t, r, b = rt.ink_box(f, line, direction)
+        if r - l > max_w:
+            raise StoryboardError(f"{what} is {r - l}px wide (safe area {max_w}px); shorten it")
+        base_y = y_top + f.getmetrics()[0]  # drawtext y is the top of the line: baseline = y + ascent
+        rt.write_png(png, line, f, direction, (r - l + 2 * END_PAD, b - t + 2 * END_PAD),
+                     (END_PAD - l, END_PAD - t), hex_rgb(brand[color]))
+        items.append({"png": png, "x": CX - (r - l) // 2 - END_PAD, "y": base_y + t - END_PAD,
+                      "fade_st": fade_st, "fade_d": 0.4})
+        spans.append((base_y + t, base_y + b, what))
+
+    for li, line in enumerate(end["name"]):
+        add(line, name_fs, "text", y, 0.0, work / f"end-name-{li}.png", f"end_card.app_name line {li + 1}")
+        y += name_pitch
+    y += bar_gap
+    bar = f"drawbox=x={CX - 40}:y={y}:w=80:h={bar_h}:color={ffcolor(brand['accent'])}:t=fill"
+    spans.append((y, y + bar_h, "end card bar"))
+    y += bar_h + bar_gap
+    for li, line in enumerate(end["store"]):
+        add(line, store_fs, "muted", y, 0.2, work / f"end-store-{li}.png", f"end_card.store_line line {li + 1}")
+        y += store_pitch
+    if end["url"]:
+        y += 20
+        for li, line in enumerate(end["url"]):
+            add(line, url_fs, "muted", y, 0.2, work / f"end-url-{li}.png", f"end_card.url_line line {li + 1}")
+            y += url_pitch
+    for (_, bottom, a), (top, _, b) in zip(spans, spans[1:]):
+        if bottom > top:
+            raise StoryboardError(f"end card: {a} overlaps {b}; shorten the text")
+    if spans[0][0] < 0 or spans[-1][1] > H:
+        raise StoryboardError("end card text does not fit in the frame; shorten it")
+
+    inputs, graph = overlay_graph([bar], items, ["format=yuv420p"])
+    clip = work / "clip-end.mp4"
+    run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-f", "lavfi",
+         "-i", f"color=c={ffcolor(brand['bg'])}:s={W}x{H}:r={FPS}:d={n / FPS:.4f}"] + inputs
+        + ["-filter_complex", graph, "-map", "[out]", "-frames:v", str(n), "-r", str(FPS),
+           "-c:v", "libx264", "-preset", "veryfast", "-crf", "12", "-pix_fmt", "yuv420p", str(clip)])
+    return clip, n / FPS
+
+
 # --------------------------------------------------------------------------- rendering
 
 def drawtext(font: str, textfile: pathlib.Path, fs: int, color: str, x: str, y: int,
@@ -395,7 +651,8 @@ def caption_filters(lines: list[str], position: str, font: str, brand: dict, wor
     return out
 
 
-def render_shot(i: int, shot: dict, img: pathlib.Path, work: pathlib.Path, font: str, brand: dict) -> tuple[pathlib.Path, float]:
+def render_shot(i: int, shot: dict, img: pathlib.Path, work: pathlib.Path, font: str, brand: dict,
+                rtl: RtlText | None = None) -> tuple[pathlib.Path, float]:
     sw, sh = W * SS, H * SS
     still = work / f"still-{i}.png"
     if shot["fit"] == "cover":
@@ -418,6 +675,15 @@ def render_shot(i: int, shot: dict, img: pathlib.Path, work: pathlib.Path, font:
     x = f"(iw-iw/zoom)*({fx0:.5f}+({fx1 - fx0:.5f})*{ease})"
     y = f"(ih-ih/zoom)*({fy0:.5f}+({fy1 - fy0:.5f})*{ease})"
     vf = [f"zoompan=z='{z}':x='{x}':y='{y}':d={n}:s={W}x{H}:fps={FPS}", "setsar=1"]
+    if rtl is not None:  # right-to-left only: shaped caption PNGs composited with overlay
+        items = rtl_caption_items(shot["lines"], shot["position"], rtl, brand, work, str(i))
+        inputs, graph = overlay_graph(vf, items, ["format=yuv420p"])
+        clip = work / f"clip-{i}.mp4"
+        run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-i", str(still)] + inputs
+            + ["-filter_complex", graph, "-map", "[out]",
+               "-frames:v", str(n), "-r", str(FPS), "-c:v", "libx264", "-preset", "veryfast", "-crf", "12",
+               "-pix_fmt", "yuv420p", str(clip)])
+        return clip, n / FPS
     vf += caption_filters(shot["lines"], shot["position"], font, brand, work, str(i))
     vf.append("format=yuv420p")
     clip = work / f"clip-{i}.mp4"
@@ -427,7 +693,10 @@ def render_shot(i: int, shot: dict, img: pathlib.Path, work: pathlib.Path, font:
     return clip, n / FPS
 
 
-def render_end_card(end: dict, work: pathlib.Path, font: str, brand: dict) -> tuple[pathlib.Path, float]:
+def render_end_card(end: dict, work: pathlib.Path, font: str, brand: dict,
+                    rtl: RtlText | None = None) -> tuple[pathlib.Path, float]:
+    if rtl is not None:  # right-to-left only
+        return render_end_card_rtl(end, work, brand, rtl)
     n = max(2, round(end["duration"] * FPS))
     name_fs, name_pitch = 92, 112
     store_fs, store_pitch = 44, 62
@@ -544,15 +813,21 @@ def render_storyboard(sb_path: pathlib.Path, repo: pathlib.Path, work_root: path
     if not force and mp4.exists() and jpg.exists() and meta_path.exists():
         try:
             old = json.loads(meta_path.read_text(encoding="utf-8"))
-            if old.get("storyboard_sha256") == sb_sha and old.get("renderer_version") == RENDERER_VERSION:
+            if old.get("storyboard_sha256") == sb_sha and old.get("renderer_version") == renderer_version(spec["rtl"]):
                 result.update(status="unchanged", size_bytes=mp4.stat().st_size, duration_s=old.get("output", {}).get("duration_s"))
                 return result
         except (ValueError, OSError):
             pass
 
-    if spec["rtl"] and not shaping:
-        raise StoryboardError("right-to-left text needs ffmpeg drawtext with text shaping (harfbuzz); "
-                              "this ffmpeg build has none, so Arabic letters would render unjoined")
+    rtl_text = None
+    if spec["rtl"]:
+        # Prefer Pillow + raqm (shaped PNG overlays); else ffmpeg drawtext with text_shaping;
+        # else fail closed: Arabic letters would render unjoined.
+        rtl_font = find_font(True, font_override)
+        rtl_text = make_rtl_text(rtl_font, rtl_language(spec["lang"]))
+        if rtl_text is None and not shaping:
+            raise StoryboardError("right-to-left text needs Pillow with libraqm, or ffmpeg drawtext with text shaping "
+                                  "(harfbuzz); this runner has neither, so Arabic letters would render unjoined")
     font = find_font(spec["rtl"], font_override)
     work = work_root / f"{app}-{sid}"
     if work.exists():
@@ -566,8 +841,8 @@ def render_storyboard(sb_path: pathlib.Path, repo: pathlib.Path, work_root: path
         img, src = fetch_image(shot["image"], sb_path.parent, repo, cache)
         sources.append(src)
         log(f"  shot {i + 1}/{len(spec['shots'])}: {shot['duration']}s")
-        clips.append(render_shot(i, shot, img, work, font, spec["brand"]))
-    clips.append(render_end_card(spec["end"], work, font, spec["brand"]))
+        clips.append(render_shot(i, shot, img, work, font, spec["brand"], rtl_text))
+    clips.append(render_end_card(spec["end"], work, font, spec["brand"], rtl_text))
 
     music_file, music_rec = None, None
     if spec["music"]:
@@ -590,7 +865,7 @@ def render_storyboard(sb_path: pathlib.Path, repo: pathlib.Path, work_root: path
     meta = {
         "app": app, "id": sid, "lang": spec["lang"],
         "storyboard": result["storyboard"], "storyboard_sha256": sb_sha,
-        "renderer_version": RENDERER_VERSION,
+        "renderer_version": renderer_version(spec["rtl"]),
         "rendered_at_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "rendered_from_branch": branch,
         "font": os.path.basename(font),
@@ -601,6 +876,10 @@ def render_storyboard(sb_path: pathlib.Path, repo: pathlib.Path, work_root: path
         "site_url": f"{SITE_BASE}/media/{app}/{sid}.mp4",
         "poster_url": f"{SITE_BASE}/media/{app}/{sid}.jpg",
     }
+    if spec["rtl"]:  # extra record fields for right-to-left storyboards only
+        meta["text_engine"] = "pillow-raqm-overlay" if rtl_text is not None else "ffmpeg-drawtext-shaping"
+        if rtl_text is not None:
+            meta["fonts"] = rtl_text.used
     meta_path.write_text(json.dumps(meta, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     shutil.rmtree(work, ignore_errors=True)
     result.update(status="rendered", size_bytes=size, duration_s=output["duration_s"])

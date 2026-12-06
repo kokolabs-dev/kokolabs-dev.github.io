@@ -45,8 +45,12 @@ Summary and posters per run: `operator/ci-results` → `ci-results/render-shorts
 
 Rules the renderer enforces: 1 to 12 shots, total 5 to 60 s, known keys only (keys starting with `_`
 are ignored), colours as `#rrggbb`, images PNG/JPEG/WebP under 20 MB, music only as a local file with
-credit, licence and source. Arabic or other right-to-left text is refused if the runner's ffmpeg
-cannot shape it (unjoined letters), rather than rendering it wrong.
+credit, licence and source. Arabic or other right-to-left text is shaped with Pillow + libraqm
+(captions and end-card text become transparent PNGs, composited with the same position, box and
+fade). If the runner has neither raqm nor ffmpeg drawtext text shaping, the storyboard is refused
+(unjoined letters) rather than rendered wrong. Arabic lines use Noto Sans Arabic Bold; lines
+without Arabic letters (app name, URL) use Noto Sans Bold. A line that no installed font fully
+covers, is wider than the safe area, or would overlap another end-card line is refused.
 
 Layout: captions are white bold sans-serif (Noto Sans) on an 85% dark box, centred in the safe area
 (60 px left, 140 px right for the like/share buttons, 220 px top, 480 px bottom for the caption bar).

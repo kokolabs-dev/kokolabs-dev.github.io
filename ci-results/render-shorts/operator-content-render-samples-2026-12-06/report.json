@@ -1,0 +1,26 @@
+{
+  "renderer_version": "1",
+  "ok": true,
+  "results": [
+    {
+      "app": "cleanstreak",
+      "id": "cs-sample-001",
+      "storyboard": "content/cleanstreak/cs-sample-001/storyboard.json",
+      "video": "media/cleanstreak/cs-sample-001.mp4",
+      "poster": "media/cleanstreak/cs-sample-001.jpg",
+      "status": "rendered",
+      "size_bytes": 2704781,
+      "duration_s": 13.6
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-sample-001",
+      "storyboard": "content/mishmish/mm-sample-001/storyboard.json",
+      "video": "media/mishmish/mm-sample-001.mp4",
+      "poster": "media/mishmish/mm-sample-001.jpg",
+      "status": "rendered",
+      "size_bytes": 3489084,
+      "duration_s": 13.6
+    }
+  ]
+}

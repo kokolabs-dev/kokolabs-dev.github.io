@@ -9,7 +9,8 @@
     target: 'https://developer.android.com/google/play/requirements/target-sdk',
     billing: 'https://developer.android.com/google/play/billing/deprecation-faq',
     pages: 'https://developer.android.com/guide/practices/page-sizes',
-    age: 'https://developer.android.com/distribute/age-appropriate-experiences/regional-protections'
+    age: 'https://developer.android.com/distribute/age-appropriate-experiences/regional-protections',
+    verify: 'https://developer.android.com/developer-verification'
   };
 
   // Minimum target API for new apps and app updates, since 2026-08-31.
@@ -28,6 +29,10 @@
     '9': { deadline: '2028-08-31', extension: '2028-11-01' }
   };
   var PAGE_SIZE_DEADLINE = '2027-02-01';
+  // Android developer verification (checked 2026-12-07 on developer.android.com/developer-verification
+  // and its FAQ): enforced since 2026-09-30 in BR, ID, SG, TH for participating stores (Google Play
+  // included) on certified devices running Android 8+; global rollout "in 2027" (no exact date yet).
+  var VERIFY_REGIONAL = '2026-09-30';
 
   function $(id) { return document.getElementById(id); }
 
@@ -198,6 +203,27 @@
     return out;
   }
 
+  function checkVerification(outside) {
+    var regional = daysUntil(VERIFY_REGIONAL) >= 0
+      ? 'From ' + fmt(VERIFY_REGIONAL)
+      : 'Since ' + fmt(VERIFY_REGIONAL);
+    if (outside) {
+      return [item('warn', 'Check', 'Android developer verification: register your apps outside Google Play too',
+        regional + ', apps must be registered by a verified developer to be installed from participating stores ' +
+        '(Google Play, Galaxy Store, Xiaomi GetApps and other phone makers\' stores) on certified devices with Android 8+ ' +
+        'in Brazil, Indonesia, Singapore and Thailand. Google says it will expand this worldwide in 2027 (announced, date not final), ' +
+        'and then it covers every app on certified devices whatever the download source. If you have a Play Console account, ' +
+        'use it to register the package names and signing keys of apps you distribute outside Google Play; otherwise use the Android Developer Console.',
+        SRC.verify)];
+    }
+    return [item('info', 'Check once', 'Android developer verification',
+      regional + ', apps must be registered by a verified developer to be installed from Google Play and other participating stores ' +
+      'on certified devices with Android 8+ in Brazil, Indonesia, Singapore and Thailand; worldwide in 2027 (announced, date not final). ' +
+      'Google says it registered 99% of Play apps automatically and that most Play developers need no new identity step. ' +
+      'Open your Play Console home page or its Android developer verification page to confirm each app shows as registered.',
+      SRC.verify)];
+  }
+
   function run(ev) {
     if (ev) ev.preventDefault();
     var ff = $('formfactor').value;
@@ -206,6 +232,7 @@
       .concat(checkTarget(ff, t))
       .concat(checkBilling($('billing').value))
       .concat(checkPageSize(ff, t, $('native').value, $('agp').value, $('ndk').value))
+      .concat(checkVerification($('outside-play').checked))
       .concat(checkAge());
 
     var order = { bad: 0, warn: 1, info: 2, ok: 3 };

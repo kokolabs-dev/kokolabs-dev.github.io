@@ -3,7 +3,7 @@
   "app": "mishmish",
   "id": "mm-fr-002",
   "lang": "fr",
-  "notes": "Second French short. Hook: prayer tracking / 'how many did you pray this week?' (batch 1 mm-fr-001 hooked on the cat companion). Screens: MishMish's own French App Store screenshots (fr storefront, v1.0.4, from https://itunes.apple.com/lookup?id=6788795610&country=fr on 2026-12-06), requested at 1290x2796. Caption sources (fr description, exact fragments): shot 1 is a question, no claim; shot 2 'Suis tes cinq prières quotidiennes, avec un peu de compagnie.'; shot 3 'reçois une alerte à l’heure de chaque adhan'; shot 4 'note tes prières et retrouve ton calendrier et ton historique.'; shot 5 'Ajoute une pratique personnelle à ton quotidien.'; shot 6 'avec un peu de compagnie'. No gratuit, no price, no Pro feature named (the listing makes 'des statistiques détaillées' Pro, so no caption mentions statistics), no friends feature (not in the description, so screenshot 07-friends is not used), no Arabic text in captions. The session that wrote this could not view the images: the review must confirm each caption matches what its screen shows (shot 1 and 4 use 06-insights, shots 2-3 use 01-prayer-times, shot 5 05-personal-practice, shot 6 03-companion-room) and that the top caption on shot 1 does not hide the key numbers. Not for posting until the poster design review passes.",
+  "notes": "Second French short. Hook: prayer tracking / 'how many did you pray this week?' (batch 1 mm-fr-001 hooked on the cat companion). Screens: MishMish's own French App Store screenshots (fr storefront, v1.0.4, from https://itunes.apple.com/lookup?id=6788795610&country=fr on 2026-12-06), requested at 1290x2796. Caption sources (fr description, exact fragments): shot 1 is a question, no claim; shot 2 'Suis tes cinq prières quotidiennes, avec un peu de compagnie.'; shot 3 'reçois une alerte à l’heure de chaque adhan'; shot 4 'note tes prières et retrouve ton calendrier et ton historique.'; shot 5 'Ajoute une pratique personnelle à ton quotidien.'; shot 6 'avec un peu de compagnie'. No gratuit, no price, no Pro feature named (the listing makes 'des statistiques détaillées' Pro, so no caption mentions statistics), no friends feature (not in the description, so screenshot 07-friends is not used), no Arabic text in captions. The session that wrote this could not view the images: the review must confirm each caption matches what its screen shows (shot 1 and 4 use 06-insights, shots 2-3 use 01-prayer-times, shot 5 05-personal-practice, shot 6 03-companion-room) and that the top caption on shot 1 does not hide the key numbers. r2 (2026-12-06, prop:ops:render-batch1-review-and-handoff): batch-1 poster FAILED because the top caption sat on the screenshot's own large headline 'Tes prières au fil des jours.' (fragments visible around the caption boxes); shot 6 had the same top-caption-over-headline layout on 03-companion-room. Fixes: shot 1 zooms 1.45-1.50 (pan y 0.82) so the headline is cropped out and '27 prières enregistrées' stays visible, hook shortened to 2 lines at the bottom ('Combien de prières / cette semaine ?'). Shot 4 caption shortened to the listing fragment 'ton calendrier et ton historique' (2 lines instead of 3) and the shot zoomed 1.40-1.36 anchored at the bottom, so calendar rows 1-2 stay above the caption instead of under it. Shot 6 caption moved to the bottom with the same crop as mm-fr-001 shot 1 (headline out of frame, caption over the floor, cat above it). History is free per the fr listing ('L'essentiel gratuit' lists le suivi des prières; Pro adds 'des statistiques détaillées'), so no caption names statistics. Geometry predicted from the batch-1 poster; written, not yet run: the r2 review must confirm on the new frames. Not for posting until the poster design review passes.",
   "brand": {
     "bg": "#1c1917",
     "accent": "#c2410c"
@@ -12,10 +12,10 @@
     {
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/c6/53/84c65376-e4e6-03d9-6f6e-128d7969345e/MM-baseline-fr-iphone-06-insights.png/1290x2796bb.jpg",
       "duration": 3.2,
-      "text": "Combien de prières as-tu faites cette semaine ?",
-      "text_position": "top",
-      "zoom": { "from": 1.0, "to": 1.06 },
-      "pan": { "from": [0.5, 0.5], "to": [0.5, 0.55] }
+      "text": "Combien de prières\ncette semaine ?",
+      "text_position": "bottom",
+      "zoom": { "from": 1.45, "to": 1.5 },
+      "pan": { "from": [0.5, 0.82], "to": [0.5, 0.82] }
     },
     {
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2d/e0/bb/2de0bb75-2504-65da-59a8-37a80f8f72fc/MM-baseline-fr-iphone-01-prayer-times.png/1290x2796bb.jpg",
@@ -36,10 +36,10 @@
     {
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/c6/53/84c65376-e4e6-03d9-6f6e-128d7969345e/MM-baseline-fr-iphone-06-insights.png/1290x2796bb.jpg",
       "duration": 3.0,
-      "text": "Note tes prières et retrouve ton historique",
+      "text": "Ton calendrier\net ton historique",
       "text_position": "bottom",
-      "zoom": { "from": 1.06, "to": 1.0 },
-      "pan": { "from": [0.5, 0.4], "to": [0.5, 0.5] }
+      "zoom": { "from": 1.4, "to": 1.36 },
+      "pan": { "from": [0.5, 1.0], "to": [0.5, 1.0] }
     },
     {
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/ad/f8/65adf8bd-5072-3873-c2a7-d42f2be4765b/MM-baseline-fr-iphone-05-personal-practice.png/1290x2796bb.jpg",
@@ -53,9 +53,9 @@
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/8b/f4/5d8bf444-295d-03be-b09b-9e408a0e3757/MM-baseline-fr-iphone-03-companion-room.png/1290x2796bb.jpg",
       "duration": 2.6,
       "text": "Avec un peu de compagnie",
-      "text_position": "top",
-      "zoom": { "from": 1.0, "to": 1.08 },
-      "pan": { "from": [0.5, 0.5], "to": [0.5, 0.6] }
+      "text_position": "bottom",
+      "zoom": { "from": 1.36, "to": 1.42 },
+      "pan": { "from": [0.5, 1.0], "to": [0.5, 1.0] }
     }
   ],
   "end_card": {

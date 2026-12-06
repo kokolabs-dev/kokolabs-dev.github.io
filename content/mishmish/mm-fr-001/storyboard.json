@@ -3,7 +3,7 @@
   "app": "mishmish",
   "id": "mm-fr-001",
   "lang": "fr",
-  "notes": "First production short, French. Companion first, following App Store test MM-S01 (companion-first 11.00% vs 4.89%; still running, not yet conclusive). Screens are MishMish's own French App Store screenshots (fr storefront, v1.0.4, from https://itunes.apple.com/lookup?id=6788795610&country=fr on 2026-12-06, file names MM-baseline-fr-iphone-0N-*), requested at 1290x2796. Every caption comes from the fr listing description: 'application musulmane de suivi des prières' + 'avec un petit chat à tes côtés' (shot 1; fixed 2026-12-06 by prop:ops:render-batch1-ship: the earlier first-person hook 'J'ai mis un chat dans mon appli de prière' was not a listing claim and would read as a personal story, which content/README.md forbids), 'Salue ton chat dans sa chambre douillette' (2), 'Consulte les horaires de prière de ton lieu' (3), 'Ouvre un écran de concentration calme pour la prière.' (4), 'garde le fil de tes adhkar' (5). No gratuit, no price, no Ramadan, no Arabic in captions (the adhkar screenshot itself shows Arabic script as image pixels). Review: shot 1 caption is at the top so it does not cover the cat; shot 2 zooms onto the cat; check the cat stays visible above the bottom caption. Not for posting until the poster design review passes.",
+  "notes": "First production short, French. Companion first, following App Store test MM-S01 (companion-first 11.00% vs 4.89%; still running, not yet conclusive). Screens are MishMish's own French App Store screenshots (fr storefront, v1.0.4, from https://itunes.apple.com/lookup?id=6788795610&country=fr on 2026-12-06, file names MM-baseline-fr-iphone-0N-*), requested at 1290x2796. Every caption comes from the fr listing description: 'application musulmane de suivi des prières' + 'avec un petit chat à tes côtés' (shot 1; fixed 2026-12-06 by prop:ops:render-batch1-ship: the earlier first-person hook 'J'ai mis un chat dans mon appli de prière' was not a listing claim and would read as a personal story, which content/README.md forbids), 'Salue ton chat dans sa chambre douillette' (2), 'Consulte les horaires de prière de ton lieu' (3), 'Ouvre un écran de concentration calme pour la prière.' (4), 'garde le fil de tes adhkar' (5). No gratuit, no price, no Ramadan, no Arabic in captions (the adhkar screenshot itself shows Arabic script as image pixels). r2 (2026-12-06, prop:ops:render-batch1-review-and-handoff): batch-1 poster FAILED because the top caption sat on the screenshot's own large headline 'Un espace à ton image.' (fragments visible between and around the caption boxes). Shot 1 now zooms 1.36-1.42 anchored at the bottom (pan y 1.0) so the headline is cropped out of frame, and the hook moves to a 2-line bottom caption over the room floor ('Une appli de prière / avec un petit chat', still the listing fragment 'avec un petit chat à tes côtés', shortened so the box stays below the cat). Shot 2 continues the zoom 1.42-1.55 on the cat. Geometry predicted from the batch-1 poster (cat bottom ~1000-1025 px, caption box top 1164 px); written, not yet run: the r2 review must confirm on the new poster that no headline text is visible and the cat is not covered. Not for posting until the poster design review passes.",
   "brand": {
     "bg": "#1c1917",
     "accent": "#c2410c"
@@ -12,18 +12,18 @@
     {
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/8b/f4/5d8bf444-295d-03be-b09b-9e408a0e3757/MM-baseline-fr-iphone-03-companion-room.png/1290x2796bb.jpg",
       "duration": 3.4,
-      "text": "Une appli de prière avec un petit chat à tes côtés",
-      "text_position": "top",
-      "zoom": { "from": 1.0, "to": 1.06 },
-      "pan": { "from": [0.5, 0.5], "to": [0.5, 0.6] }
+      "text": "Une appli de prière\navec un petit chat",
+      "text_position": "bottom",
+      "zoom": { "from": 1.36, "to": 1.42 },
+      "pan": { "from": [0.5, 1.0], "to": [0.5, 1.0] }
     },
     {
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/8b/f4/5d8bf444-295d-03be-b09b-9e408a0e3757/MM-baseline-fr-iphone-03-companion-room.png/1290x2796bb.jpg",
       "duration": 3.0,
       "text": "Salue ton chat dans sa chambre douillette",
       "text_position": "bottom",
-      "zoom": { "from": 1.1, "to": 1.35 },
-      "pan": { "from": [0.5, 0.7], "to": [0.5, 0.9] }
+      "zoom": { "from": 1.42, "to": 1.55 },
+      "pan": { "from": [0.5, 1.0], "to": [0.5, 0.95] }
     },
     {
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2d/e0/bb/2de0bb75-2504-65da-59a8-37a80f8f72fc/MM-baseline-fr-iphone-01-prayer-times.png/1290x2796bb.jpg",

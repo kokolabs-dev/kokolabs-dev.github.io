@@ -58,7 +58,11 @@ credit, licence and source. Arabic or other right-to-left text is shaped with Pi
 position as Latin captions). If the runner has neither raqm nor ffmpeg drawtext text shaping, the storyboard is refused
 (unjoined letters) rather than rendered wrong. Arabic lines use Noto Sans Arabic Bold; lines
 without Arabic letters (app name, URL) use Noto Sans Bold. A line that no installed font fully
-covers, is wider than the safe area, or would overlap another end-card line is refused.
+covers, is wider than the safe area, or would overlap another end-card line is refused. Font choice
+is per line, not per character: an Arabic line with a character Noto Sans Arabic lacks (for example
+`·` U+00B7 or `…` U+2026) is drawn entirely in DejaVu Sans Bold if that covers it (the render record's
+`fonts` list shows it), so prefer punctuation the Arabic font has. In the ffmpeg drawtext fallback
+every line uses the Arabic font, so a storyboard with Latin letters (an app name) is refused there.
 
 Layout (renderer 2 / r3): every shot is a split frame: a solid `brand.bg` caption band plus an image
 area holding the cropped image with `contain` on solid `brand.bg` (no blurred backdrop), all inside

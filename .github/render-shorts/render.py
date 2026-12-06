@@ -1104,7 +1104,22 @@ def render_storyboard(sb_path: pathlib.Path, repo: pathlib.Path, work_root: path
             l, _, r, _ = rtl_text.ink_box(f, line, direction)
             return r - l
     else:
-        measure = FontMetrics(font).width
+        fm = FontMetrics(font)
+        measure = fm.width
+        if spec["rtl"]:
+            # drawtext fallback (no Pillow raqm): every caption and end-card line is drawn with this one
+            # Arabic font, which has no Latin letters, so an app name like "CleanStreak" would come out
+            # as .notdef boxes. Fail closed instead of rendering tofu.
+            lines = [(f"shots[{i}].text", s["text"]) for i, s in enumerate(spec["shots"])]
+            lines += [("end_card", ln) for ln in spec["end"]["name"] + spec["end"]["store"] + spec["end"]["url"]]
+            for what, t in lines:
+                missing = sorted({ch for ch in t if not ch.isspace()
+                                  and unicodedata.category(ch) not in ("Mn", "Me", "Cf")
+                                  and fm.glyph(ord(ch)) == 0})
+                if missing:
+                    raise StoryboardError(f"{what}: {os.path.basename(font)} has no glyph for {missing}; the "
+                                          "drawtext fallback draws every line with one font and Pillow raqm "
+                                          "is not available on this runner")
     for i, shot in enumerate(spec["shots"]):
         if shot["text"]:
             shot["fs"], shot["lines"] = fit_caption(shot["text"], measure, f"shots[{i}].text")

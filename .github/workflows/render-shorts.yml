@@ -1,0 +1,186 @@
+# Kokolabs render-shorts: turns every content/**/storyboard.json into a 1080x1920, 30 fps
+# MP4 (+ JPEG poster + JSON record) under media/<app>/<id>.* with ffmpeg.
+#
+# - Triggers: push to operator/content-** branches, or a manual run (workflow_dispatch).
+# - The rendered files are committed back to the same operator/ branch, so they go live at
+#   https://kokolabs-dev.github.io/media/<app>/<id>.mp4 only when that branch is integrated
+#   into operator/pages through the dispatcher (after the poster design review). Until then
+#   both PCs can fetch them from raw.githubusercontent.com/<repo>/<branch>/media/...
+# - Summary, report.json and posters are published to operator/ci-results under
+#   ci-results/render-shorts/<branch with / replaced by ->/ (a separate folder, because
+#   site-check replaces ci-results/<branch>/ on each of its runs).
+# - Unchanged storyboards are skipped, so re-runs do not add new binaries to git history.
+# No secrets: the only credential is the job's own GITHUB_TOKEN (contents: write), used only
+# in the two push steps. Pushes made with GITHUB_TOKEN do not trigger workflows (no loop).
+name: render-shorts
+
+on:
+  push:
+    branches:
+      - 'operator/content-**'
+  workflow_dispatch:
+    inputs:
+      force:
+        description: 'Re-render every storyboard, even unchanged ones'
+        type: boolean
+        default: false
+      only:
+        description: 'Render only this storyboard id (optional)'
+        type: string
+        default: ''
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render-shorts-${{ github.ref }}
+  cancel-in-progress: true
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - name: Set paths
+        run: |
+          echo "OUT=$RUNNER_TEMP/render-shorts-out" >> "$GITHUB_ENV"
+          echo "WORK=$RUNNER_TEMP/render-shorts-work" >> "$GITHUB_ENV"
+
+      - name: Check out the pushed commit
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+
+      - name: Install ffmpeg and fonts
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends ffmpeg fonts-noto-core fontconfig >/dev/null
+          ffmpeg -hide_banner -version | head -n 1
+
+      - name: Render storyboards
+        id: render
+        env:
+          BRANCH: ${{ github.ref_name }}
+          FORCE: ${{ inputs.force }}
+          ONLY: ${{ inputs.only }}
+        run: |
+          set +e
+          mkdir -p "$OUT" "$WORK"
+          ARGS=(--repo "$GITHUB_WORKSPACE" --work "$WORK" --report "$OUT" --branch "$BRANCH")
+          if [ "${FORCE:-false}" = "true" ]; then ARGS+=(--force); fi
+          if [ -n "${ONLY:-}" ]; then ARGS+=(--only "$ONLY"); fi
+          python3 -I .github/render-shorts/render.py "${ARGS[@]}"
+          echo "rc=$?" >> "$GITHUB_OUTPUT"
+
+      - name: Write summary
+        if: always()
+        env:
+          BRANCH: ${{ github.ref_name }}
+          SHA: ${{ github.sha }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}/attempts/${{ github.run_attempt }}
+        run: |
+          mkdir -p "$OUT"
+          {
+            echo "# render-shorts: \`$BRANCH\`"
+            echo
+            echo "- Branch: \`$BRANCH\`"
+            echo "- Storyboard commit: \`$SHA\` (the rendered media are committed on top of it)"
+            echo "- Run: $RUN_URL"
+            echo "- Time (UTC): $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            echo
+            if [ -f "$OUT/body.md" ]; then cat "$OUT/body.md"; else echo "## No render output (setup failed before the renderer ran; see the run log)"; fi
+          } > "$OUT/summary.md"
+          cat "$OUT/summary.md" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: render-shorts
+          path: |
+            ${{ runner.temp }}/render-shorts-out
+            ${{ github.workspace }}/media
+          retention-days: 14
+          if-no-files-found: warn
+
+      - name: Commit rendered media to the branch
+        # Only on operator/ branches, never on the live or results branches.
+        if: ${{ !cancelled() && startsWith(github.ref, 'refs/heads/operator/') && github.ref_name != 'operator/pages' && github.ref_name != 'operator/ci-results' }}
+        env:
+          TOKEN: ${{ github.token }}
+          BRANCH: ${{ github.ref_name }}
+          SHA: ${{ github.sha }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          if [ ! -d media ]; then echo "no media folder"; exit 0; fi
+          git add -A media
+          if git diff --cached --quiet; then echo "no media changes to commit"; exit 0; fi
+          git config user.name "kokolabs-render-shorts"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit --quiet -m "render-shorts: media for ${SHA::12}"
+          AUTH="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)"
+          echo "::add-mask::$(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)"
+          URL="https://github.com/${REPO}.git"
+          for attempt in 1 2 3; do
+            if git -c http.extraheader="$AUTH" push --quiet "$URL" "HEAD:refs/heads/${BRANCH}"; then
+              echo "media committed to ${BRANCH}"; exit 0
+            fi
+            echo "push rejected (branch moved); rebasing the media commit"
+            git -c http.extraheader="$AUTH" fetch --quiet "$URL" "$BRANCH"
+            git rebase --quiet FETCH_HEAD
+          done
+          echo "could not push the media commit"; exit 1
+
+      - name: Publish results to operator/ci-results
+        if: ${{ !cancelled() }}
+        env:
+          TOKEN: ${{ github.token }}
+          BRANCH: ${{ github.ref_name }}
+          SHA: ${{ github.sha }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          DIR="ci-results/render-shorts/${BRANCH//\//-}"
+          AUTH="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)"
+          echo "::add-mask::$(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)"
+          URL="https://github.com/${REPO}.git"
+          W="$RUNNER_TEMP/ci-results-repo"
+          rm -rf "$W"
+          if git -c http.extraheader="$AUTH" ls-remote --exit-code --heads "$URL" operator/ci-results >/dev/null 2>&1; then
+            git -c http.extraheader="$AUTH" clone --quiet --depth 1 --single-branch --branch operator/ci-results "$URL" "$W"
+          else
+            git init --quiet "$W"
+            git -C "$W" checkout --quiet --orphan operator/ci-results
+            git -C "$W" remote add origin "$URL"
+          fi
+          cd "$W"
+          git config user.name "kokolabs-render-shorts"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          rm -rf "$DIR"
+          mkdir -p "$DIR/posters"
+          cp "$OUT/summary.md" "$DIR/summary.md"
+          [ -f "$OUT/report.json" ] && cp "$OUT/report.json" "$DIR/report.json"
+          if compgen -G "$OUT/posters/*.jpg" >/dev/null; then cp "$OUT"/posters/*.jpg "$DIR/posters/"; fi
+          git add -A "$DIR"
+          if git diff --cached --quiet; then echo "nothing to publish"; exit 0; fi
+          git commit --quiet -m "render-shorts: ${BRANCH} @ ${SHA::12}"
+          for attempt in 1 2 3; do
+            if git -c http.extraheader="$AUTH" push --quiet origin HEAD:operator/ci-results; then
+              echo "published to operator/ci-results:${DIR}/summary.md"; exit 0
+            fi
+            git -c http.extraheader="$AUTH" pull --quiet --rebase origin operator/ci-results
+          done
+          exit 1
+
+      - name: Fail if any storyboard failed
+        if: ${{ steps.render.outputs.rc != '0' }}
+        run: |
+          echo "renderer exit code: ${{ steps.render.outputs.rc }} (see summary)"
+          exit 1

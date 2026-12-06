@@ -3,7 +3,8 @@
   "app": "cleanstreak",
   "id": "cs-en-002",
   "lang": "en",
-  "notes": "Seasonal short for alcohol-free January. Screens are CleanStreak's own public App Store screenshots (US listing, v3.0.8 released 2026-12-03, from https://itunes.apple.com/lookup?id=6759622418&country=us on 2026-12-06), requested at 1290x2796; they show demo content, not user recovery entries. Claim sources (live listing): 'alcohol' = subtitle 'Quit vaping, alcohol & urges' on https://apps.apple.com/us/app/cleanstreak-sober-reboot/id6759622418; shot 3 = 'Follow your streak, celebrate milestones, and keep your reasons for change close.'; shot 4 = 'Talk with an AI coach that uses your habit, progress, and recent urges...'; shot 5 = same sentence as shot 3. 'Set it up before Jan 1' is a call to act, not a feature claim; the listing does not describe a future start date, so no caption says one can be set. No 'free' (listing: 'New users need a subscription to complete setup.'), so the end card says subscription app. App Store only (Google Play not live). Shot 5 is zoomed so the demo 'Cigarettes' header is cropped out; the review must confirm it is not visible. Added by prop:ops:render-batch1-ship (2026-12-06): the review must also check shots 1-3 for any visible vaping/cigarette demo label, which would contradict the alcohol hook; the US description itself never names alcohol (only the subtitle does). Not for posting until the poster design review passes.",
+  "transition": "cut",
+  "notes": "Seasonal short for alcohol-free January. Screens are CleanStreak's own public App Store screenshots (US listing, v3.0.8 released 2026-12-03, from https://itunes.apple.com/lookup?id=6759622418&country=us on 2026-12-06), requested at 1290x2796; they show demo content, not user recovery entries. Claim sources (live listing): 'dry January' = subtitle 'Quit vaping, alcohol & urges' on https://apps.apple.com/us/app/cleanstreak-sober-reboot/id6759622418 (hook is a question, no feature claim); shot 3 = 'Follow your streak, celebrate milestones, and keep your reasons for change close.'; shot 4 = 'Talk with an AI coach that uses your habit, progress, and recent urges...'; shot 5 = same sentence as shot 3. 'Set it up before Jan 1' is a call to act, not a feature claim. No 'free' (listing: 'New users need a subscription to complete setup.'), so the end card says subscription app. App Store only (Google Play not live). The review must also check every cell for a visible vaping/cigarette demo label, which would contradict the alcohol hook, and that shot 5 shows no savings figures. r3 (2026-12-06, prop:ops:render-quality-r3): shot plan from .github/render-shorts/R3_PATCH.md section 6; captions only shortened, 2 lines max, in a solid caption band; hook blurred for 1.2 s. CROPS ARE UNVERIFIED STARTING CROPS: the r3 session could not view the source images, so every crop is R3_PATCH's documented start [0.06, 0.26, 0.94, 0.96] (phone screen below the ~22% store headline), not yet tightened to the named element (shot 1 badge, shot 2 check-in card, shot 3 streak + milestones, shot 4 one coach bubble, shot 5 reasons card). The contact-sheet review decides PASS/FAIL and must name the tighter crop per failing cell. Not for posting until the contact-sheet review passes.",
   "brand": {
     "bg": "#1c1917",
     "accent": "#c2410c"
@@ -11,43 +12,39 @@
   "shots": [
     {
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/45/bc/c3/45bcc373-f8cb-05ec-4bab-da17f5586c11/2-Milestones.jpg/1290x2796bb.jpg",
-      "duration": 3.2,
-      "text": "Doing an alcohol-free January?",
-      "text_position": "bottom",
-      "zoom": { "from": 1.0, "to": 1.08 },
-      "pan": { "from": [0.5, 0.3], "to": [0.5, 0.35] }
+      "duration": 2.0,
+      "text": "Doing a dry\nJanuary?",
+      "caption_band": "top",
+      "hook_visual": "blur",
+      "crop": [0.06, 0.26, 0.94, 0.96]
     },
     {
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fb/a1/4e/fba14ee2-3b7f-fb97-ae83-5a8e8e0eefcd/3-Daily.jpg/1290x2796bb.jpg",
-      "duration": 2.8,
+      "duration": 2.2,
       "text": "Set it up\nbefore Jan 1.",
-      "text_position": "bottom",
-      "zoom": { "from": 1.0, "to": 1.06 },
-      "pan": { "from": [0.5, 0.4], "to": [0.5, 0.45] }
+      "caption_band": "top",
+      "crop": [0.06, 0.26, 0.94, 0.96]
     },
     {
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/45/bc/c3/45bcc373-f8cb-05ec-4bab-da17f5586c11/2-Milestones.jpg/1290x2796bb.jpg",
-      "duration": 3.0,
-      "text": "Follow your streak, celebrate milestones",
-      "text_position": "bottom",
-      "zoom": { "from": 1.15, "to": 1.25 },
-      "pan": { "from": [0.5, 0.5], "to": [0.5, 0.6] }
+      "duration": 2.2,
+      "text": "Follow your streak,\ncelebrate milestones",
+      "caption_band": "bottom",
+      "crop": [0.06, 0.26, 0.94, 0.96]
     },
     {
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/46/83/e1/4683e19b-4423-95d1-713a-05fb088a65b3/2026-11-16-en-GB-05-ai-coach.png/1290x2796bb.jpg",
-      "duration": 3.0,
-      "text": "Talk with an AI coach",
-      "text_position": "bottom",
-      "zoom": { "from": 1.0, "to": 1.07 },
-      "pan": { "from": [0.5, 0.3], "to": [0.5, 0.3] }
+      "duration": 2.4,
+      "text": "Talk with\nan AI coach",
+      "caption_band": "top",
+      "crop": [0.06, 0.26, 0.94, 0.96]
     },
     {
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/69/e6/83/69e6832b-a9e1-0f39-ab2c-cb8d37f98bd0/2026-11-16-en-GB-06-savings-and-reasons.png/1290x2796bb.jpg",
-      "duration": 3.0,
-      "text": "Keep your reasons for change close",
-      "text_position": "bottom",
-      "zoom": { "from": 1.25, "to": 1.3 },
-      "pan": { "from": [0.5, 0.65], "to": [0.5, 0.65] }
+      "duration": 2.4,
+      "text": "Keep your reasons\nfor change close",
+      "caption_band": "top",
+      "crop": [0.06, 0.26, 0.94, 0.96]
     }
   ],
   "end_card": {

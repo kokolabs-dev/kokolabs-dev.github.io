@@ -3,7 +3,8 @@
   "app": "cleanstreak",
   "id": "cs-en-003",
   "lang": "en",
-  "notes": "Third CleanStreak short. Hook: 'counting days isn't the hard part', i.e. the daily work behind the streak (cs-sample-001 hooked on quitting vaping / counting clean days, cs-en-002 on alcohol-free January). Screens: CleanStreak's own public App Store screenshots (US listing, v3.0.8 released 2026-12-03, from https://itunes.apple.com/lookup?id=6759622418&country=us on 2026-12-06), requested at 1290x2796; they show demo content, never user recovery entries. Caption sources (US description, exact fragments): shot 1 is an opinion hook, no feature claim; shot 2 'Check in with your mood, add notes, and work through practical daily exercises.'; shot 3 same sentence; shot 4 'Explore books and guided content.'; shot 5 'Talk with an AI coach that uses your habit, progress, and recent urges to offer personalized suggestions.' No 'free' (listing: 'New users need a subscription to complete setup.'), so the end card says subscription app. App Store only (Google Play not live). No habit named in captions, so the demo habit shown on screen cannot contradict them. The session that wrote this could not view the images: the review must confirm each caption matches its screen (1-Streak, 3-Daily, 07-daily-workbook, 04-books, 05-ai-coach) and that no personal-looking data is visible. Not for posting until the poster design review passes.",
+  "transition": "cut",
+  "notes": "Third CleanStreak short. Hook: 'counting days isn't the hard part', i.e. the daily work behind the streak. Screens: CleanStreak's own public App Store screenshots (US listing, v3.0.8 released 2026-12-03, from https://itunes.apple.com/lookup?id=6759622418&country=us on 2026-12-06), requested at 1290x2796; they show demo content, never user recovery entries. Caption sources (US description, exact fragments, only shortened): shot 1 is an opinion hook, no feature claim; shot 2 'Check in with your mood, add notes, and work through practical daily exercises.'; shot 3 same sentence; shot 4 'Explore books and guided content.'; shot 5 'Talk with an AI coach that uses your habit, progress, and recent urges to offer personalized suggestions.' No 'free' (listing: 'New users need a subscription to complete setup.'), so the end card says subscription app. App Store only (Google Play not live). No habit named in captions, so the demo habit shown on screen cannot contradict them. r3 (2026-12-06, prop:ops:render-quality-r3): shot plan from .github/render-shorts/R3_PATCH.md section 6; shot 5 line break moved to 'Suggestions based / on your recent urges' (same words as the plan) because 'Suggestions based on' was estimated at ~852 px at 80 px against the 880 px limit. CROPS ARE UNVERIFIED STARTING CROPS: the r3 session could not view the source images, so every crop is R3_PATCH's documented start [0.06, 0.26, 0.94, 0.96], not yet tightened to the named element (shot 1 streak ring, shot 2 mood check-in, shot 3 one exercise card, shot 4 book covers row, shot 5 coach bubble). The contact-sheet review decides PASS/FAIL, confirms each caption matches its screen and that no personal-looking data is visible. Not for posting until the contact-sheet review passes.",
   "brand": {
     "bg": "#1c1917",
     "accent": "#c2410c"
@@ -11,43 +12,39 @@
   "shots": [
     {
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2a/87/15/2a8715ea-28f3-8d71-7ff3-1222c145bb55/1-Streak.jpg/1290x2796bb.jpg",
-      "duration": 3.2,
-      "text": "Counting days isn't the hard part.",
-      "text_position": "bottom",
-      "zoom": { "from": 1.0, "to": 1.08 },
-      "pan": { "from": [0.5, 0.4], "to": [0.5, 0.45] }
+      "duration": 2.0,
+      "text": "Counting days isn't\nthe hard part.",
+      "caption_band": "top",
+      "hook_visual": "blur",
+      "crop": [0.06, 0.26, 0.94, 0.96]
     },
     {
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fb/a1/4e/fba14ee2-3b7f-fb97-ae83-5a8e8e0eefcd/3-Daily.jpg/1290x2796bb.jpg",
-      "duration": 3.0,
-      "text": "Check in with your mood, add notes",
-      "text_position": "bottom",
-      "zoom": { "from": 1.0, "to": 1.06 },
-      "pan": { "from": [0.5, 0.4], "to": [0.5, 0.45] }
+      "duration": 2.2,
+      "text": "Check in with\nyour mood",
+      "caption_band": "top",
+      "crop": [0.06, 0.26, 0.94, 0.96]
     },
     {
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bf/8e/37/bf8e376c-af93-23c3-3d59-960342c05f8e/2026-11-16-en-GB-07-daily-workbook.png/1290x2796bb.jpg",
-      "duration": 3.0,
-      "text": "Work through practical daily exercises",
-      "text_position": "bottom",
-      "zoom": { "from": 1.0, "to": 1.06 },
-      "pan": { "from": [0.5, 0.35], "to": [0.5, 0.45] }
+      "duration": 2.2,
+      "text": "Practical daily\nexercises",
+      "caption_band": "top",
+      "crop": [0.06, 0.26, 0.94, 0.96]
     },
     {
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/36/2b/4c/362b4ca4-25a2-987a-f6ee-e9f6abb7fd3c/2026-11-16-en-GB-04-books.png/1290x2796bb.jpg",
-      "duration": 2.8,
-      "text": "Explore books and guided content",
-      "text_position": "bottom",
-      "zoom": { "from": 1.05, "to": 1.0 },
-      "pan": { "from": [0.5, 0.4], "to": [0.5, 0.5] }
+      "duration": 2.2,
+      "text": "Books and\nguided content",
+      "caption_band": "bottom",
+      "crop": [0.06, 0.26, 0.94, 0.96]
     },
     {
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/46/83/e1/4683e19b-4423-95d1-713a-05fb088a65b3/2026-11-16-en-GB-05-ai-coach.png/1290x2796bb.jpg",
-      "duration": 3.0,
-      "text": "AI coach suggestions based on your recent urges",
-      "text_position": "bottom",
-      "zoom": { "from": 1.0, "to": 1.07 },
-      "pan": { "from": [0.5, 0.3], "to": [0.5, 0.35] }
+      "duration": 2.6,
+      "text": "Suggestions based\non your recent urges",
+      "caption_band": "top",
+      "crop": [0.06, 0.26, 0.94, 0.96]
     }
   ],
   "end_card": {

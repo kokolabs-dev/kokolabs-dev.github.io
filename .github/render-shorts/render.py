@@ -5,6 +5,15 @@ Output per storyboard (repo-relative):
   media/<app>/<id>.mp4   1080x1920, 30 fps, H.264 + AAC, under 8 MB
   media/<app>/<id>.jpg   poster frame (first shot, caption visible)
   media/<app>/<id>.json  render record: storyboard hash, sources, sizes, music credit
+  <report>/posters/<app>-<id>.contact.png  contact sheet (hook frame at 0.3 s, middle of every
+                         shot, end card), written by contact_sheet.py for every clip, cached or
+                         not; a missing sheet is a render error (r3)
+
+Layout (renderer 2 / r3): each shot is a split frame, a solid brand.bg caption band (top or
+bottom of the safe area) plus an image area holding the cropped source with `contain`, so a
+caption can never sit over UI. Captions: white bold, black outline, max 2 lines measured in
+pixels, 96 -> 88 -> 80 px, never smaller. Hard cuts with a 0.25 s punch-in; shot 1 is blurred
+for the first 1.2 s unless hook_visual is "sharp".
 
 Unchanged storyboards (same storyboard sha256 and renderer version, files present)
 are skipped, so re-runs do not add new binaries to git history. --force re-renders.
@@ -29,6 +38,7 @@ import os
 import pathlib
 import re
 import shutil
+import struct
 import subprocess
 import sys
 import textwrap
@@ -37,8 +47,10 @@ import unicodedata
 import urllib.parse
 import urllib.request
 
-RENDERER_VERSION = "1"
-# Cache-key salt for right-to-left storyboards only (Latin keeps RENDERER_VERSION "1").
+# "2" = r3 layout (crop, caption band, outlined captions, cuts + punch-in, hook blur, contact
+# sheets). Bumped from "1" so the cache re-renders every clip, Latin and right-to-left.
+RENDERER_VERSION = "2"
+# Extra cache-key salt for right-to-left storyboards ("2+rtl-raqm-1").
 RTL_RENDER_SALT = "rtl-raqm-1"
 
 W, H, FPS = 1080, 1920, 30
@@ -50,12 +62,27 @@ BUDGET_BYTES = int(7.2 * 1024 * 1024)  # what the bitrate is planned for
 SAFE_L, SAFE_R, SAFE_T, SAFE_B = 60, 140, 220, 480
 CX = (SAFE_L + (W - SAFE_R)) // 2  # horizontal centre of the safe area (500)
 
-XFADE = 0.3                  # crossfade between shots, seconds
-CAPTION_FS = 60
-CAPTION_BW = 22              # padding of the caption box
-CAPTION_WRAP = 22            # characters per caption line
-CAPTION_PITCH = int(CAPTION_FS * 1.25) + 2 * CAPTION_BW + 8
-MAX_LINES = 4
+SAFE_W = W - SAFE_L - SAFE_R  # 880 px: caption lines and image area must fit this width
+
+XFADE = 0.3                  # crossfade length when a storyboard asks for "transition": "xfade"
+PUNCH_S, PUNCH_ZOOM = 0.25, 1.06   # every shot opens with a 0.25 s punch-in 1.00 -> 1.06, then holds
+
+# Captions (r3): white bold, black outline + soft shadow, no box, max 2 lines measured in pixels.
+CAPTION_SIZES = (96, 88, 80)  # tried in this order; never smaller than 80 px
+CAPTION_MAX_LINES = 2
+CAPTION_COLOR = "#ffffff"
+CAPTION_BORDER = 6           # drawtext borderw / Pillow stroke_width, black
+CAPTION_SHADOW_Y = 4         # shadow offset, black at 60%
+CAPTION_LEADING = 1.2        # line pitch = font size * leading
+
+# Caption bands (solid brand.bg) and the image area beside them, inside the safe area.
+BANDS = {"top": (SAFE_T, 620), "bottom": (1000, H - SAFE_B)}  # y ranges: 220-620, 1000-1440
+BAND_GAP = 30                # space between the band and the image area
+
+# Shot 1 hook: image blurred for t < 1.2 s, then sharpened over 0.3 s (in 3 steps).
+HOOK_BLUR = ["gblur=sigma=24:enable='lt(t,1.2)'",
+             "gblur=sigma=8:enable='between(t,1.2,1.35)'",
+             "gblur=sigma=2.5:enable='between(t,1.35,1.5)'"]
 
 MAX_IMAGE_BYTES = 20 * 1024 * 1024
 MAX_MUSIC_BYTES = 15 * 1024 * 1024
@@ -68,15 +95,17 @@ SAFE_PATH = re.compile(r"^[A-Za-z0-9_./-]+$")
 RTL = re.compile("[֐-ࣿיִ-﷿ﹰ-﻿]")
 
 DEFAULT_BRAND = {
-    "bg": "#1c1917",          # end card background
+    "bg": "#1c1917",          # end card background, caption bands and image-area background
     "accent": "#c2410c",      # bar on the end card
-    "caption_bg": "#111111",  # caption box (drawn at 85% opacity)
+    "caption_bg": "#111111",  # unused since renderer 2 (no caption box); accepted for old storyboards
     "text": "#ffffff",
     "muted": "#e7e5e4",
 }
 
-TOP_KEYS = {"schema", "app", "id", "lang", "brand", "shots", "end_card", "music", "notes"}
-SHOT_KEYS = {"image", "duration", "text", "text_position", "zoom", "pan", "fit", "notes"}
+TOP_KEYS = {"schema", "app", "id", "lang", "brand", "shots", "end_card", "music", "notes", "transition"}
+SHOT_KEYS = {"image", "duration", "text", "caption_band", "crop", "hook_visual", "notes"}
+# Removed in renderer 2 (r3): over-image captions and Ken Burns drift. Refused with a clear message.
+REMOVED_SHOT_KEYS = {"text_position", "zoom", "pan", "fit"}
 END_KEYS = {"app_name", "store_line", "url_line", "duration"}
 MUSIC_KEYS = {"path", "credit", "license", "source_url"}
 
@@ -164,6 +193,142 @@ def host_allowed(url: str) -> bool:
     return False
 
 
+def is_store_screenshot(ref: str) -> bool:
+    """True for App Store marketing screenshots (*.mzstatic.com): they carry a headline and a device
+    frame, so they need a `crop` to the phone screen (r3)."""
+    h = (urllib.parse.urlparse(ref).hostname or "").lower()
+    return h == "mzstatic.com" or h.endswith(".mzstatic.com")
+
+
+def shot_layout(has_text: bool, band: str) -> tuple[tuple[int, int] | None, tuple[int, int, int, int]]:
+    """(caption band y range or None, image area x, y, w, h). The image area is the rest of the safe
+    area beside the band, so the caption cannot cover the image by construction."""
+    if not has_text:
+        return None, (SAFE_L, SAFE_T, SAFE_W, H - SAFE_B - SAFE_T)
+    b0, b1 = BANDS[band]
+    if band == "top":
+        y0, y1 = b1 + BAND_GAP, H - SAFE_B
+    else:
+        y0, y1 = SAFE_T, b0 - BAND_GAP
+    return (b0, b1), (SAFE_L, y0, SAFE_W, (y1 - y0) // 2 * 2)
+
+
+class FontMetrics:
+    """Advance widths from a TrueType/OpenType font (cmap + hmtx), stdlib only, so the Latin path
+    can measure caption lines in pixels without Pillow. Kerning is ignored (it only narrows text)."""
+
+    def __init__(self, path: str):
+        data = pathlib.Path(path).read_bytes()
+        base = struct.unpack(">I", data[12:16])[0] if data[:4] == b"ttcf" else 0  # first face of a collection
+        tables = {}
+        for k in range(struct.unpack(">H", data[base + 4:base + 6])[0]):
+            rec = base + 12 + 16 * k
+            tables[data[rec:rec + 4].decode("latin-1")] = struct.unpack(">I", data[rec + 8:rec + 12])[0]
+        self.d = data
+        self.upem = self.u16(tables["head"] + 18)
+        n_hm = self.u16(tables["hhea"] + 34)
+        hmtx = tables["hmtx"]
+        self.adv = [self.u16(hmtx + 4 * g) for g in range(n_hm)]
+        self.sub, self.fmt = self._cmap(tables["cmap"])
+        self._cache: dict = {}
+
+    def u16(self, o: int) -> int:
+        return struct.unpack(">H", self.d[o:o + 2])[0]
+
+    def u32(self, o: int) -> int:
+        return struct.unpack(">I", self.d[o:o + 4])[0]
+
+    def _cmap(self, cmap: int) -> tuple[int, int]:
+        best = None
+        for k in range(self.u16(cmap + 2)):
+            rec = cmap + 4 + 8 * k
+            plat, enc, off = self.u16(rec), self.u16(rec + 2), self.u32(rec + 4)
+            fmt = self.u16(cmap + off)
+            rank = {(3, 10, 12): 0, (0, 4, 12): 1, (3, 1, 4): 2, (0, 3, 4): 3}.get((plat, enc, fmt))
+            if rank is not None and (best is None or rank < best[0]):
+                best = (rank, cmap + off, fmt)
+        if best is None:
+            raise RuntimeError("font has no Unicode cmap (format 4 or 12)")
+        return best[1], best[2]
+
+    def glyph(self, cp: int) -> int:
+        s = self.sub
+        if self.fmt == 12:
+            for k in range(self.u32(s + 12)):
+                g = s + 16 + 12 * k
+                start, end = self.u32(g), self.u32(g + 4)
+                if start <= cp <= end:
+                    return self.u32(g + 8) + cp - start
+            return 0
+        if cp > 0xFFFF:
+            return 0
+        seg2 = self.u16(s + 6)
+        ends, starts = s + 14, s + 16 + seg2
+        deltas, ranges = starts + seg2, starts + 2 * seg2
+        for k in range(seg2 // 2):
+            if cp <= self.u16(ends + 2 * k):
+                start = self.u16(starts + 2 * k)
+                if cp < start:
+                    return 0
+                ro = self.u16(ranges + 2 * k)
+                if ro == 0:
+                    return (cp + self.u16(deltas + 2 * k)) & 0xFFFF
+                g = self.u16(ranges + 2 * k + ro + 2 * (cp - start))
+                return (g + self.u16(deltas + 2 * k)) & 0xFFFF if g else 0
+        return 0
+
+    def width(self, text: str, size: int) -> float:
+        units = 0
+        for ch in text:
+            if ch not in self._cache:
+                g = self.glyph(ord(ch))
+                self._cache[ch] = self.adv[min(g, len(self.adv) - 1)]
+            units += self._cache[ch]
+        return units * size / self.upem
+
+
+def fit_caption(text: str, measure, what: str) -> tuple[int, list[str]]:
+    """(font size, lines): the first size in CAPTION_SIZES at which the caption wraps to at most
+    CAPTION_MAX_LINES lines, each (outline included) no wider than SAFE_W. "\\n" forces a break.
+    Refuses the storyboard instead of going below the smallest size: small text is what failed."""
+    paras = [" ".join(p.split()) for p in text.split("\n")]
+    paras = [p for p in paras if p]
+    for fs in CAPTION_SIZES:
+        fits = lambda s: measure(s, fs) + 2 * CAPTION_BORDER <= SAFE_W  # noqa: E731
+        lines: list[str] = []
+        ok = True
+        for para in paras:
+            cur = ""
+            for word in para.split(" "):
+                cand = f"{cur} {word}" if cur else word
+                if fits(cand):
+                    cur = cand
+                elif cur and fits(word):
+                    lines.append(cur)
+                    cur = word
+                else:
+                    ok = False
+                    break
+            if not ok:
+                break
+            lines.append(cur)
+        if ok and len(lines) <= CAPTION_MAX_LINES:
+            return fs, lines
+    widest = max((p for p in paras), key=lambda p: measure(p, CAPTION_SIZES[-1]), default="")
+    raise StoryboardError(f"{what}: does not fit in {CAPTION_MAX_LINES} lines of {SAFE_W}px at "
+                          f"{CAPTION_SIZES[-1]}px (widest line {widest!r} is "
+                          f"{measure(widest, CAPTION_SIZES[-1]) + 2 * CAPTION_BORDER:.0f}px); shorten it, "
+                          "the renderer never uses smaller text")
+
+
+def caption_block(n: int, pitch: int, band: tuple[int, int], what: str) -> int:
+    """Top y of an n-line caption block centred vertically in its band."""
+    block = n * pitch
+    if block > band[1] - band[0]:
+        raise StoryboardError(f"{what}: {n} lines need {block}px, the caption band has {band[1] - band[0]}px")
+    return band[0] + (band[1] - band[0] - block) // 2
+
+
 def image_ext(data: bytes) -> str | None:
     if data.startswith(b"\x89PNG\r\n\x1a\n"):
         return "png"
@@ -211,6 +376,11 @@ def validate(sb: dict, sb_path: pathlib.Path, repo: pathlib.Path) -> dict:
             raise StoryboardError(f"brand.{k} must be a #rrggbb colour")
         brand[k] = v
 
+    transition = sb.get("transition", "cut")
+    if transition not in ("cut", "xfade"):
+        raise StoryboardError('transition must be "cut" or "xfade"')
+    xfade = XFADE if transition == "xfade" else 0.0
+
     shots_in = sb.get("shots")
     if not (isinstance(shots_in, list) and 1 <= len(shots_in) <= 12):
         raise StoryboardError("shots must be a list of 1 to 12 shots")
@@ -219,29 +389,41 @@ def validate(sb: dict, sb_path: pathlib.Path, repo: pathlib.Path) -> dict:
         where = f"shots[{i}]"
         if not isinstance(s, dict):
             raise StoryboardError(f"{where} must be an object")
+        removed = sorted(k for k in s if k in REMOVED_SHOT_KEYS)
+        if removed:
+            raise StoryboardError(f"{where}: {removed} removed in renderer {RENDERER_VERSION} (r3): use crop, "
+                                  "caption_band and hook_visual (content/README.md)")
         check_keys(s, SHOT_KEYS, where)
         image = text_field(s.get("image"), f"{where}.image", 2000, True)
-        dur = number(s.get("duration", 3.0), f"{where}.duration", 1.0, 10.0)
-        text = text_field(s.get("text"), f"{where}.text", 140, False)
-        pos = s.get("text_position", "bottom")
-        if pos not in ("top", "middle", "bottom"):
-            raise StoryboardError(f"{where}.text_position must be top, middle or bottom")
-        fit = s.get("fit", "contain")
-        if fit not in ("contain", "cover"):
-            raise StoryboardError(f"{where}.fit must be contain or cover")
-        z = s.get("zoom") or {}
-        if not isinstance(z, dict):
-            raise StoryboardError(f"{where}.zoom must be an object {{from, to}}")
-        zf = number(z.get("from", 1.0), f"{where}.zoom.from", 1.0, 1.6)
-        zt = number(z.get("to", 1.06), f"{where}.zoom.to", 1.0, 1.6)
-        p = s.get("pan") or {}
-        if not isinstance(p, dict):
-            raise StoryboardError(f"{where}.pan must be an object {{from, to}}")
-        pf = point(p.get("from", [0.5, 0.5]), f"{where}.pan.from")
-        pt = point(p.get("to", list(pf)), f"{where}.pan.to")
-        lines = wrap(text, CAPTION_WRAP, MAX_LINES, f"{where}.text") if text else []
-        shots.append({"image": image, "duration": dur, "lines": lines, "text": text,
-                      "position": pos, "fit": fit, "zoom": (zf, zt), "pan": (pf, pt)})
+        dur = number(s.get("duration", 2.0), f"{where}.duration", 1.0, 10.0)
+        text = text_field(s.get("text"), f"{where}.text", 140, i == 0)  # shot 1 must carry the hook
+        band = s.get("caption_band", "top")
+        if band not in BANDS:
+            raise StoryboardError(f"{where}.caption_band must be top or bottom")
+        crop = s.get("crop")
+        if crop is None:
+            if is_store_screenshot(image):
+                raise StoryboardError(f"{where}.crop is required for App Store screenshots (mzstatic.com): "
+                                      "[x0, y0, x1, y1], 0..1, the phone screen only, below the store headline")
+            crop = [0.0, 0.0, 1.0, 1.0]
+        if not (isinstance(crop, list) and len(crop) == 4):
+            raise StoryboardError(f"{where}.crop must be [x0, y0, x1, y1] with values 0..1")
+        x0, y0, x1, y1 = (number(v, f"{where}.crop[{k}]", 0, 1) for k, v in enumerate(crop))
+        if x1 - x0 < 0.05 or y1 - y0 < 0.05:
+            raise StoryboardError(f"{where}.crop must have x1 > x0 and y1 > y0 (at least 0.05 apart)")
+        hook = s.get("hook_visual")
+        if hook is not None and i != 0:
+            raise StoryboardError(f"{where}.hook_visual is only allowed on shot 1")
+        if i == 0:
+            hook = hook or "blur"
+            if hook not in ("blur", "sharp"):
+                raise StoryboardError(f'{where}.hook_visual must be "blur" or "sharp"')
+            if hook == "blur" and dur < 1.5:
+                raise StoryboardError(f"{where}.duration must be at least 1.5 s with hook_visual blur (sharp from 1.5 s)")
+        cap_band, area = shot_layout(bool(text), band)
+        shots.append({"image": image, "duration": dur, "text": text, "band_name": band,
+                      "band": cap_band, "area": area, "crop": (x0, y0, x1, y1), "hook_visual": hook,
+                      "lines": [], "fs": 0})  # lines and fs are fitted in pixels once the font is known
 
     e = sb.get("end_card")
     if not isinstance(e, dict):
@@ -264,13 +446,14 @@ def validate(sb: dict, sb_path: pathlib.Path, repo: pathlib.Path) -> dict:
             text_field(music.get(k), f"music.{k}", 500, True)
         # Royalty-free music only, with credit and licence recorded; local files only.
 
-    total = sum(s["duration"] for s in shots) + end["duration"] - XFADE * len(shots)
+    total = sum(s["duration"] for s in shots) + end["duration"] - xfade * len(shots)
     if not 5.0 <= total <= 60.0:
         raise StoryboardError(f"total duration {total:.1f}s must be between 5 and 60 seconds")
 
     all_text = " ".join([s["text"] for s in shots] + [e.get("app_name") or "", e.get("store_line") or "", e.get("url_line") or ""])
     return {"app": app, "id": sid, "lang": sb.get("lang", "en"), "brand": brand, "shots": shots,
-            "end": end, "music": music, "total": total, "rtl": bool(RTL.search(all_text))}
+            "end": end, "music": music, "total": total, "rtl": bool(RTL.search(all_text)),
+            "transition": transition, "xfade": xfade}
 
 
 # --------------------------------------------------------------------------- inputs
@@ -471,17 +654,25 @@ class RtlText:
         raise StoryboardError(f"{what}: no installed font has every character of {line!r}; "
                               "remove the unsupported characters")
 
-    def ink_box(self, f, line: str, direction: str) -> tuple[int, int, int, int]:
+    def ink_box(self, f, line: str, direction: str, stroke: int = 0) -> tuple[int, int, int, int]:
         d = self.ImageDraw.Draw(self.Image.new("L", (1, 1)))
         return tuple(int(v) for v in d.textbbox((0, 0), line, font=f, anchor="ls", direction=direction,
-                                                 language=self.language if direction == "rtl" else None))
+                                                 language=self.language if direction == "rtl" else None,
+                                                 stroke_width=stroke))
 
     def write_png(self, path: pathlib.Path, line: str, f, direction: str, size: tuple[int, int],
-                  baseline: tuple[int, int], fill: tuple[int, int, int], box: tuple[int, int, int] | None = None) -> None:
+                  baseline: tuple[int, int], fill: tuple[int, int, int], box: tuple[int, int, int] | None = None,
+                  stroke: int = 0, shadow_y: int = 0) -> None:
         # Text layer starts as the text colour at alpha 0, so antialiased edges carry no dark fringe.
+        kw = dict(font=f, anchor="ls", direction=direction, language=self.language if direction == "rtl" else None)
         layer = self.Image.new("RGBA", size, fill + (0,))
-        self.ImageDraw.Draw(layer).text(baseline, line, font=f, fill=fill + (255,), anchor="ls", direction=direction,
-                                        language=self.language if direction == "rtl" else None)
+        self.ImageDraw.Draw(layer).text(baseline, line, fill=fill + (255,), stroke_width=stroke,
+                                        stroke_fill=(0, 0, 0, 255), **kw)
+        if shadow_y:  # r3 caption: soft black shadow (60%) under the outlined text
+            shade = self.Image.new("RGBA", size, (0, 0, 0, 0))
+            self.ImageDraw.Draw(shade).text((baseline[0], baseline[1] + shadow_y), line, fill=(0, 0, 0, 153),
+                                            stroke_width=stroke, stroke_fill=(0, 0, 0, 153), **kw)
+            layer = self.Image.alpha_composite(shade, layer)
         if box is not None:
             layer = self.Image.alpha_composite(self.Image.new("RGBA", size, box + (CAPTION_BOX_ALPHA,)), layer)
         layer.save(path, format="PNG")
@@ -522,39 +713,31 @@ def overlay_graph(head: list[str], items: list[dict], tail: list[str]) -> tuple[
     return inputs, ";".join(parts)
 
 
-def rtl_caption_items(lines: list[str], position: str, rt: RtlText, brand: dict, work: pathlib.Path, tag: str) -> list[dict]:
-    """Caption lines as PNGs (box included), placed like the drawtext captions: centred in the
-    safe area, box top = text top - CAPTION_BW, fade-in min(1, t/0.35)."""
-    if not lines:
+def rtl_caption_items(lines: list[str], fs: int, band: tuple[int, int] | None, rt: RtlText,
+                      work: pathlib.Path, tag: str) -> list[dict]:
+    """r3 caption lines as transparent PNGs: white, black outline and shadow, no box, centred in
+    the safe area and vertically in the caption band (same layout as caption_filters)."""
+    if not lines or band is None:
         return []
     shaped = []
     for li, line in enumerate(lines):
-        f, direction = rt.pick(line, CAPTION_FS, f"shot {tag} caption line {li + 1}")
-        shaped.append((line, f, direction, rt.ink_box(f, line, direction)))
-    asc = max(1, max(-bb[1] for *_, bb in shaped))   # same box height for every line of the block
+        f, direction = rt.pick(line, fs, f"shot {tag} caption line {li + 1}")
+        shaped.append((line, f, direction, rt.ink_box(f, line, direction, stroke=CAPTION_BORDER)))
+    asc = max(1, max(-bb[1] for *_, bb in shaped))   # same line box for every line of the block
     desc = max(0, max(bb[3] for *_, bb in shaped))
-    box_h = asc + desc + 2 * CAPTION_BW
-    pitch = max(CAPTION_PITCH, box_h + 8)             # Arabic ascenders/descenders: never overlap boxes
-    n = len(lines)
-    block = n * pitch
-    if position == "top":
-        y0 = SAFE_T + CAPTION_BW
-    elif position == "middle":
-        y0 = (H - block) // 2
-    else:
-        y0 = H - SAFE_B - block
-    max_w = W - SAFE_L - SAFE_R
+    pitch = max(round(fs * CAPTION_LEADING), asc + desc + 8)  # Arabic ascenders/descenders: no overlap
+    y0 = caption_block(len(lines), pitch, band, f"shot {tag} caption")
     items = []
     for li, (line, f, direction, (l, t, r, b)) in enumerate(shaped):
-        box_w = (r - l) + 2 * CAPTION_BW
-        if box_w > max_w:
-            raise StoryboardError(f"shot {tag} caption line {li + 1} is {box_w}px wide with its box "
-                                  f"(safe area {max_w}px); shorten it")
+        if r - l > SAFE_W:
+            raise StoryboardError(f"shot {tag} caption line {li + 1} is {r - l}px wide with its outline "
+                                  f"(safe area {SAFE_W}px); shorten it")
+        w_, h_ = (r - l) + 2 * END_PAD, asc + desc + CAPTION_SHADOW_Y + 2 * END_PAD
         png = work / f"cap-{tag}-{li}.png"
-        rt.write_png(png, line, f, direction, (box_w, box_h), (CAPTION_BW - l, CAPTION_BW + asc),
-                     hex_rgb(brand["text"]), box=hex_rgb(brand["caption_bg"]))
-        items.append({"png": png, "x": max(SAFE_L, CX - box_w // 2), "y": y0 - CAPTION_BW + li * pitch,
-                      "fade_st": 0.0, "fade_d": 0.35})
+        rt.write_png(png, line, f, direction, (w_, h_), (END_PAD - l, END_PAD + asc),
+                     hex_rgb(CAPTION_COLOR), stroke=CAPTION_BORDER, shadow_y=CAPTION_SHADOW_Y)
+        items.append({"png": png, "x": max(SAFE_L, CX - (r - l) // 2) - END_PAD,
+                      "y": y0 + li * pitch - END_PAD, "fade_st": 0.0, "fade_d": 0.04})
     return items
 
 
@@ -616,11 +799,12 @@ def render_end_card_rtl(end: dict, work: pathlib.Path, brand: dict, rt: RtlText)
 # --------------------------------------------------------------------------- rendering
 
 def drawtext(font: str, textfile: pathlib.Path, fs: int, color: str, x: str, y: int,
-             box: str | None = None, alpha: str | None = None) -> str:
+             outline: bool = False, alpha: str | None = None) -> str:
     parts = [f"fontfile={font}", f"textfile={textfile}", "expansion=none",
              f"fontsize={fs}", f"fontcolor={color}", f"x='{x}'", f"y={y}"]
-    if box:
-        parts += ["box=1", f"boxcolor={box}", f"boxborderw={CAPTION_BW}"]
+    if outline:  # r3 caption style: black outline + soft shadow, no box
+        parts += [f"borderw={CAPTION_BORDER}", "bordercolor=black",
+                  "shadowx=0", f"shadowy={CAPTION_SHADOW_Y}", "shadowcolor=black@0.6"]
     if alpha:
         parts.append(f"alpha='{alpha}'")
     return "drawtext=" + ":".join(parts)
@@ -631,52 +815,46 @@ def write_text(path: pathlib.Path, text: str) -> pathlib.Path:
     return path
 
 
-def caption_filters(lines: list[str], position: str, font: str, brand: dict, work: pathlib.Path, tag: str) -> list[str]:
-    if not lines:
+def caption_filters(lines: list[str], fs: int, band: tuple[int, int] | None, font: str,
+                    work: pathlib.Path, tag: str) -> list[str]:
+    """r3 captions with drawtext: white bold, outlined, centred in the safe area and vertically in
+    the caption band. No fade: the hook must be fully readable in the 0.3 s contact-sheet cell."""
+    if not lines or band is None:
         return []
-    n = len(lines)
-    block = n * CAPTION_PITCH
-    if position == "top":
-        y0 = SAFE_T + CAPTION_BW
-    elif position == "middle":
-        y0 = (H - block) // 2
-    else:
-        y0 = H - SAFE_B - block
+    pitch = round(fs * CAPTION_LEADING)
+    y0 = caption_block(len(lines), pitch, band, f"shot {tag} caption")
     out = []
     for li, line in enumerate(lines):
         tf = write_text(work / f"cap-{tag}-{li}.txt", line)
-        out.append(drawtext(font, tf, CAPTION_FS, ffcolor(brand["text"]),
-                            f"max({SAFE_L + CAPTION_BW},{CX}-text_w/2)", y0 + li * CAPTION_PITCH,
-                            box=ffcolor(brand["caption_bg"], 0.85), alpha="min(1,t/0.35)"))
+        out.append(drawtext(font, tf, fs, ffcolor(CAPTION_COLOR),
+                            f"max({SAFE_L},{CX}-text_w/2)", y0 + li * pitch, outline=True))
     return out
 
 
 def render_shot(i: int, shot: dict, img: pathlib.Path, work: pathlib.Path, font: str, brand: dict,
                 rtl: RtlText | None = None) -> tuple[pathlib.Path, float]:
-    sw, sh = W * SS, H * SS
+    # Still = the cropped source placed with `contain` in the image area on solid brand.bg
+    # (no blurred backdrop: a blurred store screenshot still shows headline shapes).
+    ax, ay, aw, ah = shot["area"]
+    sw, sh = aw * SS, ah * SS
+    x0, y0, x1, y1 = shot["crop"]
+    bg = ffcolor(brand["bg"])
     still = work / f"still-{i}.png"
-    if shot["fit"] == "cover":
-        fg = f"scale={sw}:{sh}:force_original_aspect_ratio=increase:flags=lanczos,crop={sw}:{sh}"
-    else:
-        fg = f"scale={sw}:{sh}:force_original_aspect_ratio=decrease:flags=lanczos"
-    fc = (f"[0:v]format=rgb24,split=2[a][b];"
-          f"[a]scale={sw}:{sh}:force_original_aspect_ratio=increase:flags=bilinear,crop={sw}:{sh},"
-          f"boxblur=40:2,eq=brightness=-0.15:saturation=0.85[bg];"
-          f"[b]{fg}[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2,format=rgb24[out]")
+    vf_still = (f"format=rgb24,crop=w=iw*{x1 - x0:.5f}:h=ih*{y1 - y0:.5f}:x=iw*{x0:.5f}:y=ih*{y0:.5f},"
+                f"scale={sw}:{sh}:force_original_aspect_ratio=decrease:flags=lanczos,"
+                f"pad={sw}:{sh}:(ow-iw)/2:(oh-ih)/2:color={bg},format=rgb24")
     run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-i", str(img),
-         "-filter_complex", fc, "-map", "[out]", "-frames:v", "1", str(still)])
+         "-vf", vf_still, "-frames:v", "1", str(still)])
 
+    # Hard cut in, 0.25 s punch-in 1.00 -> 1.06 around the centre, then hold (no Ken Burns drift).
     n = max(2, round(shot["duration"] * FPS))
-    d = n - 1
-    ease = f"(on/{d})*(on/{d})*(3-2*(on/{d}))"  # smoothstep: gentle start and stop
-    zf, zt = shot["zoom"]
-    (fx0, fy0), (fx1, fy1) = shot["pan"]
-    z = f"{zf:.5f}+({zt - zf:.5f})*{ease}"
-    x = f"(iw-iw/zoom)*({fx0:.5f}+({fx1 - fx0:.5f})*{ease})"
-    y = f"(ih-ih/zoom)*({fy0:.5f}+({fy1 - fy0:.5f})*{ease})"
-    vf = [f"zoompan=z='{z}':x='{x}':y='{y}':d={n}:s={W}x{H}:fps={FPS}", "setsar=1"]
+    z = f"1+{PUNCH_ZOOM - 1:.4f}*min(1,on/{PUNCH_S * FPS:g})"
+    vf = [f"zoompan=z='{z}':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2':d={n}:s={aw}x{ah}:fps={FPS}", "setsar=1"]
+    if shot["hook_visual"] == "blur":
+        vf += HOOK_BLUR  # nothing in the image is readable in the 0.3 s hook frame
+    vf.append(f"pad={W}:{H}:{ax}:{ay}:color={bg}")  # the caption band is this solid brand.bg
     if rtl is not None:  # right-to-left only: shaped caption PNGs composited with overlay
-        items = rtl_caption_items(shot["lines"], shot["position"], rtl, brand, work, str(i))
+        items = rtl_caption_items(shot["lines"], shot["fs"], shot["band"], rtl, work, str(i))
         inputs, graph = overlay_graph(vf, items, ["format=yuv420p"])
         clip = work / f"clip-{i}.mp4"
         run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-i", str(still)] + inputs
@@ -684,7 +862,7 @@ def render_shot(i: int, shot: dict, img: pathlib.Path, work: pathlib.Path, font:
                "-frames:v", str(n), "-r", str(FPS), "-c:v", "libx264", "-preset", "veryfast", "-crf", "12",
                "-pix_fmt", "yuv420p", str(clip)])
         return clip, n / FPS
-    vf += caption_filters(shot["lines"], shot["position"], font, brand, work, str(i))
+    vf += caption_filters(shot["lines"], shot["fs"], shot["band"], font, work, str(i))
     vf.append("format=yuv420p")
     clip = work / f"clip-{i}.mp4"
     run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-i", str(still), "-vf", ",".join(vf),
@@ -732,7 +910,8 @@ def render_end_card(end: dict, work: pathlib.Path, font: str, brand: dict,
     return clip, n / FPS
 
 
-def assemble(clips: list[tuple[pathlib.Path, float]], music: pathlib.Path | None, out: pathlib.Path) -> tuple[float, int, int]:
+def assemble(clips: list[tuple[pathlib.Path, float]], music: pathlib.Path | None, out: pathlib.Path,
+             xfade: float = 0.0) -> tuple[float, int, int]:
     cmd = ["ffmpeg", "-hide_banner", "-loglevel", "error", "-y"]
     for c, _ in clips:
         cmd += ["-i", str(c)]
@@ -741,11 +920,15 @@ def assemble(clips: list[tuple[pathlib.Path, float]], music: pathlib.Path | None
     else:
         cmd += ["-f", "lavfi", "-i", "anullsrc=r=44100:cl=stereo"]  # silent track: some apps reject video-only files
     fc = [f"[{k}:v]settb=AVTB,fps={FPS},format=yuv420p[s{k}]" for k in range(len(clips))]
-    prev, acc = "s0", clips[0][1]
-    for k in range(1, len(clips)):
-        fc.append(f"[{prev}][s{k}]xfade=transition=fade:duration={XFADE}:offset={acc - XFADE:.4f}[x{k}]")
-        prev = f"x{k}"
-        acc += clips[k][1] - XFADE
+    if xfade > 0:  # "transition": "xfade"
+        prev, acc = "s0", clips[0][1]
+        for k in range(1, len(clips)):
+            fc.append(f"[{prev}][s{k}]xfade=transition=fade:duration={xfade}:offset={acc - xfade:.4f}[x{k}]")
+            prev = f"x{k}"
+            acc += clips[k][1] - xfade
+    else:  # "transition": "cut" (default): hard cuts
+        fc.append("".join(f"[s{k}]" for k in range(len(clips))) + f"concat=n={len(clips)}:v=1:a=0[vcat]")
+        prev, acc = "vcat", sum(d for _, d in clips)
     total = acc
     a = len(clips)
     if music:
@@ -795,8 +978,29 @@ def verify(path: pathlib.Path, total: float) -> dict:
     return {"width": W, "height": H, "fps": FPS, "duration_s": round(dur, 3), "video_codec": v.get("codec_name")}
 
 
+def write_sheet(mp4: pathlib.Path, spec: dict, posters: pathlib.Path) -> str:
+    """Contact sheet for one clip (contact_sheet.py, same folder) into the report's posters/ folder,
+    next to the poster copy, so the ci-results publish step carries it. Missing sheet = render error."""
+    here = str(pathlib.Path(__file__).resolve().parent)
+    if here not in sys.path:  # `python3 -I` does not put the script's folder on sys.path
+        sys.path.insert(0, here)
+    import contact_sheet  # noqa: E402  (repo file next to render.py)
+
+    name = f"{spec['app']}-{spec['id']}.contact.png"
+    out = posters / name
+    durations = [max(2, round(s["duration"] * FPS)) / FPS for s in spec["shots"]]  # real clip lengths
+    end_s = max(2, round(spec["end"]["duration"] * FPS)) / FPS
+    try:
+        contact_sheet.write_contact_sheet(mp4, durations, out, xfade=spec["xfade"], end_card=end_s)
+    except Exception as exc:
+        raise RuntimeError(f"contact sheet failed: {exc}")
+    if not out.is_file() or out.stat().st_size == 0:
+        raise RuntimeError(f"contact sheet missing after render: {name}")
+    return name
+
+
 def render_storyboard(sb_path: pathlib.Path, repo: pathlib.Path, work_root: pathlib.Path, force: bool,
-                      font_override: str | None, shaping: bool, branch: str) -> dict:
+                      font_override: str | None, shaping: bool, branch: str, posters: pathlib.Path) -> dict:
     raw = sb_path.read_bytes()
     sb_sha = sha256_bytes(raw)
     try:
@@ -809,15 +1013,25 @@ def render_storyboard(sb_path: pathlib.Path, repo: pathlib.Path, work_root: path
     mp4, jpg, meta_path = media / f"{sid}.mp4", media / f"{sid}.jpg", media / f"{sid}.json"
     result = {"app": app, "id": sid, "storyboard": sb_path.relative_to(repo).as_posix(),
               "video": f"media/{app}/{sid}.mp4", "poster": f"media/{app}/{sid}.jpg"}
+    screens = repo / "content" / app / "screens"
+    warnings = []
+    if screens.is_dir() and any(screens.glob("*.png")) and any(is_store_screenshot(s["image"]) for s in spec["shots"]):
+        warnings.append(f"uses App Store screenshots although content/{app}/screens/ exists; prefer the clean in-app captures")
+    if warnings:
+        result["warnings"] = warnings
 
     if not force and mp4.exists() and jpg.exists() and meta_path.exists():
         try:
             old = json.loads(meta_path.read_text(encoding="utf-8"))
-            if old.get("storyboard_sha256") == sb_sha and old.get("renderer_version") == renderer_version(spec["rtl"]):
-                result.update(status="unchanged", size_bytes=mp4.stat().st_size, duration_s=old.get("output", {}).get("duration_s"))
-                return result
+            cached = (old.get("storyboard_sha256") == sb_sha
+                      and old.get("renderer_version") == renderer_version(spec["rtl"]))
         except (ValueError, OSError):
-            pass
+            cached = False
+        if cached:  # still write this run's contact sheet: every review looks at every clip
+            result.update(status="unchanged", size_bytes=mp4.stat().st_size,
+                          duration_s=old.get("output", {}).get("duration_s"),
+                          contact_sheet=write_sheet(mp4, spec, posters))
+            return result
 
     rtl_text = None
     if spec["rtl"]:
@@ -829,6 +1043,19 @@ def render_storyboard(sb_path: pathlib.Path, repo: pathlib.Path, work_root: path
             raise StoryboardError("right-to-left text needs Pillow with libraqm, or ffmpeg drawtext with text shaping "
                                   "(harfbuzz); this runner has neither, so Arabic letters would render unjoined")
     font = find_font(spec["rtl"], font_override)
+
+    # Fit every caption in pixels before any download or encode (2 lines max, 96 -> 88 -> 80 px).
+    if rtl_text is not None:
+        def measure(line: str, fs: int) -> float:
+            f, direction = rtl_text.pick(line, fs, "caption")
+            l, _, r, _ = rtl_text.ink_box(f, line, direction)
+            return r - l
+    else:
+        measure = FontMetrics(font).width
+    for i, shot in enumerate(spec["shots"]):
+        if shot["text"]:
+            shot["fs"], shot["lines"] = fit_caption(shot["text"], measure, f"shots[{i}].text")
+
     work = work_root / f"{app}-{sid}"
     if work.exists():
         shutil.rmtree(work)
@@ -851,10 +1078,10 @@ def render_storyboard(sb_path: pathlib.Path, repo: pathlib.Path, work_root: path
         music_rec["sha256"] = msha
 
     out = work / "out.mp4"
-    total, size, crf = assemble(clips, music_file, out)
+    total, size, crf = assemble(clips, music_file, out, spec["xfade"])
     output = verify(out, total)
     poster = work / "poster.jpg"
-    t_poster = min(spec["shots"][0]["duration"] * 0.6, 2.0)
+    t_poster = max(0.3, clips[0][1] - 0.2)  # end of the hook shot: caption on, hook image sharp
     run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-ss", f"{t_poster:.3f}", "-i", str(out),
          "-frames:v", "1", "-q:v", "3", str(poster)])
 
@@ -862,6 +1089,7 @@ def render_storyboard(sb_path: pathlib.Path, repo: pathlib.Path, work_root: path
     shutil.move(str(out), mp4)
     shutil.move(str(poster), jpg)
     output.update(size_bytes=size, crf=crf, poster_bytes=jpg.stat().st_size)
+    sheet = write_sheet(mp4, spec, posters)  # before the record: no sheet = no cache entry, re-render next run
     meta = {
         "app": app, "id": sid, "lang": spec["lang"],
         "storyboard": result["storyboard"], "storyboard_sha256": sb_sha,
@@ -870,7 +1098,13 @@ def render_storyboard(sb_path: pathlib.Path, repo: pathlib.Path, work_root: path
         "rendered_from_branch": branch,
         "font": os.path.basename(font),
         "output": output,
-        "shots": [{"source": s, "duration_s": sh["duration"], "text": sh["text"]} for s, sh in zip(sources, spec["shots"])],
+        "transition": spec["transition"],
+        "contact_sheet": sheet,  # in ci-results/render-shorts/<branch>/posters/
+        "warnings": warnings,
+        "shots": [{"source": s, "duration_s": sh["duration"], "text": sh["text"], "crop": list(sh["crop"]),
+                   "caption_band": sh["band_name"] if sh["text"] else None, "caption_px": sh["fs"] or None,
+                   "caption_lines": sh["lines"], "hook_visual": sh["hook_visual"]}
+                  for s, sh in zip(sources, spec["shots"])],
         "end_card": {"app_name": spec["end"]["app_name"], "store_line": spec["end"]["store_line"]},
         "music": music_rec,  # null = silent track, no music
         "site_url": f"{SITE_BASE}/media/{app}/{sid}.mp4",
@@ -882,7 +1116,7 @@ def render_storyboard(sb_path: pathlib.Path, repo: pathlib.Path, work_root: path
             meta["fonts"] = rtl_text.used
     meta_path.write_text(json.dumps(meta, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     shutil.rmtree(work, ignore_errors=True)
-    result.update(status="rendered", size_bytes=size, duration_s=output["duration_s"])
+    result.update(status="rendered", size_bytes=size, duration_s=output["duration_s"], contact_sheet=sheet)
     return result
 
 
@@ -915,6 +1149,8 @@ def main() -> int:
     boards = sorted(content.rglob("storyboard.json")) if content.is_dir() else []
     shaping = drawtext_supports_shaping()
     log(f"render-shorts v{RENDERER_VERSION}: {len(boards)} storyboard(s); drawtext text shaping: {shaping}")
+    posters = report / "posters"  # poster copies and contact sheets, published to ci-results
+    posters.mkdir(exist_ok=True)
 
     results, seen = [], {}
     for sb_path in boards:
@@ -933,7 +1169,7 @@ def main() -> int:
                 raise StoryboardError(f"duplicate app/id {key[0]}/{key[1]} (also in {seen[key]})")
             if key:
                 seen[key] = rel
-            r = render_storyboard(sb_path, repo, work_root, args.force, args.font, shaping, args.branch)
+            r = render_storyboard(sb_path, repo, work_root, args.force, args.font, shaping, args.branch, posters)
             log(f"  {r['status']}: {r['video']} ({r.get('size_bytes', 0)} bytes, {r.get('duration_s')}s)")
         except StoryboardError as exc:
             r = {"storyboard": rel, "status": "invalid", "error": str(exc)}
@@ -944,8 +1180,6 @@ def main() -> int:
         results.append(r)
 
     # Report for the workflow summary and ci-results.
-    posters = report / "posters"
-    posters.mkdir(exist_ok=True)
     rows = []
     for r in results:
         if r["status"] in ("rendered", "unchanged"):
@@ -953,10 +1187,12 @@ def main() -> int:
             if src.exists():
                 shutil.copyfile(src, posters / f"{r['app']}-{r['id']}.jpg")
             raw = (f"https://raw.githubusercontent.com/{REPO_SLUG}/{args.branch}/{r['video']}" if args.branch else "")
+            warn = "; ".join(r.get("warnings", [])).replace("|", "/")
             rows.append(f"| {r['status']} | `{r['storyboard']}` | {r.get('duration_s')} s | "
-                        f"{r.get('size_bytes', 0) / 1048576:.2f} MB | {SITE_BASE}/{r['video']} | {raw} |")
+                        f"{r.get('size_bytes', 0) / 1048576:.2f} MB | [poster](posters/{r['app']}-{r['id']}.jpg) · "
+                        f"[contact sheet](posters/{r['contact_sheet']}) | {SITE_BASE}/{r['video']} | {raw} | {warn} |")
         else:
-            rows.append(f"| **{r['status']}** | `{r['storyboard']}` | | | {r.get('error', '').replace('|', '/')[:300]} | |")
+            rows.append(f"| **{r['status']}** | `{r['storyboard']}` | | | | {r.get('error', '').replace('|', '/')[:300]} | | |")
     ok = all(r["status"] in ("rendered", "unchanged") for r in results)
     body = ["## render-shorts", "",
             f"- Storyboards: {len(results)}; rendered {sum(r['status'] == 'rendered' for r in results)}, "
@@ -965,8 +1201,9 @@ def main() -> int:
             f"- Result: {'success' if ok else 'failure'}",
             "- Site URLs go live only after the branch is integrated into `operator/pages`; "
             "until then use the branch (raw) URL.", "",
-            "| Status | Storyboard | Duration | Size | Site URL (after integrate) | Branch URL |",
-            "|---|---|---|---|---|---|"] + rows + [""]
+            "- Review: judge each clip on its contact sheet by `content/REVIEW-RULE.md` (never on the poster alone).", "",
+            "| Status | Storyboard | Duration | Size | Review images | Site URL (after integrate) | Branch URL | Warnings |",
+            "|---|---|---|---|---|---|---|---|"] + rows + [""]
     (report / "body.md").write_text("\n".join(body), encoding="utf-8")
     (report / "report.json").write_text(json.dumps({"renderer_version": RENDERER_VERSION, "ok": ok,
                                                     "results": results}, indent=2, ensure_ascii=False) + "\n",

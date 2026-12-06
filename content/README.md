@@ -11,9 +11,13 @@ by a manual run. Output, committed back to the same branch:
 After the poster design review passes and the branch is integrated into `operator/pages`, the
 video is at `https://kokolabs-dev.github.io/media/<app>/<id>.mp4`. Before that, both PCs can fetch
 it from `https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/<branch>/media/<app>/<id>.mp4`.
-Summary and posters per run: `operator/ci-results` → `ci-results/render-shorts/<branch with / as ->/`.
+Summary, posters and contact sheets per run: `operator/ci-results` → `ci-results/render-shorts/<branch with / as ->/`
+(`posters/<app>-<id>.jpg` and `posters/<app>-<id>.contact.png`).
 
-## Format (schema 1)
+**Review: every clip is judged on its contact sheet by [REVIEW-RULE.md](REVIEW-RULE.md).** That rule
+replaces any older pass/fail wording; a clip passes only if every cell passes, and a missing sheet is a FAIL.
+
+## Format (schema 1, renderer 2 / r3)
 
 ```json
 {
@@ -22,18 +26,22 @@ Summary and posters per run: `operator/ci-results` → `ci-results/render-shorts
   "id": "mm-hook-asr-001",           // unique, lowercase slug; becomes the file name
   "lang": "en",
   "notes": "free text: sources, angle, what the review should check",
-  "brand": { "bg": "#1c1917", "accent": "#c2410c", "caption_bg": "#111111", "text": "#ffffff", "muted": "#e7e5e4" },
+  "brand": { "bg": "#1c1917", "accent": "#c2410c", "text": "#ffffff", "muted": "#e7e5e4" },
+  "transition": "cut",                       // cut (default) | xfade (0.3 s crossfade)
   "shots": [
     {
-      "image": "screens/prayer-times.png",   // relative to the storyboard, "/content/..." from the repo root,
-                                             // or https on is*-ssl.mzstatic.com, kokolabs-dev.github.io,
-                                             // raw.githubusercontent.com/kokolabs-dev/... (nothing else)
-      "duration": 3.0,                       // 1 to 10 s
-      "text": "Missed Asr again?",           // optional, max 140 chars; wrapped at 22 chars, max 4 lines; "\n" forces a break
-      "text_position": "bottom",             // top | middle | bottom (all inside the safe area)
-      "fit": "contain",                      // contain (whole screenshot on a blurred backdrop) | cover (fills, crops)
-      "zoom": { "from": 1.0, "to": 1.06 },   // 1.0 to 1.6, eased
-      "pan":  { "from": [0.5, 0.5], "to": [0.5, 0.4] }  // focus point 0..1; only visible when zoom > 1
+      "image": "screens/prayer-times.png",   // preferred: content/<app>/screens/*.png (clean in-app captures, demo data);
+                                             // also "/content/..." from the repo root, or https on is*-ssl.mzstatic.com,
+                                             // kokolabs-dev.github.io, raw.githubusercontent.com/kokolabs-dev/...
+      "crop": [0.06, 0.26, 0.94, 0.96],      // [x0, y0, x1, y1], 0..1, applied first; REQUIRED for mzstatic.com store
+                                             // screenshots: phone screen only, below the store headline
+      "duration": 2.0,                       // 1 to 10 s; aim for 1.5-2.5 s
+      "text": "Missed Asr again?",           // required on shot 1 (the hook); max 2 lines measured in pixels
+                                             // (880 px) at 96, 88 or 80 px; never smaller: too long = refused
+      "caption_band": "top",                 // top (y 220-620) | bottom (y 1000-1440): a solid brand.bg band;
+                                             // the image sits beside it, so the caption never covers UI
+      "hook_visual": "blur"                  // shot 1 only: blur (default; image unreadable until 1.2 s) |
+                                             // sharp (only for a text-free crop, proven by the contact sheet)
     }
   ],
   "end_card": { "app_name": "MishMish", "store_line": "Prayer tracker on the App Store and Google Play", "url_line": "", "duration": 2.5 },
@@ -46,15 +54,20 @@ Summary and posters per run: `operator/ci-results` → `ci-results/render-shorts
 Rules the renderer enforces: 1 to 12 shots, total 5 to 60 s, known keys only (keys starting with `_`
 are ignored), colours as `#rrggbb`, images PNG/JPEG/WebP under 20 MB, music only as a local file with
 credit, licence and source. Arabic or other right-to-left text is shaped with Pillow + libraqm
-(captions and end-card text become transparent PNGs, composited with the same position, box and
-fade). If the runner has neither raqm nor ffmpeg drawtext text shaping, the storyboard is refused
+(captions and end-card text become transparent PNGs, composited with the same band, outline and
+position as Latin captions). If the runner has neither raqm nor ffmpeg drawtext text shaping, the storyboard is refused
 (unjoined letters) rather than rendered wrong. Arabic lines use Noto Sans Arabic Bold; lines
 without Arabic letters (app name, URL) use Noto Sans Bold. A line that no installed font fully
 covers, is wider than the safe area, or would overlap another end-card line is refused.
 
-Layout: captions are white bold sans-serif (Noto Sans) on an 85% dark box, centred in the safe area
-(60 px left, 140 px right for the like/share buttons, 220 px top, 480 px bottom for the caption bar).
-Shots crossfade (0.3 s). The end card shows the app name, an orange bar and the store line.
+Layout (renderer 2 / r3): every shot is a split frame: a solid `brand.bg` caption band plus an image
+area holding the cropped image with `contain` on solid `brand.bg` (no blurred backdrop), all inside
+the safe area (60 px left, 140 px right for the like/share buttons, 220 px top, 480 px bottom for the
+caption bar). Captions are white Noto Sans Bold with a 6 px black outline and a soft shadow, no box.
+Hard cuts; each shot opens with a 0.25 s punch-in (1.00 → 1.06) and then holds. Shot 1's image is
+blurred until 1.2 s and sharp from 1.5 s, so only the hook caption is readable in the 0.3 s frame.
+The end card shows the app name, an orange bar and the store line. Removed in renderer 2 and refused:
+`text_position`, `zoom`, `pan`, `fit` (over-image captions and Ken Burns drift).
 
 ## Per-post tracking link (`_tracking`)
 
@@ -82,4 +95,5 @@ token (App Analytics → Campaigns). Cross-posts of the same file get their own 
 - Every caption must be true of the live app. No "free" where a subscription is required, no invented
   numbers or testimonials, no first-person stories that did not happen.
 - No music unless royalty-free and credited in the storyboard.
-- Rendering is not posting. Posting is done by the operator lanes after the poster design review.
+- Rendering is not posting. Posting is done by the operator lanes after the contact-sheet review
+  ([REVIEW-RULE.md](REVIEW-RULE.md)) passes.

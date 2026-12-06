@@ -1,0 +1,70 @@
+{
+  "app": "mishmish",
+  "id": "mm-fr-001",
+  "lang": "fr",
+  "storyboard": "content/mishmish/mm-fr-001/storyboard.json",
+  "storyboard_sha256": "6a5dd12663765cb8c13ea1a10b72e030aafbcfbf2164f67535a72f6f443ed88f",
+  "renderer_version": "1",
+  "rendered_at_utc": "2026-12-06T13:26:26Z",
+  "rendered_from_branch": "operator/content-render-batch1-2026-12-06",
+  "font": "NotoSans-Bold.ttf",
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_s": 16.7,
+    "video_codec": "h264",
+    "size_bytes": 4692097,
+    "crf": 21,
+    "poster_bytes": 153951
+  },
+  "shots": [
+    {
+      "source": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/8b/f4/5d8bf444-295d-03be-b09b-9e408a0e3757/MM-baseline-fr-iphone-03-companion-room.png/1290x2796bb.jpg",
+        "sha256": "a28d965c103a7b6bde1c24b817227c043e1c22bf95c4ae5cea36c4646f21016b"
+      },
+      "duration_s": 3.4,
+      "text": "Une appli de prière avec un petit chat à tes côtés"
+    },
+    {
+      "source": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/8b/f4/5d8bf444-295d-03be-b09b-9e408a0e3757/MM-baseline-fr-iphone-03-companion-room.png/1290x2796bb.jpg",
+        "sha256": "a28d965c103a7b6bde1c24b817227c043e1c22bf95c4ae5cea36c4646f21016b"
+      },
+      "duration_s": 3.0,
+      "text": "Salue ton chat dans sa chambre douillette"
+    },
+    {
+      "source": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2d/e0/bb/2de0bb75-2504-65da-59a8-37a80f8f72fc/MM-baseline-fr-iphone-01-prayer-times.png/1290x2796bb.jpg",
+        "sha256": "485bf560f9c739aa4e7c9e70077aa1bc05b39e5161551abd523881b15d1779b5"
+      },
+      "duration_s": 3.0,
+      "text": "Consulte les horaires de prière de ton lieu"
+    },
+    {
+      "source": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/03/0e/50030e0e-b684-e17d-5de7-4800565d99de/MM-baseline-fr-iphone-02-focus.png/1290x2796bb.jpg",
+        "sha256": "816f266955f3eefa42dcc116e1c722208ef48cab389b87936640f4206d12c68e"
+      },
+      "duration_s": 3.0,
+      "text": "Un écran calme\npour la prière"
+    },
+    {
+      "source": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/64/57/15/6457159f-88b1-5485-fffe-b11c689b5c29/MM-baseline-fr-iphone-04-adhkar.png/1290x2796bb.jpg",
+        "sha256": "18f742ae99a3f2e01cbc5cbe38003c30a76b4e49811f3d5a19b8aadbbe162920"
+      },
+      "duration_s": 3.0,
+      "text": "Garde le fil de tes adhkar"
+    }
+  ],
+  "end_card": {
+    "app_name": "MishMish",
+    "store_line": "Suivi des prières sur l'App Store et Google Play"
+  },
+  "music": null,
+  "site_url": "https://kokolabs-dev.github.io/media/mishmish/mm-fr-001.mp4",
+  "poster_url": "https://kokolabs-dev.github.io/media/mishmish/mm-fr-001.jpg"
+}

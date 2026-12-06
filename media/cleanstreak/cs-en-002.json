@@ -1,0 +1,70 @@
+{
+  "app": "cleanstreak",
+  "id": "cs-en-002",
+  "lang": "en",
+  "storyboard": "content/cleanstreak/cs-en-002/storyboard.json",
+  "storyboard_sha256": "d021df9069df46a555d2686feb855f6b2e1beebfcae8a3e11702ff08281294af",
+  "renderer_version": "1",
+  "rendered_at_utc": "2026-12-06T13:25:32Z",
+  "rendered_from_branch": "operator/content-render-batch1-2026-12-06",
+  "font": "NotoSans-Bold.ttf",
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_s": 16.3,
+    "video_codec": "h264",
+    "size_bytes": 3199692,
+    "crf": 21,
+    "poster_bytes": 121233
+  },
+  "shots": [
+    {
+      "source": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/45/bc/c3/45bcc373-f8cb-05ec-4bab-da17f5586c11/2-Milestones.jpg/1290x2796bb.jpg",
+        "sha256": "615ef674c73a43dcfe3dc0244bee2146854ba527222548a06033daa54fa2baeb"
+      },
+      "duration_s": 3.2,
+      "text": "Doing an alcohol-free January?"
+    },
+    {
+      "source": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fb/a1/4e/fba14ee2-3b7f-fb97-ae83-5a8e8e0eefcd/3-Daily.jpg/1290x2796bb.jpg",
+        "sha256": "5e9c3804819fe3a6fdb22941fa87e1ec53d5351087f27ed0b7a0d9795885f5d3"
+      },
+      "duration_s": 2.8,
+      "text": "Set it up\nbefore Jan 1."
+    },
+    {
+      "source": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/45/bc/c3/45bcc373-f8cb-05ec-4bab-da17f5586c11/2-Milestones.jpg/1290x2796bb.jpg",
+        "sha256": "615ef674c73a43dcfe3dc0244bee2146854ba527222548a06033daa54fa2baeb"
+      },
+      "duration_s": 3.0,
+      "text": "Follow your streak, celebrate milestones"
+    },
+    {
+      "source": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/46/83/e1/4683e19b-4423-95d1-713a-05fb088a65b3/2026-11-16-en-GB-05-ai-coach.png/1290x2796bb.jpg",
+        "sha256": "b456dacd38deaab711b56563c0af54902d9831f17ac50c20febc916466ca80d9"
+      },
+      "duration_s": 3.0,
+      "text": "Talk with an AI coach"
+    },
+    {
+      "source": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/69/e6/83/69e6832b-a9e1-0f39-ab2c-cb8d37f98bd0/2026-11-16-en-GB-06-savings-and-reasons.png/1290x2796bb.jpg",
+        "sha256": "04d212beae4da2012fb01af64ba90897b6974610a55e10644d7d0535231525cd"
+      },
+      "duration_s": 3.0,
+      "text": "Keep your reasons for change close"
+    }
+  ],
+  "end_card": {
+    "app_name": "CleanStreak",
+    "store_line": "On the App Store · subscription app"
+  },
+  "music": null,
+  "site_url": "https://kokolabs-dev.github.io/media/cleanstreak/cs-en-002.mp4",
+  "poster_url": "https://kokolabs-dev.github.io/media/cleanstreak/cs-en-002.jpg"
+}

@@ -3,10 +3,10 @@
   "id": "mm-fr-002",
   "lang": "fr",
   "storyboard": "content/mishmish/mm-fr-002/storyboard.json",
-  "storyboard_sha256": "5c3642e5870568e596c634900c1ce8ab24741645e442b95b5e873716dae8bcf4",
+  "storyboard_sha256": "1cc7be7c57cdf8c9d0556eb7b71cd2c20f947ea7524ba1c50949b2dd783f2fd3",
   "renderer_version": "2",
-  "rendered_at_utc": "2026-12-06T16:19:00Z",
-  "rendered_from_branch": "operator/content-render-r4-2026-12-06",
+  "rendered_at_utc": "2026-12-06T23:56:30Z",
+  "rendered_from_branch": "operator/content-render-cs-ar-2026-12-07",
   "font": "NotoSans-Bold.ttf",
   "output": {
     "width": 1080,
@@ -14,9 +14,9 @@
     "fps": 30,
     "duration_s": 15.6,
     "video_codec": "h264",
-    "size_bytes": 904958,
+    "size_bytes": 892477,
     "crf": 21,
-    "poster_bytes": 101260
+    "poster_bytes": 106841
   },
   "transition": "cut",
   "contact_sheet": "mishmish-mm-fr-002.contact.png",
@@ -25,15 +25,15 @@
     {
       "source": {
         "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/c6/53/84c65376-e4e6-03d9-6f6e-128d7969345e/MM-baseline-fr-iphone-06-insights.png/1290x2796bb.jpg",
-        "sha256": "31a1185fae59c4c3ab79bc7a34ccd056eae1fbbdaf6f92a7162aea8249ab97da"
+        "sha256": "9abc2977eb94120a5354217e6919c92eb05a8652a51268f6a8e1925260686f16"
       },
       "duration_s": 2.0,
       "text": "Combien de prières\ncette semaine ?",
       "crop": [
         0.06,
-        0.26,
+        0.337,
         0.94,
-        0.94
+        0.872
       ],
       "caption_band": "top",
       "caption_px": 88,
@@ -46,7 +46,7 @@
     {
       "source": {
         "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2d/e0/bb/2de0bb75-2504-65da-59a8-37a80f8f72fc/MM-baseline-fr-iphone-01-prayer-times.png/1290x2796bb.jpg",
-        "sha256": "485bf560f9c739aa4e7c9e70077aa1bc05b39e5161551abd523881b15d1779b5"
+        "sha256": "26a949a2b4455e63d8e0ef13c4e7d309640eff96189a62db9f67fbd1e2e2c65f"
       },
       "duration_s": 2.2,
       "text": "Suis tes cinq\nprières quotidiennes",
@@ -67,15 +67,15 @@
     {
       "source": {
         "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2d/e0/bb/2de0bb75-2504-65da-59a8-37a80f8f72fc/MM-baseline-fr-iphone-01-prayer-times.png/1290x2796bb.jpg",
-        "sha256": "485bf560f9c739aa4e7c9e70077aa1bc05b39e5161551abd523881b15d1779b5"
+        "sha256": "26a949a2b4455e63d8e0ef13c4e7d309640eff96189a62db9f67fbd1e2e2c65f"
       },
       "duration_s": 2.2,
       "text": "Une alerte à l'heure\nde chaque adhan",
       "crop": [
         0.06,
-        0.4,
+        0.27,
         0.94,
-        0.8
+        0.96
       ],
       "caption_band": "top",
       "caption_px": 80,
@@ -88,7 +88,7 @@
     {
       "source": {
         "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/c6/53/84c65376-e4e6-03d9-6f6e-128d7969345e/MM-baseline-fr-iphone-06-insights.png/1290x2796bb.jpg",
-        "sha256": "31a1185fae59c4c3ab79bc7a34ccd056eae1fbbdaf6f92a7162aea8249ab97da"
+        "sha256": "9abc2977eb94120a5354217e6919c92eb05a8652a51268f6a8e1925260686f16"
       },
       "duration_s": 2.2,
       "text": "Ton calendrier et\nton historique",
@@ -109,7 +109,7 @@
     {
       "source": {
         "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/ad/f8/65adf8bd-5072-3873-c2a7-d42f2be4765b/MM-baseline-fr-iphone-05-personal-practice.png/1290x2796bb.jpg",
-        "sha256": "1a8ce6a2e0f4c358176df59c6b33c1416690591b4d4829b481ab80f45f132edf"
+        "sha256": "bedfdd4807d47aa91fede298766ad4250a570b17874ceb146ddd25385769037b"
       },
       "duration_s": 2.2,
       "text": "Ajoute une pratique\npersonnelle",
@@ -136,9 +136,9 @@
       "text": "Avec un peu\nde compagnie",
       "crop": [
         0.1,
-        0.4,
+        0.55,
         0.9,
-        0.92
+        0.815
       ],
       "caption_band": "bottom",
       "caption_px": 96,
@@ -151,7 +151,7 @@
   ],
   "end_card": {
     "app_name": "MishMish",
-    "store_line": "Suivi des prières sur l'App Store et Google Play"
+    "store_line": "Appli avec abonnement\nApp Store et Google Play"
   },
   "music": null,
   "site_url": "https://kokolabs-dev.github.io/media/mishmish/mm-fr-002.mp4",

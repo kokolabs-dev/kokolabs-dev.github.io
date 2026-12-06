@@ -1,0 +1,19 @@
+/* C19 CEB 2027 self-check: page-specific additions to /style.css (no external resources). */
+.c19-q { margin: var(--s4) 0; }
+.c19-q legend { font-weight: 700; }
+.c19-area { font-weight: 400; color: var(--muted); }
+.c19-q .c19-text { margin: var(--s1) 0 var(--s3); }
+.c19-opt {
+  display: flex; align-items: flex-start; gap: 10px; min-height: 44px;
+  margin: 6px 0; padding: 10px 12px;
+  border: 1px solid var(--field); border-radius: var(--radius-sm);
+  background: var(--surface); cursor: pointer;
+}
+.c19-opt input { margin-top: 4px; flex: 0 0 auto; width: 18px; height: 18px; accent-color: var(--accent); }
+.c19-score { font-size: 2rem; font-weight: 800; margin: var(--s1) 0; }
+.c19-submit { width: 100%; max-width: 360px; }
+details { margin: var(--s3) 0; }
+summary { cursor: pointer; font-weight: 700; padding-block: 10px; }
+@media (min-width: 641px) {
+  .c19-submit { width: auto; }
+}

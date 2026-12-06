@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://kokolabs-dev.github.io/</loc>
-    <lastmod>2026-12-06</lastmod>
+    <lastmod>2026-12-07</lastmod>
   </url>
   <url>
     <loc>https://kokolabs-dev.github.io/c5/</loc>
@@ -35,5 +35,9 @@
   <url>
     <loc>https://kokolabs-dev.github.io/c11/</loc>
     <lastmod>2026-12-06</lastmod>
+  </url>
+  <url>
+    <loc>https://kokolabs-dev.github.io/c19/</loc>
+    <lastmod>2026-12-07</lastmod>
   </url>
 </urlset>

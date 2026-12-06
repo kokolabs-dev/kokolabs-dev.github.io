@@ -3,7 +3,9 @@
   "app": "cleanstreak",
   "id": "cs-ar-001",
   "lang": "ar",
-  "notes": "First Arabic short (Saudi Arabia). Hook from a real quitter's question (altibbi.com Q 811608, Gulf dialect: wants to quit smoking but could not). Screens are CleanStreak's own LIVE Saudi App Store screenshots for v3.0.8 (ar-SA-01, -03, -02; Arabic shaped by Flutter in the app itself; demo data). No overlay text on purpose: the renderer refuses Arabic overlays until RAQM/harfbuzz shaping exists, so the hook and the subscription disclosure live in post.json's caption. Excluded: ar-SA-05 (AI-coach chat mentions friends drinking = alcohol wording) and ar-SA-06 (USD amounts on the Saudi page). Do not post before the poster design review passes.",
+  "transition": "cut",
+  "_hold": "privacy (r5, 2026-12-06): the ar-SA store screenshots show a streak record ('45 days without cigarettes, started 2 Oct 2026', a 7-day challenge at 5/7 dated Monday 16 Nov) from an account that is not provably demo or fixture data: no capture manifest, fixture or demo-account record for them exists in this repo. Re-enable only after every image is replaced by a smoke-run fixture capture committed under content/cleanstreak/screens/ (then re-derive the crops on a contact sheet) and this key is removed.",
+  "notes": "First Arabic short (Saudi Arabia). Hook from a real quitter's question (altibbi.com Q 811608, Gulf dialect: wants to quit smoking but could not); post.json holds the full caption and the subscription disclosure. Screens are CleanStreak's own live Saudi App Store screenshots for v3.0.8 (ar-SA-01, -03, -02). Excluded: ar-SA-05 (AI-coach chat mentions friends drinking = alcohol wording) and ar-SA-06 (USD amounts on the Saudi page). r5 (2026-12-06, prop:ops:render-r5-fix): migrated from renderer-1 'zoom'/'pan' (refused since renderer 2) to crop / caption_band / hook_visual. Arabic captions are now possible (Pillow + raqm shaping in the renderer), so the hook is on shot 1 as the renderer requires, and the other captions are the post.json claim fragments, each backed by the sa listing (see post.json 'claims'). The end card is Arabic and names the subscription (guard: lang ar needs 'اشتراك'). The ar-SA screenshots are full-bleed in-app screens (no store headline or device frame, seen on the r4 posters), so crops are full width and cut only the status bar (top 6.5%) and the tab bar (below 88%); these edges are NOT measured on the source. HELD for privacy, see _hold.",
   "brand": {
     "bg": "#1c1917",
     "accent": "#c2410c"
@@ -11,32 +13,38 @@
   "shots": [
     {
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/ab/95/8dab9504-1169-fe51-2893-7a893eee8051/2026-11-16-ar-SA-01-progress.png/1290x2796bb.jpg",
-      "duration": 3.4,
-      "zoom": { "from": 1.25, "to": 1.35 },
-      "pan": { "from": [0.5, 0.68], "to": [0.5, 0.68] }
+      "duration": 2.4,
+      "text": "تبغى تترك الدخان\nوما قدرت؟",
+      "caption_band": "top",
+      "hook_visual": "blur",
+      "crop": [0.0, 0.065, 1.0, 0.88]
     },
     {
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/ab/95/8dab9504-1169-fe51-2893-7a893eee8051/2026-11-16-ar-SA-01-progress.png/1290x2796bb.jpg",
-      "duration": 3.0,
-      "zoom": { "from": 1.0, "to": 1.06 },
-      "pan": { "from": [0.5, 0.4], "to": [0.5, 0.45] }
+      "duration": 2.2,
+      "text": "عدّاد يوريك كم صار لك\nمن دون السجائر",
+      "caption_band": "top",
+      "crop": [0.0, 0.065, 1.0, 0.88]
     },
     {
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/d3/dc/6bd3dcfb-8978-eab8-b1be-5fc243b44ab9/2026-11-16-ar-SA-03-milestones.png/1290x2796bb.jpg",
-      "duration": 3.2,
-      "zoom": { "from": 1.0, "to": 1.08 },
-      "pan": { "from": [0.5, 0.3], "to": [0.5, 0.4] }
+      "duration": 2.2,
+      "text": "احتفل بإنجازاتك\nيوم بعد يوم",
+      "caption_band": "top",
+      "crop": [0.0, 0.065, 1.0, 0.88]
     },
     {
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d2/46/68/d24668d0-c098-87ae-b635-5d1ebacea694/2026-11-16-ar-SA-02-daily.png/1290x2796bb.jpg",
-      "duration": 3.0,
-      "zoom": { "from": 1.0, "to": 1.07 },
-      "pan": { "from": [0.5, 0.3], "to": [0.5, 0.35] }
+      "duration": 2.2,
+      "text": "جدّد عهدك اليومي",
+      "caption_band": "top",
+      "crop": [0.0, 0.065, 1.0, 0.88]
     }
   ],
   "end_card": {
     "app_name": "CleanStreak",
-    "store_line": "On the App Store · subscription app",
+    "store_line": "تطبيق يتطلب اشتراكًا",
+    "url_line": "App Store",
     "duration": 2.8
   },
   "music": null,

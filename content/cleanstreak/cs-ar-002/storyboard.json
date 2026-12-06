@@ -3,7 +3,9 @@
   "app": "cleanstreak",
   "id": "cs-ar-002",
   "lang": "ar",
-  "notes": "Arabic short (Saudi Arabia). Hook from a real quitter's question (altibbi.com Q 1777880, 8 Apr 2024: quit cigarettes, wants tips so as not to go back). Screens are CleanStreak's own LIVE Saudi App Store screenshots for v3.0.8 (ar-SA-02, -07, -04, -03; demo data). No overlay text on purpose (renderer refuses Arabic overlays until shaping exists); hook and subscription disclosure are in post.json. The breathing-exercise screen is shown as a feature only: no claim that it reduces cravings or improves health. Excluded: ar-SA-05 (alcohol wording), ar-SA-06 (USD). Do not post before the poster design review passes.",
+  "transition": "cut",
+  "_hold": "privacy (r5, 2026-12-06): the ar-SA store screenshots show a streak record (7-day challenge at 5/7 dated Monday 16 Nov, day-by-day milestones) from an account that is not provably demo or fixture data: no capture manifest, fixture or demo-account record for them exists in this repo. Re-enable only after every image is replaced by a smoke-run fixture capture committed under content/cleanstreak/screens/ (then re-derive the crops on a contact sheet) and this key is removed.",
+  "notes": "Arabic short (Saudi Arabia). Hook from a real quitter's question (altibbi.com Q 1777880, 8 Apr 2024: quit cigarettes, wants tips so as not to go back), rewritten in Gulf wording; post.json holds the full caption and the subscription disclosure. Screens are CleanStreak's own live Saudi App Store screenshots for v3.0.8 (ar-SA-02, -07, -04, -03). The breathing-exercise screen is shown as a feature only: no claim that it reduces cravings or improves health. Excluded: ar-SA-05 (alcohol wording), ar-SA-06 (USD). r5 (2026-12-06, prop:ops:render-r5-fix): migrated from 'zoom'/'pan' to crop / caption_band / hook_visual; hook on shot 1 (required); other captions are post.json claim fragments backed by the sa listing; Arabic end card names the subscription. Crops are full width (full-bleed in-app screens, seen on the r4 posters) and cut only the status bar and tab bar; NOT measured on the source. HELD for privacy, see _hold.",
   "brand": {
     "bg": "#1c1917",
     "accent": "#c2410c"
@@ -11,32 +13,38 @@
   "shots": [
     {
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d2/46/68/d24668d0-c098-87ae-b635-5d1ebacea694/2026-11-16-ar-SA-02-daily.png/1290x2796bb.jpg",
-      "duration": 3.2,
-      "zoom": { "from": 1.15, "to": 1.25 },
-      "pan": { "from": [0.5, 0.3], "to": [0.5, 0.3] }
+      "duration": 2.4,
+      "text": "تركت الدخان\nوتبغى ما ترجع له؟",
+      "caption_band": "top",
+      "hook_visual": "blur",
+      "crop": [0.0, 0.065, 1.0, 0.88]
     },
     {
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/b0/9a/38b09a9b-ad45-e893-c816-a35dfda84a50/2026-11-16-ar-SA-07-daily-workbook.png/1290x2796bb.jpg",
-      "duration": 3.2,
-      "zoom": { "from": 1.0, "to": 1.08 },
-      "pan": { "from": [0.5, 0.35], "to": [0.5, 0.45] }
+      "duration": 2.2,
+      "text": "تمارين يومية عملية",
+      "caption_band": "top",
+      "crop": [0.0, 0.065, 1.0, 0.88]
     },
     {
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/13/2c/65132c84-e694-3dae-fec1-2849ab2b1b06/2026-11-16-ar-SA-04-books.png/1290x2796bb.jpg",
-      "duration": 3.0,
-      "zoom": { "from": 1.0, "to": 1.06 },
-      "pan": { "from": [0.5, 0.35], "to": [0.5, 0.4] }
+      "duration": 2.2,
+      "text": "كتب تحفيزية\nفكرة وحدة في كل مرة",
+      "caption_band": "top",
+      "crop": [0.0, 0.065, 1.0, 0.88]
     },
     {
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/d3/dc/6bd3dcfb-8978-eab8-b1be-5fc243b44ab9/2026-11-16-ar-SA-03-milestones.png/1290x2796bb.jpg",
-      "duration": 3.0,
-      "zoom": { "from": 1.2, "to": 1.25 },
-      "pan": { "from": [0.5, 0.25], "to": [0.5, 0.25] }
+      "duration": 2.2,
+      "text": "احتفل بإنجازاتك",
+      "caption_band": "top",
+      "crop": [0.0, 0.065, 1.0, 0.88]
     }
   ],
   "end_card": {
     "app_name": "CleanStreak",
-    "store_line": "On the App Store · subscription app",
+    "store_line": "تطبيق يتطلب اشتراكًا",
+    "url_line": "App Store",
     "duration": 2.8
   },
   "music": null,

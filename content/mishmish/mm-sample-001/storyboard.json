@@ -3,6 +3,7 @@
   "app": "mishmish",
   "id": "mm-sample-001",
   "lang": "en",
+  "_hold": "retired (r5, 2026-12-06): renderer-1 pipeline sample, obsolete under content/README.md renderer 2: it uses the removed keys pan/zoom/text_position, its end card 'Prayer tracker on the App Store and Google Play' omits the subscription (MishMish Play description: new accounts may require MishMish Pro), and its job (prove the pipeline) is done by mm-fr-001/002. Kept only as history; delete this folder and media/mishmish/mm-sample-001.* at the next cleanup. Not to be published.",
   "notes": "Pipeline sample. Screens are MishMish's own public App Store screenshots (US listing, v1.0.4, from https://itunes.apple.com/lookup?id=6788795610&country=us on 2026-12-06), requested at 1290x2796. Companion room first because the running App Store test MM-S01 shows 'companion first' at 11.0% vs 4.9% (not yet conclusive). Every caption is a feature named in the public listing; no claims beyond it. Not for posting until the poster design review passes.",
   "brand": {
     "bg": "#1c1917",

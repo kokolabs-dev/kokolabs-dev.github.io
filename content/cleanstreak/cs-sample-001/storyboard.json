@@ -3,6 +3,7 @@
   "app": "cleanstreak",
   "id": "cs-sample-001",
   "lang": "en",
+  "_hold": "retired (r5, 2026-12-06): renderer-1 pipeline sample, obsolete under content/README.md renderer 2: it uses the removed keys pan/zoom/text_position, its job (prove the pipeline) is done by the production storyboards, its hook 'Quitting vaping?' sits over a 'without cigarettes' screen, and its captures are not provably demo data (1-Streak: '2 years without cigarettes, started May 17, 2023'). Kept only as history; delete this folder and media/cleanstreak/cs-sample-001.* at the next cleanup. Not to be published.",
   "notes": "Pipeline sample. Screens are CleanStreak's own public App Store screenshots (US listing, v3.0.8, from https://itunes.apple.com/lookup?id=6759622418&country=us on 2026-12-06), requested at 1290x2796. Store screenshots show demo content, not user recovery entries; the design review must confirm no personal data is visible. No 'free' claim: new users need a subscription to finish setup, so the end card says it is a subscription app. Google Play is not live, so App Store only. Not for posting until the poster design review passes.",
   "brand": {
     "bg": "#1c1917",

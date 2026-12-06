@@ -69,6 +69,19 @@ blurred until 1.2 s and sharp from 1.5 s, so only the hook caption is readable i
 The end card shows the app name, an orange bar and the store line. Removed in renderer 2 and refused:
 `text_position`, `zoom`, `pan`, `fit` (over-image captions and Ken Burns drift).
 
+End-card guard (r5): the end card (app name + store line + url line) must contain the subscription
+word for the storyboard's `lang` (`en` subscription, `fr` abonnement, `ar` اشتراك; a language without
+a word in `END_CARD_SUBSCRIPTION_WORDS` in render.py is refused until one is added) and must not
+contain free / gratuit / مجاني. Example: `"store_line": "Appli avec abonnement\nApp Store et Google Play"`.
+
+## Holding a storyboard out of the render set (`_hold`)
+
+`"_hold": "<reason>"` at the top level takes a storyboard out of the render set without deleting it:
+it is schema-checked only, not rendered, gets no contact sheet, appears as `held` with its reason in
+the run summary and does not fail the run. A held clip is never published; its old `media/` files are
+stale. Remove the key to render it again. Used for retired samples and for clips whose captures are
+not provably demo data (privacy).
+
 ## Per-post tracking link (`_tracking`)
 
 Every post gets its own tracking link (PROTOCOL, Marketing). Keep it in the storyboard under

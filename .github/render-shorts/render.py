@@ -109,6 +109,58 @@ REMOVED_SHOT_KEYS = {"text_position", "zoom", "pan", "fit"}
 END_KEYS = {"app_name", "store_line", "url_line", "duration"}
 MUSIC_KEYS = {"path", "credit", "license", "source_url"}
 
+# End-card truth guard (r5). Both apps need a subscription for new users (CleanStreak listing: "New users
+# need a subscription to complete setup"; MishMish Play: "New accounts may require a MishMish Pro
+# subscription"), so every end card names the subscription in the storyboard's language and never says
+# free. A storyboard in a language missing here is refused: add its word before using the language.
+END_CARD_SUBSCRIPTION_WORDS = {
+    "en": ("subscription",),
+    "fr": ("abonnement",),
+    "ar": ("اشتراك",),  # also matches الاشتراك / باشتراك
+}
+END_CARD_FORBIDDEN = (
+    re.compile(r"\bfree\b", re.IGNORECASE),
+    re.compile("gratuit", re.IGNORECASE),  # gratuit, gratuite, gratuitement
+    re.compile("مجان"),                    # مجاني, مجانا, مجانية
+)
+
+
+def _fold(text: str) -> str:
+    """NFC, casefold, without combining marks (Arabic harakat, shadda) and tatweel, for word matching."""
+    t = unicodedata.normalize("NFD", text)
+    t = "".join(ch for ch in t if unicodedata.category(ch) != "Mn" and ch != "ـ")
+    return unicodedata.normalize("NFC", t).casefold()
+
+
+def check_end_card_claims(lang, texts: list) -> None:
+    """Refuse an end card that says free/gratuit/مجاني or lacks the subscription word for its language."""
+    folded = _fold(" ".join(t for t in texts if isinstance(t, str)))
+    for pat in END_CARD_FORBIDDEN:
+        m = pat.search(folded)
+        if m:
+            raise StoryboardError(f'end_card must not say "{m.group(0)}": the apps need a subscription '
+                                  "(never free / gratuit / مجاني)")
+    primary = lang.split("-")[0].lower() if isinstance(lang, str) and lang else "en"
+    words = END_CARD_SUBSCRIPTION_WORDS.get(primary)
+    if words is None:
+        raise StoryboardError(f"end_card: no subscription word known for lang {primary!r}; add it to "
+                              "END_CARD_SUBSCRIPTION_WORDS in render.py")
+    if not any(_fold(w) in folded for w in words):
+        raise StoryboardError(f"end_card must mention the subscription in {primary!r} "
+                              f"(one of {list(words)}), e.g. 'Appli avec abonnement - App Store et Google Play'")
+
+
+def hold_reason(sb) -> str | None:
+    """Reason a storyboard is held out of the render set ("_hold": "<reason>"), or None.
+    Held storyboards are not rendered, get no contact sheet, are listed as "held" in the report and do
+    not fail the run. The reason is required so a hold is never silent."""
+    if not isinstance(sb, dict) or "_hold" not in sb:
+        return None
+    h = sb["_hold"]
+    if not (isinstance(h, str) and h.strip()):
+        raise StoryboardError('"_hold" must be a non-empty reason string')
+    return h.strip()
+
 
 class StoryboardError(Exception):
     """The storyboard is invalid; nothing was rendered for it."""
@@ -436,6 +488,7 @@ def validate(sb: dict, sb_path: pathlib.Path, repo: pathlib.Path) -> dict:
         "duration": number(e.get("duration", 2.5), "end_card.duration", 1.5, 5.0),
         "app_name": e.get("app_name"), "store_line": e.get("store_line"),
     }
+    check_end_card_claims(sb.get("lang", "en"), [e.get("app_name"), e.get("store_line"), e.get("url_line")])
 
     music = sb.get("music")
     if music is not None:
@@ -1162,13 +1215,23 @@ def main() -> int:
                 peek = json.loads(sb_path.read_text(encoding="utf-8"))
                 key = (peek.get("app"), peek.get("id")) if isinstance(peek, dict) else None
             except (ValueError, UnicodeDecodeError):
-                key = None
+                peek, key = None, None
             if args.only and (not key or key[1] != args.only):
                 continue
             if key and key in seen:
                 raise StoryboardError(f"duplicate app/id {key[0]}/{key[1]} (also in {seen[key]})")
             if key:
                 seen[key] = rel
+            reason = hold_reason(peek)
+            if reason:  # out of the render set on purpose; schema-checked only, never rendered
+                try:
+                    validate(peek, sb_path, repo)
+                    check = "ok"
+                except Exception as exc:  # a held storyboard never fails the run
+                    check = f"would be invalid: {exc}"
+                results.append({"storyboard": rel, "status": "held", "hold": reason, "schema_check": check})
+                log(f"  HELD (not rendered): {reason} [schema check: {check}]")
+                continue
             r = render_storyboard(sb_path, repo, work_root, args.force, args.font, shaping, args.branch, posters)
             log(f"  {r['status']}: {r['video']} ({r.get('size_bytes', 0)} bytes, {r.get('duration_s')}s)")
         except StoryboardError as exc:
@@ -1191,12 +1254,16 @@ def main() -> int:
             rows.append(f"| {r['status']} | `{r['storyboard']}` | {r.get('duration_s')} s | "
                         f"{r.get('size_bytes', 0) / 1048576:.2f} MB | [poster](posters/{r['app']}-{r['id']}.jpg) · "
                         f"[contact sheet](posters/{r['contact_sheet']}) | {SITE_BASE}/{r['video']} | {raw} | {warn} |")
+        elif r["status"] == "held":
+            note = f"held, not rendered, do not publish: {r['hold']} (schema check: {r['schema_check']})"
+            rows.append(f"| held | `{r['storyboard']}` | | | | {note.replace('|', '/')[:400]} | | |")
         else:
             rows.append(f"| **{r['status']}** | `{r['storyboard']}` | | | | {r.get('error', '').replace('|', '/')[:300]} | | |")
-    ok = all(r["status"] in ("rendered", "unchanged") for r in results)
+    ok = all(r["status"] in ("rendered", "unchanged", "held") for r in results)
     body = ["## render-shorts", "",
             f"- Storyboards: {len(results)}; rendered {sum(r['status'] == 'rendered' for r in results)}, "
             f"unchanged {sum(r['status'] == 'unchanged' for r in results)}, "
+            f"held {sum(r['status'] == 'held' for r in results)}, "
             f"invalid/failed {sum(r['status'] in ('invalid', 'failed') for r in results)}",
             f"- Result: {'success' if ok else 'failure'}",
             "- Site URLs go live only after the branch is integrated into `operator/pages`; "

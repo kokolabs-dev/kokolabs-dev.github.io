@@ -1,55 +1,222 @@
-/* Kokolabs shared stylesheet: no web fonts, no external resources. */
+/* Kokolabs shared stylesheet. Brand rules and contrast ratios: BRAND.md.
+   No web fonts, no external resources, no inline styles (the pages' CSP is style-src 'self'). */
+
+/* ---------- 1. Tokens ---------- */
 :root {
-  --fg: #1d1d1f;
-  --muted: #5a5a60;
-  --bg: #ffffff;
-  --card: #f5f5f7;
-  --line: #d9d9de;
-  --accent: #2d5bd7;
+  /* Colour: one accent + warm neutrals */
+  --accent: #c2410c;        /* Koko orange: links, primary button, brand tile */
+  --accent-strong: #9a3412; /* hover / pressed */
+  --ink: #1c1917;           /* body text, headings, footer background */
+  --muted: #57534e;         /* secondary text */
+  --bg: #fbf7f0;            /* page: coconut milk */
+  --surface: #ffffff;       /* cards, tables, form panels */
+  --tint: #f3ece2;          /* table header, code, quiet fills */
+  --line: #e4d9ca;          /* decorative borders */
+  --field: #78716c;         /* form control borders (>= 3:1 on white) */
+  --on-ink: #e7e5e4;        /* footer text */
+  --on-ink-muted: #a8a29e;  /* footer secondary text */
+  --on-ink-link: #fdba74;   /* footer links */
+  /* Status (checker results only) */
   --bad: #b3261e;
   --warn: #8a5a00;
   --ok: #1e6b35;
+  --info: #57534e;
+
+  /* Type: system fonts only */
+  --font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+  --fs-small: 0.9375rem;    /* 15px */
+  --fs-body: 1.0625rem;     /* 17px */
+  --fs-lead: 1.1875rem;     /* 19px */
+  --fs-h3: 1.1875rem;       /* 19px */
+  --fs-h2: 1.5rem;          /* 24px */
+  --fs-h1: clamp(1.875rem, 1.3rem + 2.2vw, 2.625rem); /* 30px phone .. 42px desktop */
+
+  /* Space: 4px base */
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px; --s7: 48px; --s8: 64px;
+
+  --radius: 14px;
+  --radius-sm: 8px;
+  --measure: 760px;
 }
-* { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; }
+
+/* ---------- 2. Base ---------- */
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { -webkit-text-size-adjust: 100%; color-scheme: light; }
 body {
   margin: 0;
-  font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-  color: var(--fg);
+  font-family: var(--font);
+  font-size: var(--fs-body);
+  line-height: 1.6;
+  color: var(--ink);
   background: var(--bg);
+  overflow-wrap: break-word;
 }
-main, header.site, footer.site { max-width: 760px; margin: 0 auto; padding: 0 20px; }
-header.site { padding-top: 28px; }
-header.site a.brand { font-weight: 700; color: var(--fg); text-decoration: none; font-size: 1.1rem; }
-h1 { font-size: 1.8rem; line-height: 1.25; margin: 28px 0 8px; }
-h2 { font-size: 1.25rem; margin: 32px 0 8px; }
-h3 { font-size: 1.05rem; margin: 20px 0 6px; }
-p.lead { font-size: 1.1rem; color: var(--muted); margin-top: 0; }
-a { color: var(--accent); }
-.card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px; margin: 14px 0; }
-.card h3 { margin-top: 0; }
-.small { font-size: 0.9rem; color: var(--muted); }
+main, header.site { max-width: var(--measure); margin-left: auto; margin-right: auto; padding-left: var(--s5); padding-right: var(--s5); }
+/* Footer content lines up with the main column's text edge. */
+footer.site > * { max-width: calc(var(--measure) - 2 * var(--s5)); margin-left: auto; margin-right: auto; }
+
+h1, h2, h3 { line-height: 1.2; letter-spacing: -0.015em; color: var(--ink); }
+h1 { font-size: var(--fs-h1); font-weight: 800; letter-spacing: -0.025em; margin: var(--s6) 0 var(--s3); }
+h1::before {
+  content: ""; display: block; width: 40px; height: 4px; border-radius: 2px;
+  background: var(--accent); margin-bottom: var(--s4);
+}
+h2 { font-size: var(--fs-h2); font-weight: 750; margin: var(--s7) 0 var(--s3); }
+h3 { font-size: var(--fs-h3); font-weight: 700; margin: var(--s5) 0 var(--s2); }
+p { margin: 0 0 var(--s4); }
+p.lead { font-size: var(--fs-lead); color: var(--muted); margin-bottom: var(--s5); }
+.small { font-size: var(--fs-small); color: var(--muted); }
+ul { padding-left: 1.25em; }
+li { margin: var(--s2) 0; }
+
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
+a:hover { color: var(--accent-strong); text-decoration-thickness: 2px; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
+
+code {
+  font-family: var(--mono); font-size: 0.9em;
+  background: var(--tint); padding: 1px 6px; border-radius: 5px;
+  overflow-wrap: anywhere;
+}
+
+/* ---------- 3. Header and wordmark ---------- */
+header.site { padding-top: var(--s5); padding-bottom: var(--s2); }
+a.brand {
+  display: inline-flex; align-items: center; gap: 10px;
+  min-height: 44px;
+  color: var(--ink); text-decoration: none;
+  font-size: 1.25rem; font-weight: 800; letter-spacing: -0.03em;
+  text-transform: lowercase;
+}
+/* Brand tile: an orange rounded square with two dots ("ko ko"). */
+a.brand::before {
+  content: ""; flex: none; width: 28px; height: 28px; border-radius: 8px;
+  background:
+    radial-gradient(circle at 34% 50%, #ffffff 0 3.5px, transparent 4px),
+    radial-gradient(circle at 66% 50%, #ffffff 0 3.5px, transparent 4px),
+    var(--accent);
+}
+a.brand:hover { color: var(--ink); }
+
+/* ---------- 4. Buttons ---------- */
 .btn {
-  display: inline-block; background: var(--accent); color: #fff; text-decoration: none;
-  padding: 10px 16px; border-radius: 8px; font-weight: 600; border: 0; cursor: pointer; font-size: 1rem;
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 48px; padding: var(--s3) var(--s5);
+  font: inherit; font-weight: 700; line-height: 1.2; text-align: center;
+  background: var(--accent); color: #ffffff; text-decoration: none;
+  border: 2px solid var(--accent); border-radius: 999px; cursor: pointer;
 }
-.btn.secondary { background: #fff; color: var(--accent); border: 1px solid var(--accent); }
-table { border-collapse: collapse; width: 100%; margin: 10px 0; font-size: 0.95rem; }
-th, td { border: 1px solid var(--line); padding: 7px 9px; text-align: left; vertical-align: top; }
-th { background: var(--card); }
-fieldset { border: 1px solid var(--line); border-radius: 10px; padding: 12px 16px; margin: 14px 0; }
-legend { font-weight: 600; padding: 0 6px; }
-label { display: block; margin: 6px 0; }
-select, input[type=number] { font: inherit; padding: 6px 8px; border: 1px solid var(--line); border-radius: 6px; }
-.result { border-left: 4px solid var(--line); padding: 10px 14px; margin: 10px 0; background: var(--card); border-radius: 0 8px 8px 0; }
+.btn:hover { background: var(--accent-strong); border-color: var(--accent-strong); color: #ffffff; text-decoration: none; }
+.btn.secondary { background: var(--surface); color: var(--accent); }
+.btn.secondary:hover { background: var(--tint); color: var(--accent-strong); }
+
+/* ---------- 5. Cards ---------- */
+.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: var(--s5);
+  margin: var(--s4) 0;
+  box-shadow: 0 1px 2px rgba(28, 25, 23, 0.05);
+}
+.card h3 { margin-top: 0; }
+.card > :last-child { margin-bottom: 0; }
+.card.feature { border: 2px solid var(--accent); }
+.card-link { display: inline-flex; align-items: center; min-height: 44px; }
+
+/* ---------- 6. Tables (the c11 rule table) ---------- */
+table {
+  width: 100%; border-collapse: separate; border-spacing: 0;
+  margin: var(--s3) 0 var(--s5); font-size: var(--fs-small);
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden;
+}
+th, td { padding: var(--s3); text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+tbody tr:last-child td { border-bottom: 0; }
+th { background: var(--tint); font-weight: 700; }
+td a { overflow-wrap: anywhere; }
+
+/* ---------- 7. Forms (the c11 checker) ---------- */
+fieldset {
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: var(--s4) var(--s5) var(--s3); margin: var(--s4) 0; min-width: 0;
+}
+legend { font-weight: 700; padding: 0 var(--s2); margin-left: calc(-1 * var(--s2)); }
+label { display: block; margin: var(--s2) 0; }
+select, input[type=number] {
+  display: block; width: 100%; max-width: 100%; min-height: 44px; margin-top: var(--s1);
+  font: inherit; color: var(--ink); background: var(--surface);
+  padding: var(--s2) var(--s3); border: 1px solid var(--field); border-radius: var(--radius-sm);
+}
+input[type=number] { max-width: 10rem; }
+input[type=checkbox] { width: 20px; height: 20px; margin: 0 var(--s2) 0 0; vertical-align: -4px; accent-color: var(--accent); }
+.distribution label { display: flex; align-items: center; gap: var(--s2); min-height: 44px; }
+.distribution input[type=checkbox] { flex: none; margin: 0; }
+#native-details { margin-top: var(--s3); padding-left: var(--s4); border-left: 3px solid var(--tint); }
+
+/* ---------- 8. Checker results ---------- */
+#results h2 { margin-top: var(--s6); }
+.result {
+  background: var(--surface); border: 1px solid var(--line); border-left: 5px solid var(--info);
+  border-radius: var(--radius-sm); padding: var(--s3) var(--s4); margin: var(--s3) 0;
+}
+.result p { margin: var(--s1) 0 var(--s2); }
+.result p:last-child { margin-bottom: 0; }
+/* "Official source" links in result cards: 44 px tap target (BRAND.md checklist 1). */
+.result a { display: inline-block; padding-block: 10px; min-height: 44px; overflow-wrap: anywhere; }
 .result.bad { border-left-color: var(--bad); }
 .result.warn { border-left-color: var(--warn); }
 .result.ok { border-left-color: var(--ok); }
-.result.info { border-left-color: var(--accent); }
-.result .tag { font-weight: 700; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.03em; }
+.result.info { border-left-color: var(--info); }
+.result .tag { font-weight: 800; font-size: 0.8125rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--info); }
 .result.bad .tag { color: var(--bad); }
 .result.warn .tag { color: var(--warn); }
 .result.ok .tag { color: var(--ok); }
-.result.info .tag { color: var(--accent); }
-footer.site { border-top: 1px solid var(--line); margin-top: 48px; padding-top: 16px; padding-bottom: 32px; font-size: 0.9rem; color: var(--muted); }
-code { background: var(--card); padding: 1px 5px; border-radius: 4px; font-size: 0.92em; }
+
+/* ---------- 9. Footer ---------- */
+footer.site {
+  margin-top: var(--s8);
+  padding: var(--s6) var(--s5) var(--s7);
+  background: var(--ink); color: var(--on-ink);
+  font-size: var(--fs-small);
+}
+footer.site p { margin-bottom: var(--s3); }
+footer.site p + p { color: var(--on-ink-muted); }
+footer.site a { color: var(--on-ink-link); }
+footer.site a:hover { color: #ffffff; }
+footer.site :focus-visible { outline-color: var(--on-ink-link); }
+
+/* ---------- 10. Phone ---------- */
+@media (max-width: 640px) {
+  main, header.site { padding-left: var(--s4); padding-right: var(--s4); }
+  footer.site { padding-left: var(--s4); padding-right: var(--s4); }
+  h1 { margin-top: var(--s5); }
+  h2 { margin-top: var(--s6); }
+  .card { padding: var(--s4); }
+  fieldset { padding: var(--s3) var(--s4); }
+  .btn { width: 100%; }
+
+  /* Rule table becomes stacked cards: one row per card, each cell labelled from data-label. */
+  table.stack, table.stack tbody, table.stack tr, table.stack td { display: block; width: 100%; }
+  table.stack { border: 0; background: transparent; overflow: visible; }
+  table.stack thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  table.stack tr {
+    background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+    margin-bottom: var(--s3); padding: var(--s2) var(--s4);
+  }
+  table.stack tr td { border-bottom: 1px solid var(--line); padding: var(--s2) 0; }
+  table.stack td:last-child { border-bottom: 0; }
+  table.stack td[data-label]::before,
+  table.rules td::before {
+    content: attr(data-label); display: block;
+    font-size: 0.8125rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted);
+  }
+  /* Labels for the c11 rule table, copied from its <thead>: keep them in sync. */
+  table.rules td:nth-child(1)::before { content: none; }
+  table.rules td:nth-child(2)::before { content: "Date"; }
+  table.rules td:nth-child(3)::before { content: "What Google says"; }
+  table.rules td:nth-child(4)::before { content: "Official source"; }
+  table.stack.rules td:last-child a { display: inline-block; padding-block: 10px; min-height: 44px; }
+  table.stack td:first-child { font-weight: 700; font-size: var(--fs-body); }
+}

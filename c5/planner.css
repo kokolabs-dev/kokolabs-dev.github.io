@@ -1,0 +1,81 @@
+/* Kokolabs Ramadan 2027 planner (c5). Loaded after /style.css.
+ * Screen: readable page with the planner sheets below the intro.
+ * Print: only the 6 planner sheets, one per page, sized to fit both A4 and US Letter
+ * (content box kept inside 186 x 255 mm, the overlap of both papers with 12 mm margins). */
+
+[hidden] { display: none !important; }
+.print-only { display: none; }
+
+.lang-switch { margin: 10px 0 0; font-size: 0.95rem; }
+/* Standalone links (language switch, MishMish store links): 44 px tap target (BRAND.md checklist 1). */
+.lang-switch a, #mishmish p a { display: inline-flex; align-items: center; min-height: 44px; }
+.lang-switch a[aria-current="page"] { color: var(--ink); font-weight: 700; text-decoration: none; }
+
+.date-note { border-left: 4px solid var(--accent); background: var(--surface); padding: 10px 14px; border-radius: 0 8px 8px 0; }
+.actions { margin: 14px 0; }
+.actions .btn { margin: 0 0 8px; }
+
+.sheet { margin: 40px 0; }
+.sheet.first { margin-top: 0; }
+.sheet h2 { margin-top: 0; }
+.sheet .intro { color: var(--muted); margin: 4px 0 8px; }
+.sheet-foot { font-size: 0.8rem; color: var(--muted); }
+
+.scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+/* Hint shown only when a planner table can be wider than the screen (design review 2026-12-06:
+ * on 390 px phones 4 of 10 tracker columns sat off-screen with no cue). Tracker scrolls below ~728 px. */
+.scroll-hint { display: none; margin: 0 0 6px; }
+@media (max-width: 727px) { .scroll-hint { display: block; } }
+table.plan { table-layout: fixed; }
+table.plan th, table.plan td { height: 32px; padding: 4px 6px; }
+table.plan thead th { font-size: 0.8rem; line-height: 1.25; text-align: center; vertical-align: middle; }
+table.plan tbody td:first-child { text-align: center; color: var(--muted); font-weight: 600; }
+/* Prayer-name headers must never break mid-word ("Maghri/b", "Tarawe/eh" in the 2026-12-06 screenshots). */
+table.tracker thead th { font-size: 0.7rem; padding: 4px 2px; overflow-wrap: normal; word-break: normal; }
+table.tracker { min-width: 680px; }
+table.tracker tbody td { text-align: center; }
+table.wide { min-width: 520px; }
+table.quran td:nth-child(2) { text-align: center; font-weight: 600; }
+
+.w7 { width: 7%; } .w8 { width: 8%; } .w10 { width: 10%; } .w13 { width: 13%; }
+.w16 { width: 16%; } .w18 { width: 18%; } .w30 { width: 30%; } .w32 { width: 32%; }
+.w40 { width: 40%; } .w42 { width: 42%; } .w46 { width: 46%; } .w52 { width: 52%; }
+
+.two { display: grid; grid-template-columns: 1fr; gap: 0 18px; }
+@media (min-width: 640px) { .two { grid-template-columns: 1fr 1fr; } }
+
+.fill { border-bottom: 1px solid var(--line); min-height: 2.1em; margin: 0 0 6px; padding-top: 0.4em; }
+.fill.blank { min-height: 2.1em; }
+.total { margin-top: 10px; font-weight: 600; }
+
+[dir="rtl"] th, [dir="rtl"] td { text-align: right; }
+[dir="rtl"] table.plan thead th, [dir="rtl"] table.tracker tbody td,
+[dir="rtl"] table.plan tbody td:first-child, [dir="rtl"] table.quran td:nth-child(2) { text-align: center; }
+[dir="rtl"] .date-note { border-left: 0; border-right: 4px solid var(--accent); border-radius: 8px 0 0 8px; }
+[dir="rtl"] ul { padding-left: 0; padding-right: 1.4em; }
+
+@media print {
+  @page { margin: 12mm; }
+  html, body { background: #fff; }
+  body { font-size: 10pt; line-height: 1.35; color: #000; }
+  header.site, footer.site, .screen-only { display: none !important; }
+  .print-only { display: block; }
+  main { max-width: none; margin: 0; padding: 0; }
+  a { color: #000; text-decoration: none; }
+  h1 { font-size: 20pt; margin: 0 0 3mm; }
+  .sheet { margin: 0; break-before: page; page-break-before: always; }
+  .sheet.first { break-before: auto; page-break-before: auto; }
+  .sheet h2 { font-size: 14pt; margin: 0 0 1.5mm; }
+  .sheet .intro { font-size: 9pt; color: #333; margin: 0 0 2mm; }
+  .date-note { background: none; border: 0.3mm solid #999; border-radius: 2mm; padding: 2mm 3mm; font-size: 9.5pt; }
+  .scroll { overflow: visible; }
+  table.plan, table.tracker, table.wide { min-width: 0; width: 100%; font-size: 9pt; margin: 1mm 0; }
+  table.plan th, table.plan td { height: 6.8mm; padding: 0.5mm 1.2mm; border: 0.25mm solid #888; }
+  table.plan thead th { height: auto; padding: 1mm; background: #eee; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  table.quran th, table.quran td { height: 9mm; }
+  tr { break-inside: avoid; page-break-inside: avoid; }
+  .two { grid-template-columns: 1fr 1fr; gap: 0 6mm; }
+  .fill { border-bottom: 0.25mm solid #888; min-height: 9mm; margin: 0 0 1mm; }
+  .sheet-foot { font-size: 7.5pt; color: #555; margin-top: 2mm; }
+  .total { margin-top: 3mm; }
+}

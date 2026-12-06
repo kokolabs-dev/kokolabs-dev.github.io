@@ -52,6 +52,25 @@ Layout: captions are white bold sans-serif (Noto Sans) on an 85% dark box, centr
 (60 px left, 140 px right for the like/share buttons, 220 px top, 480 px bottom for the caption bar).
 Shots crossfade (0.3 s). The end card shows the app name, an orange bar and the store line.
 
+## Per-post tracking link (`_tracking`)
+
+Every post gets its own tracking link (PROTOCOL, Marketing). Keep it in the storyboard under
+`_tracking` (keys starting with `_` are ignored by the renderer, so editing it only changes the
+storyboard hash):
+
+```json
+"_tracking": {
+  "ct": "mm-fr-002-ig",          // App Store campaign token (<= 40 chars): <id>-<channel>
+  "src": "mm-fr-002-ig",         // same token as ?src= for links to kokolabs-dev.github.io pages
+  "link": "https://apps.apple.com/fr/app/apple-store/id6788795610?pt={PROVIDER_TOKEN}&ct=mm-fr-002-ig&mt=8",
+  "account": "instagram:@mishmish.app.team"
+}
+```
+
+`{PROVIDER_TOKEN}` is a placeholder: the publishing side fills in the App Store Connect provider
+token (App Analytics → Campaigns). Cross-posts of the same file get their own token
+(`-ig`, `-tt`, `-yt`).
+
 ## Content rules (mandate)
 
 - Real app screens only: the app's own public store screenshots, or screens committed under

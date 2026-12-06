@@ -60,8 +60,14 @@ jobs:
         run: |
           set -euo pipefail
           sudo apt-get update -qq
-          sudo apt-get install -y -qq --no-install-recommends ffmpeg fonts-noto-core fontconfig >/dev/null
+          sudo apt-get install -y -qq --no-install-recommends ffmpeg fonts-noto-core fontconfig \
+            libraqm0 libfribidi0 libharfbuzz0b python3-pip >/dev/null
+          # Pillow for right-to-left captions (render.py runs with `python3 -I`, so install system-wide).
+          # PyPI wheels bundle raqm and load libfribidi at runtime; binary wheels only, pinned.
+          sudo python3 -m pip install --quiet --no-cache-dir --only-binary=:all: --break-system-packages 'Pillow==11.0.0' \
+            || echo "::warning::Pillow install failed; right-to-left storyboards will fail closed"
           ffmpeg -hide_banner -version | head -n 1
+          python3 -I -c "from PIL import features, __version__ as v; print('Pillow', v, 'raqm:', features.check('raqm'))" || true
 
       - name: Render storyboards
         id: render

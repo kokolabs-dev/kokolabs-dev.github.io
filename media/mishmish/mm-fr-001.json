@@ -3,10 +3,10 @@
   "id": "mm-fr-001",
   "lang": "fr",
   "storyboard": "content/mishmish/mm-fr-001/storyboard.json",
-  "storyboard_sha256": "6a5dd12663765cb8c13ea1a10b72e030aafbcfbf2164f67535a72f6f443ed88f",
+  "storyboard_sha256": "ea64148c8768ca386e6f371075c06b9dc93cb64d895de20fe0ec299e506e6692",
   "renderer_version": "1",
-  "rendered_at_utc": "2026-12-06T13:26:26Z",
-  "rendered_from_branch": "operator/content-render-batch1-2026-12-06",
+  "rendered_at_utc": "2026-12-06T15:05:28Z",
+  "rendered_from_branch": "operator/content-render-batch2-2026-12-06",
   "font": "NotoSans-Bold.ttf",
   "output": {
     "width": 1080,
@@ -14,9 +14,9 @@
     "fps": 30,
     "duration_s": 16.7,
     "video_codec": "h264",
-    "size_bytes": 4692097,
+    "size_bytes": 4397497,
     "crf": 21,
-    "poster_bytes": 153951
+    "poster_bytes": 144359
   },
   "shots": [
     {
@@ -25,7 +25,7 @@
         "sha256": "a28d965c103a7b6bde1c24b817227c043e1c22bf95c4ae5cea36c4646f21016b"
       },
       "duration_s": 3.4,
-      "text": "Une appli de prière avec un petit chat à tes côtés"
+      "text": "Une appli de prière\navec un petit chat"
     },
     {
       "source": {

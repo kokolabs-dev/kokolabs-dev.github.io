@@ -3,10 +3,10 @@
   "id": "mm-fr-002",
   "lang": "fr",
   "storyboard": "content/mishmish/mm-fr-002/storyboard.json",
-  "storyboard_sha256": "6d9e6f93b148344289b1780c116777a0e595a09bc1197df362dc0f73899a83e3",
+  "storyboard_sha256": "45da39e5c28ea37b4fd734ff39cae879a83b330a4b9bca331eff68a459273457",
   "renderer_version": "1",
-  "rendered_at_utc": "2026-12-06T13:26:58Z",
-  "rendered_from_branch": "operator/content-render-batch1-2026-12-06",
+  "rendered_at_utc": "2026-12-06T15:06:07Z",
+  "rendered_from_branch": "operator/content-render-batch2-2026-12-06",
   "font": "NotoSans-Bold.ttf",
   "output": {
     "width": 1080,
@@ -14,9 +14,9 @@
     "fps": 30,
     "duration_s": 18.4,
     "video_codec": "h264",
-    "size_bytes": 5390074,
+    "size_bytes": 5402512,
     "crf": 21,
-    "poster_bytes": 161848
+    "poster_bytes": 163829
   },
   "shots": [
     {
@@ -25,7 +25,7 @@
         "sha256": "31a1185fae59c4c3ab79bc7a34ccd056eae1fbbdaf6f92a7162aea8249ab97da"
       },
       "duration_s": 3.2,
-      "text": "Combien de prières as-tu faites cette semaine ?"
+      "text": "Combien de prières\ncette semaine ?"
     },
     {
       "source": {
@@ -49,7 +49,7 @@
         "sha256": "31a1185fae59c4c3ab79bc7a34ccd056eae1fbbdaf6f92a7162aea8249ab97da"
       },
       "duration_s": 3.0,
-      "text": "Note tes prières et retrouve ton historique"
+      "text": "Ton calendrier\net ton historique"
     },
     {
       "source": {

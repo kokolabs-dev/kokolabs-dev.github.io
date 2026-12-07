@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/c6/53/84c65376-e4e6-03d9-6f6e-128d7969345e/MM-baseline-fr-iphone-06-insights.png/1290x2796bb.jpg",
+  "crop": [0.06, 0.337, 0.94, 0.872],
+  "text": "Suis tes\ncinq prières",
+  "notes": "Five-prayer tracker: the week of recorded prayers (MM-baseline-fr-iphone-06). Crop = mm-fr-002 shot 1 (r5 measured, r6 rendered): below the status bar clock, above 'Détail des prières' and the tab bar. Caption shortens the first sentence of the live FR 1.0.4 description: « Suis tes cinq prières quotidiennes, avec un peu de compagnie. » ('quotidiennes' dropped: the still guard refuses daily-use wording).",
+  "_claim": "« Suis tes cinq prières quotidiennes, avec un peu de compagnie. »"
+}

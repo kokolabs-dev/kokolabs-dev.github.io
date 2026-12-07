@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "app": "cleanstreak",
+  "id": "cs-en-002",
+  "lang": "en",
+  "transition": "cut",
+  "_hold": "privacy (r5, 2026-12-06): every capture is a public App Store screenshot whose account is not provably demo or fixture data (2-Milestones shows 'Day 1033 / Reached Jun 10, 2023', 3-Daily is dated TUESDAY, APRIL 7, en-GB-05 shows a first-person coach chat, en-GB-06 shows personal reasons and savings). Re-enable only after every image is replaced by a smoke-run fixture capture committed under content/cleanstreak/screens/ (then re-derive the crops on a contact sheet) and this key is removed.",
+  "notes": "Seasonal short for alcohol-free January. Screens are CleanStreak's own public App Store screenshots (US listing, v3.0.8 released 2026-12-03, from https://itunes.apple.com/lookup?id=6759622418&country=us on 2026-12-06), requested at 1290x2796. Claim sources (live listing): 'dry January' = subtitle 'Quit vaping, alcohol & urges' on https://apps.apple.com/us/app/cleanstreak-sober-reboot/id6759622418 (hook is a question, no feature claim); shot 3 = 'Follow your streak, celebrate milestones, and keep your reasons for change close.'; shot 4 = 'Talk with an AI coach that uses your habit, progress, and recent urges...'; shot 5 = same sentence as shot 3. No 'free' (listing: 'New users need a subscription to complete setup.'), so the end card says subscription app. App Store only (Google Play not live). r3: shot plan from .github/render-shorts/R3_PATCH.md section 6. r5 (2026-12-06, prop:ops:render-r5-fix): HELD for privacy, see _hold. Fixes from the r4 contact-sheet review applied anyway so the text is ready once fixture captures replace the images: shot 2 caption 'Set it up before Jan 1.' sat over a screen dated TUESDAY, APRIL 7 -> now describes what the frame shows (the daily pledge card); shots 1 and 3 crop [0.06, 0.289, 0.94, 0.896] measured on the r4 poster with the 1.06 punch-in: visible y 0.306-0.879, between the 'Milestones' title and the current-streak card at the top and between the Day 5 and Day 6 cards at the bottom (r4: title cut at the top); shot 5 (en-GB-06, a full-bleed in-app screenshot) is full width [0, 0.065, 1, 0.88] because x 0.06 cut '...our personal anchor points' and the savings figure; its vertical edges are NOT measured (source not viewable in this session). en-GB-04/05/06 crops are full width for the same reason. All crops must be redone for the fixture captures anyway.",
+  "brand": {
+    "bg": "#1c1917",
+    "accent": "#c2410c"
+  },
+  "shots": [
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/45/bc/c3/45bcc373-f8cb-05ec-4bab-da17f5586c11/2-Milestones.jpg/1290x2796bb.jpg",
+      "duration": 2.0,
+      "text": "Doing a dry\nJanuary?",
+      "caption_band": "top",
+      "hook_visual": "blur",
+      "crop": [0.06, 0.289, 0.94, 0.896]
+    },
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fb/a1/4e/fba14ee2-3b7f-fb97-ae83-5a8e8e0eefcd/3-Daily.jpg/1290x2796bb.jpg",
+      "duration": 2.2,
+      "text": "Start each day\nwith a pledge",
+      "caption_band": "top",
+      "crop": [0.06, 0.26, 0.94, 0.96]
+    },
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/45/bc/c3/45bcc373-f8cb-05ec-4bab-da17f5586c11/2-Milestones.jpg/1290x2796bb.jpg",
+      "duration": 2.2,
+      "text": "Follow your streak,\ncelebrate milestones",
+      "caption_band": "bottom",
+      "crop": [0.06, 0.289, 0.94, 0.896]
+    },
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/46/83/e1/4683e19b-4423-95d1-713a-05fb088a65b3/2026-11-16-en-GB-05-ai-coach.png/1290x2796bb.jpg",
+      "duration": 2.4,
+      "text": "Talk with\nan AI coach",
+      "caption_band": "top",
+      "crop": [0.0, 0.065, 1.0, 0.88]
+    },
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/69/e6/83/69e6832b-a9e1-0f39-ab2c-cb8d37f98bd0/2026-11-16-en-GB-06-savings-and-reasons.png/1290x2796bb.jpg",
+      "duration": 2.4,
+      "text": "Keep your reasons\nfor change close",
+      "caption_band": "top",
+      "crop": [0.0, 0.065, 1.0, 0.88]
+    }
+  ],
+  "end_card": {
+    "app_name": "CleanStreak",
+    "store_line": "On the App Store · subscription app",
+    "duration": 2.8
+  },
+  "music": null,
+  "_tracking": {
+    "ct": "cs-en-002-tt",
+    "src": "cs-en-002-tt",
+    "link": "https://apps.apple.com/us/app/apple-store/id6759622418?pt={PROVIDER_TOKEN}&ct=cs-en-002-tt&mt=8",
+    "account": "tiktok:@cleanstreak8"
+  }
+}

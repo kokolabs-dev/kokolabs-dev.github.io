@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "app": "mishmish",
+  "id": "mm-fr-003",
+  "lang": "fr",
+  "transition": "cut",
+  "notes": "Post mm261207a (content by mm:marketing:2026-12-07-h00; storyboard by prop:mm:content-r6-storyboards:2026-12-07 from the brief spec, because the marketing session's storyboard.json was not in this session's data/). Angle: phone distraction during prayer -> adhan alert -> optional app blocking -> companion. Screens are MishMish's own French App Store screenshots (fr storefront, v1.0.4, same mzstatic URLs as mm-fr-001/002), requested at 1290x2796. Caption sources (fr listing v1.0.4): shot 1 is a question, no claim; shot 2 'reçois une alerte à l'heure de chaque adhan'; shot 3 and shot 4 'Ce blocage facultatif nécessite une autorisation et une sélection d'applications' (shot 3 = 'sélection d'applications', shot 4 = 'facultatif' + 'nécessite une autorisation'); companion screen from 'Salue ton chat dans sa chambre douillette'. No gratuit, no price, no paywall, no claim beyond those sentences. REVIEW POINT: shot 4's caption is about app blocking but its image is the companion room; the contact-sheet review must confirm a viewer cannot read it as 'the cat needs an authorization'; if it can, move the caption to a 02-focus shot. Crops are unverified starting crops reused from mm-fr-001/002: shot 1 and shot 3 use mm-fr-001's 02-focus crop [0.06, 0.27, 0.94, 0.96]; shot 2 the prayer-list crop that passed the r4 review; shot 4 the floor-and-cat crop [0.1, 0.55, 0.9, 0.815] (above the Décorer/Collection/Amis control). Shot 1 uses hook_visual blur (no contact sheet has proven the crop text-free). Tracking: Apple ct per channel ig-mm261207a (below), tiktok-mm261207a, yt-mm261207a; Google Play links https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3D<channel>%26utm_medium%3Dsocial%26utm_campaign%3Dmm261207a with <channel> = instagram | tiktok | youtube. Not for posting until the contact-sheet review (content/REVIEW-RULE.md) passes.",
+  "brand": {
+    "bg": "#1c1917",
+    "accent": "#c2410c"
+  },
+  "shots": [
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/03/0e/50030e0e-b684-e17d-5de7-4800565d99de/MM-baseline-fr-iphone-02-focus.png/1290x2796bb.jpg",
+      "duration": 2.0,
+      "text": "Ton téléphone te\nvole ta prière ?",
+      "caption_band": "top",
+      "hook_visual": "blur",
+      "crop": [0.06, 0.27, 0.94, 0.96]
+    },
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2d/e0/bb/2de0bb75-2504-65da-59a8-37a80f8f72fc/MM-baseline-fr-iphone-01-prayer-times.png/1290x2796bb.jpg",
+      "duration": 2.5,
+      "text": "Une alerte à\nchaque adhan",
+      "caption_band": "bottom",
+      "crop": [0.06, 0.27, 0.94, 0.96]
+    },
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/03/0e/50030e0e-b684-e17d-5de7-4800565d99de/MM-baseline-fr-iphone-02-focus.png/1290x2796bb.jpg",
+      "duration": 3.0,
+      "text": "Bloque les applis\nque tu choisis",
+      "caption_band": "bottom",
+      "crop": [0.06, 0.27, 0.94, 0.96]
+    },
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/8b/f4/5d8bf444-295d-03be-b09b-9e408a0e3757/MM-baseline-fr-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "duration": 2.5,
+      "text": "Facultatif, avec\nton autorisation",
+      "caption_band": "top",
+      "crop": [0.1, 0.55, 0.9, 0.815]
+    }
+  ],
+  "end_card": {
+    "app_name": "MishMish",
+    "store_line": "Appli avec abonnement\nApp Store et Google Play",
+    "duration": 2.8
+  },
+  "music": null,
+  "_tracking": {
+    "ct": "ig-mm261207a",
+    "src": "ig-mm261207a",
+    "link": "https://apps.apple.com/fr/app/apple-store/id6788795610?pt={PROVIDER_TOKEN}&ct=ig-mm261207a&mt=8",
+    "account": "instagram:@mishmish.app.team"
+  }
+}

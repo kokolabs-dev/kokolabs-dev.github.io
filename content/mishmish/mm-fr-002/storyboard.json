@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "app": "mishmish",
+  "id": "mm-fr-002",
+  "lang": "fr",
+  "transition": "cut",
+  "notes": "Second French short. Hook: prayer tracking / 'how many did you pray this week?'. Screens: MishMish's own French App Store screenshots (fr storefront, v1.0.4, from https://itunes.apple.com/lookup?id=6788795610&country=fr on 2026-12-06), requested at 1290x2796. Caption sources (fr description, exact fragments, only shortened): shot 1 is a question, no claim; shot 2 'Suis tes cinq prières quotidiennes, avec un peu de compagnie.'; shot 3 'reçois une alerte à l’heure de chaque adhan'; shot 4 'note tes prières et retrouve ton calendrier et ton historique.'; shot 5 'Ajoute une pratique personnelle à ton quotidien.'; shot 6 'avec un peu de compagnie'. No gratuit, no price, no Pro feature named (the listing makes 'des statistiques détaillées' Pro, so no caption mentions statistics), no friends feature, no Arabic text in captions. History: batch-1 poster FAILED (captions over the store headline 'Tes prières au fil des jours.'); r2 zoomed the headline out. r3 (2026-12-06, prop:ops:render-quality-r3): shot plan from .github/render-shorts/R3_PATCH.md section 6, captions in a solid caption band, cuts. CROPS ARE UNVERIFIED: the r3 session could not view the source images. Shot 1 crop = r2's visible window (zoom 1.45, pan y 0.82 -> y 0.254-0.944, which kept '27 prières enregistrées' and dropped the headline) and is blurred for 1.2 s; it should still be tightened to the week chart without labels. Shot 4 = r2's bottom-anchored 1.40 window (y 0.286-1.0, calendar). Shot 3 should become one prayer row with its bell; shot 6 lower room as mm-fr-001 shot 2. The contact-sheet review decides PASS/FAIL, confirms each caption matches its screen, and must name the tighter crop per failing cell. Not for posting until the contact-sheet review passes. r5 (2026-12-06, prop:ops:render-r5-fix): shot 1 (= poster) crop [0.06, 0.337, 0.94, 0.872], measured on the r4 poster media/mishmish/mm-fr-002.jpg with the 1.06 punch-in: shows y 0.352-0.857, i.e. below the status bar clock and above 'Détail des prières' and the tab bar (r4: tab bar cut mid-label 'Statistiques'). Shot 3 uses the full prayer-list crop of shot 2 [0.06, 0.27, 0.94, 0.96], which passed the r4 review, instead of [0.06, 0.4, 0.94, 0.8] that cut the Maghrib row ('À venir'); the row positions in the source were not measurable in this session, so a full list beats a guessed tighter window. Shot 6 crop [0.1, 0.55, 0.9, 0.815] = floor and cat, above the Décorer/Collection/Amis control and the tab bar (same as mm-fr-001 shot 2). End card names the subscription (Play description: 'New accounts may require a MishMish Pro subscription'); never gratuit. Not yet seen on a contact sheet.",
+  "brand": {
+    "bg": "#1c1917",
+    "accent": "#c2410c"
+  },
+  "shots": [
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/c6/53/84c65376-e4e6-03d9-6f6e-128d7969345e/MM-baseline-fr-iphone-06-insights.png/1290x2796bb.jpg",
+      "duration": 2.0,
+      "text": "Combien de prières\ncette semaine ?",
+      "caption_band": "top",
+      "hook_visual": "blur",
+      "crop": [0.06, 0.337, 0.94, 0.872]
+    },
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2d/e0/bb/2de0bb75-2504-65da-59a8-37a80f8f72fc/MM-baseline-fr-iphone-01-prayer-times.png/1290x2796bb.jpg",
+      "duration": 2.2,
+      "text": "Suis tes cinq\nprières quotidiennes",
+      "caption_band": "top",
+      "crop": [0.06, 0.27, 0.94, 0.96]
+    },
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2d/e0/bb/2de0bb75-2504-65da-59a8-37a80f8f72fc/MM-baseline-fr-iphone-01-prayer-times.png/1290x2796bb.jpg",
+      "duration": 2.2,
+      "text": "Une alerte à l'heure\nde chaque adhan",
+      "caption_band": "top",
+      "crop": [0.06, 0.27, 0.94, 0.96]
+    },
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/c6/53/84c65376-e4e6-03d9-6f6e-128d7969345e/MM-baseline-fr-iphone-06-insights.png/1290x2796bb.jpg",
+      "duration": 2.2,
+      "text": "Ton calendrier et\nton historique",
+      "caption_band": "top",
+      "crop": [0.06, 0.29, 0.94, 0.96]
+    },
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/ad/f8/65adf8bd-5072-3873-c2a7-d42f2be4765b/MM-baseline-fr-iphone-05-personal-practice.png/1290x2796bb.jpg",
+      "duration": 2.2,
+      "text": "Ajoute une pratique\npersonnelle",
+      "caption_band": "top",
+      "crop": [0.06, 0.27, 0.94, 0.96]
+    },
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/8b/f4/5d8bf444-295d-03be-b09b-9e408a0e3757/MM-baseline-fr-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "duration": 2.0,
+      "text": "Avec un peu\nde compagnie",
+      "caption_band": "bottom",
+      "crop": [0.1, 0.55, 0.9, 0.815]
+    }
+  ],
+  "end_card": {
+    "app_name": "MishMish",
+    "store_line": "Appli avec abonnement\nApp Store et Google Play",
+    "duration": 2.8
+  },
+  "music": null,
+  "_tracking": {
+    "ct": "mm-fr-002-ig",
+    "src": "mm-fr-002-ig",
+    "link": "https://apps.apple.com/fr/app/apple-store/id6788795610?pt={PROVIDER_TOKEN}&ct=mm-fr-002-ig&mt=8",
+    "account": "instagram:@mishmish.app.team"
+  }
+}

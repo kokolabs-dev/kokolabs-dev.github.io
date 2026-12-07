@@ -1,0 +1,320 @@
+# Kokolabs media-publish: copies only the reviewed, approved clips listed in
+# media-approvals/approved.json (MP4 + JPG poster) from their content-render branches onto a
+# fresh branch operator/media-publish-<run_number> cut from origin/operator/pages.
+#
+# Safety rules (fail closed):
+# - Every entry is validated (app, id, path, branch name, 40-hex SHA, positive size, verdict PASS,
+#   never cs-ar-005). Every blob is read with git from its source branch and must match the
+#   approved blob SHA and size exactly. ANY mismatch: the run is red and nothing is pushed.
+# - Only media/<app>/<id>.mp4 and media/<app>/<id>.jpg are added. A path that already exists on
+#   operator/pages with different content is a mismatch (red).
+# - Never pushes to operator/pages, never force-pushes, never reuses an existing branch.
+#   Publishing to Pages happens only through a separate integrate of the created branch.
+# - Always publishes ci-results/media-publish/<this branch with / as ->/summary.md on
+#   operator/ci-results (created branch, commit, per-file sha/size/Pages URL, gate green/red).
+# No secrets and no third-party actions besides actions/checkout. The only credential is the
+# job's own GITHUB_TOKEN (contents: write), used only in the two push steps. Pushes made with
+# GITHUB_TOKEN do not trigger workflows, so there is no loop.
+name: media-publish
+
+on:
+  push:
+    branches:
+      - 'operator/prop-ops-media-publish-path-2026-12-07'
+    paths:
+      - 'media-approvals/**'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: media-publish-${{ github.ref }}
+  cancel-in-progress: false
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  media-publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      APPROVALS: media-approvals/approved.json
+      PAGES_BRANCH: operator/pages
+      PAGES_BASE_URL: https://kokolabs-dev.github.io
+    steps:
+      - name: Set paths
+        run: |
+          set -euo pipefail
+          OUT="$RUNNER_TEMP/media-publish-out"
+          mkdir -p "$OUT"
+          echo red > "$OUT/gate"
+          echo "none" > "$OUT/branch"
+          echo "none" > "$OUT/commit"
+          echo "OUT=$OUT" >> "$GITHUB_ENV"
+          echo "W=$RUNNER_TEMP/media-publish-repo" >> "$GITHUB_ENV"
+          echo "TARGET=operator/media-publish-${GITHUB_RUN_NUMBER}" >> "$GITHUB_ENV"
+
+      - name: Check out the pushed commit (approvals file only is used)
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Validate approvals file
+        run: |
+          set -euo pipefail
+          python3 - "$APPROVALS" "$OUT/entries.tsv" <<'PY'
+          import json, re, sys
+
+          src, dst = sys.argv[1], sys.argv[2]
+          DENY = {"cs-ar-005"}
+          PREFIX = {"cleanstreak": "cs-", "mishmish": "mm-"}
+          ID_RE = re.compile(r"^(cs|mm)-[a-z]{2}-[0-9]{3}$")
+          BRANCH_RE = re.compile(r"^operator/content-render-[A-Za-z0-9._-]+$")
+          SHA_RE = re.compile(r"^[0-9a-f]{40}$")
+          errors, rows, seen = [], [], set()
+
+          try:
+              with open(src, encoding="utf-8") as f:
+                  data = json.load(f)
+          except Exception as e:
+              print(f"::error::cannot read {src}: {e}")
+              sys.exit(1)
+
+          clips = data.get("clips") if isinstance(data, dict) else None
+          if not isinstance(clips, list) or not clips:
+              print("::error::approved.json has no clips list")
+              sys.exit(1)
+
+          def good_size(v):
+              return isinstance(v, int) and not isinstance(v, bool) and v > 0
+
+          for i, c in enumerate(clips):
+              where = f"clips[{i}]"
+              if not isinstance(c, dict):
+                  errors.append(f"{where}: not an object"); continue
+              app, cid, br = c.get("app"), c.get("id"), c.get("source_branch")
+              if app not in PREFIX:
+                  errors.append(f"{where}: app {app!r} not allowed"); continue
+              if not isinstance(cid, str) or not ID_RE.match(cid) or not cid.startswith(PREFIX[app]):
+                  errors.append(f"{where}: bad id {cid!r}"); continue
+              where = f"{where} ({cid})"
+              if cid in DENY:
+                  errors.append(f"{where}: on the deny list (failed review)")
+              if cid in seen:
+                  errors.append(f"{where}: duplicate id")
+              seen.add(cid)
+              if c.get("verdict") != "PASS":
+                  errors.append(f"{where}: verdict is not PASS")
+              if c.get("hold"):
+                  errors.append(f"{where}: clip is on hold")
+              if not isinstance(br, str) or not BRANCH_RE.match(br) or ".." in br:
+                  errors.append(f"{where}: bad source_branch {br!r}")
+              rk = c.get("review_task_key")
+              if not isinstance(rk, str) or not rk.strip():
+                  errors.append(f"{where}: missing review_task_key")
+              poster = c.get("poster") if isinstance(c.get("poster"), dict) else {}
+              files = [
+                  ("mp4", c.get("source_path"), c.get("size_bytes"), c.get("git_blob_sha")),
+                  ("jpg", poster.get("source_path"), poster.get("size_bytes"), poster.get("git_blob_sha")),
+              ]
+              for ext, path, size, sha in files:
+                  want = f"media/{app}/{cid}.{ext}"
+                  if path != want:
+                      errors.append(f"{where}: {ext} source_path {path!r} must be {want!r}")
+                  if not good_size(size):
+                      errors.append(f"{where}: {ext} size_bytes {size!r} invalid")
+                  if not isinstance(sha, str) or not SHA_RE.match(sha):
+                      errors.append(f"{where}: {ext} git_blob_sha {sha!r} invalid")
+                  rows.append("\t".join([app, cid, ext, str(br), str(path), str(size), str(sha)]))
+
+          if errors:
+              for e in errors:
+                  print(f"::error::{e}")
+              sys.exit(1)
+          with open(dst, "w", encoding="utf-8") as f:
+              f.write("\n".join(rows) + "\n")
+          print(f"{len(clips)} clips, {len(rows)} files validated")
+          PY
+
+      - name: Fetch source branches and verify every blob (SHA and size)
+        run: |
+          set -euo pipefail
+          rm -rf "$W"
+          git init --quiet "$W"
+          git -C "$W" remote add origin "https://github.com/${GITHUB_REPOSITORY}.git"
+          git -C "$W" fetch --quiet --no-tags origin "+refs/heads/${PAGES_BRANCH}:refs/remotes/origin/${PAGES_BRANCH}"
+          cut -f4 "$OUT/entries.tsv" | sort -u > "$OUT/branches.txt"
+          while IFS= read -r br <&3; do
+            git -C "$W" fetch --quiet --no-tags origin "+refs/heads/${br}:refs/remotes/origin/${br}"
+          done 3< "$OUT/branches.txt"
+          mkdir -p "$OUT/files"
+          : > "$OUT/checks.tsv"
+          bad=0
+          while IFS=$'\t' read -r app id ext br path size sha <&3; do
+            got_sha=$(git -C "$W" rev-parse --verify --quiet "refs/remotes/origin/${br}:${path}" || echo MISSING)
+            got_type=none
+            got_size=-1
+            if [ "$got_sha" != MISSING ]; then
+              got_type=$(git -C "$W" cat-file -t "$got_sha")
+              if [ "$got_type" = blob ]; then got_size=$(git -C "$W" cat-file -s "$got_sha"); fi
+            fi
+            result=ok
+            if [ "$got_type" != blob ] || [ "$got_sha" != "$sha" ] || [ "$got_size" != "$size" ]; then
+              result=MISMATCH
+            else
+              mkdir -p "$OUT/files/${app}"
+              f="$OUT/files/${app}/${id}.${ext}"
+              git -C "$W" cat-file blob "$sha" > "$f"
+              if [ "$(git hash-object "$f")" != "$sha" ] || [ "$(stat -c %s "$f")" != "$size" ]; then
+                result=MISMATCH
+              fi
+            fi
+            [ "$result" = ok ] || bad=1
+            printf '%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\t%s\n' "$app" "$id" "$ext" "$path" "$sha" "$got_sha" "$size" "$got_size" "$result" >> "$OUT/checks.tsv"
+            echo "${result}: ${br}:${path} expected ${sha} ${size} B, got ${got_sha} ${got_size} B"
+          done 3< "$OUT/entries.tsv"
+          if [ "$bad" -ne 0 ]; then
+            echo "::error::blob SHA/size mismatch: nothing is published"
+            exit 1
+          fi
+
+      - name: Create operator/media-publish-N from operator/pages and push it (never pages, never force)
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if ! [[ "$TARGET" =~ ^operator/media-publish-[0-9]+$ ]] || [ "$TARGET" = "$PAGES_BRANCH" ]; then
+            echo "::error::refusing target branch $TARGET"; exit 1
+          fi
+          AUTH="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)"
+          echo "::add-mask::$(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)"
+          URL="https://github.com/${GITHUB_REPOSITORY}.git"
+          cd "$W"
+          if git ls-remote --exit-code --heads "$URL" "$TARGET" >/dev/null 2>&1; then
+            echo "::error::$TARGET already exists; not reusing or overwriting it (use workflow_dispatch for a new run number)"
+            exit 1
+          fi
+          git checkout --quiet -b "$TARGET" "refs/remotes/origin/${PAGES_BRANCH}"
+          git config user.name "kokolabs-media-publish"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          : > "$OUT/expected_paths.txt"
+          while IFS=$'\t' read -r app id ext br path size sha <&3; do
+            dest="media/${app}/${id}.${ext}"
+            existing=$(git rev-parse --verify --quiet "HEAD:${dest}" || true)
+            if [ -n "$existing" ] && [ "$existing" != "$sha" ]; then
+              echo "::error::${dest} already exists on ${PAGES_BRANCH} with blob ${existing}, approved ${sha}: not overwriting"
+              exit 1
+            fi
+            mkdir -p "media/${app}"
+            cp "$OUT/files/${app}/${id}.${ext}" "$dest"
+            git add -- "$dest"
+            [ "$(git rev-parse ":${dest}")" = "$sha" ] || { echo "::error::index blob for ${dest} differs from ${sha}"; exit 1; }
+            echo "$dest" >> "$OUT/expected_paths.txt"
+          done 3< "$OUT/entries.tsv"
+          sort -u "$OUT/expected_paths.txt" > "$OUT/expected_sorted.txt"
+          git diff --cached --name-only | sort -u > "$OUT/staged.txt"
+          EXTRA=$(comm -23 "$OUT/staged.txt" "$OUT/expected_sorted.txt")
+          if [ -n "$EXTRA" ]; then
+            echo "::error::unexpected staged paths: ${EXTRA}"; exit 1
+          fi
+          if [ ! -s "$OUT/staged.txt" ]; then
+            echo "All approved files are already on ${PAGES_BRANCH} with the approved blobs: no branch created."
+            echo "none (all approved files already on ${PAGES_BRANCH})" > "$OUT/branch"
+            echo green > "$OUT/gate"
+            exit 0
+          fi
+          git commit --quiet -m "media-publish: approved clips from ${APPROVALS} @ ${GITHUB_SHA::12} (run ${GITHUB_RUN_NUMBER})"
+          git -c http.extraheader="$AUTH" push --quiet origin "HEAD:refs/heads/${TARGET}"
+          REMOTE_SHA=$(git ls-remote --heads "$URL" "$TARGET" | cut -f1)
+          LOCAL_SHA=$(git rev-parse HEAD)
+          if [ "$REMOTE_SHA" != "$LOCAL_SHA" ]; then
+            echo "::error::pushed ${TARGET} but remote head is '${REMOTE_SHA}', expected ${LOCAL_SHA}"; exit 1
+          fi
+          echo "$TARGET" > "$OUT/branch"
+          echo "$LOCAL_SHA" > "$OUT/commit"
+          echo green > "$OUT/gate"
+          echo "pushed ${TARGET} @ ${LOCAL_SHA}"
+
+      - name: Write summary
+        if: always()
+        env:
+          BRANCH: ${{ github.ref_name }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}/attempts/${{ github.run_attempt }}
+        run: |
+          set -uo pipefail
+          GATE=$(cat "$OUT/gate" 2>/dev/null || echo red)
+          {
+            echo "# media-publish: \`$BRANCH\`"
+            echo
+            echo "- Gate: **$GATE**"
+            echo "- Created branch: \`$(cat "$OUT/branch" 2>/dev/null || echo none)\`"
+            echo "- Created commit: \`$(cat "$OUT/commit" 2>/dev/null || echo none)\`"
+            echo "- Approvals: \`${APPROVALS}\` at \`${GITHUB_SHA}\` on \`$BRANCH\`"
+            echo "- Run: $RUN_URL (run number ${GITHUB_RUN_NUMBER})"
+            echo "- Time (UTC): $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            echo "- Never pushed to \`${PAGES_BRANCH}\`; going live needs an integrate of the created branch into \`${PAGES_BRANCH}\`."
+            echo
+            echo "## Files"
+            echo
+            if [ -s "$OUT/checks.tsv" ]; then
+              echo "| file | expected blob sha | actual blob sha | expected bytes | actual bytes | check | expected Pages URL |"
+              echo "|---|---|---|---|---|---|---|"
+              while IFS=$'\t' read -r app id ext path sha got_sha size got_size result; do
+                echo "| \`${path}\` | \`${sha}\` | \`${got_sha}\` | ${size} | ${got_size} | ${result} | ${PAGES_BASE_URL}/${path} |"
+              done < "$OUT/checks.tsv"
+            elif [ -s "$OUT/entries.tsv" ]; then
+              echo "Blobs were NOT verified (the run stopped before the check). Entries:"
+              echo
+              while IFS=$'\t' read -r app id ext br path size sha; do
+                echo "- \`${br}:${path}\` expected \`${sha}\` ${size} B, ${PAGES_BASE_URL}/${path}"
+              done < "$OUT/entries.tsv"
+            else
+              echo "The approvals file did not validate; nothing was checked or published. See the run log."
+            fi
+          } > "$OUT/summary.md"
+          cat "$OUT/summary.md" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Publish summary to operator/ci-results
+        if: always()
+        env:
+          TOKEN: ${{ github.token }}
+          BRANCH: ${{ github.ref_name }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          DIR="ci-results/media-publish/${BRANCH//\//-}"
+          AUTH="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)"
+          echo "::add-mask::$(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)"
+          URL="https://github.com/${REPO}.git"
+          R="$RUNNER_TEMP/ci-results-repo"
+          rm -rf "$R"
+          if git -c http.extraheader="$AUTH" ls-remote --exit-code --heads "$URL" operator/ci-results >/dev/null 2>&1; then
+            git -c http.extraheader="$AUTH" clone --quiet --depth 1 --single-branch --branch operator/ci-results "$URL" "$R"
+          else
+            git init --quiet "$R"
+            git -C "$R" checkout --quiet --orphan operator/ci-results
+            git -C "$R" remote add origin "$URL"
+          fi
+          cd "$R"
+          git config user.name "kokolabs-media-publish"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          mkdir -p "$DIR"
+          cp "$OUT/summary.md" "$DIR/summary.md"
+          git add -- "$DIR/summary.md"
+          if git diff --cached --quiet; then echo "nothing to publish"; exit 0; fi
+          git commit --quiet -m "media-publish: ${BRANCH} run ${GITHUB_RUN_NUMBER} gate $(cat "$OUT/gate")"
+          for i in 1 2 3; do
+            if git -c http.extraheader="$AUTH" push --quiet origin HEAD:operator/ci-results; then
+              echo "published to operator/ci-results:${DIR}/summary.md"; exit 0
+            fi
+            git -c http.extraheader="$AUTH" pull --quiet --rebase origin operator/ci-results
+          done
+          echo "::error::could not publish the summary"; exit 1
+
+      - name: Fail unless the gate is green
+        if: always()
+        run: |
+          [ "$(cat "$OUT/gate" 2>/dev/null || echo red)" = green ] || { echo "::error::gate red"; exit 1; }

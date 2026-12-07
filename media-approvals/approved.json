@@ -1,0 +1,91 @@
+{
+  "schema": 1,
+  "purpose": "Clips that passed review and may be copied onto a media-publish branch by .github/workflows/media-publish.yml. Only verdict PASS. Never cs-ar-005 (false on-screen claim) or any clip on hold.",
+  "written_utc": "2026-12-07",
+  "written_by_task": "prop:ops:media-publish-path:2026-12-07",
+  "evidence": [
+    "https://api.github.com/repos/kokolabs-dev/kokolabs-dev.github.io/contents/media/mishmish?ref=operator/content-render-r6-2026-12-07",
+    "https://api.github.com/repos/kokolabs-dev/kokolabs-dev.github.io/contents/media/cleanstreak?ref=operator/content-render-cs-ar-2026-12-07"
+  ],
+  "excluded": [
+    {"id": "cs-ar-005", "reason": "failed review: false on-screen claim"},
+    {"id": "cs-ar-001..003, cs-en-002/003, cs-sample-001, mm-sample-001", "reason": "not approved in the reviews this file relies on"}
+  ],
+  "clips": [
+    {
+      "app": "cleanstreak",
+      "id": "cs-ar-004",
+      "verdict": "PASS",
+      "source_branch": "operator/content-render-cs-ar-2026-12-07",
+      "source_path": "media/cleanstreak/cs-ar-004.mp4",
+      "size_bytes": 355520,
+      "git_blob_sha": "4fb18326495057c2b2721154f18c5ecb69759798",
+      "poster": {
+        "source_path": "media/cleanstreak/cs-ar-004.jpg",
+        "size_bytes": 67095,
+        "git_blob_sha": "48e169acadda224253af843a3b531eceb16f030e"
+      },
+      "review_task_key": "prop:cs:render-ar-hooks-review-r3:2026-12-07"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-fr-001",
+      "verdict": "PASS",
+      "source_branch": "operator/content-render-r6-2026-12-07",
+      "source_path": "media/mishmish/mm-fr-001.mp4",
+      "size_bytes": 771375,
+      "git_blob_sha": "a684b751dfe32c1e476e7db3675300f65c75238e",
+      "poster": {
+        "source_path": "media/mishmish/mm-fr-001.jpg",
+        "size_bytes": 92682,
+        "git_blob_sha": "bad1de49982ffd15107692bb8c38355bd5181dfc"
+      },
+      "review_task_key": "prop:mm:render-r6-review-and-publish-handoff:2026-12-07"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-fr-002",
+      "verdict": "PASS",
+      "source_branch": "operator/content-render-r6-2026-12-07",
+      "source_path": "media/mishmish/mm-fr-002.mp4",
+      "size_bytes": 892477,
+      "git_blob_sha": "3d3f09193df114ac5c0483f22914c8ff2fb505aa",
+      "poster": {
+        "source_path": "media/mishmish/mm-fr-002.jpg",
+        "size_bytes": 106841,
+        "git_blob_sha": "fe825cee56dd92c2f260ef7b975ea258fbdfe373"
+      },
+      "review_task_key": "prop:mm:render-r6-review-and-publish-handoff:2026-12-07"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-fr-003",
+      "verdict": "PASS",
+      "source_branch": "operator/content-render-r6-2026-12-07",
+      "source_path": "media/mishmish/mm-fr-003.mp4",
+      "size_bytes": 596859,
+      "git_blob_sha": "d7c5af03ba6ab45d340e387c110d641c0b330c7c",
+      "poster": {
+        "source_path": "media/mishmish/mm-fr-003.jpg",
+        "size_bytes": 82866,
+        "git_blob_sha": "99d242728ef2eccd01058e3c44bed49633d8f535"
+      },
+      "review_task_key": "prop:mm:render-r6-review-and-publish-handoff:2026-12-07"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-fr-004",
+      "verdict": "PASS",
+      "source_branch": "operator/content-render-r6-2026-12-07",
+      "source_path": "media/mishmish/mm-fr-004.mp4",
+      "size_bytes": 714707,
+      "git_blob_sha": "442e57a4a35a5becae421301e702d211f964c031",
+      "poster": {
+        "source_path": "media/mishmish/mm-fr-004.jpg",
+        "size_bytes": 83898,
+        "git_blob_sha": "75277e2e35a9b2f531e180b12540f090108e92e7"
+      },
+      "review_task_key": "prop:mm:render-r6-review-and-publish-handoff:2026-12-07"
+    }
+  ]
+}

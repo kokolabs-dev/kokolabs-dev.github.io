@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/b0/9a/38b09a9b-ad45-e893-c816-a35dfda84a50/2026-11-16-ar-SA-07-daily-workbook.png/1290x2796bb.jpg",
+  "crop": [0.0, 0.065, 1.0, 0.88],
+  "text": "دفتر تمارين عملية\nضمن الاشتراك",
+  "notes": "ar-SA-07 workbook screen. The listing calls it the 'daily workbook'; the caption drops 'daily' on purpose (truth guard: no daily-use claim, the cs-ar-005 failure). If the screen itself shows a large 'يومي' title, that is the app's UI, not our claim.",
+  "_gloss": "A workbook of practical exercises, included in the subscription",
+  "_claim": "ar-SA 3.0.8 description, Pro section: 'ودفتر التمارين اليومي' (Pro) and routine section 'تمارين ... عملية'"
+}

@@ -1,0 +1,225 @@
+{
+  "app": "cleanstreak",
+  "id": "cs-ar-stills-001",
+  "lang": "ar",
+  "still_set": "content/cleanstreak/cs-ar-stills-001/still-set.json",
+  "set_sha256": "fbbe042bc5d17884dc5ec109244b9c9ceee97b71910a43645c36d67b82753e4c",
+  "renderer_version": "still-1",
+  "rendered_at_utc": "2026-12-07T01:19:16Z",
+  "rendered_from_branch": "operator/content-stills-cs-2026-12-07",
+  "fonts": [
+    "NotoSansArabic-Bold.ttf"
+  ],
+  "text_engine": "pillow-raqm",
+  "footer": "يلزم اشتراك للمستخدمين الجدد",
+  "sizes": {
+    "appstore": "1290x2796",
+    "carousel": "1080x1350"
+  },
+  "frames": [
+    {
+      "name": "frame-01",
+      "source": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/ab/95/8dab9504-1169-fe51-2893-7a893eee8051/2026-11-16-ar-SA-01-progress.png/1290x2796bb.jpg",
+        "sha256": "53c1eb318952b7fcd9730ac9f80367ab98f3d23efee9b5f318a3e427ec0f4c59"
+      },
+      "text": "تابع المدة\nمنذ توقفك",
+      "crop": [
+        0.0,
+        0.065,
+        1.0,
+        0.88
+      ],
+      "caption": {
+        "appstore": {
+          "px": 116,
+          "lines": [
+            "تابع المدة",
+            "منذ توقفك"
+          ]
+        },
+        "carousel": {
+          "px": 88,
+          "lines": [
+            "تابع المدة",
+            "منذ توقفك"
+          ]
+        }
+      },
+      "files": [
+        "frame-01-appstore.png",
+        "frame-01-carousel.png"
+      ]
+    },
+    {
+      "name": "frame-02",
+      "source": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/d3/dc/6bd3dcfb-8978-eab8-b1be-5fc243b44ab9/2026-11-16-ar-SA-03-milestones.png/1290x2796bb.jpg",
+        "sha256": "a6934512d29c6336885adc28f5e80835cba4a5ff1703c3dc2961b641630693b7"
+      },
+      "text": "واحتفل بإنجازاتك\nخطوة بخطوة",
+      "crop": [
+        0.0,
+        0.065,
+        1.0,
+        0.88
+      ],
+      "caption": {
+        "appstore": {
+          "px": 116,
+          "lines": [
+            "واحتفل بإنجازاتك",
+            "خطوة بخطوة"
+          ]
+        },
+        "carousel": {
+          "px": 88,
+          "lines": [
+            "واحتفل بإنجازاتك",
+            "خطوة بخطوة"
+          ]
+        }
+      },
+      "files": [
+        "frame-02-appstore.png",
+        "frame-02-carousel.png"
+      ]
+    },
+    {
+      "name": "frame-03",
+      "source": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7c/ea/d0/7cead01a-10f9-e90f-0b4e-0e6eb3282572/2026-11-16-ar-SA-06-savings-and-reasons.png/1290x2796bb.jpg",
+        "sha256": "e9dafa9f4ae61c510294e55ab08fa7dffe75d91a0fe15daba09923ce51566cfb"
+      },
+      "text": "تقدير لما وفّرته\nوتذكير بأسبابك",
+      "crop": [
+        0.0,
+        0.065,
+        1.0,
+        0.88
+      ],
+      "caption": {
+        "appstore": {
+          "px": 116,
+          "lines": [
+            "تقدير لما وفّرته",
+            "وتذكير بأسبابك"
+          ]
+        },
+        "carousel": {
+          "px": 88,
+          "lines": [
+            "تقدير لما وفّرته",
+            "وتذكير بأسبابك"
+          ]
+        }
+      },
+      "files": [
+        "frame-03-appstore.png",
+        "frame-03-carousel.png"
+      ]
+    },
+    {
+      "name": "frame-04",
+      "source": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d2/46/68/d24668d0-c098-87ae-b635-5d1ebacea694/2026-11-16-ar-SA-02-daily.png/1290x2796bb.jpg",
+        "sha256": "c9d7ff9b219bc3f77acfef259dac0254e044d9155a4b841b0dab9dfc84537995"
+      },
+      "text": "سجّل مزاجك ورغباتك\nلتفهم اللحظات الصعبة",
+      "crop": [
+        0.0,
+        0.065,
+        1.0,
+        0.88
+      ],
+      "caption": {
+        "appstore": {
+          "px": 106,
+          "lines": [
+            "سجّل مزاجك ورغباتك",
+            "لتفهم اللحظات الصعبة"
+          ]
+        },
+        "carousel": {
+          "px": 88,
+          "lines": [
+            "سجّل مزاجك ورغباتك",
+            "لتفهم اللحظات الصعبة"
+          ]
+        }
+      },
+      "files": [
+        "frame-04-appstore.png",
+        "frame-04-carousel.png"
+      ]
+    },
+    {
+      "name": "frame-05",
+      "source": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/13/2c/65132c84-e694-3dae-fec1-2849ab2b1b06/2026-11-16-ar-SA-04-books.png/1290x2796bb.jpg",
+        "sha256": "329e59c1f3128f73bac9bf102af863983b5084f452ce2a09e33e396c0c1c8dea"
+      },
+      "text": "كتب ومحتوى إرشادي\nالمكتبة كاملة مع الاشتراك",
+      "crop": [
+        0.0,
+        0.065,
+        1.0,
+        0.88
+      ],
+      "caption": {
+        "appstore": {
+          "px": 96,
+          "lines": [
+            "كتب ومحتوى إرشادي",
+            "المكتبة كاملة مع الاشتراك"
+          ]
+        },
+        "carousel": {
+          "px": 80,
+          "lines": [
+            "كتب ومحتوى إرشادي",
+            "المكتبة كاملة مع الاشتراك"
+          ]
+        }
+      },
+      "files": [
+        "frame-05-appstore.png",
+        "frame-05-carousel.png"
+      ]
+    },
+    {
+      "name": "frame-06",
+      "source": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/b0/9a/38b09a9b-ad45-e893-c816-a35dfda84a50/2026-11-16-ar-SA-07-daily-workbook.png/1290x2796bb.jpg",
+        "sha256": "66797cad34a673ac4cbd43652f87ab232ca2dd8f17463c03de1b0cd64c76f2ec"
+      },
+      "text": "دفتر تمارين عملية\nضمن الاشتراك",
+      "crop": [
+        0.0,
+        0.065,
+        1.0,
+        0.88
+      ],
+      "caption": {
+        "appstore": {
+          "px": 116,
+          "lines": [
+            "دفتر تمارين عملية",
+            "ضمن الاشتراك"
+          ]
+        },
+        "carousel": {
+          "px": 88,
+          "lines": [
+            "دفتر تمارين عملية",
+            "ضمن الاشتراك"
+          ]
+        }
+      },
+      "files": [
+        "frame-06-appstore.png",
+        "frame-06-carousel.png"
+      ]
+    }
+  ]
+}

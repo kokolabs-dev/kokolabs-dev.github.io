@@ -3,10 +3,10 @@
   "id": "mm-fr-002",
   "lang": "fr",
   "storyboard": "content/mishmish/mm-fr-002/storyboard.json",
-  "storyboard_sha256": "5c3642e5870568e596c634900c1ce8ab24741645e442b95b5e873716dae8bcf4",
+  "storyboard_sha256": "1cc7be7c57cdf8c9d0556eb7b71cd2c20f947ea7524ba1c50949b2dd783f2fd3",
   "renderer_version": "2",
-  "rendered_at_utc": "2026-12-06T16:19:00Z",
-  "rendered_from_branch": "operator/content-render-r4-2026-12-06",
+  "rendered_at_utc": "2026-12-07T00:10:42Z",
+  "rendered_from_branch": "operator/content-render-r6-2026-12-07",
   "font": "NotoSans-Bold.ttf",
   "output": {
     "width": 1080,
@@ -14,9 +14,9 @@
     "fps": 30,
     "duration_s": 15.6,
     "video_codec": "h264",
-    "size_bytes": 904958,
+    "size_bytes": 892477,
     "crf": 21,
-    "poster_bytes": 101260
+    "poster_bytes": 106841
   },
   "transition": "cut",
   "contact_sheet": "mishmish-mm-fr-002.contact.png",
@@ -31,9 +31,9 @@
       "text": "Combien de prières\ncette semaine ?",
       "crop": [
         0.06,
-        0.26,
+        0.337,
         0.94,
-        0.94
+        0.872
       ],
       "caption_band": "top",
       "caption_px": 88,
@@ -73,9 +73,9 @@
       "text": "Une alerte à l'heure\nde chaque adhan",
       "crop": [
         0.06,
-        0.4,
+        0.27,
         0.94,
-        0.8
+        0.96
       ],
       "caption_band": "top",
       "caption_px": 80,
@@ -136,9 +136,9 @@
       "text": "Avec un peu\nde compagnie",
       "crop": [
         0.1,
-        0.4,
+        0.55,
         0.9,
-        0.92
+        0.815
       ],
       "caption_band": "bottom",
       "caption_px": 96,
@@ -151,7 +151,7 @@
   ],
   "end_card": {
     "app_name": "MishMish",
-    "store_line": "Suivi des prières sur l'App Store et Google Play"
+    "store_line": "Appli avec abonnement\nApp Store et Google Play"
   },
   "music": null,
   "site_url": "https://kokolabs-dev.github.io/media/mishmish/mm-fr-002.mp4",

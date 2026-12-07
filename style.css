@@ -68,7 +68,7 @@ h3 { font-size: var(--fs-h3); font-weight: 700; margin: var(--s5) 0 var(--s2); }
 p { margin: 0 0 var(--s4); }
 p.lead { font-size: var(--fs-lead); color: var(--muted); margin-bottom: var(--s5); }
 .small { font-size: var(--fs-small); color: var(--muted); }
-ul { padding-left: 1.25em; }
+ul, ol { padding-left: 1.25em; }
 li { margin: var(--s2) 0; }
 
 a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 0.18em; }

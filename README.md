@@ -3,6 +3,7 @@ Kokolabs product experiments: free tools and early-access pages
 
 - `/index.html`: Kokolabs home
 - `/c11/`: free Google Play deadline checker (questionnaire, runs in the browser, no network requests)
+- `/c21/`: free Google Play production access kit (applicability check, 14-day closed-test tracker, honest answer builder; runs in the browser, no network requests; `kit.js` tags the waitlist mailto with `?src=`)
 - `/c5/` (`/c5/fr/`, `/c5/ar/`): free printable Ramadan 2027 planner in English, French and Arabic (plain HTML + print stylesheet for A4 and Letter; `c5.js` only tags the notify/store links with `?src=` and shows a Print button)
 
 - `/style.css`: shared styles and brand tokens; rules in `BRAND.md` (incl. the design-review checklist)

@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#fbf7f0">
+<title>Google Play production access kit: 14-day tracker and honest answers (free) | Kokolabs</title>
+<meta name="description" content="Free kit for new personal Google Play developer accounts: check if the 12-tester, 14-day closed-test rule applies, find your earliest apply date, and turn your own real test facts into answers for the production access form.">
+<link rel="canonical" href="https://kokolabs-dev.github.io/c21/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kokolabs-dev.github.io/c21/">
+<meta property="og:title" content="Google Play production access kit: 14-day tracker and honest answers (free) | Kokolabs">
+<meta property="og:description" content="Free kit for new personal Google Play developer accounts: check if the 12-tester, 14-day closed-test rule applies, find your earliest apply date, and turn your own real test facts into answers for the production access form.">
+<meta property="og:locale" content="en_US">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/c21/c21.css">
+</head>
+<body>
+<header class="site"><a class="brand" href="/">Kokolabs</a></header>
+<main>
+  <h1>Google Play production access kit</h1>
+  <p class="lead">For new personal developer accounts: check whether the closed-test rule applies to you, find the first day you can apply for production, and turn your own test facts into clear answers for Google's application form.</p>
+  <p class="small">Free. No sign-up. Everything runs in your browser: the page sends nothing anywhere and stores nothing. Rules read on Google's help page on 7 December 2026. This is an unofficial tool and is not affiliated with Google. Always confirm in your Play Console. <strong>We don't provide, buy or sell testers.</strong></p>
+
+  <nav class="c21-toc" aria-label="On this page">
+    <a href="#applies">1. Does the rule apply to you?</a>
+    <a href="#tracker">2. 14-day tracker</a>
+    <a href="#builder">3. Answer builder</a>
+    <a href="#rules">Google's rules</a>
+  </nav>
+
+  <noscript><p class="small">The check, tracker and answer builder need JavaScript. Google's rules and the form's questions are listed at the bottom of this page and work without it.</p></noscript>
+
+  <h2 id="applies">1. Does the rule apply to you?</h2>
+  <form id="applies-form" autocomplete="off">
+    <fieldset>
+      <legend>What kind of Play developer account do you have?</legend>
+      <label><select id="acct-type" name="acct-type">
+        <option value="">Choose…</option>
+        <option value="personal">Personal account</option>
+        <option value="org">Organization account</option>
+        <option value="unknown">I don't know</option>
+      </select></label>
+    </fieldset>
+    <fieldset id="acct-date-box">
+      <legend>When was the account created?</legend>
+      <label><select id="acct-when" name="acct-when">
+        <option value="">Choose…</option>
+        <option value="after">After 13 November 2023</option>
+        <option value="before">On or before 13 November 2023</option>
+        <option value="unknown">I don't know</option>
+      </select></label>
+    </fieldset>
+  </form>
+  <section id="applies-result" aria-live="polite"></section>
+
+  <h2 id="tracker">2. 14-day closed-test tracker</h2>
+  <p>Google asks for at least 12 testers who have been opted in to your closed test <strong>continuously</strong> for the 14 days before you apply. Enter the day from which you had 12 testers opted in without a break.</p>
+  <form id="tracker-form" autocomplete="off">
+    <fieldset>
+      <legend>Date your 12th tester opted in</legend>
+      <label for="start-date">Date (your local date)</label>
+      <input type="date" id="start-date" name="start-date">
+      <p class="small"><strong>Testers who opt out and back in restart their 14 days.</strong> If one of your 12 left and rejoined, or you replaced them, enter the date the last of your current 12 (re)joined.</p>
+      <label for="tester-count">How many testers are opted in right now? (optional)</label>
+      <input type="number" id="tester-count" name="tester-count" min="0" max="10000" step="1" placeholder="e.g. 14">
+    </fieldset>
+    <p><button type="submit" class="btn">Show my earliest apply date</button></p>
+  </form>
+  <section id="tracker-result" aria-live="polite"></section>
+
+  <h2 id="builder">3. Honest answer builder</h2>
+  <p>Google's production access form has three parts: your closed test, your app, and your production readiness. Type your own facts below. The builder only puts your words into clear sentences, one answer per question, ready to copy.</p>
+  <div class="card">
+    <h3>What the builder will not do</h3>
+    <p>It never invents tester numbers, feedback, changes or results. An empty field stays in the answer as <code>[add: …]</code>, so you can see what is missing. Write only what really happened: Google reviews these answers, and made-up details can get the application rejected.</p>
+  </div>
+
+  <form id="builder-form" autocomplete="off">
+    <fieldset>
+      <legend>About your closed test</legend>
+      <label for="b-testers">Number of testers opted in to your closed test</label>
+      <input type="number" id="b-testers" min="0" max="100000" step="1" placeholder="e.g. 15">
+      <label for="b-recruit">How you recruited them</label>
+      <textarea id="b-recruit" rows="2" placeholder="e.g. friends and colleagues, a local running club, my newsletter"></textarea>
+      <p class="small">In Play Console you also pick an option for how easy recruiting was. Choose the one that matches; the builder doesn't guess it.</p>
+
+      <label for="b-coverage">Did testers use all the app's features?</label>
+      <select id="b-coverage">
+        <option value="">Choose…</option>
+        <option value="all">Yes, all main features</option>
+        <option value="most">Most features</option>
+        <option value="some">Only some features</option>
+      </select>
+      <label for="b-used">Features testers used</label>
+      <textarea id="b-used" rows="2" placeholder="e.g. sign-up, creating a plan, reminders, the weekly summary"></textarea>
+      <label for="b-unused">Features used little or not at all, and why (if any)</label>
+      <textarea id="b-unused" rows="2" placeholder="e.g. data export: few testers had enough data after 2 weeks"></textarea>
+
+      <label for="b-usage">How testers used the app during the test</label>
+      <textarea id="b-usage" rows="2" placeholder="e.g. most opened it a few times a week, mainly in the evening"></textarea>
+      <label for="b-expected">How you expect real users to use it</label>
+      <textarea id="b-expected" rows="2" placeholder="e.g. daily, for a few minutes"></textarea>
+      <label for="b-diff">Differences you observed between the two (or why you saw none)</label>
+      <textarea id="b-diff" rows="2" placeholder="e.g. testers used it less often than we expect real users to, because…"></textarea>
+
+      <label for="b-fb-how">How you collected feedback</label>
+      <textarea id="b-fb-how" rows="2" placeholder="e.g. a feedback form in the app, a group chat, Play's private feedback"></textarea>
+      <label for="b-fb-count">How many pieces of feedback you received (optional, leave empty if you didn't count)</label>
+      <input type="number" id="b-fb-count" min="0" max="100000" step="1">
+      <label for="b-fb-points">Main feedback points, one per line</label>
+      <textarea id="b-fb-points" rows="4" placeholder="e.g. reminder time could not be changed&#10;dark mode text was hard to read"></textarea>
+    </fieldset>
+
+    <fieldset>
+      <legend>About your app</legend>
+      <label for="b-name">App name</label>
+      <input type="text" id="b-name" maxlength="80">
+      <label for="b-audience">Who it is for (be specific)</label>
+      <textarea id="b-audience" rows="2" placeholder="e.g. adults in Belgium learning Dutch for work, beginner level"></textarea>
+      <label for="b-does">What it lets them do</label>
+      <textarea id="b-does" rows="2" placeholder="e.g. practise 10 minutes a day with short spoken exercises"></textarea>
+      <label for="b-different">What makes it useful or different (optional)</label>
+      <textarea id="b-different" rows="2"></textarea>
+      <p class="small">The first-year install estimate is a choice in Play Console. Pick the range you can honestly defend; the builder doesn't choose one for you.</p>
+    </fieldset>
+
+    <fieldset>
+      <legend>About your production readiness</legend>
+      <label for="b-changes">Changes you made because of the closed test, one per line</label>
+      <textarea id="b-changes" rows="4" placeholder="e.g. made the reminder time editable&#10;fixed a crash when opening the app offline"></textarea>
+      <label for="b-nochange-why">If you made no changes: why not?</label>
+      <textarea id="b-nochange-why" rows="2"></textarea>
+      <label for="b-ready">How you decided the app was ready, one check per line</label>
+      <textarea id="b-ready" rows="4" placeholder="e.g. no crashes reported in Play Console during the last 7 days of the test&#10;all feedback marked as a bug was fixed and retested"></textarea>
+    </fieldset>
+
+    <p><button type="submit" class="btn secondary">Build my answers</button></p>
+  </form>
+  <section id="builder-result" aria-live="polite"></section>
+
+  <div class="card" id="notify">
+    <h3>Get a human review of your answers before you apply</h3>
+    <p>We're considering a read-through of production access answers by a person before you submit them. Join the waitlist and we'll email you if and when it opens. Joining costs nothing and commits you to nothing.</p>
+    <p><a class="btn secondary" id="notify-link" href="mailto:ope.kokolabs@gmail.com?subject=C21%20human%20review%20waitlist">Join the waitlist</a></p>
+    <p class="small">This opens an email to ope.kokolabs@gmail.com that you can read before sending. Your answers are not added to it. We use your address only for this waitlist; reply "stop" at any time and we'll delete it.</p>
+  </div>
+
+  <h2 id="rules">Google's rules this kit uses</h2>
+  <p class="small">Quoted from Google's help page <a href="https://support.google.com/googleplay/android-developer/answer/14151465">"App testing requirements for new personal developer accounts"</a> (support.google.com/googleplay/android-developer/answer/14151465), read on 7 December 2026. Google can change it; the linked page always wins.</p>
+  <ul>
+    <li>Who: "Google Play requires personal developer accounts created after November 13, 2023, to test their apps".</li>
+    <li>What: a closed test with "a minimum of 12 testers who have been opted in continuously for at least 14 days".</li>
+    <li>Opt-outs: "If a tester opts out and opts back in later, the 14 days must be consecutive to count toward the minimum requirement". Testers who test for fewer than 14 days and then opt out don't count.</li>
+    <li>Where to apply: on the Dashboard in Play Console, "Apply for production".</li>
+    <li>Review time: "Review usually takes seven days or less, but can occasionally take longer."</li>
+    <li>Google names "having fewer than 12 opted-in testers or insufficient tester engagement during the testing period" as reasons it can ask for more testing.</li>
+  </ul>
+  <p class="small">Organization accounts: Google's page doesn't mention them. Third-party guides (for example <a href="https://dev.to/tizoc_araujo_3cd9fb67191f/google-play-personal-account-vs-organization-account-does-the-12-tester-rule-apply-to-you-242n">this dev.to article</a>) say the rule doesn't cover them. We haven't confirmed that with Google, so check in your Play Console.</p>
+
+  <h3>The questions in the form</h3>
+  <table class="stack">
+    <thead><tr><th>Section</th><th>What Google asks</th></tr></thead>
+    <tbody>
+      <tr><td data-label="Section">About your closed test</td><td data-label="What Google asks">"Select an option indicating how easy it was to recruit testers for your app." · "Whether testers used all available app features" · "Whether tester usage matched expected production user behavior, including details on any observed differences" · "Summarize the feedback received from testers and describe how feedback was collected."</td></tr>
+      <tr><td data-label="Section">About your app or game</td><td data-label="What Google asks">"Specify the target audience for your app or game. Be as specific as possible." · "Describe your app or game value proposition" · "Select an estimated install range for your app or game during its first year."</td></tr>
+      <tr><td data-label="Section">About your production readiness</td><td data-label="What Google asks">"Describe any changes made to your app or game based on what you learned from your closed test." · "Describe how you determined that your app or game was ready for production."</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Limits of this kit</h2>
+  <ul>
+    <li>It works only from what you type. It can't see your Play Console, your testers or your app.</li>
+    <li>The apply date is a calculation from the date you enter. Google doesn't say which time zone it counts in, so if your 12th tester joined late in the day, waiting one more day is the safer choice.</li>
+    <li>It can't guarantee that Google approves your application.</li>
+    <li>We don't provide, buy or sell testers. Google's page says "The most common way to recruit testers is to use personal and professional networks."</li>
+  </ul>
+
+  <div class="card">
+    <h3>Also free: Google Play deadline checker</h3>
+    <p>Once you're live, check which Google Play requirements apply to your next update: target API level, Play Billing Library version and 16 KB page size, with dates.</p>
+    <p><a class="card-link" href="/c11/">Open the deadline checker</a></p>
+  </div>
+</main>
+<footer class="site">
+  <p>Kokolabs is an independent project by Karim Krayem, Belgium. Contact: <a href="mailto:ope.kokolabs@gmail.com">ope.kokolabs@gmail.com</a>.</p>
+  <p>Google Play and Android are trademarks of Google LLC. This tool is not affiliated with or endorsed by Google. No cookies, no analytics, no third-party scripts. <a href="/">Kokolabs home</a></p>
+</footer>
+<script src="/c21/kit.js"></script>
+</body>
+</html>

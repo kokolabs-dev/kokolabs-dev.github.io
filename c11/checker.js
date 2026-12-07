@@ -1,6 +1,6 @@
 /* Kokolabs Google Play deadline checker (c11).
  * Runs entirely in the browser: no network requests, no storage.
- * Rules checked against Google's official pages on 2026-12-05 (sources in index.html).
+ * Rules checked against Google's official pages on 2026-12-07 (sources in index.html).
  */
 (function () {
   'use strict';
@@ -103,7 +103,15 @@
       out.push(item('ok', 'Meets rule', 'Target API level: ' + t,
         'Meets the current minimum (API ' + upd + ') for new ' + LABEL[ff] + ' apps and updates.', SRC.target));
     }
-    if (t < ex) {
+    if (ff === 'tv' && t === 33) {
+      // Google's two official pages differ for Android TV at API 33 (checked 2026-12-07):
+      // developer.android.com/google/play/requirements/target-sdk restricts "33 or lower";
+      // Play Console Help (answer 11926878) says "33 or higher" is enough. Show the caveat, not a hard verdict.
+      out.push(item('warn', 'Check', 'Existing listing visibility: Google\'s pages differ for Android TV',
+        'Android TV: Google\'s two official pages differ here (developer.android.com says API 33 or lower is restricted; ' +
+        'Play Console Help says API 33 or higher is enough). Check Play Console Help for your TV app.',
+        'https://support.google.com/googleplay/android-developer/answer/11926878'));
+    } else if (t < ex) {
       out.push(item('warn', 'Reduced reach', 'Existing listing visibility',
         'Even without an update, Google says apps targeting API ' + (ex - 1) + ' or lower are only available to new users on devices ' +
         'running the same or a lower Android version than your target.', SRC.target));

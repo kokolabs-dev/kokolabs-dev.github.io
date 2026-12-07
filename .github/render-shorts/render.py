@@ -24,6 +24,11 @@ FriBiDi): their captions and end-card text are shaped into transparent PNGs and 
 with ffmpeg overlay. Without raqm (and without drawtext text_shaping) they fail closed.
 Storyboard format: content/README.md.
 
+Still mode (r6): every content/<app>/<set id>/still-set.json with frame-*.json specs becomes PNG
+stills at 1290x2796 (App Store) and 1080x1350 (photo carousel) under media/<app>/stills/<set id>/,
+plus a contact sheet and JPEG previews in <report>/posters/. Needs Pillow with raqm. See
+"still images" below and content/README.md.
+
 Usage:
   python3 -I render.py --repo <repo root> --work <temp dir> --report <dir>
                        [--branch <name>] [--force] [--only <storyboard id>]
@@ -339,14 +344,15 @@ class FontMetrics:
         return units * size / self.upem
 
 
-def fit_caption(text: str, measure, what: str) -> tuple[int, list[str]]:
-    """(font size, lines): the first size in CAPTION_SIZES at which the caption wraps to at most
-    CAPTION_MAX_LINES lines, each (outline included) no wider than SAFE_W. "\\n" forces a break.
-    Refuses the storyboard instead of going below the smallest size: small text is what failed."""
+def fit_caption(text: str, measure, what: str, sizes: tuple = CAPTION_SIZES,
+                max_w: int = SAFE_W) -> tuple[int, list[str]]:
+    """(font size, lines): the first size in `sizes` (video: CAPTION_SIZES) at which the caption wraps
+    to at most CAPTION_MAX_LINES lines, each (outline included) no wider than max_w (video: SAFE_W).
+    "\\n" forces a break. Refuses instead of going below the smallest size: small text is what failed."""
     paras = [" ".join(p.split()) for p in text.split("\n")]
     paras = [p for p in paras if p]
-    for fs in CAPTION_SIZES:
-        fits = lambda s: measure(s, fs) + 2 * CAPTION_BORDER <= SAFE_W  # noqa: E731
+    for fs in sizes:
+        fits = lambda s: measure(s, fs) + 2 * CAPTION_BORDER <= max_w  # noqa: E731
         lines: list[str] = []
         ok = True
         for para in paras:
@@ -366,10 +372,10 @@ def fit_caption(text: str, measure, what: str) -> tuple[int, list[str]]:
             lines.append(cur)
         if ok and len(lines) <= CAPTION_MAX_LINES:
             return fs, lines
-    widest = max((p for p in paras), key=lambda p: measure(p, CAPTION_SIZES[-1]), default="")
-    raise StoryboardError(f"{what}: does not fit in {CAPTION_MAX_LINES} lines of {SAFE_W}px at "
-                          f"{CAPTION_SIZES[-1]}px (widest line {widest!r} is "
-                          f"{measure(widest, CAPTION_SIZES[-1]) + 2 * CAPTION_BORDER:.0f}px); shorten it, "
+    widest = max((p for p in paras), key=lambda p: measure(p, sizes[-1]), default="")
+    raise StoryboardError(f"{what}: does not fit in {CAPTION_MAX_LINES} lines of {max_w}px at "
+                          f"{sizes[-1]}px (widest line {widest!r} is "
+                          f"{measure(widest, sizes[-1]) + 2 * CAPTION_BORDER:.0f}px); shorten it, "
                           "the renderer never uses smaller text")
 
 
@@ -767,9 +773,11 @@ def overlay_graph(head: list[str], items: list[dict], tail: list[str]) -> tuple[
 
 
 def rtl_caption_items(lines: list[str], fs: int, band: tuple[int, int] | None, rt: RtlText,
-                      work: pathlib.Path, tag: str) -> list[dict]:
+                      work: pathlib.Path, tag: str, max_w: int = SAFE_W, cx: int = CX,
+                      min_x: int = SAFE_L) -> list[dict]:
     """r3 caption lines as transparent PNGs: white, black outline and shadow, no box, centred in
-    the safe area and vertically in the caption band (same layout as caption_filters)."""
+    the safe area and vertically in the caption band (same layout as caption_filters).
+    max_w / cx / min_x default to the video safe area; the still mode passes its own frame geometry."""
     if not lines or band is None:
         return []
     shaped = []
@@ -782,14 +790,14 @@ def rtl_caption_items(lines: list[str], fs: int, band: tuple[int, int] | None, r
     y0 = caption_block(len(lines), pitch, band, f"shot {tag} caption")
     items = []
     for li, (line, f, direction, (l, t, r, b)) in enumerate(shaped):
-        if r - l > SAFE_W:
+        if r - l > max_w:
             raise StoryboardError(f"shot {tag} caption line {li + 1} is {r - l}px wide with its outline "
-                                  f"(safe area {SAFE_W}px); shorten it")
+                                  f"(safe area {max_w}px); shorten it")
         w_, h_ = (r - l) + 2 * END_PAD, asc + desc + CAPTION_SHADOW_Y + 2 * END_PAD
         png = work / f"cap-{tag}-{li}.png"
         rt.write_png(png, line, f, direction, (w_, h_), (END_PAD - l, END_PAD + asc),
                      hex_rgb(CAPTION_COLOR), stroke=CAPTION_BORDER, shadow_y=CAPTION_SHADOW_Y)
-        items.append({"png": png, "x": max(SAFE_L, CX - (r - l) // 2) - END_PAD,
+        items.append({"png": png, "x": max(min_x, cx - (r - l) // 2) - END_PAD,
                       "y": y0 + li * pitch - END_PAD, "fade_st": 0.0, "fade_d": 0.04})
     return items
 
@@ -1188,6 +1196,312 @@ def render_storyboard(sb_path: pathlib.Path, repo: pathlib.Path, work_root: path
     return result
 
 
+# --------------------------------------------------------------------------- still images (r6)
+# A still set is content/<app>/<set id>/still-set.json plus one JSON spec per frame
+# (frame-01.json, frame-02.json, ...). Each frame becomes a PNG per size:
+#   appstore  1290x2796  App Store iPhone 6.7"/6.9" screenshot (RGB, no alpha)
+#   carousel  1080x1350  TikTok / Instagram 4:5 photo carousel slide
+# written to media/<app>/stills/<set id>/<frame>-<size>.png (committed to the branch by the
+# workflow's media step), with full-size JPEG previews and a contact sheet of all frames in
+# <report>/posters/ (published to operator/ci-results by the existing publish step).
+# Layout: a solid brand.bg caption band at the top, the cropped source with `contain` and rounded
+# corners below it, a one-line footer (subscription line) at the bottom. Captions are shaped with
+# the same RtlText (Pillow + raqm) code, outline, shadow and right-to-left handling as the video
+# path (rtl_caption_items). Still mode always needs Pillow with raqm; without it the set fails closed.
+
+STILL_SET_FILE = "still-set.json"
+STILL_RENDERER_VERSION = "still-1"
+STILL_SET_KEYS = {"schema", "app", "id", "lang", "brand", "footer", "sizes", "notes"}
+STILL_FRAME_KEYS = {"schema", "image", "crop", "text", "notes"}
+STILL_MAX_FRAMES = 10   # App Store accepts up to 10 screenshots per device size
+STILL_GAP = 30          # space between caption band / footer and the image area
+STILL_LAYOUTS = {
+    # band: caption band y range; caption: font sizes tried in order (never smaller);
+    # footer_h: footer strip at the bottom; sheet_h: cell height on the contact sheet.
+    "appstore": {"size": (1290, 2796), "margin": 90, "band": (120, 700), "caption": (116, 106, 96),
+                 "footer_fs": 44, "footer_h": 160, "radius": 48, "sheet_h": 900},
+    "carousel": {"size": (1080, 1350), "margin": 80, "band": (40, 360), "caption": (88, 80, 72),
+                 "footer_fs": 34, "footer_h": 90, "radius": 32, "sheet_h": 540},
+}
+# Truth guard for still captions and footers (folded text: no harakat, casefolded).
+# cs-ar-005 failed on a daily-use claim; no health/medical outcome claims; never "free".
+STILL_FORBIDDEN = END_CARD_FORBIDDEN + (
+    re.compile("كل يوم"), re.compile("يومي"),            # every day / daily (يومي، يومية، يوميا، اليومي)
+    re.compile(r"\bdaily\b", re.IGNORECASE), re.compile(r"every\s*day", re.IGNORECASE),
+    re.compile("quotidien|chaque jour", re.IGNORECASE),
+    # health, treatment, cure (not "طبي": it is inside تطبيق, "app")
+    re.compile("صحة|صحت|علاج|شفاء|يشفي|الطبية|طبيا"),
+    re.compile(r"\b(health|healthy|cure|cured|treat|treatment|medical)\b", re.IGNORECASE),
+    re.compile("santé|guérir|traitement|médical", re.IGNORECASE),
+)
+
+
+def check_still_claims(text: str, what: str) -> None:
+    folded = _fold(text)
+    for pat in STILL_FORBIDDEN:
+        m = pat.search(folded)
+        if m:
+            raise StoryboardError(f'{what} must not say "{m.group(0)}" (still truth guard: no "free", no '
+                                  "daily-use claim, no health or medical outcome claim)")
+
+
+def still_set_sha(set_path: pathlib.Path, frame_paths: list[pathlib.Path]) -> str:
+    parts = [[p.name, sha256_bytes(p.read_bytes())] for p in [set_path] + frame_paths]
+    return sha256_bytes(json.dumps(parts).encode("utf-8"))
+
+
+def validate_still_set(set_path: pathlib.Path, repo: pathlib.Path) -> tuple[dict, str]:
+    try:
+        s = json.loads(set_path.read_text(encoding="utf-8"))
+    except (UnicodeDecodeError, json.JSONDecodeError) as exc:
+        raise StoryboardError(f"not valid UTF-8 JSON: {exc}")
+    if not isinstance(s, dict):
+        raise StoryboardError("still set must be a JSON object")
+    check_keys(s, STILL_SET_KEYS, "still set")
+    if s.get("schema") != 1:
+        raise StoryboardError('"schema": 1 is required')
+    app, sid = s.get("app"), s.get("id")
+    if not (isinstance(app, str) and SLUG.match(app)):
+        raise StoryboardError("app must be a lowercase slug (a-z, 0-9, -)")
+    if not (isinstance(sid, str) and SLUG.match(sid)):
+        raise StoryboardError("id must be a lowercase slug (a-z, 0-9, -)")
+    rel = set_path.resolve().relative_to((repo / "content").resolve())
+    if rel.parts[0] != app:
+        raise StoryboardError(f'app "{app}" does not match its folder content/{rel.parts[0]}/')
+    lang = s.get("lang", "en")
+
+    brand = dict(DEFAULT_BRAND)
+    b = s.get("brand") or {}
+    if not isinstance(b, dict):
+        raise StoryboardError("brand must be an object")
+    check_keys(b, set(DEFAULT_BRAND), "brand")
+    for k, v in b.items():
+        if k.startswith("_"):
+            continue
+        if not (isinstance(v, str) and HEX.match(v)):
+            raise StoryboardError(f"brand.{k} must be a #rrggbb colour")
+        brand[k] = v
+
+    sizes = s.get("sizes", list(STILL_LAYOUTS))
+    if not (isinstance(sizes, list) and sizes and all(x in STILL_LAYOUTS for x in sizes)
+            and len(set(sizes)) == len(sizes)):
+        raise StoryboardError(f"sizes must be a non-empty list of {sorted(STILL_LAYOUTS)}")
+
+    # Footer: one line on every frame; same guard as the video end card (subscription word, never free).
+    footer = text_field(s.get("footer"), "footer", 70, True)
+    if "\n" in footer:
+        raise StoryboardError("footer must be one line")
+    check_end_card_claims(lang, [footer])
+    check_still_claims(footer, "footer")
+
+    frame_paths = sorted(set_path.parent.glob("frame-*.json"))
+    if not 1 <= len(frame_paths) <= STILL_MAX_FRAMES:
+        raise StoryboardError(f"a still set needs 1 to {STILL_MAX_FRAMES} frame-*.json files "
+                              f"(found {len(frame_paths)})")
+    frames = []
+    for fp in frame_paths:
+        name = fp.stem
+        if not SLUG.match(name):
+            raise StoryboardError(f"{fp.name}: frame file name must be a slug like frame-01.json")
+        try:
+            f = json.loads(fp.read_text(encoding="utf-8"))
+        except (UnicodeDecodeError, json.JSONDecodeError) as exc:
+            raise StoryboardError(f"{fp.name}: not valid UTF-8 JSON: {exc}")
+        if not isinstance(f, dict):
+            raise StoryboardError(f"{fp.name} must be a JSON object")
+        check_keys(f, STILL_FRAME_KEYS, fp.name)
+        if f.get("schema", 1) != 1:
+            raise StoryboardError(f'{fp.name}: "schema" must be 1')
+        image = text_field(f.get("image"), f"{fp.name}.image", 2000, True)
+        text = text_field(f.get("text"), f"{fp.name}.text", 140, True)
+        check_still_claims(text, f"{fp.name}.text")
+        crop = f.get("crop")
+        if crop is None:
+            if is_store_screenshot(image):
+                raise StoryboardError(f"{fp.name}.crop is required for App Store screenshots (mzstatic.com): "
+                                      "[x0, y0, x1, y1], 0..1, the phone screen only, below the store headline")
+            crop = [0.0, 0.0, 1.0, 1.0]
+        if not (isinstance(crop, list) and len(crop) == 4):
+            raise StoryboardError(f"{fp.name}.crop must be [x0, y0, x1, y1] with values 0..1")
+        x0, y0, x1, y1 = (number(v, f"{fp.name}.crop[{k}]", 0, 1) for k, v in enumerate(crop))
+        if x1 - x0 < 0.05 or y1 - y0 < 0.05:
+            raise StoryboardError(f"{fp.name}.crop must have x1 > x0 and y1 > y0 (at least 0.05 apart)")
+        frames.append({"name": name, "file": fp, "image": image, "text": text, "crop": (x0, y0, x1, y1),
+                       "fit": {}})
+    spec = {"app": app, "id": sid, "lang": lang, "brand": brand, "sizes": sizes, "footer": footer,
+            "frames": frames}
+    return spec, still_set_sha(set_path, frame_paths)
+
+
+def render_still(frame: dict, img: pathlib.Path, size: str, spec: dict, rt: RtlText,
+                 work: pathlib.Path):
+    """One frame at one size as an RGB Pillow image."""
+    Image, ImageDraw = rt.Image, rt.ImageDraw
+    L = STILL_LAYOUTS[size]
+    fw, fh = L["size"]
+    m = L["margin"]
+    brand = spec["brand"]
+    canvas = Image.new("RGBA", (fw, fh), hex_rgb(brand["bg"]) + (255,))
+
+    # Image area: below the caption band, above the footer strip; source cropped, `contain`, rounded.
+    top = L["band"][1] + STILL_GAP
+    bottom = fh - L["footer_h"] - STILL_GAP
+    aw, ah = fw - 2 * m, bottom - top
+    with Image.open(img) as src:
+        src = src.convert("RGB")
+        x0, y0, x1, y1 = frame["crop"]
+        sw, sh = src.size
+        src = src.crop((round(x0 * sw), round(y0 * sh), round(x1 * sw), round(y1 * sh)))
+    scale = min(aw / src.width, ah / src.height)
+    nw, nh = max(1, round(src.width * scale)), max(1, round(src.height * scale))
+    src = src.resize((nw, nh), Image.Resampling.LANCZOS)
+    mask = Image.new("L", (nw, nh), 0)
+    ImageDraw.Draw(mask).rounded_rectangle((0, 0, nw - 1, nh - 1), radius=L["radius"], fill=255)
+    canvas.paste(src, (m + (aw - nw) // 2, top + (ah - nh) // 2), mask)
+
+    # Caption: same shaped-PNG path as the video (rtl_caption_items), centred on the frame.
+    fs, lines = frame["fit"][size]
+    tag = f"{frame['name']}-{size}"
+    for it in rtl_caption_items(lines, fs, L["band"], rt, work, tag, max_w=fw - 2 * m, cx=fw // 2, min_x=m):
+        with Image.open(it["png"]) as layer:
+            canvas.alpha_composite(layer.convert("RGBA"), (max(0, it["x"]), max(0, it["y"])))
+
+    # Footer: one muted line, centred in the footer strip.
+    line = spec["footer"]
+    f, direction = rt.pick(line, L["footer_fs"], f"footer ({size})")
+    l, t, r, b = rt.ink_box(f, line, direction)
+    if r - l > fw - 2 * m:
+        raise StoryboardError(f"footer is {r - l}px wide at {size} (max {fw - 2 * m}px); shorten it")
+    png = work / f"footer-{tag}.png"
+    rt.write_png(png, line, f, direction, (r - l + 2 * END_PAD, b - t + 2 * END_PAD),
+                 (END_PAD - l, END_PAD - t), hex_rgb(brand["muted"]))
+    y_strip = fh - L["footer_h"]
+    with Image.open(png) as layer:
+        canvas.alpha_composite(layer.convert("RGBA"), (fw // 2 - (r - l) // 2 - END_PAD,
+                                                       y_strip + (L["footer_h"] - (b - t)) // 2 - END_PAD))
+    out = canvas.convert("RGB")
+    if out.size != (fw, fh):
+        raise RuntimeError(f"still {tag} is {out.size}, expected {fw}x{fh}")
+    return out
+
+
+def write_still_sheet(out_dir: pathlib.Path, spec: dict, out_png: pathlib.Path, rt: RtlText) -> None:
+    """Contact sheet: one row per size, every frame in order, each cell labelled."""
+    Image, ImageDraw, ImageFont = rt.Image, rt.ImageDraw, rt.ImageFont
+    pad, label_h = 16, 44
+    rows = []
+    for size in spec["sizes"]:
+        cell_h = STILL_LAYOUTS[size]["sheet_h"]
+        cells = []
+        for fr in spec["frames"]:
+            with Image.open(out_dir / f"{fr['name']}-{size}.png") as im:
+                w, h = im.size
+                cells.append((f"{fr['name']} {size} {w}x{h}",
+                              im.convert("RGB").resize((round(w * cell_h / h), cell_h), Image.Resampling.LANCZOS)))
+        rows.append(cells)
+    width = max(sum(c.width for _, c in row) + pad * (len(row) + 1) for row in rows)
+    height = sum(label_h + row[0][1].height + pad for row in rows) + pad
+    sheet = Image.new("RGB", (width, height), (17, 17, 17))
+    latin = next((p for p in rt.ltr_fonts if p), None)
+    font = ImageFont.truetype(latin, 24) if latin else None
+    d = ImageDraw.Draw(sheet)
+    y = pad
+    for row in rows:
+        x = pad
+        for label, c in row:
+            if font:
+                d.text((x, y + 8), label, fill=(255, 221, 0), font=font)
+            sheet.paste(c, (x, y + label_h))
+            x += c.width + pad
+        y += label_h + row[0][1].height + pad
+    out_png.parent.mkdir(parents=True, exist_ok=True)
+    sheet.save(out_png, format="PNG", optimize=True)
+    if not out_png.is_file() or out_png.stat().st_size == 0:
+        raise RuntimeError(f"contact sheet missing after render: {out_png.name}")
+
+
+def render_still_set(set_path: pathlib.Path, repo: pathlib.Path, work_root: pathlib.Path, force: bool,
+                     font_override: str | None, branch: str, posters: pathlib.Path) -> dict:
+    spec, set_sha = validate_still_set(set_path, repo)
+    app, sid = spec["app"], spec["id"]
+    folder = f"media/{app}/stills/{sid}"
+    out_dir = repo / folder
+    rec_path = out_dir / "record.json"
+    names = [f"{fr['name']}-{size}.png" for fr in spec["frames"] for size in spec["sizes"]]
+    result = {"kind": "stills", "app": app, "id": sid, "still_set": set_path.relative_to(repo).as_posix(),
+              "folder": folder, "frames": len(spec["frames"]), "sizes": spec["sizes"]}
+
+    rt = make_rtl_text(find_font(True, font_override), rtl_language(spec["lang"]))
+    if rt is None:
+        raise StoryboardError("still mode needs Pillow with libraqm (Arabic shaping); this runner has none")
+
+    def measure(line: str, fs: int) -> float:
+        f, direction = rt.pick(line, fs, "caption")
+        l, _, r, _ = rt.ink_box(f, line, direction)
+        return r - l
+
+    for fr in spec["frames"]:  # fit every caption in pixels before any download
+        for size in spec["sizes"]:
+            L = STILL_LAYOUTS[size]
+            fr["fit"][size] = fit_caption(fr["text"], measure, f"{fr['file'].name}.text ({size})",
+                                          sizes=L["caption"], max_w=L["size"][0] - 2 * L["margin"])
+
+    cached = False
+    if not force and rec_path.exists() and all((out_dir / n).is_file() for n in names):
+        try:
+            old = json.loads(rec_path.read_text(encoding="utf-8"))
+            cached = old.get("set_sha256") == set_sha and old.get("renderer_version") == STILL_RENDERER_VERSION
+        except (ValueError, OSError):
+            cached = False
+
+    if not cached:
+        work = work_root / f"stills-{app}-{sid}"
+        if work.exists():
+            shutil.rmtree(work)
+        work.mkdir(parents=True)
+        cache = work_root / "_cache"
+        cache.mkdir(exist_ok=True)
+        rendered, sources = {}, []
+        for fr in spec["frames"]:
+            img, src = fetch_image(fr["image"], set_path.parent, repo, cache)
+            sources.append(src)
+            for size in spec["sizes"]:
+                log(f"  still {fr['name']} {size}")
+                rendered[f"{fr['name']}-{size}.png"] = render_still(fr, img, size, spec, rt, work)
+        if out_dir.exists():
+            shutil.rmtree(out_dir)  # frames removed from the set disappear from the branch too
+        out_dir.mkdir(parents=True)
+        for n, im in rendered.items():
+            im.save(out_dir / n, format="PNG", optimize=True)
+        record = {
+            "app": app, "id": sid, "lang": spec["lang"], "still_set": result["still_set"],
+            "set_sha256": set_sha, "renderer_version": STILL_RENDERER_VERSION,
+            "rendered_at_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "rendered_from_branch": branch, "fonts": rt.used, "text_engine": "pillow-raqm",
+            "footer": spec["footer"],
+            "sizes": {s: "x".join(map(str, STILL_LAYOUTS[s]["size"])) for s in spec["sizes"]},
+            "frames": [{"name": fr["name"], "source": src, "text": fr["text"], "crop": list(fr["crop"]),
+                        "caption": {s: {"px": fr["fit"][s][0], "lines": fr["fit"][s][1]} for s in spec["sizes"]},
+                        "files": [f"{fr['name']}-{s}.png" for s in spec["sizes"]]}
+                       for fr, src in zip(spec["frames"], sources)],
+        }
+        rec_path.write_text(json.dumps(record, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        shutil.rmtree(work, ignore_errors=True)
+
+    # Every run: contact sheet + full-size JPEG previews into posters/ (published to ci-results).
+    sheet = f"{app}-{sid}.contact.png"
+    write_still_sheet(out_dir, spec, posters / sheet, rt)
+    previews = []
+    for n in names:
+        pv = f"{app}-{sid}-{n[:-4]}.jpg"
+        with rt.Image.open(out_dir / n) as im:
+            im.convert("RGB").save(posters / pv, format="JPEG", quality=90)
+        previews.append(pv)
+    result.update(status="unchanged" if cached else "rendered", contact_sheet=sheet, files=names,
+                  previews=previews)
+    return result
+
+
 # --------------------------------------------------------------------------- main
 
 def main() -> int:
@@ -1215,8 +1529,10 @@ def main() -> int:
 
     content = repo / "content"
     boards = sorted(content.rglob("storyboard.json")) if content.is_dir() else []
+    sets = sorted(content.rglob(STILL_SET_FILE)) if content.is_dir() else []
     shaping = drawtext_supports_shaping()
-    log(f"render-shorts v{RENDERER_VERSION}: {len(boards)} storyboard(s); drawtext text shaping: {shaping}")
+    log(f"render-shorts v{RENDERER_VERSION}: {len(boards)} storyboard(s), {len(sets)} still set(s); "
+        f"drawtext text shaping: {shaping}")
     posters = report / "posters"  # poster copies and contact sheets, published to ci-results
     posters.mkdir(exist_ok=True)
 
@@ -1257,10 +1573,51 @@ def main() -> int:
             log(f"  FAILED: {exc}")
         results.append(r)
 
+    # Still sets (r6): content/<app>/<set id>/still-set.json + frame-*.json -> PNG stills.
+    for set_path in sets:
+        rel = set_path.relative_to(repo).as_posix()
+        log(f"- {rel}")
+        try:
+            try:
+                peek = json.loads(set_path.read_text(encoding="utf-8"))
+                key = (peek.get("app"), peek.get("id")) if isinstance(peek, dict) else None
+            except (ValueError, UnicodeDecodeError):
+                peek, key = None, None
+            if args.only and (not key or key[1] != args.only):
+                continue
+            if key and key in seen:  # shared namespace: contact sheet names are <app>-<id>.contact.png
+                raise StoryboardError(f"duplicate app/id {key[0]}/{key[1]} (also in {seen[key]})")
+            if key:
+                seen[key] = rel
+            reason = hold_reason(peek)
+            if reason:
+                try:
+                    validate_still_set(set_path, repo)
+                    check = "ok"
+                except Exception as exc:
+                    check = f"would be invalid: {exc}"
+                results.append({"storyboard": rel, "status": "held", "hold": reason, "schema_check": check})
+                log(f"  HELD (not rendered): {reason} [schema check: {check}]")
+                continue
+            r = render_still_set(set_path, repo, work_root, args.force, args.font, args.branch, posters)
+            log(f"  {r['status']}: {r['folder']} ({len(r['files'])} PNG)")
+        except StoryboardError as exc:
+            r = {"storyboard": rel, "status": "invalid", "error": str(exc)}
+            log(f"  INVALID: {exc}")
+        except Exception as exc:
+            r = {"storyboard": rel, "status": "failed", "error": str(exc)[-1500:]}
+            log(f"  FAILED: {exc}")
+        results.append(r)
+
     # Report for the workflow summary and ci-results.
     rows = []
     for r in results:
-        if r["status"] in ("rendered", "unchanged"):
+        if r.get("kind") == "stills" and r["status"] in ("rendered", "unchanged"):
+            raw = (f"https://raw.githubusercontent.com/{REPO_SLUG}/{args.branch}/{r['folder']}/" if args.branch else "")
+            rows.append(f"| {r['status']} | `{r['still_set']}` | {r['frames']} stills × {', '.join(r['sizes'])} | "
+                        f"{len(r['files'])} PNG | [contact sheet](posters/{r['contact_sheet']}) · previews "
+                        f"posters/{r['app']}-{r['id']}-*.jpg | (stills: not on the site) | {raw} | |")
+        elif r["status"] in ("rendered", "unchanged"):
             src = repo / r["poster"]
             if src.exists():
                 shutil.copyfile(src, posters / f"{r['app']}-{r['id']}.jpg")

@@ -123,5 +123,62 @@ class RepoStoryboardsTest(unittest.TestCase):
                 render.validate(sb, p, REPO)
 
 
+class StillSetTest(unittest.TestCase):
+    """Still mode (r6): set + frame validation and the still truth guard. No Pillow needed."""
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.repo = pathlib.Path(self.tmp.name)
+        self.dir = self.repo / "content" / "cleanstreak" / "cs-test-stills"
+        self.dir.mkdir(parents=True)
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def write(self, footer="يلزم اشتراك للمستخدمين الجدد", text="تابع المدة\nمنذ توقفك", crop=(0, 0.065, 1, 0.88)):
+        s = {"schema": 1, "app": "cleanstreak", "id": "cs-test-stills", "lang": "ar", "footer": footer}
+        (self.dir / "still-set.json").write_text(json.dumps(s, ensure_ascii=False), encoding="utf-8")
+        f = {"schema": 1, "image": "https://is1-ssl.mzstatic.com/x/1290x2796bb.jpg", "text": text}
+        if crop is not None:
+            f["crop"] = list(crop)
+        (self.dir / "frame-01.json").write_text(json.dumps(f, ensure_ascii=False), encoding="utf-8")
+        return self.dir / "still-set.json"
+
+    def test_ok(self):
+        spec, sha = render.validate_still_set(self.write(), self.repo)
+        self.assertEqual(len(spec["frames"]), 1)
+        self.assertEqual(spec["sizes"], ["appstore", "carousel"])
+        self.assertEqual(len(sha), 64)
+
+    def test_daily_claim_refused(self):
+        for text in ("تمارين يومية", "تمارين يوميًا", "كل يوم إنجاز", "Daily exercises", "every day"):
+            with self.subTest(text=text), self.assertRaisesRegex(render.StoryboardError, "truth guard"):
+                render.validate_still_set(self.write(text=text), self.repo)
+
+    def test_health_claim_refused(self):
+        for text in ("صحتك أفضل", "علاج الإدمان", "better health"):
+            with self.subTest(text=text), self.assertRaisesRegex(render.StoryboardError, "truth guard"):
+                render.validate_still_set(self.write(text=text), self.repo)
+
+    def test_app_word_not_mistaken_for_medical(self):
+        render.validate_still_set(self.write(footer="تطبيق يتطلب اشتراكًا"), self.repo)
+
+    def test_footer_needs_subscription_and_never_free(self):
+        with self.assertRaisesRegex(render.StoryboardError, "subscription"):
+            render.validate_still_set(self.write(footer="على آب ستور"), self.repo)
+        with self.assertRaises(render.StoryboardError):
+            render.validate_still_set(self.write(footer="تطبيق مجاني باشتراك"), self.repo)
+
+    def test_store_screenshot_needs_crop(self):
+        with self.assertRaisesRegex(render.StoryboardError, "crop is required"):
+            render.validate_still_set(self.write(crop=None), self.repo)
+
+    def test_every_repo_still_set_is_valid(self):
+        sets = sorted((REPO / "content").rglob(render.STILL_SET_FILE))
+        for p in sets:
+            with self.subTest(still_set=p.relative_to(REPO).as_posix()):
+                render.validate_still_set(p, REPO)
+
+
 if __name__ == "__main__":
     unittest.main()

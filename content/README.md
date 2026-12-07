@@ -78,6 +78,37 @@ word for the storyboard's `lang` (`en` subscription, `fr` abonnement, `ar` اش�
 a word in `END_CARD_SUBSCRIPTION_WORDS` in render.py is refused until one is added) and must not
 contain free / gratuit / مجاني. Example: `"store_line": "Appli avec abonnement\nApp Store et Google Play"`.
 
+## Still images (still mode, r6)
+
+The same renderer also turns still sets into PNGs. A still set is a folder
+`content/<app>/<set id>/` holding `still-set.json` plus one spec per frame, `frame-01.json`,
+`frame-02.json`, … (1 to 10, in file-name order):
+
+```json
+// still-set.json
+{ "schema": 1, "app": "cleanstreak", "id": "cs-ar-stills-001", "lang": "ar",
+  "brand": { "bg": "#1c1917", "muted": "#a8a29e" },
+  "footer": "يلزم اشتراك للمستخدمين الجدد",     // one line on every frame; must name the subscription, never free
+  "sizes": ["appstore", "carousel"] }          // default: both
+// frame-01.json
+{ "schema": 1, "image": "https://is1-ssl.mzstatic.com/.../1290x2796bb.jpg",
+  "crop": [0.0, 0.065, 1.0, 0.88],             // required for store screenshots, as for shots
+  "text": "تابع المدة\nمنذ توقفك",              // max 2 lines, fitted in pixels, never smaller than the last size
+  "_claim": "where the claim is verified" }
+```
+
+Output per frame and size: `media/<app>/stills/<set id>/<frame>-appstore.png` (1290x2796, App Store
+6.7"/6.9" iPhone, RGB) and `<frame>-carousel.png` (1080x1350, TikTok/Instagram photo carousel), plus
+`record.json`, committed back to the branch like videos. Every run also writes
+`posters/<app>-<set id>.contact.png` (all frames, one row per size) and full-size JPEG previews
+`posters/<app>-<set id>-<frame>-<size>.jpg`, which the existing publish step puts on `operator/ci-results`.
+Layout: caption band at the top (same Pillow + raqm shaping, outline, shadow and right-to-left handling
+as video captions), the cropped screen below it with rounded corners, the footer line at the bottom.
+Still mode always needs Pillow with raqm (fails closed). Still truth guard: captions and footer must not
+say free/مجاني, any daily-use wording (كل يوم, يومي/يومية/يوميًا, daily, every day) or health/medical
+outcome words; it is checked before anything is rendered. Unchanged sets (same file hashes) are not
+re-encoded. Review stills by looking at the contact sheet, as for clips.
+
 ## Holding a storyboard out of the render set (`_hold`)
 
 `"_hold": "<reason>"` at the top level takes a storyboard out of the render set without deleting it:

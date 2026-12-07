@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/ab/95/8dab9504-1169-fe51-2893-7a893eee8051/2026-11-16-ar-SA-01-progress.png/1290x2796bb.jpg",
+  "crop": [0.0, 0.065, 1.0, 0.88],
+  "text": "تابع المدة\nمنذ توقفك",
+  "notes": "ar-SA-01 progress screen.",
+  "_gloss": "Track the time since you stopped",
+  "_claim": "ar-SA 3.0.8 description, section 'تابع تقدّمك': 'تتبّع المدة منذ توقفك'"
+}

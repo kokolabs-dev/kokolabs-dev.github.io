@@ -173,6 +173,34 @@ class StillSetTest(unittest.TestCase):
         with self.assertRaisesRegex(render.StoryboardError, "crop is required"):
             render.validate_still_set(self.write(crop=None), self.repo)
 
+    def write_fr(self, footer="Appli avec abonnement", text="Un petit chat\nà tes côtés"):
+        d = self.repo / "content" / "mishmish" / "mm-test-stills-fr"
+        d.mkdir(parents=True, exist_ok=True)
+        s = {"schema": 1, "app": "mishmish", "id": "mm-test-stills-fr", "lang": "fr", "footer": footer}
+        (d / "still-set.json").write_text(json.dumps(s, ensure_ascii=False), encoding="utf-8")
+        f = {"schema": 1, "image": "https://is1-ssl.mzstatic.com/x/1290x2796bb.jpg", "text": text,
+             "crop": [0.06, 0.3875, 0.94, 0.8275]}
+        (d / "frame-01.json").write_text(json.dumps(f, ensure_ascii=False), encoding="utf-8")
+        return d / "still-set.json"
+
+    def test_french_set(self):
+        # The footer guard is per language (END_CARD_SUBSCRIPTION_WORDS): fr needs "abonnement".
+        spec, _ = render.validate_still_set(self.write_fr(), self.repo)
+        self.assertEqual(spec["lang"], "fr")
+        with self.assertRaisesRegex(render.StoryboardError, "subscription"):
+            render.validate_still_set(self.write_fr(footer="Sur l'App Store et Google Play"), self.repo)
+        with self.assertRaisesRegex(render.StoryboardError, "subscription"):
+            # the Arabic word does not satisfy a French set
+            render.validate_still_set(self.write_fr(footer="Appli avec اشتراك"), self.repo)
+        for footer in ("Appli gratuite avec abonnement", "Gratuit, avec abonnement Pro"):
+            with self.subTest(footer=footer), self.assertRaises(render.StoryboardError):
+                render.validate_still_set(self.write_fr(footer=footer), self.repo)
+        for text in ("Tes prières\nquotidiennes", "Prie chaque jour", "Gratuit pour toujours",
+                     "Pour ta santé", "Guérir du stress", "Un traitement doux", "Suivi médical"):
+            with self.subTest(text=text), self.assertRaisesRegex(render.StoryboardError, "truth guard|free"):
+                render.validate_still_set(self.write_fr(text=text), self.repo)
+        render.validate_still_set(self.write_fr(text="Une chambre\napaisante"), self.repo)
+
     def test_every_repo_still_set_is_valid(self):
         sets = sorted((REPO / "content").rglob(render.STILL_SET_FILE))
         for p in sets:

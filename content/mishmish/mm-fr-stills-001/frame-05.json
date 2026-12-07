@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/8b/f4/5d8bf444-295d-03be-b09b-9e408a0e3757/MM-baseline-fr-iphone-03-companion-room.png/1290x2796bb.jpg",
+  "crop": [0.1, 0.55, 0.9, 0.815],
+  "text": "Salue ton chat\ndans sa chambre",
+  "notes": "Closing frame back on the companion: floor and cat only (MM-baseline-fr-iphone-03). Crop = mm-fr-001 shot 2 / mm-fr-002 shot 6 (r6 rendered): ends above the Décorer/Collection/Amis control and the tab bar. Caption is the live FR 1.0.4 description sentence, shortened: « Salue ton chat dans sa chambre douillette et dispose les décorations que tu collectionnes. »",
+  "_claim": "« Salue ton chat dans sa chambre douillette et dispose les décorations que tu collectionnes. »"
+}

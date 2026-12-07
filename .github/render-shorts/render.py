@@ -1232,7 +1232,10 @@ STILL_FORBIDDEN = END_CARD_FORBIDDEN + (
     # health, treatment, cure (not "طبي": it is inside تطبيق, "app")
     re.compile("صحة|صحت|علاج|شفاء|يشفي|الطبية|طبيا"),
     re.compile(r"\b(health|healthy|cure|cured|treat|treatment|medical)\b", re.IGNORECASE),
-    re.compile("santé|guérir|traitement|médical", re.IGNORECASE),
+    # French: matched on folded text, which has no accents ("santé" -> "sante"), so write the
+    # patterns unaccented; the old "santé|guérir" could never match (mm-fr-stills-001, 7 Dec).
+    # Word starts, so "apaisante" / "reposante" are not refused.
+    re.compile(r"\bsante\b|\bguerir|\btraitement|\bmedical", re.IGNORECASE),
 )
 
 

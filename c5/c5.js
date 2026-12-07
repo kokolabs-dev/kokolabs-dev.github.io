@@ -1,15 +1,18 @@
 /* Kokolabs Ramadan 2027 planner (c5).
  * Runs entirely in the browser: no network requests, no storage, no cookies.
- * 1. Per-channel attribution: ?src=<channel> (letters, digits, dash; max 32) is added to
- *    the notify email subject, the MishMish store links and the language links.
+ * 1. Per-channel attribution: ?src=<channel> (lowercase letters, digits, dash; 1-40 chars;
+ *    anything else counts as "direct") is added to the notify email subject, the MishMish
+ *    store links (App Store ct=c5-<src>, Google Play utm_content=<src>; every other
+ *    parameter such as pt= or mt=8 is kept) and the language links.
+ *    With JavaScript off, the static links in the HTML (src=direct) are used unchanged.
  * 2. Shows the "Print / Save as PDF" button (hidden when JavaScript is off; the browser's
  *    own Print command produces the same result).
  */
 (function () {
   'use strict';
 
-  var m = /[?&]src=([A-Za-z0-9-]{1,32})(?:&|$)/.exec(window.location.search);
-  var src = m ? m[1].toLowerCase() : 'direct';
+  var m = /[?&]src=([a-z0-9-]{1,40})(?:&|$)/.exec(window.location.search);
+  var src = m ? m[1] : 'direct';
   var lang = (document.documentElement.getAttribute('lang') || 'en').slice(0, 2);
 
   function $(id) { return document.getElementById(id); }
@@ -24,15 +27,16 @@
   }
 
   // MishMish links: Google Play install referrer (UTM) and App Store campaign token.
+  // Only the one value is replaced; the rest of each static href stays as written in the HTML.
   var play = $('mm-play');
   if (play) {
-    play.setAttribute('href', 'https://play.google.com/store/apps/details?id=com.sahar.app&referrer=' +
-      encodeURIComponent('utm_source=kokolabs&utm_medium=web&utm_campaign=c5-planner&utm_content=' + src));
+    play.setAttribute('href', play.getAttribute('href')
+      .replace(/(utm_content%3D)[a-z0-9-]*/, '$1' + src));
   }
   var ios = $('mm-ios');
   if (ios) {
-    ios.setAttribute('href', 'https://apps.apple.com/app/mishmish-prayer-tracker/id6788795610?ct=' +
-      encodeURIComponent('c5-' + src));
+    ios.setAttribute('href', ios.getAttribute('href')
+      .replace(/([?&]ct=)[^&#]*/, '$1c5-' + src));
   }
 
   // Keep the channel when switching language.

@@ -70,6 +70,28 @@
       ]
     },
     {
+      "page": "/c21/",
+      "viewport": "desktop",
+      "console": [],
+      "pageErrors": [],
+      "failed": [],
+      "overflowPx": 0,
+      "screenshots": [
+        "c21__desktop.png"
+      ]
+    },
+    {
+      "page": "/c21/",
+      "viewport": "mobile",
+      "console": [],
+      "pageErrors": [],
+      "failed": [],
+      "overflowPx": 0,
+      "screenshots": [
+        "c21__mobile.png"
+      ]
+    },
+    {
       "page": "/c23/",
       "viewport": "desktop",
       "console": [],
@@ -205,14 +227,14 @@
   "links": [
     {
       "href": "/",
-      "from": "/, /c11/, /c16/, /c23/, /c5/, /c5/ar/, /c5/fr/, /cs-january/, /cs-january/fr/",
+      "from": "/, /c11/, /c16/, /c21/, /c23/, /c5/, /c5/ar/, /c5/fr/, /cs-january/, /cs-january/fr/",
       "status": 200,
       "ok": true,
       "note": ""
     },
     {
       "href": "/c11/",
-      "from": "/, /c23/",
+      "from": "/, /c21/, /c23/",
       "status": 200,
       "ok": true,
       "note": ""
@@ -220,6 +242,41 @@
     {
       "href": "/c16/",
       "from": "/",
+      "status": 200,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "href": "/c21/#applies",
+      "from": "/c21/",
+      "status": 200,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "href": "/c21/#builder",
+      "from": "/c21/",
+      "status": 200,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "href": "/c21/#rules",
+      "from": "/c21/",
+      "status": 200,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "href": "/c21/#tracker",
+      "from": "/c21/",
+      "status": 200,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "href": "/c21/",
+      "from": "/c11/",
       "status": 200,
       "ok": true,
       "note": ""
@@ -297,6 +354,10 @@
       "from": "/c23/"
     },
     {
+      "href": "https://dev.to/tizoc_araujo_3cd9fb67191f/google-play-personal-account-vs-organization-account-does-the-12-tester-rule-apply-to-you-242n",
+      "from": "/c21/"
+    },
+    {
       "href": "https://developer.android.com/developer-verification",
       "from": "/c11/"
     },
@@ -363,6 +424,10 @@
     {
       "href": "https://play.google.com/store/apps/details?id=com.sahar.app",
       "from": "/"
+    },
+    {
+      "href": "https://support.google.com/googleplay/android-developer/answer/14151465",
+      "from": "/c21/"
     },
     {
       "href": "https://support.google.com/googleplay/android-developer/answer/16569691",

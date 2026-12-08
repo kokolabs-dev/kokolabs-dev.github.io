@@ -1,9 +1,9 @@
 # site-check: `operator/content-render-r8-mm-2026-12-08`
 
 - Branch: `operator/content-render-r8-mm-2026-12-08`
-- Commit: `0d769ef19eab15f43926994c4932136490cdac22`
-- Run: https://github.com/kokolabs-dev/kokolabs-dev.github.io/actions/runs/47958988994/attempts/1
-- Time (UTC): 2026-12-08T01:03:08Z
+- Commit: `4a3bce7bb1364b9b9b28845e335a176ade1624ce`
+- Run: https://github.com/kokolabs-dev/kokolabs-dev.github.io/actions/runs/47961317115/attempts/1
+- Time (UTC): 2026-12-08T01:18:53Z
 - Job status at summary time: success
 
 ## Pages
@@ -16,6 +16,8 @@
 | `/c11/` | mobile | 0 | 0 | 0 | none | [c11__mobile.png](screenshots/c11__mobile.png) [c11__mobile__results.png](screenshots/c11__mobile__results.png) |
 | `/c16/` | desktop | 0 | 0 | 0 | none | [c16__desktop.png](screenshots/c16__desktop.png) |
 | `/c16/` | mobile | 0 | 0 | 0 | none | [c16__mobile.png](screenshots/c16__mobile.png) |
+| `/c21/` | desktop | 0 | 0 | 0 | none | [c21__desktop.png](screenshots/c21__desktop.png) |
+| `/c21/` | mobile | 0 | 0 | 0 | none | [c21__mobile.png](screenshots/c21__mobile.png) |
 | `/c23/` | desktop | 0 | 0 | 0 | none | [c23__desktop.png](screenshots/c23__desktop.png) |
 | `/c23/` | mobile | 0 | 0 | 0 | none | [c23__mobile.png](screenshots/c23__mobile.png) |
 | `/c5/` | desktop | 0 | 0 | 0 | none | [c5__desktop.png](screenshots/c5__desktop.png) |
@@ -29,11 +31,16 @@
 | `/cs-january/fr/` | desktop | 0 | 0 | 0 | none | [cs-january-fr__desktop.png](screenshots/cs-january-fr__desktop.png) |
 | `/cs-january/fr/` | mobile | 0 | 0 | 0 | none | [cs-january-fr__mobile.png](screenshots/cs-january-fr__mobile.png) |
 
-## Internal links and anchors: 9/9 OK
+## Internal links and anchors: 14/14 OK
 
-- OK `/` (from /, /c11/, /c16/, /c23/, /c5/, /c5/ar/, /c5/fr/, /cs-january/, /cs-january/fr/)
-- OK `/c11/` (from /, /c23/)
+- OK `/` (from /, /c11/, /c16/, /c21/, /c23/, /c5/, /c5/ar/, /c5/fr/, /cs-january/, /cs-january/fr/)
+- OK `/c11/` (from /, /c21/, /c23/)
 - OK `/c16/` (from /)
+- OK `/c21/#applies` (from /c21/)
+- OK `/c21/#builder` (from /c21/)
+- OK `/c21/#rules` (from /c21/)
+- OK `/c21/#tracker` (from /c21/)
+- OK `/c21/` (from /c11/)
 - OK `/c23/` (from /)
 - OK `/c5/` (from /, /c5/, /c5/ar/, /c5/fr/)
 - OK `/c5/ar/` (from /, /c5/, /c5/ar/, /c5/fr/)
@@ -41,7 +48,7 @@
 - OK `/cs-january/` (from /cs-january/, /cs-january/fr/)
 - OK `/cs-january/fr/` (from /cs-january/, /cs-january/fr/)
 
-## External links (listed, not fetched): 36
+## External links (listed, not fetched): 38
 
 - https://apps.apple.com/app/cleanstreak-sober-reboot/id6759622418?ct=cs-jan27-web-en (from /cs-january/)
 - https://apps.apple.com/app/cleanstreak-sober-reboot/id6759622418?ct=cs-jan27-web-fr (from /cs-january/fr/)
@@ -50,6 +57,7 @@
 - https://apps.apple.com/us/app/mishmish-prayer-tracker/id6788795610 (from /)
 - https://be.brussels/fr/transport-mobilite/permis-de-conduire-et-immatriculation/obtenir-son-permis/formation-la-conduite-et-examens-pour-le-permis-de-conduire-b (from /c16/)
 - https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB2420 (from /c23/)
+- https://dev.to/tizoc_araujo_3cd9fb67191f/google-play-personal-account-vs-organization-account-does-the-12-tester-rule-apply-to-you-242n (from /c21/)
 - https://developer.android.com/developer-verification (from /c11/)
 - https://developer.android.com/distribute/age-appropriate-experiences/regional-protections (from /c11/, /c23/)
 - https://developer.android.com/google/play/age-signals/overview (from /c23/)
@@ -67,6 +75,7 @@
 - https://mobilit.belgium.be/fr/route/conduire/code-de-la-voie-publique (from /c16/)
 - https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dkokolabs%26utm_medium%3Dweb%26utm_campaign%3Dc5-planner%26utm_content%3Ddirect (from /c5/, /c5/ar/, /c5/fr/)
 - https://play.google.com/store/apps/details?id=com.sahar.app (from /)
+- https://support.google.com/googleplay/android-developer/answer/14151465 (from /c21/)
 - https://support.google.com/googleplay/android-developer/answer/16569691 (from /c23/)
 - https://wallex.wallonie.be/fr/contents/acts/3/3903.html (from /c16/)
 - https://wallex.wallonie.be/sites/wallex/contents/acts/11/11131.html (from /c16/)

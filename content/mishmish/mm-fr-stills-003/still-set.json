@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "app": "mishmish",
+  "id": "mm-fr-stills-003",
+  "lang": "fr",
+  "notes": "Returning-to-prayer listicle, cat cover; crops reused from mm-fr-001/002 and mm-fr-stills-001.",
+  "brand": {"bg": "#1c1917", "accent": "#c2410c"},
+  "footer": "Appli avec abonnement",
+  "sizes": ["appstore", "carousel"],
+  "_footer_claim": "MishMish Pro est un abonnement facultatif à renouvellement automatique (FR description 1.0.4).",
+  "_tracking": {
+    "ct": "tiktok-mm-fr-car-003",
+    "app_store": "https://apps.apple.com/fr/app/apple-store/id6788795610?pt={PROVIDER_TOKEN}&ct=tiktok-mm-fr-car-003&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.sahar.app&hl=fr&utm_source=tiktok&utm_medium=social&utm_campaign=mm-fr-car-003&utm_content=mm-fr-car-003",
+    "account": "tiktok:@mishmish548"
+  }
+}

@@ -3,9 +3,9 @@
   "id": "cs-ar-stills-001",
   "lang": "ar",
   "still_set": "content/cleanstreak/cs-ar-stills-001/still-set.json",
-  "set_sha256": "eac40b018f2d41ec3ded9d833bf3fde18332faf738f4d9dbfd077486412fd60d",
+  "set_sha256": "ee6b5646a990427e5804c8bcceb7cf83ecc267f2405b2fc63e8e9244ab09fa9f",
   "renderer_version": "still-1",
-  "rendered_at_utc": "2026-12-08T02:03:28Z",
+  "rendered_at_utc": "2026-12-08T03:12:40Z",
   "rendered_from_branch": "operator/content-stills-cs-2026-12-07",
   "fonts": [
     "NotoSansArabic-Bold.ttf"
@@ -94,7 +94,7 @@
       "text": "تقدير لما وفّرته\nوتذكير بأسبابك",
       "crop": [
         0.0,
-        0.065,
+        0.175,
         1.0,
         0.88
       ],

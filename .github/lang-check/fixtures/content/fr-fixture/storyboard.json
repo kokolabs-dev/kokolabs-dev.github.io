@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "app": "fixture",
+  "id": "lang-check-fixture-fr",
+  "lang": "fr",
+  "notes": "lang-check self-test fixture, never rendered or posted (it lives outside content/). Deliberate mistake: 'toujour' (spelling, should be 'toujours'). The other strings are correct.",
+  "shots": [
+    {"text": "Tes horaires de prière\nsont toujour à jour", "duration": 2.0},
+    {"text": "Note tes prières", "duration": 2.0}
+  ],
+  "end_card": {"app_name": "Fixture", "store_line": "Appli avec abonnement", "duration": 2.0}
+}

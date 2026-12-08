@@ -1,0 +1,7 @@
+{
+  "_comment": "Self-test: each deliberate mistake must come back from the live LanguageTool API as a blocking (spelling/grammar) match. 'match' is a case-insensitive substring of the flagged text.",
+  "expect": [
+    {"file": "fr-fixture/storyboard.json", "language": "fr-BE", "match": "toujour"},
+    {"file": "c16/strings-nl.json", "language": "nl-BE", "match": "korrekt"}
+  ]
+}

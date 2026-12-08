@@ -1,0 +1,10 @@
+{
+  "_comment": "lang-check self-test fixture (no lang field: the language comes from the file name). Deliberate mistake: 'korrekt' (spelling, should be 'correct'). The other strings are correct.",
+  "home": {
+    "title": "Oefen voor je theorie-examen",
+    "result": "Je antwoord is korrekt."
+  },
+  "quiz": {
+    "next": "Volgende vraag"
+  }
+}

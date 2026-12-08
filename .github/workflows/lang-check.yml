@@ -1,0 +1,170 @@
+# Kokolabs lang-check: sends every user-facing string in content/ (storyboard*.json captions and
+# end cards, still-set*.json + their frames, c16/strings-*.json) to the LanguageTool public API
+# (fr-BE / nl-BE / ar) and lists every match. Rule: content/README-lang-check.md.
+#
+# - Red only for spelling and grammar (rule category TYPOS / GRAMMAR, issueType misspelling /
+#   grammar) that is not justified in content/lang-check-allow.json, or when the check could not
+#   run. Style, punctuation and typography are listed but never fail the build.
+# - Before the real check, a self-test sends .github/lang-check/fixtures (one deliberate French
+#   and one Dutch mistake) and fails if either is not reported. The fixtures live outside
+#   content/, so they never turn the real check red and are never rendered.
+# - Free-tier limits respected in lang_check.py: one request per file, >= 3.5 s apart, a 60 KB
+#   per-minute text budget, backoff on 429/5xx.
+# - Reports: ci-results/lang-check/<branch with / replaced by ->/report.md + report.json on
+#   branch operator/ci-results (same convention as site-check and render-shorts), the job
+#   summary, and the run artifact.
+# No secrets: the only credential is the job's own GITHUB_TOKEN (contents: write), used only in
+# the publish step. Pushes made with GITHUB_TOKEN do not trigger workflows (no loop).
+name: lang-check
+
+on:
+  push:
+    branches:
+      - 'operator/**'
+      - '!operator/ci-results'
+      - '!operator/pages'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lang-check-${{ github.ref }}
+  cancel-in-progress: true
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  lang-check:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - name: Set paths
+        run: |
+          echo "OUT=$RUNNER_TEMP/lang-check-out" >> "$GITHUB_ENV"
+          echo "SELFTEST=$RUNNER_TEMP/lang-check-selftest" >> "$GITHUB_ENV"
+
+      - name: Check out the pushed commit
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Unit tests (offline)
+        id: unit
+        run: |
+          set +e
+          python3 -I .github/lang-check/test_lang_check.py
+          echo "rc=$?" >> "$GITHUB_OUTPUT"
+
+      - name: Self-test against the live API (fixtures with deliberate mistakes)
+        id: selftest
+        env:
+          BRANCH: ${{ github.ref_name }}
+          SHA: ${{ github.sha }}
+        run: |
+          set +e
+          mkdir -p "$SELFTEST"
+          python3 -I .github/lang-check/lang_check.py --root "$GITHUB_WORKSPACE" \
+            --content .github/lang-check/fixtures/content --allow "" \
+            --expect .github/lang-check/fixtures/expected.json \
+            --out "$SELFTEST" --branch "$BRANCH" --commit "$SHA"
+          echo "rc=$?" >> "$GITHUB_OUTPUT"
+          sleep 4
+
+      - name: Check content/
+        id: check
+        if: ${{ !cancelled() }}
+        env:
+          BRANCH: ${{ github.ref_name }}
+          SHA: ${{ github.sha }}
+        run: |
+          set +e
+          mkdir -p "$OUT"
+          python3 -I .github/lang-check/lang_check.py --root "$GITHUB_WORKSPACE" --content content \
+            --out "$OUT" --branch "$BRANCH" --commit "$SHA"
+          echo "rc=$?" >> "$GITHUB_OUTPUT"
+
+      - name: Write summary
+        if: always()
+        env:
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}/attempts/${{ github.run_attempt }}
+        run: |
+          mkdir -p "$OUT"
+          if [ ! -f "$OUT/report.md" ]; then
+            printf '# lang-check\n\nNo report: the check did not run (see the run log).\n' > "$OUT/report.md"
+          fi
+          {
+            echo "- Run: $RUN_URL"
+            echo
+            # The job summary is limited to 1 MiB; the full report is in the artifact and on operator/ci-results.
+            head -c 900000 "$OUT/report.md"
+            echo
+            if [ -f "$SELFTEST/report.md" ]; then
+              echo "## Self-test (fixtures)"
+              grep -E '^- (FOUND|MISSING|check errors)' "$SELFTEST/report.md" || echo "(no self-test lines)"
+            fi
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: lang-check
+          path: |
+            ${{ runner.temp }}/lang-check-out
+            ${{ runner.temp }}/lang-check-selftest
+          retention-days: 14
+          if-no-files-found: warn
+
+      - name: Publish results to operator/ci-results
+        # Not on cancellation: a run superseded by a newer push must not overwrite its result.
+        if: ${{ !cancelled() }}
+        env:
+          TOKEN: ${{ github.token }}
+          BRANCH: ${{ github.ref_name }}
+          SHA: ${{ github.sha }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          DIR="ci-results/lang-check/${BRANCH//\//-}"
+          AUTH="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)"
+          echo "::add-mask::$(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)"
+          URL="https://github.com/${REPO}.git"
+          W="$RUNNER_TEMP/ci-results-repo"
+          rm -rf "$W"
+          if git -c http.extraheader="$AUTH" ls-remote --exit-code --heads "$URL" operator/ci-results >/dev/null 2>&1; then
+            git -c http.extraheader="$AUTH" clone --quiet --depth 1 --single-branch --branch operator/ci-results "$URL" "$W"
+          else
+            git init --quiet "$W"
+            git -C "$W" checkout --quiet --orphan operator/ci-results
+            git -C "$W" remote add origin "$URL"
+          fi
+          cd "$W"
+          git config user.name "kokolabs-lang-check"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          rm -rf "$DIR"
+          mkdir -p "$DIR"
+          cp "$OUT/report.md" "$DIR/report.md"
+          [ -f "$OUT/report.json" ] && cp "$OUT/report.json" "$DIR/report.json"
+          [ -f "$SELFTEST/report.json" ] && cp "$SELFTEST/report.json" "$DIR/selftest-report.json"
+          git add -A "$DIR"
+          if git diff --cached --quiet; then echo "nothing to publish"; exit 0; fi
+          git commit --quiet -m "lang-check: ${BRANCH} @ ${SHA::12}"
+          for attempt in 1 2 3; do
+            if git -c http.extraheader="$AUTH" push --quiet origin HEAD:operator/ci-results; then
+              echo "published to operator/ci-results:${DIR}/report.md"; exit 0
+            fi
+            git -c http.extraheader="$AUTH" pull --quiet --rebase origin operator/ci-results
+          done
+          exit 1
+
+      - name: Fail on spelling/grammar matches, check errors or a failed self-test
+        if: ${{ !cancelled() && (steps.unit.outputs.rc != '0' || steps.selftest.outputs.rc != '0' || steps.check.outputs.rc != '0') }}
+        run: |
+          echo "unit tests rc=${{ steps.unit.outputs.rc }} (0 = pass)"
+          echo "self-test rc=${{ steps.selftest.outputs.rc }} (0 = both fixture mistakes reported)"
+          echo "content check rc=${{ steps.check.outputs.rc }} (0 = pass, 1 = blocking matches, 2 = check error)"
+          echo "Details: job summary, or ci-results/lang-check/<branch>/report.md on operator/ci-results"
+          exit 1

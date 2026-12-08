@@ -1,0 +1,117 @@
+{
+  "app": "mishmish",
+  "id": "mm-fr-003",
+  "lang": "fr",
+  "storyboard": "content/mishmish/mm-fr-003/storyboard.json",
+  "storyboard_sha256": "cfbd2165ce51e3aca3f1ca2597e7429388bf6e894853d7412877d47bd0b2f65a",
+  "renderer_version": "2",
+  "rendered_at_utc": "2026-12-07T00:10:51Z",
+  "rendered_from_branch": "operator/content-render-r6-2026-12-07",
+  "font": "NotoSans-Bold.ttf",
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_s": 12.8,
+    "video_codec": "h264",
+    "size_bytes": 596859,
+    "crf": 21,
+    "poster_bytes": 82866
+  },
+  "transition": "cut",
+  "contact_sheet": "mishmish-mm-fr-003.contact.png",
+  "warnings": [],
+  "shots": [
+    {
+      "source": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/03/0e/50030e0e-b684-e17d-5de7-4800565d99de/MM-baseline-fr-iphone-02-focus.png/1290x2796bb.jpg",
+        "sha256": "816f266955f3eefa42dcc116e1c722208ef48cab389b87936640f4206d12c68e"
+      },
+      "duration_s": 2.0,
+      "text": "Ton téléphone te\nvole ta prière ?",
+      "crop": [
+        0.06,
+        0.27,
+        0.94,
+        0.96
+      ],
+      "caption_band": "top",
+      "caption_px": 96,
+      "caption_lines": [
+        "Ton téléphone te",
+        "vole ta prière ?"
+      ],
+      "hook_visual": "blur"
+    },
+    {
+      "source": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2d/e0/bb/2de0bb75-2504-65da-59a8-37a80f8f72fc/MM-baseline-fr-iphone-01-prayer-times.png/1290x2796bb.jpg",
+        "sha256": "485bf560f9c739aa4e7c9e70077aa1bc05b39e5161551abd523881b15d1779b5"
+      },
+      "duration_s": 2.5,
+      "text": "Une alerte à\nchaque adhan",
+      "crop": [
+        0.06,
+        0.27,
+        0.94,
+        0.96
+      ],
+      "caption_band": "bottom",
+      "caption_px": 96,
+      "caption_lines": [
+        "Une alerte à",
+        "chaque adhan"
+      ],
+      "hook_visual": null
+    },
+    {
+      "source": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/03/0e/50030e0e-b684-e17d-5de7-4800565d99de/MM-baseline-fr-iphone-02-focus.png/1290x2796bb.jpg",
+        "sha256": "816f266955f3eefa42dcc116e1c722208ef48cab389b87936640f4206d12c68e"
+      },
+      "duration_s": 3.0,
+      "text": "Bloque les applis\nque tu choisis",
+      "crop": [
+        0.06,
+        0.27,
+        0.94,
+        0.96
+      ],
+      "caption_band": "bottom",
+      "caption_px": 96,
+      "caption_lines": [
+        "Bloque les applis",
+        "que tu choisis"
+      ],
+      "hook_visual": null
+    },
+    {
+      "source": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/8b/f4/5d8bf444-295d-03be-b09b-9e408a0e3757/MM-baseline-fr-iphone-03-companion-room.png/1290x2796bb.jpg",
+        "sha256": "a28d965c103a7b6bde1c24b817227c043e1c22bf95c4ae5cea36c4646f21016b"
+      },
+      "duration_s": 2.5,
+      "text": "Facultatif, avec\nton autorisation",
+      "crop": [
+        0.1,
+        0.55,
+        0.9,
+        0.815
+      ],
+      "caption_band": "top",
+      "caption_px": 96,
+      "caption_lines": [
+        "Facultatif, avec",
+        "ton autorisation"
+      ],
+      "hook_visual": null
+    }
+  ],
+  "end_card": {
+    "app_name": "MishMish",
+    "store_line": "Appli avec abonnement\nApp Store et Google Play"
+  },
+  "music": null,
+  "site_url": "https://kokolabs-dev.github.io/media/mishmish/mm-fr-003.mp4",
+  "poster_url": "https://kokolabs-dev.github.io/media/mishmish/mm-fr-003.jpg"
+}

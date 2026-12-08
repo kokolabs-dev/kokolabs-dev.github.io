@@ -1,0 +1,60 @@
+{
+  "schema": 1,
+  "id": "cs-ar-003",
+  "app": "cleanstreak",
+  "lang": "ar",
+  "market": "SA",
+  "platform": "tiktok",
+  "account": "tiktok:@cleanstreak8",
+  "status": "draft: do not post or schedule until the poster design review writes PASS for this clip",
+  "video": "media/cleanstreak/cs-ar-003.mp4",
+  "poster": "media/cleanstreak/cs-ar-003.jpg",
+  "hook": "أول أيامك بدون دخان؟",
+  "hook_source": {
+    "url": "https://altibbi.com/اسئلة-طبية/%D8%A7%D9%84%D8%B7%D8%A8-%D8%A7%D9%84%D8%B9%D8%A7%D9%85/%D8%AA%D8%B1%D9%83%D8%AA-%D8%A7%D9%84%D8%AF%D8%AE%D8%A7%D9%86-%D8%AB%D9%84%D8%A7%D8%AB%D8%A9-%D8%A7%D9%8A%D8%A7%D9%85-%D9%88%D8%A7%D9%86%D8%A7-%D8%AD%D8%A7%D9%84%D9%8A%D8%A7-%D8%B9%D9%86%D8%AF%D9%8A-%D8%A7%D9%85%D8%B3%D8%A7%D9%83-%D9%88%D8%A7%D9%86%D8%AA%D9%81%D8%A7%D8%AE-1818678",
+    "quote": "تركت الدخان ثلاثة ايام وانا حاليا …",
+    "date": "unknown (question page not opened; wording taken from its URL slug)",
+    "note": "Real public question from someone three days into quitting. Its medical part (symptoms) is deliberately NOT addressed; the clip only covers getting through the first days with the app."
+  },
+  "caption": "أول أيامك بدون دخان؟\nعدّها يوم بيوم: كتاب «اليوم الأول وما بعده» يرافقك أول 30 يوم، فكرة وحدة في كل مرة، ومعه تحدّي التعهّد لـ 7 أيام، وكل يوم توصله يظهر في إنجازاتك.\n\nلقطات من التطبيق ببيانات توضيحية.\nCleanStreak على App Store، الرابط في البايو.\nيتطلب اشتراك لإكمال الإعداد للمستخدمين الجدد، مع تجربة 3 أيام للمشتركين الجدد المؤهلين في الخطة السنوية. يتجدد الاشتراك تلقائيًا ما لم يُلغَ.",
+  "hashtags": ["#ترك_التدخين", "#الإقلاع_عن_التدخين", "#بدون_دخان", "#السعودية"],
+  "cta": "الرابط في البايو",
+  "disclosure": "يتطلب اشتراك لإكمال الإعداد للمستخدمين الجدد، مع تجربة 3 أيام للمشتركين الجدد المؤهلين في الخطة السنوية. يتجدد الاشتراك تلقائيًا ما لم يُلغَ.",
+  "tracking": {
+    "ct": "tiktok-cs-ar-003",
+    "src": "tiktok-cs-ar-003",
+    "link": "https://apps.apple.com/sa/app/apple-store/id6759622418?pt={PROVIDER_TOKEN}&ct=tiktok-cs-ar-003&mt=8"
+  },
+  "claims": [
+    {
+      "caption": "كتاب «اليوم الأول وما بعده» يرافقك أول 30 يوم، فكرة وحدة في كل مرة",
+      "listing": "استكشف الكتب والمحتوى الإرشادي.",
+      "screen": "ar-SA-04: «اليوم الأول وما بعده»، «أول 30 يومًا لك، فكرة واحدة في كل مرة»"
+    },
+    {
+      "caption": "تحدّي التعهّد لـ 7 أيام",
+      "listing": "سجّل مزاجك وملاحظاتك، وجرّب تمارين يومية عملية.",
+      "screen": "ar-SA-02: «تحدّي التعهّد لـ 7 أيام»",
+      "note": "The listing does not name the challenge; the claim rests on the live screenshot."
+    },
+    {
+      "caption": "كل يوم توصله يظهر في إنجازاتك",
+      "listing": "تتبّع المدة منذ توقفك، واحتفل بإنجازاتك، وتذكّر أسبابك للتغيير.",
+      "screen": "ar-SA-03: «اليوم ١ … تم الوصول إليه في …»"
+    },
+    {
+      "caption": "يتطلب اشتراك لإكمال الإعداد للمستخدمين الجدد",
+      "listing": "يلزم الاشتراك لإكمال الإعداد للمستخدمين الجدد."
+    },
+    {
+      "caption": "تجربة 3 أيام للمشتركين الجدد المؤهلين في الخطة السنوية",
+      "listing": "تتوفر خطط شهرية وسنوية، ويحصل المشتركون الجدد المؤهلون في الخطة السنوية على تجربة مجانية لمدة 3 أيام.",
+      "note": "The word مجانية from the listing is deliberately not used."
+    },
+    {
+      "caption": "يتجدد الاشتراك تلقائيًا ما لم يُلغَ",
+      "listing": "تتجدد الاشتراكات تلقائيًا بالسعر المعروض ما لم تُلغَ."
+    }
+  ],
+  "listing_checked": "https://itunes.apple.com/lookup?id=6759622418&country=sa&lang=ar on 2026-12-06 (version 3.0.8)"
+}

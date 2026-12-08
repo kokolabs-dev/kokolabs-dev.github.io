@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>17 Illustration · priorité de droite · Angle Mort screens-v1</title>
+<link rel="stylesheet" href="../fonts/fonts.css">
+<link rel="stylesheet" href="../frames.css">
+<style>
+  body { display: block; padding: 24px 20px 48px; }
+  .board { max-width: 720px; margin: 0 auto; }
+  .board h1 { margin: 0 0 8px; }
+  .board .note { margin: 0 0 24px; color: var(--muted); font-size: 15px; line-height: 1.45; }
+  .pane { padding: 16px; border: 1px solid var(--rule); border-radius: 10px; margin-bottom: 16px; }
+  .pane.dark { background: var(--ink); color: var(--paper); --bg: var(--ink); --fg: var(--paper); }
+  .pane:not(.dark) { --bg: var(--paper); --fg: var(--ink); }
+  .pane svg { display: block; width: 100%; height: auto; }
+  .pane p { margin: 10px 0 0; font-size: 14px; }
+  .spec { font-size: 15px; line-height: 1.5; padding-left: 20px; }
+  a { color: var(--ink); }
+</style>
+</head>
+<body>
+<div class="board">
+  <h1 class="h1">Scène&#8239;: priorité de droite à un carrefour</h1>
+  <p class="note">Vue du dessus, dessinée à la main en SVG inline (pas d’image générée). Utilisée dans les frames 06 à 09 et 11. <a href="../">Toutes les frames</a></p>
+
+  <div class="pane">
+    <svg viewBox="0 0 320 200" role="img" aria-labelledby="t1"><title id="t1">Carrefour sans signalisation vu du dessus. Ta voiture, en orange, arrive par le bas. Une autre voiture arrive par ta droite.</title><rect class="sc-bg" width="320" height="200"/><g class="sc-k" fill="none" stroke-width="2" stroke-linecap="round"><path d="M0 65H109A16 16 0 0 0 125 49V0M195 0V49A16 16 0 0 0 211 65H320M0 135H109A16 16 0 0 1 125 151V200M195 200V151A16 16 0 0 1 211 135H320"/><path stroke-dasharray="10 8" d="M160 0V49M160 151V200M0 100H109M211 100H320"/><path stroke-linejoin="round" d="M177.5 145V127M172 132.5l5.5-5.5 5.5 5.5M208 82.5H190M195.5 77l-5.5 5.5 5.5 5.5"/></g><g stroke-width="2" stroke-linejoin="round"><rect class="sc-o" x="214" y="72.5" width="36" height="20" rx="5"/><rect class="sc-g" x="221" y="75.5" width="7" height="14" rx="1.5" stroke-width="1.5"/><rect class="sc-g" x="242" y="76.5" width="4" height="12" rx="1" stroke-width="1.5"/><rect class="sc-me" x="167.5" y="150" width="20" height="36" rx="5"/><rect class="sc-gm" x="170.5" y="157" width="14" height="7" rx="1.5" stroke-width="1.5"/><rect class="sc-gm" x="171.5" y="178" width="12" height="4" rx="1" stroke-width="1.5"/></g></svg>
+    <p>Mode clair</p>
+  </div>
+
+  <div class="pane dark">
+    <svg viewBox="0 0 320 200" role="img" aria-labelledby="t2"><title id="t2">La même scène en mode sombre.</title><rect class="sc-bg" width="320" height="200"/><g class="sc-k" fill="none" stroke-width="2" stroke-linecap="round"><path d="M0 65H109A16 16 0 0 0 125 49V0M195 0V49A16 16 0 0 0 211 65H320M0 135H109A16 16 0 0 1 125 151V200M195 200V151A16 16 0 0 1 211 135H320"/><path stroke-dasharray="10 8" d="M160 0V49M160 151V200M0 100H109M211 100H320"/><path stroke-linejoin="round" d="M177.5 145V127M172 132.5l5.5-5.5 5.5 5.5M208 82.5H190M195.5 77l-5.5 5.5 5.5 5.5"/></g><g stroke-width="2" stroke-linejoin="round"><rect class="sc-o" x="214" y="72.5" width="36" height="20" rx="5"/><rect class="sc-g" x="221" y="75.5" width="7" height="14" rx="1.5" stroke-width="1.5"/><rect class="sc-g" x="242" y="76.5" width="4" height="12" rx="1" stroke-width="1.5"/><rect class="sc-me" x="167.5" y="150" width="20" height="36" rx="5"/><rect class="sc-gm" x="170.5" y="157" width="14" height="7" rx="1.5" stroke-width="1.5"/><rect class="sc-gm" x="171.5" y="178" width="12" height="4" rx="1" stroke-width="1.5"/></g></svg>
+    <p>Mode sombre</p>
+  </div>
+
+  <h2 class="h2" style="margin-top:24px">Règles appliquées (design-research Part 3.4, règle 7)</h2>
+  <ul class="spec">
+    <li>Traits Ink de 2&nbsp;pt (viewBox 320×200, rendu à 350&nbsp;px de large dans l’écran question)&#8239;; aplats Paper.</li>
+    <li>Signal seulement sur «&nbsp;ta&nbsp;» voiture&#8239;; Vitre pour les vitres.</li>
+    <li>Format 16:10. Aucune personne, aucune photo, aucun dégradé, aucune ombre.</li>
+    <li>Aucun panneau ni marquage de priorité au carrefour&#8239;: c’est la situation de l’art. 12.3.1 (priorité de droite).</li>
+    <li>Flèches de direction en trait Ink, pas de couleur&#8239;: la scène reste lisible sans couleur (la voiture «&nbsp;toi&nbsp;» est aussi la seule dont la flèche pointe vers le haut).</li>
+  </ul>
+</div>
+</body>
+</html>

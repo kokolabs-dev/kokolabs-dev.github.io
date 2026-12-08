@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Angle Mort · screens-v1 · frames de design (pas une page publique)</title>
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="frames.css">
+<style>
+  body { display: block; padding: 24px 20px 48px; }
+  .wrap { max-width: 1218px; margin: 0 auto; }
+  .note { color: var(--muted); font-size: 15px; line-height: 1.45; max-width: 720px; margin: 8px 0 0; }
+  ol.frames { margin: 24px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--rule); max-width: 720px; }
+  ol.frames li { display: flex; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--rule); font-size: 16px; line-height: 1.35; }
+  ol.frames .n { font: 500 15px/1.35 var(--mono); color: var(--muted); flex: none; width: 24px; }
+  ol.frames a { color: var(--ink); font-weight: 600; }
+  ol.frames .d { color: var(--muted); font-size: 14px; display: block; }
+  .sheet-grid { display: none; }
+  @media (min-width: 1240px) {
+    .sheet-grid { display: grid; grid-template-columns: repeat(3, 390px); gap: 32px 24px; margin-top: 40px; }
+    .sheet-grid figure { margin: 0; }
+    .sheet-grid figcaption { font: 500 13px/1.3 var(--sans); color: var(--muted); margin-bottom: 6px; }
+    .sheet-grid iframe { display: block; width: 390px; height: 844px; border: 1px solid var(--rule); background: var(--paper); }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1 class="h1 l">Angle Mort · screens-v1</h1>
+  <p class="note">Frames de design statiques pour C16 (permis B théorique, Bruxelles et Wallonie). Données de démo seulement. Ce n’est pas une page publique&#8239;: ne pas intégrer dans <code>operator/pages</code>. Jetons dans <code>tokens.json</code> (même dossier). Polices&#8239;: voir <code>fonts/README.md</code> (tant que les fichiers ne sont pas ajoutés, les captures montrent des polices de secours).</p>
+
+  <ol class="frames">
+    <li><span class="n">01</span><span><a href="01-bienvenue/">Onboarding 1, Bienvenue</a><span class="d">clair · 390×844</span></span></li>
+    <li><span class="n">02</span><span><a href="02-region/">Onboarding 2, Région</a><span class="d">clair · 390×844</span></span></li>
+    <li><span class="n">03</span><span><a href="03-date/">Onboarding 3, Date de l’examen</a><span class="d">clair · 390×844</span></span></li>
+    <li><span class="n">04</span><span><a href="04-premier-pas/">Onboarding 4, Par quoi on commence</a><span class="d">clair · 390×844</span></span></li>
+    <li><span class="n">05</span><span><a href="05-intro-examen/">Feuille d’intro de l’examen blanc</a><span class="d">clair · 390×844</span></span></li>
+    <li><span class="n">06</span><span><a href="06-question/">Question 12/50, chrono à 9&nbsp;s</a><span class="d">clair · 390×844</span></span></li>
+    <li><span class="n">07</span><span><a href="07-question-3-dernieres-s/">Question 12/50, 3 dernières secondes</a><span class="d">clair · 390×844</span></span></li>
+    <li><span class="n">08</span><span><a href="08-question-sombre/">Question 12/50, chrono à 9&nbsp;s</a><span class="d">sombre · 390×844</span></span></li>
+    <li><span class="n">09</span><span><a href="09-question-360/">Question 12/50, chrono à 9&nbsp;s</a><span class="d">clair · 360×800</span></span></li>
+    <li><span class="n">10</span><span><a href="10-resultat-echec/">Résultat, échec 39/50 sur 2 fautes graves</a><span class="d">clair · 390×844</span></span></li>
+    <li><span class="n">11</span><span><a href="11-erreur-detail/">Tes angles morts, détail d’une erreur</a><span class="d">clair · 390×844</span></span></li>
+    <li><span class="n">12</span><span><a href="12-accueil/">Accueil après le premier examen blanc</a><span class="d">clair · 390×844</span></span></li>
+    <li><span class="n">13</span><span><a href="13-paywall/">Paywall, par défaut</a><span class="d">clair · 390×844</span></span></li>
+    <li><span class="n">14</span><span><a href="14-paywall-prix-indisponible/">Paywall, prix non chargé</a><span class="d">clair · 390×844</span></span></li>
+    <li><span class="n">15</span><span><a href="15-paywall-sombre/">Paywall, par défaut</a><span class="d">sombre · 390×844</span></span></li>
+    <li><span class="n">16</span><span><a href="16-reglages-achat/">Réglages &gt; Achat</a><span class="d">clair · 390×844</span></span></li>
+    <li><span class="n">17</span><span><a href="17-scene-priorite-droite/">Illustration&#8239;: priorité de droite</a><span class="d">planche, clair et sombre</span></span></li>
+    <li><span class="n">18</span><span><a href="18-icones/">Icône, 3 concepts à 1024, 180, 60 et 29&nbsp;px</a><span class="d">planche</span></span></li>
+  </ol>
+
+  <div class="sheet-grid" aria-hidden="true">
+    <figure><figcaption>01 Bienvenue</figcaption><iframe src="01-bienvenue/" title="01" tabindex="-1"></iframe></figure>
+    <figure><figcaption>02 Région</figcaption><iframe src="02-region/" title="02" tabindex="-1"></iframe></figure>
+    <figure><figcaption>03 Date</figcaption><iframe src="03-date/" title="03" tabindex="-1"></iframe></figure>
+    <figure><figcaption>04 Par quoi on commence</figcaption><iframe src="04-premier-pas/" title="04" tabindex="-1"></iframe></figure>
+    <figure><figcaption>05 Intro examen</figcaption><iframe src="05-intro-examen/" title="05" tabindex="-1"></iframe></figure>
+    <figure><figcaption>06 Question 9 s</figcaption><iframe src="06-question/" title="06" tabindex="-1"></iframe></figure>
+    <figure><figcaption>07 Question 3 dernières s</figcaption><iframe src="07-question-3-dernieres-s/" title="07" tabindex="-1"></iframe></figure>
+    <figure><figcaption>08 Question sombre</figcaption><iframe src="08-question-sombre/" title="08" tabindex="-1"></iframe></figure>
+    <figure><figcaption>09 Question 360×800</figcaption><iframe src="09-question-360/" title="09" tabindex="-1"></iframe></figure>
+    <figure><figcaption>10 Résultat échec</figcaption><iframe src="10-resultat-echec/" title="10" tabindex="-1"></iframe></figure>
+    <figure><figcaption>11 Détail d’une erreur</figcaption><iframe src="11-erreur-detail/" title="11" tabindex="-1"></iframe></figure>
+    <figure><figcaption>12 Accueil</figcaption><iframe src="12-accueil/" title="12" tabindex="-1"></iframe></figure>
+    <figure><figcaption>13 Paywall</figcaption><iframe src="13-paywall/" title="13" tabindex="-1"></iframe></figure>
+    <figure><figcaption>14 Paywall, prix non chargé</figcaption><iframe src="14-paywall-prix-indisponible/" title="14" tabindex="-1"></iframe></figure>
+    <figure><figcaption>15 Paywall sombre</figcaption><iframe src="15-paywall-sombre/" title="15" tabindex="-1"></iframe></figure>
+    <figure><figcaption>16 Réglages &gt; Achat</figcaption><iframe src="16-reglages-achat/" title="16" tabindex="-1"></iframe></figure>
+  </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>18 Icône · 3 concepts · Angle Mort screens-v1</title>
+<link rel="stylesheet" href="../fonts/fonts.css">
+<link rel="stylesheet" href="../frames.css">
+<style>
+  body { display: block; padding: 24px 20px 48px; }
+  .board { max-width: 1100px; margin: 0 auto; }
+  .note { color: var(--muted); font-size: 15px; line-height: 1.45; margin: 8px 0 24px; max-width: 720px; }
+  section { border-top: 1px solid var(--rule); padding: 24px 0 32px; }
+  .big { max-width: 100%; overflow-x: auto; margin: 16px 0; }
+  .big svg { display: block; width: 1024px; height: 1024px; }
+  .strips { display: flex; flex-wrap: wrap; gap: 16px; }
+  .strip { display: flex; align-items: flex-end; gap: 16px; padding: 16px; border: 1px solid var(--rule); border-radius: 10px; }
+  .strip.on-ink { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+  .strip figure { margin: 0; text-align: center; }
+  .strip figcaption { font: 500 13px/1.2 var(--mono); margin-top: 8px; }
+  .m { display: block; border-radius: 22.37%; overflow: hidden; }
+  .m svg { display: block; width: 100%; height: 100%; }
+  a { color: var(--ink); }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <!-- (a) outline mirror + amber dot: Ink field, Paper outline, Signal dot -->
+    <symbol id="ic-a" viewBox="0 0 1024 1024">
+      <rect width="1024" height="1024" fill="#1B1F2A"/>
+      <g transform="rotate(-8 512 512)">
+        <path d="M770 450L890 510V650L770 610Z" fill="#F6F2E9"/>
+        <rect x="170" y="300" width="600" height="400" rx="140" fill="#1B1F2A" stroke="#F6F2E9" stroke-width="44"/>
+        <circle cx="262" cy="392" r="54" fill="#F2A007"/>
+      </g>
+    </symbol>
+    <!-- (b) filled Vitre mirror + amber dot: Ink field, Vitre mirror, Signal dot -->
+    <symbol id="ic-b" viewBox="0 0 1024 1024">
+      <rect width="1024" height="1024" fill="#1B1F2A"/>
+      <g transform="rotate(-8 512 512)">
+        <path d="M770 450L890 510V650L770 610Z" fill="#C9D6DF"/>
+        <rect x="148" y="278" width="644" height="444" rx="160" fill="#C9D6DF"/>
+        <circle cx="262" cy="392" r="54" fill="#F2A007"/>
+      </g>
+    </symbol>
+    <!-- (c) inverse, test only: Signal field, mirror as an Ink cut-out, the dot shows the field through it -->
+    <symbol id="ic-c" viewBox="0 0 1024 1024">
+      <rect width="1024" height="1024" fill="#F2A007"/>
+      <g transform="rotate(-8 512 512)">
+        <path d="M770 450L890 510V650L770 610Z" fill="#1B1F2A"/>
+        <rect x="148" y="278" width="644" height="444" rx="160" fill="#1B1F2A"/>
+        <circle cx="262" cy="392" r="54" fill="#F2A007"/>
+      </g>
+    </symbol>
+  </defs>
+</svg>
+
+<div class="board">
+  <h1 class="h1">Icône&#8239;: trois concepts du rétroviseur</h1>
+  <p class="note">Design-research Part 3.5&#8239;: un rétroviseur vu depuis le siège du conducteur, incliné de 8°, avec un point Signal (environ 18&nbsp;% de la largeur du miroir) dans l’angle extérieur, «&nbsp;comme quelque chose qu’on vient de remarquer&nbsp;». Trois couleurs au plus, pas de dégradé, pas de reflet, pas de 3D, pas de drapeau, pas de «&nbsp;L&nbsp;», pas de B. Chaque concept&#8239;: l’asset 1024&nbsp;px carré (sans masque, comme livré à l’App Store), puis 180, 60 et 29&nbsp;px avec le masque arrondi d’iOS, sur fond clair et sur fond sombre. <a href="../">Toutes les frames</a></p>
+
+  <section>
+    <h2 class="h2">(a) Contour Paper + point Signal</h2>
+    <div class="big"><svg role="img" aria-label="Concept a, 1024 pixels"><use href="#ic-a"/></svg></div>
+    <div class="strips">
+      <div class="strip"><figure><span class="m" style="width:180px;height:180px"><svg><use href="#ic-a"/></svg></span><figcaption>180</figcaption></figure><figure><span class="m" style="width:60px;height:60px"><svg><use href="#ic-a"/></svg></span><figcaption>60</figcaption></figure><figure><span class="m" style="width:29px;height:29px"><svg><use href="#ic-a"/></svg></span><figcaption>29</figcaption></figure></div>
+      <div class="strip on-ink"><figure><span class="m" style="width:180px;height:180px"><svg><use href="#ic-a"/></svg></span><figcaption>180</figcaption></figure><figure><span class="m" style="width:60px;height:60px"><svg><use href="#ic-a"/></svg></span><figcaption>60</figcaption></figure><figure><span class="m" style="width:29px;height:29px"><svg><use href="#ic-a"/></svg></span><figcaption>29</figcaption></figure></div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="h2">(b) Miroir plein Vitre + point Signal</h2>
+    <div class="big"><svg role="img" aria-label="Concept b, 1024 pixels"><use href="#ic-b"/></svg></div>
+    <div class="strips">
+      <div class="strip"><figure><span class="m" style="width:180px;height:180px"><svg><use href="#ic-b"/></svg></span><figcaption>180</figcaption></figure><figure><span class="m" style="width:60px;height:60px"><svg><use href="#ic-b"/></svg></span><figcaption>60</figcaption></figure><figure><span class="m" style="width:29px;height:29px"><svg><use href="#ic-b"/></svg></span><figcaption>29</figcaption></figure></div>
+      <div class="strip on-ink"><figure><span class="m" style="width:180px;height:180px"><svg><use href="#ic-b"/></svg></span><figcaption>180</figcaption></figure><figure><span class="m" style="width:60px;height:60px"><svg><use href="#ic-b"/></svg></span><figcaption>60</figcaption></figure><figure><span class="m" style="width:29px;height:29px"><svg><use href="#ic-b"/></svg></span><figcaption>29</figcaption></figure></div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="h2">(c) Inverse, pour test seulement&#8239;: miroir découpé dans un champ Signal</h2>
+    <div class="big"><svg role="img" aria-label="Concept c, 1024 pixels"><use href="#ic-c"/></svg></div>
+    <div class="strips">
+      <div class="strip"><figure><span class="m" style="width:180px;height:180px"><svg><use href="#ic-c"/></svg></span><figcaption>180</figcaption></figure><figure><span class="m" style="width:60px;height:60px"><svg><use href="#ic-c"/></svg></span><figcaption>60</figcaption></figure><figure><span class="m" style="width:29px;height:29px"><svg><use href="#ic-c"/></svg></span><figcaption>29</figcaption></figure></div>
+      <div class="strip on-ink"><figure><span class="m" style="width:180px;height:180px"><svg><use href="#ic-c"/></svg></span><figcaption>180</figcaption></figure><figure><span class="m" style="width:60px;height:60px"><svg><use href="#ic-c"/></svg></span><figcaption>60</figcaption></figure><figure><span class="m" style="width:29px;height:29px"><svg><use href="#ic-c"/></svg></span><figcaption>29</figcaption></figure></div>
+    </div>
+  </section>
+</div>
+</body>
+</html>

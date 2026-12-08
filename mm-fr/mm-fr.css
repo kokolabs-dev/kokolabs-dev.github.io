@@ -1,0 +1,21 @@
+/* MishMish FR feature waitlist (/mm-fr/). Uses the shared tokens in /style.css; BRAND.md rules apply. */
+
+/* Feature cards: the "not yet available" label above each title (muted on white, 7.6:1). */
+.status {
+  font-size: var(--fs-small); font-weight: 700; color: var(--muted);
+  margin-bottom: var(--s2);
+}
+
+/* The sign-up panel is a .card.feature; its title is an h2 without the section gap. */
+.card .panel-title { margin-top: 0; }
+
+/* Choice list: whole row is the tap target (>= 44 px). */
+fieldset.choices { margin-top: 0; }
+.choices label {
+  display: flex; align-items: center; gap: var(--s3);
+  min-height: 44px; margin: 0;
+}
+.choices input[type=radio] {
+  flex: none; width: 20px; height: 20px; margin: 0;
+  accent-color: var(--accent);
+}

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#fbf7f0">
+<title>MishMish : deux idées pas encore disponibles, dites-nous laquelle vous voulez | Kokolabs</title>
+<meta name="description" content="Un verset ou un dhikr du jour sur l'écran d'accueil, ou le verrouillage automatique des applis que vous choisissez à l'heure de la prière : ces deux fonctions ne sont pas encore disponibles. Dites-nous laquelle vous voulez et soyez prévenu(e).">
+<link rel="canonical" href="https://kokolabs-dev.github.io/mm-fr/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Kokolabs">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://kokolabs-dev.github.io/mm-fr/">
+<meta property="og:title" content="MishMish : deux idées pas encore disponibles, laquelle voulez-vous ?">
+<meta property="og:description" content="Un verset ou un dhikr du jour sur l'écran d'accueil, ou le verrouillage automatique de vos applis à l'heure de la prière. Pas encore disponibles : être prévenu(e).">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/mm-fr/mm-fr.css">
+</head>
+<body>
+<header class="site"><a class="brand" href="/">Kokolabs</a></header>
+<main>
+  <h1>Deux idées pour MishMish : laquelle voulez-vous ?</h1>
+  <p class="lead">Nous hésitons entre deux fonctions pour MishMish, notre application de suivi des prières. Aucune des deux n'existe encore. Dites-nous laquelle vous utiliseriez et nous vous préviendrons si elle voit le jour. <a href="#inscription">Aller directement à l'inscription</a>.</p>
+
+  <div class="card" id="idee-a">
+    <p class="status">A · Pas encore disponible : être prévenu(e)</p>
+    <h3>Un verset ou un dhikr du jour sur l'écran d'accueil</h3>
+    <p>Un widget pour l'écran d'accueil ou l'écran verrouillé de votre téléphone, qui affiche un verset ou un dhikr différent chaque jour, sans ouvrir l'application.</p>
+    <p class="small">Ce que nous voulons éviter : un widget qui reste bloqué sur le même texte parce qu'il ne se met plus à jour.</p>
+  </div>
+
+  <div class="card" id="idee-b">
+    <p class="status">B · Pas encore disponible : être prévenu(e)</p>
+    <h3>Verrouiller les applis que je choisis à l'heure de la prière, automatiquement</h3>
+    <p>Vous choisissez une fois les applis à mettre en pause (réseaux sociaux, jeux, vidéos…). À l'heure de chaque prière, elles se verrouillent toutes seules, sans que vous ayez à lancer quoi que ce soit.</p>
+    <p class="small">Ce que nous voulons éviter : un verrouillage qui vous enferme. Vous devez toujours pouvoir rouvrir une appli quand vous en avez besoin.</p>
+  </div>
+
+  <div class="card feature" id="inscription">
+    <h2 class="panel-title">Être prévenu(e)</h2>
+    <fieldset class="choices">
+      <legend>Quelle fonction vous intéresse ?</legend>
+      <label><input type="radio" name="mmfr-choice" value="A" data-form-value="A : un verset ou un dhikr du jour sur l'écran d'accueil"> A : le verset ou dhikr du jour sur l'écran d'accueil</label>
+      <label><input type="radio" name="mmfr-choice" value="B" data-form-value="B : verrouiller mes applis à l'heure de la prière, automatiquement"> B : le verrouillage automatique à l'heure de la prière</label>
+      <label><input type="radio" name="mmfr-choice" value="AB" data-form-value="Les deux"> Les deux</label>
+    </fieldset>
+    <p><a class="btn" id="mmfr-cta"
+          data-form=""
+          data-entry-choice=""
+          data-entry-src=""
+          data-body="Bonjour,&#10;&#10;Merci de me prévenir si cette fonction arrive dans MishMish.&#10;&#10;Envisageriez-vous un plan payant pour cette fonction ? (oui / non / ça dépend) :&#10;&#10;Qu'est-ce qui vous la ferait utiliser tous les jours ? (facultatif) :&#10;"
+          href="mailto:ope.kokolabs@gmail.com?subject=mm-fr%20liste%20%5Bchoix%3Dnon-choisi%5D%20%5Bsrc%3Ddirect%5D">M'inscrire pour être prévenu(e)</a></p>
+    <p class="small" id="mmfr-cta-note" data-form-note="Le bouton ouvre un formulaire Google Forms, hébergé par Google, avec votre choix déjà coché.">Le bouton ouvre un e-mail à ope.kokolabs@gmail.com, que vous pouvez relire et compléter avant de l'envoyer.</p>
+    <p class="small">Nous vous demandons votre adresse e-mail, votre choix, si vous envisageriez un plan payant (oui, non ou ça dépend) et, si vous le souhaitez, ce qui vous ferait l'utiliser tous les jours. S'inscrire ne vous engage à rien. Nous utilisons votre adresse uniquement pour vous parler de ces deux fonctions ; écrivez « stop » à ope.kokolabs@gmail.com et nous la supprimons.</p>
+  </div>
+
+  <h2>Ce que MishMish fait aujourd'hui</h2>
+  <div class="card">
+    <p>MishMish : Suivi des prières est une application du créateur de cette page. Sa fiche App Store décrit les horaires de prière locaux, les alertes d'adhan, la direction de la qibla, le suivi des adhkar avec un petit chat pour compagnon, un mode concentration et un blocage d'applis optionnel pendant une session de prière. La fiche ne décrit ni la fonction A ni la fonction B ci-dessus.</p>
+    <p><a id="mm-ios" class="card-link" href="https://apps.apple.com/fr/app/mishmish-suivi-des-pri%C3%A8res/id6788795610?ct=mmfr-direct">Voir MishMish sur l'App Store</a></p>
+  </div>
+
+  <h2>Ce que cette page est, et ce qu'elle n'est pas</h2>
+  <ul class="small">
+    <li>Une liste d'attente pour savoir quelle fonction construire en premier. Rien n'est vendu ici, et aucune date de sortie n'est promise.</li>
+    <li>Si nous construisons l'une de ces fonctions, nous l'annoncerons d'abord aux personnes inscrites.</li>
+    <li>Cette page ne donne aucun avis religieux. Pour la pratique, suivez votre mosquée ou une personne de savoir en qui vous avez confiance.</li>
+    <li>Les informations sur MishMish viennent de sa fiche App Store France (version 1.0.4), vérifiée le 8 décembre 2026.</li>
+  </ul>
+</main>
+<footer class="site">
+  <p>Kokolabs is an independent project by Karim Krayem, Belgium. Contact: <a href="mailto:ope.kokolabs@gmail.com">ope.kokolabs@gmail.com</a>.</p>
+  <p>Kokolabs est un projet indépendant de Karim Krayem, Belgique. Pas de cookies, pas de statistiques, pas de scripts tiers sur cette page. App Store est une marque d'Apple Inc. <a href="/">Accueil Kokolabs</a></p>
+</footer>
+<script src="/mm-fr/mm-fr.js"></script>
+</body>
+</html>

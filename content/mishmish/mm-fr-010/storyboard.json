@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "app": "mishmish",
+  "id": "mm-fr-010",
+  "lang": "fr",
+  "transition": "cut",
+  "notes": "Winter angle (Paris 10 Dec 2026: Dhuhr 12:43, Asr 14:37, Maghrib 16:54, api.aladhan.com method 12). All crops already passed review (fr-004 hook, stills-001 frame-02, fr-008/009 shots 2 and 4, companion). Captions = fragments of the FR App Store description v1.0.4. Not for posting until the contact-sheet review passes.",
+  "brand": {"bg": "#1c1917", "accent": "#c2410c"},
+  "shots": [
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2d/e0/bb/2de0bb75-2504-65da-59a8-37a80f8f72fc/MM-baseline-fr-iphone-01-prayer-times.png/1290x2796bb.jpg",
+      "duration": 2.0,
+      "text": "L'hiver, Asr arrive\ntrop vite ?",
+      "caption_band": "bottom",
+      "hook_visual": "blur",
+      "crop": [0.06, 0.27, 0.94, 0.96]
+    },
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2d/e0/bb/2de0bb75-2504-65da-59a8-37a80f8f72fc/MM-baseline-fr-iphone-01-prayer-times.png/1290x2796bb.jpg",
+      "duration": 2.4,
+      "text": "Les horaires de\nprière de ton lieu",
+      "caption_band": "bottom",
+      "crop": [0.195, 0.385, 0.797, 0.85]
+    },
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2d/e0/bb/2de0bb75-2504-65da-59a8-37a80f8f72fc/MM-baseline-fr-iphone-01-prayer-times.png/1290x2796bb.jpg",
+      "duration": 2.4,
+      "text": "Une alerte à l’heure\nde chaque adhan",
+      "caption_band": "bottom",
+      "crop": [0.06, 0.36, 0.94, 0.96]
+    },
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/c6/53/84c65376-e4e6-03d9-6f6e-128d7969345e/MM-baseline-fr-iphone-06-insights.png/1290x2796bb.jpg",
+      "duration": 2.2,
+      "text": "Note tes\nprières",
+      "caption_band": "bottom",
+      "crop": [0.19, 0.505, 0.80, 0.862]
+    },
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/8b/f4/5d8bf444-295d-03be-b09b-9e408a0e3757/MM-baseline-fr-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "duration": 2.0,
+      "text": "Avec un petit chat\nà tes côtés",
+      "caption_band": "bottom",
+      "crop": [0.1, 0.55, 0.9, 0.815]
+    }
+  ],
+  "end_card": {"app_name": "MishMish", "store_line": "Appli avec abonnement\nApp Store et Google Play", "duration": 2.8},
+  "music": null,
+  "_tracking": {
+    "ct": "tiktok-mm-fr-010",
+    "src": "tiktok-mm-fr-010",
+    "link": "https://apps.apple.com/fr/app/apple-store/id6788795610?pt={PROVIDER_TOKEN}&ct=tiktok-mm-fr-010&mt=8",
+    "account": "tiktok:@mishmish548"
+  }
+}

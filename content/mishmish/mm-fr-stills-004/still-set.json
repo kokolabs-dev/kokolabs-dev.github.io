@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "app": "mishmish",
+  "id": "mm-fr-stills-004",
+  "lang": "fr",
+  "notes": "Ramadan-prep carousel. Frames 01-04 reuse crops that passed the stills-001 r3 look-review; frame 05 uses the unreviewed fr-007 adhkar crop (drop it if it fails).",
+  "brand": {"bg": "#1c1917", "accent": "#c2410c"},
+  "footer": "Appli avec abonnement",
+  "sizes": ["appstore", "carousel916"],
+  "_tracking": {
+    "ct": "tiktok-mm-fr-stills-004",
+    "app_store": "https://apps.apple.com/fr/app/apple-store/id6788795610?pt={PROVIDER_TOKEN}&ct=tiktok-mm-fr-stills-004&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.sahar.app&hl=fr&utm_source=tiktok&utm_medium=social&utm_campaign=mm-fr-stills-004&utm_content=tiktok-mm-fr-stills-004",
+    "account": "tiktok:@mishmish548"
+  }
+}

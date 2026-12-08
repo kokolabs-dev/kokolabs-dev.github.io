@@ -1,0 +1,2940 @@
+{
+  "base": "http://127.0.0.1:8000/",
+  "pages": [
+    {
+      "page": "/",
+      "viewport": "desktop",
+      "console": [],
+      "pageErrors": [],
+      "failed": [],
+      "overflowPx": 0,
+      "screenshots": [
+        "home__desktop.png"
+      ]
+    },
+    {
+      "page": "/",
+      "viewport": "mobile",
+      "console": [],
+      "pageErrors": [],
+      "failed": [],
+      "overflowPx": 0,
+      "screenshots": [
+        "home__mobile.png"
+      ]
+    },
+    {
+      "page": "/c11/",
+      "viewport": "desktop",
+      "console": [],
+      "pageErrors": [],
+      "failed": [],
+      "overflowPx": 0,
+      "screenshots": [
+        "c11__desktop.png",
+        "c11__desktop__results.png"
+      ]
+    },
+    {
+      "page": "/c11/",
+      "viewport": "mobile",
+      "console": [],
+      "pageErrors": [],
+      "failed": [],
+      "overflowPx": 0,
+      "screenshots": [
+        "c11__mobile.png",
+        "c11__mobile__results.png"
+      ]
+    },
+    {
+      "page": "/c16/",
+      "viewport": "desktop",
+      "console": [],
+      "pageErrors": [],
+      "failed": [],
+      "overflowPx": 0,
+      "screenshots": [
+        "c16__desktop.png"
+      ]
+    },
+    {
+      "page": "/c16/",
+      "viewport": "mobile",
+      "console": [],
+      "pageErrors": [],
+      "failed": [],
+      "overflowPx": 0,
+      "screenshots": [
+        "c16__mobile.png"
+      ]
+    },
+    {
+      "page": "/c16/screens-v1/",
+      "viewport": "desktop",
+      "console": [
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)"
+      ],
+      "pageErrors": [],
+      "failed": [
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: net::ERR_ABORTED"
+      ],
+      "overflowPx": 0,
+      "screenshots": [
+        "c16-screens-v1__desktop.png"
+      ]
+    },
+    {
+      "page": "/c16/screens-v1/",
+      "viewport": "mobile",
+      "console": [
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)"
+      ],
+      "pageErrors": [],
+      "failed": [
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: net::ERR_ABORTED"
+      ],
+      "overflowPx": 0,
+      "screenshots": [
+        "c16-screens-v1__mobile.png"
+      ]
+    },
+    {
+      "page": "/c16/screens-v1/01-bienvenue/",
+      "viewport": "desktop",
+      "console": [
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)"
+      ],
+      "pageErrors": [],
+      "failed": [
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: net::ERR_ABORTED"
+      ],
+      "overflowPx": 0,
+      "screenshots": [
+        "c16-screens-v1-01-bienvenue__desktop.png"
+      ]
+    },
+    {
+      "page": "/c16/screens-v1/01-bienvenue/",
+      "viewport": "mobile",
+      "console": [
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)"
+      ],
+      "pageErrors": [],
+      "failed": [
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: net::ERR_ABORTED"
+      ],
+      "overflowPx": 0,
+      "screenshots": [
+        "c16-screens-v1-01-bienvenue__mobile.png"
+      ]
+    },
+    {
+      "page": "/c16/screens-v1/02-region/",
+      "viewport": "desktop",
+      "console": [
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)"
+      ],
+      "pageErrors": [],
+      "failed": [
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: net::ERR_ABORTED"
+      ],
+      "overflowPx": 0,
+      "screenshots": [
+        "c16-screens-v1-02-region__desktop.png"
+      ]
+    },
+    {
+      "page": "/c16/screens-v1/02-region/",
+      "viewport": "mobile",
+      "console": [
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)"
+      ],
+      "pageErrors": [],
+      "failed": [
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: net::ERR_ABORTED"
+      ],
+      "overflowPx": 0,
+      "screenshots": [
+        "c16-screens-v1-02-region__mobile.png"
+      ]
+    },
+    {
+      "page": "/c16/screens-v1/03-date/",
+      "viewport": "desktop",
+      "console": [
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)"
+      ],
+      "pageErrors": [],
+      "failed": [
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: net::ERR_ABORTED"
+      ],
+      "overflowPx": 0,
+      "screenshots": [
+        "c16-screens-v1-03-date__desktop.png"
+      ]
+    },
+    {
+      "page": "/c16/screens-v1/03-date/",
+      "viewport": "mobile",
+      "console": [
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)"
+      ],
+      "pageErrors": [],
+      "failed": [
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: net::ERR_ABORTED"
+      ],
+      "overflowPx": 0,
+      "screenshots": [
+        "c16-screens-v1-03-date__mobile.png"
+      ]
+    },
+    {
+      "page": "/c16/screens-v1/04-premier-pas/",
+      "viewport": "desktop",
+      "console": [
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)"
+      ],
+      "pageErrors": [],
+      "failed": [
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: net::ERR_ABORTED"
+      ],
+      "overflowPx": 0,
+      "screenshots": [
+        "c16-screens-v1-04-premier-pas__desktop.png"
+      ]
+    },
+    {
+      "page": "/c16/screens-v1/04-premier-pas/",
+      "viewport": "mobile",
+      "console": [
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)"
+      ],
+      "pageErrors": [],
+      "failed": [
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED"
+      ],
+      "overflowPx": 0,
+      "screenshots": [
+        "c16-screens-v1-04-premier-pas__mobile.png"
+      ]
+    },
+    {
+      "page": "/c16/screens-v1/05-intro-examen/",
+      "viewport": "desktop",
+      "console": [
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)"
+      ],
+      "pageErrors": [],
+      "failed": [
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: net::ERR_ABORTED"
+      ],
+      "overflowPx": 0,
+      "screenshots": [
+        "c16-screens-v1-05-intro-examen__desktop.png"
+      ]
+    },
+    {
+      "page": "/c16/screens-v1/05-intro-examen/",
+      "viewport": "mobile",
+      "console": [
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)"
+      ],
+      "pageErrors": [],
+      "failed": [
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: net::ERR_ABORTED"
+      ],
+      "overflowPx": 0,
+      "screenshots": [
+        "c16-screens-v1-05-intro-examen__mobile.png"
+      ]
+    },
+    {
+      "page": "/c16/screens-v1/06-question/",
+      "viewport": "desktop",
+      "console": [
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)"
+      ],
+      "pageErrors": [],
+      "failed": [
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: net::ERR_ABORTED"
+      ],
+      "overflowPx": 0,
+      "screenshots": [
+        "c16-screens-v1-06-question__desktop.png"
+      ]
+    },
+    {
+      "page": "/c16/screens-v1/06-question/",
+      "viewport": "mobile",
+      "console": [
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)"
+      ],
+      "pageErrors": [],
+      "failed": [
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: net::ERR_ABORTED"
+      ],
+      "overflowPx": 0,
+      "screenshots": [
+        "c16-screens-v1-06-question__mobile.png"
+      ]
+    },
+    {
+      "page": "/c16/screens-v1/07-question-3-dernieres-s/",
+      "viewport": "desktop",
+      "console": [
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)"
+      ],
+      "pageErrors": [],
+      "failed": [
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED"
+      ],
+      "overflowPx": 0,
+      "screenshots": [
+        "c16-screens-v1-07-question-3-dernieres-s__desktop.png"
+      ]
+    },
+    {
+      "page": "/c16/screens-v1/07-question-3-dernieres-s/",
+      "viewport": "mobile",
+      "console": [
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)"
+      ],
+      "pageErrors": [],
+      "failed": [
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: net::ERR_ABORTED"
+      ],
+      "overflowPx": 0,
+      "screenshots": [
+        "c16-screens-v1-07-question-3-dernieres-s__mobile.png"
+      ]
+    },
+    {
+      "page": "/c16/screens-v1/08-question-sombre/",
+      "viewport": "desktop",
+      "console": [
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)"
+      ],
+      "pageErrors": [],
+      "failed": [
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED"
+      ],
+      "overflowPx": 0,
+      "screenshots": [
+        "c16-screens-v1-08-question-sombre__desktop.png"
+      ]
+    },
+    {
+      "page": "/c16/screens-v1/08-question-sombre/",
+      "viewport": "mobile",
+      "console": [
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)"
+      ],
+      "pageErrors": [],
+      "failed": [
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED"
+      ],
+      "overflowPx": 0,
+      "screenshots": [
+        "c16-screens-v1-08-question-sombre__mobile.png"
+      ]
+    },
+    {
+      "page": "/c16/screens-v1/09-question-360/",
+      "viewport": "desktop",
+      "console": [
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)"
+      ],
+      "pageErrors": [],
+      "failed": [
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: net::ERR_ABORTED"
+      ],
+      "overflowPx": 0,
+      "screenshots": [
+        "c16-screens-v1-09-question-360__desktop.png"
+      ]
+    },
+    {
+      "page": "/c16/screens-v1/09-question-360/",
+      "viewport": "mobile",
+      "console": [
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)"
+      ],
+      "pageErrors": [],
+      "failed": [
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: net::ERR_ABORTED"
+      ],
+      "overflowPx": 0,
+      "screenshots": [
+        "c16-screens-v1-09-question-360__mobile.png"
+      ]
+    },
+    {
+      "page": "/c16/screens-v1/10-resultat-echec/",
+      "viewport": "desktop",
+      "console": [
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)"
+      ],
+      "pageErrors": [],
+      "failed": [
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: net::ERR_ABORTED"
+      ],
+      "overflowPx": 0,
+      "screenshots": [
+        "c16-screens-v1-10-resultat-echec__desktop.png"
+      ]
+    },
+    {
+      "page": "/c16/screens-v1/10-resultat-echec/",
+      "viewport": "mobile",
+      "console": [
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)"
+      ],
+      "pageErrors": [],
+      "failed": [
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: net::ERR_ABORTED"
+      ],
+      "overflowPx": 0,
+      "screenshots": [
+        "c16-screens-v1-10-resultat-echec__mobile.png"
+      ]
+    },
+    {
+      "page": "/c16/screens-v1/11-erreur-detail/",
+      "viewport": "desktop",
+      "console": [
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)"
+      ],
+      "pageErrors": [],
+      "failed": [
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED"
+      ],
+      "overflowPx": 0,
+      "screenshots": [
+        "c16-screens-v1-11-erreur-detail__desktop.png"
+      ]
+    },
+    {
+      "page": "/c16/screens-v1/11-erreur-detail/",
+      "viewport": "mobile",
+      "console": [
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)"
+      ],
+      "pageErrors": [],
+      "failed": [
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: net::ERR_ABORTED"
+      ],
+      "overflowPx": 0,
+      "screenshots": [
+        "c16-screens-v1-11-erreur-detail__mobile.png"
+      ]
+    },
+    {
+      "page": "/c16/screens-v1/12-accueil/",
+      "viewport": "desktop",
+      "console": [
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)"
+      ],
+      "pageErrors": [],
+      "failed": [
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: net::ERR_ABORTED"
+      ],
+      "overflowPx": 0,
+      "screenshots": [
+        "c16-screens-v1-12-accueil__desktop.png"
+      ]
+    },
+    {
+      "page": "/c16/screens-v1/12-accueil/",
+      "viewport": "mobile",
+      "console": [
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)"
+      ],
+      "pageErrors": [],
+      "failed": [
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: net::ERR_ABORTED"
+      ],
+      "overflowPx": 0,
+      "screenshots": [
+        "c16-screens-v1-12-accueil__mobile.png"
+      ]
+    },
+    {
+      "page": "/c16/screens-v1/13-paywall/",
+      "viewport": "desktop",
+      "console": [
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)"
+      ],
+      "pageErrors": [],
+      "failed": [
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: net::ERR_ABORTED"
+      ],
+      "overflowPx": 0,
+      "screenshots": [
+        "c16-screens-v1-13-paywall__desktop.png"
+      ]
+    },
+    {
+      "page": "/c16/screens-v1/13-paywall/",
+      "viewport": "mobile",
+      "console": [
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)"
+      ],
+      "pageErrors": [],
+      "failed": [
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: net::ERR_ABORTED"
+      ],
+      "overflowPx": 0,
+      "screenshots": [
+        "c16-screens-v1-13-paywall__mobile.png"
+      ]
+    },
+    {
+      "page": "/c16/screens-v1/14-paywall-prix-indisponible/",
+      "viewport": "desktop",
+      "console": [
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)"
+      ],
+      "pageErrors": [],
+      "failed": [
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: net::ERR_ABORTED"
+      ],
+      "overflowPx": 0,
+      "screenshots": [
+        "c16-screens-v1-14-paywall-prix-indisponible__desktop.png"
+      ]
+    },
+    {
+      "page": "/c16/screens-v1/14-paywall-prix-indisponible/",
+      "viewport": "mobile",
+      "console": [
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)"
+      ],
+      "pageErrors": [],
+      "failed": [
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED"
+      ],
+      "overflowPx": 0,
+      "screenshots": [
+        "c16-screens-v1-14-paywall-prix-indisponible__mobile.png"
+      ]
+    },
+    {
+      "page": "/c16/screens-v1/15-paywall-sombre/",
+      "viewport": "desktop",
+      "console": [
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)"
+      ],
+      "pageErrors": [],
+      "failed": [
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: net::ERR_ABORTED"
+      ],
+      "overflowPx": 0,
+      "screenshots": [
+        "c16-screens-v1-15-paywall-sombre__desktop.png"
+      ]
+    },
+    {
+      "page": "/c16/screens-v1/15-paywall-sombre/",
+      "viewport": "mobile",
+      "console": [
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)"
+      ],
+      "pageErrors": [],
+      "failed": [
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: net::ERR_ABORTED"
+      ],
+      "overflowPx": 0,
+      "screenshots": [
+        "c16-screens-v1-15-paywall-sombre__mobile.png"
+      ]
+    },
+    {
+      "page": "/c16/screens-v1/16-reglages-achat/",
+      "viewport": "desktop",
+      "console": [
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)"
+      ],
+      "pageErrors": [],
+      "failed": [
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: net::ERR_ABORTED"
+      ],
+      "overflowPx": 0,
+      "screenshots": [
+        "c16-screens-v1-16-reglages-achat__desktop.png"
+      ]
+    },
+    {
+      "page": "/c16/screens-v1/16-reglages-achat/",
+      "viewport": "mobile",
+      "console": [
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)"
+      ],
+      "pageErrors": [],
+      "failed": [
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: net::ERR_ABORTED"
+      ],
+      "overflowPx": 0,
+      "screenshots": [
+        "c16-screens-v1-16-reglages-achat__mobile.png"
+      ]
+    },
+    {
+      "page": "/c16/screens-v1/17-scene-priorite-droite/",
+      "viewport": "desktop",
+      "console": [
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)"
+      ],
+      "pageErrors": [],
+      "failed": [
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED"
+      ],
+      "overflowPx": 0,
+      "screenshots": [
+        "c16-screens-v1-17-scene-priorite-droite__desktop.png"
+      ]
+    },
+    {
+      "page": "/c16/screens-v1/17-scene-priorite-droite/",
+      "viewport": "mobile",
+      "console": [
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)"
+      ],
+      "pageErrors": [],
+      "failed": [
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: net::ERR_ABORTED"
+      ],
+      "overflowPx": 0,
+      "screenshots": [
+        "c16-screens-v1-17-scene-priorite-droite__mobile.png"
+      ]
+    },
+    {
+      "page": "/c16/screens-v1/18-icones/",
+      "viewport": "desktop",
+      "console": [
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)"
+      ],
+      "pageErrors": [],
+      "failed": [
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: net::ERR_ABORTED"
+      ],
+      "overflowPx": 0,
+      "screenshots": [
+        "c16-screens-v1-18-icones__desktop.png"
+      ]
+    },
+    {
+      "page": "/c16/screens-v1/18-icones/",
+      "viewport": "mobile",
+      "console": [
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)",
+        "Failed to load resource: the server responded with a status of 404 (File not found)"
+      ],
+      "pageErrors": [],
+      "failed": [
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: net::ERR_ABORTED",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404",
+        "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED"
+      ],
+      "overflowPx": 0,
+      "screenshots": [
+        "c16-screens-v1-18-icones__mobile.png"
+      ]
+    },
+    {
+      "page": "/c20/",
+      "viewport": "desktop",
+      "console": [],
+      "pageErrors": [],
+      "failed": [],
+      "overflowPx": 0,
+      "screenshots": [
+        "c20__desktop.png"
+      ]
+    },
+    {
+      "page": "/c20/",
+      "viewport": "mobile",
+      "console": [],
+      "pageErrors": [],
+      "failed": [],
+      "overflowPx": 0,
+      "screenshots": [
+        "c20__mobile.png"
+      ]
+    },
+    {
+      "page": "/c21/",
+      "viewport": "desktop",
+      "console": [],
+      "pageErrors": [],
+      "failed": [],
+      "overflowPx": 0,
+      "screenshots": [
+        "c21__desktop.png"
+      ]
+    },
+    {
+      "page": "/c21/",
+      "viewport": "mobile",
+      "console": [],
+      "pageErrors": [],
+      "failed": [],
+      "overflowPx": 0,
+      "screenshots": [
+        "c21__mobile.png"
+      ]
+    },
+    {
+      "page": "/c23/",
+      "viewport": "desktop",
+      "console": [],
+      "pageErrors": [],
+      "failed": [],
+      "overflowPx": 0,
+      "screenshots": [
+        "c23__desktop.png"
+      ]
+    },
+    {
+      "page": "/c23/",
+      "viewport": "mobile",
+      "console": [],
+      "pageErrors": [],
+      "failed": [],
+      "overflowPx": 0,
+      "screenshots": [
+        "c23__mobile.png"
+      ]
+    },
+    {
+      "page": "/c5/",
+      "viewport": "desktop",
+      "console": [],
+      "pageErrors": [],
+      "failed": [],
+      "overflowPx": 0,
+      "screenshots": [
+        "c5__desktop.png"
+      ]
+    },
+    {
+      "page": "/c5/",
+      "viewport": "mobile",
+      "console": [],
+      "pageErrors": [],
+      "failed": [],
+      "overflowPx": 0,
+      "screenshots": [
+        "c5__mobile.png"
+      ]
+    },
+    {
+      "page": "/c5/ar/",
+      "viewport": "desktop",
+      "console": [],
+      "pageErrors": [],
+      "failed": [],
+      "overflowPx": 0,
+      "screenshots": [
+        "c5-ar__desktop.png"
+      ]
+    },
+    {
+      "page": "/c5/ar/",
+      "viewport": "mobile",
+      "console": [],
+      "pageErrors": [],
+      "failed": [],
+      "overflowPx": 0,
+      "screenshots": [
+        "c5-ar__mobile.png"
+      ]
+    },
+    {
+      "page": "/c5/fr/",
+      "viewport": "desktop",
+      "console": [],
+      "pageErrors": [],
+      "failed": [],
+      "overflowPx": 0,
+      "screenshots": [
+        "c5-fr__desktop.png"
+      ]
+    },
+    {
+      "page": "/c5/fr/",
+      "viewport": "mobile",
+      "console": [],
+      "pageErrors": [],
+      "failed": [],
+      "overflowPx": 0,
+      "screenshots": [
+        "c5-fr__mobile.png"
+      ]
+    },
+    {
+      "page": "/cs-january/",
+      "viewport": "desktop",
+      "console": [],
+      "pageErrors": [],
+      "failed": [],
+      "overflowPx": 0,
+      "screenshots": [
+        "cs-january__desktop.png"
+      ]
+    },
+    {
+      "page": "/cs-january/",
+      "viewport": "mobile",
+      "console": [],
+      "pageErrors": [],
+      "failed": [],
+      "overflowPx": 0,
+      "screenshots": [
+        "cs-january__mobile.png"
+      ]
+    },
+    {
+      "page": "/cs-january/fr/",
+      "viewport": "desktop",
+      "console": [],
+      "pageErrors": [],
+      "failed": [],
+      "overflowPx": 0,
+      "screenshots": [
+        "cs-january-fr__desktop.png"
+      ]
+    },
+    {
+      "page": "/cs-january/fr/",
+      "viewport": "mobile",
+      "console": [],
+      "pageErrors": [],
+      "failed": [],
+      "overflowPx": 0,
+      "screenshots": [
+        "cs-january-fr__mobile.png"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "href": "/",
+      "from": "/, /c11/, /c16/, /c20/, /c21/, /c23/, /c5/, /c5/ar/, /c5/fr/, /cs-january/, /cs-january/fr/",
+      "status": 200,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "href": "/c11/",
+      "from": "/, /c21/, /c23/",
+      "status": 200,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "href": "/c16/",
+      "from": "/",
+      "status": 200,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "href": "/c16/screens-v1/",
+      "from": "/c16/screens-v1/01-bienvenue/, /c16/screens-v1/02-region/, /c16/screens-v1/03-date/, /c16/screens-v1/04-premier-pas/, /c16/screens-v1/05-intro-examen/, /c16/screens-v1/06-question/, /c16/screens-v1/07-question-3-dernieres-s/, /c16/screens-v1/08-question-sombre/, /c16/screens-v1/09-question-360/, /c16/screens-v1/10-resultat-echec/, /c16/screens-v1/11-erreur-detail/, /c16/screens-v1/12-accueil/, /c16/screens-v1/13-paywall/, /c16/screens-v1/14-paywall-prix-indisponible/, /c16/screens-v1/15-paywall-sombre/, /c16/screens-v1/16-reglages-achat/, /c16/screens-v1/17-scene-priorite-droite/, /c16/screens-v1/18-icones/",
+      "status": 200,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "href": "/c16/screens-v1/01-bienvenue/",
+      "from": "/c16/screens-v1/",
+      "status": 200,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "href": "/c16/screens-v1/02-region/",
+      "from": "/c16/screens-v1/",
+      "status": 200,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "href": "/c16/screens-v1/03-date/",
+      "from": "/c16/screens-v1/",
+      "status": 200,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "href": "/c16/screens-v1/04-premier-pas/",
+      "from": "/c16/screens-v1/",
+      "status": 200,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "href": "/c16/screens-v1/05-intro-examen/",
+      "from": "/c16/screens-v1/",
+      "status": 200,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "href": "/c16/screens-v1/06-question/",
+      "from": "/c16/screens-v1/",
+      "status": 200,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "href": "/c16/screens-v1/07-question-3-dernieres-s/",
+      "from": "/c16/screens-v1/",
+      "status": 200,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "href": "/c16/screens-v1/08-question-sombre/",
+      "from": "/c16/screens-v1/",
+      "status": 200,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "href": "/c16/screens-v1/09-question-360/",
+      "from": "/c16/screens-v1/",
+      "status": 200,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "href": "/c16/screens-v1/10-resultat-echec/",
+      "from": "/c16/screens-v1/",
+      "status": 200,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "href": "/c16/screens-v1/11-erreur-detail/",
+      "from": "/c16/screens-v1/",
+      "status": 200,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "href": "/c16/screens-v1/12-accueil/",
+      "from": "/c16/screens-v1/",
+      "status": 200,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "href": "/c16/screens-v1/13-paywall/",
+      "from": "/c16/screens-v1/",
+      "status": 200,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "href": "/c16/screens-v1/14-paywall-prix-indisponible/",
+      "from": "/c16/screens-v1/",
+      "status": 200,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "href": "/c16/screens-v1/15-paywall-sombre/",
+      "from": "/c16/screens-v1/",
+      "status": 200,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "href": "/c16/screens-v1/16-reglages-achat/",
+      "from": "/c16/screens-v1/",
+      "status": 200,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "href": "/c16/screens-v1/17-scene-priorite-droite/",
+      "from": "/c16/screens-v1/",
+      "status": 200,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "href": "/c16/screens-v1/18-icones/",
+      "from": "/c16/screens-v1/",
+      "status": 200,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "href": "/c20/#english",
+      "from": "/c20/",
+      "status": 200,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "href": "/c20/#over-de-test",
+      "from": "/c20/",
+      "status": 200,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "href": "/c20/#sleutel",
+      "from": "/c20/",
+      "status": 200,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "href": "/c20/",
+      "from": "/",
+      "status": 200,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "href": "/c21/#applies",
+      "from": "/c21/",
+      "status": 200,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "href": "/c21/#builder",
+      "from": "/c21/",
+      "status": 200,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "href": "/c21/#rules",
+      "from": "/c21/",
+      "status": 200,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "href": "/c21/#tracker",
+      "from": "/c21/",
+      "status": 200,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "href": "/c21/",
+      "from": "/, /c11/, /c23/",
+      "status": 200,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "href": "/c23/",
+      "from": "/",
+      "status": 200,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "href": "/c5/",
+      "from": "/, /c5/, /c5/ar/, /c5/fr/",
+      "status": 200,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "href": "/c5/ar/",
+      "from": "/, /c5/, /c5/ar/, /c5/fr/",
+      "status": 200,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "href": "/c5/fr/",
+      "from": "/, /c5/, /c5/ar/, /c5/fr/",
+      "status": 200,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "href": "/cs-january/",
+      "from": "/cs-january/, /cs-january/fr/",
+      "status": 200,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "href": "/cs-january/fr/",
+      "from": "/cs-january/, /cs-january/fr/",
+      "status": 200,
+      "ok": true,
+      "note": ""
+    }
+  ],
+  "external": [
+    {
+      "href": "https://apps.apple.com/app/cleanstreak-sober-reboot/id6759622418?ct=cs-jan27-web-en",
+      "from": "/cs-january/"
+    },
+    {
+      "href": "https://apps.apple.com/app/cleanstreak-sober-reboot/id6759622418?ct=cs-jan27-web-fr",
+      "from": "/cs-january/fr/"
+    },
+    {
+      "href": "https://apps.apple.com/app/mishmish-prayer-tracker/id6788795610?ct=c5-direct",
+      "from": "/c5/, /c5/ar/, /c5/fr/"
+    },
+    {
+      "href": "https://apps.apple.com/us/app/cleanstreak-sober-reboot/id6759622418",
+      "from": "/"
+    },
+    {
+      "href": "https://apps.apple.com/us/app/mishmish-prayer-tracker/id6788795610",
+      "from": "/"
+    },
+    {
+      "href": "https://be.brussels/fr/transport-mobilite/permis-de-conduire-et-immatriculation/obtenir-son-permis/formation-la-conduite-et-examens-pour-le-permis-de-conduire-b",
+      "from": "/c16/"
+    },
+    {
+      "href": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB2420",
+      "from": "/c23/"
+    },
+    {
+      "href": "https://codex.vlaanderen.be/PrintDocument.ashx?id=1026683",
+      "from": "/c20/"
+    },
+    {
+      "href": "https://dev.to/tizoc_araujo_3cd9fb67191f/google-play-personal-account-vs-organization-account-does-the-12-tester-rule-apply-to-you-242n",
+      "from": "/c21/"
+    },
+    {
+      "href": "https://developer.android.com/developer-verification",
+      "from": "/c11/"
+    },
+    {
+      "href": "https://developer.android.com/distribute/age-appropriate-experiences/regional-protections",
+      "from": "/c11/, /c23/"
+    },
+    {
+      "href": "https://developer.android.com/google/play/age-signals/overview",
+      "from": "/c23/"
+    },
+    {
+      "href": "https://developer.android.com/google/play/billing/deprecation-faq",
+      "from": "/c11/"
+    },
+    {
+      "href": "https://developer.android.com/google/play/requirements/target-sdk",
+      "from": "/c11/"
+    },
+    {
+      "href": "https://developer.android.com/guide/practices/page-sizes",
+      "from": "/c11/"
+    },
+    {
+      "href": "https://developer.apple.com/news/?id=f5zj08ey",
+      "from": "/c23/"
+    },
+    {
+      "href": "https://developer.apple.com/news/?id=sg176nne",
+      "from": "/c23/"
+    },
+    {
+      "href": "https://developer.apple.com/support/age-assurance",
+      "from": "/c23/"
+    },
+    {
+      "href": "https://fkks.com/?passle-post=102o301",
+      "from": "/c23/"
+    },
+    {
+      "href": "https://gulfnews.com/uae/when-will-ramadan-2027-begin-uae-astronomers-share-latest-moon-sighting-forecasts-1.500705567",
+      "from": "/c5/, /c5/ar/, /c5/fr/"
+    },
+    {
+      "href": "https://integratie-inburgering.be/nl/wat-kunnen-we-voor-jou-doen/inburgeringstraject-en-cursus-maatschappelijke-orientatie/inburgeringstraject",
+      "from": "/c20/"
+    },
+    {
+      "href": "https://le.utah.gov/xcode/Title13/Chapter76/C13-76-S201_2026031820260318.html",
+      "from": "/c23/"
+    },
+    {
+      "href": "https://le.utah.gov/xcode/Title13/Chapter76/C13-76-S202_2026031820260318.html",
+      "from": "/c23/"
+    },
+    {
+      "href": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1043",
+      "from": "/c23/"
+    },
+    {
+      "href": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1856",
+      "from": "/c23/"
+    },
+    {
+      "href": "https://mobilit.belgium.be/fr/route/conduire/code-de-la-voie-publique",
+      "from": "/c16/"
+    },
+    {
+      "href": "https://natlawreview.com/article/california-introduces-new-age-verification-requirements-software-applications",
+      "from": "/c23/"
+    },
+    {
+      "href": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dkokolabs%26utm_medium%3Dweb%26utm_campaign%3Dc5-planner%26utm_content%3Ddirect",
+      "from": "/c5/, /c5/ar/, /c5/fr/"
+    },
+    {
+      "href": "https://play.google.com/store/apps/details?id=com.sahar.app",
+      "from": "/"
+    },
+    {
+      "href": "https://support.google.com/googleplay/android-developer/answer/14151465",
+      "from": "/c21/"
+    },
+    {
+      "href": "https://support.google.com/googleplay/android-developer/answer/16569691",
+      "from": "/c23/"
+    },
+    {
+      "href": "https://wallex.wallonie.be/fr/contents/acts/3/3903.html",
+      "from": "/c16/"
+    },
+    {
+      "href": "https://wallex.wallonie.be/sites/wallex/contents/acts/11/11131.html",
+      "from": "/c16/"
+    },
+    {
+      "href": "https://www.112.be/nl",
+      "from": "/c20/"
+    },
+    {
+      "href": "https://www.ca5.uscourts.gov/opinions/pub/25/25-51073-CV0.pdf",
+      "from": "/c23/"
+    },
+    {
+      "href": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+      "from": "/c16/"
+    },
+    {
+      "href": "https://www.govbuddy.com/california/bills/ab-1856/",
+      "from": "/c23/"
+    },
+    {
+      "href": "https://www.hildecrevits.be/vanaf_februari_2026_gaat_lat_voor_cursus_maatschappelijke_ori_ntatie_omhoog",
+      "from": "/c20/"
+    },
+    {
+      "href": "https://www.khaleejtimes.com/uae/ramadan-eid-al-fitr-eid-al-adha-2027-likely-dates",
+      "from": "/c5/, /c5/ar/, /c5/fr/"
+    },
+    {
+      "href": "https://www.legis.la.gov/Legis/Law.aspx?d=1428944",
+      "from": "/c23/"
+    },
+    {
+      "href": "https://www.legis.la.gov/Legis/Law.aspx?d=1428945",
+      "from": "/c23/"
+    },
+    {
+      "href": "https://www.legis.la.gov/legis/BillInfo.aspx?i=251085",
+      "from": "/c23/"
+    },
+    {
+      "href": "https://www.supremecourt.gov/docket/docketfiles/html/public/25A1390.html",
+      "from": "/c23/"
+    },
+    {
+      "href": "https://www.vlaanderen.be/en/guidance-for-newcomers-civic-integration-path",
+      "from": "/c20/"
+    },
+    {
+      "href": "https://www.vlaanderen.be/en/studying/compulsory-education",
+      "from": "/c20/"
+    },
+    {
+      "href": "https://www.vreemdelingenrecht.be/thema/inburgering/inburgering-in-vlaanderen/verplichting-tot-inburgering-in-vlaanderen/wie-is-in-vlaanderen-verplicht-tot-inburgering",
+      "from": "/c20/"
+    },
+    {
+      "href": "https://www.wallonie.be/fr/demarches/passer-le-permis-de-conduire-theorique-categorie-b",
+      "from": "/c16/"
+    },
+    {
+      "href": "https://www.zakat.org/when-is-ramadan-2027-1",
+      "from": "/c5/, /c5/ar/, /c5/fr/"
+    }
+  ],
+  "findings": [
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/ @ desktop",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/ @ desktop",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/ @ desktop",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/ @ desktop",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/ @ desktop",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/ @ desktop",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/ @ desktop",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/ @ desktop",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/ @ desktop",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/ @ mobile",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/ @ mobile",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/ @ mobile",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/01-bienvenue/ @ desktop",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/01-bienvenue/ @ desktop",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/01-bienvenue/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/01-bienvenue/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/01-bienvenue/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/01-bienvenue/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/01-bienvenue/ @ mobile",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/01-bienvenue/ @ mobile",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/01-bienvenue/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/01-bienvenue/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/01-bienvenue/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/01-bienvenue/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/02-region/ @ desktop",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/02-region/ @ desktop",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/02-region/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/02-region/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/02-region/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/02-region/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/02-region/ @ mobile",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/02-region/ @ mobile",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/02-region/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/02-region/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/02-region/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/02-region/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/03-date/ @ desktop",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/03-date/ @ desktop",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/03-date/ @ desktop",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/03-date/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/03-date/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/03-date/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/03-date/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/03-date/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/03-date/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/03-date/ @ mobile",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/03-date/ @ mobile",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/03-date/ @ mobile",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/03-date/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/03-date/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/03-date/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/03-date/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/03-date/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/03-date/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/04-premier-pas/ @ desktop",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/04-premier-pas/ @ desktop",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/04-premier-pas/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/04-premier-pas/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/04-premier-pas/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/04-premier-pas/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/04-premier-pas/ @ mobile",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/04-premier-pas/ @ mobile",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/04-premier-pas/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/04-premier-pas/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/04-premier-pas/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/04-premier-pas/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/05-intro-examen/ @ desktop",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/05-intro-examen/ @ desktop",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/05-intro-examen/ @ desktop",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/05-intro-examen/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/05-intro-examen/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/05-intro-examen/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/05-intro-examen/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/05-intro-examen/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/05-intro-examen/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/05-intro-examen/ @ mobile",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/05-intro-examen/ @ mobile",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/05-intro-examen/ @ mobile",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/05-intro-examen/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/05-intro-examen/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/05-intro-examen/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/05-intro-examen/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/05-intro-examen/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/05-intro-examen/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/06-question/ @ desktop",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/06-question/ @ desktop",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/06-question/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/06-question/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/06-question/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/06-question/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/06-question/ @ mobile",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/06-question/ @ mobile",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/06-question/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/06-question/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/06-question/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/06-question/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/07-question-3-dernieres-s/ @ desktop",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/07-question-3-dernieres-s/ @ desktop",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/07-question-3-dernieres-s/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/07-question-3-dernieres-s/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/07-question-3-dernieres-s/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/07-question-3-dernieres-s/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/07-question-3-dernieres-s/ @ mobile",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/07-question-3-dernieres-s/ @ mobile",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/07-question-3-dernieres-s/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/07-question-3-dernieres-s/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/07-question-3-dernieres-s/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/07-question-3-dernieres-s/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/08-question-sombre/ @ desktop",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/08-question-sombre/ @ desktop",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/08-question-sombre/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/08-question-sombre/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/08-question-sombre/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/08-question-sombre/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/08-question-sombre/ @ mobile",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/08-question-sombre/ @ mobile",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/08-question-sombre/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/08-question-sombre/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/08-question-sombre/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/08-question-sombre/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/09-question-360/ @ desktop",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/09-question-360/ @ desktop",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/09-question-360/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/09-question-360/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/09-question-360/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/09-question-360/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/09-question-360/ @ mobile",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/09-question-360/ @ mobile",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/09-question-360/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/09-question-360/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/09-question-360/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/09-question-360/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/10-resultat-echec/ @ desktop",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/10-resultat-echec/ @ desktop",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/10-resultat-echec/ @ desktop",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/10-resultat-echec/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/10-resultat-echec/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/10-resultat-echec/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/10-resultat-echec/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/10-resultat-echec/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/10-resultat-echec/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/10-resultat-echec/ @ mobile",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/10-resultat-echec/ @ mobile",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/10-resultat-echec/ @ mobile",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/10-resultat-echec/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/10-resultat-echec/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/10-resultat-echec/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/10-resultat-echec/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/10-resultat-echec/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/10-resultat-echec/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/11-erreur-detail/ @ desktop",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/11-erreur-detail/ @ desktop",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/11-erreur-detail/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/11-erreur-detail/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/11-erreur-detail/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/11-erreur-detail/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/11-erreur-detail/ @ mobile",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/11-erreur-detail/ @ mobile",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/11-erreur-detail/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/11-erreur-detail/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/11-erreur-detail/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/11-erreur-detail/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/12-accueil/ @ desktop",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/12-accueil/ @ desktop",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/12-accueil/ @ desktop",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/12-accueil/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/12-accueil/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/12-accueil/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/12-accueil/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/12-accueil/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/12-accueil/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/12-accueil/ @ mobile",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/12-accueil/ @ mobile",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/12-accueil/ @ mobile",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/12-accueil/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/12-accueil/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/12-accueil/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/12-accueil/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/12-accueil/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/12-accueil/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/13-paywall/ @ desktop",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/13-paywall/ @ desktop",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/13-paywall/ @ desktop",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/13-paywall/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/13-paywall/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/13-paywall/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/13-paywall/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/13-paywall/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/13-paywall/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/13-paywall/ @ mobile",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/13-paywall/ @ mobile",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/13-paywall/ @ mobile",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/13-paywall/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/13-paywall/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/13-paywall/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/13-paywall/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/13-paywall/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/13-paywall/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/14-paywall-prix-indisponible/ @ desktop",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/14-paywall-prix-indisponible/ @ desktop",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/14-paywall-prix-indisponible/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/14-paywall-prix-indisponible/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/14-paywall-prix-indisponible/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/14-paywall-prix-indisponible/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/14-paywall-prix-indisponible/ @ mobile",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/14-paywall-prix-indisponible/ @ mobile",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/14-paywall-prix-indisponible/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/14-paywall-prix-indisponible/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/14-paywall-prix-indisponible/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/14-paywall-prix-indisponible/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/15-paywall-sombre/ @ desktop",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/15-paywall-sombre/ @ desktop",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/15-paywall-sombre/ @ desktop",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/15-paywall-sombre/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/15-paywall-sombre/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/15-paywall-sombre/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/15-paywall-sombre/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/15-paywall-sombre/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/15-paywall-sombre/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/15-paywall-sombre/ @ mobile",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/15-paywall-sombre/ @ mobile",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/15-paywall-sombre/ @ mobile",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/15-paywall-sombre/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/15-paywall-sombre/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/15-paywall-sombre/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/15-paywall-sombre/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/15-paywall-sombre/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/15-paywall-sombre/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/16-reglages-achat/ @ desktop",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/16-reglages-achat/ @ desktop",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/16-reglages-achat/ @ desktop",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/16-reglages-achat/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/16-reglages-achat/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/16-reglages-achat/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/16-reglages-achat/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/16-reglages-achat/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/16-reglages-achat/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/16-reglages-achat/ @ mobile",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/16-reglages-achat/ @ mobile",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/16-reglages-achat/ @ mobile",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/16-reglages-achat/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/16-reglages-achat/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/16-reglages-achat/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/16-reglages-achat/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/16-reglages-achat/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/16-reglages-achat/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/17-scene-priorite-droite/ @ desktop",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/17-scene-priorite-droite/ @ desktop",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/17-scene-priorite-droite/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/17-scene-priorite-droite/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/17-scene-priorite-droite/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/17-scene-priorite-droite/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/17-scene-priorite-droite/ @ mobile",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/17-scene-priorite-droite/ @ mobile",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/17-scene-priorite-droite/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/17-scene-priorite-droite/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/17-scene-priorite-droite/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/17-scene-priorite-droite/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/18-icones/ @ desktop",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/18-icones/ @ desktop",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/18-icones/ @ desktop",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/18-icones/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/18-icones/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/18-icones/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/18-icones/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/18-icones/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/18-icones/ @ desktop",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/18-icones/ @ mobile",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/18-icones/ @ mobile",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "console-error",
+      "where": "/c16/screens-v1/18-icones/ @ mobile",
+      "detail": "Failed to load resource: the server responded with a status of 404 (File not found)"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/18-icones/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/18-icones/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleMono-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/18-icones/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/18-icones/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/Newsreader-opsz-wght.ttf: net::ERR_ABORTED"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/18-icones/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: HTTP 404"
+    },
+    {
+      "kind": "failed-request",
+      "where": "/c16/screens-v1/18-icones/ @ mobile",
+      "detail": "GET http://127.0.0.1:8000/c16/screens-v1/fonts/AtkinsonHyperlegibleNext-wght.ttf: net::ERR_ABORTED"
+    }
+  ]
+}

@@ -88,10 +88,21 @@
       "storyboard": "content/mishmish/mm-fr-006/storyboard.json",
       "video": "media/mishmish/mm-fr-006.mp4",
       "poster": "media/mishmish/mm-fr-006.jpg",
-      "status": "rendered",
+      "status": "unchanged",
       "size_bytes": 758722,
       "duration_s": 14.0,
       "contact_sheet": "mishmish-mm-fr-006.contact.png"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-fr-008",
+      "storyboard": "content/mishmish/mm-fr-008/storyboard.json",
+      "video": "media/mishmish/mm-fr-008.mp4",
+      "poster": "media/mishmish/mm-fr-008.jpg",
+      "status": "rendered",
+      "size_bytes": 759976,
+      "duration_s": 13.8,
+      "contact_sheet": "mishmish-mm-fr-008.contact.png"
     },
     {
       "storyboard": "content/mishmish/mm-sample-001/storyboard.json",

@@ -1,0 +1,97 @@
+{
+  "renderer_version": "2",
+  "ok": false,
+  "results": [
+    {
+      "storyboard": "content/cleanstreak/cs-ar-001/storyboard.json",
+      "status": "held",
+      "hold": "privacy (r5, 2026-12-06): the ar-SA store screenshots show a streak record ('45 days without cigarettes, started 2 Oct 2026', a 7-day challenge at 5/7 dated Monday 16 Nov) from an account that is not provably demo or fixture data: no capture manifest, fixture or demo-account record for them exists in this repo. Re-enable only after every image is replaced by a smoke-run fixture capture committed under content/cleanstreak/screens/ (then re-derive the crops on a contact sheet) and this key is removed.",
+      "schema_check": "ok"
+    },
+    {
+      "storyboard": "content/cleanstreak/cs-ar-002/storyboard.json",
+      "status": "held",
+      "hold": "privacy (r5, 2026-12-06): the ar-SA store screenshots show a streak record (7-day challenge at 5/7 dated Monday 16 Nov, day-by-day milestones) from an account that is not provably demo or fixture data: no capture manifest, fixture or demo-account record for them exists in this repo. Re-enable only after every image is replaced by a smoke-run fixture capture committed under content/cleanstreak/screens/ (then re-derive the crops on a contact sheet) and this key is removed.",
+      "schema_check": "ok"
+    },
+    {
+      "storyboard": "content/cleanstreak/cs-ar-003/storyboard.json",
+      "status": "held",
+      "hold": "privacy (r5, 2026-12-06): the ar-SA store screenshots show a streak record ('45 days without cigarettes, started 2 Oct 2026', a 7-day challenge at 5/7, day-by-day milestones) from an account that is not provably demo or fixture data: no capture manifest, fixture or demo-account record for them exists in this repo. Re-enable only after every image is replaced by a smoke-run fixture capture committed under content/cleanstreak/screens/ (then re-derive the crops on a contact sheet) and this key is removed.",
+      "schema_check": "ok"
+    },
+    {
+      "storyboard": "content/cleanstreak/cs-en-002/storyboard.json",
+      "status": "held",
+      "hold": "privacy (r5, 2026-12-06): every capture is a public App Store screenshot whose account is not provably demo or fixture data (2-Milestones shows 'Day 1033 / Reached Jun 10, 2023', 3-Daily is dated TUESDAY, APRIL 7, en-GB-05 shows a first-person coach chat, en-GB-06 shows personal reasons and savings). Re-enable only after every image is replaced by a smoke-run fixture capture committed under content/cleanstreak/screens/ (then re-derive the crops on a contact sheet) and this key is removed.",
+      "schema_check": "ok"
+    },
+    {
+      "storyboard": "content/cleanstreak/cs-en-003/storyboard.json",
+      "status": "held",
+      "hold": "privacy (r5, 2026-12-06): every capture is a public App Store screenshot whose account is not provably demo or fixture data (1-Streak shows '2 years without cigarettes, started May 17, 2023' with a real-device status bar 20:55, 3-Daily is dated TUESDAY, APRIL 7, en-GB-05 shows the coach chat 'All my friends are drinking...'). Re-enable only after every image is replaced by a smoke-run fixture capture committed under content/cleanstreak/screens/ (then re-derive the crops on a contact sheet) and this key is removed.",
+      "schema_check": "ok"
+    },
+    {
+      "storyboard": "content/cleanstreak/cs-sample-001/storyboard.json",
+      "status": "held",
+      "hold": "retired (r5, 2026-12-06): renderer-1 pipeline sample, obsolete under content/README.md renderer 2: it uses the removed keys pan/zoom/text_position, its job (prove the pipeline) is done by the production storyboards, its hook 'Quitting vaping?' sits over a 'without cigarettes' screen, and its captures are not provably demo data (1-Streak: '2 years without cigarettes, started May 17, 2023'). Kept only as history; delete this folder and media/cleanstreak/cs-sample-001.* at the next cleanup. Not to be published.",
+      "schema_check": "would be invalid: shots[0]: ['pan', 'text_position', 'zoom'] removed in renderer 2 (r3): use crop, caption_band and hook_visual (content/README.md)"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-fr-001",
+      "storyboard": "content/mishmish/mm-fr-001/storyboard.json",
+      "video": "media/mishmish/mm-fr-001.mp4",
+      "poster": "media/mishmish/mm-fr-001.jpg",
+      "status": "unchanged",
+      "size_bytes": 771375,
+      "duration_s": 13.8,
+      "contact_sheet": "mishmish-mm-fr-001.contact.png"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-fr-002",
+      "storyboard": "content/mishmish/mm-fr-002/storyboard.json",
+      "video": "media/mishmish/mm-fr-002.mp4",
+      "poster": "media/mishmish/mm-fr-002.jpg",
+      "status": "unchanged",
+      "size_bytes": 892477,
+      "duration_s": 15.6,
+      "contact_sheet": "mishmish-mm-fr-002.contact.png"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-fr-003",
+      "storyboard": "content/mishmish/mm-fr-003/storyboard.json",
+      "video": "media/mishmish/mm-fr-003.mp4",
+      "poster": "media/mishmish/mm-fr-003.jpg",
+      "status": "unchanged",
+      "size_bytes": 596859,
+      "duration_s": 12.8,
+      "contact_sheet": "mishmish-mm-fr-003.contact.png"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-fr-004",
+      "storyboard": "content/mishmish/mm-fr-004/storyboard.json",
+      "video": "media/mishmish/mm-fr-004.mp4",
+      "poster": "media/mishmish/mm-fr-004.jpg",
+      "status": "unchanged",
+      "size_bytes": 714707,
+      "duration_s": 13.4,
+      "contact_sheet": "mishmish-mm-fr-004.contact.png"
+    },
+    {
+      "storyboard": "content/mishmish/mm-fr-006/storyboard.json",
+      "status": "invalid",
+      "error": "shots[2].text: does not fit in 2 lines of 880px at 80px (widest line 'compteur de répétitions' is 984px); shorten it, the renderer never uses smaller text"
+    },
+    {
+      "storyboard": "content/mishmish/mm-sample-001/storyboard.json",
+      "status": "held",
+      "hold": "retired (r5, 2026-12-06): renderer-1 pipeline sample, obsolete under content/README.md renderer 2: it uses the removed keys pan/zoom/text_position, its end card 'Prayer tracker on the App Store and Google Play' omits the subscription (MishMish Play description: new accounts may require MishMish Pro), and its job (prove the pipeline) is done by mm-fr-001/002. Kept only as history; delete this folder and media/mishmish/mm-sample-001.* at the next cleanup. Not to be published.",
+      "schema_check": "would be invalid: shots[0]: ['pan', 'text_position', 'zoom'] removed in renderer 2 (r3): use crop, caption_band and hook_visual (content/README.md)"
+    }
+  ]
+}

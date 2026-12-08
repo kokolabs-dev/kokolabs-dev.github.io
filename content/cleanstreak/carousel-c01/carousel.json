@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "format": "tiktok-photo-carousel",
+  "app": "cleanstreak",
+  "id": "cs-ar-c01",
+  "lang": "ar",
+  "dialect": "ar-SA (Saudi)",
+  "angle": "(a) what the first 24 hours of quitting smoking look like in the app",
+  "_hold": "Slide claims written from the screen roles (store file names + live 3.0.8 description), NOT yet checked against the screen pixels; crops are provisional. Release only after the claim-check task passes every row of _claims.",
+  "notes": "Sources: live SA 3.0.8 iPhone screenshots from https://itunes.apple.com/lookup?id=6759622418&country=sa (fetched 2026-12-08). Only ar-SA-01, -02, -03, -07 used here. Never ar-SA-05 (drinking chat) or ar-SA-06 (USD). Crop = phone screen only, store headline must not show. 1080x1920 slides, caption on a solid band (same layout rules as content/README.md renderer 2).",
+  "brand": { "bg": "#1c1917", "accent": "#c2410c", "text": "#ffffff", "muted": "#e7e5e4" },
+  "slides": [
+    {
+      "n": 1,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/ab/95/8dab9504-1169-fe51-2893-7a893eee8051/2026-11-16-ar-SA-01-progress.png/1290x2796bb.png",
+      "screen": "ar-SA-01-progress",
+      "crop": [0.06, 0.26, 0.94, 0.96],
+      "caption_band": "top",
+      "text": "أول ٢٤ ساعة بدون دخان\nوش تشوف في التطبيق؟"
+    },
+    {
+      "n": 2,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/ab/95/8dab9504-1169-fe51-2893-7a893eee8051/2026-11-16-ar-SA-01-progress.png/1290x2796bb.png",
+      "screen": "ar-SA-01-progress",
+      "crop": [0.06, 0.26, 0.94, 0.96],
+      "caption_band": "bottom",
+      "text": "عدّاد يحسب الوقت\nمن لحظة ما وقفت"
+    },
+    {
+      "n": 3,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d2/46/68/d24668d0-c098-87ae-b635-5d1ebacea694/2026-11-16-ar-SA-02-daily.png/1290x2796bb.png",
+      "screen": "ar-SA-02-daily",
+      "crop": [0.06, 0.26, 0.94, 0.96],
+      "caption_band": "bottom",
+      "text": "تسجيل يومي سريع\nلحالتك اليوم"
+    },
+    {
+      "n": 4,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/b0/9a/38b09a9b-ad45-e893-c816-a35dfda84a50/2026-11-16-ar-SA-07-daily-workbook.png/1290x2796bb.png",
+      "screen": "ar-SA-07-daily-workbook",
+      "crop": [0.06, 0.26, 0.94, 0.96],
+      "caption_band": "bottom",
+      "text": "تمرين يومي قصير\nيشغلك عن الرغبة"
+    },
+    {
+      "n": 5,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/d3/dc/6bd3dcfb-8978-eab8-b1be-5fc243b44ab9/2026-11-16-ar-SA-03-milestones.png/1290x2796bb.png",
+      "screen": "ar-SA-03-milestones",
+      "crop": [0.06, 0.26, 0.94, 0.96],
+      "caption_band": "bottom",
+      "text": "وإنجازاتك تبان لك\nوحدة ورا الثانية"
+    },
+    {
+      "n": 6,
+      "image": null,
+      "screen": "end card (solid brand.bg, no screenshot)",
+      "caption_band": "top",
+      "text": "CleanStreak\nتطبيق متابعة عادات، مو علاج\nعلى آب ستور · يتطلب اشتراك"
+    }
+  ],
+  "_claims": [
+    { "slide": 1, "claim": "angle hook only (question), no feature claim", "screen": "ar-SA-01", "check": "no readable store headline in crop" },
+    { "slide": 2, "claim": "a counter showing time since quitting", "screen": "ar-SA-01", "check": "a time/day counter or streak ring is visible" },
+    { "slide": 3, "claim": "a quick daily check-in of how you are today", "screen": "ar-SA-02", "check": "a daily check-in / mood entry is visible" },
+    { "slide": 4, "claim": "a short daily exercise", "screen": "ar-SA-07", "check": "a daily exercise / workbook item is visible" },
+    { "slide": 5, "claim": "milestones/achievements unlock one after another", "screen": "ar-SA-03", "check": "a list or row of milestones is visible" },
+    { "slide": 6, "claim": "not treatment; App Store; subscription required", "screen": "end card", "check": "matches live description (subscription required to finish setup; AI is not medical advice)" }
+  ],
+  "_fallbacks": {
+    "slide 1": "If ar-SA-01 shows a habit other than smoking/vaping, keep the hook (it is about the user's first 24h, not a claim about the screen) but crop out the habit label.",
+    "slide 2": "If no time counter is visible, replace text with what the screen does show, or drop the slide (min 4 slides).",
+    "slide 4": "Do not write 'يشغلك عن الرغبة' if the screen shows no exercise; use 'دفتر تمارين يومي' only if that label is visible."
+  },
+  "_tracking": {
+    "ct": "cs-ar-c01-tt",
+    "link": "https://apps.apple.com/sa/app/apple-store/id6759622418?pt={PROVIDER_TOKEN}&ct=cs-ar-c01-tt&mt=8",
+    "account": "tiktok:@cleanstreak8"
+  },
+  "_slot": "2026-12-11T15:00:00Z"
+}

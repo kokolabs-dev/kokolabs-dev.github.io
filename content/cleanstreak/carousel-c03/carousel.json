@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "format": "tiktok-photo-carousel",
+  "app": "cleanstreak",
+  "id": "cs-ar-c03",
+  "lang": "ar",
+  "dialect": "ar-SA (Saudi)",
+  "angle": "(c) the books inside the app (titles visible on ar-SA-04)",
+  "_hold": "Book titles on ar-SA-04 could not be read in the writing session (no image access); slides 2-3 contain {TITLE_n} placeholders that the claim-check task must replace with titles copied exactly from the screen, or remove. Crops are provisional. Never invent a title.",
+  "notes": "Sources: live SA 3.0.8 iPhone screenshots from https://itunes.apple.com/lookup?id=6759622418&country=sa (fetched 2026-12-08). Uses ar-SA-04 (split into an upper and lower crop so the titles are readable) and ar-SA-07. Never ar-SA-05 or ar-SA-06. Live description mentions a library of books and guides (مكتبة كتب التعافي); no title is named in the description, so titles may only come from the screen.",
+  "brand": { "bg": "#1c1917", "accent": "#c2410c", "text": "#ffffff", "muted": "#e7e5e4" },
+  "slides": [
+    {
+      "n": 1,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/13/2c/65132c84-e694-3dae-fec1-2849ab2b1b06/2026-11-16-ar-SA-04-books.png/1290x2796bb.png",
+      "screen": "ar-SA-04-books",
+      "crop": [0.06, 0.26, 0.94, 0.96],
+      "caption_band": "top",
+      "text": "تبي تترك عادة؟\nفيه مكتبة كتب داخل التطبيق"
+    },
+    {
+      "n": 2,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/13/2c/65132c84-e694-3dae-fec1-2849ab2b1b06/2026-11-16-ar-SA-04-books.png/1290x2796bb.png",
+      "screen": "ar-SA-04-books (upper half of phone screen)",
+      "crop": [0.06, 0.26, 0.94, 0.62],
+      "caption_band": "bottom",
+      "text": "مثلاً: «{TITLE_1}»"
+    },
+    {
+      "n": 3,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/13/2c/65132c84-e694-3dae-fec1-2849ab2b1b06/2026-11-16-ar-SA-04-books.png/1290x2796bb.png",
+      "screen": "ar-SA-04-books (lower half of phone screen)",
+      "crop": [0.06, 0.58, 0.94, 0.96],
+      "caption_band": "top",
+      "text": "و«{TITLE_2}»\nتقرأها على راحتك"
+    },
+    {
+      "n": 4,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/b0/9a/38b09a9b-ad45-e893-c816-a35dfda84a50/2026-11-16-ar-SA-07-daily-workbook.png/1290x2796bb.png",
+      "screen": "ar-SA-07-daily-workbook",
+      "crop": [0.06, 0.26, 0.94, 0.96],
+      "caption_band": "bottom",
+      "text": "ومعها دفتر تمارين يومي"
+    },
+    {
+      "n": 5,
+      "image": null,
+      "screen": "end card (solid brand.bg, no screenshot)",
+      "caption_band": "top",
+      "text": "CleanStreak\nتطبيق متابعة عادات، مو علاج\nعلى آب ستور · يتطلب اشتراك"
+    }
+  ],
+  "_claims": [
+    { "slide": 1, "claim": "a library of books inside the app", "screen": "ar-SA-04", "check": "book covers or a book list is visible" },
+    { "slide": 2, "claim": "book title {TITLE_1}", "screen": "ar-SA-04 upper crop", "check": "title copied character-for-character from the screen and readable in the crop" },
+    { "slide": 3, "claim": "book title {TITLE_2}; read at your own pace", "screen": "ar-SA-04 lower crop", "check": "title copied exactly; 'على راحتك' is phrasing, not a feature claim" },
+    { "slide": 4, "claim": "a daily workbook of exercises", "screen": "ar-SA-07", "check": "a workbook / daily exercise is visible" },
+    { "slide": 5, "claim": "not treatment; App Store; subscription required", "screen": "end card", "check": "matches live description" }
+  ],
+  "_fallbacks": {
+    "titles": "If ar-SA-04 shows only one readable title, drop slide 3 (4 slides remain). If titles are in English, quote them in English inside «» and keep the Arabic sentence around them. If no title is readable at slide size, this carousel is replaced, not posted with invented titles."
+  },
+  "_tracking": {
+    "ct": "cs-ar-c03-tt",
+    "link": "https://apps.apple.com/sa/app/apple-store/id6759622418?pt={PROVIDER_TOKEN}&ct=cs-ar-c03-tt&mt=8",
+    "account": "tiktok:@cleanstreak8"
+  },
+  "_slot": "2026-12-13T15:00:00Z"
+}

@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "format": "tiktok-photo-carousel",
+  "app": "cleanstreak",
+  "id": "cs-ar-c02",
+  "lang": "ar",
+  "dialect": "ar-SA (Saudi)",
+  "angle": "(b) 5 things to do when an urge hits, using only app features visible on screen",
+  "_hold": "Slide claims written from the screen roles (store file names + live 3.0.8 description), NOT yet checked against the screen pixels; crops are provisional. Release only after the claim-check task passes every row of _claims.",
+  "notes": "Sources: live SA 3.0.8 iPhone screenshots from https://itunes.apple.com/lookup?id=6759622418&country=sa (fetched 2026-12-08). Uses ar-SA-01, -02, -07, -04, -03. Never ar-SA-05 (drinking chat) or ar-SA-06 (USD), so the AI coach and savings are deliberately NOT among the 5 things. Slide 1 carries the hook and thing 1 so the carousel stays at 6 slides. No promise that the urge passes or that the app treats anything.",
+  "brand": { "bg": "#1c1917", "accent": "#c2410c", "text": "#ffffff", "muted": "#e7e5e4" },
+  "slides": [
+    {
+      "n": 1,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/ab/95/8dab9504-1169-fe51-2893-7a893eee8051/2026-11-16-ar-SA-01-progress.png/1290x2796bb.png",
+      "screen": "ar-SA-01-progress",
+      "crop": [0.06, 0.26, 0.94, 0.96],
+      "caption_band": "top",
+      "text": "جتك الرغبة؟ ٥ أشياء تسويها\n١. شوف كم صار لك صامد"
+    },
+    {
+      "n": 2,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d2/46/68/d24668d0-c098-87ae-b635-5d1ebacea694/2026-11-16-ar-SA-02-daily.png/1290x2796bb.png",
+      "screen": "ar-SA-02-daily",
+      "crop": [0.06, 0.26, 0.94, 0.96],
+      "caption_band": "bottom",
+      "text": "٢. سجّل وش تحس فيه\nالحين"
+    },
+    {
+      "n": 3,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/b0/9a/38b09a9b-ad45-e893-c816-a35dfda84a50/2026-11-16-ar-SA-07-daily-workbook.png/1290x2796bb.png",
+      "screen": "ar-SA-07-daily-workbook",
+      "crop": [0.06, 0.26, 0.94, 0.96],
+      "caption_band": "bottom",
+      "text": "٣. سوّ تمرين اليوم\nمن دفتر التمارين"
+    },
+    {
+      "n": 4,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/13/2c/65132c84-e694-3dae-fec1-2849ab2b1b06/2026-11-16-ar-SA-04-books.png/1290x2796bb.png",
+      "screen": "ar-SA-04-books",
+      "crop": [0.06, 0.26, 0.94, 0.96],
+      "caption_band": "bottom",
+      "text": "٤. اقرأ شوي\nمن مكتبة الكتب"
+    },
+    {
+      "n": 5,
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/d3/dc/6bd3dcfb-8978-eab8-b1be-5fc243b44ab9/2026-11-16-ar-SA-03-milestones.png/1290x2796bb.png",
+      "screen": "ar-SA-03-milestones",
+      "crop": [0.06, 0.26, 0.94, 0.96],
+      "caption_band": "bottom",
+      "text": "٥. شوف إنجازك الجاي\nوش باقي له"
+    },
+    {
+      "n": 6,
+      "image": null,
+      "screen": "end card (solid brand.bg, no screenshot)",
+      "caption_band": "top",
+      "text": "CleanStreak\nمو علاج ولا بديل عن المختص\nعلى آب ستور · يتطلب اشتراك"
+    }
+  ],
+  "_claims": [
+    { "slide": 1, "claim": "the app shows how long you have held out", "screen": "ar-SA-01", "check": "a time/day counter or streak is visible" },
+    { "slide": 2, "claim": "you can log how you feel right now", "screen": "ar-SA-02", "check": "a mood/feeling or craving entry control is visible" },
+    { "slide": 3, "claim": "a daily exercise inside a workbook", "screen": "ar-SA-07", "check": "a workbook / daily exercise is visible" },
+    { "slide": 4, "claim": "a library of books to read in the app", "screen": "ar-SA-04", "check": "book covers or a book list is visible" },
+    { "slide": 5, "claim": "you can see your next milestone", "screen": "ar-SA-03", "check": "an upcoming (locked/next) milestone is visible, not only past ones" },
+    { "slide": 6, "claim": "not treatment, not a replacement for a professional; App Store; subscription required", "screen": "end card", "check": "matches live description" }
+  ],
+  "_fallbacks": {
+    "slide 5": "If ar-SA-03 shows only reached milestones, use '٥. شوف إنجازاتك اللي وصلت لها'.",
+    "slide 2": "If ar-SA-02 shows no feelings/craving entry, use the visible daily action instead and keep the numbering."
+  },
+  "_tracking": {
+    "ct": "cs-ar-c02-tt",
+    "link": "https://apps.apple.com/sa/app/apple-store/id6759622418?pt={PROVIDER_TOKEN}&ct=cs-ar-c02-tt&mt=8",
+    "account": "tiktok:@cleanstreak8"
+  },
+  "_slot": "2026-12-12T18:00:00Z"
+}

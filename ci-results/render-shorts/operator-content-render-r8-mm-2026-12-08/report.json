@@ -99,7 +99,7 @@
       "storyboard": "content/mishmish/mm-fr-007/storyboard.json",
       "video": "media/mishmish/mm-fr-007.mp4",
       "poster": "media/mishmish/mm-fr-007.jpg",
-      "status": "rendered",
+      "status": "unchanged",
       "size_bytes": 762151,
       "duration_s": 13.8,
       "contact_sheet": "mishmish-mm-fr-007.contact.png"
@@ -110,7 +110,7 @@
       "storyboard": "content/mishmish/mm-fr-008/storyboard.json",
       "video": "media/mishmish/mm-fr-008.mp4",
       "poster": "media/mishmish/mm-fr-008.jpg",
-      "status": "rendered",
+      "status": "unchanged",
       "size_bytes": 690493,
       "duration_s": 13.8,
       "contact_sheet": "mishmish-mm-fr-008.contact.png"
@@ -121,10 +121,21 @@
       "storyboard": "content/mishmish/mm-fr-009/storyboard.json",
       "video": "media/mishmish/mm-fr-009.mp4",
       "poster": "media/mishmish/mm-fr-009.jpg",
-      "status": "rendered",
+      "status": "unchanged",
       "size_bytes": 652990,
       "duration_s": 13.8,
       "contact_sheet": "mishmish-mm-fr-009.contact.png"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-fr-010",
+      "storyboard": "content/mishmish/mm-fr-010/storyboard.json",
+      "video": "media/mishmish/mm-fr-010.mp4",
+      "poster": "media/mishmish/mm-fr-010.jpg",
+      "status": "rendered",
+      "size_bytes": 671157,
+      "duration_s": 13.8,
+      "contact_sheet": "mishmish-mm-fr-010.contact.png"
     },
     {
       "storyboard": "content/mishmish/mm-sample-001/storyboard.json",

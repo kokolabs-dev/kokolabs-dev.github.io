@@ -3,9 +3,9 @@
   "id": "cs-ar-stills-001",
   "lang": "ar",
   "still_set": "content/cleanstreak/cs-ar-stills-001/still-set.json",
-  "set_sha256": "ee6b5646a990427e5804c8bcceb7cf83ecc267f2405b2fc63e8e9244ab09fa9f",
+  "set_sha256": "22c6861f1cb26cbfab4daab13bed82de97a0831a63907de8e0e071c8d81c33ce",
   "renderer_version": "still-1",
-  "rendered_at_utc": "2026-12-08T03:12:40Z",
+  "rendered_at_utc": "2026-12-08T03:50:09Z",
   "rendered_from_branch": "operator/content-stills-cs-2026-12-07",
   "fonts": [
     "NotoSansArabic-Bold.ttf"
@@ -28,7 +28,7 @@
         0.0,
         0.065,
         1.0,
-        0.88
+        0.831
       ],
       "caption": {
         "appstore": {
@@ -62,7 +62,7 @@
         0.0,
         0.065,
         1.0,
-        0.88
+        0.8205
       ],
       "caption": {
         "appstore": {
@@ -130,7 +130,7 @@
         0.0,
         0.065,
         1.0,
-        0.88
+        0.837
       ],
       "caption": {
         "appstore": {
@@ -164,7 +164,7 @@
         0.0,
         0.065,
         1.0,
-        0.88
+        0.817
       ],
       "caption": {
         "appstore": {
@@ -196,9 +196,9 @@
       "text": "دفتر تمارين عملية\nضمن الاشتراك",
       "crop": [
         0.0,
-        0.065,
+        0.143,
         1.0,
-        0.88
+        0.785
       ],
       "caption": {
         "appstore": {

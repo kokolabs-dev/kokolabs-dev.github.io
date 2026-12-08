@@ -1,0 +1,514 @@
+[
+  {
+    "locale": "en",
+    "screen": "prayer",
+    "source_thumb_url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1c/1e/ba/1c1ebad2-7259-0110-c43a-b988430a0934/MM-baseline-en-iphone-01-prayer-times.png/320x480bb.jpg",
+    "checks": {
+      "native_iphone_width": true,
+      "guard_rows_plain_background": true,
+      "prayer_seam_ok": true,
+      "all_glyphs_in_font": true,
+      "caption_fits": true,
+      "identical_outside_rect": true,
+      "same_size_as_source": true
+    },
+    "ok": true,
+    "source_native_url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1c/1e/ba/1c1ebad2-7259-0110-c43a-b988430a0934/MM-baseline-en-iphone-01-prayer-times.png/9999x9999bb.png",
+    "source_sha256": "0195f40b2340ec84f4961f0cb709b71deb97ee3b31ecf04de5fcb78fe1e313eb",
+    "size": [
+      1320,
+      2868
+    ],
+    "repaint_rect": [
+      0,
+      258,
+      990,
+      746
+    ],
+    "guard_row_max_delta": {
+      "255": 0,
+      "256": 0,
+      "257": 0,
+      "746": 0,
+      "747": 0,
+      "748": 0
+    },
+    "text_colour": [
+      20,
+      43,
+      72
+    ],
+    "prayer_seam_median_delta": 0.0,
+    "missing_glyphs": [],
+    "typeset": "headline 103px x2 lines, subline 57px x2 lines",
+    "output": "MM-S02-en-iphone-prayer.png"
+  },
+  {
+    "locale": "en",
+    "screen": "focus",
+    "source_thumb_url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b5/d9/8c/b5d98c97-ce00-2f33-fbb6-3985c87cb63c/MM-baseline-en-iphone-02-focus.png/320x480bb.jpg",
+    "checks": {
+      "native_iphone_width": true,
+      "guard_rows_plain_background": true,
+      "all_glyphs_in_font": true,
+      "caption_fits": true,
+      "identical_outside_rect": true,
+      "same_size_as_source": true
+    },
+    "ok": true,
+    "source_native_url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b5/d9/8c/b5d98c97-ce00-2f33-fbb6-3985c87cb63c/MM-baseline-en-iphone-02-focus.png/9999x9999bb.png",
+    "source_sha256": "bb59392a8d6d04fa15e18c424840c6f0991d53b562912fd05c6274ec546d884d",
+    "size": [
+      1320,
+      2868
+    ],
+    "repaint_rect": [
+      0,
+      258,
+      1320,
+      746
+    ],
+    "guard_row_max_delta": {
+      "255": 0,
+      "256": 0,
+      "257": 0,
+      "746": 0,
+      "747": 0,
+      "748": 0
+    },
+    "text_colour": [
+      20,
+      43,
+      72
+    ],
+    "missing_glyphs": [],
+    "typeset": "headline 115px x1 lines, subline 63px x1 lines",
+    "output": "MM-S02-en-iphone-focus.png"
+  },
+  {
+    "locale": "en",
+    "screen": "room",
+    "source_thumb_url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/94/ef/53/94ef53e2-9591-bab4-cd84-3da4708139ea/MM-baseline-en-iphone-03-companion-room.png/320x480bb.jpg",
+    "checks": {
+      "native_iphone_width": true,
+      "guard_rows_plain_background": false,
+      "all_glyphs_in_font": true,
+      "caption_fits": true,
+      "identical_outside_rect": true,
+      "same_size_as_source": true
+    },
+    "ok": false,
+    "source_native_url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/94/ef/53/94ef53e2-9591-bab4-cd84-3da4708139ea/MM-baseline-en-iphone-03-companion-room.png/9999x9999bb.png",
+    "source_sha256": "2b34ce58f49c413d1aa02148b697777cd6cb46cdde567e0580ad2f6cd34a3ff6",
+    "size": [
+      1320,
+      2868
+    ],
+    "repaint_rect": [
+      0,
+      258,
+      1320,
+      746
+    ],
+    "guard_row_max_delta": {
+      "255": 0,
+      "256": 0,
+      "257": 0,
+      "746": 220,
+      "747": 220,
+      "748": 220
+    },
+    "text_colour": [
+      20,
+      43,
+      72
+    ],
+    "missing_glyphs": [],
+    "typeset": "headline 115px x1 lines, subline 63px x1 lines",
+    "output": "MM-S02-en-iphone-room.png"
+  },
+  {
+    "locale": "fr",
+    "screen": "prayer",
+    "source_thumb_url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2d/e0/bb/2de0bb75-2504-65da-59a8-37a80f8f72fc/MM-baseline-fr-iphone-01-prayer-times.png/320x480bb.jpg",
+    "checks": {
+      "native_iphone_width": true,
+      "guard_rows_plain_background": true,
+      "prayer_seam_ok": true,
+      "all_glyphs_in_font": true,
+      "caption_fits": true,
+      "identical_outside_rect": true,
+      "same_size_as_source": true
+    },
+    "ok": true,
+    "source_native_url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2d/e0/bb/2de0bb75-2504-65da-59a8-37a80f8f72fc/MM-baseline-fr-iphone-01-prayer-times.png/9999x9999bb.png",
+    "source_sha256": "b6ba2f09d36fa69c031894b38adaacffc9068578058d069cfff5b9aab2df68ea",
+    "size": [
+      1320,
+      2868
+    ],
+    "repaint_rect": [
+      0,
+      258,
+      990,
+      746
+    ],
+    "guard_row_max_delta": {
+      "255": 0,
+      "256": 0,
+      "257": 0,
+      "746": 0,
+      "747": 0,
+      "748": 0
+    },
+    "text_colour": [
+      20,
+      43,
+      72
+    ],
+    "prayer_seam_median_delta": 0.0,
+    "missing_glyphs": [],
+    "typeset": "headline 80px x2 lines, subline 44px x1 lines",
+    "output": "MM-S02-fr-iphone-prayer.png"
+  },
+  {
+    "locale": "fr",
+    "screen": "focus",
+    "source_thumb_url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/03/0e/50030e0e-b684-e17d-5de7-4800565d99de/MM-baseline-fr-iphone-02-focus.png/320x480bb.jpg",
+    "checks": {
+      "native_iphone_width": true,
+      "guard_rows_plain_background": true,
+      "all_glyphs_in_font": true,
+      "caption_fits": true,
+      "identical_outside_rect": true,
+      "same_size_as_source": true
+    },
+    "ok": true,
+    "source_native_url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/03/0e/50030e0e-b684-e17d-5de7-4800565d99de/MM-baseline-fr-iphone-02-focus.png/9999x9999bb.png",
+    "source_sha256": "1129ca74dfaadb3027da4d76a6fb4349a562ac1656c92535907c124cbdb3e611",
+    "size": [
+      1320,
+      2868
+    ],
+    "repaint_rect": [
+      0,
+      258,
+      1320,
+      746
+    ],
+    "guard_row_max_delta": {
+      "255": 0,
+      "256": 0,
+      "257": 0,
+      "746": 0,
+      "747": 0,
+      "748": 0
+    },
+    "text_colour": [
+      20,
+      43,
+      72
+    ],
+    "missing_glyphs": [],
+    "typeset": "headline 103px x2 lines, subline 57px x2 lines",
+    "output": "MM-S02-fr-iphone-focus.png"
+  },
+  {
+    "locale": "fr",
+    "screen": "room",
+    "source_thumb_url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/8b/f4/5d8bf444-295d-03be-b09b-9e408a0e3757/MM-baseline-fr-iphone-03-companion-room.png/320x480bb.jpg",
+    "checks": {
+      "native_iphone_width": true,
+      "guard_rows_plain_background": true,
+      "all_glyphs_in_font": true,
+      "caption_fits": true,
+      "identical_outside_rect": true,
+      "same_size_as_source": true
+    },
+    "ok": true,
+    "source_native_url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/8b/f4/5d8bf444-295d-03be-b09b-9e408a0e3757/MM-baseline-fr-iphone-03-companion-room.png/9999x9999bb.png",
+    "source_sha256": "b0c1fc046ddf02790090fc19ef58add2e29f9f74c4c8a5d5076af2f8ca9a790c",
+    "size": [
+      1320,
+      2868
+    ],
+    "repaint_rect": [
+      0,
+      258,
+      1320,
+      746
+    ],
+    "guard_row_max_delta": {
+      "255": 0,
+      "256": 0,
+      "257": 0,
+      "746": 0,
+      "747": 0,
+      "748": 0
+    },
+    "text_colour": [
+      20,
+      43,
+      72
+    ],
+    "missing_glyphs": [],
+    "typeset": "headline 109px x1 lines, subline 60px x2 lines",
+    "output": "MM-S02-fr-iphone-room.png"
+  },
+  {
+    "locale": "ar",
+    "screen": "prayer",
+    "source_thumb_url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/36/87/82/3687829c-573e-473e-b407-1eaafa1f1d59/MM-baseline-ar-iphone-01-prayer-times.png/320x480bb.jpg",
+    "checks": {
+      "native_iphone_width": true,
+      "guard_rows_plain_background": false,
+      "prayer_seam_ok": true,
+      "all_glyphs_in_font": true,
+      "caption_fits": true,
+      "identical_outside_rect": true,
+      "same_size_as_source": true
+    },
+    "ok": false,
+    "source_native_url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/36/87/82/3687829c-573e-473e-b407-1eaafa1f1d59/MM-baseline-ar-iphone-01-prayer-times.png/9999x9999bb.png",
+    "source_sha256": "7f0119db9b9b67d278cd5f7647dd53851bdb3b0077dd9ddc8095b7f3d02d383d",
+    "size": [
+      1320,
+      2868
+    ],
+    "repaint_rect": [
+      0,
+      258,
+      990,
+      746
+    ],
+    "guard_row_max_delta": {
+      "255": 0,
+      "256": 0,
+      "257": 0,
+      "746": 231,
+      "747": 231,
+      "748": 231
+    },
+    "text_colour": [
+      20,
+      43,
+      72
+    ],
+    "prayer_seam_median_delta": 0.0,
+    "missing_glyphs": [],
+    "typeset": "headline 115px x2 lines, subline 63px x1 lines",
+    "output": "MM-S02-ar-iphone-prayer.png"
+  },
+  {
+    "locale": "ar",
+    "screen": "focus",
+    "source_thumb_url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/79/fe/70/79fe70a7-4f31-0641-1065-d433c7286db4/MM-baseline-ar-iphone-02-focus.png/320x480bb.jpg",
+    "checks": {
+      "native_iphone_width": true,
+      "guard_rows_plain_background": true,
+      "all_glyphs_in_font": true,
+      "caption_fits": true,
+      "identical_outside_rect": true,
+      "same_size_as_source": true
+    },
+    "ok": true,
+    "source_native_url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/79/fe/70/79fe70a7-4f31-0641-1065-d433c7286db4/MM-baseline-ar-iphone-02-focus.png/9999x9999bb.png",
+    "source_sha256": "b4b8585a75eb250d9ac48c6b2e28f464bf9417c25544b205ca6b1e25cc614781",
+    "size": [
+      1320,
+      2868
+    ],
+    "repaint_rect": [
+      0,
+      258,
+      1320,
+      746
+    ],
+    "guard_row_max_delta": {
+      "255": 0,
+      "256": 0,
+      "257": 0,
+      "746": 0,
+      "747": 0,
+      "748": 0
+    },
+    "text_colour": [
+      20,
+      43,
+      72
+    ],
+    "missing_glyphs": [],
+    "typeset": "headline 115px x1 lines, subline 63px x1 lines",
+    "output": "MM-S02-ar-iphone-focus.png"
+  },
+  {
+    "locale": "ar",
+    "screen": "room",
+    "source_thumb_url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/99/bf/7d99bfa8-bcd9-f3e7-3704-9fe10598ffb7/MM-baseline-ar-iphone-03-companion-room.png/320x480bb.jpg",
+    "checks": {
+      "native_iphone_width": true,
+      "guard_rows_plain_background": false,
+      "all_glyphs_in_font": true,
+      "caption_fits": true,
+      "identical_outside_rect": true,
+      "same_size_as_source": true
+    },
+    "ok": false,
+    "source_native_url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/99/bf/7d99bfa8-bcd9-f3e7-3704-9fe10598ffb7/MM-baseline-ar-iphone-03-companion-room.png/9999x9999bb.png",
+    "source_sha256": "f4538247d2f7f57b6d7a3a00b11fcfc4d9214dfcef636a6f7f171dc4c3b3180d",
+    "size": [
+      1320,
+      2868
+    ],
+    "repaint_rect": [
+      0,
+      258,
+      1320,
+      746
+    ],
+    "guard_row_max_delta": {
+      "255": 0,
+      "256": 0,
+      "257": 0,
+      "746": 220,
+      "747": 220,
+      "748": 220
+    },
+    "text_colour": [
+      20,
+      43,
+      72
+    ],
+    "missing_glyphs": [],
+    "typeset": "headline 115px x1 lines, subline 63px x1 lines",
+    "output": "MM-S02-ar-iphone-room.png"
+  },
+  {
+    "locale": "id",
+    "screen": "prayer",
+    "source_thumb_url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b9/af/6f/b9af6f5c-dfe0-0843-0120-36cc23eeb2a2/mishmish-id-iphone-01-today-id.png/320x480bb.jpg",
+    "checks": {
+      "native_iphone_width": false,
+      "guard_rows_plain_background": false,
+      "prayer_seam_ok": true,
+      "all_glyphs_in_font": true,
+      "caption_fits": true,
+      "identical_outside_rect": true,
+      "same_size_as_source": true
+    },
+    "ok": false,
+    "source_native_url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b9/af/6f/b9af6f5c-dfe0-0843-0120-36cc23eeb2a2/mishmish-id-iphone-01-today-id.png/9999x9999bb.png",
+    "source_sha256": "8eb5d7519043e6ec373fda21f249c27309a58409fc711e2a06c28af5a133a148",
+    "size": [
+      1206,
+      2622
+    ],
+    "repaint_rect": [
+      0,
+      236,
+      904,
+      682
+    ],
+    "guard_row_max_delta": {
+      "233": 0,
+      "234": 0,
+      "235": 0,
+      "682": 235,
+      "683": 235,
+      "684": 235
+    },
+    "text_colour": [
+      20,
+      43,
+      72
+    ],
+    "prayer_seam_median_delta": 0.0,
+    "missing_glyphs": [],
+    "typeset": "headline 94px x2 lines, subline 52px x2 lines",
+    "output": "MM-S02-id-iphone-prayer.png"
+  },
+  {
+    "locale": "id",
+    "screen": "focus",
+    "source_thumb_url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6e/ab/5c/6eab5c15-3d25-dbc2-0e0e-fe5a47336939/mishmish-id-iphone-02-focus-id.png/320x480bb.jpg",
+    "checks": {
+      "native_iphone_width": false,
+      "guard_rows_plain_background": true,
+      "all_glyphs_in_font": true,
+      "caption_fits": true,
+      "identical_outside_rect": true,
+      "same_size_as_source": true
+    },
+    "ok": false,
+    "source_native_url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6e/ab/5c/6eab5c15-3d25-dbc2-0e0e-fe5a47336939/mishmish-id-iphone-02-focus-id.png/9999x9999bb.png",
+    "source_sha256": "14ee6268b57f0eb3d9e108336eb2371af3b9e1542bd977c45e188f099367d0bc",
+    "size": [
+      1206,
+      2622
+    ],
+    "repaint_rect": [
+      0,
+      236,
+      1206,
+      682
+    ],
+    "guard_row_max_delta": {
+      "233": 0,
+      "234": 0,
+      "235": 0,
+      "682": 0,
+      "683": 0,
+      "684": 0
+    },
+    "text_colour": [
+      20,
+      43,
+      72
+    ],
+    "missing_glyphs": [],
+    "typeset": "headline 105px x1 lines, subline 58px x1 lines",
+    "output": "MM-S02-id-iphone-focus.png"
+  },
+  {
+    "locale": "id",
+    "screen": "room",
+    "source_thumb_url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b9/89/e4/b989e4c7-6057-3ce6-8498-1a44ff536258/mishmish-id-iphone-03-room-id.png/320x480bb.jpg",
+    "checks": {
+      "native_iphone_width": false,
+      "guard_rows_plain_background": true,
+      "all_glyphs_in_font": true,
+      "caption_fits": true,
+      "identical_outside_rect": true,
+      "same_size_as_source": true
+    },
+    "ok": false,
+    "source_native_url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/b9/89/e4/b989e4c7-6057-3ce6-8498-1a44ff536258/mishmish-id-iphone-03-room-id.png/9999x9999bb.png",
+    "source_sha256": "036c460ba900c105d1f35e18dc50a7d00298f7f577865449a6357271f7432de8",
+    "size": [
+      1206,
+      2622
+    ],
+    "repaint_rect": [
+      0,
+      236,
+      1206,
+      682
+    ],
+    "guard_row_max_delta": {
+      "233": 0,
+      "234": 0,
+      "235": 0,
+      "682": 0,
+      "683": 0,
+      "684": 0
+    },
+    "text_colour": [
+      20,
+      43,
+      72
+    ],
+    "missing_glyphs": [],
+    "typeset": "headline 105px x2 lines, subline 58px x1 lines",
+    "output": "MM-S02-id-iphone-room.png"
+  }
+]

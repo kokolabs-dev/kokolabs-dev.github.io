@@ -1,0 +1,94 @@
+{
+  "schema": 3,
+  "kind": "video",
+  "app": "mishmish",
+  "id": "mm-fr-r3-f4-asr-001",
+  "lang": "fr",
+  "format": "F4",
+  "notes": "F4 (research/viral-formats-2026-12-08.md): text hook over full-bleed footage + sound. Hook starts with a number (viral.app: number openings beat the median more often). Times: Paris, 10 Dec 2026, Asr 14:37 and Maghrib 16:54 (api.aladhan.com method 12 UOIF, as recorded in mm-fr-010 notes); if posted on another day, update both times first. App captions are the review-passed mm-fr-010 captions (FR App Store description v1.0.4). App-screen crops: [0.195,0.385,0.797,0.85] (prayer list, passed in mm-fr-010 shot 2) and [0.06,0.36,0.94,0.96] (passed in mm-fr-008 r2, no status bar); full-bleed cover crops a further ~3% / ~8% off each side: check on the contact sheet. Stock declarations come from each Pixabay page's text (no people, no logos, no AI label, 2020/2022 uploads); the frames were not seen by the authoring session: the contact-sheet review confirms. WRITTEN, NOT YET RENDERED. Not for posting until the contact-sheet review passes.",
+  "assets": {
+    "desert_mosque": {
+      "type": "video",
+      "source": "pixabay",
+      "title": "Nebi Mussa mosque at the Judean Desert at sunset",
+      "author": "samirsmier",
+      "url": "https://cdn.pixabay.com/video/2022/08/05/126788-737028098_large.mp4",
+      "page_url": "https://pixabay.com/videos/mosque-islam-desert-sunset-dunes-126788/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"]
+    },
+    "minaret_night": {
+      "type": "video",
+      "source": "pixabay",
+      "title": "Illuminated mosque minaret beneath a star-filled night sky",
+      "author": "DesignwithRiyas",
+      "url": "https://cdn.pixabay.com/video/2020/03/25/34260-400974076_large.mp4",
+      "page_url": "https://pixabay.com/videos/mosque-minaret-islam-34260/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"]
+    },
+    "prayer_times": {
+      "type": "image",
+      "source": "app",
+      "title": "MishMish FR App Store screenshot 01 (prayer times, demo data)",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2d/e0/bb/2de0bb75-2504-65da-59a8-37a80f8f72fc/MM-baseline-fr-iphone-01-prayer-times.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/fr/app/id6788795610"
+    }
+  },
+  "shots": [
+    {
+      "asset": "desert_mosque",
+      "start": 0.0,
+      "duration": 2.6,
+      "push_in": 0.05,
+      "captions": [{"text": "14h37 : Asr à Paris le 10 décembre", "at": 0.0, "pop": "words"}]
+    },
+    {
+      "asset": "desert_mosque",
+      "start": 2.6,
+      "duration": 2.2,
+      "push_in": 0.04,
+      "captions": [{"text": "Maghrib à 16h54.", "at": 0.0}]
+    },
+    {
+      "asset": "minaret_night",
+      "start": 0.5,
+      "duration": 2.4,
+      "push_in": 0.05,
+      "captions": [{"text": "En hiver, la journée file vite.", "at": 0.0}]
+    },
+    {
+      "asset": "prayer_times",
+      "crop": [0.195, 0.385, 0.797, 0.85],
+      "duration": 2.6,
+      "push_in": 0.03,
+      "captions": [{"text": "Les horaires de prière de ton lieu", "at": 0.0}]
+    },
+    {
+      "asset": "prayer_times",
+      "crop": [0.06, 0.36, 0.94, 0.96],
+      "duration": 2.6,
+      "push_in": 0.03,
+      "captions": [{"text": "Une alerte à l’heure de chaque adhan", "at": 0.0}]
+    }
+  ],
+  "end_card": {"app_name": "MishMish", "store_line": "Appli avec abonnement\nApp Store et Google Play", "duration": 2.2},
+  "sound": {
+    "source": "wikimedia-cc0",
+    "title": "bee-hive-pad-master (100 Ambient Atmospheric Soundtracks, Straylight Drones Collection)",
+    "author": "John Bartmann",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/John_Bartmann_-_bee-hive-pad-master_%28audio%29.ogg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:John_Bartmann_-_bee-hive-pad-master_(audio).ogg",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "start": 8.0,
+    "notes": "CC0 1.0 on Commons (uploaded 2 Mar 2021, from the Free Music Archive). Calm pad, no beat. Not heard by the authoring session: the reviewer listens once."
+  },
+  "post_caption": "14h37 : c’est l’heure de Asr à Paris le 10 décembre, et Maghrib tombe à 16h54 (calcul UOIF). En hiver, entre le travail, les cours et la nuit qui arrive tôt, la prière de l’après-midi passe vite. MishMish affiche les horaires de prière de ton lieu et peut t’envoyer une alerte à l’heure de chaque adhan. Et toi, Asr tombe à quelle heure chez toi ? Appli avec abonnement, sur l’App Store et Google Play. #asr #priere #hiver #muslim",
+  "_tracking": {
+    "ct": "tiktok-mm-fr-r3-f4-asr-001",
+    "src": "tiktok-mm-fr-r3-f4-asr-001",
+    "link": "https://apps.apple.com/fr/app/apple-store/id6788795610?pt={PROVIDER_TOKEN}&ct=tiktok-mm-fr-r3-f4-asr-001&mt=8",
+    "account": "tiktok:@mishmish548",
+    "strategy": "F4 text hook over full-bleed footage (winter Asr)"
+  }
+}

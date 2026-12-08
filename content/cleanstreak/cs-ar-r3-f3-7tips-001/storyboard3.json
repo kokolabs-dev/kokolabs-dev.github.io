@@ -1,0 +1,60 @@
+{
+  "schema": 3,
+  "kind": "carousel",
+  "variant": "story",
+  "app": "cleanstreak",
+  "id": "cs-ar-r3-f3-7tips-001",
+  "lang": "ar",
+  "format": "F3",
+  "arabic_font": "sans",
+  "notes": "F3 10-slide story (slide 1 hook, slide 2 second hook, 3-9 body, 10 app + subscription). DEVIATION, on purpose: the brief's title '7 things that helped me stop smoking' is first person, but nobody on the brand account has a quit story to tell, and content/README.md forbids first-person stories that did not happen. So the title is '٧ أشياء تساعدك تترك الدخان' (7 things that help you quit smoking). Tips 1-7 paraphrase, in Saudi dialect, the U.S. National Cancer Institute's smokefree.gov 'Prepare to quit' page (read 8 Dec 2026, https://smokefree.gov/quit-smoking/getting-started/prepare-to-quit): quit date no more than a week or two away; know why you quit; know your triggers; plan a list of activities for cravings; tell family and friends and how they can help; ask them not to give you a cigarette no matter what you say; think about what you will do with the money. No health or medical claims. Slide 10 = the live ar-SA 3.0.8 description (itunes lookup id 6759622418 country=sa, 8 Dec 2026): tracking time since quitting (cs-ar-008 wording), daily exercises, achievements (milestones), books; subscription required. Arabic-Indic digits so every glyph is in Noto Sans Arabic; 'CleanStreak' on its own line (Latin font). Counter crop not measured (see cs-ar-r3-f4-ramadan-001). WRITTEN, NOT YET RENDERED.",
+  "assets": {
+    "city_night": {
+      "type": "video",
+      "source": "pixabay",
+      "title": "Nighttime cityscape with illuminated skyscrapers",
+      "author": "Life-Of-Vids",
+      "url": "https://cdn.pixabay.com/video/2016/05/12/3134-166335905_large.mp4",
+      "page_url": "https://pixabay.com/videos/city-night-cityscape-skyline-3134/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"]
+    },
+    "crescent": {
+      "type": "video",
+      "source": "pixabay",
+      "title": "Crescent moon and moving clouds",
+      "author": "motionstock",
+      "url": "https://cdn.pixabay.com/video/2019/09/24/27186-362518474_large.mp4",
+      "page_url": "https://pixabay.com/videos/crescent-moon-cloud-night-sky-27186/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"]
+    },
+    "counter": {
+      "type": "image",
+      "source": "app",
+      "title": "CleanStreak ar-SA App Store screenshot 01 (progress counter, demo data)",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/ab/95/8dab9504-1169-fe51-2893-7a893eee8051/2026-11-16-ar-SA-01-progress.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418"
+    }
+  },
+  "slides": [
+    {"asset": "city_night", "at": 2.0, "text": "٧ أشياء تساعدك تترك الدخان"},
+    {"asset": "crescent", "at": 1.0, "text": "احفظها قبل رمضان"},
+    {"asset": "city_night", "at": 5.0, "text": "١\nحدّد يوم توقفك", "sub": "خلّه خلال أسبوع أو أسبوعين"},
+    {"asset": "crescent", "at": 3.0, "text": "٢\nاكتب أسبابك", "sub": "وخلّها قدام عينك"},
+    {"asset": "city_night", "at": 8.0, "text": "٣\nاعرف وش يخليك تدخن", "sub": "الطلعات؟ الزهق؟ بعد الأكل؟"},
+    {"asset": "crescent", "at": 5.0, "text": "٤\nجهّز قائمة لوقت الرغبة", "sub": "أشياء تسويها بدل السيجارة"},
+    {"asset": "city_night", "at": 11.0, "text": "٥\nقل لأهلك وربعك", "sub": "وقل لهم كيف يساعدونك"},
+    {"asset": "crescent", "at": 7.0, "text": "٦\nاطلب منهم طلب واحد", "sub": "لا يعطونك سيجارة مهما قلت"},
+    {"asset": "city_night", "at": 14.0, "text": "٧\nاحسب وش بتسوي بالفلوس", "sub": "اللي كنت تصرفها على الدخان"},
+    {"asset": "counter", "crop": [0.0, 0.07, 1.0, 0.88], "text": "CleanStreak\nيتتبّع المدة منذ توقفك", "sub": "تمارين يومية، إنجازات وكتب\nيتطلب اشتراك"}
+  ],
+  "post_caption": "٧ أشياء تساعدك تترك الدخان، احفظها قبل رمضان. النصائح مأخوذة من دليل الاستعداد للإقلاع في smokefree.gov. وإذا تبي تتابع نفسك: CleanStreak يتتبّع المدة منذ توقفك، وفيه تمارين يومية وإنجازات وكتب. التطبيق يتطلب اشتراك على آب ستور، وهو ليس علاجًا طبيًا. أي نصيحة فيها جربتها قبل؟ #ترك_التدخين #رمضان #السعودية",
+  "_tracking": {
+    "ct": "tiktok-cs-ar-r3-f3-7tips-001",
+    "src": "tiktok-cs-ar-r3-f3-7tips-001",
+    "link": "https://apps.apple.com/sa/app/apple-store/id6759622418?pt={PROVIDER_TOKEN}&ct=tiktok-cs-ar-r3-f3-7tips-001&mt=8",
+    "account": "tiktok:@cleanstreak8",
+    "strategy": "F3 photo mode 10-slide list"
+  }
+}

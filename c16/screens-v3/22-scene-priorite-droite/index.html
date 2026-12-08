@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>22 Planche illustration · priorité de droite · Angle Mort screens-v3</title>
+<link rel="stylesheet" href="../fonts/fonts.css">
+<link rel="stylesheet" href="../frames.css">
+<style>
+  body { display: block; padding: 24px 20px 48px; }
+  .wrap { max-width: 1000px; margin: 0 auto; }
+  .boards { display: flex; flex-wrap: wrap; gap: 24px; margin-top: 20px; }
+  .bd { width: 460px; padding: 20px; border-radius: 12px; }
+  .bd.frame { height: auto; display: block; outline: 0; }
+  .bd img { display: block; width: 100%; height: auto; }
+  .bd p { margin: 12px 0 0; font-size: 14px; line-height: 1.4; }
+  .thumbs { display: flex; gap: 16px; align-items: flex-end; margin-top: 20px; }
+  .thumbs img { display: block; width: 120px; height: 96px; border-radius: 8px; }
+  ul.rules { max-width: 760px; margin: 20px 0 0; padding-left: 18px; font-size: 15px; line-height: 1.5; color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1 class="h1">22 · Illustration&#8239;: priorité de droite</h1>
+  <p class="small sub" style="margin-top:8px">Planche du système de schémas v3. Chaque schéma est maintenant un fichier (<code>scenes/*.svg</code>), clair et sombre, au lieu de 12 copies dans les frames · <a href="../">Toutes les frames</a></p>
+
+  <div class="boards">
+    <figure class="bd frame" style="margin:0">
+      <img src="../scenes/prio01-toi.svg" alt="Carrefour sans panneau ni marquage, vu du dessus, avec l’étiquette toi sur ta voiture." data-k-aria="content.q.prio01.scene.a11y">
+      <p>Clair, avec l’étiquette «&nbsp;toi&nbsp;» (une seule fois, sur la première question d’échauffement).</p>
+    </figure>
+    <figure class="bd frame dark" style="margin:0">
+      <img src="../scenes/prio01-dark.svg" alt="Même carrefour, mode sombre.">
+      <p>Sombre, v3&#8239;: chaque voiture a un contour de 1,5&nbsp;pt (Paper à 80&nbsp;%) qui entoure aussi les roues, donc les roues ne flottent plus.</p>
+    </figure>
+  </div>
+
+  <h2 class="h3" style="margin-top:28px">Vignette de révision (96&nbsp;pt), frame 16</h2>
+  <div class="thumbs">
+    <img src="../scenes/prio01.svg" alt="">
+    <img src="../scenes/prio01-dark.svg" alt="">
+  </div>
+
+  <ul class="rules">
+    <li>La chaussée est un espace&#8239;: les blocs <em>hors route</em> sont remplis (#E9E2D3 en clair, #2B313E en sombre), la route garde la couleur du fond.</li>
+    <li>Aucun marquage au sol sur ce schéma&#8239;: la question dit «&nbsp;Aucun panneau ni marquage de priorité&nbsp;».</li>
+    <li>Silhouettes vues du dessus&#8239;: avant effilé, pare-brise et lunette en Vitre, 4 roues. Ta voiture en Signal, l’autre en blanc (clair) ou Vitre (sombre).</li>
+    <li>Format 5:4 (320×256). À l’examen, le schéma prend toute la place libre au-dessus de la question. En révision, après «&nbsp;Vérifier&nbsp;», il devient une vignette de 120×96&nbsp;pt à côté de la question (on la touche pour l’agrandir).</li>
+    <li>Le texte «&nbsp;toi&nbsp;» est dessiné par l’appli (clé <code>content.scene.you</code>), pas écrit en dur dans l’image livrée.</li>
+  </ul>
+</div>
+</body>
+</html>

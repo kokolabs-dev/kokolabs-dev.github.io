@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>04 Par quoi on commence · Angle Mort screens-v3</title>
+<link rel="stylesheet" href="../fonts/fonts.css">
+<link rel="stylesheet" href="../frames.css">
+<style>
+  .steps { display: flex; gap: 4px; }
+  .steps i { display: block; width: 18px; height: 4px; border-radius: 2px; background: var(--track); }
+  .steps i.on { background: var(--fg); }
+  .choice { align-items: flex-start; padding: 16px; }
+  .choice .chev { margin-top: 2px; }
+  .warm { display: flex; gap: 4px; margin-top: 12px; }
+  .warm i { display: block; width: 26px; height: 20px; border-radius: 3px; background: var(--block); }
+  /* v3: the empty exam sheet fills the full width of the row (critique v2 C14) */
+  .sheet-prev { display: grid; grid-template-columns: repeat(10, 1fr); gap: 3px; margin-top: 12px; width: 100%; }
+  .sheet-prev i { display: block; height: 12px; border-radius: 2px; background: var(--block); }
+</style>
+</head>
+<body>
+<p class="label">04 · Par quoi on commence&#8239;: échauffement d’abord, «&nbsp;Gratuit · une fois&nbsp;», durée «&nbsp;environ 30&nbsp;min&nbsp;», feuille d’examen vide sur toute la largeur · clair · 390×844 · <a href="../">Toutes les frames</a></p>
+<main class="frame">
+  <div class="status" aria-hidden="true"><span>18:23</span><svg width="62" height="12" viewBox="0 0 62 12" fill="currentColor"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="6" width="3" height="6" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/><rect x="34.5" y="0.5" width="23" height="11" rx="3" fill="none" stroke="currentColor" opacity=".45"/><rect x="36.5" y="2.5" width="15" height="7" rx="1.5"/><rect x="59" y="4" width="2" height="4" rx="1" opacity=".45"/></svg></div>
+  <div class="hdr-push">
+    <button class="back" type="button"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-k="common.back">Retour</span></button>
+    <span class="trail steps" role="img" aria-label="Étape 3 sur 3" data-k-aria="onboarding.step.a11y"><i class="on"></i><i class="on"></i><i class="on"></i></span>
+  </div>
+
+  <div class="content">
+    <h1 class="ltitle" style="margin-bottom:24px" data-k="start.title">Par quoi on commence&#8239;?</h1>
+
+    <div class="choices" role="list">
+      <button class="choice" type="button" role="listitem">
+        <span class="main">
+          <span class="t" style="display:block" data-k="start.warmup.title">5 questions pour t’échauffer</span>
+          <span class="d" style="display:block" data-k="start.warmup.detail">Sans chrono, environ 2&nbsp;minutes</span>
+          <span class="warm" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+        </span>
+        <svg class="chev" viewBox="0 0 20 20" aria-hidden="true"><path d="M8 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <button class="choice" type="button" role="listitem">
+        <span class="main">
+          <span class="t" style="display:block" data-k="start.mock.title">Un examen blanc complet</span>
+          <span class="d" style="display:block" data-k="start.mock.detail">50 questions · environ 30&nbsp;minutes · chronométré</span>
+          <span class="sheet-prev" role="img" aria-label="Une feuille de 50 cases, une par question" data-k-aria="start.mock.sheet.a11y"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+          <span class="free" data-k="start.mock.free">Gratuit · une fois</span>
+        </span>
+        <svg class="chev" viewBox="0 0 20 20" aria-hidden="true"><path d="M8 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+
+    <p class="small sub" style="margin-top:16px" data-k="start.note">Tu as droit à un seul examen blanc gratuit. Si tu dois t’arrêter, tu le recommences depuis le début&#8239;: il compte quand tu le termines.</p>
+  </div>
+
+  <div class="bottom" style="padding-bottom:24px">
+    <button class="tlink block" type="button" data-k="start.later">Aller à l’accueil</button>
+  </div>
+  <div class="home-ind" aria-hidden="true"></div>
+</main>
+</body>
+</html>

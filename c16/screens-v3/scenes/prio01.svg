@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 256" width="320" height="256">
+  <!-- Angle Mort v3 scene "priorité de droite", light. One file per theme instead of 12 inline copies (v2).
+       Fills: road = Paper, off-road blocks = Block, kerbs/arrows = Ink 2 pt, your car = Signal, other car = White, glass = Vitre. -->
+  <defs><clipPath id="c"><rect width="320" height="256" rx="12"/></clipPath>
+    <g id="car">
+      <path fill="#1B1F2A" d="M-14-14h3v8h-3zM11-14h3v8h-3zM-14 7h3v8h-3zM11 7h3v8h-3z"/>
+      <path d="M-11-12C-11-17.5-8-20-4.5-20h9C8-20 11-17.5 11-12v27c0 3-2 5-5 5h-12c-3 0-5-2-5-5z" stroke="#1B1F2A" stroke-width="2" stroke-linejoin="round"/>
+      <path fill="#C9D6DF" stroke="#1B1F2A" stroke-width="1.5" stroke-linejoin="round" d="M-8-8.5q8-3 16 0l-1.2 6h-13.6zM-7 10.5h14l.8 4q-7.8 2-15.6 0z"/>
+    </g>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect fill="#F6F2E9" width="320" height="256"/>
+    <path fill="#E9E2D3" d="M0 0H125V77A16 16 0 0 1 109 93H0ZM195 0H320V93H211A16 16 0 0 1 195 77ZM0 163H109A16 16 0 0 1 125 179V256H0ZM195 256V179A16 16 0 0 1 211 163H320V256Z"/>
+    <path fill="none" stroke="#1B1F2A" stroke-width="2" stroke-linecap="round" d="M0 93H109A16 16 0 0 0 125 77V0M195 0V77A16 16 0 0 0 211 93H320M0 163H109A16 16 0 0 1 125 179V256M195 256V179A16 16 0 0 1 211 163H320"/>
+  </g>
+  <path fill="none" stroke="#1B1F2A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M177.5 177V151M171 157.5l6.5-6.5 6.5 6.5M213 110.5H187M193.5 104l-6.5 6.5 6.5 6.5"/>
+  <use href="#car" transform="translate(177.5 205)" fill="#F2A007"/>
+  <use href="#car" transform="translate(240 110.5) rotate(-90)" fill="#FFFFFF"/>
+</svg>

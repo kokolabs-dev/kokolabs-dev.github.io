@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>23 Icône v3 · rétroviseur et angle mort · Angle Mort screens-v3</title>
+<link rel="stylesheet" href="../fonts/fonts.css">
+<link rel="stylesheet" href="../frames.css">
+<style>
+  body { display: block; padding: 24px 20px 48px; }
+  .wrap { max-width: 1080px; margin: 0 auto; }
+  .row { display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-end; margin-top: 20px; }
+  figure { margin: 0; }
+  figcaption { font: 500 13px/1.35 var(--sans); color: var(--muted); margin-top: 8px; max-width: 300px; }
+  .ic { display: block; }
+  .m1024 { width: 256px; height: 256px; border-radius: 57.3px; }
+  .s60 { width: 60px; height: 60px; border-radius: 13.4px; }
+  .s40 { width: 40px; height: 40px; border-radius: 8.9px; }
+  .s29 { width: 29px; height: 29px; border-radius: 6.5px; }
+  .home { display: flex; gap: 28px; align-items: flex-end; padding: 20px 24px; border-radius: 12px; }
+  .home.l { background: #E9E6EF; }
+  .home.d { background: #0B0B0F; }
+  .home.t { background: #121212; }
+  .home.m { background: #DDE3EA; }
+  .home figure { text-align: center; }
+  .home figcaption { margin: 6px auto 0; font-size: 12px; }
+  .home.d figcaption, .home.t figcaption { color: #A7ADB8; }
+  .squint .ic { filter: blur(1px); }
+  .tabs-demo { display: flex; gap: 40px; padding: 16px 28px; border-radius: 12px; }
+  .tabs-demo.l { background: var(--paper); border: 1px solid var(--hairline); --c-off: var(--muted); --c-on: var(--ink); }
+  .tabs-demo.d { background: var(--ink); --c-off: var(--muted-d); --c-on: var(--paper); }
+  .tabs-demo span { display: flex; flex-direction: column; align-items: center; gap: 4px; font: 600 11px/1.2 var(--sans); color: var(--c-off); }
+  .tabs-demo span.on { color: var(--c-on); }
+  .tabs-demo svg { width: 24px; height: 24px; }
+  table.chk { border-collapse: collapse; margin-top: 16px; font-size: 14px; }
+  table.chk th, table.chk td { text-align: left; padding: 6px 16px 6px 0; border-bottom: 1px solid var(--hairline); }
+  ul.rules { max-width: 800px; margin: 24px 0 0; padding-left: 18px; font-size: 15px; line-height: 1.5; color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1 class="h1">23 · Icône v3&#8239;: un rétroviseur qui se lit à 29&nbsp;px</h1>
+  <p class="small sub" style="margin-top:8px">Boîtier #8E95A5 (≈&nbsp;5,5:1 sur la tuile Ink, objectif ≥&nbsp;3:1), bras ≥&nbsp;12&nbsp;% de la largeur sur le maître «&nbsp;petite taille&nbsp;», miroir incliné de 8°, mêmes couleurs que la page de bienvenue (verre blanc, zone Signal, séparation Ink pleine) · <a href="../">Toutes les frames</a></p>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <defs>
+      <clipPath id="gl-L"><path d="M23 24.5C16 24.5 14 31 14 41V59C14 69 16 75.5 23 75.5L71 69C77 68.3 80 65.5 80 60V40C80 34.5 77 31.7 71 31Z"/></clipPath>
+      <clipPath id="gl-S"><path d="M23 26C17 26 15 32 15 42V58C15 68 17 74 23 74L70 68C77 67.2 79 64.6 79 60V40C79 35.4 77 32.8 70 32Z"/></clipPath>
+      <!-- 1024 master (used at >= 60 px) -->
+      <symbol id="icon-L" viewBox="0 0 100 100">
+        <rect width="100" height="100" fill="#1B1F2A"/>
+        <g transform="rotate(-8 50 50) translate(6 6) scale(.88)">
+          <path d="M76 49L93 61V80H84V66L74 57Z" fill="#8E95A5"/>
+          <path d="M22 20C13 20 10 28 10 40V60C10 72 13 80 22 80L72 73C80 72 84 68 84 61V39C84 32 80 28 72 27Z" fill="#8E95A5"/>
+          <path d="M23 24.5C16 24.5 14 31 14 41V59C14 69 16 75.5 23 75.5L71 69C77 68.3 80 65.5 80 60V40C80 34.5 77 31.7 71 31Z" fill="#FFFFFF" stroke="#1B1F2A" stroke-width="1.2"/>
+          <g clip-path="url(#gl-L)"><rect width="34" height="100" fill="#F2A007"/><rect x="33.2" y="20" width="1.8" height="60" fill="#1B1F2A"/></g>
+        </g>
+      </symbol>
+      <!-- small-size master (29 / 40 px): thicker rim, arm 14 units = 12.3 % of the tile after scaling, zone 32 % -->
+      <symbol id="icon-S" viewBox="0 0 100 100">
+        <rect width="100" height="100" fill="#1B1F2A"/>
+        <g transform="rotate(-8 50 50) translate(6 6) scale(.88)">
+          <path d="M72 50L94 64V88H80V72L68 62Z" fill="#8E95A5"/>
+          <path d="M21 18C11 18 7 27 7 40V60C7 73 11 82 21 82L73 75C83 74 87 68 87 61V39C87 32 83 26 73 25Z" fill="#8E95A5"/>
+          <path d="M23 26C17 26 15 32 15 42V58C15 68 17 74 23 74L70 68C77 67.2 79 64.6 79 60V40C79 35.4 77 32.8 70 32Z" fill="#FFFFFF" stroke="#1B1F2A" stroke-width="2"/>
+          <g clip-path="url(#gl-S)"><rect width="36" height="100" fill="#F2A007"/><rect x="34.5" y="20" width="3" height="60" fill="#1B1F2A"/></g>
+        </g>
+      </symbol>
+      <!-- iOS tinted: grayscale levels under a tint (simulated with tint #E8B45A on black) -->
+      <symbol id="icon-T" viewBox="0 0 100 100">
+        <rect width="100" height="100" fill="#000"/>
+        <g transform="rotate(-8 50 50) translate(6 6) scale(.88)" fill="#E8B45A">
+          <path d="M72 50L94 64V88H80V72L68 62Z" fill-opacity=".55"/>
+          <path d="M21 18C11 18 7 27 7 40V60C7 73 11 82 21 82L73 75C83 74 87 68 87 61V39C87 32 83 26 73 25Z" fill-opacity=".55"/>
+          <path d="M23 26C17 26 15 32 15 42V58C15 68 17 74 23 74L70 68C77 67.2 79 64.6 79 60V40C79 35.4 77 32.8 70 32Z" fill="#000"/>
+          <path d="M23 26C17 26 15 32 15 42V58C15 68 17 74 23 74L70 68C77 67.2 79 64.6 79 60V40C79 35.4 77 32.8 70 32Z" fill-opacity=".9"/>
+          <g clip-path="url(#gl-S)"><rect width="36" height="100" fill="#000"/><rect x="17" width="17" height="100" fill-opacity=".45"/></g>
+        </g>
+      </symbol>
+      <!-- Android monochrome / themed: one colour, the glass is a hole, the zone is inset 3 units so it never merges with the rim -->
+      <symbol id="icon-M" viewBox="0 0 100 100">
+        <g transform="rotate(-8 50 50) translate(6 6) scale(.88)">
+          <path d="M72 50L94 64V88H80V72L68 62Z" fill="currentColor"/>
+          <path fill="currentColor" fill-rule="evenodd" d="M21 18C11 18 7 27 7 40V60C7 73 11 82 21 82L73 75C83 74 87 68 87 61V39C87 32 83 26 73 25ZM23 26C17 26 15 32 15 42V58C15 68 17 74 23 74L70 68C77 67.2 79 64.6 79 60V40C79 35.4 77 32.8 70 32Z"/>
+          <g clip-path="url(#gl-S)"><rect x="18" y="29" width="14" height="42" rx="3" fill="currentColor"/></g>
+        </g>
+      </symbol>
+    </defs>
+  </svg>
+
+  <div class="row">
+    <figure><svg class="ic m1024" viewBox="0 0 100 100" role="img" aria-label="Icône, maître 1024"><use href="#icon-L"/></svg><figcaption>Maître 1024 (montré à 256). Miroir incliné de 8° (ne se lit plus comme une pile couchée), boîtier #8E95A5, verre blanc cerclé d’Ink, zone d’angle mort en Signal (≈&nbsp;30&nbsp;% du verre), séparation pleine.</figcaption></figure>
+    <figure><svg class="ic m1024" viewBox="0 0 100 100" role="img" aria-label="Icône, maître petite taille"><use href="#icon-S"/></svg><figcaption>Maître petite taille (montré à 256). Rebord plus épais (8 unités), bras de 14 unités (12,3&nbsp;% de la tuile après mise à l’échelle), zone ≈&nbsp;32&nbsp;%, séparation de 3 unités.</figcaption></figure>
+  </div>
+
+  <h2 class="h3" style="margin-top:32px">Taille réelle (à regarder en DPR&nbsp;1), écran d’accueil clair et sombre</h2>
+  <div class="row">
+    <div class="home l">
+      <figure><svg class="ic s60" viewBox="0 0 100 100" role="img" aria-label="60 px"><use href="#icon-L"/></svg><figcaption>60 · 1024</figcaption></figure>
+      <figure><svg class="ic s40" viewBox="0 0 100 100" role="img" aria-label="40 px"><use href="#icon-S"/></svg><figcaption>40 · petit</figcaption></figure>
+      <figure><svg class="ic s29" viewBox="0 0 100 100" role="img" aria-label="29 px"><use href="#icon-S"/></svg><figcaption>29 · petit</figcaption></figure>
+    </div>
+    <div class="home d">
+      <figure><svg class="ic s60" viewBox="0 0 100 100" role="img" aria-label="60 px"><use href="#icon-L"/></svg><figcaption>60</figcaption></figure>
+      <figure><svg class="ic s40" viewBox="0 0 100 100" role="img" aria-label="40 px"><use href="#icon-S"/></svg><figcaption>40</figcaption></figure>
+      <figure><svg class="ic s29" viewBox="0 0 100 100" role="img" aria-label="29 px"><use href="#icon-S"/></svg><figcaption>29</figcaption></figure>
+    </div>
+  </div>
+
+  <h2 class="h3" style="margin-top:32px">Plissement d’yeux (flou 1&nbsp;px, simule le «&nbsp;squint test&nbsp;»)</h2>
+  <div class="row">
+    <div class="home l squint">
+      <figure><svg class="ic s60" viewBox="0 0 100 100" aria-hidden="true"><use href="#icon-L"/></svg><figcaption>60</figcaption></figure>
+      <figure><svg class="ic s40" viewBox="0 0 100 100" aria-hidden="true"><use href="#icon-S"/></svg><figcaption>40</figcaption></figure>
+      <figure><svg class="ic s29" viewBox="0 0 100 100" aria-hidden="true"><use href="#icon-S"/></svg><figcaption>29</figcaption></figure>
+    </div>
+  </div>
+
+  <h2 class="h3" style="margin-top:32px">Teintée (iOS) et monochrome (Android, icône à thème)</h2>
+  <div class="row">
+    <div class="home t">
+      <figure><svg class="ic s60" viewBox="0 0 100 100" role="img" aria-label="Teintée 60 px"><use href="#icon-T"/></svg><figcaption>teintée 60</figcaption></figure>
+      <figure><svg class="ic s40" viewBox="0 0 100 100" role="img" aria-label="Teintée 40 px"><use href="#icon-T"/></svg><figcaption>40</figcaption></figure>
+      <figure><svg class="ic s29" viewBox="0 0 100 100" role="img" aria-label="Teintée 29 px"><use href="#icon-T"/></svg><figcaption>29</figcaption></figure>
+    </div>
+    <div class="home m" style="color:#2B3A55">
+      <figure><svg class="ic s60" viewBox="0 0 100 100" role="img" aria-label="Monochrome 60 px" style="background:#C5D0DC"><use href="#icon-M"/></svg><figcaption>mono 60</figcaption></figure>
+      <figure><svg class="ic s40" viewBox="0 0 100 100" role="img" aria-label="Monochrome 40 px" style="background:#C5D0DC; border-radius:50%"><use href="#icon-M"/></svg><figcaption>40 (rond)</figcaption></figure>
+      <figure><svg class="ic s29" viewBox="0 0 100 100" role="img" aria-label="Monochrome 29 px" style="background:#C5D0DC; border-radius:50%"><use href="#icon-M"/></svg><figcaption>29</figcaption></figure>
+    </div>
+  </div>
+
+  <h2 class="h3" style="margin-top:32px">Onglet «&nbsp;Angles morts&nbsp;» (24&nbsp;pt)&#8239;: séparation pleine, zone remplie dans les deux états</h2>
+  <div class="row">
+    <div class="tabs-demo l">
+      <span><svg viewBox="0 0 24 24" aria-hidden="true"><g transform="rotate(-8 12 12)"><path d="M19.4 13l2.9 2.5V19" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8.2 5.2L5.3 4.8C3.1 4.8 2.4 6.7 2.4 9.6v4.8c0 2.9.7 4.8 2.9 4.8L8.2 18.8Z" fill="currentColor"/><path d="M5.3 4.8C3.1 4.8 2.4 6.7 2.4 9.6v4.8c0 2.9.7 4.8 2.9 4.8l12-1.7c1.9-.2 2.9-1.2 2.9-2.9V9.4c0-1.7-1-2.7-2.9-2.9z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.2 5.2v13.6" fill="none" stroke="currentColor" stroke-width="1.8"/></g></svg><span data-k="tab.blind">Angles morts</span></span>
+      <span class="on"><svg viewBox="0 0 24 24" aria-hidden="true"><g transform="rotate(-8 12 12)"><path d="M19.4 13l2.9 2.5V19" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5.3 4.8C3.1 4.8 2.4 6.7 2.4 9.6v4.8c0 2.9.7 4.8 2.9 4.8l12-1.7c1.9-.2 2.9-1.2 2.9-2.9V9.4c0-1.7-1-2.7-2.9-2.9z" fill="currentColor" fill-opacity=".22" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.2 5.2L5.3 4.8C3.1 4.8 2.4 6.7 2.4 9.6v4.8c0 2.9.7 4.8 2.9 4.8L8.2 18.8Z" fill="currentColor"/><path d="M8.2 5.2v13.6" fill="none" stroke="currentColor" stroke-width="1.8"/></g></svg><span data-k="tab.blind">Angles morts</span></span>
+    </div>
+    <div class="tabs-demo d">
+      <span><svg viewBox="0 0 24 24" aria-hidden="true"><g transform="rotate(-8 12 12)"><path d="M19.4 13l2.9 2.5V19" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M8.2 5.2L5.3 4.8C3.1 4.8 2.4 6.7 2.4 9.6v4.8c0 2.9.7 4.8 2.9 4.8L8.2 18.8Z" fill="currentColor"/><path d="M5.3 4.8C3.1 4.8 2.4 6.7 2.4 9.6v4.8c0 2.9.7 4.8 2.9 4.8l12-1.7c1.9-.2 2.9-1.2 2.9-2.9V9.4c0-1.7-1-2.7-2.9-2.9z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.2 5.2v13.6" fill="none" stroke="currentColor" stroke-width="1.8"/></g></svg><span data-k="tab.blind">Angles morts</span></span>
+      <span class="on"><svg viewBox="0 0 24 24" aria-hidden="true"><g transform="rotate(-8 12 12)"><path d="M19.4 13l2.9 2.5V19" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M5.3 4.8C3.1 4.8 2.4 6.7 2.4 9.6v4.8c0 2.9.7 4.8 2.9 4.8l12-1.7c1.9-.2 2.9-1.2 2.9-2.9V9.4c0-1.7-1-2.7-2.9-2.9z" fill="currentColor" fill-opacity=".22" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M8.2 5.2L5.3 4.8C3.1 4.8 2.4 6.7 2.4 9.6v4.8c0 2.9.7 4.8 2.9 4.8L8.2 18.8Z" fill="currentColor"/><path d="M8.2 5.2v13.6" fill="none" stroke="currentColor" stroke-width="1.8"/></g></svg><span data-k="tab.blind">Angles morts</span></span>
+    </div>
+  </div>
+
+  <table class="chk">
+    <thead><tr><th>Critère (revue v2, C6/C7)</th><th>v3</th><th>Statut</th></tr></thead>
+    <tbody>
+      <tr><td>Boîtier ≥&nbsp;3:1 sur la tuile</td><td>#8E95A5 sur #1B1F2A ≈&nbsp;5,5:1 (calculé, WCAG)</td><td>fait</td></tr>
+      <tr><td>Bras ≥&nbsp;12&nbsp;% de la tuile (petit maître)</td><td>14 unités × 0,88 = 12,3&nbsp;%</td><td>fait</td></tr>
+      <tr><td>Miroir incliné ≈&nbsp;8°</td><td>−8° (sens antihoraire), même angle sur 01, 25 et l’onglet</td><td>fait</td></tr>
+      <tr><td>Couleurs unifiées avec 01</td><td>verre blanc, zone Signal, séparation Ink pleine</td><td>fait (boîtier Ink sur 01 parce que le fond est clair)</td></tr>
+      <tr><td>Onglet sans air de ticket</td><td>séparation pleine, zone remplie dans les deux états</td><td>fait</td></tr>
+      <tr><td>Test DPR&nbsp;1, plissement, teintée, monochrome</td><td>planche prête ci-dessus</td><td>à regarder au rendu par le coordinateur (pas vu par cette session)</td></tr>
+    </tbody>
+  </table>
+
+  <ul class="rules">
+    <li>Le contraste zone Signal / boîtier n’est que ≈&nbsp;1,4:1 en luminance (teintes différentes, orange contre gris bleu). Le verre est donc cerclé d’Ink (1,2 unité sur le maître 1024, 2 sur le petit) pour séparer le rebord de la zone.</li>
+    <li>Monochrome Android&#8239;: une seule couleur, le verre devient un trou et la zone est rentrée de 3 unités pour ne pas se coller au rebord.</li>
+    <li>Pas encore fait&#8239;: exports PNG 1024 / 180 / 120 / 87 / 80 / 58 / 40 / 29, couches adaptatives Android (premier plan dans la zone sûre de 66&nbsp;dp). À faire quand le dessin est validé au rendu.</li>
+  </ul>
+</div>
+</body>
+</html>

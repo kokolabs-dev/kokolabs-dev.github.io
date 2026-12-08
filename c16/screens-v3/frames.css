@@ -1,0 +1,280 @@
+/* Angle Mort screens-v3. Started as a copy of screens-v2/frames.css; changes driven by research/c16-critique-v2.md top 10.
+   No decorative gradients, no drop shadows, no blur, radius <= 12. Mirrors tokens.json (same folder).
+   ONE exception to "no gradients": the 16 pt scroll-edge fade above a pinned button (.pin::before), which is a
+   functional scroll cue, not decoration (critique v2, C10).
+
+   NUMBER SYSTEM v3 (critique v2 item 3)
+   - Until plain-zero derivatives of Atkinson exist (FONTS-ZERO.md), EVERY figure that stands alone is set in Newsreader (.fig):
+     score, price, countdown, calendar, table values, scale labels, counts inside CTAs, the exam counter and the live timer.
+     .fig.t adds tabular figures for numbers that change in place (timer, counter, score, countdown).
+   - Mono is no longer used (its zero is slashed too). It comes back only if the plain-zero mono derivative ships.
+   - Numbers inside running sentences stay in Atkinson (still slashed until the derivative ships; tracked in FONTS-ZERO.md).
+   - The red "0 s" is gone: at time-out the timer shows the words "Temps écoulé".
+
+   CONTAINER SYSTEM v3 (critique v2 item 10 / C13)
+   - Borders (--line) ONLY on things you choose: answers, choice rows, secondary buttons.
+   - Hairlines (--hair) for navigation rows (.list) and separators.
+   - At most ONE lifted card (.card, --surface, no border) per screen, for the screen's main block.
+
+   v2.1 fix (coordinator): .content clips (overflow: hidden) so scrolled content never draws under the tab bar or a pinned button. */
+:root {
+  --ink: #1B1F2A;
+  --paper: #F6F2E9;
+  --white: #FFFFFF;
+  --signal: #F2A007;
+  --fault: #B3261E;
+  --pass: #1F6B4A;
+  --muted: #5A5F6B;
+  --rule: #8A8577;
+  --hairline: #DDD5C6;
+  --block: #E9E2D3;
+  --vitre: #C9D6DF;
+  --housing: #8E95A5;
+  --ink-2: #252A36;
+  --hair-d: #343A48;
+  --block-d: #2B313E;
+  --muted-d: #A7ADB8;
+  --fault-d: #F28B82;
+  --pass-d: #7CC4A0;
+
+  --sans: "Atkinson Hyperlegible Next", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --serif: "Newsreader", Georgia, "Times New Roman", serif;
+
+  --s1: 4px; --s2: 8px; --s3: 12px; --s4: 16px; --s5: 24px; --s6: 32px;
+  --margin: 20px;
+  --radius: 10px;
+  --btn-h: 52px;
+  --row-min: 56px;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--sans);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  -webkit-text-size-adjust: 100%;
+}
+.label { display: none; }
+@media (min-width: 700px) {
+  body { padding: var(--s6) 0; }
+  .label { display: block; width: 390px; margin: 0 0 var(--s3); font: 500 14px/1.4 var(--sans); color: var(--muted); }
+  .label a { color: var(--ink); }
+  .frame { outline: 1px solid var(--hairline); }
+}
+
+/* ---------- frame ---------- */
+.frame {
+  --bg: var(--paper); --fg: var(--ink); --surface: var(--white); --line: var(--rule); --hair: var(--hairline);
+  --sub: var(--muted); --ok: var(--pass); --bad: var(--fault); --on-bad: var(--white);
+  --track: rgba(27, 31, 42, 0.10); --cell: var(--block); --bad12: rgba(179, 38, 30, 0.12);
+  position: relative;
+  width: 390px;
+  height: 844px;
+  flex: none;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--sans);
+  font-size: 17px;
+  line-height: 1.4;
+}
+.frame.s360 { width: 360px; height: 800px; }
+.frame.dark {
+  --bg: var(--ink); --fg: var(--paper); --surface: var(--ink-2); --line: var(--rule); --hair: var(--hair-d);
+  --sub: var(--muted-d); --ok: var(--pass-d); --bad: var(--fault-d); --on-bad: var(--ink);
+  --track: rgba(246, 242, 233, 0.14); --cell: var(--block-d); --bad12: rgba(242, 139, 130, 0.12);
+}
+
+.status { flex: none; height: 47px; display: flex; align-items: center; justify-content: space-between; padding: 6px 26px 0 34px; font: 600 15px/1 var(--sans); }
+.status svg { display: block; }
+.home-ind { position: absolute; left: 50%; bottom: 8px; width: 134px; height: 5px; margin-left: -67px; border-radius: 3px; background: var(--fg); z-index: 3; }
+
+/* ---------- headers: exactly two patterns ---------- */
+.icon-btn { width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; color: var(--fg); background: none; border: 0; padding: 0; }
+.hdr { flex: none; height: 48px; display: grid; grid-template-columns: 44px 1fr 44px; align-items: center; padding: 0 var(--s2); }
+.hdr .ttl { text-align: center; font: 600 17px/1.2 var(--sans); margin: 0; }
+.hdr .trail { justify-self: end; }
+.hdr-push { flex: none; height: 48px; display: flex; align-items: center; padding: 0 var(--margin) 0 var(--s1); }
+.back { display: inline-flex; align-items: center; gap: 0; height: 44px; padding: 0 var(--s2) 0 0; background: none; border: 0; color: var(--fg); font: 400 17px/1 var(--sans); }
+.hdr-push .trail { margin-left: auto; font-size: 15px; color: var(--sub); }
+
+.content { flex: 1 1 auto; min-height: 0; overflow: hidden; padding: 0 var(--margin); display: flex; flex-direction: column; }
+.bottom { flex: none; padding: var(--s3) var(--margin) 34px; background: var(--bg); }
+/* pinned button container over scrolling content: solid, with a 16 pt fade above (the one allowed gradient) */
+.pin { position: relative; }
+.pin::before { content: ""; position: absolute; left: 0; right: 0; top: -16px; height: 16px; background: linear-gradient(to bottom, rgba(0,0,0,0), var(--bg)); pointer-events: none; }
+.frame:not(.dark) .pin::before { background: linear-gradient(to bottom, rgba(246, 242, 233, 0), var(--paper)); }
+.frame.dark .pin::before { background: linear-gradient(to bottom, rgba(27, 31, 42, 0), var(--ink)); }
+
+/* ---------- type ---------- */
+.h1 { font-family: var(--serif); font-weight: 600; font-size: 30px; line-height: 1.15; font-optical-sizing: auto; margin: 0; letter-spacing: -0.005em; }
+.h1.l { font-size: 34px; }
+.ltitle { font-family: var(--serif); font-weight: 600; font-size: 30px; line-height: 1.15; margin: var(--s1) 0 0; }
+.h3 { font-family: var(--serif); font-weight: 600; font-size: 20px; line-height: 1.2; margin: 0; }
+.body { font-size: 17px; line-height: 1.4; margin: 0; }
+.small { font-size: 14px; line-height: 1.4; margin: 0; }
+.sub { color: var(--sub); }
+.lbl { font: 600 14px/1.3 var(--sans); margin: 0; }
+.foot { font-size: 13px; line-height: 1.4; color: var(--sub); margin: 0; }
+.q { font-size: 19px; line-height: 1.35; font-weight: 500; margin: 0; }
+/* "1er": true superscript (OpenType sups where the font has it, synthesized otherwise) without opening the line spacing */
+.sups { font-variant-position: super; line-height: 0; }
+
+/* numbers */
+.fig { font-family: var(--serif); font-variant-numeric: lining-nums proportional-nums; font-optical-sizing: auto; }
+.fig.t { font-variant-numeric: lining-nums tabular-nums; }
+.cur { margin-left: 0.12em; }
+.counter, .hdr .ttl.counter { font: 600 18px/1 var(--serif); font-variant-numeric: lining-nums tabular-nums; }
+
+/* ---------- actions ---------- */
+.btn { display: flex; align-items: center; justify-content: center; gap: 0.25em; width: 100%; height: var(--btn-h); border: 0; border-radius: var(--radius); background: var(--signal); color: var(--ink); font: 600 17px/1 var(--sans); text-decoration: none; }
+.btn .fig { font-size: 19px; font-weight: 600; }
+.btn.sec { background: var(--surface); color: var(--fg); border: 1px solid var(--line); }
+.btn:disabled { background: var(--track); color: var(--sub); }
+.tlink { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 44px; padding: 0 var(--s2); background: none; border: 0; color: var(--fg); font: 600 15px/1.2 var(--sans); text-decoration: underline; text-underline-offset: 3px; }
+.tlink.block { display: flex; width: 100%; }
+.links { display: flex; justify-content: center; gap: var(--s4); margin-top: var(--s1); }
+.chev { flex: none; width: 20px; height: 20px; color: var(--sub); }
+
+/* ---------- choice rows (you pick one: border, tap to advance) ---------- */
+.choices { display: flex; flex-direction: column; gap: var(--s2); margin: 0; padding: 0; list-style: none; }
+.choice { display: flex; align-items: center; gap: var(--s3); min-height: 72px; padding: var(--s3) var(--s4); background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); color: var(--fg); text-align: left; width: 100%; font: inherit; }
+.choice .main { flex: 1 1 auto; min-width: 0; }
+.choice .t { font-size: 18px; line-height: 1.25; font-weight: 600; margin: 0; }
+.choice .d { font-size: 14px; line-height: 1.35; color: var(--sub); margin: 2px 0 0; }
+.choice .free { display: inline-block; margin-top: 8px; font: 600 13px/1 var(--sans); padding: 5px 8px; border-radius: 6px; background: var(--fg); color: var(--bg); }
+
+/* ---------- the one lifted card per screen ---------- */
+.card { background: var(--surface); border-radius: 12px; padding: var(--s4); }
+
+/* ---------- answer rows ---------- */
+.answers { display: flex; flex-direction: column; gap: var(--s2); }
+.ans { display: flex; align-items: flex-start; gap: var(--s3); min-height: var(--row-min); padding: 15px var(--s4); background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); color: var(--fg); }
+.key { flex: none; width: 18px; font: 700 17px/1.3 var(--sans); color: var(--sub); }
+.ans .txt { font-size: 17px; line-height: 1.3; margin: 0; flex: 1 1 auto; }
+.ans.sel { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+.ans.sel .key { color: var(--bg); }
+.ans.off { opacity: 0.45; }
+.ans.wait { opacity: 0.6; }
+.ans.ok { border: 2px solid var(--ok); padding: 14px 15px; }
+.ans.bad { border: 2px solid var(--bad); padding: 14px 15px; }
+.verdict { display: flex; align-items: center; gap: 6px; font: 600 14px/1.2 var(--sans); margin: 6px 0 0; }
+.ans.ok .verdict { color: var(--ok); }
+.ans.bad .verdict { color: var(--bad); }
+.g { width: 18px; height: 18px; flex: none; display: block; }
+
+/* ---------- hairline navigation lists ---------- */
+.list { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--hair); }
+.list li { display: flex; align-items: center; gap: var(--s3); min-height: 52px; padding: var(--s2) 0; border-bottom: 1px solid var(--hair); }
+.list.tight li { min-height: 48px; padding: 6px 0; }
+.list .main { flex: 1 1 auto; min-width: 0; }
+.list .t { margin: 0; font-size: 17px; line-height: 1.3; }
+.list .d { margin: 2px 0 0; font-size: 14px; line-height: 1.35; color: var(--sub); }
+.list .v { font-size: 17px; }
+.list .n { font: 600 20px/1 var(--serif); font-variant-numeric: lining-nums; }
+
+.tag-grave { display: inline-flex; align-items: center; height: 22px; padding: 0 7px; border-radius: 6px; background: var(--bad); color: var(--on-bad); font: 600 13px/1 var(--sans); white-space: nowrap; }
+
+/* ---------- exam ---------- */
+.timer { flex: none; display: flex; align-items: center; gap: var(--s3); height: 34px; padding: 0 var(--margin) var(--s2); }
+.timer .track { flex: 1; height: 6px; border-radius: 3px; background: var(--track); position: relative; overflow: hidden; }
+.timer .fill { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 3px; background: var(--signal); }
+.timer .sec { flex: none; min-width: 34px; text-align: right; font: 600 19px/1 var(--serif); font-variant-numeric: lining-nums tabular-nums; }
+.timer .sec small { font: 500 13px/1 var(--sans); margin-left: 2px; color: var(--sub); }
+.timer.late .fill { background: var(--bad); }
+.timer.late .sec, .timer.late .sec small { color: var(--bad); font-weight: 700; }
+/* "Le clignotant" v3: ONLY the bar blinks (turn-signal cadence, about 90/min); the digits stay at 100 % (critique v2 C5) */
+@media (prefers-reduced-motion: no-preference) {
+  .timer.late .fill { animation: blink 667ms steps(1, end) infinite; }
+}
+@keyframes blink { 0% { opacity: 1; } 50% { opacity: 0.3; } }
+/* reading phase: the question is read aloud; the 15 s have not started, the bar is full and still */
+.timer.reading .fill { width: 100%; background: var(--track); }
+.timer .rd { flex: none; display: inline-flex; align-items: center; gap: 6px; font: 600 15px/1 var(--sans); color: var(--sub); }
+/* time-out: words instead of "0 s" */
+.timer .out { flex: none; font: 700 15px/1 var(--sans); color: var(--bad); }
+
+.qbody { flex: 1 1 auto; min-height: 0; display: flex; flex-direction: column; padding: 0 var(--margin); overflow: hidden; }
+.qscene { position: relative; flex: 1 1 0; min-height: 140px; }
+.qscene > img, .qscene > svg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; object-fit: contain; }
+.qbody .q { margin: var(--s4) 0 var(--s4); }
+.slot { height: var(--btn-h); margin-top: var(--s3); }
+.qfoot { flex: none; height: 34px; }
+.status-line { margin: 0; display: flex; align-items: center; gap: var(--s2); height: var(--btn-h); padding: 0 var(--s4); border-radius: var(--radius); background: var(--surface); font: 600 15px/1.25 var(--sans); }
+.status-line.bad { color: var(--bad); }
+.status-line.sub { color: var(--sub); font-weight: 500; }
+
+/* ---------- result: verdict, score block with a 4 pt bar, "La feuille d'examen" ---------- */
+.verdict-l { display: flex; align-items: center; gap: 6px; font: 700 17px/1.2 var(--sans); margin: 0; }
+.verdict-l.bad { color: var(--bad); }
+.verdict-l.good { color: var(--ok); }
+.scoreblk { margin-top: 8px; }
+.scoreline { display: flex; align-items: baseline; gap: 6px; margin: 0; }
+.score { font-size: 60px; line-height: 0.9; font-weight: 600; }
+.score-of { font-size: 28px; line-height: 1; font-weight: 500; color: var(--sub); }
+.scorebar { position: relative; height: 4px; margin: 12px 0 0; border-radius: 2px; background: var(--track); }
+.scorebar .val { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 2px; background: var(--fg); }
+.scorebar .pl { position: absolute; top: -5px; width: 2px; height: 14px; margin-left: -1px; background: var(--ok); }
+.scorelbl { position: relative; height: 18px; margin-top: 4px; font: 600 13px/18px var(--serif); font-variant-numeric: lining-nums; color: var(--sub); }
+.scorelbl span { position: absolute; top: 0; }
+.scorelbl .pass { color: var(--ok); transform: translateX(-50%); white-space: nowrap; }
+.scorelbl .mx { right: 0; }
+.teach { margin: 10px 0 0; font-size: 15px; line-height: 1.4; }
+
+.sheet50 { display: grid; grid-template-columns: repeat(10, 1fr); gap: 4px; margin: var(--s2) 0 0; padding: 0; list-style: none; }
+/* correct = quiet block; error = 2 pt Fault outline + 12 % Fault fill; faute grave = solid Fault + "5"; unanswered = dashed */
+.sheet50 i { display: flex; align-items: center; justify-content: center; height: 20px; border-radius: 3px; background: var(--cell); font: 600 13px/1 var(--serif); font-style: normal; font-variant-numeric: lining-nums; }
+.sheet50 i.e { background: var(--bad12); box-shadow: inset 0 0 0 2px var(--bad); }
+.sheet50 i.gr { background: var(--bad); color: var(--on-bad); }
+.sheet50 i.u { background: transparent; box-shadow: none; border: 1.5px dashed var(--line); }
+.sheet50 i.u.gr { color: var(--bad); border-color: var(--bad); background: transparent; }
+@media (prefers-reduced-motion: no-preference) {
+  .sheet50 i { animation: fillin 150ms ease-out both; }
+  .sheet50 i:nth-child(n+11) { animation-delay: 110ms; }
+  .sheet50 i:nth-child(n+21) { animation-delay: 220ms; }
+  .sheet50 i:nth-child(n+31) { animation-delay: 330ms; }
+  .sheet50 i:nth-child(n+41) { animation-delay: 440ms; }
+}
+@keyframes fillin { from { opacity: 0; transform: scale(0.6); } to { opacity: 1; transform: none; } }
+.legend { display: flex; flex-wrap: wrap; gap: 4px var(--s3); margin: var(--s2) 0 0; padding: 0; list-style: none; font-size: 13px; line-height: 1.3; color: var(--sub); }
+.legend li { display: inline-flex; align-items: center; gap: 5px; }
+.legend i { display: inline-flex; align-items: center; justify-content: center; width: 16px; height: 12px; border-radius: 2px; background: var(--cell); font: 600 9px/1 var(--serif); font-style: normal; }
+.legend i.e { background: var(--bad12); box-shadow: inset 0 0 0 2px var(--bad); }
+.legend i.gr { background: var(--bad); color: var(--on-bad); }
+.legend i.u { background: transparent; border: 1.5px dashed var(--line); }
+
+/* miniature sheet (Home) */
+.mini50 { flex: none; display: grid; grid-template-columns: repeat(10, 5px); gap: 1.5px; }
+.mini50 i { display: block; width: 5px; height: 4px; border-radius: 1px; background: var(--cell); }
+.mini50 i.e { background: var(--bad12); box-shadow: inset 0 0 0 1px var(--bad); }
+.mini50 i.gr { background: var(--bad); }
+
+/* ---------- sheets ---------- */
+.scrim { position: absolute; inset: 0; background: rgba(27, 31, 42, 0.45); z-index: 1; }
+.sheet { position: absolute; left: 0; right: 0; bottom: 0; z-index: 2; background: var(--bg); color: var(--fg); border-radius: 12px 12px 0 0; padding: var(--s2) 0 0; display: flex; flex-direction: column; }
+.dark .sheet { background: var(--ink-2); }
+.grab { width: 36px; height: 5px; border-radius: 3px; background: var(--hair); margin: 0 auto var(--s3); }
+
+/* ---------- tab bar (3 tabs in v3: Progrès removed) ---------- */
+.tabs { flex: none; display: flex; border-top: 1px solid var(--hair); padding: 6px 0 30px; background: var(--bg); }
+.tab { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 3px; min-height: 44px; font: 600 11px/1.2 var(--sans); color: var(--sub); }
+.tab.on { color: var(--fg); }
+.tab svg { width: 24px; height: 24px; }
+
+/* ---------- inline notices (purchase states, offline) ---------- */
+.notice { display: flex; gap: 10px; align-items: flex-start; }
+.notice .g { margin-top: 2px; }
+.notice.bad .g { color: var(--bad); }
+.notice.ok .g { color: var(--ok); }
+.notice.sub .g { color: var(--sub); }
+.spin { width: 18px; height: 18px; flex: none; margin-top: 2px; border-radius: 50%; border: 2px solid var(--track); border-top-color: var(--fg); }
+@media (prefers-reduced-motion: no-preference) { .spin { animation: spin 900ms linear infinite; } }
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }

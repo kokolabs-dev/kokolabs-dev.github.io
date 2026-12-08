@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>03 Date de l’examen · Angle Mort screens-v3</title>
+<link rel="stylesheet" href="../fonts/fonts.css">
+<link rel="stylesheet" href="../frames.css">
+<style>
+  .steps { display: flex; gap: 4px; }
+  .steps i { display: block; width: 18px; height: 4px; border-radius: 2px; background: var(--track); }
+  .steps i.on { background: var(--fg); }
+  .cal { margin-top: 20px; padding: 8px 8px 12px; }
+  .cal-h { display: flex; align-items: center; justify-content: space-between; padding: 0 0 4px 12px; }
+  .cal-h .m { font: 600 20px/1.2 var(--serif); font-variant-numeric: lining-nums; margin: 0; }
+  .cal-h .nav { display: flex; }
+  .cal-h .icon-btn[disabled] { opacity: 0.3; }
+  .grid { display: grid; grid-template-columns: repeat(7, 1fr); row-gap: 2px; text-align: center; }
+  .wd { font: 600 12px/28px var(--sans); color: var(--sub); }
+  .d { display: flex; align-items: center; justify-content: center; height: 44px; }
+  .d b { display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 50%; font: 500 19px/1 var(--serif); font-variant-numeric: lining-nums tabular-nums; }
+  .d.past b { opacity: 0.35; }
+  .d.today b { border: 1.5px solid var(--hair); }
+  .d.sel b { background: var(--fg); color: var(--bg); font-weight: 600; }
+  .fb { margin: 16px 0 0; font: 400 19px/1.35 var(--serif); font-variant-numeric: lining-nums; }
+</style>
+</head>
+<body>
+<p class="label">03 · Date&#8239;: jours passés éteints, mois précédent désactivé, date choisie (inchangé depuis v2, sauf le calendrier = la seule carte de l’écran) · clair · 390×844 · <a href="../">Toutes les frames</a></p>
+<main class="frame">
+  <div class="status" aria-hidden="true"><span>18:22</span><svg width="62" height="12" viewBox="0 0 62 12" fill="currentColor"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="6" width="3" height="6" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/><rect x="34.5" y="0.5" width="23" height="11" rx="3" fill="none" stroke="currentColor" opacity=".45"/><rect x="36.5" y="2.5" width="15" height="7" rx="1.5"/><rect x="59" y="4" width="2" height="4" rx="1" opacity=".45"/></svg></div>
+  <div class="hdr-push">
+    <button class="back" type="button"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-k="common.back">Retour</span></button>
+    <span class="trail steps" role="img" aria-label="Étape 2 sur 3" data-k-aria="onboarding.step.a11y"><i class="on"></i><i class="on"></i><i></i></span>
+  </div>
+
+  <div class="content">
+    <h1 class="ltitle" data-k="date.title">Quand est ton examen&#8239;?</h1>
+
+    <div class="card cal">
+      <div class="cal-h">
+        <p class="m" data-k="date.month.demo">décembre 2026</p>
+        <div class="nav">
+          <button class="icon-btn" type="button" disabled aria-label="Mois précédent" data-k-aria="date.prev.a11y"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <button class="icon-btn" type="button" aria-label="Mois suivant" data-k-aria="date.next.a11y"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        </div>
+      </div>
+      <div class="grid" role="grid" data-k="date.weekdays">
+        <span class="wd">L</span><span class="wd">M</span><span class="wd">M</span><span class="wd">J</span><span class="wd">V</span><span class="wd">S</span><span class="wd">D</span>
+        <span class="d"></span><span class="d past"><b>1</b></span><span class="d past"><b>2</b></span><span class="d past"><b>3</b></span><span class="d past"><b>4</b></span><span class="d past"><b>5</b></span><span class="d past"><b>6</b></span>
+        <span class="d past"><b>7</b></span><span class="d today"><b>8</b></span><span class="d"><b>9</b></span><span class="d"><b>10</b></span><span class="d"><b>11</b></span><span class="d"><b>12</b></span><span class="d"><b>13</b></span>
+        <span class="d"><b>14</b></span><span class="d"><b>15</b></span><span class="d"><b>16</b></span><span class="d sel" aria-selected="true"><b>17</b></span><span class="d"><b>18</b></span><span class="d"><b>19</b></span><span class="d"><b>20</b></span>
+        <span class="d"><b>21</b></span><span class="d"><b>22</b></span><span class="d"><b>23</b></span><span class="d"><b>24</b></span><span class="d"><b>25</b></span><span class="d"><b>26</b></span><span class="d"><b>27</b></span>
+        <span class="d"><b>28</b></span><span class="d"><b>29</b></span><span class="d"><b>30</b></span><span class="d"><b>31</b></span><span class="d"></span><span class="d"></span><span class="d"></span>
+      </div>
+    </div>
+
+    <p class="fb" aria-live="polite" data-k="date.feedback.demo">Jeudi 17 décembre. Examen dans 9&nbsp;jours.</p>
+  </div>
+
+  <div class="bottom" style="padding-bottom:24px">
+    <button class="btn" type="button" data-k="date.cta">Continuer</button>
+    <button class="tlink block" type="button" style="margin-top:4px" data-k="date.unknown">Je n’ai pas encore de date</button>
+  </div>
+  <div class="home-ind" aria-hidden="true"></div>
+</main>
+</body>
+</html>

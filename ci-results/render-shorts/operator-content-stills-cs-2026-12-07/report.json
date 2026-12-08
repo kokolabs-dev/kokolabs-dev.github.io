@@ -136,7 +136,7 @@
           "mode": "RGB",
           "width": 1290,
           "height": 2796,
-          "bytes": 612086
+          "bytes": 621168
         },
         {
           "file": "media/cleanstreak/stills/cs-ar-stills-001/frame-01-carousel916.jpg",
@@ -144,7 +144,7 @@
           "mode": "RGB",
           "width": 1080,
           "height": 1920,
-          "bytes": 102952
+          "bytes": 104064
         },
         {
           "file": "media/cleanstreak/stills/cs-ar-stills-001/frame-02-appstore.png",
@@ -152,7 +152,7 @@
           "mode": "RGB",
           "width": 1290,
           "height": 2796,
-          "bytes": 481905
+          "bytes": 472942
         },
         {
           "file": "media/cleanstreak/stills/cs-ar-stills-001/frame-02-carousel916.jpg",
@@ -160,7 +160,7 @@
           "mode": "RGB",
           "width": 1080,
           "height": 1920,
-          "bytes": 118191
+          "bytes": 116823
         },
         {
           "file": "media/cleanstreak/stills/cs-ar-stills-001/frame-03-appstore.png",
@@ -184,7 +184,7 @@
           "mode": "RGB",
           "width": 1290,
           "height": 2796,
-          "bytes": 466189
+          "bytes": 486485
         },
         {
           "file": "media/cleanstreak/stills/cs-ar-stills-001/frame-04-carousel916.jpg",
@@ -192,7 +192,7 @@
           "mode": "RGB",
           "width": 1080,
           "height": 1920,
-          "bytes": 118159
+          "bytes": 119623
         },
         {
           "file": "media/cleanstreak/stills/cs-ar-stills-001/frame-05-appstore.png",
@@ -200,7 +200,7 @@
           "mode": "RGB",
           "width": 1290,
           "height": 2796,
-          "bytes": 569441
+          "bytes": 545701
         },
         {
           "file": "media/cleanstreak/stills/cs-ar-stills-001/frame-05-carousel916.jpg",
@@ -208,7 +208,7 @@
           "mode": "RGB",
           "width": 1080,
           "height": 1920,
-          "bytes": 120251
+          "bytes": 119695
         },
         {
           "file": "media/cleanstreak/stills/cs-ar-stills-001/frame-06-appstore.png",
@@ -216,7 +216,7 @@
           "mode": "RGB",
           "width": 1290,
           "height": 2796,
-          "bytes": 431332
+          "bytes": 394671
         },
         {
           "file": "media/cleanstreak/stills/cs-ar-stills-001/frame-06-carousel916.jpg",
@@ -224,7 +224,7 @@
           "mode": "RGB",
           "width": 1080,
           "height": 1920,
-          "bytes": 110156
+          "bytes": 114377
         }
       ]
     }

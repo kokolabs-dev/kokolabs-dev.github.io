@@ -1,9 +1,9 @@
 # render-shorts: `operator/content-stills-cs-2026-12-07`
 
 - Branch: `operator/content-stills-cs-2026-12-07`
-- Storyboard commit: `1583b5cbbf5dc86aa9f5e7d24dbb29bd2ed76815` (the rendered media are committed on top of it)
-- Run: https://github.com/kokolabs-dev/kokolabs-dev.github.io/actions/runs/47728135898/attempts/1
-- Time (UTC): 2026-12-07T01:19:18Z
+- Storyboard commit: `518d4eb95f395c4114b49c203a029e1c8eae56e6` (the rendered media are committed on top of it)
+- Run: https://github.com/kokolabs-dev/kokolabs-dev.github.io/actions/runs/47967595737/attempts/1
+- Time (UTC): 2026-12-08T02:03:30Z
 
 ## render-shorts
 
@@ -26,4 +26,4 @@
 | unchanged | `content/mishmish/mm-fr-001/storyboard.json` | 13.8 s | 0.74 MB | [poster](posters/mishmish-mm-fr-001.jpg) · [contact sheet](posters/mishmish-mm-fr-001.contact.png) | https://kokolabs-dev.github.io/media/mishmish/mm-fr-001.mp4 | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-stills-cs-2026-12-07/media/mishmish/mm-fr-001.mp4 |  |
 | unchanged | `content/mishmish/mm-fr-002/storyboard.json` | 15.6 s | 0.85 MB | [poster](posters/mishmish-mm-fr-002.jpg) · [contact sheet](posters/mishmish-mm-fr-002.contact.png) | https://kokolabs-dev.github.io/media/mishmish/mm-fr-002.mp4 | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-stills-cs-2026-12-07/media/mishmish/mm-fr-002.mp4 |  |
 | held | `content/mishmish/mm-sample-001/storyboard.json` | | | | held, not rendered, do not publish: retired (r5, 2026-12-06): renderer-1 pipeline sample, obsolete under content/README.md renderer 2: it uses the removed keys pan/zoom/text_position, its end card 'Prayer tracker on the App Store and Google Play' omits the subscription (MishMish Play description: new accounts may require MishMish Pro), and its job (prove the pipeline) is done by mm-fr-001/002. Kep | | |
-| rendered | `content/cleanstreak/cs-ar-stills-001/still-set.json` | 6 stills × appstore, carousel | 12 PNG | [contact sheet](posters/cleanstreak-cs-ar-stills-001.contact.png) · previews posters/cleanstreak-cs-ar-stills-001-*.jpg | (stills: not on the site) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-stills-cs-2026-12-07/media/cleanstreak/stills/cs-ar-stills-001/ | |
+| rendered | `content/cleanstreak/cs-ar-stills-001/still-set.json` | 6 stills × appstore, carousel916 | 12 files (JPG, PNG) | [contact sheet](posters/cleanstreak-cs-ar-stills-001.contact.png) · previews posters/cleanstreak-cs-ar-stills-001-*.jpg | (stills: not on the site) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-stills-cs-2026-12-07/media/cleanstreak/stills/cs-ar-stills-001/ | |

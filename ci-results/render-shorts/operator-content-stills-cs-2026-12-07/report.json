@@ -97,37 +97,135 @@
       "frames": 6,
       "sizes": [
         "appstore",
-        "carousel"
+        "carousel916"
       ],
       "status": "rendered",
       "contact_sheet": "cleanstreak-cs-ar-stills-001.contact.png",
       "files": [
         "frame-01-appstore.png",
-        "frame-01-carousel.png",
+        "frame-01-carousel916.jpg",
         "frame-02-appstore.png",
-        "frame-02-carousel.png",
+        "frame-02-carousel916.jpg",
         "frame-03-appstore.png",
-        "frame-03-carousel.png",
+        "frame-03-carousel916.jpg",
         "frame-04-appstore.png",
-        "frame-04-carousel.png",
+        "frame-04-carousel916.jpg",
         "frame-05-appstore.png",
-        "frame-05-carousel.png",
+        "frame-05-carousel916.jpg",
         "frame-06-appstore.png",
-        "frame-06-carousel.png"
+        "frame-06-carousel916.jpg"
       ],
       "previews": [
         "cleanstreak-cs-ar-stills-001-frame-01-appstore.jpg",
-        "cleanstreak-cs-ar-stills-001-frame-01-carousel.jpg",
+        "cleanstreak-cs-ar-stills-001-frame-01-carousel916.jpg",
         "cleanstreak-cs-ar-stills-001-frame-02-appstore.jpg",
-        "cleanstreak-cs-ar-stills-001-frame-02-carousel.jpg",
+        "cleanstreak-cs-ar-stills-001-frame-02-carousel916.jpg",
         "cleanstreak-cs-ar-stills-001-frame-03-appstore.jpg",
-        "cleanstreak-cs-ar-stills-001-frame-03-carousel.jpg",
+        "cleanstreak-cs-ar-stills-001-frame-03-carousel916.jpg",
         "cleanstreak-cs-ar-stills-001-frame-04-appstore.jpg",
-        "cleanstreak-cs-ar-stills-001-frame-04-carousel.jpg",
+        "cleanstreak-cs-ar-stills-001-frame-04-carousel916.jpg",
         "cleanstreak-cs-ar-stills-001-frame-05-appstore.jpg",
-        "cleanstreak-cs-ar-stills-001-frame-05-carousel.jpg",
+        "cleanstreak-cs-ar-stills-001-frame-05-carousel916.jpg",
         "cleanstreak-cs-ar-stills-001-frame-06-appstore.jpg",
-        "cleanstreak-cs-ar-stills-001-frame-06-carousel.jpg"
+        "cleanstreak-cs-ar-stills-001-frame-06-carousel916.jpg"
+      ],
+      "outputs": [
+        {
+          "file": "media/cleanstreak/stills/cs-ar-stills-001/frame-01-appstore.png",
+          "format": "PNG",
+          "mode": "RGB",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 612086
+        },
+        {
+          "file": "media/cleanstreak/stills/cs-ar-stills-001/frame-01-carousel916.jpg",
+          "format": "JPEG",
+          "mode": "RGB",
+          "width": 1080,
+          "height": 1920,
+          "bytes": 102952
+        },
+        {
+          "file": "media/cleanstreak/stills/cs-ar-stills-001/frame-02-appstore.png",
+          "format": "PNG",
+          "mode": "RGB",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 481905
+        },
+        {
+          "file": "media/cleanstreak/stills/cs-ar-stills-001/frame-02-carousel916.jpg",
+          "format": "JPEG",
+          "mode": "RGB",
+          "width": 1080,
+          "height": 1920,
+          "bytes": 118191
+        },
+        {
+          "file": "media/cleanstreak/stills/cs-ar-stills-001/frame-03-appstore.png",
+          "format": "PNG",
+          "mode": "RGB",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 556266
+        },
+        {
+          "file": "media/cleanstreak/stills/cs-ar-stills-001/frame-03-carousel916.jpg",
+          "format": "JPEG",
+          "mode": "RGB",
+          "width": 1080,
+          "height": 1920,
+          "bytes": 114701
+        },
+        {
+          "file": "media/cleanstreak/stills/cs-ar-stills-001/frame-04-appstore.png",
+          "format": "PNG",
+          "mode": "RGB",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 466189
+        },
+        {
+          "file": "media/cleanstreak/stills/cs-ar-stills-001/frame-04-carousel916.jpg",
+          "format": "JPEG",
+          "mode": "RGB",
+          "width": 1080,
+          "height": 1920,
+          "bytes": 118159
+        },
+        {
+          "file": "media/cleanstreak/stills/cs-ar-stills-001/frame-05-appstore.png",
+          "format": "PNG",
+          "mode": "RGB",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 569441
+        },
+        {
+          "file": "media/cleanstreak/stills/cs-ar-stills-001/frame-05-carousel916.jpg",
+          "format": "JPEG",
+          "mode": "RGB",
+          "width": 1080,
+          "height": 1920,
+          "bytes": 120251
+        },
+        {
+          "file": "media/cleanstreak/stills/cs-ar-stills-001/frame-06-appstore.png",
+          "format": "PNG",
+          "mode": "RGB",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 431332
+        },
+        {
+          "file": "media/cleanstreak/stills/cs-ar-stills-001/frame-06-carousel916.jpg",
+          "format": "JPEG",
+          "mode": "RGB",
+          "width": 1080,
+          "height": 1920,
+          "bytes": 110156
+        }
       ]
     }
   ]

@@ -1,0 +1,138 @@
+{
+  "app": "mishmish",
+  "id": "mm-fr-006",
+  "lang": "fr",
+  "storyboard": "content/mishmish/mm-fr-006/storyboard.json",
+  "storyboard_sha256": "7d9ff54da7ebf6e0c7c4db6f3f01b2ea20995e0a3353331112ab730a3e51074d",
+  "renderer_version": "2",
+  "rendered_at_utc": "2026-12-08T01:02:27Z",
+  "rendered_from_branch": "operator/content-render-r8-mm-2026-12-08",
+  "font": "NotoSans-Bold.ttf",
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_s": 14.0,
+    "video_codec": "h264",
+    "size_bytes": 758722,
+    "crf": 21,
+    "poster_bytes": 93421
+  },
+  "transition": "cut",
+  "contact_sheet": "mishmish-mm-fr-006.contact.png",
+  "warnings": [],
+  "shots": [
+    {
+      "source": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/ad/f8/65adf8bd-5072-3873-c2a7-d42f2be4765b/MM-baseline-fr-iphone-05-personal-practice.png/1290x2796bb.jpg",
+        "sha256": "bedfdd4807d47aa91fede298766ad4250a570b17874ceb146ddd25385769037b"
+      },
+      "duration_s": 2.0,
+      "text": "Rajab commence.\nRamadan approche.",
+      "crop": [
+        0.06,
+        0.27,
+        0.94,
+        0.96
+      ],
+      "caption_band": "top",
+      "caption_px": 80,
+      "caption_lines": [
+        "Rajab commence.",
+        "Ramadan approche."
+      ],
+      "hook_visual": "blur"
+    },
+    {
+      "source": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/ad/f8/65adf8bd-5072-3873-c2a7-d42f2be4765b/MM-baseline-fr-iphone-05-personal-practice.png/1290x2796bb.jpg",
+        "sha256": "bedfdd4807d47aa91fede298766ad4250a570b17874ceb146ddd25385769037b"
+      },
+      "duration_s": 2.4,
+      "text": "Ajoute une pratique\npersonnelle",
+      "crop": [
+        0.06,
+        0.27,
+        0.94,
+        0.96
+      ],
+      "caption_band": "bottom",
+      "caption_px": 80,
+      "caption_lines": [
+        "Ajoute une pratique",
+        "personnelle"
+      ],
+      "hook_visual": null
+    },
+    {
+      "source": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/64/57/15/6457159f-88b1-5485-fffe-b11c689b5c29/MM-baseline-fr-iphone-04-adhkar.png/1290x2796bb.jpg",
+        "sha256": "0e4168faee17c781d0845ec01f7658df2668337b5a3c176f9be4adddc320f09c"
+      },
+      "duration_s": 2.4,
+      "text": "Adhkar et compteur\nde répétitions",
+      "crop": [
+        0.06,
+        0.27,
+        0.94,
+        0.96
+      ],
+      "caption_band": "top",
+      "caption_px": 80,
+      "caption_lines": [
+        "Adhkar et compteur",
+        "de répétitions"
+      ],
+      "hook_visual": null
+    },
+    {
+      "source": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/c6/53/84c65376-e4e6-03d9-6f6e-128d7969345e/MM-baseline-fr-iphone-06-insights.png/1290x2796bb.jpg",
+        "sha256": "9abc2977eb94120a5354217e6919c92eb05a8652a51268f6a8e1925260686f16"
+      },
+      "duration_s": 2.4,
+      "text": "Note tes prières,\nvois ton historique",
+      "crop": [
+        0.06,
+        0.29,
+        0.94,
+        0.96
+      ],
+      "caption_band": "top",
+      "caption_px": 88,
+      "caption_lines": [
+        "Note tes prières,",
+        "vois ton historique"
+      ],
+      "hook_visual": null
+    },
+    {
+      "source": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/8b/f4/5d8bf444-295d-03be-b09b-9e408a0e3757/MM-baseline-fr-iphone-03-companion-room.png/1290x2796bb.jpg",
+        "sha256": "a28d965c103a7b6bde1c24b817227c043e1c22bf95c4ae5cea36c4646f21016b"
+      },
+      "duration_s": 2.0,
+      "text": "Avec un peu\nde compagnie",
+      "crop": [
+        0.1,
+        0.55,
+        0.9,
+        0.815
+      ],
+      "caption_band": "bottom",
+      "caption_px": 96,
+      "caption_lines": [
+        "Avec un peu",
+        "de compagnie"
+      ],
+      "hook_visual": null
+    }
+  ],
+  "end_card": {
+    "app_name": "MishMish",
+    "store_line": "Appli avec abonnement\nApp Store et Google Play"
+  },
+  "music": null,
+  "site_url": "https://kokolabs-dev.github.io/media/mishmish/mm-fr-006.mp4",
+  "poster_url": "https://kokolabs-dev.github.io/media/mishmish/mm-fr-006.jpg"
+}

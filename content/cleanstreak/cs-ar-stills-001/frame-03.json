@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7c/ea/d0/7cead01a-10f9-e90f-0b4e-0e6eb3282572/2026-11-16-ar-SA-06-savings-and-reasons.png/1290x2796bb.jpg",
+  "crop": [0.0, 0.175, 1.0, 0.88],
+  "text": "تقدير لما وفّرته\nوتذكير بأسبابك",
+  "notes": "ar-SA-06 savings and reasons screen. First use of this source: the crop is assumed from the shared template of ar-SA-01..07, check the contact sheet for any headline residue.",
+  "_gloss": "An estimate of what you have saved, and a reminder of your reasons",
+  "_claim": "ar-SA 3.0.8 description, section 'تابع تقدّمك': 'شاهد تقديرًا للمبلغ الذي وفّرته' and 'وتذكّر أسبابك للتغيير'"
+}

@@ -1,0 +1,189 @@
+{
+  "app": "mishmish",
+  "id": "mm-fr-stills-001",
+  "lang": "fr",
+  "still_set": "content/mishmish/mm-fr-stills-001/still-set.json",
+  "set_sha256": "be804af2243d9dd735ff0cb1a57cb912b475425452ae1d73b614aa6a25ee95d5",
+  "renderer_version": "still-1",
+  "rendered_at_utc": "2026-12-08T03:50:38Z",
+  "rendered_from_branch": "operator/content-stills-mm-2026-12-07",
+  "fonts": [
+    "NotoSans-Bold.ttf"
+  ],
+  "text_engine": "pillow-raqm",
+  "footer": "Appli avec abonnement",
+  "sizes": {
+    "appstore": "1290x2796",
+    "carousel916": "1080x1920"
+  },
+  "frames": [
+    {
+      "name": "frame-01",
+      "source": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/8b/f4/5d8bf444-295d-03be-b09b-9e408a0e3757/MM-baseline-fr-iphone-03-companion-room.png/1290x2796bb.jpg",
+        "sha256": "a28d965c103a7b6bde1c24b817227c043e1c22bf95c4ae5cea36c4646f21016b"
+      },
+      "text": "Un petit chat\nà tes côtés",
+      "crop": [
+        0.2,
+        0.4,
+        0.795,
+        0.8275
+      ],
+      "caption": {
+        "appstore": {
+          "px": 116,
+          "lines": [
+            "Un petit chat",
+            "à tes côtés"
+          ]
+        },
+        "carousel916": {
+          "px": 88,
+          "lines": [
+            "Un petit chat",
+            "à tes côtés"
+          ]
+        }
+      },
+      "files": [
+        "frame-01-appstore.png",
+        "frame-01-carousel916.jpg"
+      ]
+    },
+    {
+      "name": "frame-02",
+      "source": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2d/e0/bb/2de0bb75-2504-65da-59a8-37a80f8f72fc/MM-baseline-fr-iphone-01-prayer-times.png/1290x2796bb.jpg",
+        "sha256": "26a949a2b4455e63d8e0ef13c4e7d309640eff96189a62db9f67fbd1e2e2c65f"
+      },
+      "text": "Les horaires de\nprière de ton lieu",
+      "crop": [
+        0.195,
+        0.385,
+        0.797,
+        0.85
+      ],
+      "caption": {
+        "appstore": {
+          "px": 116,
+          "lines": [
+            "Les horaires de",
+            "prière de ton lieu"
+          ]
+        },
+        "carousel916": {
+          "px": 88,
+          "lines": [
+            "Les horaires de",
+            "prière de ton lieu"
+          ]
+        }
+      },
+      "files": [
+        "frame-02-appstore.png",
+        "frame-02-carousel916.jpg"
+      ]
+    },
+    {
+      "name": "frame-03",
+      "source": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/c6/53/84c65376-e4e6-03d9-6f6e-128d7969345e/MM-baseline-fr-iphone-06-insights.png/1290x2796bb.jpg",
+        "sha256": "9abc2977eb94120a5354217e6919c92eb05a8652a51268f6a8e1925260686f16"
+      },
+      "text": "Suis tes\ncinq prières",
+      "crop": [
+        0.155,
+        0.357,
+        0.785,
+        0.4975
+      ],
+      "caption": {
+        "appstore": {
+          "px": 116,
+          "lines": [
+            "Suis tes",
+            "cinq prières"
+          ]
+        },
+        "carousel916": {
+          "px": 88,
+          "lines": [
+            "Suis tes",
+            "cinq prières"
+          ]
+        }
+      },
+      "files": [
+        "frame-03-appstore.png",
+        "frame-03-carousel916.jpg"
+      ]
+    },
+    {
+      "name": "frame-04",
+      "source": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2d/e0/bb/2de0bb75-2504-65da-59a8-37a80f8f72fc/MM-baseline-fr-iphone-01-prayer-times.png/1290x2796bb.jpg",
+        "sha256": "26a949a2b4455e63d8e0ef13c4e7d309640eff96189a62db9f67fbd1e2e2c65f"
+      },
+      "text": "Note tes prières",
+      "crop": [
+        0.195,
+        0.587,
+        0.8,
+        0.694
+      ],
+      "caption": {
+        "appstore": {
+          "px": 116,
+          "lines": [
+            "Note tes prières"
+          ]
+        },
+        "carousel916": {
+          "px": 88,
+          "lines": [
+            "Note tes prières"
+          ]
+        }
+      },
+      "files": [
+        "frame-04-appstore.png",
+        "frame-04-carousel916.jpg"
+      ]
+    },
+    {
+      "name": "frame-05",
+      "source": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/8b/f4/5d8bf444-295d-03be-b09b-9e408a0e3757/MM-baseline-fr-iphone-03-companion-room.png/1290x2796bb.jpg",
+        "sha256": "a28d965c103a7b6bde1c24b817227c043e1c22bf95c4ae5cea36c4646f21016b"
+      },
+      "text": "Salue ton chat\ndans sa chambre",
+      "crop": [
+        0.198,
+        0.55,
+        0.81,
+        0.815
+      ],
+      "caption": {
+        "appstore": {
+          "px": 116,
+          "lines": [
+            "Salue ton chat",
+            "dans sa chambre"
+          ]
+        },
+        "carousel916": {
+          "px": 88,
+          "lines": [
+            "Salue ton chat",
+            "dans sa chambre"
+          ]
+        }
+      },
+      "files": [
+        "frame-05-appstore.png",
+        "frame-05-carousel916.jpg"
+      ]
+    }
+  ]
+}

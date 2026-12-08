@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "app": "cleanstreak",
+  "id": "cs-ar-stills-001",
+  "lang": "ar",
+  "notes": "Captioned ar-SA App Store screenshot set (1290x2796) for CleanStreak 3.0.10 or a CPP/PPO treatment (3.0.9 does not wait for it), and the same frames as a 1080x1350 TikTok/Instagram photo carousel. Sources: live SA 3.0.8 store screenshots ar-SA-01/03/06/02/04/07 (iTunes Lookup id 6759622418 country=sa, read 2026-12-07); ar-SA-05 AI coach excluded (privacy). Every caption restates a sentence of the live ar-SA 3.0.8 description (see _claim in each frame). No daily-use, health or 'free' wording. Crop [0, 0.065, 1, 0.88] is the one reviewed on cs-ar-004 (r3 PASS); ar-SA-06 has never been cropped before: check it on the contact sheet.",
+  "brand": {"bg": "#1c1917", "accent": "#c2410c", "text": "#ffffff", "muted": "#a8a29e"},
+  "footer": "يلزم اشتراك للمستخدمين الجدد",
+  "sizes": ["appstore", "carousel916"],
+  "_footer_gloss": "A subscription is required for new users",
+  "_footer_claim": "ar-SA 3.0.8 description: 'يلزم الاشتراك لإكمال الإعداد للمستخدمين الجدد'",
+  "_tracking": {
+    "ct": "cs-ar-stills-001-tt",
+    "src": "cs-ar-stills-001-tt",
+    "link": "https://apps.apple.com/sa/app/apple-store/id6759622418?pt={PROVIDER_TOKEN}&ct=cs-ar-stills-001-tt&mt=8",
+    "account": "tiktok:@cleanstreak8"
+  }
+}

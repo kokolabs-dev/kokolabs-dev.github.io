@@ -1,0 +1,51 @@
+{
+  "schema": 1,
+  "app": "mishmish",
+  "id": "mm-sample-001",
+  "lang": "en",
+  "_hold": "retired (r5, 2026-12-06): renderer-1 pipeline sample, obsolete under content/README.md renderer 2: it uses the removed keys pan/zoom/text_position, its end card 'Prayer tracker on the App Store and Google Play' omits the subscription (MishMish Play description: new accounts may require MishMish Pro), and its job (prove the pipeline) is done by mm-fr-001/002. Kept only as history; delete this folder and media/mishmish/mm-sample-001.* at the next cleanup. Not to be published.",
+  "notes": "Pipeline sample. Screens are MishMish's own public App Store screenshots (US listing, v1.0.4, from https://itunes.apple.com/lookup?id=6788795610&country=us on 2026-12-06), requested at 1290x2796. Companion room first because the running App Store test MM-S01 shows 'companion first' at 11.0% vs 4.9% (not yet conclusive). Every caption is a feature named in the public listing; no claims beyond it. Not for posting until the poster design review passes.",
+  "brand": {
+    "bg": "#1c1917",
+    "accent": "#c2410c"
+  },
+  "shots": [
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/94/ef/53/94ef53e2-9591-bab4-cd84-3da4708139ea/MM-baseline-en-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "duration": 3.2,
+      "text": "Missed Asr again?",
+      "text_position": "bottom",
+      "zoom": { "from": 1.0, "to": 1.08 },
+      "pan": { "from": [0.5, 0.5], "to": [0.5, 0.45] }
+    },
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1c/1e/ba/1c1ebad2-7259-0110-c43a-b988430a0934/MM-baseline-en-iphone-01-prayer-times.png/1290x2796bb.jpg",
+      "duration": 3.0,
+      "text": "MishMish shows today's prayer times",
+      "text_position": "bottom",
+      "zoom": { "from": 1.04, "to": 1.0 },
+      "pan": { "from": [0.5, 0.3], "to": [0.5, 0.5] }
+    },
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b5/d9/8c/b5d98c97-ce00-2f33-fbb6-3985c87cb63c/MM-baseline-en-iphone-02-focus.png/1290x2796bb.jpg",
+      "duration": 3.0,
+      "text": "Focus mode for when it's time to pray",
+      "text_position": "bottom",
+      "zoom": { "from": 1.0, "to": 1.07 }
+    },
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/67/89/05/67890515-43ad-e27c-dfd3-d626589aae4d/MM-baseline-en-iphone-04-adhkar.png/1290x2796bb.jpg",
+      "duration": 3.0,
+      "text": "Guided adhkar after salah",
+      "text_position": "bottom",
+      "zoom": { "from": 1.0, "to": 1.06 },
+      "pan": { "from": [0.5, 0.4], "to": [0.5, 0.6] }
+    }
+  ],
+  "end_card": {
+    "app_name": "MishMish",
+    "store_line": "Prayer tracker on the App Store and Google Play",
+    "duration": 2.6
+  },
+  "music": null
+}

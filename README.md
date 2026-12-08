@@ -10,5 +10,6 @@ Kokolabs product experiments: free tools and early-access pages
 
 - `/style.css`: shared styles and brand tokens; rules in `BRAND.md` (incl. the design-review checklist)
 - `.github/workflows/site-check.yml` + `.github/site-check/check.cjs`: on every `operator/**` push, desktop and mobile screenshots of every `index.html`, console errors, failed requests, internal link and anchor check; published to branch `operator/ci-results` under `ci-results/<branch with / as ->/`
+- `.github/workflows/render-shorts.yml` + `.github/render-shorts/render.py`: on every `operator/content-**` push (or manual run), renders each `content/<app>/<id>/storyboard.json` into `media/<app>/<id>.mp4` (1080x1920, 30 fps, < 8 MB) + `.jpg` poster, committed back to the branch; summary and posters under `ci-results/render-shorts/<branch>/`. Format: `content/README.md`
 
 Plain static HTML, no trackers. Owner rules: free tools and no-price "get notified" waitlists only.

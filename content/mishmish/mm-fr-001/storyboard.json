@@ -1,0 +1,62 @@
+{
+  "schema": 1,
+  "app": "mishmish",
+  "id": "mm-fr-001",
+  "lang": "fr",
+  "transition": "cut",
+  "notes": "First production short, French. Companion first, following App Store test MM-S01 (companion-first 11.00% vs 4.89%; still running, not yet conclusive). Screens are MishMish's own French App Store screenshots (fr storefront, v1.0.4, from https://itunes.apple.com/lookup?id=6788795610&country=fr on 2026-12-06, file names MM-baseline-fr-iphone-0N-*), requested at 1290x2796. Every caption comes from the fr listing description, only shortened: 'application musulmane de suivi des prières' + 'avec un petit chat à tes côtés' (shot 1), 'Salue ton chat dans sa chambre douillette' (2), 'Consulte les horaires de prière de ton lieu' (3), 'Ouvre un écran de concentration calme pour la prière.' (4), 'garde le fil de tes adhkar' (5). No gratuit, no price, no Ramadan, no Arabic in captions (the adhkar screenshot itself shows Arabic script as image pixels). History: batch-1 poster FAILED (caption over the store headline 'Un espace à ton image.'); r2 zoomed the headline out. r3 (2026-12-06, prop:ops:render-quality-r3): shot plan from .github/render-shorts/R3_PATCH.md section 6, captions in a solid caption band, cuts. Shot 2 caption shortened to 'Salue ton chat / dans sa chambre' ('sa chambre douillette' was estimated at ~852 px at 80 px against the 880 px limit). Shot 1 uses hook_visual blur, not sharp: sharp is allowed only once a contact sheet proves the crop is text-free, and nobody has seen it yet. CROPS ARE UNVERIFIED STARTING CROPS: the r3 session could not view the source images. y0 = 0.27 because r2's bottom-anchored 1.36 zoom (visible y 0.265-1.0) cropped the headline out; shot 2 is tighter on the lower room (cat area per the r2 poster, unverified); shot 3 should become the prayer list only. The contact-sheet review decides PASS/FAIL and must name the tighter crop per failing cell. Not for posting until the contact-sheet review passes. r5 (2026-12-06, prop:ops:render-r5-fix): crops measured on the r4 poster (media/mishmish/mm-fr-001.jpg; renderer geometry incl. the 1.06 punch-in, which hides ~2.8% of the crop at the clipped edges). Shot 1 crop [0.06, 0.3875, 0.94, 0.8275] shows y 0.40-0.815 of the source: below the 'MishMish' title and status bar, above the Décorer/Collection/Amis control, so no UI text and no cut tab bar. Shot 2 crop [0.1, 0.55, 0.9, 0.815]: floor and cat only, ends above the same control (r4 review: tab bar cut). End card now names the subscription (MishMish Play description: 'New accounts may require a MishMish Pro subscription'); never gratuit. Crops are measured from one poster, not yet seen on a contact sheet.",
+  "brand": {
+    "bg": "#1c1917",
+    "accent": "#c2410c"
+  },
+  "shots": [
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/8b/f4/5d8bf444-295d-03be-b09b-9e408a0e3757/MM-baseline-fr-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "duration": 2.0,
+      "text": "Une appli de prière\navec un petit chat",
+      "caption_band": "top",
+      "hook_visual": "blur",
+      "crop": [0.06, 0.3875, 0.94, 0.8275]
+    },
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/8b/f4/5d8bf444-295d-03be-b09b-9e408a0e3757/MM-baseline-fr-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "duration": 2.2,
+      "text": "Salue ton chat\ndans sa chambre",
+      "caption_band": "bottom",
+      "crop": [0.1, 0.55, 0.9, 0.815]
+    },
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2d/e0/bb/2de0bb75-2504-65da-59a8-37a80f8f72fc/MM-baseline-fr-iphone-01-prayer-times.png/1290x2796bb.jpg",
+      "duration": 2.4,
+      "text": "Les horaires de\nprière de ton lieu",
+      "caption_band": "top",
+      "crop": [0.06, 0.27, 0.94, 0.96]
+    },
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/03/0e/50030e0e-b684-e17d-5de7-4800565d99de/MM-baseline-fr-iphone-02-focus.png/1290x2796bb.jpg",
+      "duration": 2.2,
+      "text": "Un écran calme\npour la prière",
+      "caption_band": "top",
+      "crop": [0.06, 0.27, 0.94, 0.96]
+    },
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/64/57/15/6457159f-88b1-5485-fffe-b11c689b5c29/MM-baseline-fr-iphone-04-adhkar.png/1290x2796bb.jpg",
+      "duration": 2.2,
+      "text": "Garde le fil\nde tes adhkar",
+      "caption_band": "top",
+      "crop": [0.06, 0.27, 0.94, 0.96]
+    }
+  ],
+  "end_card": {
+    "app_name": "MishMish",
+    "store_line": "Appli avec abonnement\nApp Store et Google Play",
+    "duration": 2.8
+  },
+  "music": null,
+  "_tracking": {
+    "ct": "mm-fr-001-ig",
+    "src": "mm-fr-001-ig",
+    "link": "https://apps.apple.com/fr/app/apple-store/id6788795610?pt={PROVIDER_TOKEN}&ct=mm-fr-001-ig&mt=8",
+    "account": "instagram:@mishmish.app.team"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "schema": 1,
+  "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/c6/53/84c65376-e4e6-03d9-6f6e-128d7969345e/MM-baseline-fr-iphone-06-insights.png/1290x2796bb.jpg",
+  "crop": [0.155, 0.357, 0.785, 0.4975],
+  "text": "Suis tes\ncinq prières",
+  "notes": "Five-prayer tracker summary (MM-baseline-fr-iphone-06): 'Tes sept derniers jours · 9-15 septembre · 27 prières enregistrées · Sur 7 jours · 27 à l'heure · Série de suivi des prières 3 jours'. r2 (8 Dec), measured on the rendered frame-03/04-appstore.png mapped back to the source: the old crop showed the Dynamic Island bottom (y ~951) at the top, accent fragments of 'Détail des prières' (top ~2426) at the bottom, the bezel and the blue store background. y0 = 998 px (Island bottom ~951, title 'jours' top ~1017-1023). y1 = 1391 px ('Série … prières' bottom ~1378-1381, calendar card top ~1408 at its right corner): the tilted calendar card is left out entirely. x0 = 200 px (screen inner edge <= ~191, 'Tes' starts ~218). x1 = 1013 px (info icon right ~977, screen inner edge ~1034). Caption shortens the first sentence of the live FR 1.0.4 description: « Suis tes cinq prières quotidiennes, avec un peu de compagnie. » ('quotidiennes' dropped: the still guard refuses daily-use wording).",
+  "_claim": "« Suis tes cinq prières quotidiennes, avec un peu de compagnie. »"
+}

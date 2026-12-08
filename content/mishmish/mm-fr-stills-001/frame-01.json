@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/8b/f4/5d8bf444-295d-03be-b09b-9e408a0e3757/MM-baseline-fr-iphone-03-companion-room.png/1290x2796bb.jpg",
-  "crop": [0.06, 0.3875, 0.94, 0.8275],
+  "crop": [0.2, 0.4, 0.795, 0.8275],
   "text": "Un petit chat\nà tes côtés",
-  "notes": "Hook: the cat companion room (MM-baseline-fr-iphone-03). Crop = mm-fr-001 shot 1 (r5 measured, r6 rendered): below the 'MishMish' title and the store headline, above the Décorer/Collection/Amis control. Caption is an exact fragment of the live FR 1.0.4 description: « Consulte les horaires de prière de ton lieu, reçois une alerte à l’heure de chaque adhan, trouve la qibla et garde le fil de tes adhkar, avec un petit chat à tes côtés. »",
+  "notes": "Hook: the cat companion room (MM-baseline-fr-iphone-03). r2 (8 Dec), measured on the rendered frame-01-appstore.png mapped back to the 1290x2796 source: the phone is tilted ~2.7 deg, screen inner edge x ~246 px at the crop bottom (left) and ~1039 px at the crop top (right), so x 258..1026 stays inside the screen (old 0.06/0.94 showed the bezel and the yellow store background). y0 1083 -> 1118 px drops a small mark at the top-left (x ~221, y ~1080) and keeps 57 px above the picture frame (y ~1175). y1 unchanged (2314 px, r5 measured, above the Décorer/Collection/Amis control). Caption is an exact fragment of the live FR 1.0.4 description: « Consulte les horaires de prière de ton lieu, reçois une alerte à l’heure de chaque adhan, trouve la qibla et garde le fil de tes adhkar, avec un petit chat à tes côtés. »",
   "_claim": "« … garde le fil de tes adhkar, avec un petit chat à tes côtés. »"
 }

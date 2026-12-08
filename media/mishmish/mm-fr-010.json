@@ -1,0 +1,138 @@
+{
+  "app": "mishmish",
+  "id": "mm-fr-010",
+  "lang": "fr",
+  "storyboard": "content/mishmish/mm-fr-010/storyboard.json",
+  "storyboard_sha256": "bbf7c5d34a9736ec61f0372c3c08d47f4ea3dd194cb360bf29749fd980b9ab46",
+  "renderer_version": "2",
+  "rendered_at_utc": "2026-12-08T17:34:37Z",
+  "rendered_from_branch": "operator/content-render-r8-mm-2026-12-08",
+  "font": "NotoSans-Bold.ttf",
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_s": 13.8,
+    "video_codec": "h264",
+    "size_bytes": 671157,
+    "crf": 21,
+    "poster_bytes": 81843
+  },
+  "transition": "cut",
+  "contact_sheet": "mishmish-mm-fr-010.contact.png",
+  "warnings": [],
+  "shots": [
+    {
+      "source": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2d/e0/bb/2de0bb75-2504-65da-59a8-37a80f8f72fc/MM-baseline-fr-iphone-01-prayer-times.png/1290x2796bb.jpg",
+        "sha256": "485bf560f9c739aa4e7c9e70077aa1bc05b39e5161551abd523881b15d1779b5"
+      },
+      "duration_s": 2.0,
+      "text": "L'hiver, Asr arrive\ntrop vite ?",
+      "crop": [
+        0.06,
+        0.27,
+        0.94,
+        0.96
+      ],
+      "caption_band": "bottom",
+      "caption_px": 96,
+      "caption_lines": [
+        "L'hiver, Asr arrive",
+        "trop vite ?"
+      ],
+      "hook_visual": "blur"
+    },
+    {
+      "source": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2d/e0/bb/2de0bb75-2504-65da-59a8-37a80f8f72fc/MM-baseline-fr-iphone-01-prayer-times.png/1290x2796bb.jpg",
+        "sha256": "485bf560f9c739aa4e7c9e70077aa1bc05b39e5161551abd523881b15d1779b5"
+      },
+      "duration_s": 2.4,
+      "text": "Les horaires de\nprière de ton lieu",
+      "crop": [
+        0.195,
+        0.385,
+        0.797,
+        0.85
+      ],
+      "caption_band": "bottom",
+      "caption_px": 96,
+      "caption_lines": [
+        "Les horaires de",
+        "prière de ton lieu"
+      ],
+      "hook_visual": null
+    },
+    {
+      "source": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2d/e0/bb/2de0bb75-2504-65da-59a8-37a80f8f72fc/MM-baseline-fr-iphone-01-prayer-times.png/1290x2796bb.jpg",
+        "sha256": "485bf560f9c739aa4e7c9e70077aa1bc05b39e5161551abd523881b15d1779b5"
+      },
+      "duration_s": 2.4,
+      "text": "Une alerte à l’heure\nde chaque adhan",
+      "crop": [
+        0.06,
+        0.36,
+        0.94,
+        0.96
+      ],
+      "caption_band": "bottom",
+      "caption_px": 88,
+      "caption_lines": [
+        "Une alerte à l’heure",
+        "de chaque adhan"
+      ],
+      "hook_visual": null
+    },
+    {
+      "source": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/c6/53/84c65376-e4e6-03d9-6f6e-128d7969345e/MM-baseline-fr-iphone-06-insights.png/1290x2796bb.jpg",
+        "sha256": "31a1185fae59c4c3ab79bc7a34ccd056eae1fbbdaf6f92a7162aea8249ab97da"
+      },
+      "duration_s": 2.2,
+      "text": "Note tes\nprières",
+      "crop": [
+        0.19,
+        0.505,
+        0.8,
+        0.862
+      ],
+      "caption_band": "bottom",
+      "caption_px": 96,
+      "caption_lines": [
+        "Note tes",
+        "prières"
+      ],
+      "hook_visual": null
+    },
+    {
+      "source": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/8b/f4/5d8bf444-295d-03be-b09b-9e408a0e3757/MM-baseline-fr-iphone-03-companion-room.png/1290x2796bb.jpg",
+        "sha256": "a28d965c103a7b6bde1c24b817227c043e1c22bf95c4ae5cea36c4646f21016b"
+      },
+      "duration_s": 2.0,
+      "text": "Avec un petit chat\nà tes côtés",
+      "crop": [
+        0.1,
+        0.55,
+        0.9,
+        0.815
+      ],
+      "caption_band": "bottom",
+      "caption_px": 88,
+      "caption_lines": [
+        "Avec un petit chat",
+        "à tes côtés"
+      ],
+      "hook_visual": null
+    }
+  ],
+  "end_card": {
+    "app_name": "MishMish",
+    "store_line": "Appli avec abonnement\nApp Store et Google Play"
+  },
+  "music": null,
+  "site_url": "https://kokolabs-dev.github.io/media/mishmish/mm-fr-010.mp4",
+  "poster_url": "https://kokolabs-dev.github.io/media/mishmish/mm-fr-010.jpg"
+}

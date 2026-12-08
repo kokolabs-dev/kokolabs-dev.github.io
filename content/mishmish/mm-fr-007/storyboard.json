@@ -16,35 +16,35 @@
       "text": "Tu perds le fil\nde tes adhkar ?",
       "caption_band": "top",
       "hook_visual": "blur",
-      "crop": [0.06, 0.27, 0.94, 0.96]
+      "crop": [0.21, 0.445, 0.79, 0.712]
     },
     {
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/64/57/15/6457159f-88b1-5485-fffe-b11c689b5c29/MM-baseline-fr-iphone-04-adhkar.png/1290x2796bb.jpg",
       "duration": 2.4,
       "text": "Le texte arabe\net les références",
-      "caption_band": "bottom",
-      "crop": [0.06, 0.27, 0.94, 0.96]
+      "caption_band": "top",
+      "crop": [0.21, 0.445, 0.79, 0.712]
     },
     {
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/64/57/15/6457159f-88b1-5485-fffe-b11c689b5c29/MM-baseline-fr-iphone-04-adhkar.png/1290x2796bb.jpg",
       "duration": 2.4,
       "text": "Retrouve ta place\npour continuer",
       "caption_band": "top",
-      "crop": [0.06, 0.27, 0.94, 0.96]
+      "crop": [0.24, 0.75, 0.76, 0.89]
     },
     {
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/ad/f8/65adf8bd-5072-3873-c2a7-d42f2be4765b/MM-baseline-fr-iphone-05-personal-practice.png/1290x2796bb.jpg",
       "duration": 2.2,
       "text": "Ajoute une pratique\npersonnelle",
-      "caption_band": "top",
-      "crop": [0.06, 0.27, 0.94, 0.96]
+      "caption_band": "bottom",
+      "crop": [0.20, 0.516, 0.80, 0.653]
     },
     {
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/8b/f4/5d8bf444-295d-03be-b09b-9e408a0e3757/MM-baseline-fr-iphone-03-companion-room.png/1290x2796bb.jpg",
       "duration": 2.0,
       "text": "Avec un peu\nde compagnie",
       "caption_band": "bottom",
-      "crop": [0.1, 0.55, 0.9, 0.815]
+      "crop": [0.21, 0.55, 0.80, 0.815]
     }
   ],
   "end_card": {

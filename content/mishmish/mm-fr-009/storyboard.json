@@ -4,7 +4,7 @@
   "id": "mm-fr-009",
   "lang": "fr",
   "transition": "cut",
-  "notes": "Written by prop:mm:fr-009-video-storyboard-r2:2026-12-08 on r8 tip 7a96b0f. Angle: calm focus screen before prayer (new hook: not companion 001, weekly count 002, phone distraction/app blocking 003, 3-screen walkthrough 004, Rajab/Ramadan 006, adhkar 007, prayer-time alerts 008). The brief's adhkar angle was dropped because mm-fr-007 (branch operator/prop-mm-fr-007-video-storyboard-2026-12-08) already hooks on adhkar ('Tu perds le fil / de tes adhkar ?'); the earlier run's fallback was not readable from this session, so this angle was chosen here. Claims re-read on 2026-12-08 from https://itunes.apple.com/lookup?id=6788795610&country=fr (fr storefront, version 1.0.4, currentVersionReleaseDate 2026-11-04T20:14:22Z). Shot 1: a question, no claim (listing: 'douce et apaisante', 'écran de concentration calme'). Shot 2: 'reçois une alerte à l'heure de chaque adhan'. Shot 3: 'Ouvre un écran de concentration calme pour la prière.' Shot 4: 'note tes prières' (from 'Choisis tes alertes à l'heure de la prière, note tes prières et retrouve ton calendrier et ton historique.'). Shot 5: 'avec un petit chat à tes côtés'. None of these is in the Pro sentence ('MishMish Pro ajoute des pratiques personnelles, la création de routines, des rappels de pratiques avancés, ...'); the listing names 'la concentration dans l'app' among the base features. App blocking is not mentioned (it needs an authorization). No free-claim word, no price, no numbers, no testimonial. Images: lookup screenshotUrls (asset paths verified today), requested at 1290x2796bb like every rendered MishMish clip. Crops and bands reused only from clips rendered and review-passed (r6): 02-focus [0.06, 0.27, 0.94, 0.96] top band with hook blur (mm-fr-003 shot 1) and bottom band (mm-fr-003 shot 3); 01-prayer-times [0.06, 0.27, 0.94, 0.96] bottom band (mm-fr-003 shot 2); 06-insights [0.06, 0.337, 0.94, 0.872] top band (mm-fr-002 shot 1); 03-companion-room [0.1, 0.55, 0.9, 0.815] bottom band (mm-fr-001 shot 2, mm-fr-002 shot 6). End card identical to mm-fr-008. NOT rendered yet. Not for posting until the contact-sheet review (content/REVIEW-RULE.md) passes.",
+  "notes": "Written by prop:mm:fr-009-video-storyboard-r2:2026-12-08 on r8 tip 7a96b0f. Angle: calm focus screen before prayer (new hook: not companion 001, weekly count 002, phone distraction/app blocking 003, 3-screen walkthrough 004, Rajab/Ramadan 006, adhkar 007, prayer-time alerts 008). The brief's adhkar angle was dropped because mm-fr-007 (branch operator/prop-mm-fr-007-video-storyboard-2026-12-08) already hooks on adhkar ('Tu perds le fil / de tes adhkar ?'); the earlier run's fallback was not readable from this session, so this angle was chosen here. Claims re-read on 2026-12-08 from https://itunes.apple.com/lookup?id=6788795610&country=fr (fr storefront, version 1.0.4, currentVersionReleaseDate 2026-11-04T20:14:22Z). Shot 1: a question, no claim (listing: 'douce et apaisante', 'écran de concentration calme'). Shot 2: 'reçois une alerte à l'heure de chaque adhan'. Shot 3: 'Ouvre un écran de concentration calme pour la prière.' Shot 4: 'note tes prières' (from 'Choisis tes alertes à l'heure de la prière, note tes prières et retrouve ton calendrier et ton historique.'). Shot 5: 'avec un petit chat à tes côtés'. None of these is in the Pro sentence ('MishMish Pro ajoute des pratiques personnelles, la création de routines, des rappels de pratiques avancés, ...'); the listing names 'la concentration dans l'app' among the base features. App blocking is not mentioned (it needs an authorization). No free-claim word, no price, no numbers, no testimonial. Images: lookup screenshotUrls (asset paths verified today), requested at 1290x2796bb like every rendered MishMish clip. Crops and bands reused only from clips rendered and review-passed (r6): 02-focus [0.06, 0.27, 0.94, 0.96] top band with hook blur (mm-fr-003 shot 1) and bottom band (mm-fr-003 shot 3); 01-prayer-times [0.06, 0.27, 0.94, 0.96] bottom band (mm-fr-003 shot 2); 06-insights [0.06, 0.337, 0.94, 0.872] top band (mm-fr-002 shot 1); 03-companion-room [0.1, 0.55, 0.9, 0.815] bottom band (mm-fr-001 shot 2, mm-fr-002 shot 6). End card identical to mm-fr-008. NOT rendered yet. Not for posting until the contact-sheet review (content/REVIEW-RULE.md) passes. r2 (prop:mm:content-fr-008-009-statusbar-crop-r2:2026-12-08), after review of render run 47963916953 failed shots 2-4: source 1290x2796 px; crop units = fractions of source width/height; positions measured on the r8 posters media/mishmish/mm-fr-009.jpg (02-focus, crop 0.27-0.96), mm-fr-008.jpg (01-prayer-times, same device template) and mm-fr-002.jpg (06-insights, crop 0.337-0.872); the 1.06 punch-in trims 2.83% of a height-limited crop at top and bottom by mid-shot. Shot 2 crop [0.06, 0.34, 0.94, 0.88]: same as mm-fr-008 shot 2 (top 951 px below the '9:41' clock ~936 px; mid-shot top ~993 px above the location line ~1001 px; bottom 2460 px above the tab bar). Shot 3 crop [0.06, 0.347, 0.94, 0.96]: top 970 px below the clock (~936 px) and the island (~952 px); mid-shot top ~1019 px above the title 'C'est l'heure de Dhuhr' (top ~1035 px); bottom unchanged (empty gradient). Shot 4 crop [0.06, 0.503, 0.94, 0.769]: same as mm-fr-008 shot 3 (top 1406 px in the gap between 'Série de suivi des prières' ~1381 px and 'septembre 2026' ~1463 px, so the 'Tes sept derniers jours / 27 prières enregistrées' header is gone; bottom 2150 px between calendar rows 4 and 5).",
   "brand": {
     "bg": "#1c1917",
     "accent": "#c2410c"
@@ -23,21 +23,21 @@
       "duration": 2.4,
       "text": "Une alerte à\nchaque adhan",
       "caption_band": "bottom",
-      "crop": [0.06, 0.27, 0.94, 0.96]
+      "crop": [0.06, 0.34, 0.94, 0.88]
     },
     {
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/03/0e/50030e0e-b684-e17d-5de7-4800565d99de/MM-baseline-fr-iphone-02-focus.png/1290x2796bb.jpg",
       "duration": 2.4,
       "text": "Ouvre un écran\nde concentration",
       "caption_band": "bottom",
-      "crop": [0.06, 0.27, 0.94, 0.96]
+      "crop": [0.06, 0.347, 0.94, 0.96]
     },
     {
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/c6/53/84c65376-e4e6-03d9-6f6e-128d7969345e/MM-baseline-fr-iphone-06-insights.png/1290x2796bb.jpg",
       "duration": 2.2,
       "text": "Note tes\nprières",
       "caption_band": "top",
-      "crop": [0.06, 0.337, 0.94, 0.872]
+      "crop": [0.06, 0.503, 0.94, 0.769]
     },
     {
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/8b/f4/5d8bf444-295d-03be-b09b-9e408a0e3757/MM-baseline-fr-iphone-03-companion-room.png/1290x2796bb.jpg",

@@ -4,7 +4,7 @@
   "id": "mm-fr-008",
   "lang": "fr",
   "transition": "cut",
-  "notes": "Prayer-time alerts angle (new hook; not companion, weekly count, phone distraction, 3-screen walkthrough, Rajab/Ramadan or adhkar). For TikTok @mishmish548, slot Sat 12 Dec 2026 12:30 Brussels. Claims re-checked on 2026-12-08 against https://itunes.apple.com/lookup?id=6788795610&country=fr (fr storefront, version 1.0.4, currentVersionReleaseDate 2026-11-04). Anchor sentence (fr description, verbatim): 'Choisis tes alertes à l'heure de la prière, note tes prières et retrouve ton calendrier et ton historique.' Shot 1: a question, no claim (hook on that sentence). Shot 2: 'Choisis tes alertes à l'heure de la prière' (article 'la' dropped to keep the line at 19 characters). Shot 3: 'note tes prières'. Shot 4: 'retrouve ton calendrier et ton historique'. Shot 5: 'avec un petit chat à tes côtés' (fr description fragment; one cat is base, the listing makes only 'd'autres compagnons' Pro). Not Pro: the listing's Pro sentence names 'des pratiques personnelles, la création de routines, des rappels de pratiques avancés, des statistiques détaillées, d'autres compagnons, décors et thèmes'; prayer alerts, logging, calendar and history are not in it. No free-claim word, no price, no numbers, no testimonial. Images: the lookup's screenshotUrls (same mzstatic asset paths; the lookup lists them at 320x480bb, requested here at 1290x2796bb like every rendered MishMish clip). Crops are only ones already rendered, review-passed (r6) and scheduled in mm-fr-001 to mm-fr-004: 01-prayer-times [0.06, 0.27, 0.94, 0.96] (mm-fr-001 shot 3, mm-fr-002 shots 2-3, mm-fr-003 shot 2, mm-fr-004 shots 1-2, hook blur in mm-fr-004); 06-insights [0.06, 0.337, 0.94, 0.872] (mm-fr-002 shot 1, mm-fr-004 shot 3) and [0.06, 0.29, 0.94, 0.96] (mm-fr-002 shot 4, same caption idea); 03-companion-room [0.1, 0.55, 0.9, 0.815] (mm-fr-001 shot 2, bottom band). Caption bands: same band per crop as in those clips. Written by prop:mm:fr-008-video-storyboard:2026-12-08; NOT rendered yet. Not for posting until the contact-sheet review (content/REVIEW-RULE.md) passes.",
+  "notes": "Prayer-time alerts angle (new hook; not companion, weekly count, phone distraction, 3-screen walkthrough, Rajab/Ramadan or adhkar). For TikTok @mishmish548, slot Sat 12 Dec 2026 12:30 Brussels. Claims re-checked on 2026-12-08 against https://itunes.apple.com/lookup?id=6788795610&country=fr (fr storefront, version 1.0.4, currentVersionReleaseDate 2026-11-04). Anchor sentence (fr description, verbatim): 'Choisis tes alertes à l'heure de la prière, note tes prières et retrouve ton calendrier et ton historique.' Shot 1: a question, no claim (hook on that sentence). Shot 2: 'Choisis tes alertes à l'heure de la prière' (verbatim; r2 restored the article 'la'). Shot 3: 'note tes prières'. Shot 4: 'retrouve ton calendrier et ton historique'. Shot 5: 'avec un petit chat à tes côtés' (fr description fragment; one cat is base, the listing makes only 'd'autres compagnons' Pro). Not Pro: the listing's Pro sentence names 'des pratiques personnelles, la création de routines, des rappels de pratiques avancés, des statistiques détaillées, d'autres compagnons, décors et thèmes'; prayer alerts, logging, calendar and history are not in it. No free-claim word, no price, no numbers, no testimonial. Images: the lookup's screenshotUrls (same mzstatic asset paths; the lookup lists them at 320x480bb, requested here at 1290x2796bb like every rendered MishMish clip). Crops are only ones already rendered, review-passed (r6) and scheduled in mm-fr-001 to mm-fr-004: 01-prayer-times [0.06, 0.27, 0.94, 0.96] (mm-fr-001 shot 3, mm-fr-002 shots 2-3, mm-fr-003 shot 2, mm-fr-004 shots 1-2, hook blur in mm-fr-004); 06-insights [0.06, 0.337, 0.94, 0.872] (mm-fr-002 shot 1, mm-fr-004 shot 3) and [0.06, 0.29, 0.94, 0.96] (mm-fr-002 shot 4, same caption idea); 03-companion-room [0.1, 0.55, 0.9, 0.815] (mm-fr-001 shot 2, bottom band). Caption bands: same band per crop as in those clips. Written by prop:mm:fr-008-video-storyboard:2026-12-08; NOT rendered yet. Not for posting until the contact-sheet review (content/REVIEW-RULE.md) passes. r2 (prop:mm:content-fr-008-009-statusbar-crop-r2:2026-12-08), after review of render run 47963916953 failed shots 2-4: source 1290x2796 px; crop units = fractions of source width/height; positions measured on the r8 posters media/mishmish/mm-fr-008.jpg (01-prayer-times, crop 0.27-0.96) and mm-fr-002.jpg (06-insights, crop 0.337-0.872); the 1.06 punch-in trims 2.83% of a height-limited crop at top and bottom by mid-shot. Shot 2 crop [0.06, 0.34, 0.94, 0.88]: top 951 px is below the '9:41' clock (bottom ~936 px) and level with the island bottom (~952 px); mid-shot top ~993 px stays above the 'Bruxelles / Rabi'' line (top ~1001 px); bottom 2460 px drops the tab bar (pill top ~2468 px, labels ~2560 px) and shrinks the zoom trim. Shot 3 crop [0.06, 0.503, 0.94, 0.769]: top 1406 px sits in the text-free gap between 'Série de suivi des prières' (bottom ~1381 px) and the calendar card's 'septembre 2026' (top ~1463 px), so the 'Tes sept derniers jours / 27 prières enregistrées' header is gone; bottom 2150 px is in the gap between calendar rows 4 and 5 (~2105-2194 px); the crop is wider than the image area so the punch-in only trims padding vertically. Shot 4 crop [0.06, 0.503, 0.94, 0.872]: same top, full calendar card to the r5-verified bottom above 'Détail des prières'; mid-shot top ~1436 px, still in the gap. NOT rendered yet.",
   "brand": {
     "bg": "#1c1917",
     "accent": "#c2410c"
@@ -21,23 +21,23 @@
     {
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2d/e0/bb/2de0bb75-2504-65da-59a8-37a80f8f72fc/MM-baseline-fr-iphone-01-prayer-times.png/1290x2796bb.jpg",
       "duration": 2.4,
-      "text": "Choisis tes alertes\nà l'heure de prière",
+      "text": "Choisis tes alertes\nà l'heure de la prière",
       "caption_band": "bottom",
-      "crop": [0.06, 0.27, 0.94, 0.96]
+      "crop": [0.06, 0.34, 0.94, 0.88]
     },
     {
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/c6/53/84c65376-e4e6-03d9-6f6e-128d7969345e/MM-baseline-fr-iphone-06-insights.png/1290x2796bb.jpg",
       "duration": 2.2,
       "text": "Note tes\nprières",
       "caption_band": "top",
-      "crop": [0.06, 0.337, 0.94, 0.872]
+      "crop": [0.06, 0.503, 0.94, 0.769]
     },
     {
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/c6/53/84c65376-e4e6-03d9-6f6e-128d7969345e/MM-baseline-fr-iphone-06-insights.png/1290x2796bb.jpg",
       "duration": 2.4,
       "text": "Ton calendrier et\nton historique",
       "caption_band": "top",
-      "crop": [0.06, 0.29, 0.94, 0.96]
+      "crop": [0.06, 0.503, 0.94, 0.872]
     },
     {
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/8b/f4/5d8bf444-295d-03be-b09b-9e408a0e3757/MM-baseline-fr-iphone-03-companion-room.png/1290x2796bb.jpg",

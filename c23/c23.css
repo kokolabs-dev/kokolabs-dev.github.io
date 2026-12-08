@@ -1,0 +1,13 @@
+/* C23 US app store age-law checker: page-specific additions to /style.css (no external resources, no inline styles). */
+
+/* Rule table: the "Official source" cell holds several links; give each a 44 px tap target (BRAND.md checklist 1). */
+table.c23-rules td:last-child a { display: inline-block; padding-block: 10px; min-height: 44px; }
+table.c23-rules td:first-child { font-weight: 700; }
+
+/* Result cards: short bullet list of things to build. */
+.result ul { margin: var(--s1) 0 var(--s2); }
+.result li { margin: var(--s1) 0; }
+
+@media (max-width: 640px) {
+  table.c23-rules td:first-child::before { content: none; }
+}

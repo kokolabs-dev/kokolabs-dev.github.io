@@ -1,0 +1,176 @@
+# MishMish S02 screenshot render (EXP-MM-S02). Runs tools/mm-s02/render.py and publishes its
+# output (frames, 4 contact sheets, report.json, logs) to branch operator/ci-results under
+# mm-s02/<branch with / replaced by ->/. Publish step copied from site-check.yml.
+# No secrets. The only credential is the job's own GITHUB_TOKEN (contents: write), used only in the
+# publish step. Pushes made with GITHUB_TOKEN do not trigger workflows, and operator/ci-results does
+# not match the branch filters below, so there is no push loop. Public repo: €0.
+# Nothing here touches App Store Connect, signing or release settings.
+name: mm-s02-render
+
+on:
+  push:
+    branches:
+      - 'operator/prop-mm-s02-render-2026-12-08'
+      - 'operator/*mm-s02*'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: mm-s02-render-${{ github.ref }}
+  cancel-in-progress: true
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  render:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - name: Set paths
+        run: |
+          echo "OUT=$RUNNER_TEMP/mm-s02-out" >> "$GITHUB_ENV"
+          mkdir -p "$RUNNER_TEMP/mm-s02-out"
+
+      - name: Check out the pushed commit
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Install fonts and libraqm
+        run: |
+          set -euo pipefail
+          {
+            sudo apt-get update -q
+            sudo apt-get install -y -q --no-install-recommends fonts-noto-core libraqm0
+          } 2>&1 | tee -a "$OUT/setup.log"
+
+      - name: Set up Python
+        # Ubuntu 24.04's system pip refuses installs (PEP 668), so use setup-python's interpreter.
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Pillow
+        run: |
+          set -euo pipefail
+          python -m pip install --disable-pip-version-check pillow 2>&1 | tee -a "$OUT/setup.log"
+
+      - name: Preflight (raqm, fonts) - independent of captions
+        # render.py exits 2 on empty captions before it checks raqm/fonts; this step verifies the
+        # environment on every run so a captions-less run still proves the toolchain.
+        run: |
+          set -uo pipefail
+          {
+            python -c "import PIL; from PIL import features; print('pillow', PIL.__version__, 'raqm', features.check('raqm'), 'fribidi', features.version('fribidi'), 'harfbuzz', features.version('harfbuzz'))"
+            RC=0
+            python -c "from PIL import features; import sys; sys.exit(0 if features.check('raqm') else 1)" || { echo "PREFLIGHT FAIL: Pillow has no raqm"; RC=1; }
+            for f in NotoSans-Bold NotoSans-Regular NotoSansArabic-Bold NotoSansArabic-Regular; do
+              if [ -f "/usr/share/fonts/truetype/noto/$f.ttf" ]; then echo "font ok: $f"; else echo "PREFLIGHT FAIL: font missing: $f"; RC=1; fi
+            done
+            echo "preflight exit: $RC"
+            exit $RC
+          } 2>&1 | tee "$OUT/preflight.log"
+          exit "${PIPESTATUS[0]}"
+
+      - name: Render
+        run: |
+          set -uo pipefail
+          python tools/mm-s02/render.py --out "$OUT" 2>&1 | tee "$OUT/render.log"
+          CODE=${PIPESTATUS[0]}
+          echo "$CODE" > "$OUT/exit_code.txt"
+          echo "render.py exit code: $CODE"
+          exit "$CODE"
+
+      - name: Write summary
+        if: always()
+        env:
+          JOB_STATUS: ${{ job.status }}
+          BRANCH: ${{ github.ref_name }}
+          SHA: ${{ github.sha }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}/attempts/${{ github.run_attempt }}
+        run: |
+          mkdir -p "$OUT"
+          if [ "$JOB_STATUS" = "success" ]; then STATUS=success; else STATUS=failure; fi
+          {
+            echo "# mm-s02-render: \`$BRANCH\`"
+            echo
+            echo "- Branch: \`$BRANCH\`"
+            echo "- Commit: \`$SHA\`"
+            echo "- Run: $RUN_URL"
+            echo "- Time (UTC): $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            echo "- Job status at summary time: $STATUS"
+            if [ -f "$OUT/exit_code.txt" ]; then
+              echo "- render.py exit code: $(cat "$OUT/exit_code.txt") (0 ok, 1 check failed, 2 bad inputs)"
+            else
+              echo "- render.py exit code: not run (an earlier step failed; see setup.log / preflight.log)"
+            fi
+            echo
+            if [ -f "$OUT/body.md" ]; then
+              cat "$OUT/body.md"
+            else
+              echo "## No render output"
+              echo
+              echo "render.py did not produce body.md. Last lines of the logs:"
+              echo
+              for l in preflight.log render.log setup.log; do
+                if [ -f "$OUT/$l" ]; then echo "### $l"; echo '```'; tail -n 20 "$OUT/$l"; echo '```'; fi
+              done
+            fi
+          } > "$OUT/summary.md"
+          cat "$OUT/summary.md" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mm-s02-render
+          path: ${{ runner.temp }}/mm-s02-out
+          retention-days: 14
+          if-no-files-found: warn
+
+      - name: Publish results to operator/ci-results
+        # Copied from site-check.yml; only DIR, the file list and the commit identity/message differ.
+        # Not on cancellation: a run superseded by a newer push must not overwrite its result.
+        if: ${{ !cancelled() }}
+        env:
+          TOKEN: ${{ github.token }}
+          BRANCH: ${{ github.ref_name }}
+          SHA: ${{ github.sha }}
+          REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          DIR="mm-s02/${BRANCH//\//-}"
+          AUTH="AUTHORIZATION: basic $(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)"
+          echo "::add-mask::$(printf 'x-access-token:%s' "$TOKEN" | base64 -w0)"
+          URL="https://github.com/${REPO}.git"
+          W="$RUNNER_TEMP/ci-results-repo"
+          rm -rf "$W"
+          if git -c http.extraheader="$AUTH" ls-remote --exit-code --heads "$URL" operator/ci-results >/dev/null 2>&1; then
+            git -c http.extraheader="$AUTH" clone --quiet --depth 1 --single-branch --branch operator/ci-results "$URL" "$W"
+          else
+            git init --quiet "$W"
+            git -C "$W" checkout --quiet --orphan operator/ci-results
+            git -C "$W" remote add origin "$URL"
+          fi
+          cd "$W"
+          git config user.name "kokolabs-mm-s02-render"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          rm -rf "$DIR"
+          mkdir -p "$DIR"
+          cp "$OUT/summary.md" "$DIR/summary.md"
+          for f in report.json body.md exit_code.txt render.log preflight.log setup.log; do
+            if [ -f "$OUT/$f" ]; then cp "$OUT/$f" "$DIR/$f"; fi
+          done
+          if compgen -G "$OUT/*.png" >/dev/null; then cp "$OUT"/*.png "$DIR/"; fi
+          git add -A "$DIR"
+          if git diff --cached --quiet; then echo "nothing to publish"; exit 0; fi
+          git commit --quiet -m "mm-s02-render: ${BRANCH} @ ${SHA::12}"
+          if ! git -c http.extraheader="$AUTH" push --quiet origin HEAD:operator/ci-results; then
+            git -c http.extraheader="$AUTH" pull --quiet --rebase origin operator/ci-results
+            git -c http.extraheader="$AUTH" push --quiet origin HEAD:operator/ci-results
+          fi
+          echo "published to operator/ci-results:${DIR}/summary.md"

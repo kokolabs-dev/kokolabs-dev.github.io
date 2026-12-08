@@ -15,7 +15,10 @@ Per locale it also writes MM-S02-<loc>-contact-sheet.png: original vs new per sc
 Usage: python3 render.py --out OUT_DIR [--sources sources.json] [--captions captions.json]
        [--font-bold PATH --font-regular PATH --font-ar-bold PATH --font-ar-regular PATH]
        [--band 0.09 0.26] [--prayer-xmax 0.75] [--locales en fr ar id]
-Exit code: 0 = all frames rendered and every check passed; 1 = a check failed; 2 = bad inputs.
+Exit code: 0 = all frames rendered and every check passed; 1 = a check failed (incl. a source download
+           error or a caption char missing from its font, both recorded in report.json); 2 = bad inputs.
+Reviewed 2026-12-08 (prop:mm:s02-render-workflow): download errors no longer crash without report.json,
+glyph-coverage check added, sources.json validated. Still NOT YET RUN.
 Needs: Pillow with libraqm (python3 -c "from PIL import features; print(features.check('raqm'))"),
        fonts-noto-core (Noto Sans + Noto Sans Arabic).
 """
@@ -147,11 +150,39 @@ def typeset(region, cap, fonts, rtl, align, colour, H):
     return True, f"headline {hs}px x{len(hl)} lines, subline {ss}px x{len(sl)} lines"
 
 
+def missing_glyphs(cap, fonts, rtl):
+    """Characters the caption font has no glyph for (they would render as empty boxes).
+    Noto Sans Arabic has no Latin letters, so e.g. a Latin 'Pro' in an Arabic caption is caught here.
+    A char is missing if its bitmap equals the .notdef bitmap (U+E000, private use, absent from Noto)."""
+    engine = ImageFont.Layout.RAQM if rtl else ImageFont.Layout.BASIC
+
+    def sig(font, ch):
+        l, t, r, b = font.getbbox(ch)
+        img = Image.new("L", (max(1, r - l) + 4, max(1, b - t) + 4))
+        ImageDraw.Draw(img).text((2 - l, 2 - t), ch, font=font, fill=255)
+        return img.size, img.tobytes()
+
+    out = []
+    for key, role in [("headline", "bold"), ("subline", "regular")]:
+        font = ImageFont.truetype(fonts[role], 64, layout_engine=engine)
+        notdef = sig(font, "")
+        for ch in sorted(set(cap.get(key, "") or "")):
+            if ch.isspace():
+                continue
+            if sig(font, ch) == notdef:
+                out.append(f"{key}:U+{ord(ch):04X}")
+    return out
+
+
 def render_frame(loc, screen, url, cap, args, fonts_for):
     rec = {"locale": loc, "screen": screen, "source_thumb_url": url, "checks": {}, "ok": False}
     src_url = native_url(url)
     rec["source_native_url"] = src_url
-    data, src = fetch(src_url)
+    try:
+        data, src = fetch(src_url)
+    except Exception as e:  # network/HTTP/decode error: record it and go on (was an uncaught traceback)
+        rec["error"] = f"source download failed: {type(e).__name__}: {e}"
+        return rec, None, None
     rec["source_sha256"] = hashlib.sha256(data).hexdigest()
     W, H = src.size
     rec["size"] = [W, H]
@@ -191,6 +222,9 @@ def render_frame(loc, screen, url, cap, args, fonts_for):
         rec["checks"]["prayer_seam_ok"] = rec["prayer_seam_median_delta"] <= SEAM_WARN
 
     rtl = loc == "ar"
+    missing = missing_glyphs(cap, fonts_for(rtl), rtl)
+    rec["missing_glyphs"] = missing
+    rec["checks"]["all_glyphs_in_font"] = not missing
     align = "right" if rtl else cap.get("align", "left" if screen == "prayer" else "center")
     fitted, note = typeset(region, cap, fonts_for(rtl), rtl, align, colour, H)
     rec["typeset"] = note
@@ -266,6 +300,9 @@ def main():
     captions = json.load(open(args.captions, encoding="utf-8"))
     missing = [f"{l}/{s}" for l in args.locales for s in SCREENS
                if not captions.get(l, {}).get(s, {}).get("headline", "").strip()]
+    no_src = [f"{l}/{s}" for l in args.locales for s in SCREENS if not sources.get(l, {}).get(s)]
+    if no_src:
+        die("sources.json has no frame URL for " + ", ".join(no_src))
     if missing:
         die("captions.json has no headline for " + ", ".join(missing) + " (fill from mm-s02-ppo-pack.md section 4)")
     if "ar" in args.locales and not features.check("raqm"):
@@ -299,7 +336,8 @@ def main():
         else:
             all_ok = False
 
-    json.dump(report, open(os.path.join(args.out, "report.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=2)
+    with open(os.path.join(args.out, "report.json"), "w", encoding="utf-8") as f:
+        json.dump(report, f, ensure_ascii=False, indent=2)
     with open(os.path.join(args.out, "body.md"), "w", encoding="utf-8") as f:
         f.write("## MM-S02 frames\n\n| Frame | Size | Checks | Source (native) |\n|---|---|---|---|\n")
         for r in report:

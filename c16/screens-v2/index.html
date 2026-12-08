@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Angle Mort · screens-v2 · frames de design (pas une page publique)</title>
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="frames.css">
+<style>
+  body { display: block; padding: 24px 20px 48px; }
+  .wrap { max-width: 1218px; margin: 0 auto; }
+  .note { color: var(--muted); font-size: 15px; line-height: 1.45; max-width: 720px; margin: 8px 0 0; }
+  ol.frames { margin: 24px 0 0; padding: 0; list-style: none; border-top: 1px solid var(--hairline); max-width: 720px; }
+  ol.frames li { display: flex; gap: 12px; padding: 10px 0; border-bottom: 1px solid var(--hairline); font-size: 16px; line-height: 1.35; }
+  ol.frames .n { font: 600 16px/1.35 var(--serif); font-variant-numeric: lining-nums tabular-nums; color: var(--muted); flex: none; width: 24px; }
+  ol.frames a { color: var(--ink); font-weight: 600; }
+  ol.frames .d { color: var(--muted); font-size: 14px; display: block; }
+  .sheet-grid { display: none; }
+  @media (min-width: 1240px) {
+    .sheet-grid { display: grid; grid-template-columns: repeat(3, 390px); gap: 32px 24px; margin-top: 40px; }
+    .sheet-grid figure { margin: 0; }
+    .sheet-grid figcaption { font: 500 13px/1.3 var(--sans); color: var(--muted); margin-bottom: 6px; }
+    .sheet-grid iframe { display: block; width: 390px; height: 844px; border: 1px solid var(--hairline); background: var(--paper); }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1 class="h1 l">Angle Mort · screens-v2</h1>
+  <p class="note">Frames de design statiques pour C16 (permis B théorique, Bruxelles et Wallonie), suite à la revue de screens-v1. Données de démo seulement. Pas une page publique&#8239;: ne pas intégrer dans <code>operator/pages</code>. Textes&#8239;: <code>strings-fr-BE.json</code> (chaque élément porte <code>data-k</code>). Jetons&#8239;: <code>tokens.json</code>. Décisions&#8239;: <code>screens-v2.md</code>. Polices&#8239;: <code>fonts/README.md</code>.</p>
+
+  <ol class="frames">
+    <li><span class="n">01</span><span><a href="01-bienvenue/">Bienvenue, le rétroviseur et son angle mort</a><span class="d">clair · 390×844</span></span></li>
+    <li><span class="n">02</span><span><a href="02-region/">Région, toucher pour avancer</a><span class="d">clair · 390×844</span></span></li>
+    <li><span class="n">03</span><span><a href="03-date/">Date de l’examen</a><span class="d">clair · 390×844</span></span></li>
+    <li><span class="n">04</span><span><a href="04-premier-pas/">Par quoi on commence (échauffement d’abord, examen gratuit 1 seul)</a><span class="d">clair · 390×844</span></span></li>
+    <li><span class="n">05</span><span><a href="05-intro-examen/">Intro de l’examen blanc</a><span class="d">clair · 390×844</span></span></li>
+    <li><span class="n">06</span><span><a href="06-question/">Question, réponses dans la zone du pouce</a><span class="d">clair · 390×844</span></span></li>
+    <li><span class="n">07</span><span><a href="07-question-reponse-choisie/">Question, réponse choisie</a><span class="d">clair · 390×844</span></span></li>
+    <li><span class="n">08</span><span><a href="08-question-temps-ecoule/">Question, temps écoulé</a><span class="d">clair · 390×844</span></span></li>
+    <li><span class="n">09</span><span><a href="09-question-quitter/">Quitter l’examen, confirmation</a><span class="d">clair · 390×844</span></span></li>
+    <li><span class="n">10</span><span><a href="10-question-sombre/">Question, 2 dernières secondes</a><span class="d">sombre · 390×844</span></span></li>
+    <li><span class="n">11</span><span><a href="11-question-xl-360/">Question, texte XL</a><span class="d">clair · 360×800</span></span></li>
+    <li><span class="n">12</span><span><a href="12-resultat-echec/">Résultat, échec 39/50 · La feuille d’examen</a><span class="d">clair · 390×844</span></span></li>
+    <li><span class="n">13</span><span><a href="13-resultat-reussi/">Résultat, réussi 44/50</a><span class="d">clair · 390×844</span></span></li>
+    <li><span class="n">14</span><span><a href="14-resultat-limite/">Résultat limite, 40/50</a><span class="d">clair · 390×844</span></span></li>
+    <li><span class="n">15</span><span><a href="15-revoir-question/">Revoir une erreur, la question d’abord</a><span class="d">clair · 390×844</span></span></li>
+    <li><span class="n">16</span><span><a href="16-revoir-reponse/">Revoir une erreur, la réponse ensuite</a><span class="d">clair · 390×844</span></span></li>
+    <li><span class="n">17</span><span><a href="17-accueil/">Accueil</a><span class="d">clair · 390×844</span></span></li>
+    <li><span class="n">18</span><span><a href="18-paywall/">Paywall iOS</a><span class="d">clair · 390×844</span></span></li>
+    <li><span class="n">19</span><span><a href="19-paywall-prix-indisponible-android/">Paywall Android, prix non chargé</a><span class="d">clair · 390×844</span></span></li>
+    <li><span class="n">20</span><span><a href="20-paywall-sombre/">Paywall iOS</a><span class="d">sombre · 390×844</span></span></li>
+    <li><span class="n">21</span><span><a href="21-reglages-achat/">Réglages › Achat</a><span class="d">clair · 390×844</span></span></li>
+    <li><span class="n">22</span><span><a href="22-scene-priorite-droite/">Illustration&#8239;: priorité de droite</a><span class="d">planche, clair et sombre</span></span></li>
+    <li><span class="n">23</span><span><a href="23-icone/">Icône redessinée, 1024 / 60 / 40 / 29</a><span class="d">planche</span></span></li>
+  </ol>
+
+  <div class="sheet-grid" aria-hidden="true">
+    <figure><figcaption>01 Bienvenue</figcaption><iframe src="01-bienvenue/" title="01" tabindex="-1"></iframe></figure>
+    <figure><figcaption>04 Par quoi on commence</figcaption><iframe src="04-premier-pas/" title="04" tabindex="-1"></iframe></figure>
+    <figure><figcaption>06 Question</figcaption><iframe src="06-question/" title="06" tabindex="-1"></iframe></figure>
+    <figure><figcaption>12 Résultat, échec</figcaption><iframe src="12-resultat-echec/" title="12" tabindex="-1"></iframe></figure>
+    <figure><figcaption>13 Résultat, réussi</figcaption><iframe src="13-resultat-reussi/" title="13" tabindex="-1"></iframe></figure>
+    <figure><figcaption>14 Résultat limite</figcaption><iframe src="14-resultat-limite/" title="14" tabindex="-1"></iframe></figure>
+    <figure><figcaption>16 Revoir, réponse</figcaption><iframe src="16-revoir-reponse/" title="16" tabindex="-1"></iframe></figure>
+    <figure><figcaption>17 Accueil</figcaption><iframe src="17-accueil/" title="17" tabindex="-1"></iframe></figure>
+    <figure><figcaption>18 Paywall iOS</figcaption><iframe src="18-paywall/" title="18" tabindex="-1"></iframe></figure>
+  </div>
+</div>
+</body>
+</html>

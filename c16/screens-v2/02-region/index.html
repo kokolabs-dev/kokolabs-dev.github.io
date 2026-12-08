@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>02 Région · Angle Mort screens-v2</title>
+<link rel="stylesheet" href="../fonts/fonts.css">
+<link rel="stylesheet" href="../frames.css">
+<style>
+  .steps { display: flex; gap: 4px; }
+  .steps i { display: block; width: 18px; height: 4px; border-radius: 2px; background: var(--track); }
+  .steps i.on { background: var(--fg); }
+  .choice .rg { flex: none; width: 40px; height: 40px; border-radius: 50%; background: var(--paper); display: flex; align-items: center; justify-content: center; font: 600 17px/1 var(--serif); }
+</style>
+</head>
+<body>
+<p class="label">02 · Région, rien de présélectionné, toucher une ligne fait avancer · clair · 390×844 · <a href="../">Toutes les frames</a></p>
+<main class="frame">
+  <div class="status" aria-hidden="true"><span>18:21</span><svg width="62" height="12" viewBox="0 0 62 12" fill="currentColor"><rect x="0" y="8" width="3" height="4" rx="1"/><rect x="5" y="6" width="3" height="6" rx="1"/><rect x="10" y="3" width="3" height="9" rx="1"/><rect x="15" y="0" width="3" height="12" rx="1"/><rect x="34.5" y="0.5" width="23" height="11" rx="3" fill="none" stroke="currentColor" opacity=".45"/><rect x="36.5" y="2.5" width="15" height="7" rx="1.5"/><rect x="59" y="4" width="2" height="4" rx="1" opacity=".45"/></svg></div>
+  <div class="hdr-push">
+    <button class="back" type="button"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-k="common.back">Retour</span></button>
+    <span class="trail steps" role="img" aria-label="Étape 1 sur 3" data-k-aria="onboarding.step.a11y"><i class="on"></i><i></i><i></i></span>
+  </div>
+
+  <div class="content">
+    <h1 class="ltitle" data-k="region.title">Où passes-tu l’examen&#8239;?</h1>
+    <p class="body sub" style="margin:8px 0 24px" data-k="region.body">Le chrono et les règles changent selon la Région.</p>
+
+    <div class="choices" role="list">
+      <button class="choice" type="button" role="listitem"><span class="rg" aria-hidden="true">B</span><span class="main"><span class="t" style="display:block" data-k="common.region.bxl">Bruxelles</span><span class="d" style="display:block" data-k="region.bxl.detail">Règles de la Région de Bruxelles-Capitale</span></span><svg class="chev" viewBox="0 0 20 20" aria-hidden="true"><path d="M8 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <button class="choice" type="button" role="listitem"><span class="rg" aria-hidden="true">W</span><span class="main"><span class="t" style="display:block" data-k="common.region.wal">Wallonie</span><span class="d" style="display:block" data-k="region.wal.detail">Règles de la Région wallonne</span></span><svg class="chev" viewBox="0 0 20 20" aria-hidden="true"><path d="M8 4l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </div>
+
+    <p class="small sub" style="margin-top:16px" data-k="region.note">Tu pourras changer ça dans Réglages.</p>
+  </div>
+  <div style="flex:none; height:34px"></div>
+  <div class="home-ind" aria-hidden="true"></div>
+</main>
+</body>
+</html>

@@ -21,6 +21,7 @@
   var D = {
     tx: '2026-06-04',
     ca: '2027-01-01',
+    caCatchup: '2027-07-01', // Cal. Civ. Code 1798.502(a)/(b) as amended by AB 1856: before this date for devices set up / apps downloaded before ca
     ut: '2027-05-06',
     la: '2027-07-01'
   };
@@ -108,7 +109,9 @@
   function california(ios, play) {
     var st = stateLevel(D.ca);
     var parts = ['California\'s Digital Age Assurance Act (AB 1043, amended in 2026 by AB 1856) starts ' + when(D.ca) +
-      '. Operating systems and app stores send an age-range signal to apps; a developer that receives a signal is treated as knowing that user\'s age range.'];
+      '. Operating systems and app stores send an age-range signal to apps; a developer that receives a signal is treated as knowing that user\'s age range.' +
+      ' Catch-up deadline: if your app was last updated on or after 1 January 2026 and a user downloaded it before ' + fmt(D.ca) +
+      ', and you have not yet requested a signal for that user, request one from the app store or operating system before ' + fmt(D.caCatchup) + '.'];
     if (play) parts.push('Google says the Play Age Signals API returns age range information for California users on a mandatory basis starting January 2027.');
     if (ios) parts.push('Apple\'s age assurance page does not name California; its Declared Age Range API returns legal age categories where a law requires it.');
     parts.push('Read the current text on leginfo: the 2026 amendment changed the developer section.');

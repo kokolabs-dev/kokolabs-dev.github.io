@@ -24,9 +24,10 @@ FriBiDi): their captions and end-card text are shaped into transparent PNGs and 
 with ffmpeg overlay. Without raqm (and without drawtext text_shaping) they fail closed.
 Storyboard format: content/README.md.
 
-Still mode (r6): every content/<app>/<set id>/still-set.json with frame-*.json specs becomes PNG
-stills at 1290x2796 (App Store) and 1080x1350 (photo carousel) under media/<app>/stills/<set id>/,
-plus a contact sheet and JPEG previews in <report>/posters/. Needs Pillow with raqm. See
+Still mode (r6): every content/<app>/<set id>/still-set.json with frame-*.json specs becomes
+stills under media/<app>/stills/<set id>/ in the sizes it lists: PNG at 1290x2796 (appstore) and
+1080x1350 (carousel), baseline JPEG at 1080x1920 (carousel916, TikTok photo carousel), plus a
+contact sheet and JPEG previews in <report>/posters/. Needs Pillow with raqm. See
 "still images" below and content/README.md.
 
 Usage:
@@ -1201,7 +1202,11 @@ def render_storyboard(sb_path: pathlib.Path, repo: pathlib.Path, work_root: path
 # (frame-01.json, frame-02.json, ...). Each frame becomes a PNG per size:
 #   appstore  1290x2796  App Store iPhone 6.7"/6.9" screenshot (RGB, no alpha)
 #   carousel  1080x1350  TikTok / Instagram 4:5 photo carousel slide
-# written to media/<app>/stills/<set id>/<frame>-<size>.png (committed to the branch by the
+#   carousel916  1080x1920  TikTok photo carousel slide (Zernio/TikTok spec: JPEG, 9:16, <= 20 MB),
+#             saved as baseline JPEG (RGB, quality 90, no alpha); caption band and footer kept inside
+#             the safe area STILL_SAFE_916 (text never under TikTok's top tabs, right-hand buttons
+#             or bottom caption/description overlay)
+# written to media/<app>/stills/<set id>/<frame>-<size>.<png|jpg> (committed to the branch by the
 # workflow's media step), with full-size JPEG previews and a contact sheet of all frames in
 # <report>/posters/ (published to operator/ci-results by the existing publish step).
 # Layout: a solid brand.bg caption band at the top, the cropped source with `contain` and rounded
@@ -1215,6 +1220,10 @@ STILL_SET_KEYS = {"schema", "app", "id", "lang", "brand", "footer", "sizes", "no
 STILL_FRAME_KEYS = {"schema", "image", "crop", "text", "notes"}
 STILL_MAX_FRAMES = 10   # App Store accepts up to 10 screenshots per device size
 STILL_GAP = 30          # space between caption band / footer and the image area
+# Safe area for carousel916 text, px from each edge. Common creator guidance for TikTok's UI overlays
+# (top tabs ~150 px, right-hand action buttons ~120 px, bottom caption/username/music ~400 px on a
+# 1080x1920 frame), NOT a number TikTok publishes; left 40 px is our own margin.
+STILL_SAFE_916 = {"top": 160, "right": 120, "bottom": 400, "left": 40}
 STILL_LAYOUTS = {
     # band: caption band y range; caption: font sizes tried in order (never smaller);
     # footer_h: footer strip at the bottom; sheet_h: cell height on the contact sheet.
@@ -1222,7 +1231,82 @@ STILL_LAYOUTS = {
                  "footer_fs": 44, "footer_h": 160, "radius": 48, "sheet_h": 900},
     "carousel": {"size": (1080, 1350), "margin": 80, "band": (40, 360), "caption": (88, 80, 72),
                  "footer_fs": 34, "footer_h": 90, "radius": 32, "sheet_h": 540},
+    # 9:16 TikTok photo carousel. "safe": px kept free of text from each edge; text and the image
+    # area live in x 40..960 (920 px wide, the same text width as "carousel", so captions that fit
+    # there fit here), the caption band at y 180..500, the footer strip at y 1430..1520 (above the
+    # bottom 400 px overlay). The bottom 400 px stay solid brand.bg. "format": baseline JPEG.
+    "carousel916": {"size": (1080, 1920), "margin": 40, "band": (180, 500), "caption": (88, 80, 72),
+                    "footer_fs": 34, "footer_h": 90, "radius": 32, "sheet_h": 768,
+                    "safe": STILL_SAFE_916, "format": "jpeg", "jpeg_quality": 90},
 }
+STILL_DEFAULT_SIZES = ("appstore", "carousel")  # sizes when a set omits "sizes" (unchanged since r6)
+STILL_MAX_OUTPUT_BYTES = 20 * 1024 * 1024  # TikTok photo limit (Zernio/TikTok spec): <= 20 MB per image
+
+
+def still_ext(size: str) -> str:
+    return "jpg" if STILL_LAYOUTS[size].get("format") == "jpeg" else "png"
+
+
+def still_file(frame_name: str, size: str) -> str:
+    """Output file name of one frame at one size: <frame>-<size>.png, or .jpg for JPEG layouts."""
+    return f"{frame_name}-{size}.{still_ext(size)}"
+
+
+def still_safe_rect(size: str) -> tuple[int, int, int, int]:
+    """(x0, y0, x1, y1) where text may go: the layout's safe area, or the whole frame without one."""
+    L = STILL_LAYOUTS[size]
+    fw, fh = L["size"]
+    s = L.get("safe")
+    if not s:
+        return 0, 0, fw, fh
+    return s["left"], s["top"], fw - s["right"], fh - s["bottom"]
+
+
+def still_geometry(size: str) -> dict:
+    """Layout boxes of one still size. text_x: x range of captions, footer and image area;
+    band / footer: y ranges; image: (x, y, w, h). Layouts without "safe" (appstore, carousel) keep the
+    r6 geometry exactly: text_x = margin..width-margin, footer strip at the very bottom."""
+    L = STILL_LAYOUTS[size]
+    fw, fh = L["size"]
+    m = L["margin"]
+    s = L.get("safe")
+    if s:
+        tx0, tx1 = max(m, s["left"]), fw - max(m, s["right"])
+        footer_bottom = fh - s["bottom"]
+    else:
+        tx0, tx1 = m, fw - m
+        footer_bottom = fh
+    footer = (footer_bottom - L["footer_h"], footer_bottom)
+    top = L["band"][1] + STILL_GAP
+    bottom = footer[0] - STILL_GAP
+    return {"frame": (fw, fh), "text_x": (tx0, tx1), "band": tuple(L["band"]), "footer": footer,
+            "image": (tx0, top, tx1 - tx0, bottom - top)}
+
+
+def box_in_safe(size: str, box: tuple[int, int, int, int]) -> bool:
+    """True if the (x0, y0, x1, y1) box lies inside the size's text safe area."""
+    sx0, sy0, sx1, sy1 = still_safe_rect(size)
+    x0, y0, x1, y1 = box
+    return sx0 <= x0 and sy0 <= y0 and x1 <= sx1 and y1 <= sy1
+
+
+def save_still(im, path: pathlib.Path, size: str) -> dict:
+    """Save one rendered still in its layout's format; returns {file, format, width, height, bytes}.
+    JPEG layouts: converted to RGB (no alpha), baseline (not progressive), quality from the layout."""
+    L = STILL_LAYOUTS[size]
+    if L.get("format") == "jpeg":
+        im.convert("RGB").save(path, format="JPEG", quality=L.get("jpeg_quality", 90),
+                               progressive=False, optimize=False)
+        fmt = "JPEG"
+    else:
+        im.save(path, format="PNG", optimize=True)
+        fmt = "PNG"
+    n = path.stat().st_size
+    if L.get("format") == "jpeg" and n > STILL_MAX_OUTPUT_BYTES:
+        raise RuntimeError(f"{path.name} is {n} bytes, over the {STILL_MAX_OUTPUT_BYTES} byte limit")
+    return {"file": path.name, "format": fmt, "width": im.size[0], "height": im.size[1], "bytes": n}
+
+
 # Truth guard for still captions and footers (folded text: no harakat, casefolded).
 # cs-ar-005 failed on a daily-use claim; no health/medical outcome claims; never "free".
 STILL_FORBIDDEN = END_CARD_FORBIDDEN + (
@@ -1282,7 +1366,7 @@ def validate_still_set(set_path: pathlib.Path, repo: pathlib.Path) -> tuple[dict
             raise StoryboardError(f"brand.{k} must be a #rrggbb colour")
         brand[k] = v
 
-    sizes = s.get("sizes", list(STILL_LAYOUTS))
+    sizes = s.get("sizes", list(STILL_DEFAULT_SIZES))  # carousel916 only when a set asks for it
     if not (isinstance(sizes, list) and sizes and all(x in STILL_LAYOUTS for x in sizes)
             and len(set(sizes)) == len(sizes)):
         raise StoryboardError(f"sizes must be a non-empty list of {sorted(STILL_LAYOUTS)}")
@@ -1339,14 +1423,14 @@ def render_still(frame: dict, img: pathlib.Path, size: str, spec: dict, rt: RtlT
     Image, ImageDraw = rt.Image, rt.ImageDraw
     L = STILL_LAYOUTS[size]
     fw, fh = L["size"]
-    m = L["margin"]
+    g = still_geometry(size)
+    tx0, tx1 = g["text_x"]
+    tw, tcx = tx1 - tx0, (tx0 + tx1) // 2
     brand = spec["brand"]
     canvas = Image.new("RGBA", (fw, fh), hex_rgb(brand["bg"]) + (255,))
 
     # Image area: below the caption band, above the footer strip; source cropped, `contain`, rounded.
-    top = L["band"][1] + STILL_GAP
-    bottom = fh - L["footer_h"] - STILL_GAP
-    aw, ah = fw - 2 * m, bottom - top
+    ax, top, aw, ah = g["image"]
     with Image.open(img) as src:
         src = src.convert("RGB")
         x0, y0, x1, y1 = frame["crop"]
@@ -1357,28 +1441,39 @@ def render_still(frame: dict, img: pathlib.Path, size: str, spec: dict, rt: RtlT
     src = src.resize((nw, nh), Image.Resampling.LANCZOS)
     mask = Image.new("L", (nw, nh), 0)
     ImageDraw.Draw(mask).rounded_rectangle((0, 0, nw - 1, nh - 1), radius=L["radius"], fill=255)
-    canvas.paste(src, (m + (aw - nw) // 2, top + (ah - nh) // 2), mask)
+    canvas.paste(src, (ax + (aw - nw) // 2, top + (ah - nh) // 2), mask)
 
-    # Caption: same shaped-PNG path as the video (rtl_caption_items), centred on the frame.
+    # Caption: same shaped-PNG path as the video (rtl_caption_items), centred in text_x (the frame
+    # centre for appstore/carousel, the safe-area centre for carousel916).
     fs, lines = frame["fit"][size]
     tag = f"{frame['name']}-{size}"
-    for it in rtl_caption_items(lines, fs, L["band"], rt, work, tag, max_w=fw - 2 * m, cx=fw // 2, min_x=m):
+    text_boxes = []  # ink boxes (without the transparent END_PAD margin) for the safe-area check
+    for it in rtl_caption_items(lines, fs, L["band"], rt, work, tag, max_w=tw, cx=tcx, min_x=tx0):
         with Image.open(it["png"]) as layer:
-            canvas.alpha_composite(layer.convert("RGBA"), (max(0, it["x"]), max(0, it["y"])))
+            pos = (max(0, it["x"]), max(0, it["y"]))
+            canvas.alpha_composite(layer.convert("RGBA"), pos)
+            text_boxes.append((f"caption {tag}", (pos[0] + END_PAD, pos[1] + END_PAD,
+                                                  pos[0] + layer.width - END_PAD, pos[1] + layer.height - END_PAD)))
 
     # Footer: one muted line, centred in the footer strip.
     line = spec["footer"]
     f, direction = rt.pick(line, L["footer_fs"], f"footer ({size})")
     l, t, r, b = rt.ink_box(f, line, direction)
-    if r - l > fw - 2 * m:
-        raise StoryboardError(f"footer is {r - l}px wide at {size} (max {fw - 2 * m}px); shorten it")
+    if r - l > tw:
+        raise StoryboardError(f"footer is {r - l}px wide at {size} (max {tw}px); shorten it")
     png = work / f"footer-{tag}.png"
     rt.write_png(png, line, f, direction, (r - l + 2 * END_PAD, b - t + 2 * END_PAD),
                  (END_PAD - l, END_PAD - t), hex_rgb(brand["muted"]))
-    y_strip = fh - L["footer_h"]
+    y_strip = g["footer"][0]
+    fx, fy = tcx - (r - l) // 2 - END_PAD, y_strip + (L["footer_h"] - (b - t)) // 2 - END_PAD
     with Image.open(png) as layer:
-        canvas.alpha_composite(layer.convert("RGBA"), (fw // 2 - (r - l) // 2 - END_PAD,
-                                                       y_strip + (L["footer_h"] - (b - t)) // 2 - END_PAD))
+        canvas.alpha_composite(layer.convert("RGBA"), (fx, fy))
+    text_boxes.append((f"footer {tag}", (fx + END_PAD, fy + END_PAD, fx + END_PAD + (r - l), fy + END_PAD + (b - t))))
+    if L.get("safe"):  # carousel916: no text under TikTok's overlays
+        for what, box in text_boxes:
+            if not box_in_safe(size, box):
+                raise StoryboardError(f"{what} at {box} leaves the {size} safe area {still_safe_rect(size)}; "
+                                      "shorten the text")
     out = canvas.convert("RGB")
     if out.size != (fw, fh):
         raise RuntimeError(f"still {tag} is {out.size}, expected {fw}x{fh}")
@@ -1394,7 +1489,7 @@ def write_still_sheet(out_dir: pathlib.Path, spec: dict, out_png: pathlib.Path, 
         cell_h = STILL_LAYOUTS[size]["sheet_h"]
         cells = []
         for fr in spec["frames"]:
-            with Image.open(out_dir / f"{fr['name']}-{size}.png") as im:
+            with Image.open(out_dir / still_file(fr["name"], size)) as im:
                 w, h = im.size
                 cells.append((f"{fr['name']} {size} {w}x{h}",
                               im.convert("RGB").resize((round(w * cell_h / h), cell_h), Image.Resampling.LANCZOS)))
@@ -1427,7 +1522,7 @@ def render_still_set(set_path: pathlib.Path, repo: pathlib.Path, work_root: path
     folder = f"media/{app}/stills/{sid}"
     out_dir = repo / folder
     rec_path = out_dir / "record.json"
-    names = [f"{fr['name']}-{size}.png" for fr in spec["frames"] for size in spec["sizes"]]
+    names = [still_file(fr["name"], size) for fr in spec["frames"] for size in spec["sizes"]]
     result = {"kind": "stills", "app": app, "id": sid, "still_set": set_path.relative_to(repo).as_posix(),
               "folder": folder, "frames": len(spec["frames"]), "sizes": spec["sizes"]}
 
@@ -1443,8 +1538,9 @@ def render_still_set(set_path: pathlib.Path, repo: pathlib.Path, work_root: path
     for fr in spec["frames"]:  # fit every caption in pixels before any download
         for size in spec["sizes"]:
             L = STILL_LAYOUTS[size]
+            tx0, tx1 = still_geometry(size)["text_x"]  # carousel916: 920 px inside the safe area
             fr["fit"][size] = fit_caption(fr["text"], measure, f"{fr['file'].name}.text ({size})",
-                                          sizes=L["caption"], max_w=L["size"][0] - 2 * L["margin"])
+                                          sizes=L["caption"], max_w=tx1 - tx0)
 
     cached = False
     if not force and rec_path.exists() and all((out_dir / n).is_file() for n in names):
@@ -1467,12 +1563,12 @@ def render_still_set(set_path: pathlib.Path, repo: pathlib.Path, work_root: path
             sources.append(src)
             for size in spec["sizes"]:
                 log(f"  still {fr['name']} {size}")
-                rendered[f"{fr['name']}-{size}.png"] = render_still(fr, img, size, spec, rt, work)
+                rendered[still_file(fr["name"], size)] = (render_still(fr, img, size, spec, rt, work), size)
         if out_dir.exists():
             shutil.rmtree(out_dir)  # frames removed from the set disappear from the branch too
         out_dir.mkdir(parents=True)
-        for n, im in rendered.items():
-            im.save(out_dir / n, format="PNG", optimize=True)
+        for n, (im, size) in rendered.items():
+            save_still(im, out_dir / n, size)  # PNG, or baseline JPEG for carousel916
         record = {
             "app": app, "id": sid, "lang": spec["lang"], "still_set": result["still_set"],
             "set_sha256": set_sha, "renderer_version": STILL_RENDERER_VERSION,
@@ -1482,7 +1578,7 @@ def render_still_set(set_path: pathlib.Path, repo: pathlib.Path, work_root: path
             "sizes": {s: "x".join(map(str, STILL_LAYOUTS[s]["size"])) for s in spec["sizes"]},
             "frames": [{"name": fr["name"], "source": src, "text": fr["text"], "crop": list(fr["crop"]),
                         "caption": {s: {"px": fr["fit"][s][0], "lines": fr["fit"][s][1]} for s in spec["sizes"]},
-                        "files": [f"{fr['name']}-{s}.png" for s in spec["sizes"]]}
+                        "files": [still_file(fr["name"], s) for s in spec["sizes"]]}
                        for fr, src in zip(spec["frames"], sources)],
         }
         rec_path.write_text(json.dumps(record, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
@@ -1491,14 +1587,18 @@ def render_still_set(set_path: pathlib.Path, repo: pathlib.Path, work_root: path
     # Every run: contact sheet + full-size JPEG previews into posters/ (published to ci-results).
     sheet = f"{app}-{sid}.contact.png"
     write_still_sheet(out_dir, spec, posters / sheet, rt)
-    previews = []
+    previews, outputs = [], []
     for n in names:
-        pv = f"{app}-{sid}-{n[:-4]}.jpg"
+        pv = f"{app}-{sid}-{n.rsplit('.', 1)[0]}.jpg"
         with rt.Image.open(out_dir / n) as im:
+            # width, height and bytes of every output file (rendered now or cached) for report.json
+            outputs.append({"file": f"{folder}/{n}", "format": im.format, "mode": im.mode,
+                            "width": im.size[0], "height": im.size[1],
+                            "bytes": (out_dir / n).stat().st_size})
             im.convert("RGB").save(posters / pv, format="JPEG", quality=90)
         previews.append(pv)
     result.update(status="unchanged" if cached else "rendered", contact_sheet=sheet, files=names,
-                  previews=previews)
+                  previews=previews, outputs=outputs)
     return result
 
 
@@ -1600,7 +1700,7 @@ def main() -> int:
                 log(f"  HELD (not rendered): {reason} [schema check: {check}]")
                 continue
             r = render_still_set(set_path, repo, work_root, args.force, args.font, args.branch, posters)
-            log(f"  {r['status']}: {r['folder']} ({len(r['files'])} PNG)")
+            log(f"  {r['status']}: {r['folder']} ({len(r['files'])} files)")
         except StoryboardError as exc:
             r = {"storyboard": rel, "status": "invalid", "error": str(exc)}
             log(f"  INVALID: {exc}")
@@ -1615,7 +1715,7 @@ def main() -> int:
         if r.get("kind") == "stills" and r["status"] in ("rendered", "unchanged"):
             raw = (f"https://raw.githubusercontent.com/{REPO_SLUG}/{args.branch}/{r['folder']}/" if args.branch else "")
             rows.append(f"| {r['status']} | `{r['still_set']}` | {r['frames']} stills × {', '.join(r['sizes'])} | "
-                        f"{len(r['files'])} PNG | [contact sheet](posters/{r['contact_sheet']}) · previews "
+                        f"{len(r['files'])} files ({', '.join(sorted({n.rsplit('.', 1)[1].upper() for n in r['files']}))}) | [contact sheet](posters/{r['contact_sheet']}) · previews "
                         f"posters/{r['app']}-{r['id']}-*.jpg | (stills: not on the site) | {raw} | |")
         elif r["status"] in ("rendered", "unchanged"):
             src = repo / r["poster"]

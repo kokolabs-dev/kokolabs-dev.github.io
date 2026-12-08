@@ -84,6 +84,25 @@ jobs:
           python3 -I .github/render-shorts/render.py "${ARGS[@]}"
           echo "rc=$?" >> "$GITHUB_OUTPUT"
 
+      # Renderer 3 (content/**/storyboard3.json, schema 3): full-bleed stock + app screens, top-third
+      # captions, licensed sound bed at -14 LUFS, photo-mode carousels. Same output folders; it never
+      # reads schema-1 storyboards, and render.py never reads storyboard3.json.
+      - name: Render storyboards (renderer 3)
+        id: render3
+        if: ${{ !cancelled() }}
+        env:
+          BRANCH: ${{ github.ref_name }}
+          FORCE: ${{ inputs.force }}
+          ONLY: ${{ inputs.only }}
+        run: |
+          set +e
+          mkdir -p "$OUT" "$WORK"
+          ARGS=(--repo "$GITHUB_WORKSPACE" --work "$WORK" --report "$OUT" --branch "$BRANCH")
+          if [ "${FORCE:-false}" = "true" ]; then ARGS+=(--force); fi
+          if [ -n "${ONLY:-}" ]; then ARGS+=(--only "$ONLY"); fi
+          python3 -I .github/render-shorts/render3.py "${ARGS[@]}"
+          echo "rc=$?" >> "$GITHUB_OUTPUT"
+
       - name: Write summary
         if: always()
         env:
@@ -101,6 +120,8 @@ jobs:
             echo "- Time (UTC): $(date -u +%Y-%m-%dT%H:%M:%SZ)"
             echo
             if [ -f "$OUT/body.md" ]; then cat "$OUT/body.md"; else echo "## No render output (setup failed before the renderer ran; see the run log)"; fi
+            echo
+            if [ -f "$OUT/body3.md" ]; then cat "$OUT/body3.md"; else echo "## render3: no output (see the run log)"; fi
           } > "$OUT/summary.md"
           cat "$OUT/summary.md" >> "$GITHUB_STEP_SUMMARY"
 
@@ -173,6 +194,7 @@ jobs:
           mkdir -p "$DIR/posters"
           cp "$OUT/summary.md" "$DIR/summary.md"
           [ -f "$OUT/report.json" ] && cp "$OUT/report.json" "$DIR/report.json"
+          [ -f "$OUT/report3.json" ] && cp "$OUT/report3.json" "$DIR/report3.json"
           if compgen -G "$OUT/posters/*.jpg" >/dev/null; then cp "$OUT"/posters/*.jpg "$DIR/posters/"; fi
           if compgen -G "$OUT/posters/*.contact.png*" >/dev/null; then cp "$OUT"/posters/*.contact.png* "$DIR/posters/"; fi
           git add -A "$DIR"
@@ -187,7 +209,7 @@ jobs:
           exit 1
 
       - name: Fail if any storyboard failed
-        if: ${{ steps.render.outputs.rc != '0' }}
+        if: ${{ steps.render.outputs.rc != '0' || steps.render3.outputs.rc != '0' }}
         run: |
-          echo "renderer exit code: ${{ steps.render.outputs.rc }} (see summary)"
+          echo "renderer exit codes: render.py ${{ steps.render.outputs.rc }}, render3.py ${{ steps.render3.outputs.rc }} (see summary)"
           exit 1

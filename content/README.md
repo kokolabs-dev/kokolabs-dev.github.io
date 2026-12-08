@@ -1,5 +1,9 @@
 # content/: storyboards for short vertical videos
 
+Full-bleed shorts and TikTok Photo Mode carousels (`storyboard3.json`, schema 3) are rendered by
+`render3.py` in the same workflow: see [README-renderer3.md](README-renderer3.md). This file covers
+schema 1 (`storyboard.json`, `render.py`), which is unchanged.
+
 Every `content/<app>/<id>/storyboard.json` is rendered by `.github/workflows/render-shorts.yml`
 (script: `.github/render-shorts/render.py`) on a push to an `operator/content-**` branch, or
 by a manual run. Output, committed back to the same branch:

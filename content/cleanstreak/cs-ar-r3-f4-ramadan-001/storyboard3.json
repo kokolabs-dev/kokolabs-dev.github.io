@@ -1,0 +1,102 @@
+{
+  "schema": 3,
+  "kind": "video",
+  "app": "cleanstreak",
+  "id": "cs-ar-r3-f4-ramadan-001",
+  "lang": "ar",
+  "format": "F4",
+  "arabic_font": "sans",
+  "notes": "F4 for Saudi Arabia (Saudi dialect): Ramadan smoke-free, gain-framed (research: gain framing beats loss framing). Hook and app captions reuse the coordinator-passed cs-ar-008 wording ('رمضان بعد شهرين / تبيه بدون دخان؟', 'تتبّع المدة منذ توقفك', 'واحتفل بإنجازاتك يومًا بعد يوم'), backed by the live ar-SA 3.0.8 description (itunes lookup id 6759622418 country=sa, read 8 Dec 2026: progress tracking, daily exercises, milestones, books; subscription required for setup). Ramadan 1448 is expected around 8 Feb 2027 (PROTOCOL.md), about two months after 8 Dec. Store screenshots ar-SA-01 / ar-SA-03 are public marketing images with demo data (KNOWN_ISSUES rule, 8 Dec; supersedes the older cs-ar-003 privacy hold). Their crops [0,0.07,1,0.88] are NOT measured on the source (inherited from cs-ar-003 notes: full-screen in-app captures, status bar and tab bar cut). Stock: crescent moon (Pixabay 27186, 2019) and a night cityscape (Pixabay 3134, 2016, city unnamed, HD landscape: soft when cover-cropped to vertical; signage may be visible). Dates-and-coffee stock was not used: no non-AI Arabic coffee / dates clip was found on page 1 of Pixabay searches. WRITTEN, NOT YET RENDERED.",
+  "assets": {
+    "crescent": {
+      "type": "video",
+      "source": "pixabay",
+      "title": "Crescent moon and moving clouds",
+      "author": "motionstock",
+      "url": "https://cdn.pixabay.com/video/2019/09/24/27186-362518474_large.mp4",
+      "page_url": "https://pixabay.com/videos/crescent-moon-cloud-night-sky-27186/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"]
+    },
+    "city_night": {
+      "type": "video",
+      "source": "pixabay",
+      "title": "Nighttime cityscape with illuminated skyscrapers",
+      "author": "Life-Of-Vids",
+      "url": "https://cdn.pixabay.com/video/2016/05/12/3134-166335905_large.mp4",
+      "page_url": "https://pixabay.com/videos/city-night-cityscape-skyline-3134/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "notes": "Reviewer: fail the cell if a brand logo or readable sign is visible."
+    },
+    "counter": {
+      "type": "image",
+      "source": "app",
+      "title": "CleanStreak ar-SA App Store screenshot 01 (progress counter, demo data)",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/ab/95/8dab9504-1169-fe51-2893-7a893eee8051/2026-11-16-ar-SA-01-progress.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418"
+    },
+    "milestones": {
+      "type": "image",
+      "source": "app",
+      "title": "CleanStreak ar-SA App Store screenshot 03 (milestones, demo data)",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/d3/dc/6bd3dcfb-8978-eab8-b1be-5fc243b44ab9/2026-11-16-ar-SA-03-milestones.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418"
+    }
+  },
+  "shots": [
+    {
+      "asset": "crescent",
+      "start": 0.0,
+      "duration": 2.4,
+      "push_in": 0.05,
+      "captions": [{"text": "رمضان بعد شهرين", "at": 0.0, "pop": "words"}]
+    },
+    {
+      "asset": "crescent",
+      "start": 2.4,
+      "duration": 2.0,
+      "push_in": 0.04,
+      "captions": [{"text": "تبيه بدون دخان؟", "at": 0.0}]
+    },
+    {
+      "asset": "city_night",
+      "start": 1.0,
+      "duration": 2.4,
+      "push_in": 0.05,
+      "captions": [{"text": "ابدأ من الحين، مو في رمضان", "at": 0.0}]
+    },
+    {
+      "asset": "counter",
+      "crop": [0.0, 0.07, 1.0, 0.88],
+      "duration": 2.6,
+      "push_in": 0.03,
+      "captions": [{"text": "تتبّع المدة منذ توقفك", "at": 0.0}]
+    },
+    {
+      "asset": "milestones",
+      "crop": [0.0, 0.07, 1.0, 0.88],
+      "duration": 2.6,
+      "push_in": 0.03,
+      "captions": [{"text": "واحتفل بإنجازاتك يومًا بعد يوم", "at": 0.0}]
+    }
+  ],
+  "end_card": {"app_name": "CleanStreak", "store_line": "تطبيق يتطلب اشتراكًا\nApp Store", "url_line": "ليس علاجًا طبيًا", "duration": 2.2},
+  "sound": {
+    "source": "wikimedia-cc0",
+    "title": "bee-hive-pad-master (100 Ambient Atmospheric Soundtracks, Straylight Drones Collection)",
+    "author": "John Bartmann",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/John_Bartmann_-_bee-hive-pad-master_%28audio%29.ogg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:John_Bartmann_-_bee-hive-pad-master_(audio).ogg",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "start": 60.0
+  },
+  "post_caption": "رمضان بعد شهرين تقريبًا. إذا ودك تدخل رمضان بدون دخان، ابدأ من الحين مو في أول يوم صيام. CleanStreak يتتبّع المدة منذ توقفك، وفيه تمارين يومية وإنجازات تحتفل فيها يوم بعد يوم. التطبيق يتطلب اشتراك على آب ستور، وهو ليس علاجًا طبيًا. كم صار لك بدون دخان؟ #رمضان #ترك_التدخين #السعودية",
+  "_tracking": {
+    "ct": "tiktok-cs-ar-r3-f4-ramadan-001",
+    "src": "tiktok-cs-ar-r3-f4-ramadan-001",
+    "link": "https://apps.apple.com/sa/app/apple-store/id6759622418?pt={PROVIDER_TOKEN}&ct=tiktok-cs-ar-r3-f4-ramadan-001&mt=8",
+    "account": "tiktok:@cleanstreak8",
+    "strategy": "F4 text hook over full-bleed footage (Ramadan smoke-free)"
+  }
+}

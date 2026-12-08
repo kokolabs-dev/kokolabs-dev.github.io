@@ -1,0 +1,406 @@
+{
+  "base": "http://127.0.0.1:8000/",
+  "pages": [
+    {
+      "page": "/",
+      "viewport": "desktop",
+      "console": [],
+      "pageErrors": [],
+      "failed": [],
+      "overflowPx": 0,
+      "screenshots": [
+        "home__desktop.png"
+      ]
+    },
+    {
+      "page": "/",
+      "viewport": "mobile",
+      "console": [],
+      "pageErrors": [],
+      "failed": [],
+      "overflowPx": 0,
+      "screenshots": [
+        "home__mobile.png"
+      ]
+    },
+    {
+      "page": "/c11/",
+      "viewport": "desktop",
+      "console": [],
+      "pageErrors": [],
+      "failed": [],
+      "overflowPx": 0,
+      "screenshots": [
+        "c11__desktop.png",
+        "c11__desktop__results.png"
+      ]
+    },
+    {
+      "page": "/c11/",
+      "viewport": "mobile",
+      "console": [],
+      "pageErrors": [],
+      "failed": [],
+      "overflowPx": 0,
+      "screenshots": [
+        "c11__mobile.png",
+        "c11__mobile__results.png"
+      ]
+    },
+    {
+      "page": "/c16/",
+      "viewport": "desktop",
+      "console": [],
+      "pageErrors": [],
+      "failed": [],
+      "overflowPx": 0,
+      "screenshots": [
+        "c16__desktop.png"
+      ]
+    },
+    {
+      "page": "/c16/",
+      "viewport": "mobile",
+      "console": [],
+      "pageErrors": [],
+      "failed": [],
+      "overflowPx": 0,
+      "screenshots": [
+        "c16__mobile.png"
+      ]
+    },
+    {
+      "page": "/c21/",
+      "viewport": "desktop",
+      "console": [],
+      "pageErrors": [],
+      "failed": [],
+      "overflowPx": 0,
+      "screenshots": [
+        "c21__desktop.png"
+      ]
+    },
+    {
+      "page": "/c21/",
+      "viewport": "mobile",
+      "console": [],
+      "pageErrors": [],
+      "failed": [],
+      "overflowPx": 0,
+      "screenshots": [
+        "c21__mobile.png"
+      ]
+    },
+    {
+      "page": "/c5/",
+      "viewport": "desktop",
+      "console": [],
+      "pageErrors": [],
+      "failed": [],
+      "overflowPx": 0,
+      "screenshots": [
+        "c5__desktop.png"
+      ]
+    },
+    {
+      "page": "/c5/",
+      "viewport": "mobile",
+      "console": [],
+      "pageErrors": [],
+      "failed": [],
+      "overflowPx": 0,
+      "screenshots": [
+        "c5__mobile.png"
+      ]
+    },
+    {
+      "page": "/c5/ar/",
+      "viewport": "desktop",
+      "console": [],
+      "pageErrors": [],
+      "failed": [],
+      "overflowPx": 0,
+      "screenshots": [
+        "c5-ar__desktop.png"
+      ]
+    },
+    {
+      "page": "/c5/ar/",
+      "viewport": "mobile",
+      "console": [],
+      "pageErrors": [],
+      "failed": [],
+      "overflowPx": 0,
+      "screenshots": [
+        "c5-ar__mobile.png"
+      ]
+    },
+    {
+      "page": "/c5/fr/",
+      "viewport": "desktop",
+      "console": [],
+      "pageErrors": [],
+      "failed": [],
+      "overflowPx": 0,
+      "screenshots": [
+        "c5-fr__desktop.png"
+      ]
+    },
+    {
+      "page": "/c5/fr/",
+      "viewport": "mobile",
+      "console": [],
+      "pageErrors": [],
+      "failed": [],
+      "overflowPx": 0,
+      "screenshots": [
+        "c5-fr__mobile.png"
+      ]
+    },
+    {
+      "page": "/cs-january/",
+      "viewport": "desktop",
+      "console": [],
+      "pageErrors": [],
+      "failed": [],
+      "overflowPx": 0,
+      "screenshots": [
+        "cs-january__desktop.png"
+      ]
+    },
+    {
+      "page": "/cs-january/",
+      "viewport": "mobile",
+      "console": [],
+      "pageErrors": [],
+      "failed": [],
+      "overflowPx": 0,
+      "screenshots": [
+        "cs-january__mobile.png"
+      ]
+    },
+    {
+      "page": "/cs-january/fr/",
+      "viewport": "desktop",
+      "console": [],
+      "pageErrors": [],
+      "failed": [],
+      "overflowPx": 0,
+      "screenshots": [
+        "cs-january-fr__desktop.png"
+      ]
+    },
+    {
+      "page": "/cs-january/fr/",
+      "viewport": "mobile",
+      "console": [],
+      "pageErrors": [],
+      "failed": [],
+      "overflowPx": 0,
+      "screenshots": [
+        "cs-january-fr__mobile.png"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "href": "/",
+      "from": "/, /c11/, /c16/, /c21/, /c5/, /c5/ar/, /c5/fr/, /cs-january/, /cs-january/fr/",
+      "status": 200,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "href": "/c11/",
+      "from": "/, /c21/",
+      "status": 200,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "href": "/c16/",
+      "from": "/",
+      "status": 200,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "href": "/c21/#applies",
+      "from": "/c21/",
+      "status": 200,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "href": "/c21/#builder",
+      "from": "/c21/",
+      "status": 200,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "href": "/c21/#rules",
+      "from": "/c21/",
+      "status": 200,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "href": "/c21/#tracker",
+      "from": "/c21/",
+      "status": 200,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "href": "/c21/",
+      "from": "/c11/",
+      "status": 200,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "href": "/c23/",
+      "from": "/",
+      "status": 404,
+      "ok": false,
+      "note": "HTTP 404"
+    },
+    {
+      "href": "/c5/",
+      "from": "/, /c5/, /c5/ar/, /c5/fr/",
+      "status": 200,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "href": "/c5/ar/",
+      "from": "/, /c5/, /c5/ar/, /c5/fr/",
+      "status": 200,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "href": "/c5/fr/",
+      "from": "/, /c5/, /c5/ar/, /c5/fr/",
+      "status": 200,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "href": "/cs-january/",
+      "from": "/cs-january/, /cs-january/fr/",
+      "status": 200,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "href": "/cs-january/fr/",
+      "from": "/cs-january/, /cs-january/fr/",
+      "status": 200,
+      "ok": true,
+      "note": ""
+    }
+  ],
+  "external": [
+    {
+      "href": "https://apps.apple.com/app/cleanstreak-sober-reboot/id6759622418?ct=cs-jan27-web-en",
+      "from": "/cs-january/"
+    },
+    {
+      "href": "https://apps.apple.com/app/cleanstreak-sober-reboot/id6759622418?ct=cs-jan27-web-fr",
+      "from": "/cs-january/fr/"
+    },
+    {
+      "href": "https://apps.apple.com/app/mishmish-prayer-tracker/id6788795610?ct=c5-direct",
+      "from": "/c5/, /c5/ar/, /c5/fr/"
+    },
+    {
+      "href": "https://apps.apple.com/us/app/cleanstreak-sober-reboot/id6759622418",
+      "from": "/"
+    },
+    {
+      "href": "https://apps.apple.com/us/app/mishmish-prayer-tracker/id6788795610",
+      "from": "/"
+    },
+    {
+      "href": "https://be.brussels/fr/transport-mobilite/permis-de-conduire-et-immatriculation/obtenir-son-permis/formation-la-conduite-et-examens-pour-le-permis-de-conduire-b",
+      "from": "/c16/"
+    },
+    {
+      "href": "https://dev.to/tizoc_araujo_3cd9fb67191f/google-play-personal-account-vs-organization-account-does-the-12-tester-rule-apply-to-you-242n",
+      "from": "/c21/"
+    },
+    {
+      "href": "https://developer.android.com/developer-verification",
+      "from": "/c11/"
+    },
+    {
+      "href": "https://developer.android.com/distribute/age-appropriate-experiences/regional-protections",
+      "from": "/c11/"
+    },
+    {
+      "href": "https://developer.android.com/google/play/billing/deprecation-faq",
+      "from": "/c11/"
+    },
+    {
+      "href": "https://developer.android.com/google/play/requirements/target-sdk",
+      "from": "/c11/"
+    },
+    {
+      "href": "https://developer.android.com/guide/practices/page-sizes",
+      "from": "/c11/"
+    },
+    {
+      "href": "https://gulfnews.com/uae/when-will-ramadan-2027-begin-uae-astronomers-share-latest-moon-sighting-forecasts-1.500705567",
+      "from": "/c5/, /c5/ar/, /c5/fr/"
+    },
+    {
+      "href": "https://mobilit.belgium.be/fr/route/conduire/code-de-la-voie-publique",
+      "from": "/c16/"
+    },
+    {
+      "href": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dkokolabs%26utm_medium%3Dweb%26utm_campaign%3Dc5-planner%26utm_content%3Ddirect",
+      "from": "/c5/, /c5/ar/, /c5/fr/"
+    },
+    {
+      "href": "https://play.google.com/store/apps/details?id=com.sahar.app",
+      "from": "/"
+    },
+    {
+      "href": "https://support.google.com/googleplay/android-developer/answer/14151465",
+      "from": "/c21/"
+    },
+    {
+      "href": "https://wallex.wallonie.be/fr/contents/acts/3/3903.html",
+      "from": "/c16/"
+    },
+    {
+      "href": "https://wallex.wallonie.be/sites/wallex/contents/acts/11/11131.html",
+      "from": "/c16/"
+    },
+    {
+      "href": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
+      "from": "/c16/"
+    },
+    {
+      "href": "https://www.khaleejtimes.com/uae/ramadan-eid-al-fitr-eid-al-adha-2027-likely-dates",
+      "from": "/c5/, /c5/ar/, /c5/fr/"
+    },
+    {
+      "href": "https://www.wallonie.be/fr/demarches/passer-le-permis-de-conduire-theorique-categorie-b",
+      "from": "/c16/"
+    },
+    {
+      "href": "https://www.zakat.org/when-is-ramadan-2027-1",
+      "from": "/c5/, /c5/ar/, /c5/fr/"
+    }
+  ],
+  "findings": [
+    {
+      "kind": "broken-link",
+      "where": "from /",
+      "detail": "/c23/: HTTP 404"
+    }
+  ]
+}

@@ -3,15 +3,15 @@
   "app": "mishmish",
   "id": "mm-fr-stills-001",
   "lang": "fr",
-  "notes": "First MishMish French photo carousel (1080x1350) for Instagram @mishmish.app.team, plus the same frames at 1290x2796. Angle: companion first, carrying App Store test MM-S01 ('Companion first' 11.00% vs original 4.89%, not yet conclusive) to social. Sources: live FR App Store screenshots of MishMish 1.0.4 only (https://itunes.apple.com/lookup?id=6788795610&country=fr, read 2026-12-07; files MM-baseline-fr-iphone-01/03/06-*). Crops are the ones rendered in r6 for mm-fr-001/002 (render-shorts run 47720543286, commit 9e25a3d); the r6 review verdict itself was not available to this session, so the contact-sheet review must confirm each cell. Every caption restates a sentence of the live FR 1.0.4 description (quoted in _claim of each frame). No 'gratuit', no price, no 'quotidien' (still guard), no lock or blocking claim, no Pro feature. Frames 03 and 04 use two r6 crops of the same insights screen: if they look alike on the contact sheet, name a tighter calendar crop for frame-04.",
+  "notes": "First MishMish French TikTok photo carousel (1080x1920, carousel916) for @mishmish548 (slot 2026-12-09T16:30+01:00), plus the same frames at 1290x2796. 8 Dec r2: Instagram 1080x1350 target dropped; per-frame crops re-measured on the rendered appstore PNGs to remove status bar, bezel, store background and headline (see each frame's notes); frame-04 re-pointed from the tilted calendar card (cannot be cropped clean) to the checked prayer rows. Angle: companion first, carrying App Store test MM-S01 ('Companion first' 11.00% vs original 4.89%, not yet conclusive) to social. Sources: live FR App Store screenshots of MishMish 1.0.4 only (https://itunes.apple.com/lookup?id=6788795610&country=fr, read 2026-12-07; files MM-baseline-fr-iphone-01/03/06-*). Crops are the ones rendered in r6 for mm-fr-001/002 (render-shorts run 47720543286, commit 9e25a3d); the r6 review verdict itself was not available to this session, so the contact-sheet review must confirm each cell. Every caption restates a sentence of the live FR 1.0.4 description (quoted in _claim of each frame). No 'gratuit', no price, no 'quotidien' (still guard), no lock or blocking claim, no Pro feature. Frames 03 and 04 use two r6 crops of the same insights screen: if they look alike on the contact sheet, name a tighter calendar crop for frame-04.",
   "brand": {"bg": "#1c1917", "accent": "#c2410c"},
   "footer": "Appli avec abonnement",
-  "sizes": ["appstore", "carousel"],
+  "sizes": ["appstore", "carousel916"],
   "_footer_claim": "FR 1.0.4 description: 'MishMish Pro est un abonnement facultatif à renouvellement automatique.' Play description: 'New accounts may require a MishMish Pro subscription'. 'Appli avec abonnement' is true under both and never says free.",
   "_tracking": {
-    "ct": "ig-mm-fr-car-001",
-    "app_store": "https://apps.apple.com/fr/app/apple-store/id6788795610?pt={PROVIDER_TOKEN}&ct=ig-mm-fr-car-001&mt=8",
-    "play": "https://play.google.com/store/apps/details?id=com.sahar.app&hl=fr&utm_source=instagram&utm_medium=social&utm_campaign=mm-fr-car-001&utm_content=mm-fr-car-001",
-    "account": "instagram:@mishmish.app.team"
+    "ct": "mm-fr-stills-001-tt",
+    "app_store": "https://apps.apple.com/fr/app/apple-store/id6788795610?pt={PROVIDER_TOKEN}&ct=mm-fr-stills-001-tt&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.sahar.app&hl=fr&utm_source=tiktok&utm_medium=social&utm_campaign=mm-fr-stills-001&utm_content=mm-fr-stills-001-tt",
+    "account": "tiktok:@mishmish548"
   }
 }

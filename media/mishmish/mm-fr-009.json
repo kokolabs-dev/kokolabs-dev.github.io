@@ -1,0 +1,138 @@
+{
+  "app": "mishmish",
+  "id": "mm-fr-009",
+  "lang": "fr",
+  "storyboard": "content/mishmish/mm-fr-009/storyboard.json",
+  "storyboard_sha256": "16b68dc83b147e8b4014fa0cd25fab10b2f68909a3a8fa8b481238c61cdaaaf2",
+  "renderer_version": "2",
+  "rendered_at_utc": "2026-12-08T01:36:52Z",
+  "rendered_from_branch": "operator/content-render-r8-mm-2026-12-08",
+  "font": "NotoSans-Bold.ttf",
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_s": 13.8,
+    "video_codec": "h264",
+    "size_bytes": 687078,
+    "crf": 21,
+    "poster_bytes": 79162
+  },
+  "transition": "cut",
+  "contact_sheet": "mishmish-mm-fr-009.contact.png",
+  "warnings": [],
+  "shots": [
+    {
+      "source": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/03/0e/50030e0e-b684-e17d-5de7-4800565d99de/MM-baseline-fr-iphone-02-focus.png/1290x2796bb.jpg",
+        "sha256": "816f266955f3eefa42dcc116e1c722208ef48cab389b87936640f4206d12c68e"
+      },
+      "duration_s": 2.0,
+      "text": "Besoin de calme\npour prier ?",
+      "crop": [
+        0.06,
+        0.27,
+        0.94,
+        0.96
+      ],
+      "caption_band": "top",
+      "caption_px": 96,
+      "caption_lines": [
+        "Besoin de calme",
+        "pour prier ?"
+      ],
+      "hook_visual": "blur"
+    },
+    {
+      "source": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2d/e0/bb/2de0bb75-2504-65da-59a8-37a80f8f72fc/MM-baseline-fr-iphone-01-prayer-times.png/1290x2796bb.jpg",
+        "sha256": "485bf560f9c739aa4e7c9e70077aa1bc05b39e5161551abd523881b15d1779b5"
+      },
+      "duration_s": 2.4,
+      "text": "Une alerte à\nchaque adhan",
+      "crop": [
+        0.06,
+        0.27,
+        0.94,
+        0.96
+      ],
+      "caption_band": "bottom",
+      "caption_px": 96,
+      "caption_lines": [
+        "Une alerte à",
+        "chaque adhan"
+      ],
+      "hook_visual": null
+    },
+    {
+      "source": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/03/0e/50030e0e-b684-e17d-5de7-4800565d99de/MM-baseline-fr-iphone-02-focus.png/1290x2796bb.jpg",
+        "sha256": "816f266955f3eefa42dcc116e1c722208ef48cab389b87936640f4206d12c68e"
+      },
+      "duration_s": 2.4,
+      "text": "Ouvre un écran\nde concentration",
+      "crop": [
+        0.06,
+        0.27,
+        0.94,
+        0.96
+      ],
+      "caption_band": "bottom",
+      "caption_px": 96,
+      "caption_lines": [
+        "Ouvre un écran",
+        "de concentration"
+      ],
+      "hook_visual": null
+    },
+    {
+      "source": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/c6/53/84c65376-e4e6-03d9-6f6e-128d7969345e/MM-baseline-fr-iphone-06-insights.png/1290x2796bb.jpg",
+        "sha256": "31a1185fae59c4c3ab79bc7a34ccd056eae1fbbdaf6f92a7162aea8249ab97da"
+      },
+      "duration_s": 2.2,
+      "text": "Note tes\nprières",
+      "crop": [
+        0.06,
+        0.337,
+        0.94,
+        0.872
+      ],
+      "caption_band": "top",
+      "caption_px": 96,
+      "caption_lines": [
+        "Note tes",
+        "prières"
+      ],
+      "hook_visual": null
+    },
+    {
+      "source": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/8b/f4/5d8bf444-295d-03be-b09b-9e408a0e3757/MM-baseline-fr-iphone-03-companion-room.png/1290x2796bb.jpg",
+        "sha256": "ec80f09282bcca2d96135eeb58c2a960ac23086773265917869e4a0222fe2c9e"
+      },
+      "duration_s": 2.0,
+      "text": "Avec un petit chat\nà tes côtés",
+      "crop": [
+        0.1,
+        0.55,
+        0.9,
+        0.815
+      ],
+      "caption_band": "bottom",
+      "caption_px": 88,
+      "caption_lines": [
+        "Avec un petit chat",
+        "à tes côtés"
+      ],
+      "hook_visual": null
+    }
+  ],
+  "end_card": {
+    "app_name": "MishMish",
+    "store_line": "Appli avec abonnement\nApp Store et Google Play"
+  },
+  "music": null,
+  "site_url": "https://kokolabs-dev.github.io/media/mishmish/mm-fr-009.mp4",
+  "poster_url": "https://kokolabs-dev.github.io/media/mishmish/mm-fr-009.jpg"
+}

@@ -1,0 +1,62 @@
+{
+  "app": "mishmish",
+  "id": "mm-sample-001",
+  "lang": "en",
+  "storyboard": "content/mishmish/mm-sample-001/storyboard.json",
+  "storyboard_sha256": "2534c8fd6d192a2016c4a98744bc5cb333b2d93fad50a4a6023ad0120fa0acee",
+  "renderer_version": "1",
+  "rendered_at_utc": "2026-12-06T12:47:02Z",
+  "rendered_from_branch": "operator/content-render-samples-2026-12-06",
+  "font": "NotoSans-Bold.ttf",
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_s": 13.6,
+    "video_codec": "h264",
+    "size_bytes": 3489084,
+    "crf": 21,
+    "poster_bytes": 144274
+  },
+  "shots": [
+    {
+      "source": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/94/ef/53/94ef53e2-9591-bab4-cd84-3da4708139ea/MM-baseline-en-iphone-03-companion-room.png/1290x2796bb.jpg",
+        "sha256": "d64bc78724977d9562af0199df6b6b220f2edcfb9c6ff471f2da1fce1a6f5e01"
+      },
+      "duration_s": 3.2,
+      "text": "Missed Asr again?"
+    },
+    {
+      "source": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/1c/1e/ba/1c1ebad2-7259-0110-c43a-b988430a0934/MM-baseline-en-iphone-01-prayer-times.png/1290x2796bb.jpg",
+        "sha256": "19186c4c819cba8a88cab6dfc2d49646f94249db6edd7680103f8c467cd2724c"
+      },
+      "duration_s": 3.0,
+      "text": "MishMish shows today's prayer times"
+    },
+    {
+      "source": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b5/d9/8c/b5d98c97-ce00-2f33-fbb6-3985c87cb63c/MM-baseline-en-iphone-02-focus.png/1290x2796bb.jpg",
+        "sha256": "7b2b87cffd83af125981f6c30c695fbe99447bdc8c8afcc0f7c10bd0364abfc2"
+      },
+      "duration_s": 3.0,
+      "text": "Focus mode for when it's time to pray"
+    },
+    {
+      "source": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/67/89/05/67890515-43ad-e27c-dfd3-d626589aae4d/MM-baseline-en-iphone-04-adhkar.png/1290x2796bb.jpg",
+        "sha256": "08a8ca1fcf745cd96567014e038aac7ffc870f621519bc84ff314166a36bb416"
+      },
+      "duration_s": 3.0,
+      "text": "Guided adhkar after salah"
+    }
+  ],
+  "end_card": {
+    "app_name": "MishMish",
+    "store_line": "Prayer tracker on the App Store and Google Play"
+  },
+  "music": null,
+  "site_url": "https://kokolabs-dev.github.io/media/mishmish/mm-sample-001.mp4",
+  "poster_url": "https://kokolabs-dev.github.io/media/mishmish/mm-sample-001.jpg"
+}

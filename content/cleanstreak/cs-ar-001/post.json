@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "id": "cs-ar-001",
+  "app": "cleanstreak",
+  "lang": "ar",
+  "market": "SA",
+  "platform": "tiktok",
+  "account": "tiktok:@cleanstreak8",
+  "status": "draft: do not post or schedule until the poster design review writes PASS for this clip",
+  "video": "media/cleanstreak/cs-ar-001.mp4",
+  "poster": "media/cleanstreak/cs-ar-001.jpg",
+  "hook": "تبغى تترك الدخان وما قدرت؟",
+  "hook_source": {
+    "url": "https://altibbi.com/اسئلة-طبية/الطب-العام/انا-ادخن-باليوم-بكت-كامل-وابغا-اترك-الدخان-وماقدرت-هل-811608",
+    "quote": "دكتور انا ادخن باليوم بكت كامل وابغا اترك الدخان وماقدرت",
+    "date": "2016-07-22",
+    "note": "Real public question, Gulf wording (ابغا). The clip does not answer the treatment part of the question."
+  },
+  "caption": "تبغى تترك الدخان وما قدرت؟\nابدأ بعدّاد يوريك كم صار لك من دون السجائر، واحتفل بإنجازاتك يوم بعد يوم، وجدّد عهدك اليومي.\n\nلقطات من التطبيق ببيانات توضيحية.\nCleanStreak على App Store، الرابط في البايو.\nيتطلب اشتراك لإكمال الإعداد للمستخدمين الجدد، مع تجربة 3 أيام للمشتركين الجدد المؤهلين في الخطة السنوية. يتجدد الاشتراك تلقائيًا ما لم يُلغَ.",
+  "hashtags": ["#ترك_التدخين", "#الإقلاع_عن_التدخين", "#بدون_دخان", "#السعودية"],
+  "cta": "الرابط في البايو",
+  "disclosure": "يتطلب اشتراك لإكمال الإعداد للمستخدمين الجدد، مع تجربة 3 أيام للمشتركين الجدد المؤهلين في الخطة السنوية. يتجدد الاشتراك تلقائيًا ما لم يُلغَ.",
+  "tracking": {
+    "ct": "tiktok-cs-ar-001",
+    "src": "tiktok-cs-ar-001",
+    "link": "https://apps.apple.com/sa/app/apple-store/id6759622418?pt={PROVIDER_TOKEN}&ct=tiktok-cs-ar-001&mt=8"
+  },
+  "claims": [
+    {
+      "caption": "عدّاد يوريك كم صار لك من دون السجائر",
+      "listing": "تتبّع المدة منذ توقفك، واحتفل بإنجازاتك، وتذكّر أسبابك للتغيير.",
+      "screen": "ar-SA-01: «٤٥ يومًا من دون السجائر»"
+    },
+    {
+      "caption": "احتفل بإنجازاتك يوم بعد يوم",
+      "listing": "تتبّع المدة منذ توقفك، واحتفل بإنجازاتك، وتذكّر أسبابك للتغيير.",
+      "screen": "ar-SA-03: «الإنجازات»، «اليوم ١ … تم الوصول إليه في …»"
+    },
+    {
+      "caption": "جدّد عهدك اليومي",
+      "listing": "سجّل مزاجك وملاحظاتك، وجرّب تمارين يومية عملية.",
+      "screen": "ar-SA-02: «جدّد عهدك اليومي»"
+    },
+    {
+      "caption": "يتطلب اشتراك لإكمال الإعداد للمستخدمين الجدد",
+      "listing": "يلزم الاشتراك لإكمال الإعداد للمستخدمين الجدد."
+    },
+    {
+      "caption": "تجربة 3 أيام للمشتركين الجدد المؤهلين في الخطة السنوية",
+      "listing": "تتوفر خطط شهرية وسنوية، ويحصل المشتركون الجدد المؤهلون في الخطة السنوية على تجربة مجانية لمدة 3 أيام.",
+      "note": "The word مجانية from the listing is deliberately not used (brand rule: never «مجاني» / 'free')."
+    },
+    {
+      "caption": "يتجدد الاشتراك تلقائيًا ما لم يُلغَ",
+      "listing": "تتجدد الاشتراكات تلقائيًا بالسعر المعروض ما لم تُلغَ."
+    }
+  ],
+  "listing_checked": "https://itunes.apple.com/lookup?id=6759622418&country=sa&lang=ar on 2026-12-06 (version 3.0.8)"
+}

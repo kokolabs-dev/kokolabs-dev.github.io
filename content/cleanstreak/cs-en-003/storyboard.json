@@ -1,0 +1,63 @@
+{
+  "schema": 1,
+  "app": "cleanstreak",
+  "id": "cs-en-003",
+  "lang": "en",
+  "transition": "cut",
+  "_hold": "privacy (r5, 2026-12-06): every capture is a public App Store screenshot whose account is not provably demo or fixture data (1-Streak shows '2 years without cigarettes, started May 17, 2023' with a real-device status bar 20:55, 3-Daily is dated TUESDAY, APRIL 7, en-GB-05 shows the coach chat 'All my friends are drinking...'). Re-enable only after every image is replaced by a smoke-run fixture capture committed under content/cleanstreak/screens/ (then re-derive the crops on a contact sheet) and this key is removed.",
+  "notes": "Third CleanStreak short. Hook: 'counting days isn't the hard part', i.e. the daily work behind the streak. Screens: CleanStreak's own public App Store screenshots (US listing, v3.0.8 released 2026-12-03, from https://itunes.apple.com/lookup?id=6759622418&country=us on 2026-12-06), requested at 1290x2796. Caption sources (US description, exact fragments, only shortened): shot 1 is an opinion hook, no feature claim; shot 3 'work through practical daily exercises'; shot 4 'Explore books and guided content.'; shot 5 'Talk with an AI coach...'. No 'free' (listing: 'New users need a subscription to complete setup.'), so the end card says subscription app. App Store only (Google Play not live). r5 (2026-12-06, prop:ops:render-r5-fix): HELD for privacy, see _hold. Fixes from the r4 contact-sheet review applied so the text is ready once fixture captures replace the images: shot 2 'Check in with your mood' was shown over the Daily pledge screen -> now 'Renew your pledge every day' (what the frame shows); shot 5 'Suggestions based on your recent urges' was shown over a chat with no urge-based suggestion -> now 'Talk it through with an AI coach' (what the frame shows; listing 'Talk with an AI coach'). Shot 3 (en-GB-07) and shot 4 (en-GB-04) are full-bleed in-app screenshots: x 0.06/0.94 cut 'All Books' to 'll Books', so both are full width; shot 3 ends at y 0.80 instead of 0.96 so the tab bar is out, but whether the Life-shaping card ends above 0.80 is NOT measured (source not viewable in this session). All crops must be redone for the fixture captures anyway.",
+  "brand": {
+    "bg": "#1c1917",
+    "accent": "#c2410c"
+  },
+  "shots": [
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2a/87/15/2a8715ea-28f3-8d71-7ff3-1222c145bb55/1-Streak.jpg/1290x2796bb.jpg",
+      "duration": 2.0,
+      "text": "Counting days isn't\nthe hard part.",
+      "caption_band": "top",
+      "hook_visual": "blur",
+      "crop": [0.06, 0.26, 0.94, 0.96]
+    },
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/fb/a1/4e/fba14ee2-3b7f-fb97-ae83-5a8e8e0eefcd/3-Daily.jpg/1290x2796bb.jpg",
+      "duration": 2.2,
+      "text": "Renew your pledge\nevery day",
+      "caption_band": "top",
+      "crop": [0.06, 0.26, 0.94, 0.96]
+    },
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bf/8e/37/bf8e376c-af93-23c3-3d59-960342c05f8e/2026-11-16-en-GB-07-daily-workbook.png/1290x2796bb.jpg",
+      "duration": 2.2,
+      "text": "Practical daily\nexercises",
+      "caption_band": "top",
+      "crop": [0.0, 0.065, 1.0, 0.8]
+    },
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/36/2b/4c/362b4ca4-25a2-987a-f6ee-e9f6abb7fd3c/2026-11-16-en-GB-04-books.png/1290x2796bb.jpg",
+      "duration": 2.2,
+      "text": "Books and\nguided content",
+      "caption_band": "bottom",
+      "crop": [0.0, 0.065, 1.0, 0.88]
+    },
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/46/83/e1/4683e19b-4423-95d1-713a-05fb088a65b3/2026-11-16-en-GB-05-ai-coach.png/1290x2796bb.jpg",
+      "duration": 2.6,
+      "text": "Talk it through\nwith an AI coach",
+      "caption_band": "top",
+      "crop": [0.0, 0.065, 1.0, 0.88]
+    }
+  ],
+  "end_card": {
+    "app_name": "CleanStreak",
+    "store_line": "On the App Store · subscription app",
+    "duration": 2.8
+  },
+  "music": null,
+  "_tracking": {
+    "ct": "cs-en-003-tt",
+    "src": "cs-en-003-tt",
+    "link": "https://apps.apple.com/us/app/apple-store/id6759622418?pt={PROVIDER_TOKEN}&ct=cs-en-003-tt&mt=8",
+    "account": "tiktok:@cleanstreak8"
+  }
+}

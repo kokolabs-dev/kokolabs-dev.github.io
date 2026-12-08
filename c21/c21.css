@@ -1,0 +1,36 @@
+/* C21 production access kit: page-specific additions to /style.css (tokens from its section 1).
+   No external resources, no inline styles. */
+
+/* Text, date and multi-line fields match the shared select/number style. */
+input[type=text], input[type=date], textarea {
+  display: block; width: 100%; max-width: 100%; min-height: 44px; margin-top: var(--s1); margin-bottom: var(--s3);
+  font: inherit; color: var(--ink); background: var(--surface);
+  padding: var(--s2) var(--s3); border: 1px solid var(--field); border-radius: var(--radius-sm);
+}
+input[type=date] { max-width: 14rem; }
+textarea { resize: vertical; line-height: 1.5; }
+#builder-form select, #builder-form input[type=number] { margin-bottom: var(--s3); }
+#tracker-form input[type=number] { margin-bottom: var(--s3); }
+
+/* In-page table of contents: tappable links (>= 44 px). */
+.c21-toc { display: flex; flex-wrap: wrap; gap: 0 var(--s5); margin: 0 0 var(--s4); }
+.c21-toc a { display: inline-flex; align-items: center; min-height: 44px; }
+
+/* Built answers. */
+.c21-answer h3 { margin-top: 0; }
+.c21-text {
+  white-space: pre-wrap; font-size: var(--fs-body); color: var(--ink);
+  background: var(--bg); border: 1px solid var(--line); border-radius: var(--radius-sm);
+  padding: var(--s3); margin: var(--s2) 0;
+}
+.c21-meta { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s3); margin-top: var(--s2); }
+.c21-meta .btn { min-height: 44px; padding: var(--s2) var(--s5); }
+.c21-big { font-size: 1.75rem; font-weight: 800; letter-spacing: -0.02em; margin: var(--s1) 0; color: var(--ink); }
+.c21-section-title { margin-top: var(--s6); }
+
+/* Temporary field used only by the copy fallback. */
+.c21-offscreen { position: fixed; top: 0; left: -9999px; width: 1px; height: 1px; opacity: 0; }
+
+@media (max-width: 640px) {
+  .c21-meta .btn { width: 100%; }
+}

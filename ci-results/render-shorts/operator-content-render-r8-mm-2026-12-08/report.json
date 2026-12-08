@@ -1,6 +1,6 @@
 {
   "renderer_version": "2",
-  "ok": false,
+  "ok": true,
   "results": [
     {
       "storyboard": "content/cleanstreak/cs-ar-001/storyboard.json",
@@ -83,9 +83,15 @@
       "contact_sheet": "mishmish-mm-fr-004.contact.png"
     },
     {
+      "app": "mishmish",
+      "id": "mm-fr-006",
       "storyboard": "content/mishmish/mm-fr-006/storyboard.json",
-      "status": "invalid",
-      "error": "shots[2].text: does not fit in 2 lines of 880px at 80px (widest line 'compteur de répétitions' is 984px); shorten it, the renderer never uses smaller text"
+      "video": "media/mishmish/mm-fr-006.mp4",
+      "poster": "media/mishmish/mm-fr-006.jpg",
+      "status": "rendered",
+      "size_bytes": 758722,
+      "duration_s": 14.0,
+      "contact_sheet": "mishmish-mm-fr-006.contact.png"
     },
     {
       "storyboard": "content/mishmish/mm-sample-001/storyboard.json",

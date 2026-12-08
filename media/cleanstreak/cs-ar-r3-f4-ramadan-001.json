@@ -1,0 +1,248 @@
+{
+  "app": "cleanstreak",
+  "id": "cs-ar-r3-f4-ramadan-001",
+  "kind": "video",
+  "lang": "ar",
+  "format": "F4",
+  "storyboard": "content/cleanstreak/cs-ar-r3-f4-ramadan-001/storyboard3.json",
+  "storyboard_sha256": "7322e2c44e99928e115b1e34045a11166c0ddd48a78649509322701720ffba0e",
+  "renderer": "render3.py",
+  "renderer_version": "3.0",
+  "rendered_at_utc": "2026-12-08T20:17:26Z",
+  "rendered_from_branch": "operator/content-render-r8-mm-2026-12-08",
+  "assets": [
+    {
+      "name": "crescent",
+      "type": "video",
+      "source": "pixabay",
+      "title": "Crescent moon and moving clouds",
+      "author": "motionstock",
+      "url": "https://cdn.pixabay.com/video/2019/09/24/27186-362518474_large.mp4",
+      "page_url": "https://pixabay.com/videos/crescent-moon-cloud-night-sky-27186/",
+      "licence": "Pixabay Content License",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "sha256": "d2ea684c76e937c8b3000cf7e57e932ce0d5b56d1237a2e120c76eb6803d4e40",
+      "width": 3840,
+      "height": 2160,
+      "duration_s": 10.0
+    },
+    {
+      "name": "city_night",
+      "type": "video",
+      "source": "pixabay",
+      "title": "Nighttime cityscape with illuminated skyscrapers",
+      "author": "Life-Of-Vids",
+      "url": "https://cdn.pixabay.com/video/2016/05/12/3134-166335905_large.mp4",
+      "page_url": "https://pixabay.com/videos/city-night-cityscape-skyline-3134/",
+      "licence": "Pixabay Content License",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "sha256": "9080c4bc0508c92124c07b0e3ab7e4da18be7325e6555344da8dda0d9332f2f6",
+      "width": 1920,
+      "height": 1080,
+      "duration_s": 54.054
+    },
+    {
+      "name": "counter",
+      "type": "image",
+      "source": "app",
+      "title": "CleanStreak ar-SA App Store screenshot 01 (progress counter, demo data)",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/ab/95/8dab9504-1169-fe51-2893-7a893eee8051/2026-11-16-ar-SA-01-progress.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "0d0964188dc53b7ebd428f322a9ee6034193605b2ca3d1fea296d31cc85d0b0c",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "milestones",
+      "type": "image",
+      "source": "app",
+      "title": "CleanStreak ar-SA App Store screenshot 03 (milestones, demo data)",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/d3/dc/6bd3dcfb-8978-eab8-b1be-5fc243b44ab9/2026-11-16-ar-SA-03-milestones.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "74ac951213b4802e969f99ebf00e9b3028af3bcd24dfbf5914de33c353b3e931",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    }
+  ],
+  "post_caption": "رمضان بعد شهرين تقريبًا. إذا ودك تدخل رمضان بدون دخان، ابدأ من الحين مو في أول يوم صيام. CleanStreak يتتبّع المدة منذ توقفك، وفيه تمارين يومية وإنجازات تحتفل فيها يوم بعد يوم. التطبيق يتطلب اشتراك على آب ستور، وهو ليس علاجًا طبيًا. كم صار لك بدون دخان؟ #رمضان #ترك_التدخين #السعودية",
+  "contact_sheet": "cleanstreak-cs-ar-r3-f4-ramadan-001.contact.png",
+  "_tracking": {
+    "ct": "tiktok-cs-ar-r3-f4-ramadan-001",
+    "src": "tiktok-cs-ar-r3-f4-ramadan-001",
+    "link": "https://apps.apple.com/sa/app/apple-store/id6759622418?pt={PROVIDER_TOKEN}&ct=tiktok-cs-ar-r3-f4-ramadan-001&mt=8",
+    "account": "tiktok:@cleanstreak8",
+    "strategy": "F4 text hook over full-bleed footage (Ramadan smoke-free)"
+  },
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_s": 14.2,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "size_bytes": 4543805,
+    "crf": 20,
+    "integrated_lufs": -13.9
+  },
+  "sound": {
+    "source": "wikimedia-cc0",
+    "title": "bee-hive-pad-master (100 Ambient Atmospheric Soundtracks, Straylight Drones Collection)",
+    "author": "John Bartmann",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/John_Bartmann_-_bee-hive-pad-master_%28audio%29.ogg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:John_Bartmann_-_bee-hive-pad-master_(audio).ogg",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "start": 60.0,
+    "sha256": "d09c38977a5a28873d1adbd5a5fadd6fee37b6abf5cc64ac29ea16d2f7763c2f",
+    "source_integrated_lufs": -9.91,
+    "source_true_peak_dbtp": -0.81,
+    "target_lufs": -14.0
+  },
+  "shots": [
+    {
+      "asset": "crescent",
+      "duration_s": 2.4,
+      "start_s": 0.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "push_in": 0.05,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "رمضان بعد شهرين",
+          "at": 0.0,
+          "until": 2.4,
+          "pop": "words",
+          "px": 92,
+          "lines": [
+            "رمضان بعد شهرين"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "crescent",
+      "duration_s": 2.0,
+      "start_s": 2.4,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "push_in": 0.04,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "تبيه بدون دخان؟",
+          "at": 0.0,
+          "until": 2.0,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "تبيه بدون دخان؟"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "city_night",
+      "duration_s": 2.4,
+      "start_s": 1.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "push_in": 0.05,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "ابدأ من الحين، مو في رمضان",
+          "at": 0.0,
+          "until": 2.4,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "ابدأ من الحين، مو في",
+            "رمضان"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "counter",
+      "duration_s": 2.6,
+      "start_s": 0.0,
+      "crop": [
+        0.0,
+        0.07,
+        1.0,
+        0.88
+      ],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "تتبّع المدة منذ توقفك",
+          "at": 0.0,
+          "until": 2.6,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "تتبّع المدة منذ توقفك"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "milestones",
+      "duration_s": 2.6,
+      "start_s": 0.0,
+      "crop": [
+        0.0,
+        0.07,
+        1.0,
+        0.88
+      ],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "واحتفل بإنجازاتك يومًا بعد يوم",
+          "at": 0.0,
+          "until": 2.6,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "واحتفل بإنجازاتك يومًا",
+            "بعد يوم"
+          ]
+        }
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "CleanStreak",
+    "store_line": "تطبيق يتطلب اشتراكًا\nApp Store",
+    "url_line": "ليس علاجًا طبيًا",
+    "duration": 2.2
+  },
+  "site_url": "https://kokolabs-dev.github.io/media/cleanstreak/cs-ar-r3-f4-ramadan-001.mp4",
+  "fonts": [
+    "NotoSansArabic-Bold.ttf",
+    "NotoSans-Bold.ttf"
+  ]
+}

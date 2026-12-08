@@ -72,7 +72,7 @@ Accent on `--tint` is 4.47 : 1, just below AA: **never put orange text on the ti
 - Checker results (`.result`): white, 5 px left border in the status colour, uppercase tag text in the same colour.
 
 ## 8. Footer
-- Dark ink band, full width, light text, orange-300 links. Always contains, verbatim: "Kokolabs is an independent project by Karim Krayem, Belgium. Contact: ope.kokolabs@gmail.com." Tool pages add their trademark/no-tracking line as a second, muted paragraph.
+- Dark ink band, full width, light text, orange-300 links. Always contains, verbatim: "Kokolabs is an independent project by Karim Karim, Belgium. Enterprise no. BE 1046.060.173. Contact: ope.kokolabs@gmail.com." (translated on fr/nl/ar pages; name, number and email unchanged) Tool pages add their trademark/no-tracking line as a second, muted paragraph.
 
 ## 9. Tables on phones
 - Add `class="stack"` to a data table. Under 640 px each row becomes a card and each cell gets a small uppercase label (from `data-label`, or for the c11 table `class="rules"` from CSS; keep those labels in sync with the `<thead>`).

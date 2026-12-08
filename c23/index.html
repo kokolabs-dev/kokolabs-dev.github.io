@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#fbf7f0">
+<title>Do the US app store age laws apply to my app? Free checker | Kokolabs</title>
+<meta name="description" content="Free checker for iOS and Android developers: which US app store age laws (Texas, Utah, Louisiana, California, Alabama) reach your app, from when, and what Apple and Google provide. Each rule links to its official source.">
+<link rel="canonical" href="https://kokolabs-dev.github.io/c23/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kokolabs-dev.github.io/c23/">
+<meta property="og:title" content="Do the US app store age laws apply to my app? Free checker | Kokolabs">
+<meta property="og:description" content="Free checker for iOS and Android developers: which US app store age laws reach your app, from when, and what Apple and Google provide. Each rule links to its official source.">
+<meta property="og:locale" content="en_US">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/c23/c23.css">
+</head>
+<body>
+<header class="site"><a class="brand" href="/">Kokolabs</a></header>
+<main>
+  <h1>Do the US app store age laws apply to my app?</h1>
+  <p class="lead">Answer four questions and see which US state app store age laws reach your iPhone or Android app, from which date, and what Apple and Google give you to comply.</p>
+  <p class="small">Free. No sign-up. Your answers stay in your browser: the checker sends nothing anywhere and stores nothing. Every rule was checked against official sources on 8 December 2026. This is an unofficial tool, not affiliated with Apple, Google or any state. <strong>It is not legal advice.</strong> Whether and how a law applies to your app is a legal question; confirm with the linked official text or a lawyer.</p>
+
+  <form id="checker" autocomplete="off">
+    <fieldset class="distribution">
+      <legend>1. Where is your app distributed?</legend>
+      <label><input type="checkbox" id="store-ios" name="store-ios" checked> Apple App Store (iPhone, iPad)</label>
+      <label><input type="checkbox" id="store-play" name="store-play" checked> Google Play</label>
+    </fieldset>
+
+    <fieldset>
+      <legend>2. Is your app available on the US storefront?</legend>
+      <label><select id="us" name="us">
+        <option value="yes">Yes</option>
+        <option value="unknown">I don't know</option>
+        <option value="no">No, not in the United States</option>
+      </select></label>
+      <p class="small">Neither store lets you pick individual US states, so an app on the US storefront can be downloaded in all of them. Google says you may add your own geo-restrictions inside the app. Check App Store Connect (Pricing and Availability) or Play Console (Countries / regions).</p>
+    </fieldset>
+
+    <fieldset>
+      <legend>3. Who is your app for?</legend>
+      <label><select id="audience" name="audience">
+        <option value="general">Everyone (no age limit, or rated for teens)</option>
+        <option value="kids">Made for children or teens</option>
+        <option value="adult">Adults only (18+ age rating)</option>
+      </select></label>
+    </fieldset>
+
+    <fieldset>
+      <legend>4. Does your app sell in-app purchases or subscriptions?</legend>
+      <label><select id="iap" name="iap">
+        <option value="yes">Yes</option>
+        <option value="no">No</option>
+      </select></label>
+    </fieldset>
+
+    <p><button type="submit" class="btn">Check my app</button></p>
+  </form>
+
+  <noscript><p class="small">The interactive checker needs JavaScript. The full rule table below works without it.</p></noscript>
+
+  <section id="results" aria-live="polite"></section>
+
+  <div class="card" id="notify">
+    <h3>Join the waitlist for a readiness review</h3>
+    <p>We're looking at a short review that walks through your app's age-signal setup on both stores before the 2027 dates. It isn't available yet. Leave your email and we'll tell you if and when it is. Reply "stop" at any time and we'll delete your address.</p>
+    <p><a class="btn secondary" id="notify-link" href="mailto:ope.kokolabs@gmail.com?subject=C23%20readiness%20review%20waitlist%20%5Bsrc%3Ddirect%5D">Join the waitlist</a></p>
+    <p class="small">This opens an email to ope.kokolabs@gmail.com. We only use your address to write to you about this review.</p>
+  </div>
+
+  <h2 id="rules">The rules this checker uses</h2>
+  <p class="small">Each row summarises the linked official source as read on 8 December 2026. Laws, court rulings and store pages change; the linked source always wins. For Google Play's Age Signals API in Brazil and California, and other Play deadlines, see our <a href="/c11/">Google Play deadline checker</a>.</p>
+  <table class="stack c23-rules">
+    <thead><tr><th>Law or store rule</th><th>Status and date</th><th>What it asks of developers (summary)</th><th>Official source (checked)</th></tr></thead>
+    <tbody>
+      <tr>
+        <td data-label="Law or store rule">Texas: SB 2420 (App Store Accountability Act)</td>
+        <td data-label="Status and date">Enforceable since 4 June 2026, while an appeal is pending. Signed 27 May 2025, set to take effect 1 Jan 2026, blocked by a district court injunction on 23 Dec 2025. The Fifth Circuit stayed that injunction on 4 June 2026; the US Supreme Court refused to lift the stay on 6 July 2026. No appeal decision found as of 8 Dec 2026.</td>
+        <td data-label="What it asks of developers (summary)">Apple says new Apple Accounts in Texas are subject to the law from 4 June 2026: age checks and parent consent for minors' downloads, in-app purchases and significant app changes, and parents can revoke consent. Developers request age categories (under 13, 13–15, 16–17, 18+) and decide when a change is significant. Google says Google Play verifies the ages of eligible Texas users and its Age Signals API returns age range and significant-change approval signals.</td>
+        <td data-label="Official source (checked)"><a href="https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&amp;Bill=SB2420">capitol.texas.gov: SB 2420 history</a> · <a href="https://www.ca5.uscourts.gov/opinions/pub/25/25-51073-CV0.pdf">Fifth Circuit order, 4 Jun 2026</a> · <a href="https://www.supremecourt.gov/docket/docketfiles/html/public/25A1390.html">Supreme Court docket 25A1390</a> · <a href="https://developer.apple.com/news/?id=sg176nne">Apple, 3 Jun 2026</a> · <a href="https://developer.android.com/distribute/age-appropriate-experiences/regional-protections">Google Play</a> (all checked 8 Dec 2026)</td>
+      </tr>
+      <tr>
+        <td data-label="Law or store rule">Utah: App Store Accountability Act (SB 142, 2025, amended by HB 498, 2026)</td>
+        <td data-label="Status and date">App store and developer duties begin 6 May 2027 (moved from 6 May 2026 by the 2026 amendment). Apple's last Utah notice (24 Feb 2026) still names 6 May 2026 for sharing age categories.</td>
+        <td data-label="What it asks of developers (summary)">From 6 May 2027, developers verify the age category of Utah users and, for minors, parent consent, through the app store's data-sharing method; request it at download, purchase or first launch and when making a significant change; notify the store of significant changes; use the lowest age category for safety defaults; must not share age data. App stores get parent consent before a minor downloads, buys or makes an in-app purchase.</td>
+        <td data-label="Official source (checked)"><a href="https://le.utah.gov/xcode/Title13/Chapter76/C13-76-S202_2026031820260318.html">Utah Code 13-76-202 (developers)</a> · <a href="https://le.utah.gov/xcode/Title13/Chapter76/C13-76-S201_2026031820260318.html">13-76-201 (app stores)</a> · <a href="https://developer.apple.com/news/?id=f5zj08ey">Apple, 24 Feb 2026</a> (all checked 8 Dec 2026)</td>
+      </tr>
+      <tr>
+        <td data-label="Law or store rule">Louisiana: app store law (Act 481 of 2025, replaced by Act 185 of 2026, HB 977)</td>
+        <td data-label="Status and date">App store and developer sections (R.S. 51:1772 and 51:1773) take effect 1 July 2027. Act 481 would have started 1 July 2026; Act 185, signed 15 May 2026, moved it. Apple's last Louisiana notice (24 Feb 2026) still names 1 July 2026.</td>
+        <td data-label="What it asks of developers (summary)">From 1 July 2027, developers verify Louisiana users' age category and, for minors, parent consent, through the store's data-sharing method; notify stores of significant changes; request age data at download, purchase and significant changes; use the store's or operating system's age signal for age rules; must not enforce terms against a minor without verified consent or sell age data.</td>
+        <td data-label="Official source (checked)"><a href="https://www.legis.la.gov/Legis/Law.aspx?d=1428945">R.S. 51:1773 (developers)</a> · <a href="https://www.legis.la.gov/Legis/Law.aspx?d=1428944">R.S. 51:1772 (app stores)</a> · <a href="https://www.legis.la.gov/legis/BillInfo.aspx?i=251085">HB 977 / Act 185</a> (all checked 8 Dec 2026)</td>
+      </tr>
+      <tr>
+        <td data-label="Law or store rule">California: Digital Age Assurance Act (AB 1043, 2025; amended by AB 1856, 2026)</td>
+        <td data-label="Status and date">Starts 1 January 2027. Google says its Age Signals API returns age range information for California users on a mandatory basis starting January 2027.</td>
+        <td data-label="What it asks of developers (summary)">Operating systems and app stores ask for an age at account or device setup and send an age-range signal to apps; a developer that receives a signal is treated as knowing that user's age range. Read the current text: the 2026 amendment changed the developer section.</td>
+        <td data-label="Official source (checked)"><a href="https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1043">leginfo: AB 1043</a> · <a href="https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1856">leginfo: AB 1856</a> · <a href="https://developer.android.com/distribute/age-appropriate-experiences/regional-protections">Google Play</a> (checked 8 Dec 2026)</td>
+      </tr>
+      <tr>
+        <td data-label="Law or store rule">Alabama (Google Play)</td>
+        <td data-label="Status and date">No date yet. Google expects mid-2027.</td>
+        <td data-label="What it asks of developers (summary)">Google says Google Play will begin verifying ages of eligible users, and its Age Signals API will return age range and significant-change approval signals, after the Alabama Attorney General adopts rules on age verification. We have not read the Alabama law itself.</td>
+        <td data-label="Official source (checked)"><a href="https://developer.android.com/distribute/age-appropriate-experiences/regional-protections">Google Play: protections by region</a> (checked 8 Dec 2026)</td>
+      </tr>
+      <tr>
+        <td data-label="Law or store rule">Apple: age assurance tools</td>
+        <td data-label="Status and date">Available now (iOS 26.2 and later; build with Xcode 26.2 or later). On iOS 26.5 the API returns a single "confirmed" value instead of the check method.</td>
+        <td data-label="What it asks of developers (summary)">Use the Declared Age Range API (available worldwide; legal age categories only where required) and the Significant Change API in PermissionKit; listen for the RESCIND_CONSENT App Store Server Notification. Apple: "In regions where it's legally required, you must check the age of the people using your app", and apps rated 18+ still need the API where legally required. App Review is unchanged.</td>
+        <td data-label="Official source (checked)"><a href="https://developer.apple.com/support/age-assurance">developer.apple.com/support/age-assurance</a> (checked 8 Dec 2026)</td>
+      </tr>
+      <tr>
+        <td data-label="Law or store rule">Google Play: Age Signals API (beta)</td>
+        <td data-label="Status and date">Available now (beta). Mandatory signals: Texas now; California and Brazil from January 2027; Alabama later.</td>
+        <td data-label="What it asks of developers (summary)">Google: "It is your responsibility to determine whether and how these laws apply to your app." Request signals with the client API, declare significant changes on the Age Signals page in Play Console (no new release needed), and check revocation reports. Signals may only be used for age-appropriate experiences and legal compliance, not ads or analytics. Details and Brazil: <a href="/c11/">our Play deadline checker</a>.</td>
+        <td data-label="Official source (checked)"><a href="https://developer.android.com/google/play/age-signals/overview">developer.android.com: Age Signals overview</a> · <a href="https://support.google.com/googleplay/android-developer/answer/16569691">Play Console Help 16569691</a> (checked 8 Dec 2026)</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>More free tools for app developers</h2>
+  <ul>
+    <li><a href="/c11/">Google Play deadline checker</a>: target API level, Play Billing Library, 16 KB page size, developer verification and Play Age Signals (California, Brazil).</li>
+  </ul>
+
+  <h2>Limits of this checker</h2>
+  <ul>
+    <li>It is not legal advice. It tells you what the official sources say, not whether you comply.</li>
+    <li>It covers five US state rules and the two stores' tools. It does not cover COPPA, other countries, or laws on websites and social media.</li>
+    <li>It works only from your answers and does not inspect your app.</li>
+    <li>Court cases can change a date overnight. Texas in particular depends on a pending appeal.</li>
+  </ul>
+</main>
+<footer class="site">
+  <p>Kokolabs is an independent project by Karim Krayem, Belgium. Contact: <a href="mailto:ope.kokolabs@gmail.com">ope.kokolabs@gmail.com</a>.</p>
+  <p>Apple and App Store are trademarks of Apple Inc. Google Play and Android are trademarks of Google LLC. This tool is not affiliated with or endorsed by Apple or Google. No cookies, no analytics, no third-party scripts. <a href="/">Kokolabs home</a></p>
+</footer>
+<script src="/c23/c23.js"></script>
+</body>
+</html>

@@ -132,7 +132,7 @@
       "storyboard": "content/mishmish/mm-fr-010/storyboard.json",
       "video": "media/mishmish/mm-fr-010.mp4",
       "poster": "media/mishmish/mm-fr-010.jpg",
-      "status": "rendered",
+      "status": "unchanged",
       "size_bytes": 671157,
       "duration_s": 13.8,
       "contact_sheet": "mishmish-mm-fr-010.contact.png"

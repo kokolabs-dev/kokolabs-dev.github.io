@@ -1,13 +1,13 @@
 # render-shorts: `operator/content-render-r8-mm-2026-12-08`
 
 - Branch: `operator/content-render-r8-mm-2026-12-08`
-- Storyboard commit: `de8af81dcdc076591ff670f8b837109c0a4e8505` (the rendered media are committed on top of it)
-- Run: https://github.com/kokolabs-dev/kokolabs-dev.github.io/actions/runs/48115037649/attempts/1
-- Time (UTC): 2026-12-08T17:34:37Z
+- Storyboard commit: `53e9d12286b2673ce79a193d056278f11a43cf3e` (the rendered media are committed on top of it)
+- Run: https://github.com/kokolabs-dev/kokolabs-dev.github.io/actions/runs/48151884910/attempts/1
+- Time (UTC): 2026-12-08T20:18:21Z
 
 ## render-shorts
 
-- Storyboards: 16; rendered 1, unchanged 8, held 7, invalid/failed 0
+- Storyboards: 16; rendered 0, unchanged 9, held 7, invalid/failed 0
 - Result: success
 - Site URLs go live only after the branch is integrated into `operator/pages`; until then use the branch (raw) URL.
 
@@ -29,5 +29,18 @@
 | unchanged | `content/mishmish/mm-fr-007/storyboard.json` | 13.8 s | 0.73 MB | [poster](posters/mishmish-mm-fr-007.jpg) · [contact sheet](posters/mishmish-mm-fr-007.contact.png) | https://kokolabs-dev.github.io/media/mishmish/mm-fr-007.mp4 | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-render-r8-mm-2026-12-08/media/mishmish/mm-fr-007.mp4 |  |
 | unchanged | `content/mishmish/mm-fr-008/storyboard.json` | 13.8 s | 0.66 MB | [poster](posters/mishmish-mm-fr-008.jpg) · [contact sheet](posters/mishmish-mm-fr-008.contact.png) | https://kokolabs-dev.github.io/media/mishmish/mm-fr-008.mp4 | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-render-r8-mm-2026-12-08/media/mishmish/mm-fr-008.mp4 |  |
 | unchanged | `content/mishmish/mm-fr-009/storyboard.json` | 13.8 s | 0.62 MB | [poster](posters/mishmish-mm-fr-009.jpg) · [contact sheet](posters/mishmish-mm-fr-009.contact.png) | https://kokolabs-dev.github.io/media/mishmish/mm-fr-009.mp4 | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-render-r8-mm-2026-12-08/media/mishmish/mm-fr-009.mp4 |  |
-| rendered | `content/mishmish/mm-fr-010/storyboard.json` | 13.8 s | 0.64 MB | [poster](posters/mishmish-mm-fr-010.jpg) · [contact sheet](posters/mishmish-mm-fr-010.contact.png) | https://kokolabs-dev.github.io/media/mishmish/mm-fr-010.mp4 | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-render-r8-mm-2026-12-08/media/mishmish/mm-fr-010.mp4 |  |
+| unchanged | `content/mishmish/mm-fr-010/storyboard.json` | 13.8 s | 0.64 MB | [poster](posters/mishmish-mm-fr-010.jpg) · [contact sheet](posters/mishmish-mm-fr-010.contact.png) | https://kokolabs-dev.github.io/media/mishmish/mm-fr-010.mp4 | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-render-r8-mm-2026-12-08/media/mishmish/mm-fr-010.mp4 |  |
 | held | `content/mishmish/mm-sample-001/storyboard.json` | | | | held, not rendered, do not publish: retired (r5, 2026-12-06): renderer-1 pipeline sample, obsolete under content/README.md renderer 2: it uses the removed keys pan/zoom/text_position, its end card 'Prayer tracker on the App Store and Google Play' omits the subscription (MishMish Play description: new accounts may require MishMish Pro), and its job (prove the pipeline) is done by mm-fr-001/002. Kep | | |
+
+## render3 (full-bleed shorts and photo carousels)
+
+- Storyboards: 4; rendered 4, unchanged 0, held 0, invalid/failed 0
+- Result: success
+- Review every contact sheet (content/README-renderer3.md, section Review) before anything is posted.
+
+| Status | Kind | Storyboard | Length | Size | Review images | Branch URL |
+|---|---|---|---|---|---|---|
+| rendered | carousel | `content/cleanstreak/cs-ar-r3-f3-7tips-001/storyboard3.json` | 10 slides | 2.56 MB | [poster](posters/cleanstreak-cs-ar-r3-f3-7tips-001.jpg) · [contact sheet](posters/cleanstreak-cs-ar-r3-f3-7tips-001.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-render-r8-mm-2026-12-08/media/cleanstreak/cs-ar-r3-f3-7tips-001/slide-01.jpg |
+| rendered | video | `content/cleanstreak/cs-ar-r3-f4-ramadan-001/storyboard3.json` | 14.2 s, -13.9 LUFS | 4.33 MB | [poster](posters/cleanstreak-cs-ar-r3-f4-ramadan-001.jpg) · [contact sheet](posters/cleanstreak-cs-ar-r3-f4-ramadan-001.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-render-r8-mm-2026-12-08/media/cleanstreak/cs-ar-r3-f4-ramadan-001.mp4 |
+| rendered | carousel | `content/mishmish/mm-fr-r3-f2-30jours-001/storyboard3.json` | 2 slides | 0.60 MB | [poster](posters/mishmish-mm-fr-r3-f2-30jours-001.jpg) · [contact sheet](posters/mishmish-mm-fr-r3-f2-30jours-001.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-render-r8-mm-2026-12-08/media/mishmish/mm-fr-r3-f2-30jours-001/slide-01.jpg |
+| rendered | video | `content/mishmish/mm-fr-r3-f4-asr-001/storyboard3.json` | 14.6 s, -13.8 LUFS | 5.32 MB | [poster](posters/mishmish-mm-fr-r3-f4-asr-001.jpg) · [contact sheet](posters/mishmish-mm-fr-r3-f4-asr-001.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-render-r8-mm-2026-12-08/media/mishmish/mm-fr-r3-f4-asr-001.mp4 |

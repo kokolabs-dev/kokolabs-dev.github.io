@@ -3,9 +3,9 @@
   "id": "mm-fr-006",
   "lang": "fr",
   "storyboard": "content/mishmish/mm-fr-006/storyboard.json",
-  "storyboard_sha256": "7d9ff54da7ebf6e0c7c4db6f3f01b2ea20995e0a3353331112ab730a3e51074d",
+  "storyboard_sha256": "3b345a44a9c5ca922d01303649fb0a461468843ff55e1eae7a6cb395fa40c2e8",
   "renderer_version": "2",
-  "rendered_at_utc": "2026-12-08T01:02:27Z",
+  "rendered_at_utc": "2026-12-08T03:31:39Z",
   "rendered_from_branch": "operator/content-render-r8-mm-2026-12-08",
   "font": "NotoSans-Bold.ttf",
   "output": {
@@ -14,9 +14,9 @@
     "fps": 30,
     "duration_s": 14.0,
     "video_codec": "h264",
-    "size_bytes": 758722,
+    "size_bytes": 800593,
     "crf": 21,
-    "poster_bytes": 93421
+    "poster_bytes": 96668
   },
   "transition": "cut",
   "contact_sheet": "mishmish-mm-fr-006.contact.png",
@@ -31,7 +31,7 @@
       "text": "Rajab commence.\nRamadan approche.",
       "crop": [
         0.06,
-        0.27,
+        0.36,
         0.94,
         0.96
       ],
@@ -51,10 +51,10 @@
       "duration_s": 2.4,
       "text": "Ajoute une pratique\npersonnelle",
       "crop": [
-        0.06,
-        0.27,
-        0.94,
-        0.96
+        0.14,
+        0.36,
+        0.86,
+        0.9
       ],
       "caption_band": "bottom",
       "caption_px": 80,
@@ -72,9 +72,9 @@
       "duration_s": 2.4,
       "text": "Adhkar et compteur\nde répétitions",
       "crop": [
-        0.06,
-        0.27,
-        0.94,
+        0.2,
+        0.4,
+        0.87,
         0.96
       ],
       "caption_band": "top",
@@ -93,12 +93,12 @@
       "duration_s": 2.4,
       "text": "Note tes prières,\nvois ton historique",
       "crop": [
-        0.06,
-        0.29,
-        0.94,
-        0.96
+        0.14,
+        0.503,
+        0.86,
+        0.872
       ],
-      "caption_band": "top",
+      "caption_band": "bottom",
       "caption_px": 88,
       "caption_lines": [
         "Note tes prières,",
@@ -114,9 +114,9 @@
       "duration_s": 2.0,
       "text": "Avec un peu\nde compagnie",
       "crop": [
-        0.1,
+        0.18,
         0.55,
-        0.9,
+        0.85,
         0.815
       ],
       "caption_band": "bottom",

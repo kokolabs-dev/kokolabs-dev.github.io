@@ -77,10 +77,15 @@ jobs:
           exit "${PIPESTATUS[0]}"
 
       - name: Render
+        # GitHub runs `shell: bash` as `bash -e -o pipefail`; `set -uo pipefail` alone does not clear -e,
+        # so a non-zero render.py exit used to end the step before exit_code.txt was written (run
+        # 47982118807: summary said 'not run'). set +e around the pipeline, then exit with the real code.
         run: |
-          set -uo pipefail
+          set -u
+          set +e
           python tools/mm-s02/render.py --out "$OUT" 2>&1 | tee "$OUT/render.log"
           CODE=${PIPESTATUS[0]}
+          set -e
           echo "$CODE" > "$OUT/exit_code.txt"
           echo "render.py exit code: $CODE"
           exit "$CODE"

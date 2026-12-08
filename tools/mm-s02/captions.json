@@ -1,7 +1,23 @@
 {
-  "_note": "FILL FROM the caption table in section 4 of work/prop_mm_s02-ppo-pack_2026-12-08/proposals/mm-s02-ppo-pack.md. That file was not in this session's inputs, so every entry is deliberately empty and render.py refuses to run while any is empty. Copy the text exactly; do not paraphrase. 2026-12-08 prop:mm:s02-render-workflow: still not available (not at data/mm-s02-ppo-pack.md, not anywhere in repo/), so still empty. This template holds ONE candidate (S02-A); S02-B needs its own run with its own captions file (--captions).",
-  "en": {"prayer": {"headline": "", "subline": ""}, "focus": {"headline": "", "subline": ""}, "room": {"headline": "", "subline": ""}},
-  "fr": {"prayer": {"headline": "", "subline": ""}, "focus": {"headline": "", "subline": ""}, "room": {"headline": "", "subline": ""}},
-  "ar": {"prayer": {"headline": "", "subline": ""}, "focus": {"headline": "", "subline": ""}, "room": {"headline": "", "subline": ""}},
-  "id": {"prayer": {"headline": "", "subline": ""}, "focus": {"headline": "", "subline": ""}, "room": {"headline": "", "subline": ""}}
+  "_note": "S02-A captions, 2026-12-08 (prop:mm:s02-captions-fill-and-render). The PPO pack (mm-s02-ppo-pack.md) was NOT delivered to this session (absent from data/ and repo/), so these captions were written under the pack's stated rules and REPLACE the missing pack section 4 text: function captions, every claim a verbatim or near-verbatim substring of the live 1.0.4 listing of that locale (itunes lookup id=6788795610), no 'free' wording, no blocking claim, no Pro feature implied free, no Latin in Arabic. Backing substring per caption: RESULT.md of that task. ar and id are NOT yet native-checked. S02-B needs its own captions file (--captions).",
+  "en": {
+    "prayer": {"headline": "Track your five daily prayers", "subline": "See prayer times for your location"},
+    "focus":  {"headline": "A moment to focus", "subline": "A quiet in-app Focus screen for prayer"},
+    "room":   {"headline": "Meet MishMish", "subline": "Greet your cat in a cosy room"}
+  },
+  "fr": {
+    "prayer": {"headline": "Suis tes cinq prières quotidiennes", "subline": "Une alerte à l’heure de chaque adhan"},
+    "focus":  {"headline": "Un moment pour te concentrer", "subline": "Un écran de concentration calme pour la prière"},
+    "room":   {"headline": "Rencontre MishMish", "subline": "Salue ton chat dans sa chambre douillette"}
+  },
+  "ar": {
+    "prayer": {"headline": "تابع صلواتك الخمس كل يوم", "subline": "اعرف مواقيت الصلاة في مكانك"},
+    "focus":  {"headline": "لحظة للتركيز", "subline": "شاشة هادئة للتركيز أثناء الصلاة"},
+    "room":   {"headline": "تعرّف على مشمش", "subline": "حيّ قطّك في غرفته المريحة"}
+  },
+  "id": {
+    "prayer": {"headline": "Waktu salat dan catatan", "subline": "Lihat jadwal harian bersama MishMish"},
+    "focus":  {"headline": "Waktu untuk fokus", "subline": "Ambil jeda dari gangguan"},
+    "room":   {"headline": "Ruang bersama MishMish", "subline": "Temui MishMish dan atur ruangnya"}
+  }
 }

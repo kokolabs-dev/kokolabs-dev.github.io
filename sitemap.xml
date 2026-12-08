@@ -37,7 +37,17 @@
     <lastmod>2026-12-07</lastmod>
   </url>
   <url>
-    <loc>https://kokolabs-dev.github.io/c21/</loc>
+    <loc>https://kokolabs-dev.github.io/cs-january/</loc>
     <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kokolabs-dev.github.io/cs-january/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kokolabs-dev.github.io/cs-january/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kokolabs-dev.github.io/cs-january/"/>
+  </url>
+  <url>
+    <loc>https://kokolabs-dev.github.io/cs-january/fr/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kokolabs-dev.github.io/cs-january/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kokolabs-dev.github.io/cs-january/fr/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kokolabs-dev.github.io/cs-january/"/>
   </url>
 </urlset>

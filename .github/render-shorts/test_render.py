@@ -208,5 +208,135 @@ class StillSetTest(unittest.TestCase):
                 render.validate_still_set(p, REPO)
 
 
+def _pillow():
+    try:
+        from PIL import Image  # noqa: F401
+        return True
+    except Exception:
+        return False
+
+
+class Carousel916Test(unittest.TestCase):
+    """carousel916: 1080x1920 baseline JPEG TikTok photo-carousel slide, text inside the safe area.
+    Geometry tests are stdlib only; the encode test needs Pillow; the full render test needs Pillow
+    with raqm and an Arabic font (as on the render-shorts runner) and is skipped without them."""
+
+    SIZE = "carousel916"
+
+    def test_size_and_format(self):
+        L = render.STILL_LAYOUTS[self.SIZE]
+        self.assertEqual(L["size"], (1080, 1920))
+        self.assertEqual(L["format"], "jpeg")
+        self.assertEqual(L["jpeg_quality"], 90)
+        self.assertEqual(render.still_file("frame-01", self.SIZE), "frame-01-carousel916.jpg")
+        self.assertEqual(render.still_file("frame-01", "carousel"), "frame-01-carousel.png")
+        self.assertEqual(render.still_file("frame-01", "appstore"), "frame-01-appstore.png")
+
+    def test_carousel_layout_unchanged(self):
+        self.assertEqual(render.STILL_LAYOUTS["carousel"],
+                         {"size": (1080, 1350), "margin": 80, "band": (40, 360), "caption": (88, 80, 72),
+                          "footer_fs": 34, "footer_h": 90, "radius": 32, "sheet_h": 540})
+        g = render.still_geometry("carousel")  # the r6 geometry, computed the old way
+        self.assertEqual(g["text_x"], (80, 1000))
+        self.assertEqual(g["footer"], (1260, 1350))
+        self.assertEqual(g["image"], (80, 360 + 30, 920, 1350 - 90 - 30 - 390))
+        self.assertEqual(render.STILL_DEFAULT_SIZES, ("appstore", "carousel"))
+
+    def test_safe_area_values(self):
+        self.assertEqual(render.STILL_SAFE_916, {"top": 160, "right": 120, "bottom": 400, "left": 40})
+        self.assertEqual(render.still_safe_rect(self.SIZE), (40, 160, 960, 1520))
+
+    def test_caption_band_footer_and_image_inside_safe_area(self):
+        g = render.still_geometry(self.SIZE)
+        tx0, tx1 = g["text_x"]
+        self.assertTrue(render.box_in_safe(self.SIZE, (tx0, g["band"][0], tx1, g["band"][1])), g)
+        self.assertTrue(render.box_in_safe(self.SIZE, (tx0, g["footer"][0], tx1, g["footer"][1])), g)
+        x, y, w, h = g["image"]
+        self.assertTrue(render.box_in_safe(self.SIZE, (x, y, x + w, y + h)), g)
+        self.assertGreater(y, g["band"][1])            # image below the caption band
+        self.assertLess(y + h, g["footer"][0])         # and above the footer
+        self.assertLessEqual(g["footer"][1], 1920 - 400)  # footer above the bottom overlay
+        # same caption width as "carousel": captions fitted there also fit here
+        c0, c1 = render.still_geometry("carousel")["text_x"]
+        self.assertEqual(tx1 - tx0, c1 - c0)
+
+    def test_box_outside_safe_area_is_detected(self):
+        for box in ((40, 100, 960, 300),     # under the top tabs
+                    (40, 200, 1000, 400),    # under the right-hand buttons
+                    (40, 1450, 960, 1600),   # under the bottom caption overlay
+                    (20, 200, 900, 400)):    # past the left margin
+            with self.subTest(box=box):
+                self.assertFalse(render.box_in_safe(self.SIZE, box))
+        self.assertTrue(render.box_in_safe(self.SIZE, (40, 160, 960, 1520)))
+        self.assertTrue(render.box_in_safe("carousel", (0, 0, 1080, 1350)))  # no safe area: whole frame
+
+    def test_still_set_accepts_carousel916(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = pathlib.Path(tmp)
+            d = repo / "content" / "cleanstreak" / "cs-test-916"
+            d.mkdir(parents=True)
+            s = {"schema": 1, "app": "cleanstreak", "id": "cs-test-916", "lang": "ar",
+                 "footer": "يلزم اشتراك للمستخدمين الجدد", "sizes": ["appstore", "carousel916"]}
+            (d / "still-set.json").write_text(json.dumps(s, ensure_ascii=False), encoding="utf-8")
+            f = {"schema": 1, "image": "shot.png", "text": "تابع المدة"}
+            (d / "frame-01.json").write_text(json.dumps(f, ensure_ascii=False), encoding="utf-8")
+            spec, _ = render.validate_still_set(d / "still-set.json", repo)
+            self.assertEqual(spec["sizes"], ["appstore", "carousel916"])
+
+    @unittest.skipUnless(_pillow(), "needs Pillow")
+    def test_save_is_baseline_rgb_jpeg_1080x1920(self):
+        from PIL import Image
+        with tempfile.TemporaryDirectory() as tmp:
+            out = pathlib.Path(tmp) / "frame-01-carousel916.jpg"
+            im = Image.new("RGBA", (1080, 1920), (28, 25, 23, 255))
+            rec = render.save_still(im, out, self.SIZE)
+            with Image.open(out) as got:
+                self.assertEqual(got.format, "JPEG")
+                self.assertEqual(got.mode, "RGB")
+                self.assertEqual(got.size, (1080, 1920))
+                self.assertFalse(got.info.get("progressive") or got.info.get("progression"))
+            self.assertEqual((rec["format"], rec["width"], rec["height"]), ("JPEG", 1080, 1920))
+            self.assertEqual(rec["bytes"], out.stat().st_size)
+            self.assertLessEqual(rec["bytes"], 20 * 1024 * 1024)
+
+    def test_full_render_keeps_text_inside_safe_area(self):
+        if not _pillow() or not render.pillow_raqm_available():
+            self.skipTest("needs Pillow with raqm")
+        try:
+            font = render.find_font(True, None)
+        except Exception:
+            self.skipTest("no Arabic font")
+        rt = render.make_rtl_text(font, "ar")
+        if rt is None:
+            self.skipTest("raqm does not shape Arabic here")
+        from PIL import Image
+        with tempfile.TemporaryDirectory() as tmp:
+            work = pathlib.Path(tmp)
+            src = work / "src.png"
+            Image.new("RGB", (1290, 2796), (200, 200, 200)).save(src)
+            text = "تابع المدة\nمنذ توقفك"
+
+            def measure(line, fs):
+                f, direction = rt.pick(line, fs, "caption")
+                l, _, r, _ = rt.ink_box(f, line, direction)
+                return r - l
+            L = render.STILL_LAYOUTS[self.SIZE]
+            tx0, tx1 = render.still_geometry(self.SIZE)["text_x"]
+            frame = {"name": "frame-01", "crop": (0.0, 0.065, 1.0, 0.88),
+                     "fit": {self.SIZE: render.fit_caption(text, measure, "t", sizes=L["caption"], max_w=tx1 - tx0)}}
+            spec = {"brand": dict(render.DEFAULT_BRAND), "footer": "يلزم اشتراك للمستخدمين الجدد"}
+            im = render.render_still(frame, src, self.SIZE, spec, rt, work)  # raises if text leaves the safe area
+            self.assertEqual(im.size, (1080, 1920))
+            self.assertEqual(im.mode, "RGB")
+            # Everything outside the safe area is plain brand.bg: no text, no image under the overlays.
+            bg = render.hex_rgb(spec["brand"]["bg"])
+            for region in ((0, 0, 1080, 160), (960, 0, 1080, 1920), (0, 1520, 1080, 1920), (0, 0, 40, 1920)):
+                with self.subTest(region=region):
+                    colours = im.crop(region).getcolors(maxcolors=4)
+                    self.assertEqual(colours and [c for _, c in colours], [bg])
+            rec = render.save_still(im, work / "frame-01-carousel916.jpg", self.SIZE)
+            self.assertEqual((rec["format"], rec["width"], rec["height"]), ("JPEG", 1080, 1920))
+
+
 if __name__ == "__main__":
     unittest.main()

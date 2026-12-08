@@ -3,9 +3,9 @@
   "id": "cs-ar-stills-001",
   "lang": "ar",
   "still_set": "content/cleanstreak/cs-ar-stills-001/still-set.json",
-  "set_sha256": "fbbe042bc5d17884dc5ec109244b9c9ceee97b71910a43645c36d67b82753e4c",
+  "set_sha256": "ee6b5646a990427e5804c8bcceb7cf83ecc267f2405b2fc63e8e9244ab09fa9f",
   "renderer_version": "still-1",
-  "rendered_at_utc": "2026-12-07T01:19:16Z",
+  "rendered_at_utc": "2026-12-08T03:12:40Z",
   "rendered_from_branch": "operator/content-stills-cs-2026-12-07",
   "fonts": [
     "NotoSansArabic-Bold.ttf"
@@ -14,7 +14,7 @@
   "footer": "يلزم اشتراك للمستخدمين الجدد",
   "sizes": {
     "appstore": "1290x2796",
-    "carousel": "1080x1350"
+    "carousel916": "1080x1920"
   },
   "frames": [
     {
@@ -38,7 +38,7 @@
             "منذ توقفك"
           ]
         },
-        "carousel": {
+        "carousel916": {
           "px": 88,
           "lines": [
             "تابع المدة",
@@ -48,7 +48,7 @@
       },
       "files": [
         "frame-01-appstore.png",
-        "frame-01-carousel.png"
+        "frame-01-carousel916.jpg"
       ]
     },
     {
@@ -72,7 +72,7 @@
             "خطوة بخطوة"
           ]
         },
-        "carousel": {
+        "carousel916": {
           "px": 88,
           "lines": [
             "واحتفل بإنجازاتك",
@@ -82,7 +82,7 @@
       },
       "files": [
         "frame-02-appstore.png",
-        "frame-02-carousel.png"
+        "frame-02-carousel916.jpg"
       ]
     },
     {
@@ -94,7 +94,7 @@
       "text": "تقدير لما وفّرته\nوتذكير بأسبابك",
       "crop": [
         0.0,
-        0.065,
+        0.175,
         1.0,
         0.88
       ],
@@ -106,7 +106,7 @@
             "وتذكير بأسبابك"
           ]
         },
-        "carousel": {
+        "carousel916": {
           "px": 88,
           "lines": [
             "تقدير لما وفّرته",
@@ -116,7 +116,7 @@
       },
       "files": [
         "frame-03-appstore.png",
-        "frame-03-carousel.png"
+        "frame-03-carousel916.jpg"
       ]
     },
     {
@@ -140,7 +140,7 @@
             "لتفهم اللحظات الصعبة"
           ]
         },
-        "carousel": {
+        "carousel916": {
           "px": 88,
           "lines": [
             "سجّل مزاجك ورغباتك",
@@ -150,7 +150,7 @@
       },
       "files": [
         "frame-04-appstore.png",
-        "frame-04-carousel.png"
+        "frame-04-carousel916.jpg"
       ]
     },
     {
@@ -174,7 +174,7 @@
             "المكتبة كاملة مع الاشتراك"
           ]
         },
-        "carousel": {
+        "carousel916": {
           "px": 80,
           "lines": [
             "كتب ومحتوى إرشادي",
@@ -184,7 +184,7 @@
       },
       "files": [
         "frame-05-appstore.png",
-        "frame-05-carousel.png"
+        "frame-05-carousel916.jpg"
       ]
     },
     {
@@ -208,7 +208,7 @@
             "ضمن الاشتراك"
           ]
         },
-        "carousel": {
+        "carousel916": {
           "px": 88,
           "lines": [
             "دفتر تمارين عملية",
@@ -218,7 +218,7 @@
       },
       "files": [
         "frame-06-appstore.png",
-        "frame-06-carousel.png"
+        "frame-06-carousel916.jpg"
       ]
     }
   ]

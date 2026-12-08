@@ -1,0 +1,14 @@
+/* C20 oefentest MO: page-specific additions to /style.css. Brand tokens only (BRAND.md), no external resources. */
+.c20-q { margin: var(--s4) 0; }
+.c20-q .c20-text { margin: var(--s1) 0 var(--s3); }
+.c20-opt { display: flex; align-items: flex-start; gap: var(--s3); min-height: 44px; margin: var(--s2) 0; padding: var(--s3); border: 1px solid var(--field); border-radius: var(--radius-sm); background: var(--surface); cursor: pointer; }
+.c20-opt input { margin-top: var(--s1); flex: 0 0 auto; width: 20px; height: 20px; accent-color: var(--accent); }
+.c20-src { font-size: var(--fs-small); color: var(--muted); margin: var(--s2) 0 0; }
+.c20-score { font-size: var(--fs-h2); font-weight: 750; margin: var(--s1) 0; }
+.c20-submit { display: block; width: 100%; max-width: 360px; }
+.c20-key li { margin: var(--s3) 0; }
+details { margin: var(--s3) 0; }
+summary { cursor: pointer; font-weight: 700; min-height: 44px; display: flex; align-items: center; }
+@media (min-width: 640px) {
+  .c20-submit { width: auto; }
+}

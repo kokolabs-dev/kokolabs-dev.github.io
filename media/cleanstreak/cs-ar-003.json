@@ -1,0 +1,62 @@
+{
+  "app": "cleanstreak",
+  "id": "cs-ar-003",
+  "lang": "ar",
+  "storyboard": "content/cleanstreak/cs-ar-003/storyboard.json",
+  "storyboard_sha256": "5ee88e52426a9b7e9bd75965c66827c5c318ade6d294157e2acaf747f565c55a",
+  "renderer_version": "1",
+  "rendered_at_utc": "2026-12-06T15:04:51Z",
+  "rendered_from_branch": "operator/content-render-batch2-2026-12-06",
+  "font": "NotoSans-Bold.ttf",
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_s": 14.0,
+    "video_codec": "h264",
+    "size_bytes": 2277418,
+    "crf": 21,
+    "poster_bytes": 77997
+  },
+  "shots": [
+    {
+      "source": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/13/2c/65132c84-e694-3dae-fec1-2849ab2b1b06/2026-11-16-ar-SA-04-books.png/1290x2796bb.jpg",
+        "sha256": "329e59c1f3128f73bac9bf102af863983b5084f452ce2a09e33e396c0c1c8dea"
+      },
+      "duration_s": 3.4,
+      "text": ""
+    },
+    {
+      "source": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d2/46/68/d24668d0-c098-87ae-b635-5d1ebacea694/2026-11-16-ar-SA-02-daily.png/1290x2796bb.jpg",
+        "sha256": "c9d7ff9b219bc3f77acfef259dac0254e044d9155a4b841b0dab9dfc84537995"
+      },
+      "duration_s": 3.0,
+      "text": ""
+    },
+    {
+      "source": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/d3/dc/6bd3dcfb-8978-eab8-b1be-5fc243b44ab9/2026-11-16-ar-SA-03-milestones.png/1290x2796bb.jpg",
+        "sha256": "a6934512d29c6336885adc28f5e80835cba4a5ff1703c3dc2961b641630693b7"
+      },
+      "duration_s": 3.0,
+      "text": ""
+    },
+    {
+      "source": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/ab/95/8dab9504-1169-fe51-2893-7a893eee8051/2026-11-16-ar-SA-01-progress.png/1290x2796bb.jpg",
+        "sha256": "53c1eb318952b7fcd9730ac9f80367ab98f3d23efee9b5f318a3e427ec0f4c59"
+      },
+      "duration_s": 3.0,
+      "text": ""
+    }
+  ],
+  "end_card": {
+    "app_name": "CleanStreak",
+    "store_line": "On the App Store · subscription app"
+  },
+  "music": null,
+  "site_url": "https://kokolabs-dev.github.io/media/cleanstreak/cs-ar-003.mp4",
+  "poster_url": "https://kokolabs-dev.github.io/media/cleanstreak/cs-ar-003.jpg"
+}

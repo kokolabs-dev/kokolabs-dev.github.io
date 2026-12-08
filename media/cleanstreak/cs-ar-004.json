@@ -1,0 +1,102 @@
+{
+  "app": "cleanstreak",
+  "id": "cs-ar-004",
+  "lang": "ar",
+  "storyboard": "content/cleanstreak/cs-ar-004/storyboard.json",
+  "storyboard_sha256": "44f2f0498f4bbd2cdd5c5eb7cd8af1a2f3d7124aef10703c4eac924522962273",
+  "renderer_version": "2+rtl-raqm-1",
+  "rendered_at_utc": "2026-12-06T23:55:59Z",
+  "rendered_from_branch": "operator/content-render-cs-ar-2026-12-07",
+  "font": "NotoSansArabic-Bold.ttf",
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_s": 9.8,
+    "video_codec": "h264",
+    "size_bytes": 355520,
+    "crf": 21,
+    "poster_bytes": 67095
+  },
+  "transition": "cut",
+  "contact_sheet": "cleanstreak-cs-ar-004.contact.png",
+  "warnings": [],
+  "shots": [
+    {
+      "source": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/ab/95/8dab9504-1169-fe51-2893-7a893eee8051/2026-11-16-ar-SA-01-progress.png/1290x2796bb.jpg",
+        "sha256": "53c1eb318952b7fcd9730ac9f80367ab98f3d23efee9b5f318a3e427ec0f4c59"
+      },
+      "duration_s": 2.2,
+      "text": "كم يوم صار لك\nبدون سجاير؟",
+      "crop": [
+        0.0,
+        0.065,
+        1.0,
+        0.88
+      ],
+      "caption_band": "top",
+      "caption_px": 96,
+      "caption_lines": [
+        "كم يوم صار لك",
+        "بدون سجاير؟"
+      ],
+      "hook_visual": "blur"
+    },
+    {
+      "source": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/d3/dc/6bd3dcfb-8978-eab8-b1be-5fc243b44ab9/2026-11-16-ar-SA-03-milestones.png/1290x2796bb.jpg",
+        "sha256": "a6934512d29c6336885adc28f5e80835cba4a5ff1703c3dc2961b641630693b7"
+      },
+      "duration_s": 2.4,
+      "text": "كل يوم يُحسب\nفي إنجازاتك",
+      "crop": [
+        0.0,
+        0.065,
+        1.0,
+        0.88
+      ],
+      "caption_band": "bottom",
+      "caption_px": 96,
+      "caption_lines": [
+        "كل يوم يُحسب",
+        "في إنجازاتك"
+      ],
+      "hook_visual": null
+    },
+    {
+      "source": {
+        "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/b0/9a/38b09a9b-ad45-e893-c816-a35dfda84a50/2026-11-16-ar-SA-07-daily-workbook.png/1290x2796bb.jpg",
+        "sha256": "aa034b10f4b22d8b8d55ae942410a27de2a0b6edf3cee7867072eb4dca9b34aa"
+      },
+      "duration_s": 2.4,
+      "text": "وتمارين تنفّس\nيومية",
+      "crop": [
+        0.0,
+        0.065,
+        1.0,
+        0.88
+      ],
+      "caption_band": "top",
+      "caption_px": 96,
+      "caption_lines": [
+        "وتمارين تنفّس",
+        "يومية"
+      ],
+      "hook_visual": null
+    }
+  ],
+  "end_card": {
+    "app_name": "CleanStreak",
+    "store_line": "على آب ستور · يتطلب اشتراك"
+  },
+  "music": null,
+  "site_url": "https://kokolabs-dev.github.io/media/cleanstreak/cs-ar-004.mp4",
+  "poster_url": "https://kokolabs-dev.github.io/media/cleanstreak/cs-ar-004.jpg",
+  "text_engine": "pillow-raqm-overlay",
+  "fonts": [
+    "NotoSansArabic-Bold.ttf",
+    "NotoSans-Bold.ttf",
+    "DejaVuSans-Bold.ttf"
+  ]
+}

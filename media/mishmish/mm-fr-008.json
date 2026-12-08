@@ -3,9 +3,9 @@
   "id": "mm-fr-008",
   "lang": "fr",
   "storyboard": "content/mishmish/mm-fr-008/storyboard.json",
-  "storyboard_sha256": "a3b6a2abd322b7a05ab98f65c902113ef337328480806f590c101bffea6c364e",
+  "storyboard_sha256": "b5d81d1a2c54ce7e0b0a210bae4081dbbf0ff82c08c9e15736314c88c9ef1bdc",
   "renderer_version": "2",
-  "rendered_at_utc": "2026-12-08T01:18:46Z",
+  "rendered_at_utc": "2026-12-08T03:17:22Z",
   "rendered_from_branch": "operator/content-render-r8-mm-2026-12-08",
   "font": "NotoSans-Bold.ttf",
   "output": {
@@ -14,9 +14,9 @@
     "fps": 30,
     "duration_s": 13.8,
     "video_codec": "h264",
-    "size_bytes": 759976,
+    "size_bytes": 731651,
     "crf": 21,
-    "poster_bytes": 83906
+    "poster_bytes": 80675
   },
   "transition": "cut",
   "contact_sheet": "mishmish-mm-fr-008.contact.png",
@@ -25,17 +25,17 @@
     {
       "source": {
         "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2d/e0/bb/2de0bb75-2504-65da-59a8-37a80f8f72fc/MM-baseline-fr-iphone-01-prayer-times.png/1290x2796bb.jpg",
-        "sha256": "485bf560f9c739aa4e7c9e70077aa1bc05b39e5161551abd523881b15d1779b5"
+        "sha256": "26a949a2b4455e63d8e0ef13c4e7d309640eff96189a62db9f67fbd1e2e2c65f"
       },
       "duration_s": 2.0,
       "text": "Tu rates l'heure\nde la prière ?",
       "crop": [
         0.06,
-        0.27,
+        0.36,
         0.94,
         0.96
       ],
-      "caption_band": "top",
+      "caption_band": "bottom",
       "caption_px": 96,
       "caption_lines": [
         "Tu rates l'heure",
@@ -46,38 +46,38 @@
     {
       "source": {
         "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2d/e0/bb/2de0bb75-2504-65da-59a8-37a80f8f72fc/MM-baseline-fr-iphone-01-prayer-times.png/1290x2796bb.jpg",
-        "sha256": "485bf560f9c739aa4e7c9e70077aa1bc05b39e5161551abd523881b15d1779b5"
+        "sha256": "26a949a2b4455e63d8e0ef13c4e7d309640eff96189a62db9f67fbd1e2e2c65f"
       },
       "duration_s": 2.4,
-      "text": "Choisis tes alertes\nà l'heure de prière",
+      "text": "Tes alertes à\nl'heure de la prière",
       "crop": [
         0.06,
-        0.27,
+        0.36,
         0.94,
         0.96
       ],
       "caption_band": "bottom",
       "caption_px": 88,
       "caption_lines": [
-        "Choisis tes alertes",
-        "à l'heure de prière"
+        "Tes alertes à",
+        "l'heure de la prière"
       ],
       "hook_visual": null
     },
     {
       "source": {
         "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/c6/53/84c65376-e4e6-03d9-6f6e-128d7969345e/MM-baseline-fr-iphone-06-insights.png/1290x2796bb.jpg",
-        "sha256": "31a1185fae59c4c3ab79bc7a34ccd056eae1fbbdaf6f92a7162aea8249ab97da"
+        "sha256": "9abc2977eb94120a5354217e6919c92eb05a8652a51268f6a8e1925260686f16"
       },
       "duration_s": 2.2,
       "text": "Note tes\nprières",
       "crop": [
         0.06,
-        0.337,
+        0.352,
         0.94,
         0.872
       ],
-      "caption_band": "top",
+      "caption_band": "bottom",
       "caption_px": 96,
       "caption_lines": [
         "Note tes",
@@ -88,17 +88,17 @@
     {
       "source": {
         "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/c6/53/84c65376-e4e6-03d9-6f6e-128d7969345e/MM-baseline-fr-iphone-06-insights.png/1290x2796bb.jpg",
-        "sha256": "31a1185fae59c4c3ab79bc7a34ccd056eae1fbbdaf6f92a7162aea8249ab97da"
+        "sha256": "9abc2977eb94120a5354217e6919c92eb05a8652a51268f6a8e1925260686f16"
       },
       "duration_s": 2.4,
       "text": "Ton calendrier et\nton historique",
       "crop": [
         0.06,
-        0.29,
+        0.352,
         0.94,
-        0.96
+        0.872
       ],
-      "caption_band": "top",
+      "caption_band": "bottom",
       "caption_px": 96,
       "caption_lines": [
         "Ton calendrier et",

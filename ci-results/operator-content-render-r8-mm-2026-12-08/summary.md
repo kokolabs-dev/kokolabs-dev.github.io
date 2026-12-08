@@ -1,9 +1,9 @@
 # site-check: `operator/content-render-r8-mm-2026-12-08`
 
 - Branch: `operator/content-render-r8-mm-2026-12-08`
-- Commit: `4a3bce7bb1364b9b9b28845e335a176ade1624ce`
-- Run: https://github.com/kokolabs-dev/kokolabs-dev.github.io/actions/runs/47961317115/attempts/1
-- Time (UTC): 2026-12-08T01:18:53Z
+- Commit: `37faa7ab55359ce43b55ec1cc9a86b316a2f0c36`
+- Run: https://github.com/kokolabs-dev/kokolabs-dev.github.io/actions/runs/47963917032/attempts/1
+- Time (UTC): 2026-12-08T01:36:51Z
 - Job status at summary time: success
 
 ## Pages
@@ -40,7 +40,7 @@
 - OK `/c21/#builder` (from /c21/)
 - OK `/c21/#rules` (from /c21/)
 - OK `/c21/#tracker` (from /c21/)
-- OK `/c21/` (from /c11/)
+- OK `/c21/` (from /, /c11/, /c23/)
 - OK `/c23/` (from /)
 - OK `/c5/` (from /, /c5/, /c5/ar/, /c5/fr/)
 - OK `/c5/ar/` (from /, /c5/, /c5/ar/, /c5/fr/)

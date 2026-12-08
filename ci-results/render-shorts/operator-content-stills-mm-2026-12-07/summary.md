@@ -1,13 +1,13 @@
 # render-shorts: `operator/content-stills-mm-2026-12-07`
 
 - Branch: `operator/content-stills-mm-2026-12-07`
-- Storyboard commit: `da73bee20316701ffa759b694c30308e90961b36` (the rendered media are committed on top of it)
-- Run: https://github.com/kokolabs-dev/kokolabs-dev.github.io/actions/runs/47979415862/attempts/1
-- Time (UTC): 2026-12-08T03:32:16Z
+- Storyboard commit: `e85724965ac8e657537163febaad2e6f5ddf3717` (the rendered media are committed on top of it)
+- Run: https://github.com/kokolabs-dev/kokolabs-dev.github.io/actions/runs/47981797854/attempts/1
+- Time (UTC): 2026-12-08T03:50:39Z
 
 ## render-shorts
 
-- Storyboards: 13; rendered 0, unchanged 6, held 7, invalid/failed 0
+- Storyboards: 13; rendered 1, unchanged 5, held 7, invalid/failed 0
 - Result: success
 - Site URLs go live only after the branch is integrated into `operator/pages`; until then use the branch (raw) URL.
 
@@ -27,4 +27,4 @@
 | unchanged | `content/mishmish/mm-fr-002/storyboard.json` | 15.6 s | 0.85 MB | [poster](posters/mishmish-mm-fr-002.jpg) · [contact sheet](posters/mishmish-mm-fr-002.contact.png) | https://kokolabs-dev.github.io/media/mishmish/mm-fr-002.mp4 | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-stills-mm-2026-12-07/media/mishmish/mm-fr-002.mp4 |  |
 | held | `content/mishmish/mm-sample-001/storyboard.json` | | | | held, not rendered, do not publish: retired (r5, 2026-12-06): renderer-1 pipeline sample, obsolete under content/README.md renderer 2: it uses the removed keys pan/zoom/text_position, its end card 'Prayer tracker on the App Store and Google Play' omits the subscription (MishMish Play description: new accounts may require MishMish Pro), and its job (prove the pipeline) is done by mm-fr-001/002. Kep | | |
 | unchanged | `content/cleanstreak/cs-ar-stills-001/still-set.json` | 6 stills × appstore, carousel916 | 12 files (JPG, PNG) | [contact sheet](posters/cleanstreak-cs-ar-stills-001.contact.png) · previews posters/cleanstreak-cs-ar-stills-001-*.jpg | (stills: not on the site) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-stills-mm-2026-12-07/media/cleanstreak/stills/cs-ar-stills-001/ | |
-| unchanged | `content/mishmish/mm-fr-stills-001/still-set.json` | 5 stills × appstore, carousel | 10 files (PNG) | [contact sheet](posters/mishmish-mm-fr-stills-001.contact.png) · previews posters/mishmish-mm-fr-stills-001-*.jpg | (stills: not on the site) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-stills-mm-2026-12-07/media/mishmish/stills/mm-fr-stills-001/ | |
+| rendered | `content/mishmish/mm-fr-stills-001/still-set.json` | 5 stills × appstore, carousel916 | 10 files (JPG, PNG) | [contact sheet](posters/mishmish-mm-fr-stills-001.contact.png) · previews posters/mishmish-mm-fr-stills-001-*.jpg | (stills: not on the site) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-stills-mm-2026-12-07/media/mishmish/stills/mm-fr-stills-001/ | |

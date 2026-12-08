@@ -70,6 +70,28 @@
       ]
     },
     {
+      "page": "/c23/",
+      "viewport": "desktop",
+      "console": [],
+      "pageErrors": [],
+      "failed": [],
+      "overflowPx": 0,
+      "screenshots": [
+        "c23__desktop.png"
+      ]
+    },
+    {
+      "page": "/c23/",
+      "viewport": "mobile",
+      "console": [],
+      "pageErrors": [],
+      "failed": [],
+      "overflowPx": 0,
+      "screenshots": [
+        "c23__mobile.png"
+      ]
+    },
+    {
       "page": "/c5/",
       "viewport": "desktop",
       "console": [],
@@ -183,20 +205,27 @@
   "links": [
     {
       "href": "/",
-      "from": "/, /c11/, /c16/, /c5/, /c5/ar/, /c5/fr/, /cs-january/, /cs-january/fr/",
+      "from": "/, /c11/, /c16/, /c23/, /c5/, /c5/ar/, /c5/fr/, /cs-january/, /cs-january/fr/",
       "status": 200,
       "ok": true,
       "note": ""
     },
     {
       "href": "/c11/",
-      "from": "/",
+      "from": "/, /c23/",
       "status": 200,
       "ok": true,
       "note": ""
     },
     {
       "href": "/c16/",
+      "from": "/",
+      "status": 200,
+      "ok": true,
+      "note": ""
+    },
+    {
+      "href": "/c23/",
       "from": "/",
       "status": 200,
       "ok": true,
@@ -264,12 +293,20 @@
       "from": "/c16/"
     },
     {
+      "href": "https://capitol.texas.gov/BillLookup/History.aspx?LegSess=89R&Bill=SB2420",
+      "from": "/c23/"
+    },
+    {
       "href": "https://developer.android.com/developer-verification",
       "from": "/c11/"
     },
     {
       "href": "https://developer.android.com/distribute/age-appropriate-experiences/regional-protections",
-      "from": "/c11/"
+      "from": "/c11/, /c23/"
+    },
+    {
+      "href": "https://developer.android.com/google/play/age-signals/overview",
+      "from": "/c23/"
     },
     {
       "href": "https://developer.android.com/google/play/billing/deprecation-faq",
@@ -284,8 +321,36 @@
       "from": "/c11/"
     },
     {
+      "href": "https://developer.apple.com/news/?id=f5zj08ey",
+      "from": "/c23/"
+    },
+    {
+      "href": "https://developer.apple.com/news/?id=sg176nne",
+      "from": "/c23/"
+    },
+    {
+      "href": "https://developer.apple.com/support/age-assurance",
+      "from": "/c23/"
+    },
+    {
       "href": "https://gulfnews.com/uae/when-will-ramadan-2027-begin-uae-astronomers-share-latest-moon-sighting-forecasts-1.500705567",
       "from": "/c5/, /c5/ar/, /c5/fr/"
+    },
+    {
+      "href": "https://le.utah.gov/xcode/Title13/Chapter76/C13-76-S201_2026031820260318.html",
+      "from": "/c23/"
+    },
+    {
+      "href": "https://le.utah.gov/xcode/Title13/Chapter76/C13-76-S202_2026031820260318.html",
+      "from": "/c23/"
+    },
+    {
+      "href": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1043",
+      "from": "/c23/"
+    },
+    {
+      "href": "https://leginfo.legislature.ca.gov/faces/billNavClient.xhtml?bill_id=202520260AB1856",
+      "from": "/c23/"
     },
     {
       "href": "https://mobilit.belgium.be/fr/route/conduire/code-de-la-voie-publique",
@@ -300,6 +365,10 @@
       "from": "/"
     },
     {
+      "href": "https://support.google.com/googleplay/android-developer/answer/16569691",
+      "from": "/c23/"
+    },
+    {
       "href": "https://wallex.wallonie.be/fr/contents/acts/3/3903.html",
       "from": "/c16/"
     },
@@ -308,12 +377,32 @@
       "from": "/c16/"
     },
     {
+      "href": "https://www.ca5.uscourts.gov/opinions/pub/25/25-51073-CV0.pdf",
+      "from": "/c23/"
+    },
+    {
       "href": "https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu",
       "from": "/c16/"
     },
     {
       "href": "https://www.khaleejtimes.com/uae/ramadan-eid-al-fitr-eid-al-adha-2027-likely-dates",
       "from": "/c5/, /c5/ar/, /c5/fr/"
+    },
+    {
+      "href": "https://www.legis.la.gov/Legis/Law.aspx?d=1428944",
+      "from": "/c23/"
+    },
+    {
+      "href": "https://www.legis.la.gov/Legis/Law.aspx?d=1428945",
+      "from": "/c23/"
+    },
+    {
+      "href": "https://www.legis.la.gov/legis/BillInfo.aspx?i=251085",
+      "from": "/c23/"
+    },
+    {
+      "href": "https://www.supremecourt.gov/docket/docketfiles/html/public/25A1390.html",
+      "from": "/c23/"
     },
     {
       "href": "https://www.wallonie.be/fr/demarches/passer-le-permis-de-conduire-theorique-categorie-b",

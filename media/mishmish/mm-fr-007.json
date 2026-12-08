@@ -3,9 +3,9 @@
   "id": "mm-fr-007",
   "lang": "fr",
   "storyboard": "content/mishmish/mm-fr-007/storyboard.json",
-  "storyboard_sha256": "fa3986abead9542af0f22d8ad2d354dde3ffcb741581460f724b9b2e0c6c9fcb",
+  "storyboard_sha256": "518bf24b217cfce2b546ca8f4db877d1a319f1896b141af407a94a365731125c",
   "renderer_version": "2",
-  "rendered_at_utc": "2026-12-08T02:09:48Z",
+  "rendered_at_utc": "2026-12-08T04:15:40Z",
   "rendered_from_branch": "operator/content-render-r8-mm-2026-12-08",
   "font": "NotoSans-Bold.ttf",
   "output": {
@@ -14,9 +14,9 @@
     "fps": 30,
     "duration_s": 13.8,
     "video_codec": "h264",
-    "size_bytes": 738985,
+    "size_bytes": 762151,
     "crf": 21,
-    "poster_bytes": 89832
+    "poster_bytes": 109379
   },
   "transition": "cut",
   "contact_sheet": "mishmish-mm-fr-007.contact.png",
@@ -25,15 +25,15 @@
     {
       "source": {
         "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/64/57/15/6457159f-88b1-5485-fffe-b11c689b5c29/MM-baseline-fr-iphone-04-adhkar.png/1290x2796bb.jpg",
-        "sha256": "0e4168faee17c781d0845ec01f7658df2668337b5a3c176f9be4adddc320f09c"
+        "sha256": "18f742ae99a3f2e01cbc5cbe38003c30a76b4e49811f3d5a19b8aadbbe162920"
       },
       "duration_s": 2.0,
       "text": "Tu perds le fil\nde tes adhkar ?",
       "crop": [
-        0.06,
-        0.27,
-        0.94,
-        0.96
+        0.21,
+        0.445,
+        0.79,
+        0.712
       ],
       "caption_band": "top",
       "caption_px": 96,
@@ -46,17 +46,17 @@
     {
       "source": {
         "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/64/57/15/6457159f-88b1-5485-fffe-b11c689b5c29/MM-baseline-fr-iphone-04-adhkar.png/1290x2796bb.jpg",
-        "sha256": "0e4168faee17c781d0845ec01f7658df2668337b5a3c176f9be4adddc320f09c"
+        "sha256": "18f742ae99a3f2e01cbc5cbe38003c30a76b4e49811f3d5a19b8aadbbe162920"
       },
       "duration_s": 2.4,
       "text": "Le texte arabe\net les références",
       "crop": [
-        0.06,
-        0.27,
-        0.94,
-        0.96
+        0.21,
+        0.445,
+        0.79,
+        0.712
       ],
-      "caption_band": "bottom",
+      "caption_band": "top",
       "caption_px": 96,
       "caption_lines": [
         "Le texte arabe",
@@ -67,15 +67,15 @@
     {
       "source": {
         "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/64/57/15/6457159f-88b1-5485-fffe-b11c689b5c29/MM-baseline-fr-iphone-04-adhkar.png/1290x2796bb.jpg",
-        "sha256": "0e4168faee17c781d0845ec01f7658df2668337b5a3c176f9be4adddc320f09c"
+        "sha256": "18f742ae99a3f2e01cbc5cbe38003c30a76b4e49811f3d5a19b8aadbbe162920"
       },
       "duration_s": 2.4,
       "text": "Retrouve ta place\npour continuer",
       "crop": [
-        0.06,
-        0.27,
-        0.94,
-        0.96
+        0.24,
+        0.75,
+        0.76,
+        0.89
       ],
       "caption_band": "top",
       "caption_px": 96,
@@ -88,17 +88,17 @@
     {
       "source": {
         "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/ad/f8/65adf8bd-5072-3873-c2a7-d42f2be4765b/MM-baseline-fr-iphone-05-personal-practice.png/1290x2796bb.jpg",
-        "sha256": "bedfdd4807d47aa91fede298766ad4250a570b17874ceb146ddd25385769037b"
+        "sha256": "1a8ce6a2e0f4c358176df59c6b33c1416690591b4d4829b481ab80f45f132edf"
       },
       "duration_s": 2.2,
       "text": "Ajoute une pratique\npersonnelle",
       "crop": [
-        0.06,
-        0.27,
-        0.94,
-        0.96
+        0.2,
+        0.516,
+        0.8,
+        0.653
       ],
-      "caption_band": "top",
+      "caption_band": "bottom",
       "caption_px": 80,
       "caption_lines": [
         "Ajoute une pratique",
@@ -114,9 +114,9 @@
       "duration_s": 2.0,
       "text": "Avec un peu\nde compagnie",
       "crop": [
-        0.1,
+        0.21,
         0.55,
-        0.9,
+        0.8,
         0.815
       ],
       "caption_band": "bottom",

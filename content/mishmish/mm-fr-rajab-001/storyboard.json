@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "app": "mishmish",
+  "id": "mm-fr-rajab-001",
+  "lang": "fr",
+  "transition": "cut",
+  "notes": "Task prop:mm:fr-010-rajab-video-storyboard:2026-12-08. French TikTok for @mishmish548, slot Thu 10 Dec 2026 12:30 Brussels (11:30Z), 1 Rajab 1448 (EV1 eventStart 2026-12-09T21:00Z). Rajab is context only: no caption claims a Hijri calendar or a Rajab feature in the app. ID is mm-fr-rajab-001, NOT mm-fr-010: mm-fr-010 (winter Asr) is already committed on operator/content-render-r8-mm-2026-12-08 (OPERATOR_LOG 8 Dec 19:00), so reusing it would overwrite that clip. App claims (shots 2-5) restate sentences of the live FR 1.0.4 description (itunes lookup country=fr, checked 2026-12-09, all quoted in _claims). Images and crops are the mm-fr-stills-001 frame-0N.json crops (r2, 8 Dec) as committed on operator/pages @1eb5d74; the PASSED record.json of prop:mm:review:fr-stills-001-carousel916-r3 was NOT available to the writing session, so the follow-up on the r8 base must replace any crop that differs from that record before rendering. Caption widths estimated from Noto Sans Bold advances (hook line 2 fits only at 80 px); the contact sheet decides. No gratuit/free/price/quotidien/chaque jour. Not yet rendered, not yet seen.",
+  "brand": {
+    "bg": "#1c1917",
+    "accent": "#c2410c"
+  },
+  "shots": [
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/8b/f4/5d8bf444-295d-03be-b09b-9e408a0e3757/MM-baseline-fr-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "crop": [0.2, 0.4, 0.795, 0.8275],
+      "duration": 2.2,
+      "text": "Rajab est là.\nRamadan dans 2 mois",
+      "caption_band": "top",
+      "hook_visual": "blur",
+      "notes": "Hook over the blurred companion room (mm-fr-stills-001 frame-01 crop). Calendar context, no app claim."
+    },
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2d/e0/bb/2de0bb75-2504-65da-59a8-37a80f8f72fc/MM-baseline-fr-iphone-01-prayer-times.png/1290x2796bb.jpg",
+      "crop": [0.195, 0.385, 0.797, 0.85],
+      "duration": 2.2,
+      "text": "Les horaires de\nprière de ton lieu",
+      "caption_band": "top",
+      "notes": "Prayer-times card (frame-02 crop; starts below the 'Bruxelles · 2 Rabi' ath-Thani 1448 H' row, so no Hijri date shows)."
+    },
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2d/e0/bb/2de0bb75-2504-65da-59a8-37a80f8f72fc/MM-baseline-fr-iphone-01-prayer-times.png/1290x2796bb.jpg",
+      "crop": [0.195, 0.587, 0.8, 0.694],
+      "duration": 2.0,
+      "text": "Note tes prières",
+      "caption_band": "top",
+      "notes": "Fajr / Dhuhr 'Priée' rows (frame-04 crop)."
+    },
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/c6/53/84c65376-e4e6-03d9-6f6e-128d7969345e/MM-baseline-fr-iphone-06-insights.png/1290x2796bb.jpg",
+      "crop": [0.155, 0.357, 0.785, 0.4975],
+      "duration": 2.2,
+      "text": "Reprends tes\ncinq prières",
+      "caption_band": "top",
+      "notes": "'Tes sept derniers jours' card (frame-03 crop). Call to action backed by 'Suis tes cinq prières quotidiennes'."
+    },
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/8b/f4/5d8bf444-295d-03be-b09b-9e408a0e3757/MM-baseline-fr-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "crop": [0.198, 0.55, 0.81, 0.815],
+      "duration": 2.0,
+      "text": "Avec un petit chat\nà tes côtés",
+      "caption_band": "top",
+      "notes": "Floor and cat of the companion room (frame-05 crop). Caption band top so it does not cover the cat."
+    }
+  ],
+  "end_card": {
+    "app_name": "MishMish",
+    "store_line": "Appli avec abonnement\nApp Store et Google Play",
+    "duration": 2.8
+  },
+  "music": null,
+  "_claims": {
+    "shot1": "none (Rajab / Ramadan calendar context; Ramadan 1448 expected ~8 Feb 2027 per OPERATOR_LOG 8 Dec)",
+    "shot2": "« Consulte les horaires de prière de ton lieu, reçois une alerte à l’heure de chaque adhan, trouve la qibla et garde le fil de tes adhkar, avec un petit chat à tes côtés. »",
+    "shot3": "« Choisis tes alertes à l'heure de la prière, note tes prières et retrouve ton calendrier et ton historique. »",
+    "shot4": "« Suis tes cinq prières quotidiennes, avec un peu de compagnie. » ('quotidiennes' dropped: deny-list)",
+    "shot5": "« … garde le fil de tes adhkar, avec un petit chat à tes côtés. »",
+    "end_card": "« MishMish Pro est un abonnement facultatif à renouvellement automatique. » + Play: 'New accounts may require a MishMish Pro subscription'"
+  },
+  "_tracking": {
+    "ct": "mm-fr-rajab-001-tt",
+    "src": "mm-fr-rajab-001-tt",
+    "link": "https://apps.apple.com/fr/app/apple-store/id6788795610?pt={PROVIDER_TOKEN}&ct=mm-fr-rajab-001-tt&mt=8",
+    "play": "https://play.google.com/store/apps/details?id=com.sahar.app&hl=fr&utm_source=tiktok&utm_medium=social&utm_campaign=mm-fr-rajab-001&utm_content=mm-fr-rajab-001-tt",
+    "account": "tiktok:@mishmish548"
+  }
+}

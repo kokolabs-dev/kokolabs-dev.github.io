@@ -109,6 +109,55 @@ say free/مجاني, any daily-use wording (كل يوم, يومي/يومية/ي�
 outcome words; it is checked before anything is rendered. Unchanged sets (same file hashes) are not
 re-encoded. Review stills by looking at the contact sheet, as for clips.
 
+## Photo carousels (carousel mode, r9)
+
+A TikTok / Instagram photo carousel is a folder `content/<app>/carousel-<name>/` holding one
+`carousel.json`. Rendered on a push to `operator/content-**` or `operator/*carousel*` branches (or a
+manual run) by the same workflow and script:
+
+```json
+{
+  "schema": 1, "app": "cleanstreak", "id": "cs-ar-c01", "lang": "ar",
+  "notes": "sources, angle, what the review should check",
+  "brand": { "bg": "#1c1917", "accent": "#c2410c", "text": "#ffffff", "muted": "#a8a29e" },
+  "slides": [                                  // 1 to 9 slides; the end card is added as the last one
+    { "image": "https://is1-ssl.mzstatic.com/.../1290x2796bb.jpg",
+      "crop": [0.0, 0.065, 1.0, 0.88],         // as for shots; REQUIRED for mzstatic.com
+      "text": "تابع المدة\nمنذ توقفك",          // required on slide 1 (the hook); max 2 lines, 96/88/80 px
+      "caption_band": "top",                   // top (y 220-620) | bottom (y 1000-1440), solid brand.bg
+      "hook_visual": "blur" },                 // slide 1 only: blur (default) | sharp (text-free crop only)
+    { "image": "/content/cleanstreak/screens/x.png", "text": "...", "caption_band": "bottom" },
+    { "text": "..." }                          // text slide: no image, caption centred in the safe area
+  ],
+  "end_card": { "app_name": "CleanStreak", "store_line": "يلزم اشتراك للمستخدمين الجدد", "url_line": "" }
+}
+```
+
+Output, committed back to the branch: `media/<app>/<id>/slide-01.jpg` … `slide-NN.jpg` (1080x1920,
+baseline JPEG, RGB, quality 90, under 20 MB; the end card is the last slide) and `record.json`. Every
+run also writes `posters/<app>-<id>.contact.png` (every slide at half size, labelled `slide 1 (hook)`
+… `slide N (end card)`) and full-size previews `posters/<app>-<id>-slide-NN.jpg`, published to
+`operator/ci-results`. After integration into `operator/pages` the slides are at
+`https://kokolabs-dev.github.io/media/<app>/<id>/slide-NN.jpg`.
+
+Look and rules are renderer 2's, held still: crop first, then the image with `contain` on solid
+`brand.bg` beside a solid caption band, all inside the video safe area (60 left, 140 right, 220 top,
+480 bottom); captions white Noto Sans Bold / Noto Sans Arabic Bold with a 6 px black outline and soft
+shadow, shaped with Pillow + raqm (fails closed without raqm). Slide 1's image is blurred unless
+`hook_visual` is `sharp`, so only the hook caption is readable. The end card is the video end card
+(app name, orange bar, store line) and passes the same end-card guard (subscription word for `lang`
+from `END_CARD_SUBSCRIPTION_WORDS`, never free / gratuit / مجاني). Slide captions pass the still truth
+guard (no free, daily-use or health wording). Known keys only (`_` keys ignored); `duration`,
+`transition` and `music` are video keys and are refused. At most 10 slides in total.
+`·` (U+00B7) and `…` (U+2026) in Arabic lines: Noto Sans Arabic lacks them, which would push the whole
+line into DejaVu Sans Bold (see above). Carousel mode replaces them, in Arabic lines only, by the first
+substitute the Arabic font has (`·` → `•`, `∙` or `،`; `…` → `...`), lists every replacement in
+`record.json` (`glyph_substitutions`) and as a warning in the run summary, and keeps the whole-line
+fallback only when no substitute is covered. Better still: write `،` or a line break in the first place.
+`_hold` works as for storyboards: a held carousel is schema-checked only, never rendered, gets no
+contact sheet and does not fail the run. Review every carousel on its contact sheet by
+[REVIEW-RULE.md](REVIEW-RULE.md): the `slide 1 (hook)` cell is judged as the hook cell.
+
 ## Holding a storyboard out of the render set (`_hold`)
 
 `"_hold": "<reason>"` at the top level takes a storyboard out of the render set without deleting it:

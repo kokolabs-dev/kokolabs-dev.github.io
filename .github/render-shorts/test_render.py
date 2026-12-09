@@ -7,7 +7,9 @@ from __future__ import annotations
 
 import copy
 import json
+import os
 import pathlib
+import shutil
 import sys
 import tempfile
 import unittest
@@ -336,6 +338,348 @@ class Carousel916Test(unittest.TestCase):
                     self.assertEqual(colours and [c for _, c in colours], [bg])
             rec = render.save_still(im, work / "frame-01-carousel916.jpg", self.SIZE)
             self.assertEqual((rec["format"], rec["width"], rec["height"]), ("JPEG", 1080, 1920))
+
+
+def _raqm_text():
+    """An RtlText as on the render-shorts runner (Pillow + raqm + Noto fonts), or None."""
+    if not _pillow() or not render.pillow_raqm_available():
+        return None
+    try:
+        font = render.find_font(True, None)
+    except Exception:
+        return None
+    return render.make_rtl_text(font, "ar")
+
+
+CAROUSEL_AR = {
+    "schema": 1, "app": "cleanstreak", "id": "cs-test-c01", "lang": "ar",
+    "brand": {"bg": "#1c1917", "accent": "#c2410c", "text": "#ffffff", "muted": "#a8a29e"},
+    "slides": [
+        {"image": "shot.png", "crop": [0.0, 0.065, 1.0, 0.88], "text": "تابع المدة\nمنذ توقفك"},
+        {"image": "shot.png", "crop": [0.0, 0.065, 1.0, 0.88], "text": "احتفل بإنجازاتك", "caption_band": "bottom"},
+        {"text": "خطوة · خطوة"},
+    ],
+    "end_card": {"app_name": "CleanStreak", "store_line": "يلزم اشتراك للمستخدمين الجدد"},
+}
+
+
+def write_carousel(repo: pathlib.Path, data: dict, folder: str = "carousel-test", app: str = "cleanstreak"):
+    d = repo / "content" / app / folder
+    d.mkdir(parents=True, exist_ok=True)
+    p = d / "carousel.json"
+    p.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
+    return p
+
+
+class CarouselValidateTest(unittest.TestCase):
+    """Carousel mode (r9): schema, guards and layout. Stdlib only, no Pillow needed."""
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.repo = pathlib.Path(self.tmp.name)
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def check(self, data, **kw):
+        return render.validate_carousel(write_carousel(self.repo, data, **kw), self.repo)
+
+    def variant(self, **top):
+        c = copy.deepcopy(CAROUSEL_AR)
+        c.update(top)
+        return c
+
+    def test_ok(self):
+        spec, sha = self.check(copy.deepcopy(CAROUSEL_AR))
+        self.assertEqual(len(spec["slides"]), 3)
+        self.assertEqual(len(sha), 64)
+        s1, s2, s3 = spec["slides"]
+        self.assertEqual(s1["hook_visual"], "blur")             # slide 1 image blurred by default
+        self.assertEqual(s1["band"], (220, 620))                # renderer 2 top band
+        self.assertEqual(s1["area"], (60, 650, 880, 790))       # image area below the band, in the safe area
+        self.assertEqual(s2["band"], (1000, 1440))              # renderer 2 bottom band
+        self.assertEqual(s2["area"], (60, 220, 880, 750))
+        self.assertIsNone(s2["hook_visual"])
+        self.assertIsNone(s3["area"])                           # text slide: caption centred in the safe area
+        self.assertEqual(s3["band"], (220, 1440))
+        self.assertEqual(spec["end"]["name"], ["CleanStreak"])
+
+    def test_names_and_safe_area(self):
+        self.assertEqual(render.carousel_slide_name(1), "slide-01.jpg")
+        self.assertEqual(render.carousel_slide_name(10), "slide-10.jpg")
+        self.assertEqual(render.SAFE_RECT, (60, 220, 940, 1440))
+        self.assertTrue(render.rect_inside((60, 220, 940, 1440)))
+        self.assertFalse(render.rect_inside((59, 300, 900, 400)))
+        self.assertFalse(render.rect_inside((100, 300, 941, 400)))   # under the right-hand buttons
+        self.assertFalse(render.rect_inside((100, 1300, 900, 1441)))  # under the bottom caption bar
+
+    def test_image_only_slide_uses_whole_safe_area(self):
+        c = copy.deepcopy(CAROUSEL_AR)
+        c["slides"].append({"image": "shot.png"})
+        spec, _ = self.check(c)
+        self.assertEqual(spec["slides"][3]["area"], (60, 220, 880, 1220))
+        self.assertIsNone(spec["slides"][3]["band"])
+
+    def test_end_card_subscription_guard(self):
+        c = self.variant(end_card={"app_name": "CleanStreak", "store_line": "على آب ستور"})
+        with self.assertRaisesRegex(render.StoryboardError, "must mention the subscription"):
+            self.check(c)
+        c = self.variant(end_card={"app_name": "CleanStreak", "store_line": "تطبيق مجاني باشتراك"})
+        with self.assertRaisesRegex(render.StoryboardError, "must not say"):
+            self.check(c)
+        c = self.variant(lang="de", end_card={"app_name": "CleanStreak", "store_line": "Abo-App"})
+        with self.assertRaisesRegex(render.StoryboardError, "no subscription word known"):
+            self.check(c)
+        c = self.variant()
+        del c["end_card"]
+        with self.assertRaisesRegex(render.StoryboardError, "end_card is required"):
+            self.check(c)
+
+    def test_french_carousel(self):
+        c = self.variant(app="mishmish", id="mm-test-c01", lang="fr",
+                         end_card={"app_name": "MishMish", "store_line": "Appli avec abonnement"})
+        c["slides"] = [{"text": "Tu rates Fajr ?"}]
+        spec, _ = self.check(c, app="mishmish")
+        self.assertEqual(spec["lang"], "fr")
+
+    def test_caption_truth_guard(self):
+        for text in ("تطبيق مجاني", "تمارين يومية", "صحتك أفضل"):
+            c = copy.deepcopy(CAROUSEL_AR)
+            c["slides"][1]["text"] = text
+            with self.subTest(text=text), self.assertRaisesRegex(render.StoryboardError, "truth guard"):
+                self.check(c)
+
+    def test_slide_count(self):
+        c = copy.deepcopy(CAROUSEL_AR)
+        c["slides"] = [{"text": f"خطوة {k}"} for k in range(10)]  # 10 + end card = 11
+        with self.assertRaisesRegex(render.StoryboardError, "1 to 9 slides"):
+            self.check(c)
+        c["slides"] = c["slides"][:9]  # 9 + end card = 10
+        spec, _ = self.check(c)
+        self.assertEqual(len(spec["slides"]), 9)
+        c["slides"] = []
+        with self.assertRaisesRegex(render.StoryboardError, "1 to 9 slides"):
+            self.check(c)
+
+    def test_slide_rules(self):
+        cases = [
+            ({"image": "shot.png"}, 0, "slide 1 carries the hook"),
+            ({"notes": "nothing"}, 1, "needs an image, a text or both"),
+            ({"image": "https://is1-ssl.mzstatic.com/x/1290x2796bb.jpg", "text": "تابع"}, 1, "crop is required"),
+            ({"image": "shot.png", "text": "تابع", "hook_visual": "sharp"}, 1, "only allowed on slide 1"),
+            ({"text": "تابع", "crop": [0, 0, 1, 1]}, 1, "crop needs an image"),
+            ({"text": "تابع", "hook_visual": "blur"}, 0, "hook_visual needs an image"),
+            ({"image": "shot.png", "text": "تابع", "hook_visual": "soft"}, 0, "blur"),
+            ({"image": "shot.png", "text": "تابع", "caption_band": "middle"}, 1, "top or bottom"),
+            ({"image": "shot.png", "text": "تابع", "duration": 2.0}, 1, "unknown key"),
+            ({"image": "shot.png", "text": "تابع", "crop": [0.5, 0, 0.52, 1]}, 1, "0.05 apart"),
+        ]
+        for slide, idx, msg in cases:
+            c = copy.deepcopy(CAROUSEL_AR)
+            c["slides"][idx] = slide
+            with self.subTest(slide=slide), self.assertRaisesRegex(render.StoryboardError, msg):
+                self.check(c)
+
+    def test_sharp_hook_and_text_hook(self):
+        c = copy.deepcopy(CAROUSEL_AR)
+        c["slides"][0]["hook_visual"] = "sharp"
+        self.assertEqual(self.check(c)[0]["slides"][0]["hook_visual"], "sharp")
+        c["slides"][0] = {"text": "تابع المدة"}
+        self.assertIsNone(self.check(c)[0]["slides"][0]["hook_visual"])
+
+    def test_folder_id_and_keys(self):
+        with self.assertRaisesRegex(render.StoryboardError, "content/<app>/carousel-"):
+            self.check(copy.deepcopy(CAROUSEL_AR), folder="cs-test-c01")
+        with self.assertRaisesRegex(render.StoryboardError, "does not match its folder"):
+            self.check(copy.deepcopy(CAROUSEL_AR), app="mishmish")
+        with self.assertRaisesRegex(render.StoryboardError, "reserved"):
+            self.check(self.variant(id="stills"))
+        with self.assertRaisesRegex(render.StoryboardError, "unknown key"):
+            self.check(self.variant(shots=[]))
+        with self.assertRaisesRegex(render.StoryboardError, "schema"):
+            self.check(self.variant(schema=2))
+        self.check(self.variant(_hold="claim check pending", _tracking={"ct": "x"}))  # _ keys ignored
+
+    def test_hold(self):
+        c = self.variant(_hold="claim check pending")
+        self.assertEqual(render.hold_reason(c), "claim check pending")
+        with self.assertRaisesRegex(render.StoryboardError, "_hold"):
+            render.hold_reason(self.variant(_hold=""))
+
+    def test_every_repo_carousel_is_valid_or_held(self):
+        for p in sorted((REPO / "content").rglob(render.CAROUSEL_FILE)):
+            with self.subTest(carousel=p.relative_to(REPO).as_posix()):
+                c = json.loads(p.read_text(encoding="utf-8"))
+                if render.hold_reason(c):
+                    continue
+                render.validate_carousel(p, REPO)
+
+
+class GlyphSubstituteTest(unittest.TestCase):
+    """The README's U+00B7 fallback: Arabic lines get a punctuation substitute the Arabic font has."""
+
+    def has_except(self, *missing):
+        return lambda ch: ch not in missing
+
+    def test_middle_dot_becomes_bullet(self):
+        text, subs = render.substitute_glyphs("خطوة · خطوة", self.has_except("·"))
+        self.assertEqual(text, "خطوة • خطوة")
+        self.assertEqual(subs, [{"line": 1, "from": "U+00B7", "to": "U+2022"}])
+
+    def test_next_substitute_when_bullet_missing(self):
+        text, _ = render.substitute_glyphs("خطوة · خطوة", self.has_except("·", "•"))
+        self.assertEqual(text, "خطوة ∙ خطوة")
+        text, _ = render.substitute_glyphs("خطوة · خطوة", self.has_except("·", "•", "∙"))
+        self.assertEqual(text, "خطوة ، خطوة")
+
+    def test_no_covered_substitute_keeps_text(self):
+        text, subs = render.substitute_glyphs("خطوة · خطوة",
+                                              self.has_except("·", "•", "∙", "،"))
+        self.assertEqual((text, subs), ("خطوة · خطوة", []))
+
+    def test_latin_lines_and_covered_fonts_untouched(self):
+        line = "App Store · subscription"
+        self.assertEqual(render.substitute_glyphs(line, self.has_except("·")), (line, []))
+        self.assertEqual(render.substitute_glyphs("خطوة · خطوة", lambda ch: True), ("خطوة · خطوة", []))
+
+    def test_per_line_and_ellipsis(self):
+        text, subs = render.substitute_glyphs("CleanStreak · app\nانتظر…", self.has_except("·", "…"))
+        self.assertEqual(text, "CleanStreak · app\nانتظر...")
+        self.assertEqual(subs, [{"line": 2, "from": "U+2026", "to": "U+002E U+002E U+002E"}])
+
+
+class CarouselRenderTest(unittest.TestCase):
+    """Full carousel render with Pillow + raqm and the Noto fonts (as on the render-shorts runner).
+    Skipped without them. With CAROUSEL_SELFTEST_POSTERS set (the workflow sets it to the report's
+    posters/ folder), the contact sheet is also written there as selftest-carousel.contact.png so the
+    layout can be looked at on ci-results."""
+
+    def setUp(self):
+        self.rt = _raqm_text()
+        if self.rt is None:
+            self.skipTest("needs Pillow with raqm and an Arabic font")
+        from PIL import Image, ImageDraw
+        self.Image = Image
+        self.tmp = tempfile.TemporaryDirectory()
+        self.repo = pathlib.Path(self.tmp.name) / "repo"
+        self.work = pathlib.Path(self.tmp.name) / "work"
+        self.posters = pathlib.Path(self.tmp.name) / "posters"
+        for p in (self.work, self.posters):
+            p.mkdir(parents=True)
+        self.path = write_carousel(self.repo, copy.deepcopy(CAROUSEL_AR))
+        src = Image.new("RGB", (1290, 2796), (226, 232, 240))  # a text-free synthetic "screen"
+        d = ImageDraw.Draw(src)
+        d.rounded_rectangle((120, 600, 1170, 1400), radius=60, fill=(30, 64, 175))
+        d.ellipse((445, 1600, 845, 2000), fill=(194, 65, 12))
+        src.save(self.path.parent / "shot.png")
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def render_it(self, force=False):
+        return render.render_carousel(self.path, self.repo, self.work, force, None, "test", self.posters)
+
+    def test_render_outputs(self):
+        r = self.render_it()
+        self.assertEqual(r["status"], "rendered")
+        self.assertEqual(r["files"], ["slide-01.jpg", "slide-02.jpg", "slide-03.jpg", "slide-04.jpg"])
+        out = self.repo / "media" / "cleanstreak" / "cs-test-c01"
+        bg = render.hex_rgb(CAROUSEL_AR["brand"]["bg"])
+        from PIL import ImageChops
+        for n in r["files"]:
+            with self.subTest(slide=n), self.Image.open(out / n) as im:
+                self.assertEqual((im.format, im.mode, im.size), ("JPEG", "RGB", (1080, 1920)))
+                self.assertFalse(im.info.get("progressive") or im.info.get("progression"))
+                # Outside the safe area only brand.bg (16 px margin for JPEG blocks, small tolerance).
+                solid = self.Image.new("RGB", (1080, 1920), bg)
+                for region in ((0, 0, 1080, 204), (956, 0, 1080, 1920), (0, 1456, 1080, 1920), (0, 0, 44, 1920)):
+                    diff = ImageChops.difference(im.crop(region), solid.crop(region)).getextrema()
+                    self.assertLessEqual(max(hi for _, hi in diff), 10, (n, region))
+        rec = json.loads((out / "record.json").read_text(encoding="utf-8"))
+        self.assertEqual(rec["renderer_version"], render.CAROUSEL_RENDERER_VERSION)
+        self.assertEqual(rec["end_card"]["file"], "slide-04.jpg")
+        self.assertEqual(rec["slides"][0]["hook_visual"], "blur")
+        self.assertIn(rec["slides"][0]["caption_px"], render.CAPTION_SIZES)
+        # U+00B7 handling: replaced by a substitute the Arabic font has, or (if none) left for the
+        # whole-line DejaVu fallback; never silently dropped.
+        drawn = rec["slides"][2]["text_drawn"]
+        if rec["glyph_substitutions"]:
+            self.assertNotIn("·", drawn)
+            self.assertEqual(rec["glyph_substitutions"][0]["where"], "slides[2].text")
+        else:
+            self.assertIn("·", drawn)
+        sheet = self.posters / "cleanstreak-cs-test-c01.contact.png"
+        with self.Image.open(sheet) as im:
+            self.assertEqual(im.size, (16 + 4 * (540 + 16), 16 + 44 + 960 + 16))
+        for n in r["files"]:
+            self.assertTrue((self.posters / f"cleanstreak-cs-test-c01-{n}").is_file())
+        target = os.environ.get("CAROUSEL_SELFTEST_POSTERS")
+        if target:
+            pathlib.Path(target).mkdir(parents=True, exist_ok=True)
+            shutil.copyfile(sheet, pathlib.Path(target) / "selftest-carousel.contact.png")
+
+        # Unchanged carousel: not re-encoded, contact sheet still written.
+        sheet.unlink()
+        before = (out / "slide-01.jpg").stat().st_mtime_ns
+        r2 = self.render_it()
+        self.assertEqual(r2["status"], "unchanged")
+        self.assertTrue(sheet.is_file())
+        self.assertEqual((out / "slide-01.jpg").stat().st_mtime_ns, before)
+
+    def test_removed_slide_disappears(self):
+        self.render_it()
+        c = copy.deepcopy(CAROUSEL_AR)
+        c["slides"] = c["slides"][:1]
+        self.path.write_text(json.dumps(c, ensure_ascii=False), encoding="utf-8")
+        r = self.render_it()
+        out = self.repo / "media" / "cleanstreak" / "cs-test-c01"
+        self.assertEqual(sorted(p.name for p in out.glob("slide-*.jpg")), ["slide-01.jpg", "slide-02.jpg"])
+        self.assertEqual(r["files"], ["slide-01.jpg", "slide-02.jpg"])
+
+    def test_too_long_caption_is_refused(self):
+        c = copy.deepcopy(CAROUSEL_AR)
+        c["slides"][1]["text"] = "تابع المدة منذ توقفك واحتفل بإنجازاتك خطوة بخطوة مع تمارين عملية وكتب ومدرب"
+        self.path.write_text(json.dumps(c, ensure_ascii=False), encoding="utf-8")
+        with self.assertRaisesRegex(render.StoryboardError, "does not fit"):
+            self.render_it()
+
+
+@unittest.skipUnless(shutil.which("ffmpeg"), "needs ffmpeg (main() probes drawtext)")
+class CarouselMainTest(unittest.TestCase):
+    """render.main() picks up carousels, renders them and lists them in body.md / report.json;
+    a held carousel is schema-checked only."""
+
+    def test_main(self):
+        if _raqm_text() is None:
+            self.skipTest("needs Pillow with raqm and an Arabic font")
+        from PIL import Image
+        with tempfile.TemporaryDirectory() as tmp:
+            root = pathlib.Path(tmp)
+            repo, work, report = root / "repo", root / "work", root / "report"
+            p = write_carousel(repo, copy.deepcopy(CAROUSEL_AR))
+            Image.new("RGB", (1290, 2796), (226, 232, 240)).save(p.parent / "shot.png")
+            held = copy.deepcopy(CAROUSEL_AR)
+            held.update(id="cs-test-c02", _hold="claim check pending")
+            write_carousel(repo, held, folder="carousel-held")
+            argv = sys.argv
+            sys.argv = ["render.py", "--repo", str(repo), "--work", str(work), "--report", str(report),
+                        "--branch", "operator/test"]
+            try:
+                rc = render.main()
+            finally:
+                sys.argv = argv
+            self.assertEqual(rc, 0)
+            rep = json.loads((report / "report.json").read_text(encoding="utf-8"))
+            by_id = {r.get("id") or r["storyboard"]: r for r in rep["results"]}
+            self.assertEqual(by_id["cs-test-c01"]["status"], "rendered")
+            heldr = by_id["content/cleanstreak/carousel-held/carousel.json"]
+            self.assertEqual((heldr["status"], heldr["schema_check"]), ("held", "ok"))
+            self.assertFalse((repo / "media" / "cleanstreak" / "cs-test-c02").exists())
+            self.assertTrue((report / "posters" / "cleanstreak-cs-test-c01.contact.png").is_file())
+            self.assertFalse((report / "posters" / "cleanstreak-cs-test-c02.contact.png").exists())
+            body = (report / "body.md").read_text(encoding="utf-8")
+            self.assertIn("4 slides (end card last)", body)
+            self.assertIn("held, not rendered", body)
 
 
 if __name__ == "__main__":

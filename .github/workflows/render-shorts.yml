@@ -18,6 +18,8 @@ on:
   push:
     branches:
       - 'operator/content-**'
+      # carousel mode (r9): renderer branches and carousel content branches whose name has "carousel"
+      - 'operator/*carousel*'
   workflow_dispatch:
     inputs:
       force:
@@ -69,6 +71,21 @@ jobs:
           ffmpeg -hide_banner -version | head -n 1
           python3 -I -c "from PIL import features, __version__ as v; print('Pillow', v, 'raqm:', features.check('raqm'))" || true
 
+      - name: Run renderer tests
+        id: tests
+        # Unit tests incl. the full carousel render with Pillow + raqm (as on this runner). The run keeps
+        # rendering when a test fails, but the last step then fails the job. The self-test carousel's
+        # contact sheet goes to posters/ (published to ci-results) so its layout can be looked at.
+        env:
+          CAROUSEL_SELFTEST_POSTERS: ${{ runner.temp }}/render-shorts-out/posters
+        run: |
+          set +e
+          mkdir -p "$OUT/posters" "$WORK"
+          python3 -I -m unittest discover -s .github/render-shorts -p "test_*.py" -v > "$OUT/tests.log" 2>&1
+          rc=$?
+          tail -n 60 "$OUT/tests.log"
+          echo "rc=$rc" >> "$GITHUB_OUTPUT"
+
       - name: Render storyboards
         id: render
         env:
@@ -90,6 +107,7 @@ jobs:
           BRANCH: ${{ github.ref_name }}
           SHA: ${{ github.sha }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}/attempts/${{ github.run_attempt }}
+          TESTS_RC: ${{ steps.tests.outputs.rc }}
         run: |
           mkdir -p "$OUT"
           {
@@ -99,8 +117,21 @@ jobs:
             echo "- Storyboard commit: \`$SHA\` (the rendered media are committed on top of it)"
             echo "- Run: $RUN_URL"
             echo "- Time (UTC): $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+            if [ "${TESTS_RC:-}" = "0" ]; then echo "- Renderer tests: passed"; else echo "- Renderer tests: **FAILED or not run** (exit code '${TESTS_RC:-none}')"; fi
             echo
             if [ -f "$OUT/body.md" ]; then cat "$OUT/body.md"; else echo "## No render output (setup failed before the renderer ran; see the run log)"; fi
+            if [ -f "$OUT/tests.log" ]; then
+              echo
+              echo "## Renderer tests (last 40 lines)"
+              echo
+              echo '```'
+              tail -n 40 "$OUT/tests.log"
+              echo '```'
+              if [ -f "$OUT/posters/selftest-carousel.contact.png" ]; then
+                echo
+                echo "Carousel self-test contact sheet (synthetic screen, not for posting): [posters/selftest-carousel.contact.png](posters/selftest-carousel.contact.png)"
+              fi
+            fi
           } > "$OUT/summary.md"
           cat "$OUT/summary.md" >> "$GITHUB_STEP_SUMMARY"
 
@@ -186,8 +217,8 @@ jobs:
           done
           exit 1
 
-      - name: Fail if any storyboard failed
-        if: ${{ steps.render.outputs.rc != '0' }}
+      - name: Fail if any storyboard failed or a renderer test failed
+        if: ${{ steps.render.outputs.rc != '0' || steps.tests.outputs.rc != '0' }}
         run: |
-          echo "renderer exit code: ${{ steps.render.outputs.rc }} (see summary)"
+          echo "renderer exit code: ${{ steps.render.outputs.rc }}, tests exit code: ${{ steps.tests.outputs.rc }} (see summary)"
           exit 1

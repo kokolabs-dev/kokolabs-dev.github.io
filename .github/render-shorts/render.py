@@ -30,6 +30,13 @@ stills under media/<app>/stills/<set id>/ in the sizes it lists: PNG at 1290x279
 contact sheet and JPEG previews in <report>/posters/. Needs Pillow with raqm. See
 "still images" below and content/README.md.
 
+Carousel mode (r9): every content/<app>/carousel-<name>/carousel.json becomes TikTok / Instagram
+photo-carousel slides media/<app>/<id>/slide-NN.jpg (1080x1920 baseline JPEG; the end card is the
+last slide) plus record.json, a contact sheet <report>/posters/<app>-<id>.contact.png and full-size
+previews. Same look as a renderer 2 video frame (crop, solid caption band, safe area, outlined
+captions shaped with Pillow + raqm, end-card subscription guard). Needs Pillow with raqm. See
+"photo carousels" below and content/README.md.
+
 Usage:
   python3 -I render.py --repo <repo root> --work <temp dir> --report <dir>
                        [--branch <name>] [--force] [--only <storyboard id>]
@@ -1605,6 +1612,464 @@ def render_still_set(set_path: pathlib.Path, repo: pathlib.Path, work_root: path
     return result
 
 
+# --------------------------------------------------------------------------- photo carousels (r9)
+# A carousel is content/<app>/carousel-<name>/carousel.json: 1 to 9 slides plus a required end card,
+# rendered as TikTok / Instagram photo-carousel slides (the 10-slide story and before/after formats):
+#   media/<app>/<id>/slide-01.jpg ... slide-NN.jpg  1080x1920 baseline JPEG (RGB, quality 90, <= 20 MB);
+#                                                   the end card is the last slide
+#   media/<app>/<id>/record.json                    render record (hash, sources, captions, fonts)
+#   <report>/posters/<app>-<id>.contact.png         contact sheet: every slide at half size, labelled
+#   <report>/posters/<app>-<id>-slide-NN.jpg        full-size previews (published to ci-results)
+# Layout = a renderer 2 video frame, held: the cropped source with `contain` on solid brand.bg in the
+# image area beside a solid brand.bg caption band (top y 220-620 or bottom y 1000-1440), everything
+# inside the video safe area (60 left, 140 right, 220 top, 480 bottom). A slide without an image is
+# a text slide (caption centred in the safe area). Captions: white bold, 6 px black outline, soft
+# shadow, max 2 lines measured in pixels at 96 -> 88 -> 80 px, never smaller, shaped with Pillow + raqm
+# (Noto Sans Arabic Bold for Arabic lines, Noto Sans Bold for Latin lines) like the video path.
+# Slide 1 is the hook: its image is blurred (hook_visual "blur", default) unless "sharp", so only the
+# hook caption is readable. The end card is the video end card as a still and must pass the same
+# END_CARD_SUBSCRIPTION_WORDS guard; captions pass the still truth guard. Fails closed without raqm.
+
+CAROUSEL_FILE = "carousel.json"
+CAROUSEL_DIR_PREFIX = "carousel-"
+CAROUSEL_RENDERER_VERSION = "carousel-1"
+CAROUSEL_KEYS = {"schema", "app", "id", "lang", "brand", "slides", "end_card", "notes"}
+CAROUSEL_SLIDE_KEYS = {"image", "crop", "text", "caption_band", "hook_visual", "notes"}
+CAROUSEL_END_KEYS = {"app_name", "store_line", "url_line"}
+CAROUSEL_MAX_SLIDES = 10          # end card included: Instagram's limit and the 10-slide story format
+CAROUSEL_JPEG_QUALITY = 90
+CAROUSEL_HOOK_BLUR = 24           # Gaussian radius on slide 1's image (video hook: gblur sigma 24)
+CAROUSEL_SHEET_CELL = (540, 960)  # half-size cells, as on the video contact sheet
+CAROUSEL_SHEET_COLS = 5
+CAROUSEL_RESERVED_IDS = {"stills"}  # media/<app>/stills/ belongs to still mode
+SAFE_RECT = (SAFE_L, SAFE_T, W - SAFE_R, H - SAFE_B)  # (60, 220, 940, 1440): text and images stay inside
+
+# content/README.md: Noto Sans Arabic lacks some punctuation (`·` U+00B7, `…` U+2026), and font choice
+# is per line, so an Arabic line holding one is drawn entirely in DejaVu Sans Bold, which looks out of
+# place next to the other Arabic lines. Carousel mode replaces such a character, in lines with Arabic
+# letters only, by the first substitute the Arabic font has (checked on the runner, never assumed),
+# and records every replacement. Without a covered substitute the old whole-line fallback stays.
+GLYPH_SUBSTITUTES = {
+    "·": ("•", "∙", "،"),  # middle dot -> bullet, bullet operator, Arabic comma
+    "…": ("...",),                        # ellipsis -> three full stops
+}
+
+
+def carousel_slide_name(n: int) -> str:
+    """File name of slide n (1-based): slide-01.jpg ... slide-10.jpg."""
+    return f"slide-{n:02d}.jpg"
+
+
+def rect_inside(box: tuple, rect: tuple = SAFE_RECT) -> bool:
+    x0, y0, x1, y1 = box
+    r0, s0, r1, s1 = rect
+    return r0 <= x0 and s0 <= y0 and x1 <= r1 and y1 <= s1
+
+
+def substitute_glyphs(text: str, has_char) -> tuple[str, list[dict]]:
+    """(text, replacements): in every line with right-to-left letters, each GLYPH_SUBSTITUTES character
+    the Arabic font lacks (has_char(ch) is False) becomes the first substitute whose characters it has.
+    Lines without right-to-left letters are untouched (their Latin font has the punctuation)."""
+    out, subs = [], []
+    for n, line in enumerate(text.split("\n")):
+        if RTL.search(line):
+            for ch, cands in GLYPH_SUBSTITUTES.items():
+                if ch not in line or has_char(ch):
+                    continue
+                for cand in cands:
+                    if all(has_char(c) for c in cand):
+                        line = line.replace(ch, cand)
+                        subs.append({"line": n + 1, "from": f"U+{ord(ch):04X}",
+                                     "to": " ".join(f"U+{ord(c):04X}" for c in cand)})
+                        break
+        out.append(line)
+    return "\n".join(out), subs
+
+
+def arabic_has_char(rt: RtlText):
+    """has_char(ch) for the primary Arabic font (rt.rtl_fonts[0]), using RtlText's .notdef check."""
+    path = rt.rtl_fonts[0]
+    f = rt.font(path, 48)
+    cache: dict = {}
+
+    def has(ch: str) -> bool:
+        if ch not in cache:
+            cache[ch] = rt.covers(path, f, ch)
+        return cache[ch]
+    return has
+
+
+def _brand(b) -> dict:
+    brand = dict(DEFAULT_BRAND)
+    b = b or {}
+    if not isinstance(b, dict):
+        raise StoryboardError("brand must be an object")
+    check_keys(b, set(DEFAULT_BRAND), "brand")
+    for k, v in b.items():
+        if k.startswith("_"):
+            continue
+        if not (isinstance(v, str) and HEX.match(v)):
+            raise StoryboardError(f"brand.{k} must be a #rrggbb colour")
+        brand[k] = v
+    return brand
+
+
+def validate_carousel(path: pathlib.Path, repo: pathlib.Path) -> tuple[dict, str]:
+    """(spec, sha256 of carousel.json). Raises StoryboardError with a clear message on any problem."""
+    raw = path.read_bytes()
+    try:
+        c = json.loads(raw.decode("utf-8"))
+    except (UnicodeDecodeError, json.JSONDecodeError) as exc:
+        raise StoryboardError(f"not valid UTF-8 JSON: {exc}")
+    if not isinstance(c, dict):
+        raise StoryboardError("carousel must be a JSON object")
+    check_keys(c, CAROUSEL_KEYS, "carousel")
+    if c.get("schema") != 1:
+        raise StoryboardError('"schema": 1 is required')
+    app, cid = c.get("app"), c.get("id")
+    if not (isinstance(app, str) and SLUG.match(app)):
+        raise StoryboardError("app must be a lowercase slug (a-z, 0-9, -)")
+    if not (isinstance(cid, str) and SLUG.match(cid)):
+        raise StoryboardError("id must be a lowercase slug (a-z, 0-9, -)")
+    if cid in CAROUSEL_RESERVED_IDS:
+        raise StoryboardError(f'id "{cid}" is reserved (media/<app>/{cid}/ belongs to still mode)')
+    rel = path.resolve().relative_to((repo / "content").resolve())
+    if len(rel.parts) != 3 or not rel.parts[1].startswith(CAROUSEL_DIR_PREFIX):
+        raise StoryboardError(f"a carousel must be content/<app>/{CAROUSEL_DIR_PREFIX}<name>/{CAROUSEL_FILE} "
+                              f"(got content/{rel.as_posix()})")
+    if rel.parts[0] != app:
+        raise StoryboardError(f'app "{app}" does not match its folder content/{rel.parts[0]}/')
+    lang = c.get("lang", "en")
+    if not (isinstance(lang, str) and lang):
+        raise StoryboardError("lang must be a language code such as ar, fr or en")
+    brand = _brand(c.get("brand"))
+
+    slides_in = c.get("slides")
+    if not (isinstance(slides_in, list) and 1 <= len(slides_in) <= CAROUSEL_MAX_SLIDES - 1):
+        raise StoryboardError(f"slides must be a list of 1 to {CAROUSEL_MAX_SLIDES - 1} slides "
+                              f"(the end card is added as the last slide, {CAROUSEL_MAX_SLIDES} at most)")
+    slides = []
+    for i, s in enumerate(slides_in):
+        where = f"slides[{i}]"
+        if not isinstance(s, dict):
+            raise StoryboardError(f"{where} must be an object")
+        check_keys(s, CAROUSEL_SLIDE_KEYS, where)
+        image = text_field(s.get("image"), f"{where}.image", 2000, False)
+        text = text_field(s.get("text"), f"{where}.text", 140, False)
+        if i == 0 and not text:
+            raise StoryboardError(f"{where}.text is required: slide 1 carries the hook")
+        if not image and not text:
+            raise StoryboardError(f"{where} needs an image, a text or both")
+        if text:
+            check_still_claims(text, f"{where}.text")
+        band = s.get("caption_band", "top")
+        if band not in BANDS:
+            raise StoryboardError(f"{where}.caption_band must be top or bottom")
+        hook = s.get("hook_visual")
+        if hook is not None and i != 0:
+            raise StoryboardError(f"{where}.hook_visual is only allowed on slide 1")
+        crop = s.get("crop")
+        if not image:
+            if crop is not None:
+                raise StoryboardError(f"{where}.crop needs an image")
+            if hook is not None:
+                raise StoryboardError(f"{where}.hook_visual needs an image")
+            slides.append({"image": "", "text": text, "band_name": None, "band": (SAFE_T, H - SAFE_B),
+                           "area": None, "crop": None, "hook_visual": None, "lines": [], "fs": 0})
+            continue
+        if crop is None:
+            if is_store_screenshot(image):
+                raise StoryboardError(f"{where}.crop is required for App Store screenshots (mzstatic.com): "
+                                      "[x0, y0, x1, y1], 0..1, the phone screen only, below the store headline")
+            crop = [0.0, 0.0, 1.0, 1.0]
+        if not (isinstance(crop, list) and len(crop) == 4):
+            raise StoryboardError(f"{where}.crop must be [x0, y0, x1, y1] with values 0..1")
+        x0, y0, x1, y1 = (number(v, f"{where}.crop[{k}]", 0, 1) for k, v in enumerate(crop))
+        if x1 - x0 < 0.05 or y1 - y0 < 0.05:
+            raise StoryboardError(f"{where}.crop must have x1 > x0 and y1 > y0 (at least 0.05 apart)")
+        if i == 0:
+            hook = hook or "blur"
+            if hook not in ("blur", "sharp"):
+                raise StoryboardError(f'{where}.hook_visual must be "blur" or "sharp"')
+        cap_band, area = shot_layout(bool(text), band)
+        slides.append({"image": image, "text": text, "band_name": band if text else None, "band": cap_band,
+                       "area": area, "crop": (x0, y0, x1, y1), "hook_visual": hook, "lines": [], "fs": 0})
+
+    e = c.get("end_card")
+    if not isinstance(e, dict):
+        raise StoryboardError("end_card is required (app_name, store_line): the last slide names the app "
+                              "and the subscription")
+    check_keys(e, CAROUSEL_END_KEYS, "end_card")
+    end = {
+        "name": wrap(text_field(e.get("app_name"), "end_card.app_name", 40, True), 16, 3, "end_card.app_name"),
+        "store": wrap(text_field(e.get("store_line"), "end_card.store_line", 70, True), 30, 3, "end_card.store_line"),
+        "url": wrap(text_field(e.get("url_line"), "end_card.url_line", 60, False), 34, 2, "end_card.url_line"),
+        "app_name": e.get("app_name"), "store_line": e.get("store_line"), "url_line": e.get("url_line") or "",
+    }
+    check_end_card_claims(lang, [e.get("app_name"), e.get("store_line"), e.get("url_line")])
+    spec = {"app": app, "id": cid, "lang": lang, "brand": brand, "slides": slides, "end": end}
+    return spec, sha256_bytes(raw)
+
+
+def _paste_source(canvas, img: pathlib.Path, slide: dict, brand: dict, Image) -> None:
+    """The cropped source with `contain`, centred in the slide's image area (alpha flattened on brand.bg)."""
+    from PIL import ImageFilter
+    ax, ay, aw, ah = slide["area"]
+    with Image.open(img) as opened:
+        if opened.mode in ("RGBA", "LA", "P", "PA"):
+            rgba = opened.convert("RGBA")
+            src = Image.alpha_composite(Image.new("RGBA", rgba.size, hex_rgb(brand["bg"]) + (255,)), rgba)
+            src = src.convert("RGB")
+        else:
+            src = opened.convert("RGB")
+    sw, sh = src.size
+    x0, y0, x1, y1 = slide["crop"]
+    src = src.crop((round(x0 * sw), round(y0 * sh), round(x1 * sw), round(y1 * sh)))
+    scale = min(aw / src.width, ah / src.height)
+    nw = min(aw, max(1, round(src.width * scale)))
+    nh = min(ah, max(1, round(src.height * scale)))
+    src = src.resize((nw, nh), Image.Resampling.LANCZOS)
+    if slide["hook_visual"] == "blur":  # nothing in the hook image is readable, only the hook caption
+        src = src.filter(ImageFilter.GaussianBlur(CAROUSEL_HOOK_BLUR))
+    canvas.paste(src, (ax + (aw - nw) // 2, ay + (ah - nh) // 2))
+
+
+def render_carousel_slide(slide: dict, img: pathlib.Path | None, brand: dict, rt: RtlText,
+                          work: pathlib.Path, tag: str):
+    """One content slide as an RGB 1080x1920 Pillow image."""
+    Image = rt.Image
+    canvas = Image.new("RGBA", (W, H), hex_rgb(brand["bg"]) + (255,))
+    if img is not None:
+        _paste_source(canvas, img, slide, brand, Image)
+    boxes = []
+    for it in rtl_caption_items(slide["lines"], slide["fs"], slide["band"], rt, work, tag):
+        with Image.open(it["png"]) as layer:
+            canvas.alpha_composite(layer.convert("RGBA"), (it["x"], it["y"]))
+            boxes.append((it["x"] + END_PAD, it["y"] + END_PAD,
+                          it["x"] + layer.width - END_PAD, it["y"] + layer.height - END_PAD))
+    for box in boxes:
+        if not rect_inside(box):
+            raise StoryboardError(f"slide {tag} caption at {box} leaves the safe area {SAFE_RECT}; shorten it")
+    out = canvas.convert("RGB")
+    if out.size != (W, H):
+        raise RuntimeError(f"slide {tag} is {out.size}, expected {W}x{H}")
+    return out
+
+
+def render_carousel_end(end: dict, brand: dict, rt: RtlText, work: pathlib.Path):
+    """The video end card (render_end_card_rtl: same sizes, pitches, bar and colours) as a still."""
+    Image, ImageDraw = rt.Image, rt.ImageDraw
+    canvas = Image.new("RGBA", (W, H), hex_rgb(brand["bg"]) + (255,))
+    name_fs, name_pitch = 92, 112
+    store_fs, store_pitch = 44, 62
+    url_fs, url_pitch = 36, 52
+    bar_gap, bar_h = 40, 8
+    height = (len(end["name"]) * name_pitch + bar_gap + bar_h + bar_gap
+              + len(end["store"]) * store_pitch + (20 + len(end["url"]) * url_pitch if end["url"] else 0))
+    y = (SAFE_T + (H - SAFE_B)) // 2 - height // 2
+    spans, boxes = [], []
+
+    def add(line: str, fs: int, color: str, y_top: int, png: pathlib.Path, what: str) -> None:
+        f, direction = rt.pick(line, fs, what)
+        l, t, r, b = rt.ink_box(f, line, direction)
+        if r - l > SAFE_W:
+            raise StoryboardError(f"{what} is {r - l}px wide (safe area {SAFE_W}px); shorten it")
+        base_y = y_top + f.getmetrics()[0]
+        rt.write_png(png, line, f, direction, (r - l + 2 * END_PAD, b - t + 2 * END_PAD),
+                     (END_PAD - l, END_PAD - t), hex_rgb(brand[color]))
+        x, yy = CX - (r - l) // 2 - END_PAD, base_y + t - END_PAD
+        with Image.open(png) as layer:
+            canvas.alpha_composite(layer.convert("RGBA"), (x, yy))
+        spans.append((base_y + t, base_y + b, what))
+        boxes.append((what, (x + END_PAD, base_y + t, x + END_PAD + (r - l), base_y + b)))
+
+    for li, line in enumerate(end["name"]):
+        add(line, name_fs, "text", y, work / f"end-name-{li}.png", f"end_card.app_name line {li + 1}")
+        y += name_pitch
+    y += bar_gap
+    ImageDraw.Draw(canvas).rectangle((CX - 40, y, CX + 40 - 1, y + bar_h - 1),
+                                     fill=hex_rgb(brand["accent"]) + (255,))
+    spans.append((y, y + bar_h, "end card bar"))
+    y += bar_h + bar_gap
+    for li, line in enumerate(end["store"]):
+        add(line, store_fs, "muted", y, work / f"end-store-{li}.png", f"end_card.store_line line {li + 1}")
+        y += store_pitch
+    if end["url"]:
+        y += 20
+        for li, line in enumerate(end["url"]):
+            add(line, url_fs, "muted", y, work / f"end-url-{li}.png", f"end_card.url_line line {li + 1}")
+            y += url_pitch
+    for (_, bottom, a), (top, _, b) in zip(spans, spans[1:]):
+        if bottom > top:
+            raise StoryboardError(f"end card: {a} overlaps {b}; shorten the text")
+    for what, box in boxes:
+        if not rect_inside(box):
+            raise StoryboardError(f"end card: {what} at {box} leaves the safe area {SAFE_RECT}; shorten it")
+    return canvas.convert("RGB")
+
+
+def save_carousel_slide(im, path: pathlib.Path) -> dict:
+    """Baseline JPEG, RGB, quality 90, 1080x1920, at most 20 MB (TikTok photo limit)."""
+    im = im.convert("RGB")
+    if im.size != (W, H):
+        raise RuntimeError(f"{path.name} is {im.size}, expected {W}x{H}")
+    im.save(path, format="JPEG", quality=CAROUSEL_JPEG_QUALITY, progressive=False, optimize=False)
+    n = path.stat().st_size
+    if n > STILL_MAX_OUTPUT_BYTES:
+        raise RuntimeError(f"{path.name} is {n} bytes, over the {STILL_MAX_OUTPUT_BYTES} byte limit")
+    return {"file": path.name, "format": "JPEG", "width": W, "height": H, "bytes": n}
+
+
+def write_carousel_sheet(cells: list[tuple[str, pathlib.Path]], out_png: pathlib.Path, rt: RtlText) -> None:
+    """Contact sheet: every slide in order at half size (540x960), labelled, up to 5 per row."""
+    Image, ImageDraw, ImageFont = rt.Image, rt.ImageDraw, rt.ImageFont
+    cw, ch = CAROUSEL_SHEET_CELL
+    pad, label_h = 16, 44
+    cols = max(1, min(len(cells), CAROUSEL_SHEET_COLS))
+    rows = (len(cells) + cols - 1) // cols
+    sheet = Image.new("RGB", (pad + cols * (cw + pad), pad + rows * (label_h + ch + pad)), (17, 17, 17))
+    latin = next((p for p in rt.ltr_fonts if p), None)
+    font = ImageFont.truetype(latin, 26) if latin else None
+    d = ImageDraw.Draw(sheet)
+    for k, (label, path) in enumerate(cells):
+        x = pad + (k % cols) * (cw + pad)
+        y = pad + (k // cols) * (label_h + ch + pad)
+        with Image.open(path) as im:
+            cell = im.convert("RGB").resize((cw, ch), Image.Resampling.LANCZOS)
+        if font:
+            d.text((x, y + 8), label, fill=(255, 221, 0), font=font)
+        sheet.paste(cell, (x, y + label_h))
+    out_png.parent.mkdir(parents=True, exist_ok=True)
+    sheet.save(out_png, format="PNG", optimize=True)
+    if not out_png.is_file() or out_png.stat().st_size == 0:
+        raise RuntimeError(f"contact sheet missing after render: {out_png.name}")
+
+
+def render_carousel(path: pathlib.Path, repo: pathlib.Path, work_root: pathlib.Path, force: bool,
+                    font_override: str | None, branch: str, posters: pathlib.Path) -> dict:
+    spec, sha = validate_carousel(path, repo)
+    app, cid = spec["app"], spec["id"]
+    rel = path.relative_to(repo).as_posix()
+    folder = f"media/{app}/{cid}"
+    out_dir = repo / folder
+    rec_path = out_dir / "record.json"
+    n_total = len(spec["slides"]) + 1
+    names = [carousel_slide_name(k + 1) for k in range(n_total)]
+    result = {"kind": "carousel", "app": app, "id": cid, "carousel": rel, "storyboard": rel,
+              "folder": folder, "slides": n_total}
+    warnings = []
+    screens = repo / "content" / app / "screens"
+    if screens.is_dir() and any(screens.glob("*.png")) and any(is_store_screenshot(s["image"])
+                                                               for s in spec["slides"] if s["image"]):
+        warnings.append(f"uses App Store screenshots although content/{app}/screens/ exists; prefer the clean in-app captures")
+
+    rt = make_rtl_text(find_font(True, font_override), rtl_language(spec["lang"]))
+    if rt is None:
+        raise StoryboardError("carousel mode needs Pillow with libraqm (Arabic shaping); this runner has none")
+
+    # Punctuation the Arabic font lacks (README: `·` U+00B7) -> a substitute it has, before fitting.
+    has = arabic_has_char(rt)
+    subs = []
+    for i, s in enumerate(spec["slides"]):
+        s["text_drawn"] = s["text"]
+        if s["text"]:
+            s["text_drawn"], found = substitute_glyphs(s["text"], has)
+            subs += [dict(x, where=f"slides[{i}].text") for x in found]
+    end = spec["end"]
+    for key, label in (("name", "app_name"), ("store", "store_line"), ("url", "url_line")):
+        lines = []
+        for line in end[key]:
+            line, found = substitute_glyphs(line, has)
+            lines.append(line)
+            subs += [dict(x, where=f"end_card.{label}") for x in found]
+        end[key] = lines
+    if subs:
+        warnings.append("punctuation the Arabic font lacks was replaced: "
+                        + ", ".join(f"{x['where']} {x['from']} -> {x['to']}" for x in subs))
+
+    def measure(line: str, fs: int) -> float:
+        f, direction = rt.pick(line, fs, "caption")
+        l, _, r, _ = rt.ink_box(f, line, direction)
+        return r - l
+
+    for i, s in enumerate(spec["slides"]):  # fit every caption in pixels before any download
+        if s["text_drawn"]:
+            s["fs"], s["lines"] = fit_caption(s["text_drawn"], measure, f"slides[{i}].text")
+
+    cached = False
+    if not force and rec_path.exists() and all((out_dir / n).is_file() for n in names):
+        try:
+            old = json.loads(rec_path.read_text(encoding="utf-8"))
+            cached = (old.get("carousel_sha256") == sha
+                      and old.get("renderer_version") == CAROUSEL_RENDERER_VERSION
+                      and old.get("files") == names)
+        except (ValueError, OSError):
+            cached = False
+
+    if not cached:
+        work = work_root / f"carousel-{app}-{cid}"
+        if work.exists():
+            shutil.rmtree(work)
+        work.mkdir(parents=True)
+        cache = work_root / "_cache"
+        cache.mkdir(exist_ok=True)
+        images, sources = [], []
+        for s in spec["slides"]:
+            if s["image"]:
+                img, src = fetch_image(s["image"], path.parent, repo, cache)
+            else:
+                img, src = None, None
+            images.append(img)
+            sources.append(src)
+        rendered = []
+        for i, (s, img) in enumerate(zip(spec["slides"], images)):
+            log(f"  slide {i + 1}/{n_total}")
+            rendered.append(render_carousel_slide(s, img, spec["brand"], rt, work, f"s{i + 1:02d}"))
+        log(f"  slide {n_total}/{n_total} (end card)")
+        rendered.append(render_carousel_end(end, spec["brand"], rt, work))
+        out_dir.mkdir(parents=True, exist_ok=True)
+        for old_file in out_dir.glob("slide-*.jpg"):  # slides removed from the carousel disappear too
+            old_file.unlink()
+        files = [save_carousel_slide(im, out_dir / n) for im, n in zip(rendered, names)]
+        record = {
+            "app": app, "id": cid, "lang": spec["lang"], "carousel": rel, "carousel_sha256": sha,
+            "renderer_version": CAROUSEL_RENDERER_VERSION,
+            "rendered_at_utc": dt.datetime.now(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+            "rendered_from_branch": branch, "fonts": rt.used, "text_engine": "pillow-raqm",
+            "size": f"{W}x{H}", "safe_area": {"left": SAFE_L, "right": SAFE_R, "top": SAFE_T, "bottom": SAFE_B},
+            "files": names, "outputs": files, "glyph_substitutions": subs, "warnings": warnings,
+            "slides": [{"file": n, "source": src, "text": s["text"], "text_drawn": s["text_drawn"],
+                        "crop": list(s["crop"]) if s["crop"] else None, "caption_band": s["band_name"],
+                        "caption_px": s["fs"] or None, "caption_lines": s["lines"],
+                        "hook_visual": s["hook_visual"]}
+                       for n, s, src in zip(names, spec["slides"], sources)],
+            "end_card": {"file": names[-1], "app_name": end["app_name"], "store_line": end["store_line"],
+                         "url_line": end["url_line"]},
+            "site_urls": [f"{SITE_BASE}/{folder}/{n}" for n in names],
+        }
+        rec_path.write_text(json.dumps(record, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        shutil.rmtree(work, ignore_errors=True)
+
+    # Every run, cached or not: contact sheet + full-size previews into posters/ (published to ci-results).
+    labels = [f"slide {k + 1}" + (" (hook)" if k == 0 else "") for k in range(n_total - 1)]
+    labels.append(f"slide {n_total} (end card)")
+    sheet = f"{app}-{cid}.contact.png"
+    write_carousel_sheet([(lab, out_dir / n) for lab, n in zip(labels, names)], posters / sheet, rt)
+    previews, outputs = [], []
+    for n in names:
+        pv = f"{app}-{cid}-{n}"
+        shutil.copyfile(out_dir / n, posters / pv)
+        previews.append(pv)
+        with rt.Image.open(out_dir / n) as im:
+            outputs.append({"file": f"{folder}/{n}", "format": im.format, "mode": im.mode,
+                            "width": im.size[0], "height": im.size[1], "bytes": (out_dir / n).stat().st_size})
+    result.update(status="unchanged" if cached else "rendered", contact_sheet=sheet, files=names,
+                  previews=previews, outputs=outputs)
+    if warnings:
+        result["warnings"] = warnings
+    return result
+
+
 # --------------------------------------------------------------------------- main
 
 def main() -> int:
@@ -1633,9 +2098,10 @@ def main() -> int:
     content = repo / "content"
     boards = sorted(content.rglob("storyboard.json")) if content.is_dir() else []
     sets = sorted(content.rglob(STILL_SET_FILE)) if content.is_dir() else []
+    carousels = sorted(content.rglob(CAROUSEL_FILE)) if content.is_dir() else []
     shaping = drawtext_supports_shaping()
-    log(f"render-shorts v{RENDERER_VERSION}: {len(boards)} storyboard(s), {len(sets)} still set(s); "
-        f"drawtext text shaping: {shaping}")
+    log(f"render-shorts v{RENDERER_VERSION}: {len(boards)} storyboard(s), {len(sets)} still set(s), "
+        f"{len(carousels)} carousel(s); drawtext text shaping: {shaping}")
     posters = report / "posters"  # poster copies and contact sheets, published to ci-results
     posters.mkdir(exist_ok=True)
 
@@ -1712,10 +2178,54 @@ def main() -> int:
             log(f"  FAILED: {exc}")
         results.append(r)
 
+    # Photo carousels (r9): content/<app>/carousel-<name>/carousel.json -> media/<app>/<id>/slide-NN.jpg.
+    for c_path in carousels:
+        rel = c_path.relative_to(repo).as_posix()
+        log(f"- {rel}")
+        try:
+            try:
+                peek = json.loads(c_path.read_text(encoding="utf-8"))
+                key = (peek.get("app"), peek.get("id")) if isinstance(peek, dict) else None
+            except (ValueError, UnicodeDecodeError):
+                peek, key = None, None
+            if args.only and (not key or key[1] != args.only):
+                continue
+            if key and key in seen:  # shared namespace: contact sheet names are <app>-<id>.contact.png
+                raise StoryboardError(f"duplicate app/id {key[0]}/{key[1]} (also in {seen[key]})")
+            if key:
+                seen[key] = rel
+            reason = hold_reason(peek)
+            if reason:  # held: schema-checked only, never rendered, no contact sheet, does not fail the run
+                try:
+                    validate_carousel(c_path, repo)
+                    check = "ok"
+                except Exception as exc:
+                    check = f"would be invalid: {exc}"
+                results.append({"kind": "carousel", "storyboard": rel, "status": "held", "hold": reason,
+                                "schema_check": check})
+                log(f"  HELD (not rendered): {reason} [schema check: {check}]")
+                continue
+            r = render_carousel(c_path, repo, work_root, args.force, args.font, args.branch, posters)
+            log(f"  {r['status']}: {r['folder']} ({len(r['files'])} slides)")
+        except StoryboardError as exc:
+            r = {"kind": "carousel", "storyboard": rel, "status": "invalid", "error": str(exc)}
+            log(f"  INVALID: {exc}")
+        except Exception as exc:
+            r = {"kind": "carousel", "storyboard": rel, "status": "failed", "error": str(exc)[-1500:]}
+            log(f"  FAILED: {exc}")
+        results.append(r)
+
     # Report for the workflow summary and ci-results.
     rows = []
     for r in results:
-        if r.get("kind") == "stills" and r["status"] in ("rendered", "unchanged"):
+        if r.get("kind") == "carousel" and r["status"] in ("rendered", "unchanged"):
+            raw = (f"https://raw.githubusercontent.com/{REPO_SLUG}/{args.branch}/{r['folder']}/" if args.branch else "")
+            warn = "; ".join(r.get("warnings", [])).replace("|", "/")
+            rows.append(f"| {r['status']} | `{r['carousel']}` | {r['slides']} slides (end card last) | "
+                        f"{len(r['files'])} JPEG 1080x1920 | [contact sheet](posters/{r['contact_sheet']}) · previews "
+                        f"posters/{r['app']}-{r['id']}-slide-*.jpg | {SITE_BASE}/{r['folder']}/slide-01.jpg | "
+                        f"{raw} | {warn} |")
+        elif r.get("kind") == "stills" and r["status"] in ("rendered", "unchanged"):
             raw = (f"https://raw.githubusercontent.com/{REPO_SLUG}/{args.branch}/{r['folder']}/" if args.branch else "")
             rows.append(f"| {r['status']} | `{r['still_set']}` | {r['frames']} stills × {', '.join(r['sizes'])} | "
                         f"{len(r['files'])} files ({', '.join(sorted({n.rsplit('.', 1)[1].upper() for n in r['files']}))}) | [contact sheet](posters/{r['contact_sheet']}) · previews "
@@ -1747,7 +2257,8 @@ def main() -> int:
             "| Status | Storyboard | Duration | Size | Review images | Site URL (after integrate) | Branch URL | Warnings |",
             "|---|---|---|---|---|---|---|---|"] + rows + [""]
     (report / "body.md").write_text("\n".join(body), encoding="utf-8")
-    (report / "report.json").write_text(json.dumps({"renderer_version": RENDERER_VERSION, "ok": ok,
+    (report / "report.json").write_text(json.dumps({"renderer_version": RENDERER_VERSION,
+                                                    "carousel_renderer_version": CAROUSEL_RENDERER_VERSION, "ok": ok,
                                                     "results": results}, indent=2, ensure_ascii=False) + "\n",
                                         encoding="utf-8")
     return 0 if ok else 1

@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "app": "mishmish",
+  "id": "mm-ar-rajab-001",
+  "lang": "ar",
+  "transition": "cut",
+  "notes": "Arabic version of mm-fr-006 (Rajab/Ramadan-prep angle): same shot order, durations and crops as mm-fr-006 on render-r8, but the Arabic (ar) App Store screenshots MM-baseline-ar-iphone-0x (itunes lookup country=sa lang=ar, read 9 Dec 2026, v1.0.4). Crops were reviewed on the FR captures only: the AR captures may mirror (RTL) or wrap the store headline differently, so the contact-sheet review must check every cell for headline fragments. Every app claim quotes the live ar description (see _claims). Hook date fact: 1 Rajab 1448 = Thu 10 Dec 2026 (Umm al-Qura); Ramadan expected ~8 Feb 2027. Post on or after 10 Dec only. Not for posting until review PASS.",
+  "brand": {"bg": "#1c1917", "accent": "#c2410c"},
+  "shots": [
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4a/08/a8/4a08a8d3-a228-47ed-531f-c04e54908b69/MM-baseline-ar-iphone-05-personal-practice.png/1290x2796bb.jpg",
+      "duration": 2.0,
+      "text": "دخل رجب\nورمضان بعد شهرين",
+      "caption_band": "top",
+      "hook_visual": "blur",
+      "crop": [0.06, 0.36, 0.94, 0.96]
+    },
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4a/08/a8/4a08a8d3-a228-47ed-531f-c04e54908b69/MM-baseline-ar-iphone-05-personal-practice.png/1290x2796bb.jpg",
+      "duration": 2.4,
+      "text": "ارجع لصلواتك الخمس\nوأضف ممارسة شخصية",
+      "caption_band": "bottom",
+      "crop": [0.14, 0.36, 0.86, 0.90]
+    },
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7f/6d/f2/7f6df2ef-597f-4522-a370-9e760ab699f9/MM-baseline-ar-iphone-04-adhkar.png/1290x2796bb.jpg",
+      "duration": 2.4,
+      "text": "اقرأ الأذكار\nمع عدّاد للتكرار",
+      "caption_band": "top",
+      "crop": [0.20, 0.40, 0.87, 0.96]
+    },
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cd/7d/d3/cd7dd33e-6bb8-0aa9-3bc7-f720c69dd86b/MM-baseline-ar-iphone-06-insights.png/1290x2796bb.jpg",
+      "duration": 2.4,
+      "text": "سجّل صلواتك\nوراجع سجلّك",
+      "caption_band": "bottom",
+      "crop": [0.14, 0.503, 0.86, 0.872]
+    },
+    {
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/99/bf/7d99bfa8-bcd9-f3e7-3704-9fe10598ffb7/MM-baseline-ar-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "duration": 2.0,
+      "text": "مع رفيق صغير\nيؤنسك",
+      "caption_band": "bottom",
+      "crop": [0.18, 0.55, 0.85, 0.815]
+    }
+  ],
+  "end_card": {
+    "app_name": "مشمش",
+    "store_line": "تطبيق يتضمّن اشتراكًا\nمتوفر على آب ستور وجوجل بلاي",
+    "duration": 2.8
+  },
+  "music": null,
+  "_claims": {
+    "source": "https://itunes.apple.com/lookup?id=6788795610&country=sa&lang=ar (description, v1.0.4, read 2026-12-09)",
+    "shot1": "no app claim (calendar fact: 1 Rajab 1448 = 10 Dec 2026, Umm al-Qura; Ramadan ~8 Feb 2027)",
+    "shot2": ["تابع صلواتك الخمس كل يوم، مع رفيق صغير يؤنسك.", "احفظ موضعك لتكمل لاحقًا، وأضف ممارسة شخصية إلى يومك."],
+    "shot3": "اقرأ مختارات من الأذكار والأدعية اليومية مع النص العربي والمراجع وعدّاد للتكرار.",
+    "shot4": "اختر تنبيهات دخول الوقت، وسجّل صلواتك، وراجع تقويمك وسجلّك.",
+    "shot5": "تابع صلواتك الخمس كل يوم، مع رفيق صغير يؤنسك.",
+    "end_card": "مشمش Pro اشتراك اختياري يتجدد تلقائيًا."
+  },
+  "_tracking": {
+    "ct": "mm-ar-rajab-001-tt",
+    "src": "mm-ar-rajab-001-tt",
+    "link": "https://apps.apple.com/sa/app/apple-store/id6788795610?pt={PROVIDER_TOKEN}&ct=mm-ar-rajab-001-tt&mt=8",
+    "account": "tiktok:@mishmish548"
+  }
+}

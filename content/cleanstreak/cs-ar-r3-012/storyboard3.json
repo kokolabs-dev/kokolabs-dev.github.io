@@ -1,0 +1,102 @@
+{
+  "schema": 3,
+  "kind": "video",
+  "app": "cleanstreak",
+  "id": "cs-ar-r3-012",
+  "lang": "ar",
+  "format": "F4",
+  "arabic_font": "sans",
+  "notes": "RE-AUTHORED in schema 3 on 9 Dec 2026 (the original cs-ar-r3-012 source was not in data/storyboards/ or anywhere in this working dir, so nothing was converted). F4 text hook over full-bleed footage, Saudi dialect, gain-framed money angle (number/question opening per research/viral-formats-2026-12-08.md). Distinct from cs-ar-r3-f4-ramadan-001 (Ramadan angle) and cs-ar-008. Claims checked against the live ar-SA listing (https://itunes.apple.com/lookup?id=6759622418&country=sa&lang=ar, read 9 Dec 2026, version 3.0.8 released 2026-12-03): 'شاهد تقديرًا للمبلغ الذي وفّرته بناءً على الإنفاق الذي تدخله' (savings estimate from the spending you enter), time since quitting, milestones; subscription required for setup. App screens: live iPhone ar-SA screenshots 06 (savings and reasons, PurpleSource221), 01 (progress), 03 (milestones); 1290x2796bb.png variant fetched OK on 9 Dec (PNG, ~1.2 MB / ~675 KB / ~567 KB). Crops [0,0.07,1,0.88] NOT measured (inherited from cs-ar-003 notes; the session could not view the pixels): reviewer must fail any cell with a status bar clock, store headline or tab bar. Stock = the two Pixabay clips already declared for cs-ar-r3-f4-ramadan-001 / cs-ar-r3-f3-7tips-001 (not re-inspected this session; city clip may show signage: fail the cell if a logo or readable sign shows). Sound bed start 20 s (ramadan sample uses 60 s; source length not measured). No health claim; end card says not a medical treatment. WRITTEN, NOT YET RENDERED.",
+  "assets": {
+    "city_night": {
+      "type": "video",
+      "source": "pixabay",
+      "title": "Nighttime cityscape with illuminated skyscrapers",
+      "author": "Life-Of-Vids",
+      "url": "https://cdn.pixabay.com/video/2016/05/12/3134-166335905_large.mp4",
+      "page_url": "https://pixabay.com/videos/city-night-cityscape-skyline-3134/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "notes": "Reviewer: fail the cell if a brand logo or readable sign is visible."
+    },
+    "savings": {
+      "type": "image",
+      "source": "app",
+      "title": "CleanStreak ar-SA App Store screenshot 06 (savings and reasons, demo data)",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7c/ea/d0/7cead01a-10f9-e90f-0b4e-0e6eb3282572/2026-11-16-ar-SA-06-savings-and-reasons.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418"
+    },
+    "counter": {
+      "type": "image",
+      "source": "app",
+      "title": "CleanStreak ar-SA App Store screenshot 01 (progress counter, demo data)",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/ab/95/8dab9504-1169-fe51-2893-7a893eee8051/2026-11-16-ar-SA-01-progress.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418"
+    },
+    "milestones": {
+      "type": "image",
+      "source": "app",
+      "title": "CleanStreak ar-SA App Store screenshot 03 (milestones, demo data)",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/d3/dc/6bd3dcfb-8978-eab8-b1be-5fc243b44ab9/2026-11-16-ar-SA-03-milestones.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418"
+    }
+  },
+  "shots": [
+    {
+      "asset": "city_night",
+      "start": 0.0,
+      "duration": 2.6,
+      "push_in": 0.05,
+      "captions": [{"text": "كم تصرف على الدخان كل شهر؟", "at": 0.0, "pop": "words"}]
+    },
+    {
+      "asset": "city_night",
+      "start": 3.0,
+      "duration": 2.2,
+      "push_in": 0.04,
+      "captions": [{"text": "عمرك حسبتها بالريال؟", "at": 0.0}]
+    },
+    {
+      "asset": "savings",
+      "crop": [0.0, 0.07, 1.0, 0.88],
+      "duration": 3.2,
+      "push_in": 0.03,
+      "captions": [
+        {"text": "اكتب كم كنت تصرف", "at": 0.0, "until": 1.4},
+        {"text": "ويحسب لك تقدير اللي وفّرته", "at": 1.4, "until": 3.2}
+      ]
+    },
+    {
+      "asset": "counter",
+      "crop": [0.0, 0.07, 1.0, 0.88],
+      "duration": 2.6,
+      "push_in": 0.03,
+      "captions": [{"text": "مع المدة منذ توقفك", "at": 0.0}]
+    },
+    {
+      "asset": "milestones",
+      "crop": [0.0, 0.07, 1.0, 0.88],
+      "duration": 2.6,
+      "push_in": 0.03,
+      "captions": [{"text": "واحتفل بكل إنجاز توصله", "at": 0.0}]
+    }
+  ],
+  "end_card": {"app_name": "CleanStreak", "store_line": "تطبيق يتطلب اشتراكًا\nApp Store", "url_line": "ليس علاجًا طبيًا", "duration": 2.2},
+  "sound": {
+    "source": "wikimedia-cc0",
+    "title": "bee-hive-pad-master (100 Ambient Atmospheric Soundtracks, Straylight Drones Collection)",
+    "author": "John Bartmann",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/John_Bartmann_-_bee-hive-pad-master_%28audio%29.ogg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:John_Bartmann_-_bee-hive-pad-master_(audio).ogg",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "start": 20.0
+  },
+  "post_caption": "كم تصرف على الدخان كل شهر؟ عمرك حسبتها بالريال؟ في CleanStreak تكتب كم كنت تصرف، والتطبيق يعرض لك تقدير للمبلغ اللي وفّرته منذ توقفك، مع المدة والإنجازات اللي توصلها. التطبيق يتطلب اشتراك على آب ستور، وهو ليس علاجًا طبيًا. لو وفّرت مصروف شهر، وش بتسوي فيه؟ #ترك_التدخين #بدون_دخان #السعودية",
+  "_tracking": {
+    "ct": "tiktok-cs-ar-r3-012",
+    "src": "tiktok-cs-ar-r3-012",
+    "link": "https://apps.apple.com/sa/app/apple-store/id6759622418?pt={PROVIDER_TOKEN}&ct=tiktok-cs-ar-r3-012&mt=8",
+    "account": "tiktok:@cleanstreak8",
+    "strategy": "F4 text hook over full-bleed footage (money saved, number-question opening)"
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "app": "cleanstreak",
+  "id": "cs-ar-r3-012",
+  "kind": "video",
+  "lang": "ar",
+  "format": "F4",
+  "storyboard": "content/cleanstreak/cs-ar-r3-012/storyboard3.json",
+  "storyboard_sha256": "ebc9760ed9fe59aeff78a87553d15736b554958c9fcf1ddcd4d7094365c973a3",
+  "renderer": "render3.py",
+  "renderer_version": "3.0",
+  "rendered_at_utc": "2026-12-09T17:18:31Z",
+  "rendered_from_branch": "operator/content-cs-ar-r3-012-015",
+  "assets": [
+    {
+      "name": "city_night",
+      "type": "video",
+      "source": "pixabay",
+      "title": "Nighttime cityscape with illuminated skyscrapers",
+      "author": "Life-Of-Vids",
+      "url": "https://cdn.pixabay.com/video/2016/05/12/3134-166335905_large.mp4",
+      "page_url": "https://pixabay.com/videos/city-night-cityscape-skyline-3134/",
+      "licence": "Pixabay Content License",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "sha256": "9080c4bc0508c92124c07b0e3ab7e4da18be7325e6555344da8dda0d9332f2f6",
+      "width": 1920,
+      "height": 1080,
+      "duration_s": 54.054
+    },
+    {
+      "name": "savings",
+      "type": "image",
+      "source": "app",
+      "title": "CleanStreak ar-SA App Store screenshot 06 (savings and reasons, demo data)",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7c/ea/d0/7cead01a-10f9-e90f-0b4e-0e6eb3282572/2026-11-16-ar-SA-06-savings-and-reasons.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "ae882c4d149aa2f3364dab388bdb7ca623216e5a33cf2833089ba10d38c34341",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "counter",
+      "type": "image",
+      "source": "app",
+      "title": "CleanStreak ar-SA App Store screenshot 01 (progress counter, demo data)",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/ab/95/8dab9504-1169-fe51-2893-7a893eee8051/2026-11-16-ar-SA-01-progress.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "2df1a08b9bc9f545a2dc4c74ec89b7dc524609e7aa3691867466127028237d52",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "milestones",
+      "type": "image",
+      "source": "app",
+      "title": "CleanStreak ar-SA App Store screenshot 03 (milestones, demo data)",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/d3/dc/6bd3dcfb-8978-eab8-b1be-5fc243b44ab9/2026-11-16-ar-SA-03-milestones.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "e3105d31a18cd21eeba9503026eaea28789b7468ea64a219fb5443c62e809887",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    }
+  ],
+  "post_caption": "كم تصرف على الدخان كل شهر؟ عمرك حسبتها بالريال؟ في CleanStreak تكتب كم كنت تصرف، والتطبيق يوريك تقريبًا كم وفّرت من يوم وقفت، مع المدة والإنجازات اللي توصلها. التطبيق يتطلب اشتراكًا عبر App Store، وهو ليس علاجًا طبيًا. لو وفّرت مصروف شهر، وش بتسوي فيه؟ #ترك_التدخين #بدون_دخان #السعودية",
+  "contact_sheet": "cleanstreak-cs-ar-r3-012.contact.png",
+  "_tracking": {
+    "ct": "tiktok-cs-ar-r3-012",
+    "src": "tiktok-cs-ar-r3-012",
+    "link": "https://apps.apple.com/sa/app/apple-store/id6759622418?pt={PROVIDER_TOKEN}&ct=tiktok-cs-ar-r3-012&mt=8",
+    "account": "tiktok:@cleanstreak8",
+    "strategy": "F4 text hook over full-bleed footage (money saved, number-question opening)"
+  },
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_s": 15.4,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "size_bytes": 4206655,
+    "crf": 20,
+    "integrated_lufs": -14.0
+  },
+  "sound": {
+    "source": "wikimedia-cc0",
+    "title": "bee-hive-pad-master (100 Ambient Atmospheric Soundtracks, Straylight Drones Collection)",
+    "author": "John Bartmann",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/John_Bartmann_-_bee-hive-pad-master_%28audio%29.ogg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:John_Bartmann_-_bee-hive-pad-master_(audio).ogg",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "start": 20.0,
+    "sha256": "d09c38977a5a28873d1adbd5a5fadd6fee37b6abf5cc64ac29ea16d2f7763c2f",
+    "source_integrated_lufs": -10.22,
+    "source_true_peak_dbtp": -0.61,
+    "target_lufs": -14.0
+  },
+  "shots": [
+    {
+      "asset": "city_night",
+      "duration_s": 2.6,
+      "start_s": 0.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "push_in": 0.05,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "كم تصرف على الدخان كل شهر؟",
+          "at": 0.0,
+          "until": 2.6,
+          "pop": "words",
+          "px": 92,
+          "lines": [
+            "كم تصرف على الدخان",
+            "كل شهر؟"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "city_night",
+      "duration_s": 2.2,
+      "start_s": 3.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "push_in": 0.04,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "عمرك حسبتها بالريال؟",
+          "at": 0.0,
+          "until": 2.2,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "عمرك حسبتها",
+            "بالريال؟"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "savings",
+      "duration_s": 3.2,
+      "start_s": 0.0,
+      "crop": [
+        0.0,
+        0.07,
+        1.0,
+        0.88
+      ],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "اكتب كم كنت تصرف",
+          "at": 0.0,
+          "until": 1.4,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "اكتب كم كنت تصرف"
+          ]
+        },
+        {
+          "text": "ويوريك تقريبًا كم وفّرت",
+          "at": 1.4,
+          "until": 3.2,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "ويوريك تقريبًا كم",
+            "وفّرت"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "counter",
+      "duration_s": 2.6,
+      "start_s": 0.0,
+      "crop": [
+        0.0,
+        0.07,
+        1.0,
+        0.88
+      ],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "وكم لك من يوم تركت الدخان",
+          "at": 0.0,
+          "until": 2.6,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "وكم لك من يوم تركت",
+            "الدخان"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "milestones",
+      "duration_s": 2.6,
+      "start_s": 0.0,
+      "crop": [
+        0.0,
+        0.07,
+        1.0,
+        0.88
+      ],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "واحتفل بإنجازاتك",
+          "at": 0.0,
+          "until": 2.6,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "واحتفل بإنجازاتك"
+          ]
+        }
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "CleanStreak",
+    "store_line": "يتطلب اشتراكًا عبر\nApp Store",
+    "url_line": "ليس علاجًا طبيًا",
+    "duration": 2.2
+  },
+  "site_url": "https://kokolabs-dev.github.io/media/cleanstreak/cs-ar-r3-012.mp4",
+  "fonts": [
+    "NotoSansArabic-Bold.ttf",
+    "NotoSans-Bold.ttf"
+  ]
+}

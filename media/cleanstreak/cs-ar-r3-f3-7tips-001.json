@@ -1,0 +1,321 @@
+{
+  "app": "cleanstreak",
+  "id": "cs-ar-r3-f3-7tips-001",
+  "kind": "carousel",
+  "lang": "ar",
+  "format": "F3",
+  "storyboard": "content/cleanstreak/cs-ar-r3-f3-7tips-001/storyboard3.json",
+  "storyboard_sha256": "1a348db2849fc50270cff7a1b0504be9c20f8734d7c4c13d1c2a5c7b2a87d51c",
+  "renderer": "render3.py",
+  "renderer_version": "3.0",
+  "rendered_at_utc": "2026-12-09T17:19:33Z",
+  "rendered_from_branch": "operator/content-cs-ar-r3-012-015",
+  "assets": [
+    {
+      "name": "city_night",
+      "type": "video",
+      "source": "pixabay",
+      "title": "Nighttime cityscape with illuminated skyscrapers",
+      "author": "Life-Of-Vids",
+      "url": "https://cdn.pixabay.com/video/2016/05/12/3134-166335905_large.mp4",
+      "page_url": "https://pixabay.com/videos/city-night-cityscape-skyline-3134/",
+      "licence": "Pixabay Content License",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "sha256": "9080c4bc0508c92124c07b0e3ab7e4da18be7325e6555344da8dda0d9332f2f6",
+      "width": 1920,
+      "height": 1080,
+      "duration_s": 54.054
+    },
+    {
+      "name": "crescent",
+      "type": "video",
+      "source": "pixabay",
+      "title": "Crescent moon and moving clouds",
+      "author": "motionstock",
+      "url": "https://cdn.pixabay.com/video/2019/09/24/27186-362518474_large.mp4",
+      "page_url": "https://pixabay.com/videos/crescent-moon-cloud-night-sky-27186/",
+      "licence": "Pixabay Content License",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "sha256": "d2ea684c76e937c8b3000cf7e57e932ce0d5b56d1237a2e120c76eb6803d4e40",
+      "width": 3840,
+      "height": 2160,
+      "duration_s": 10.0
+    },
+    {
+      "name": "counter",
+      "type": "image",
+      "source": "app",
+      "title": "CleanStreak ar-SA App Store screenshot 01 (progress counter, demo data)",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/ab/95/8dab9504-1169-fe51-2893-7a893eee8051/2026-11-16-ar-SA-01-progress.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "53c1eb318952b7fcd9730ac9f80367ab98f3d23efee9b5f318a3e427ec0f4c59",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    }
+  ],
+  "post_caption": "٧ أشياء تساعدك تترك الدخان، احفظها قبل رمضان. النصائح مأخوذة من دليل الاستعداد للإقلاع في smokefree.gov. وإذا تبي تتابع نفسك: CleanStreak يتتبّع المدة منذ توقفك، وفيه تمارين يومية وإنجازات وكتب. التطبيق يتطلب اشتراك على آب ستور، وهو ليس علاجًا طبيًا. أي نصيحة فيها جربتها قبل؟ #ترك_التدخين #رمضان #السعودية",
+  "contact_sheet": "cleanstreak-cs-ar-r3-f3-7tips-001.contact.png",
+  "_tracking": {
+    "ct": "tiktok-cs-ar-r3-f3-7tips-001",
+    "src": "tiktok-cs-ar-r3-f3-7tips-001",
+    "link": "https://apps.apple.com/sa/app/apple-store/id6759622418?pt={PROVIDER_TOKEN}&ct=tiktok-cs-ar-r3-f3-7tips-001&mt=8",
+    "account": "tiktok:@cleanstreak8",
+    "strategy": "F3 photo mode 10-slide list"
+  },
+  "variant": "story",
+  "slides": [
+    {
+      "slide": "slide-01.jpg",
+      "asset": "city_night",
+      "at_s": 2.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "٧ أشياء تساعدك تترك الدخان",
+      "sub": "",
+      "px": 96,
+      "lines": [
+        "٧ أشياء تساعدك",
+        "تترك الدخان"
+      ],
+      "sub_layout": null
+    },
+    {
+      "slide": "slide-02.jpg",
+      "asset": "crescent",
+      "at_s": 1.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "احفظها قبل رمضان",
+      "sub": "",
+      "px": 96,
+      "lines": [
+        "احفظها قبل رمضان"
+      ],
+      "sub_layout": null
+    },
+    {
+      "slide": "slide-03.jpg",
+      "asset": "city_night",
+      "at_s": 5.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "١\nحدّد يوم توقفك",
+      "sub": "خلّه خلال أسبوع أو أسبوعين",
+      "px": 96,
+      "lines": [
+        "١",
+        "حدّد يوم توقفك"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "خلّه خلال أسبوع أو أسبوعين"
+        ]
+      }
+    },
+    {
+      "slide": "slide-04.jpg",
+      "asset": "crescent",
+      "at_s": 3.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "٢\nاكتب أسبابك",
+      "sub": "وخلّها قدام عينك",
+      "px": 96,
+      "lines": [
+        "٢",
+        "اكتب أسبابك"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "وخلّها قدام عينك"
+        ]
+      }
+    },
+    {
+      "slide": "slide-05.jpg",
+      "asset": "city_night",
+      "at_s": 8.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "٣\nاعرف وش يخليك تدخن",
+      "sub": "الطلعات؟ الزهق؟ بعد الأكل؟",
+      "px": 96,
+      "lines": [
+        "٣",
+        "اعرف وش يخليك",
+        "تدخن"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "الطلعات؟ الزهق؟ بعد الأكل؟"
+        ]
+      }
+    },
+    {
+      "slide": "slide-06.jpg",
+      "asset": "crescent",
+      "at_s": 5.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "٤\nجهّز قائمة لوقت الرغبة",
+      "sub": "أشياء تسويها بدل السيجارة",
+      "px": 96,
+      "lines": [
+        "٤",
+        "جهّز قائمة لوقت",
+        "الرغبة"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "أشياء تسويها بدل السيجارة"
+        ]
+      }
+    },
+    {
+      "slide": "slide-07.jpg",
+      "asset": "city_night",
+      "at_s": 11.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "٥\nقل لأهلك وربعك",
+      "sub": "وقل لهم كيف يساعدونك",
+      "px": 96,
+      "lines": [
+        "٥",
+        "قل لأهلك وربعك"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "وقل لهم كيف يساعدونك"
+        ]
+      }
+    },
+    {
+      "slide": "slide-08.jpg",
+      "asset": "crescent",
+      "at_s": 7.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "٦\nاطلب منهم طلب واحد",
+      "sub": "لا يعطونك سيجارة مهما قلت",
+      "px": 96,
+      "lines": [
+        "٦",
+        "اطلب منهم طلب",
+        "واحد"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "لا يعطونك سيجارة مهما قلت"
+        ]
+      }
+    },
+    {
+      "slide": "slide-09.jpg",
+      "asset": "city_night",
+      "at_s": 14.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "٧\nاحسب وش بتسوي بالفلوس",
+      "sub": "اللي كنت تصرفها على الدخان",
+      "px": 96,
+      "lines": [
+        "٧",
+        "احسب وش بتسوي",
+        "بالفلوس"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "اللي كنت تصرفها على الدخان"
+        ]
+      }
+    },
+    {
+      "slide": "slide-10.jpg",
+      "asset": "counter",
+      "at_s": 0.0,
+      "crop": [
+        0.0,
+        0.07,
+        1.0,
+        0.88
+      ],
+      "caption_style": "band",
+      "text": "CleanStreak\nيتتبّع المدة منذ توقفك",
+      "sub": "تمارين يومية، إنجازات وكتب\nيتطلب اشتراك",
+      "px": 96,
+      "lines": [
+        "CleanStreak",
+        "يتتبّع المدة منذ",
+        "توقفك"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "تمارين يومية، إنجازات وكتب",
+          "يتطلب اشتراك"
+        ]
+      }
+    }
+  ],
+  "fonts": [
+    "NotoSansArabic-Bold.ttf",
+    "NotoSans-Bold.ttf"
+  ]
+}

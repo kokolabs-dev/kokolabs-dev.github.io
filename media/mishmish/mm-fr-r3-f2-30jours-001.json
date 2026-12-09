@@ -1,0 +1,107 @@
+{
+  "app": "mishmish",
+  "id": "mm-fr-r3-f2-30jours-001",
+  "kind": "carousel",
+  "lang": "fr",
+  "format": "F2",
+  "storyboard": "content/mishmish/mm-fr-r3-f2-30jours-001/storyboard3.json",
+  "storyboard_sha256": "700db006e195907f360f253bca15674442d9bbbb940646e92cfb77b1aa256f3d",
+  "renderer": "render3.py",
+  "renderer_version": "3.0",
+  "rendered_at_utc": "2026-12-09T17:20:30Z",
+  "rendered_from_branch": "operator/content-cs-ar-r3-012-015",
+  "assets": [
+    {
+      "name": "minaret_night",
+      "type": "video",
+      "source": "pixabay",
+      "title": "Illuminated mosque minaret beneath a star-filled night sky",
+      "author": "DesignwithRiyas",
+      "url": "https://cdn.pixabay.com/video/2020/03/25/34260-400974076_large.mp4",
+      "page_url": "https://pixabay.com/videos/mosque-minaret-islam-34260/",
+      "licence": "Pixabay Content License",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "sha256": "a08a541b8cb235bb1282de675cac1003d8b6e64dcb0aa61ed5f37d370830a8b0",
+      "width": 1440,
+      "height": 2050,
+      "duration_s": 16.0
+    },
+    {
+      "name": "insights",
+      "type": "image",
+      "source": "app",
+      "title": "MishMish FR App Store screenshot 06 (insights: calendar and history, demo data)",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/c6/53/84c65376-e4e6-03d9-6f6e-128d7969345e/MM-baseline-fr-iphone-06-insights.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/fr/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "31a1185fae59c4c3ab79bc7a34ccd056eae1fbbdaf6f92a7162aea8249ab97da",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    }
+  ],
+  "post_caption": "Avant / après 30 jours de prières notées. Avant, on se demande si on a vraiment prié Asr hier. Après un mois, le calendrier montre chaque jour d’un coup d’œil. Dans MishMish, tu notes tes prières et tu retrouves ton calendrier et ton historique. Tu notes tes prières, toi ? Appli avec abonnement, sur l’App Store et Google Play. #priere #salat #muslim #avantapres",
+  "contact_sheet": "mishmish-mm-fr-r3-f2-30jours-001.contact.png",
+  "_tracking": {
+    "ct": "tiktok-mm-fr-r3-f2-30jours-001",
+    "src": "tiktok-mm-fr-r3-f2-30jours-001",
+    "link": "https://apps.apple.com/fr/app/apple-store/id6788795610?pt={PROVIDER_TOKEN}&ct=tiktok-mm-fr-r3-f2-30jours-001&mt=8",
+    "account": "tiktok:@mishmish548",
+    "strategy": "F2 photo mode before/after"
+  },
+  "variant": "before-after",
+  "slides": [
+    {
+      "slide": "slide-01.jpg",
+      "asset": "minaret_night",
+      "at_s": 1.5,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "Avant : « J’ai prié Asr hier ? »",
+      "sub": "",
+      "px": 96,
+      "lines": [
+        "Avant : « J’ai prié",
+        "Asr hier ? »"
+      ],
+      "sub_layout": null
+    },
+    {
+      "slide": "slide-02.jpg",
+      "asset": "insights",
+      "at_s": 0.0,
+      "crop": [
+        0.12,
+        0.352,
+        0.88,
+        0.96
+      ],
+      "caption_style": "band",
+      "text": "Après 30 jours : ton mois d’un coup d’œil",
+      "sub": "Ton calendrier et ton historique",
+      "px": 96,
+      "lines": [
+        "Après 30 jours :",
+        "ton mois d’un",
+        "coup d’œil"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "Ton calendrier et ton",
+          "historique"
+        ]
+      }
+    }
+  ],
+  "fonts": [
+    "NotoSans-Bold.ttf"
+  ]
+}

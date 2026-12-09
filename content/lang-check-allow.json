@@ -8,6 +8,8 @@
     {"match": "Dhuhr", "lang": "fr", "reason": "Name of the midday prayer, as written in the MishMish app."},
     {"match": "adhan", "lang": "fr", "reason": "Call to prayer; the term used in the MishMish FR store description."},
     {"match": "adhkar", "lang": "fr", "reason": "Remembrance formulas; the term used in the MishMish app and audience."},
-    {"match": "UOIF", "lang": "fr", "reason": "Acronym of the prayer-time calculation method (api.aladhan.com method 12)."}
+    {"match": "UOIF", "lang": "fr", "reason": "Acronym of the prayer-time calculation method (api.aladhan.com method 12)."},
+    {"match": "وجوجل", "lang": "ar", "file": "content/mishmish/mm-ar-r3-*/**", "reason": "\"and Google\" (و + جوجل): the usual Arabic transliteration of Google in the store line 'Google Play'; added 9 Dec 2026 for the MishMish AR renderer-3 storyboards."},
+    {"match": "بلاي", "lang": "ar", "file": "content/mishmish/mm-ar-r3-*/**", "reason": "\"Play\" transliterated, as in the Arabic store name Google Play (جوجل بلاي); added 9 Dec 2026 for the MishMish AR renderer-3 storyboards."}
   ]
 }

@@ -10,7 +10,7 @@
       "contact_sheet": "cleanstreak-cs-ar-r3-012.contact.png",
       "video": "media/cleanstreak/cs-ar-r3-012.mp4",
       "poster": "media/cleanstreak/cs-ar-r3-012.jpg",
-      "size_bytes": 4206655,
+      "size_bytes": 4219909,
       "duration_s": 15.4,
       "lufs": -14.0,
       "status": "rendered"
@@ -39,7 +39,7 @@
         "media/cleanstreak/cs-ar-r3-ba-015/slide-02.jpg"
       ],
       "poster": "media/cleanstreak/cs-ar-r3-ba-015/slide-01.jpg",
-      "size_bytes": 537580,
+      "size_bytes": 538521,
       "status": "rendered"
     },
     {
@@ -61,8 +61,7 @@
         "media/cleanstreak/cs-ar-r3-f3-7tips-001/slide-10.jpg"
       ],
       "poster": "media/cleanstreak/cs-ar-r3-f3-7tips-001/slide-01.jpg",
-      "size_bytes": 2686228,
-      "status": "rendered"
+      "status": "unchanged"
     },
     {
       "app": "cleanstreak",
@@ -74,8 +73,7 @@
       "poster": "media/cleanstreak/cs-ar-r3-f4-ramadan-001.jpg",
       "size_bytes": 4543805,
       "duration_s": 14.2,
-      "lufs": -13.9,
-      "status": "rendered"
+      "status": "unchanged"
     },
     {
       "app": "cleanstreak",
@@ -96,7 +94,7 @@
         "media/cleanstreak/cs-ar-r3-stills-013/slide-10.jpg"
       ],
       "poster": "media/cleanstreak/cs-ar-r3-stills-013/slide-01.jpg",
-      "size_bytes": 2688408,
+      "size_bytes": 2686346,
       "status": "rendered"
     },
     {
@@ -110,8 +108,7 @@
         "media/mishmish/mm-fr-r3-f2-30jours-001/slide-02.jpg"
       ],
       "poster": "media/mishmish/mm-fr-r3-f2-30jours-001/slide-01.jpg",
-      "size_bytes": 631797,
-      "status": "rendered"
+      "status": "unchanged"
     },
     {
       "app": "mishmish",
@@ -123,8 +120,7 @@
       "poster": "media/mishmish/mm-fr-r3-f4-asr-001.jpg",
       "size_bytes": 5561481,
       "duration_s": 14.6,
-      "lufs": -13.8,
-      "status": "rendered"
+      "status": "unchanged"
     }
   ]
 }

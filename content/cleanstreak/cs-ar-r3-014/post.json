@@ -1,6 +1,6 @@
 {
   "id": "cs-ar-r3-014",
-  "status": "written, ChatGPT second read applied 9 Dec 2026, not rendered, not reviewed",
+  "status": "written, ChatGPT second and third reads applied 9 Dec 2026 (ext:cs:content-chatgpt-r2-apply-r3-012-015), not rendered, not reviewed",
   "strategy": "cs-s09 relatable-question / F4 video / ar-SA / demo / weekend-trigger",
   "posts": [
     {
@@ -24,7 +24,7 @@
     }
   ],
   "youtube_shorts": "none: CleanStreak has no YouTube channel",
-  "caption": "الويكند أصعب وقت عندك؟\nوش أكثر شي يخليك تفكر بالدخان: السهر، الطلعات ولا الفراغ؟ اكتبه بالتعليقات.\n\nفي CleanStreak تلقى تمارين يومية عملية، وتتذكّر أسبابك، وتشوف تقريبًا كم وفّرت حسب المبلغ اللي تكتبه، وتتابع المدة من يوم وقفت.\nالشاشات في الفيديو أمثلة من صفحة المتجر.\nالتطبيق يتطلب اشتراكًا عبر App Store، وهو ليس علاجًا طبيًا.",
+  "caption": "الويكند أصعب وقت عندك؟\nوش أكثر شي يخليك تفكّر بالدخان؟ السهر، الطلعات ولا الفراغ؟ علّمنا بالتعليقات.\n\nفي CleanStreak تلقى تمارين يومية عملية، وتتذكّر أسبابك، وتشوف تقريبًا كم وفّرت حسب المبلغ اللي تكتبه، وتتابع المدة من يوم وقفت.\nالشاشات في الفيديو أمثلة من صفحة المتجر.\nالتطبيق يتطلب اشتراكًا عبر App Store، وهو ليس علاجًا طبيًا.",
   "hashtags": ["#ترك_التدخين", "#الإقلاع_عن_التدخين", "#الويكند", "#السعودية", "#بدون_دخان"],
   "hashtag_changes": "#الاقلاع_عن_التدخين -> #الإقلاع_عن_التدخين (spelling fix); #عادات -> #بدون_دخان (1 unverified swap, ChatGPT 9 Dec; relevance-based, not checked against TikTok search volume)",
   "success_measure": "views at 48 h vs @cleanstreak8 median; <300 views at 48 h = new hook, not a repost; comments answering the question; ct=tiktok-cs-ar-r3-014 downloads once the pt token exists"

@@ -1,0 +1,66 @@
+{
+  "schema": 3,
+  "kind": "carousel",
+  "app": "cleanstreak",
+  "id": "cs-ar-r3-ba-015",
+  "lang": "ar-SA",
+  "format": "F2",
+  "arabic_font": "sans",
+  "variant": "before-after",
+  "notes": "Source: cs:marketing:2026-12-09-h12 (content/cleanstreak/2026-12-09-4/storyboard.json), committed as storyboard3.json by ext:cs:content-chatgpt-fixes-r3-012-015 on 9 Dec 2026 with the ChatGPT second read applied (accept/reject table in that task's RESULT.md): slide 2 no longer reads as a guaranteed result ('اليوم ٤٥: العداد يعدّ عنك' -> 'بعد ٤٥ يوم؟ تخيّل عدّادك كذا'), the screen is labelled 'مثال توضيحي', and slide 2 carries 'يتطلب اشتراكًا، وليس علاجًا طبيًا' ('عبر App Store' is in the post caption: a Latin word cannot share an Arabic line and sub allows 2 lines). Colons removed from the slide titles (the line break already separates; avoids depending on ':' coverage in Noto Sans Arabic). Slide 1 frame time moved from 30.0 s to 12.0 s: the Pixabay 3134 clip length is not published on its page and no render has measured it; render3 refuses a frame past the end. TikTok Photo Mode, 2 slides (the 2-slide before/after won most often in the 117-slideshow scan, research viral-formats 8 Dec). Slide 2 is the real ar-SA store screenshot 01 (demo data; the h12 author reports the counter shows ٤٥ يومًا, not seen by this session: the review must confirm it). Crop [0,0.07,1,0.88] inherited, not measured: review must check no status-bar clock, tab bar or clipped card. Slide 1 city frame: fail if any readable sign or logo shows. WRITTEN, NOT YET RENDERED.",
+  "assets": {
+    "city_night": {
+      "type": "video",
+      "source": "pixabay",
+      "title": "Nighttime cityscape",
+      "author": "Life-Of-Vids",
+      "url": "https://cdn.pixabay.com/video/2016/05/12/3134-166335905_large.mp4",
+      "page_url": "https://pixabay.com/videos/city-night-cityscape-skyline-3134/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"]
+    },
+    "counter": {
+      "type": "image",
+      "source": "app",
+      "title": "CleanStreak ar-SA store screenshot 01 progress",
+      "author": "CleanStreak",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/ab/95/8dab9504-1169-fe51-2893-7a893eee8051/2026-11-16-ar-SA-01-progress.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "licence_url": "https://apps.apple.com/sa/app/id6759622418"
+    }
+  },
+  "slides": [
+    {
+      "asset": "city_night",
+      "at": 12.0,
+      "caption_style": "outline",
+      "text": "اليوم ١\nتعدّ الساعات",
+      "sub": "وكل ساعة كأنها يوم"
+    },
+    {
+      "asset": "counter",
+      "crop": [0, 0.07, 1, 0.88],
+      "caption_style": "band",
+      "text": "بعد ٤٥ يوم؟\nتخيّل عدّادك كذا",
+      "sub": "مثال توضيحي من المتجر\nيتطلب اشتراكًا، وليس علاجًا طبيًا"
+    }
+  ],
+  "post_caption": "اليوم الأول تحسب الساعات، وكل ساعة كأنها يوم.\nكم يوم صار لك؟ اكتب الرقم بالتعليقات.\n\nالعداد في CleanStreak يحسب المدة من يوم وقفت، ويحتفل معك بإنجازاتك. الصورة الثانية مثال توضيحي من صفحة المتجر.\nالتطبيق يتطلب اشتراكًا عبر App Store، وهو ليس علاجًا طبيًا.\n\n#ترك_التدخين #الإقلاع_عن_التدخين #السعودية #تحدي #بدون_دخان",
+  "_title": "اليوم ١ وبعد ٤٥ يوم",
+  "_strategy": {
+    "id": "cs-s10",
+    "hook": "before-after-number",
+    "format": "F2-carousel-2slide",
+    "lang": "ar-SA",
+    "mode": "story+demo",
+    "angle": "progress-counter"
+  },
+  "_tracking": {
+    "tiktok": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-ar-r3-ba-015&mt=8"
+  },
+  "_claims": [
+    { "on_screen": "بعد ٤٥ يوم؟ تخيّل عدّادك كذا / مثال توضيحي", "description": "تتبّع المدة منذ توقفك; screenshot 01 demo counter (٤٥ يومًا per the h12 author; review confirms)" },
+    { "on_screen": "ويحتفل معك بإنجازاتك (caption)", "description": "واحتفل بإنجازاتك" },
+    { "on_screen": "اليوم ١ تعدّ الساعات / وكل ساعة كأنها يوم", "description": "relatable scene, no app claim" }
+  ]
+}

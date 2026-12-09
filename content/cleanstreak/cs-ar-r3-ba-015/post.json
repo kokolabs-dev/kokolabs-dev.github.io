@@ -1,0 +1,29 @@
+{
+  "id": "cs-ar-r3-ba-015",
+  "status": "written, ChatGPT second read applied 9 Dec 2026, not rendered, not reviewed",
+  "strategy": "cs-s10 before-after-number / F2 2-slide carousel / ar-SA / story+demo / progress-counter",
+  "posts": [
+    {
+      "platform": "tiktok",
+      "account": "@cleanstreak8",
+      "type": "photo carousel (zernio_post image_urls path; Zernio supports it per prop:ops:zernio-photo-carousel-check, handler change not yet deployed)",
+      "scheduled_for": "2026-12-12T18:00:00Z",
+      "media": [
+        "https://kokolabs-dev.github.io/media/cleanstreak/cs-ar-r3-ba-015/slide-01.jpg",
+        "https://kokolabs-dev.github.io/media/cleanstreak/cs-ar-r3-ba-015/slide-02.jpg"
+      ],
+      "title": "اليوم ١ وبعد ٤٥ يوم",
+      "cover_index": 0,
+      "auto_add_music": false,
+      "tracking_link": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-ar-r3-ba-015&mt=8",
+      "external_id": "cs-ar-r3-ba-015-tiktok"
+    }
+  ],
+  "instagram": "not posted: slides are 9:16; Instagram carousels crop to 4:5 and renderer 3 has no 4:5 output",
+  "youtube_shorts": "none: CleanStreak has no YouTube channel",
+  "caption": "اليوم الأول تحسب الساعات، وكل ساعة كأنها يوم.\nكم يوم صار لك؟ اكتب الرقم بالتعليقات.\n\nالعداد في CleanStreak يحسب المدة من يوم وقفت، ويحتفل معك بإنجازاتك. الصورة الثانية مثال توضيحي من صفحة المتجر.\nالتطبيق يتطلب اشتراكًا عبر App Store، وهو ليس علاجًا طبيًا.",
+  "hashtags": ["#ترك_التدخين", "#الإقلاع_عن_التدخين", "#السعودية", "#تحدي", "#بدون_دخان"],
+  "hashtag_changes": "#الاقلاع_عن_التدخين -> #الإقلاع_عن_التدخين (spelling fix); #عادات -> #بدون_دخان (1 unverified swap, ChatGPT 9 Dec); #تحدي -> #بطلت_تدخين rejected (a first-person 'I quit' tag on a brand account reads as a testimonial)",
+  "fallback": "if the carousel path is not deployed by the slot: Zernio draft to the TikTok inbox (draft: true) for a manual post, or move the slot",
+  "success_measure": "views at 48 h vs account median, and comments with a day count; compare with cs-s08 (10-slide) once both are live"
+}

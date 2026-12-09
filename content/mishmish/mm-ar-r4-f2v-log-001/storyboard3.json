@@ -1,0 +1,107 @@
+{
+  "schema": 3,
+  "kind": "video",
+  "app": "mishmish",
+  "id": "mm-ar-r4-f2v-log-001",
+  "lang": "ar-SA",
+  "format": "F2-video",
+  "arabic_font": "sans",
+  "notes": "12.6 s, full-bleed. The approved 2-slide before/after carousel mm-ar-r3-f2-log-001 rendered as a VIDEO (carousels cannot be posted yet): 'before' = minaret footage with no push-in (reads as a still, frame near the f2 slide time 3.0 s), hard cut to 'after' = the 06-insights screen with no push-in, then a slow push-in on the log. Slide texts are the ChatGPT-reviewed r3 texts word for word; the slide-2 sub line moved to its own shot (the subscription is on the end card and in the caption). The insights screen and its crop were rendered for the r3 carousel (media/mishmish/mm-ar-r3-f2-log-001.json); the tighter shot-3 crop is an ESTIMATE: reviewer confirms it shows the log/calendar, no headline/status bar/bezel. Uses 06-insights, a capture already on the branch (the r3 F2), because the before/after only makes sense on the prayer log.",
+  "assets": {
+    "minaret_night": {
+      "type": "video",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2020/03/25/34260-400974076_large.mp4",
+      "page_url": "https://pixabay.com/videos/mosque-minaret-islam-34260/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "title": "Illuminated mosque minaret, night sky",
+      "author": "DesignwithRiyas"
+    },
+    "app_insights_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cd/7d/d3/cd7dd33e-6bb8-0aa9-3bc7-f720c69dd86b/MM-baseline-ar-iphone-06-insights.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    }
+  },
+  "shots": [
+    {
+      "asset": "minaret_night",
+      "start": 2.0,
+      "duration": 3.0,
+      "push_in": 0.0,
+      "caption_style": "outline",
+      "captions": [
+        {"text": "قبل: سجلّ صلواتك في بالك", "at": 0.0, "until": 1.6, "pop": "words"},
+        {"text": "والأيام تمرّ بسرعة", "at": 1.6, "until": 3.0}
+      ]
+    },
+    {
+      "asset": "app_insights_ar",
+      "duration": 3.8,
+      "crop": [0.10, 0.27, 0.90, 0.98],
+      "push_in": 0.0,
+      "caption_style": "band",
+      "captions": [
+        {"text": "بعد: سجلّ صلواتك قدّامك", "at": 0.0, "until": 3.8}
+      ]
+    },
+    {
+      "asset": "app_insights_ar",
+      "duration": 3.4,
+      "crop": [0.14, 0.40, 0.86, 0.98],
+      "push_in": 0.06,
+      "caption_style": "band",
+      "captions": [
+        {"text": "سجّل صلواتك وراجع تقويمك", "at": 0.0, "until": 3.4}
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "مشمش",
+    "store_line": "تطبيق باشتراك\nمتوفّر على آب ستور وجوجل بلاي",
+    "url_line": "",
+    "duration": 2.4
+  },
+  "sound": {
+    "source": "pixabay",
+    "url": "https://cdn.pixabay.com/download/audio/2023/01/14/audio_40e0bb0280.mp3?filename=sufisama99-nasheed-islamic-background-133345.mp3",
+    "page_url": "https://pixabay.com/music/ambient-nasheed-islamic-background-133345/",
+    "licence_url": "https://pixabay.com/service/license-summary/",
+    "title": "Nasheed Islamic Background",
+    "author": "SufiSama99",
+    "start": 180.0,
+    "notes": "Pixabay Content License (commercial use, no attribution). Page re-read 9 Dec 2026: 6:32 long, no AI label."
+  },
+  "post_caption": "تتابع صلواتك في بالك، والأيام تمرّ بسرعة؟\nفي مشمش تسجّل صلواتك، وترجع لسجلّك وتقويمك متى ما بغيت. ويجيك تنبيه عند دخول وقت الصلاة.\nوأنت، كيف تسجّل صلواتك؟\nمشمش على آب ستور وجوجل بلاي، والتطبيق فيه اشتراك.\n#الصلاة #صلاتي #تذكير_الصلاة #مواقيت_الصلاة #تطبيقات_إسلامية",
+  "_test": {
+    "test_id": "T-mm-ar-format-2026-12",
+    "arm": "F2-before-after-as-video",
+    "format_tag": "F2-before-after-video-cut",
+    "hook_tag": "before-after-contrast"
+  },
+  "_strategy": {
+    "id": "S-mm-ar-F2v-beforeafter-log",
+    "hook_type": "relatable before/after (tracking in your head vs a written log)",
+    "format": "F2 before/after as a 2-still video with a hard cut",
+    "language": "ar (Gulf-leaning, readable MSA)",
+    "mode": "demo",
+    "angle": "prayer log"
+  },
+  "_claims": [
+    {"text": "سجّل صلواتك وراجع تقويمك / ترجع لسجلّك وتقويمك", "source": "live ar description v1.0.4: «اختر تنبيهات دخول الوقت، وسجّل صلواتك، وراجع تقويمك وسجلّك.» (https://itunes.apple.com/lookup?id=6788795610&country=sa&lang=ar, read 9 Dec 2026)"},
+    {"text": "تنبيه عند دخول وقت الصلاة", "source": "same sentence of the live ar description"},
+    {"text": "فيه اشتراك", "source": "live ar description: «مشمش Pro اشتراك اختياري يتجدد تلقائيًا.»; never «اختياري», never free."}
+  ],
+  "_tracking": {
+    "tiktok": {
+      "app_store": "https://apps.apple.com/sa/app/id6788795610?ct=tiktok-mm-ar-r4-f2v-log",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&utm_source=tiktok&utm_medium=social&utm_campaign=mm-ar-r4-f2v-log-001"
+    },
+    "instagram": {
+      "app_store": "https://apps.apple.com/sa/app/id6788795610?ct=ig-mm-ar-r4-f2v-log",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&utm_source=instagram&utm_medium=social&utm_campaign=mm-ar-r4-f2v-log-001"
+    }
+  }
+}

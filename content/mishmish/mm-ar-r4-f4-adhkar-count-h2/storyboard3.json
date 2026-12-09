@@ -1,0 +1,125 @@
+{
+  "schema": 3,
+  "kind": "video",
+  "app": "mishmish",
+  "id": "mm-ar-r4-f4-adhkar-count-h2",
+  "lang": "ar-SA",
+  "format": "F4",
+  "arabic_font": "sans",
+  "notes": "12.8 s, full-bleed. HOOK VARIANT H2 (situation question after Fajr) of mm-ar-r3-f4-adhkar-count-001: only the first 2.4 s change (new hook, minaret clip from 8.0 s, a night sky fits pre-dawn); shots 2-4, end card and claims are copied unchanged from the r3 storyboard that rendered on operator/content-render-ar-r3-h12-r2-2026-12-09. The hook sets the viewer's moment (after Fajr); it does NOT claim the app has a morning-adhkar list (no source shows that, see r3 hashtag fix). The r3 team kept a post-prayer hook only 'if the screen shows post-prayer adhkar': REVIEWER, if the 04-adhkar crop visibly shows evening-only content, hold this variant. Sound: same Pixabay nasheed as H1 at another offset, so the H1/H2 comparison is not confounded by the bed.",
+  "assets": {
+    "minaret_night": {
+      "type": "video",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2020/03/25/34260-400974076_large.mp4",
+      "page_url": "https://pixabay.com/videos/mosque-minaret-islam-34260/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "title": "Illuminated mosque minaret, night sky",
+      "author": "DesignwithRiyas"
+    },
+    "app_adhkar_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7f/6d/f2/7f6df2ef-597f-4522-a370-9e760ab699f9/MM-baseline-ar-iphone-04-adhkar.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    },
+    "app_companion_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/99/bf/7d99bfa8-bcd9-f3e7-3704-9fe10598ffb7/MM-baseline-ar-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    }
+  },
+  "shots": [
+    {
+      "asset": "minaret_night",
+      "start": 8.0,
+      "duration": 2.4,
+      "push_in": 0.06,
+      "caption_style": "outline",
+      "captions": [
+        {"text": "بعد صلاة الفجر", "at": 0.0, "until": 1.0, "pop": "words"},
+        {"text": "تقرأ أذكارك وتنسى كم عدّيت؟", "at": 1.0, "until": 2.4, "pop": "words"}
+      ]
+    },
+    {
+      "asset": "app_adhkar_ar",
+      "duration": 3.0,
+      "crop": [0.10, 0.27, 0.90, 0.98],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        {"text": "الأذكار بنصّها ومرجعها", "at": 0.0, "until": 3.0}
+      ]
+    },
+    {
+      "asset": "app_adhkar_ar",
+      "duration": 2.6,
+      "crop": [0.16, 0.62, 0.84, 0.98],
+      "push_in": 0.08,
+      "caption_style": "band",
+      "captions": [
+        {"text": "وعدّاد يساعدك بالعدّ", "at": 0.0, "until": 2.6, "pop": "words"}
+      ]
+    },
+    {
+      "asset": "app_companion_ar",
+      "duration": 2.4,
+      "crop": [0.10, 0.27, 0.90, 0.98],
+      "push_in": 0.04,
+      "caption_style": "band",
+      "captions": [
+        {"text": "ورفيق صغير يؤنسك", "at": 0.0, "until": 2.4}
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "مشمش",
+    "store_line": "تطبيق باشتراك\nمتوفّر على آب ستور وجوجل بلاي",
+    "url_line": "",
+    "duration": 2.4
+  },
+  "sound": {
+    "source": "pixabay",
+    "url": "https://cdn.pixabay.com/download/audio/2023/01/14/audio_40e0bb0280.mp3?filename=sufisama99-nasheed-islamic-background-133345.mp3",
+    "page_url": "https://pixabay.com/music/ambient-nasheed-islamic-background-133345/",
+    "licence_url": "https://pixabay.com/service/license-summary/",
+    "title": "Nasheed Islamic Background",
+    "author": "SufiSama99",
+    "start": 40.0,
+    "notes": "Pixabay Content License (commercial use, no attribution). Page re-read 9 Dec 2026: 6:32 long, no AI label."
+  },
+  "post_caption": "بعد صلاة الفجر تقرأ أذكارك وتنسى كم عدّيت؟\nفي مشمش الأذكار مكتوبة بنصّها العربي مع المرجع، ومعها عدّاد يساعدك في عدّ التكرار. ومعك رفيق صغير يؤنسك 🐱\nوأنت، وش يساعدك تحافظ على أذكارك؟\nمشمش على آب ستور وجوجل بلاي، والتطبيق فيه اشتراك.\n#أذكار #الأذكار_اليومية #ذكر #مسلم #تطبيقات_إسلامية",
+  "_test": {
+    "test_id": "T-mm-ar-hook-adhkar-2026-12",
+    "arm": "H2-fajr-question",
+    "control": "mm-ar-r3-f4-adhkar-count-001 (hook A «تقرأ الأذكار / وتنسى كم عدّيت؟»)",
+    "format_tag": "F4-text-hook-stock-then-app",
+    "hook_tag": "situation-question-after-fajr"
+  },
+  "_strategy": {
+    "id": "S-mm-ar-F4-fajr-question-adhkar-counter",
+    "hook_type": "relatable question tied to a daily moment (after Fajr)",
+    "format": "F4 text hook over stock footage, then full-bleed app screens",
+    "language": "ar (Gulf-leaning, readable MSA)",
+    "mode": "demo",
+    "angle": "adhkar + counter"
+  },
+  "_claims": [
+    {"text": "الأذكار بنصّها ومرجعها / عدّاد يساعدك بالعدّ / يساعدك في عدّ التكرار", "source": "live ar description v1.0.4: «اقرأ مختارات من الأذكار والأدعية اليومية مع النص العربي والمراجع وعدّاد للتكرار.» (https://itunes.apple.com/lookup?id=6788795610&country=sa&lang=ar, read 9 Dec 2026)"},
+    {"text": "رفيق صغير يؤنسك", "source": "live ar description: «تابع صلواتك الخمس كل يوم، مع رفيق صغير يؤنسك.»"},
+    {"text": "بعد صلاة الفجر", "source": "viewer's situation only; no claim that the app holds a morning-adhkar list."},
+    {"text": "فيه اشتراك / تطبيق باشتراك", "source": "live ar description: «مشمش Pro اشتراك اختياري يتجدد تلقائيًا.»; never «اختياري», never free."}
+  ],
+  "_tracking": {
+    "tiktok": {
+      "app_store": "https://apps.apple.com/sa/app/id6788795610?ct=tiktok-mm-ar-r4-adhkar-h2",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&utm_source=tiktok&utm_medium=social&utm_campaign=mm-ar-r4-f4-adhkar-count-h2"
+    },
+    "instagram": {
+      "app_store": "https://apps.apple.com/sa/app/id6788795610?ct=ig-mm-ar-r4-adhkar-h2",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&utm_source=instagram&utm_medium=social&utm_campaign=mm-ar-r4-f4-adhkar-count-h2"
+    }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "schema": 3,
+  "kind": "video",
+  "app": "mishmish",
+  "id": "mm-ar-r4-f4-ramadan-001",
+  "lang": "ar-SA",
+  "format": "F4",
+  "arabic_font": "sans",
+  "notes": "13.0 s, full-bleed. 'Ramadan in about 2 months': Ramadan 1448 is expected to begin around 8 Feb 2027 (Umm al-Qura estimate, subject to moon sighting), about 58 days after the 11-12 Dec posting dates, hence «تقريبًا». The clip claims NO Ramadan feature (no imsakiyya, no fasting tracker): it only invites starting a small habit now with prayer tracking and adhkar, which the listing supports. App screens: live ar App Store screenshots 06-insights (rendered once as the f2 slide, crop reused), 04-adhkar and 03-companion-room (crops from the rendered r3 adhkar video), v1.0.4, public demo data. Reviewer: the insights crop must read as a prayer log/calendar; no store headline, status bar or bezel.",
+  "assets": {
+    "minaret_night": {
+      "type": "video",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2020/03/25/34260-400974076_large.mp4",
+      "page_url": "https://pixabay.com/videos/mosque-minaret-islam-34260/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "title": "Illuminated mosque minaret, night sky",
+      "author": "DesignwithRiyas"
+    },
+    "app_insights_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cd/7d/d3/cd7dd33e-6bb8-0aa9-3bc7-f720c69dd86b/MM-baseline-ar-iphone-06-insights.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    },
+    "app_adhkar_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7f/6d/f2/7f6df2ef-597f-4522-a370-9e760ab699f9/MM-baseline-ar-iphone-04-adhkar.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    },
+    "app_companion_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/99/bf/7d99bfa8-bcd9-f3e7-3704-9fe10598ffb7/MM-baseline-ar-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    }
+  },
+  "shots": [
+    {
+      "asset": "minaret_night",
+      "start": 6.0,
+      "duration": 2.6,
+      "push_in": 0.06,
+      "caption_style": "outline",
+      "captions": [
+        {"text": "رمضان بعد شهرين تقريبًا", "at": 0.0, "until": 1.2, "pop": "words"},
+        {"text": "وش العادة اللي تبدأها الحين؟", "at": 1.2, "until": 2.6, "pop": "words"}
+      ]
+    },
+    {
+      "asset": "app_insights_ar",
+      "duration": 3.0,
+      "crop": [0.10, 0.27, 0.90, 0.98],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        {"text": "سجّل صلواتك وراجع تقويمك", "at": 0.0, "until": 3.0}
+      ]
+    },
+    {
+      "asset": "app_adhkar_ar",
+      "duration": 2.8,
+      "crop": [0.10, 0.27, 0.90, 0.98],
+      "push_in": 0.05,
+      "caption_style": "band",
+      "captions": [
+        {"text": "والأذكار اليومية مع عدّاد للتكرار", "at": 0.0, "until": 2.8}
+      ]
+    },
+    {
+      "asset": "app_companion_ar",
+      "duration": 2.2,
+      "crop": [0.10, 0.27, 0.90, 0.98],
+      "push_in": 0.04,
+      "caption_style": "band",
+      "captions": [
+        {"text": "ورفيق صغير يؤنسك", "at": 0.0, "until": 2.2}
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "مشمش",
+    "store_line": "تطبيق باشتراك\nمتوفّر على آب ستور وجوجل بلاي",
+    "url_line": "",
+    "duration": 2.4
+  },
+  "sound": {
+    "source": "pixabay",
+    "url": "https://cdn.pixabay.com/download/audio/2024/05/31/audio_dfcc64f061.mp3?filename=andrewfai-vocal-mmms-213611.mp3",
+    "page_url": "https://pixabay.com/music/vocal-vocal-mmms-213611/",
+    "licence_url": "https://pixabay.com/service/license-summary/",
+    "title": "Vocal Mmms",
+    "author": "andrewfai",
+    "start": 70.0,
+    "notes": "Pixabay Content License (commercial use, no attribution). Page re-read 9 Dec 2026: 3:37 long, no AI label, humming only."
+  },
+  "post_caption": "رمضان بعد شهرين تقريبًا.\nفي مشمش تسجّل صلواتك وتراجع تقويمك، وتقرأ الأذكار اليومية مع عدّاد للتكرار. ومعك رفيق صغير يؤنسك 🐱\nوش العادة اللي تبدأها من الحين؟\nمشمش على آب ستور وجوجل بلاي، والتطبيق فيه اشتراك.\n#رمضان #الصلاة #أذكار #مسلم #تطبيقات_إسلامية",
+  "_test": {
+    "test_id": "T-mm-ar-format-2026-12",
+    "arm": "F4-seasonal-countdown",
+    "format_tag": "F4-text-hook-stock-then-app",
+    "hook_tag": "seasonal-countdown-question"
+  },
+  "_strategy": {
+    "id": "S-mm-ar-F4-ramadan-countdown",
+    "hook_type": "seasonal countdown + open question",
+    "format": "F4 text hook over stock footage, then full-bleed app screens",
+    "language": "ar (Gulf-leaning, readable MSA)",
+    "mode": "demo",
+    "angle": "start prayer tracking + adhkar before Ramadan"
+  },
+  "_claims": [
+    {"text": "رمضان بعد شهرين تقريبًا", "source": "Ramadan 1448 expected ~8 Feb 2027 (Umm al-Qura estimate; moon sighting decides). Posting 11-12 Dec 2026 = ~58 days. Second-read item in CHATGPT_REQUEST.md."},
+    {"text": "سجّل صلواتك وراجع تقويمك / تسجّل صلواتك وتراجع تقويمك", "source": "live ar description v1.0.4: «اختر تنبيهات دخول الوقت، وسجّل صلواتك، وراجع تقويمك وسجلّك.» (https://itunes.apple.com/lookup?id=6788795610&country=sa&lang=ar, read 9 Dec 2026)"},
+    {"text": "الأذكار اليومية مع عدّاد للتكرار", "source": "live ar description: «اقرأ مختارات من الأذكار والأدعية اليومية مع النص العربي والمراجع وعدّاد للتكرار.»"},
+    {"text": "رفيق صغير يؤنسك", "source": "live ar description: «تابع صلواتك الخمس كل يوم، مع رفيق صغير يؤنسك.»"},
+    {"text": "فيه اشتراك", "source": "live ar description: «مشمش Pro اشتراك اختياري يتجدد تلقائيًا.»; never «اختياري», never free."}
+  ],
+  "_tracking": {
+    "tiktok": {
+      "app_store": "https://apps.apple.com/sa/app/id6788795610?ct=tiktok-mm-ar-r4-ramadan",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&utm_source=tiktok&utm_medium=social&utm_campaign=mm-ar-r4-f4-ramadan-001"
+    },
+    "instagram": {
+      "app_store": "https://apps.apple.com/sa/app/id6788795610?ct=ig-mm-ar-r4-ramadan",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&utm_source=instagram&utm_medium=social&utm_campaign=mm-ar-r4-f4-ramadan-001"
+    }
+  }
+}

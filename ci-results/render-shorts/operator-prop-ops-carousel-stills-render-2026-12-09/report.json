@@ -1,0 +1,375 @@
+{
+  "renderer_version": "2",
+  "carousel_renderer_version": "carousel-1",
+  "ok": true,
+  "results": [
+    {
+      "storyboard": "content/cleanstreak/cs-ar-001/storyboard.json",
+      "status": "held",
+      "hold": "superseded by cs-ar-004/005 (Arabic hooks)",
+      "schema_check": "ok"
+    },
+    {
+      "storyboard": "content/cleanstreak/cs-ar-002/storyboard.json",
+      "status": "held",
+      "hold": "superseded by cs-ar-004/005 (Arabic hooks)",
+      "schema_check": "ok"
+    },
+    {
+      "storyboard": "content/cleanstreak/cs-ar-003/storyboard.json",
+      "status": "held",
+      "hold": "superseded by cs-ar-004/005 (Arabic hooks)",
+      "schema_check": "ok"
+    },
+    {
+      "app": "cleanstreak",
+      "id": "cs-ar-004",
+      "storyboard": "content/cleanstreak/cs-ar-004/storyboard.json",
+      "video": "media/cleanstreak/cs-ar-004.mp4",
+      "poster": "media/cleanstreak/cs-ar-004.jpg",
+      "status": "unchanged",
+      "size_bytes": 355520,
+      "duration_s": 9.8,
+      "contact_sheet": "cleanstreak-cs-ar-004.contact.png"
+    },
+    {
+      "app": "cleanstreak",
+      "id": "cs-ar-005",
+      "storyboard": "content/cleanstreak/cs-ar-005/storyboard.json",
+      "video": "media/cleanstreak/cs-ar-005.mp4",
+      "poster": "media/cleanstreak/cs-ar-005.jpg",
+      "status": "unchanged",
+      "size_bytes": 447120,
+      "duration_s": 11.8,
+      "contact_sheet": "cleanstreak-cs-ar-005.contact.png"
+    },
+    {
+      "app": "cleanstreak",
+      "id": "cs-ar-008",
+      "storyboard": "content/cleanstreak/cs-ar-008/storyboard.json",
+      "video": "media/cleanstreak/cs-ar-008.mp4",
+      "poster": "media/cleanstreak/cs-ar-008.jpg",
+      "status": "unchanged",
+      "size_bytes": 470278,
+      "duration_s": 12.0,
+      "contact_sheet": "cleanstreak-cs-ar-008.contact.png"
+    },
+    {
+      "app": "cleanstreak",
+      "id": "cs-ar-009",
+      "storyboard": "content/cleanstreak/cs-ar-009/storyboard.json",
+      "video": "media/cleanstreak/cs-ar-009.mp4",
+      "poster": "media/cleanstreak/cs-ar-009.jpg",
+      "status": "unchanged",
+      "size_bytes": 484050,
+      "duration_s": 12.1,
+      "contact_sheet": "cleanstreak-cs-ar-009.contact.png"
+    },
+    {
+      "storyboard": "content/cleanstreak/cs-en-002/storyboard.json",
+      "status": "held",
+      "hold": "privacy (r5, 2026-12-06): every capture is a public App Store screenshot whose account is not provably demo or fixture data (2-Milestones shows 'Day 1033 / Reached Jun 10, 2023', 3-Daily is dated TUESDAY, APRIL 7, en-GB-05 shows a first-person coach chat, en-GB-06 shows personal reasons and savings). Re-enable only after every image is replaced by a smoke-run fixture capture committed under content/cleanstreak/screens/ (then re-derive the crops on a contact sheet) and this key is removed.",
+      "schema_check": "ok"
+    },
+    {
+      "storyboard": "content/cleanstreak/cs-en-003/storyboard.json",
+      "status": "held",
+      "hold": "privacy (r5, 2026-12-06): every capture is a public App Store screenshot whose account is not provably demo or fixture data (1-Streak shows '2 years without cigarettes, started May 17, 2023' with a real-device status bar 20:55, 3-Daily is dated TUESDAY, APRIL 7, en-GB-05 shows the coach chat 'All my friends are drinking...'). Re-enable only after every image is replaced by a smoke-run fixture capture committed under content/cleanstreak/screens/ (then re-derive the crops on a contact sheet) and this key is removed.",
+      "schema_check": "ok"
+    },
+    {
+      "storyboard": "content/cleanstreak/cs-sample-001/storyboard.json",
+      "status": "held",
+      "hold": "retired (r5, 2026-12-06): renderer-1 pipeline sample, obsolete under content/README.md renderer 2: it uses the removed keys pan/zoom/text_position, its job (prove the pipeline) is done by the production storyboards, its hook 'Quitting vaping?' sits over a 'without cigarettes' screen, and its captures are not provably demo data (1-Streak: '2 years without cigarettes, started May 17, 2023'). Kept only as history; delete this folder and media/cleanstreak/cs-sample-001.* at the next cleanup. Not to be published.",
+      "schema_check": "would be invalid: shots[0]: ['pan', 'text_position', 'zoom'] removed in renderer 2 (r3): use crop, caption_band and hook_visual (content/README.md)"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-fr-001",
+      "storyboard": "content/mishmish/mm-fr-001/storyboard.json",
+      "video": "media/mishmish/mm-fr-001.mp4",
+      "poster": "media/mishmish/mm-fr-001.jpg",
+      "status": "unchanged",
+      "size_bytes": 771375,
+      "duration_s": 13.8,
+      "contact_sheet": "mishmish-mm-fr-001.contact.png"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-fr-002",
+      "storyboard": "content/mishmish/mm-fr-002/storyboard.json",
+      "video": "media/mishmish/mm-fr-002.mp4",
+      "poster": "media/mishmish/mm-fr-002.jpg",
+      "status": "unchanged",
+      "size_bytes": 892477,
+      "duration_s": 15.6,
+      "contact_sheet": "mishmish-mm-fr-002.contact.png"
+    },
+    {
+      "storyboard": "content/mishmish/mm-sample-001/storyboard.json",
+      "status": "held",
+      "hold": "retired (r5, 2026-12-06): renderer-1 pipeline sample, obsolete under content/README.md renderer 2: it uses the removed keys pan/zoom/text_position, its end card 'Prayer tracker on the App Store and Google Play' omits the subscription (MishMish Play description: new accounts may require MishMish Pro), and its job (prove the pipeline) is done by mm-fr-001/002. Kept only as history; delete this folder and media/mishmish/mm-sample-001.* at the next cleanup. Not to be published.",
+      "schema_check": "would be invalid: shots[0]: ['pan', 'text_position', 'zoom'] removed in renderer 2 (r3): use crop, caption_band and hook_visual (content/README.md)"
+    },
+    {
+      "kind": "stills",
+      "app": "cleanstreak",
+      "id": "cs-ar-stills-001",
+      "still_set": "content/cleanstreak/cs-ar-stills-001/still-set.json",
+      "folder": "media/cleanstreak/stills/cs-ar-stills-001",
+      "frames": 6,
+      "sizes": [
+        "appstore",
+        "carousel916"
+      ],
+      "status": "unchanged",
+      "contact_sheet": "cleanstreak-cs-ar-stills-001.contact.png",
+      "files": [
+        "frame-01-appstore.png",
+        "frame-01-carousel916.jpg",
+        "frame-02-appstore.png",
+        "frame-02-carousel916.jpg",
+        "frame-03-appstore.png",
+        "frame-03-carousel916.jpg",
+        "frame-04-appstore.png",
+        "frame-04-carousel916.jpg",
+        "frame-05-appstore.png",
+        "frame-05-carousel916.jpg",
+        "frame-06-appstore.png",
+        "frame-06-carousel916.jpg"
+      ],
+      "previews": [
+        "cleanstreak-cs-ar-stills-001-frame-01-appstore.jpg",
+        "cleanstreak-cs-ar-stills-001-frame-01-carousel916.jpg",
+        "cleanstreak-cs-ar-stills-001-frame-02-appstore.jpg",
+        "cleanstreak-cs-ar-stills-001-frame-02-carousel916.jpg",
+        "cleanstreak-cs-ar-stills-001-frame-03-appstore.jpg",
+        "cleanstreak-cs-ar-stills-001-frame-03-carousel916.jpg",
+        "cleanstreak-cs-ar-stills-001-frame-04-appstore.jpg",
+        "cleanstreak-cs-ar-stills-001-frame-04-carousel916.jpg",
+        "cleanstreak-cs-ar-stills-001-frame-05-appstore.jpg",
+        "cleanstreak-cs-ar-stills-001-frame-05-carousel916.jpg",
+        "cleanstreak-cs-ar-stills-001-frame-06-appstore.jpg",
+        "cleanstreak-cs-ar-stills-001-frame-06-carousel916.jpg"
+      ],
+      "outputs": [
+        {
+          "file": "media/cleanstreak/stills/cs-ar-stills-001/frame-01-appstore.png",
+          "format": "PNG",
+          "mode": "RGB",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 612086
+        },
+        {
+          "file": "media/cleanstreak/stills/cs-ar-stills-001/frame-01-carousel916.jpg",
+          "format": "JPEG",
+          "mode": "RGB",
+          "width": 1080,
+          "height": 1920,
+          "bytes": 102952
+        },
+        {
+          "file": "media/cleanstreak/stills/cs-ar-stills-001/frame-02-appstore.png",
+          "format": "PNG",
+          "mode": "RGB",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 481905
+        },
+        {
+          "file": "media/cleanstreak/stills/cs-ar-stills-001/frame-02-carousel916.jpg",
+          "format": "JPEG",
+          "mode": "RGB",
+          "width": 1080,
+          "height": 1920,
+          "bytes": 118191
+        },
+        {
+          "file": "media/cleanstreak/stills/cs-ar-stills-001/frame-03-appstore.png",
+          "format": "PNG",
+          "mode": "RGB",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 496368
+        },
+        {
+          "file": "media/cleanstreak/stills/cs-ar-stills-001/frame-03-carousel916.jpg",
+          "format": "JPEG",
+          "mode": "RGB",
+          "width": 1080,
+          "height": 1920,
+          "bytes": 113085
+        },
+        {
+          "file": "media/cleanstreak/stills/cs-ar-stills-001/frame-04-appstore.png",
+          "format": "PNG",
+          "mode": "RGB",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 466189
+        },
+        {
+          "file": "media/cleanstreak/stills/cs-ar-stills-001/frame-04-carousel916.jpg",
+          "format": "JPEG",
+          "mode": "RGB",
+          "width": 1080,
+          "height": 1920,
+          "bytes": 118159
+        },
+        {
+          "file": "media/cleanstreak/stills/cs-ar-stills-001/frame-05-appstore.png",
+          "format": "PNG",
+          "mode": "RGB",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 569441
+        },
+        {
+          "file": "media/cleanstreak/stills/cs-ar-stills-001/frame-05-carousel916.jpg",
+          "format": "JPEG",
+          "mode": "RGB",
+          "width": 1080,
+          "height": 1920,
+          "bytes": 120251
+        },
+        {
+          "file": "media/cleanstreak/stills/cs-ar-stills-001/frame-06-appstore.png",
+          "format": "PNG",
+          "mode": "RGB",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 431332
+        },
+        {
+          "file": "media/cleanstreak/stills/cs-ar-stills-001/frame-06-carousel916.jpg",
+          "format": "JPEG",
+          "mode": "RGB",
+          "width": 1080,
+          "height": 1920,
+          "bytes": 110156
+        }
+      ]
+    },
+    {
+      "kind": "stills",
+      "app": "mishmish",
+      "id": "mm-fr-stills-001",
+      "still_set": "content/mishmish/mm-fr-stills-001/still-set.json",
+      "folder": "media/mishmish/stills/mm-fr-stills-001",
+      "frames": 5,
+      "sizes": [
+        "appstore",
+        "carousel916"
+      ],
+      "status": "unchanged",
+      "contact_sheet": "mishmish-mm-fr-stills-001.contact.png",
+      "files": [
+        "frame-01-appstore.png",
+        "frame-01-carousel916.jpg",
+        "frame-02-appstore.png",
+        "frame-02-carousel916.jpg",
+        "frame-03-appstore.png",
+        "frame-03-carousel916.jpg",
+        "frame-04-appstore.png",
+        "frame-04-carousel916.jpg",
+        "frame-05-appstore.png",
+        "frame-05-carousel916.jpg"
+      ],
+      "previews": [
+        "mishmish-mm-fr-stills-001-frame-01-appstore.jpg",
+        "mishmish-mm-fr-stills-001-frame-01-carousel916.jpg",
+        "mishmish-mm-fr-stills-001-frame-02-appstore.jpg",
+        "mishmish-mm-fr-stills-001-frame-02-carousel916.jpg",
+        "mishmish-mm-fr-stills-001-frame-03-appstore.jpg",
+        "mishmish-mm-fr-stills-001-frame-03-carousel916.jpg",
+        "mishmish-mm-fr-stills-001-frame-04-appstore.jpg",
+        "mishmish-mm-fr-stills-001-frame-04-carousel916.jpg",
+        "mishmish-mm-fr-stills-001-frame-05-appstore.jpg",
+        "mishmish-mm-fr-stills-001-frame-05-carousel916.jpg"
+      ],
+      "outputs": [
+        {
+          "file": "media/mishmish/stills/mm-fr-stills-001/frame-01-appstore.png",
+          "format": "PNG",
+          "mode": "RGB",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 747335
+        },
+        {
+          "file": "media/mishmish/stills/mm-fr-stills-001/frame-01-carousel916.jpg",
+          "format": "JPEG",
+          "mode": "RGB",
+          "width": 1080,
+          "height": 1920,
+          "bytes": 116494
+        },
+        {
+          "file": "media/mishmish/stills/mm-fr-stills-001/frame-02-appstore.png",
+          "format": "PNG",
+          "mode": "RGB",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 654939
+        },
+        {
+          "file": "media/mishmish/stills/mm-fr-stills-001/frame-02-carousel916.jpg",
+          "format": "JPEG",
+          "mode": "RGB",
+          "width": 1080,
+          "height": 1920,
+          "bytes": 120039
+        },
+        {
+          "file": "media/mishmish/stills/mm-fr-stills-001/frame-03-appstore.png",
+          "format": "PNG",
+          "mode": "RGB",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 382420
+        },
+        {
+          "file": "media/mishmish/stills/mm-fr-stills-001/frame-03-carousel916.jpg",
+          "format": "JPEG",
+          "mode": "RGB",
+          "width": 1080,
+          "height": 1920,
+          "bytes": 116575
+        },
+        {
+          "file": "media/mishmish/stills/mm-fr-stills-001/frame-04-appstore.png",
+          "format": "PNG",
+          "mode": "RGB",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 226703
+        },
+        {
+          "file": "media/mishmish/stills/mm-fr-stills-001/frame-04-carousel916.jpg",
+          "format": "JPEG",
+          "mode": "RGB",
+          "width": 1080,
+          "height": 1920,
+          "bytes": 87737
+        },
+        {
+          "file": "media/mishmish/stills/mm-fr-stills-001/frame-05-appstore.png",
+          "format": "PNG",
+          "mode": "RGB",
+          "width": 1290,
+          "height": 2796,
+          "bytes": 522646
+        },
+        {
+          "file": "media/mishmish/stills/mm-fr-stills-001/frame-05-carousel916.jpg",
+          "format": "JPEG",
+          "mode": "RGB",
+          "width": 1080,
+          "height": 1920,
+          "bytes": 134165
+        }
+      ]
+    }
+  ]
+}

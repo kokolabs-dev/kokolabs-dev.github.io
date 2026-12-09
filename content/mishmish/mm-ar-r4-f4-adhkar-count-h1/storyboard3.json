@@ -6,7 +6,7 @@
   "lang": "ar-SA",
   "format": "F4",
   "arabic_font": "sans",
-  "notes": "12.8 s, full-bleed. HOOK VARIANT H1 (number opening) of mm-ar-r3-f4-adhkar-count-001: only the first 2.4 s change (new hook text, minaret clip from 4.0 s instead of 1.0 s); shots 2-4, end card and claims are copied unchanged from the r3 storyboard that rendered on operator/content-render-ar-r3-h12-r2-2026-12-09 (media/mishmish/mm-ar-r3-f4-adhkar-count-001.json, 9 Dec 17:38Z). Hook: a count running «٣١، ٣٢، ولا ٣٣؟» then «تنسى وين وصلت؟» (wording of the r3 approved variant B). The numbers name no specific dhikr and the clip gives no ruling. Sound: Pixabay nasheed (vocal, no instruments named on the page), not the bee-hive drone. Review: hook digits render as Arabic-Indic and read right to left; the rest as the r3 contact sheet.",
+  "notes": "12.8 s, full-bleed. HOOK VARIANT H1 (number opening) of mm-ar-r3-f4-adhkar-count-001. r4-chatgpt-fixes (10 Dec): hook numbers changed from 31-33 to «٧، ٨، ولا ٩؟» so the count no longer suggests the 33x post-prayer tasbih (not in the listing); shot 2 says «أذكار مختارة بنصّها ومراجعها» because the listing promises a selection («مختارات من الأذكار»), not all adhkar; same change in H2 so the H1/H2 comparison stays clean. Shots 3-4, crops, timings and the minaret trim are unchanged from r4. End card: «فيه اشتراك يتجدّد تلقائيًا» (no Latin 'Pro' on an Arabic line: render3 needs one font for the whole line; no «اختياري», see _claims). Sound: Pixabay nasheed (vocal), unchanged. Review: hook digits render as Arabic-Indic and read right to left.",
   "assets": {
     "minaret_night": {
       "type": "video",
@@ -39,7 +39,7 @@
       "push_in": 0.06,
       "caption_style": "outline",
       "captions": [
-        {"text": "٣١، ٣٢، ولا ٣٣؟", "at": 0.0, "until": 1.2, "pop": "words"},
+        {"text": "٧، ٨، ولا ٩؟", "at": 0.0, "until": 1.2, "pop": "words"},
         {"text": "تنسى وين وصلت؟", "at": 1.2, "until": 2.4, "pop": "words"}
       ]
     },
@@ -50,7 +50,7 @@
       "push_in": 0.03,
       "caption_style": "band",
       "captions": [
-        {"text": "الأذكار بنصّها ومرجعها", "at": 0.0, "until": 3.0}
+        {"text": "أذكار مختارة بنصّها ومراجعها", "at": 0.0, "until": 3.0}
       ]
     },
     {
@@ -76,7 +76,7 @@
   ],
   "end_card": {
     "app_name": "مشمش",
-    "store_line": "تطبيق باشتراك\nمتوفّر على آب ستور وجوجل بلاي",
+    "store_line": "فيه اشتراك يتجدّد تلقائيًا\nمتوفّر على آب ستور وجوجل بلاي",
     "url_line": "",
     "duration": 2.4
   },
@@ -90,7 +90,7 @@
     "start": 8.0,
     "notes": "Pixabay Content License (commercial use, no attribution). Page re-read 9 Dec 2026: 6:32 long, no AI label, described as vocal harmonies."
   },
-  "post_caption": "٣١، ٣٢، ولا ٣٣؟ تنسى وين وصلت؟\nفي مشمش الأذكار مكتوبة بنصّها العربي مع المرجع، ومعها عدّاد يساعدك في عدّ التكرار. ومعك رفيق صغير يؤنسك 🐱\nوأنت، كيف تحفظ عدّك؟\nمشمش على آب ستور وجوجل بلاي، والتطبيق فيه اشتراك.\n#أذكار #الأذكار_اليومية #ذكر #مسلم #تطبيقات_إسلامية",
+  "post_caption": "٧، ٨، ولا ٩؟ تنسى وين وصلت؟\nفي مشمش تلقى مختارات من الأذكار بالنص العربي والمراجع، ومعها عدّاد للتكرار. ومعك رفيق صغير يؤنسك 🐱\nوش رأيك بتصميم العدّاد؟\nمشمش على آب ستور وجوجل بلاي، وفيه اشتراك Pro يتجدّد تلقائيًا.\n#أذكار #الأذكار_اليومية #ذكر #مسلم #تطبيقات_إسلامية",
   "_test": {
     "test_id": "T-mm-ar-hook-adhkar-2026-12",
     "arm": "H1-number",
@@ -107,9 +107,10 @@
     "angle": "adhkar + counter"
   },
   "_claims": [
-    {"text": "الأذكار بنصّها ومرجعها / عدّاد يساعدك بالعدّ / يساعدك في عدّ التكرار", "source": "live ar description v1.0.4: «اقرأ مختارات من الأذكار والأدعية اليومية مع النص العربي والمراجع وعدّاد للتكرار.» (https://itunes.apple.com/lookup?id=6788795610&country=sa&lang=ar, read 9 Dec 2026 by ext:mm:content-ar-r4)"},
+    {"text": "٧، ٨، ولا ٩؟", "source": "no claim: a neutral running count; names no dhikr and no repetition number (31-33 removed after the ChatGPT second read, 9 Dec)."},
+    {"text": "أذكار مختارة بنصّها ومراجعها / وعدّاد يساعدك بالعدّ / مختارات من الأذكار بالنص العربي والمراجع، ومعها عدّاد للتكرار", "source": "live ar description v1.0.4: «اقرأ مختارات من الأذكار والأدعية اليومية مع النص العربي والمراجع وعدّاد للتكرار.» (https://itunes.apple.com/lookup?id=6788795610&country=sa&lang=ar, re-read 10 Dec 2026 by ext:mm:content-ar-r4-chatgpt-fixes)"},
     {"text": "رفيق صغير يؤنسك", "source": "live ar description: «تابع صلواتك الخمس كل يوم، مع رفيق صغير يؤنسك.» (same read)"},
-    {"text": "فيه اشتراك / تطبيق باشتراك", "source": "live ar description: «مشمش Pro اشتراك اختياري يتجدد تلقائيًا.»; Play says new accounts may require Pro, so never «اختياري», never free."}
+    {"text": "فيه اشتراك (Pro) يتجدّد تلقائيًا / آب ستور وجوجل بلاي", "source": "App Store ar: «مشمش Pro اشتراك اختياري يتجدد تلقائيًا.» (same read). Google Play: store page live (https://play.google.com/store/apps/details?id=com.sahar.app&hl=ar, title «مشمش: أوقات الصلاة والأذان», 10 Dec); Play full description (OPERATOR_LOG 5 Dec): 'New accounts may require a MishMish Pro subscription'. Because the footer names both stores, «اختياري» is NOT used until Play's text says optional too; auto-renewal is true on both. Never «مجان…»."}
   ],
   "_tracking": {
     "tiktok": {

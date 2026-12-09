@@ -6,7 +6,7 @@
   "lang": "ar-SA",
   "format": "F4",
   "arabic_font": "sans",
-  "notes": "12.8 s, full-bleed. HOOK VARIANT H2 (situation question after Fajr) of mm-ar-r3-f4-adhkar-count-001: only the first 2.4 s change (new hook, minaret clip from 8.0 s, a night sky fits pre-dawn); shots 2-4, end card and claims are copied unchanged from the r3 storyboard that rendered on operator/content-render-ar-r3-h12-r2-2026-12-09. The hook sets the viewer's moment (after Fajr); it does NOT claim the app has a morning-adhkar list (no source shows that, see r3 hashtag fix). The r3 team kept a post-prayer hook only 'if the screen shows post-prayer adhkar': REVIEWER, if the 04-adhkar crop visibly shows evening-only content, hold this variant. Sound: same Pixabay nasheed as H1 at another offset, so the H1/H2 comparison is not confounded by the bed.",
+  "notes": "12.8 s, full-bleed. HOOK VARIANT H2 of mm-ar-r3-f4-adhkar-count-001. r4-chatgpt-fixes (10 Dec): 'after Fajr' removed (it could imply a morning-adhkar list the listing does not name); new hook «وأنت تقرأ أذكارك» / «تنسى كم عدّيت؟» (second-person, the viewer's moment, no time of day). This is now close to the control's wording: H2 mostly measures the 'وأنت … أذكارك' framing and slot variance; H1 vs H2 stays a clean comparison (same bed, same body). The arm id 'H2-fajr-question' and hook_tag are kept unchanged as identifiers (brief: keep every id); they are historical labels. Shot 2 now «أذكار مختارة بنصّها ومراجعها» (listing says a selection), as in H1. Shots 3-4, crops, timings and the minaret trim unchanged. End card: «فيه اشتراك يتجدّد تلقائيًا».",
   "assets": {
     "minaret_night": {
       "type": "video",
@@ -39,8 +39,8 @@
       "push_in": 0.06,
       "caption_style": "outline",
       "captions": [
-        {"text": "بعد صلاة الفجر", "at": 0.0, "until": 1.0, "pop": "words"},
-        {"text": "تقرأ أذكارك وتنسى كم عدّيت؟", "at": 1.0, "until": 2.4, "pop": "words"}
+        {"text": "وأنت تقرأ أذكارك", "at": 0.0, "until": 1.0, "pop": "words"},
+        {"text": "تنسى كم عدّيت؟", "at": 1.0, "until": 2.4, "pop": "words"}
       ]
     },
     {
@@ -50,7 +50,7 @@
       "push_in": 0.03,
       "caption_style": "band",
       "captions": [
-        {"text": "الأذكار بنصّها ومرجعها", "at": 0.0, "until": 3.0}
+        {"text": "أذكار مختارة بنصّها ومراجعها", "at": 0.0, "until": 3.0}
       ]
     },
     {
@@ -76,7 +76,7 @@
   ],
   "end_card": {
     "app_name": "مشمش",
-    "store_line": "تطبيق باشتراك\nمتوفّر على آب ستور وجوجل بلاي",
+    "store_line": "فيه اشتراك يتجدّد تلقائيًا\nمتوفّر على آب ستور وجوجل بلاي",
     "url_line": "",
     "duration": 2.4
   },
@@ -90,27 +90,28 @@
     "start": 40.0,
     "notes": "Pixabay Content License (commercial use, no attribution). Page re-read 9 Dec 2026: 6:32 long, no AI label."
   },
-  "post_caption": "بعد صلاة الفجر تقرأ أذكارك وتنسى كم عدّيت؟\nفي مشمش الأذكار مكتوبة بنصّها العربي مع المرجع، ومعها عدّاد يساعدك في عدّ التكرار. ومعك رفيق صغير يؤنسك 🐱\nوأنت، وش يساعدك تحافظ على أذكارك؟\nمشمش على آب ستور وجوجل بلاي، والتطبيق فيه اشتراك.\n#أذكار #الأذكار_اليومية #ذكر #مسلم #تطبيقات_إسلامية",
+  "post_caption": "وأنت تقرأ أذكارك، تنسى كم عدّيت؟\nفي مشمش تلقى مختارات من الأذكار بالنص العربي والمراجع، ومعها عدّاد للتكرار. ومعك رفيق صغير يؤنسك 🐱\nوش يهمّك في شاشة الأذكار؟\nمشمش على آب ستور وجوجل بلاي، وفيه اشتراك Pro يتجدّد تلقائيًا.\n#أذكار #الأذكار_اليومية #ذكر #مسلم #تطبيقات_إسلامية",
   "_test": {
     "test_id": "T-mm-ar-hook-adhkar-2026-12",
     "arm": "H2-fajr-question",
     "control": "mm-ar-r3-f4-adhkar-count-001 (hook A «تقرأ الأذكار / وتنسى كم عدّيت؟»)",
     "format_tag": "F4-text-hook-stock-then-app",
-    "hook_tag": "situation-question-after-fajr"
+    "hook_tag": "situation-question-after-fajr",
+    "_label_note": "ids kept from r4; since 10 Dec the hook is «وأنت تقرأ أذكارك / تنسى كم عدّيت؟» (no Fajr)"
   },
   "_strategy": {
     "id": "S-mm-ar-F4-fajr-question-adhkar-counter",
-    "hook_type": "relatable question tied to a daily moment (after Fajr)",
+    "hook_type": "relatable question in the second person (while reading adhkar), no time of day",
     "format": "F4 text hook over stock footage, then full-bleed app screens",
     "language": "ar (Gulf-leaning, readable MSA)",
     "mode": "demo",
     "angle": "adhkar + counter"
   },
   "_claims": [
-    {"text": "الأذكار بنصّها ومرجعها / عدّاد يساعدك بالعدّ / يساعدك في عدّ التكرار", "source": "live ar description v1.0.4: «اقرأ مختارات من الأذكار والأدعية اليومية مع النص العربي والمراجع وعدّاد للتكرار.» (https://itunes.apple.com/lookup?id=6788795610&country=sa&lang=ar, read 9 Dec 2026)"},
+    {"text": "أذكار مختارة بنصّها ومراجعها / وعدّاد يساعدك بالعدّ / مختارات من الأذكار بالنص العربي والمراجع، ومعها عدّاد للتكرار", "source": "live ar description v1.0.4: «اقرأ مختارات من الأذكار والأدعية اليومية مع النص العربي والمراجع وعدّاد للتكرار.» (https://itunes.apple.com/lookup?id=6788795610&country=sa&lang=ar, re-read 10 Dec 2026)"},
     {"text": "رفيق صغير يؤنسك", "source": "live ar description: «تابع صلواتك الخمس كل يوم، مع رفيق صغير يؤنسك.»"},
-    {"text": "بعد صلاة الفجر", "source": "viewer's situation only; no claim that the app holds a morning-adhkar list."},
-    {"text": "فيه اشتراك / تطبيق باشتراك", "source": "live ar description: «مشمش Pro اشتراك اختياري يتجدد تلقائيًا.»; never «اختياري», never free."}
+    {"text": "وأنت تقرأ أذكارك", "source": "viewer's situation only; no time of day, no claim of a morning/evening list."},
+    {"text": "فيه اشتراك (Pro) يتجدّد تلقائيًا / آب ستور وجوجل بلاي", "source": "App Store ar: «مشمش Pro اشتراك اختياري يتجدد تلقائيًا.»; Play page live 10 Dec (https://play.google.com/store/apps/details?id=com.sahar.app&hl=ar); Play description (OPERATOR_LOG 5 Dec) says new accounts may require Pro, so no «اختياري» while both stores are named. Never «مجان…»."}
   ],
   "_tracking": {
     "tiktok": {

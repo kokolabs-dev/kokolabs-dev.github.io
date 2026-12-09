@@ -6,7 +6,7 @@
   "lang": "ar-SA",
   "format": "F4",
   "arabic_font": "sans",
-  "notes": "13.0 s, full-bleed. 'Ramadan in about 2 months': Ramadan 1448 is expected to begin around 8 Feb 2027 (Umm al-Qura estimate, subject to moon sighting), about 58 days after the 11-12 Dec posting dates, hence «تقريبًا». The clip claims NO Ramadan feature (no imsakiyya, no fasting tracker): it only invites starting a small habit now with prayer tracking and adhkar, which the listing supports. App screens: live ar App Store screenshots 06-insights (rendered once as the f2 slide, crop reused), 04-adhkar and 03-companion-room (crops from the rendered r3 adhkar video), v1.0.4, public demo data. Reviewer: the insights crop must read as a prayer log/calendar; no store headline, status bar or bezel.",
+  "notes": "13.0 s, full-bleed. 'Ramadan in about 2 months': Ramadan 1448 is expected to begin around 8 Feb 2027 (Umm al-Qura estimate, subject to moon sighting), 58-59 days after the 11-12 Dec posting dates, hence «تقريبًا». r4-chatgpt-fixes (10 Dec): the caption now says «والبداية حسب رؤية الهلال»; #استقبال_رمضان replaces #مسلم (5 hashtags kept); shot 3 «وأذكار مختارة مع عدّاد للتكرار» (listing: a selection, not all daily adhkar); closing question product-focused. Hook, timings, crops and sound unchanged. The clip claims NO Ramadan feature. App screens: live ar App Store screenshots 06-insights, 04-adhkar, 03-companion-room (v1.0.4, public demo data). Reviewer: the insights crop must read as a prayer log/calendar; no store headline, status bar or bezel.",
   "assets": {
     "minaret_night": {
       "type": "video",
@@ -66,7 +66,7 @@
       "push_in": 0.05,
       "caption_style": "band",
       "captions": [
-        {"text": "والأذكار اليومية مع عدّاد للتكرار", "at": 0.0, "until": 2.8}
+        {"text": "وأذكار مختارة مع عدّاد للتكرار", "at": 0.0, "until": 2.8}
       ]
     },
     {
@@ -82,7 +82,7 @@
   ],
   "end_card": {
     "app_name": "مشمش",
-    "store_line": "تطبيق باشتراك\nمتوفّر على آب ستور وجوجل بلاي",
+    "store_line": "فيه اشتراك يتجدّد تلقائيًا\nمتوفّر على آب ستور وجوجل بلاي",
     "url_line": "",
     "duration": 2.4
   },
@@ -96,12 +96,13 @@
     "start": 70.0,
     "notes": "Pixabay Content License (commercial use, no attribution). Page re-read 9 Dec 2026: 3:37 long, no AI label, humming only."
   },
-  "post_caption": "رمضان بعد شهرين تقريبًا.\nفي مشمش تسجّل صلواتك وتراجع تقويمك، وتقرأ الأذكار اليومية مع عدّاد للتكرار. ومعك رفيق صغير يؤنسك 🐱\nوش العادة اللي تبدأها من الحين؟\nمشمش على آب ستور وجوجل بلاي، والتطبيق فيه اشتراك.\n#رمضان #الصلاة #أذكار #مسلم #تطبيقات_إسلامية",
+  "post_caption": "رمضان بعد شهرين تقريبًا، والبداية حسب رؤية الهلال.\nفي مشمش تسجّل صلواتك وتراجع تقويمك، وتقرأ أذكار مختارة مع عدّاد للتكرار، ومعك رفيق صغير يؤنسك 🐱\nتبدأ بالسجلّ ولا بالأذكار؟\nمشمش على آب ستور وجوجل بلاي، وفيه اشتراك Pro يتجدّد تلقائيًا.\n#رمضان #استقبال_رمضان #الصلاة #أذكار #تطبيقات_إسلامية",
   "_test": {
     "test_id": "T-mm-ar-format-2026-12",
     "arm": "F4-seasonal-countdown",
     "format_tag": "F4-text-hook-stock-then-app",
-    "hook_tag": "seasonal-countdown-question"
+    "hook_tag": "seasonal-countdown-question",
+    "_hashtag_test": "#استقبال_رمضان in place of #مسلم (single post, no control: read as a hint only; compare hashtag-page views if TikTok analytics shows traffic source by hashtag)"
   },
   "_strategy": {
     "id": "S-mm-ar-F4-ramadan-countdown",
@@ -112,11 +113,11 @@
     "angle": "start prayer tracking + adhkar before Ramadan"
   },
   "_claims": [
-    {"text": "رمضان بعد شهرين تقريبًا", "source": "Ramadan 1448 expected ~8 Feb 2027 (Umm al-Qura estimate; moon sighting decides). Posting 11-12 Dec 2026 = ~58 days. Second-read item in CHATGPT_REQUEST.md."},
-    {"text": "سجّل صلواتك وراجع تقويمك / تسجّل صلواتك وتراجع تقويمك", "source": "live ar description v1.0.4: «اختر تنبيهات دخول الوقت، وسجّل صلواتك، وراجع تقويمك وسجلّك.» (https://itunes.apple.com/lookup?id=6788795610&country=sa&lang=ar, read 9 Dec 2026)"},
-    {"text": "الأذكار اليومية مع عدّاد للتكرار", "source": "live ar description: «اقرأ مختارات من الأذكار والأدعية اليومية مع النص العربي والمراجع وعدّاد للتكرار.»"},
+    {"text": "رمضان بعد شهرين تقريبًا، والبداية حسب رؤية الهلال", "source": "Ramadan 1448 expected ~8 Feb 2027 (Umm al-Qura estimate; moon sighting decides). Posting 11-12 Dec 2026 = 58-59 days. Not an app claim."},
+    {"text": "سجّل صلواتك وراجع تقويمك / تسجّل صلواتك وتراجع تقويمك", "source": "live ar description v1.0.4: «اختر تنبيهات دخول الوقت، وسجّل صلواتك، وراجع تقويمك وسجلّك.» (https://itunes.apple.com/lookup?id=6788795610&country=sa&lang=ar, re-read 10 Dec 2026)"},
+    {"text": "أذكار مختارة مع عدّاد للتكرار", "source": "live ar description: «اقرأ مختارات من الأذكار والأدعية اليومية مع النص العربي والمراجع وعدّاد للتكرار.»"},
     {"text": "رفيق صغير يؤنسك", "source": "live ar description: «تابع صلواتك الخمس كل يوم، مع رفيق صغير يؤنسك.»"},
-    {"text": "فيه اشتراك", "source": "live ar description: «مشمش Pro اشتراك اختياري يتجدد تلقائيًا.»; never «اختياري», never free."}
+    {"text": "فيه اشتراك (Pro) يتجدّد تلقائيًا / آب ستور وجوجل بلاي", "source": "App Store ar: «مشمش Pro اشتراك اختياري يتجدد تلقائيًا.»; Play page live 10 Dec (https://play.google.com/store/apps/details?id=com.sahar.app&hl=ar); Play description (OPERATOR_LOG 5 Dec) says new accounts may require Pro, so no «اختياري». Never «مجان…»."}
   ],
   "_tracking": {
     "tiktok": {

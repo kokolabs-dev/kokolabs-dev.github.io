@@ -4,7 +4,7 @@
   "lang": "ar",
   "market": "SA",
   "strategy": "S-mm-ar-F4-scroll-focus",
-  "test": {"test_id": "T-mm-ar-format-2026-12", "arm": "F4-scroll-focus", "format_tag": "F4-text-hook-stock-then-app", "hook_tag": "relatable-situation-phone-blamed"},
+  "test": {"test_id": "T-mm-ar-format-2026-12", "arm": "F4-scroll-focus", "format_tag": "F4-text-hook-stock-then-app", "hook_tag": "relatable-situation-phone-blamed", "label_note": "ids kept from r4; no focus/blocking claim since 10 Dec"},
   "status": "draft: do not post or schedule until render3 has produced the MP4 and the contact-sheet review writes PASS for this clip",
   "kind": "video",
   "video": "media/mishmish/mm-ar-r4-f4-scroll-focus-001.mp4",
@@ -14,8 +14,8 @@
     {"platform": "instagram_reels", "account": "instagram:@mishmish.app.team", "scheduled_utc": "2026-12-11T11:00:00Z"}
   ],
   "hook": "دخل وقت الصلاة / والجوال ما يتركك؟",
-  "on_screen": ["دخل وقت الصلاة", "والجوال ما يتركك؟", "مشمش ينبّهك عند دخول الوقت", "وشاشة هادئة للتركيز", "وتوقّف تطبيقات تختارها، على الأجهزة المدعومة", "ورفيق صغير يؤنسك", "مشمش / تطبيق باشتراك / متوفّر على آب ستور وجوجل بلاي"],
-  "caption": "دخل وقت الصلاة والجوال ما يتركك؟\nمشمش ينبّهك عند دخول الوقت، وفيه شاشة هادئة للتركيز أثناء الصلاة. وتقدر توقّف تطبيقات تختارها، على الأجهزة المدعومة.\nوأنت، أي تطبيق تبي توقفه وقت الصلاة؟\nمشمش على آب ستور وجوجل بلاي، والتطبيق فيه اشتراك.",
+  "on_screen": ["دخل وقت الصلاة", "والجوال ما يتركك؟", "أوقات الصلاة قدّامك", "اختر تنبيهات دخول وقت الصلاة", "ورفيق صغير يؤنسك", "مشمش / فيه اشتراك يتجدّد تلقائيًا / متوفّر على آب ستور وجوجل بلاي"],
+  "caption": "دخل وقت الصلاة والجوال ما يتركك؟\nفي مشمش تختار تنبيهات دخول الوقت، وتتابع صلواتك الخمس كل يوم، مع رفيق صغير يؤنسك 🐱\nوش رأيك بشاشة أوقات الصلاة؟\nمشمش على آب ستور وجوجل بلاي، وفيه اشتراك Pro يتجدّد تلقائيًا.",
   "hashtags": ["#الصلاة", "#تذكير_الصلاة", "#صلاتي", "#مسلم", "#تطبيقات_إسلامية"],
   "sound": "Pixabay: Vocal Mmms (andrewfai), from 15.0 s, Pixabay Content License; post with the rendered audio, no platform library music",
   "cta": "none in the caption (links are not clickable); bio link set to the tracking link on the posting day",
@@ -30,12 +30,12 @@
     }
   },
   "claims": [
-    {"caption": "ينبّهك عند دخول الوقت", "listing": "اختر تنبيهات دخول الوقت، وسجّل صلواتك، وراجع تقويمك وسجلّك."},
-    {"caption": "شاشة هادئة للتركيز أثناء الصلاة", "listing": "افتح شاشة هادئة للتركيز أثناء الصلاة."},
-    {"caption": "توقّف تطبيقات تختارها، على الأجهزة المدعومة", "listing": "على الأجهزة المدعومة، يمكنك أيضًا اختيار تطبيقات لحظرها خلال جلسة التركيز. / الحظر اختياري ويتطلب إذن الجهاز واختيار التطبيقات"},
-    {"caption": "رفيق صغير يؤنسك", "listing": "تابع صلواتك الخمس كل يوم، مع رفيق صغير يؤنسك."},
-    {"caption": "التطبيق فيه اشتراك", "listing": "مشمش Pro اشتراك اختياري يتجدد تلقائيًا.", "note": "never «اختياري», never «مجان…»"}
+    {"caption": "أوقات الصلاة قدّامك (on screen)", "listing": "اطّلع على مواقيت الصلاة بحسب المكان وطريقة الحساب اللذين تختارهما."},
+    {"caption": "تختار تنبيهات دخول الوقت", "listing": "اختر تنبيهات دخول الوقت، وسجّل صلواتك، وراجع تقويمك وسجلّك."},
+    {"caption": "تتابع صلواتك الخمس كل يوم، مع رفيق صغير يؤنسك", "listing": "تابع صلواتك الخمس كل يوم، مع رفيق صغير يؤنسك."},
+    {"caption": "وفيه اشتراك Pro يتجدّد تلقائيًا", "listing": "مشمش Pro اشتراك اختياري يتجدد تلقائيًا.", "note": "no «اختياري» while Google Play is named; never «مجان…»"},
+    {"caption": "آب ستور وجوجل بلاي", "listing": "Play page live on 10 Dec: https://play.google.com/store/apps/details?id=com.sahar.app&hl=ar"}
   ],
-  "listing_checked": "https://itunes.apple.com/lookup?id=6788795610&country=sa&lang=ar on 2026-12-09 (version 1.0.4)",
-  "review": "not yet second-read: CHATGPT_REQUEST.md of ext:mm:content-ar-r4:2026-12-09"
+  "listing_checked": "https://itunes.apple.com/lookup?id=6788795610&country=sa&lang=ar on 2026-12-10 (version 1.0.4); https://play.google.com/store/apps/details?id=com.sahar.app on 2026-12-10",
+  "review": "ChatGPT second read 9 Dec applied by ext:mm:content-ar-r4-chatgpt-fixes:2026-12-09 (focus/blocking removed, product question, footer)"
 }

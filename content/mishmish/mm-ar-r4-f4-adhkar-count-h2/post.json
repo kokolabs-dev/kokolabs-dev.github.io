@@ -4,7 +4,7 @@
   "lang": "ar",
   "market": "SA",
   "strategy": "S-mm-ar-F4-fajr-question-adhkar-counter",
-  "test": {"test_id": "T-mm-ar-hook-adhkar-2026-12", "arm": "H2-fajr-question", "format_tag": "F4-text-hook-stock-then-app", "hook_tag": "situation-question-after-fajr", "control": "mm-ar-r3-f4-adhkar-count-001"},
+  "test": {"test_id": "T-mm-ar-hook-adhkar-2026-12", "arm": "H2-fajr-question", "format_tag": "F4-text-hook-stock-then-app", "hook_tag": "situation-question-after-fajr", "control": "mm-ar-r3-f4-adhkar-count-001", "label_note": "ids kept from r4; the hook no longer mentions Fajr (10 Dec)"},
   "status": "draft: do not post or schedule until render3 has produced the MP4 and the contact-sheet review writes PASS for this clip",
   "kind": "video",
   "video": "media/mishmish/mm-ar-r4-f4-adhkar-count-h2.mp4",
@@ -13,9 +13,9 @@
     {"platform": "tiktok", "account": "tiktok:@mishmish548", "scheduled_utc": "2026-12-12T19:30:00Z"},
     {"platform": "instagram_reels", "account": "instagram:@mishmish.app.team", "scheduled_utc": "2026-12-12T20:00:00Z"}
   ],
-  "hook": "بعد صلاة الفجر / تقرأ أذكارك وتنسى كم عدّيت؟",
-  "on_screen": ["بعد صلاة الفجر", "تقرأ أذكارك وتنسى كم عدّيت؟", "الأذكار بنصّها ومرجعها", "وعدّاد يساعدك بالعدّ", "ورفيق صغير يؤنسك", "مشمش / تطبيق باشتراك / متوفّر على آب ستور وجوجل بلاي"],
-  "caption": "بعد صلاة الفجر تقرأ أذكارك وتنسى كم عدّيت؟\nفي مشمش الأذكار مكتوبة بنصّها العربي مع المرجع، ومعها عدّاد يساعدك في عدّ التكرار. ومعك رفيق صغير يؤنسك 🐱\nوأنت، وش يساعدك تحافظ على أذكارك؟\nمشمش على آب ستور وجوجل بلاي، والتطبيق فيه اشتراك.",
+  "hook": "وأنت تقرأ أذكارك / تنسى كم عدّيت؟",
+  "on_screen": ["وأنت تقرأ أذكارك", "تنسى كم عدّيت؟", "أذكار مختارة بنصّها ومراجعها", "وعدّاد يساعدك بالعدّ", "ورفيق صغير يؤنسك", "مشمش / فيه اشتراك يتجدّد تلقائيًا / متوفّر على آب ستور وجوجل بلاي"],
+  "caption": "وأنت تقرأ أذكارك، تنسى كم عدّيت؟\nفي مشمش تلقى مختارات من الأذكار بالنص العربي والمراجع، ومعها عدّاد للتكرار. ومعك رفيق صغير يؤنسك 🐱\nوش يهمّك في شاشة الأذكار؟\nمشمش على آب ستور وجوجل بلاي، وفيه اشتراك Pro يتجدّد تلقائيًا.",
   "hashtags": ["#أذكار", "#الأذكار_اليومية", "#ذكر", "#مسلم", "#تطبيقات_إسلامية"],
   "sound": "Pixabay: Nasheed Islamic Background (SufiSama99), from 40.0 s, Pixabay Content License; post with the rendered audio, no platform library music",
   "cta": "none in the caption (links are not clickable); bio link set to the tracking link on the posting day",
@@ -30,11 +30,12 @@
     }
   },
   "claims": [
-    {"caption": "الأذكار مكتوبة بنصّها العربي مع المرجع، ومعها عدّاد يساعدك في عدّ التكرار", "listing": "اقرأ مختارات من الأذكار والأدعية اليومية مع النص العربي والمراجع وعدّاد للتكرار."},
+    {"caption": "مختارات من الأذكار بالنص العربي والمراجع، ومعها عدّاد للتكرار", "listing": "اقرأ مختارات من الأذكار والأدعية اليومية مع النص العربي والمراجع وعدّاد للتكرار."},
     {"caption": "رفيق صغير يؤنسك", "listing": "تابع صلواتك الخمس كل يوم، مع رفيق صغير يؤنسك."},
-    {"caption": "بعد صلاة الفجر", "listing": "(none needed: the viewer's moment, not an app feature; no morning-adhkar claim)"},
-    {"caption": "التطبيق فيه اشتراك", "listing": "مشمش Pro اشتراك اختياري يتجدد تلقائيًا.", "note": "never «اختياري», never «مجان…»"}
+    {"caption": "وأنت تقرأ أذكارك", "listing": "(none needed: the viewer's moment, not an app feature; no time of day)"},
+    {"caption": "وفيه اشتراك Pro يتجدّد تلقائيًا", "listing": "مشمش Pro اشتراك اختياري يتجدد تلقائيًا.", "note": "no «اختياري» while Google Play is named (Play: new accounts may require Pro); never «مجان…»"},
+    {"caption": "آب ستور وجوجل بلاي", "listing": "Play page live on 10 Dec: https://play.google.com/store/apps/details?id=com.sahar.app&hl=ar"}
   ],
-  "listing_checked": "https://itunes.apple.com/lookup?id=6788795610&country=sa&lang=ar on 2026-12-09 (version 1.0.4)",
-  "review": "not yet second-read: CHATGPT_REQUEST.md of ext:mm:content-ar-r4:2026-12-09"
+  "listing_checked": "https://itunes.apple.com/lookup?id=6788795610&country=sa&lang=ar on 2026-12-10 (version 1.0.4); https://play.google.com/store/apps/details?id=com.sahar.app on 2026-12-10",
+  "review": "ChatGPT second read 9 Dec applied by ext:mm:content-ar-r4-chatgpt-fixes:2026-12-09 (no Fajr, body wording, closing question, footer)"
 }

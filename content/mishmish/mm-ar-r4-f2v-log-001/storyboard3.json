@@ -6,7 +6,7 @@
   "lang": "ar-SA",
   "format": "F2-video",
   "arabic_font": "sans",
-  "notes": "12.6 s, full-bleed. The approved 2-slide before/after carousel mm-ar-r3-f2-log-001 rendered as a VIDEO (carousels cannot be posted yet): 'before' = minaret footage with no push-in (reads as a still, frame near the f2 slide time 3.0 s), hard cut to 'after' = the 06-insights screen with no push-in, then a slow push-in on the log. Slide texts are the ChatGPT-reviewed r3 texts word for word; the slide-2 sub line moved to its own shot (the subscription is on the end card and in the caption). The insights screen and its crop were rendered for the r3 carousel (media/mishmish/mm-ar-r3-f2-log-001.json); the tighter shot-3 crop is an ESTIMATE: reviewer confirms it shows the log/calendar, no headline/status bar/bezel. Uses 06-insights, a capture already on the branch (the r3 F2), because the before/after only makes sense on the prayer log.",
+  "notes": "11.4 s, full-bleed. The approved before/after carousel mm-ar-r3-f2-log-001 as a VIDEO. r4-chatgpt-fixes (10 Dec): the app is revealed at 2.0 s (was 3.0 s): 0-2 s minaret, no push-in, «قبل: تتابع صلواتك في بالك؟»; 2-5 s hard cut to 06-insights «بعد: سجلّ صلواتك قدّامك»; 5-9 s slow push-in on the log «سجّل صلواتك وراجع تقويمك»; then the end card (2.4 s). «والأيام تمرّ بسرعة» left the screen (no room in 2 s) and stays in the caption. Caption: the notification sentence is now «وتقدر تفعّل تنبيهات دخول وقت الصلاة.» and the question «وش رأيك بشكل السجلّ؟». Sound unchanged (Pixabay nasheed from 180 s; ChatGPT's nature/ambient suggestion not applied, see RESULT). The insights crop of shot 2 was rendered for the r3 carousel; the tighter shot-3 crop is an ESTIMATE: reviewer confirms it shows the log/calendar, no headline/status bar/bezel.",
   "assets": {
     "minaret_night": {
       "type": "video",
@@ -29,38 +29,37 @@
     {
       "asset": "minaret_night",
       "start": 2.0,
-      "duration": 3.0,
+      "duration": 2.0,
       "push_in": 0.0,
       "caption_style": "outline",
       "captions": [
-        {"text": "قبل: سجلّ صلواتك في بالك", "at": 0.0, "until": 1.6, "pop": "words"},
-        {"text": "والأيام تمرّ بسرعة", "at": 1.6, "until": 3.0}
+        {"text": "قبل: تتابع صلواتك في بالك؟", "at": 0.0, "until": 2.0, "pop": "words"}
       ]
     },
     {
       "asset": "app_insights_ar",
-      "duration": 3.8,
+      "duration": 3.0,
       "crop": [0.10, 0.27, 0.90, 0.98],
       "push_in": 0.0,
       "caption_style": "band",
       "captions": [
-        {"text": "بعد: سجلّ صلواتك قدّامك", "at": 0.0, "until": 3.8}
+        {"text": "بعد: سجلّ صلواتك قدّامك", "at": 0.0, "until": 3.0}
       ]
     },
     {
       "asset": "app_insights_ar",
-      "duration": 3.4,
+      "duration": 4.0,
       "crop": [0.14, 0.40, 0.86, 0.98],
       "push_in": 0.06,
       "caption_style": "band",
       "captions": [
-        {"text": "سجّل صلواتك وراجع تقويمك", "at": 0.0, "until": 3.4}
+        {"text": "سجّل صلواتك وراجع تقويمك", "at": 0.0, "until": 4.0}
       ]
     }
   ],
   "end_card": {
     "app_name": "مشمش",
-    "store_line": "تطبيق باشتراك\nمتوفّر على آب ستور وجوجل بلاي",
+    "store_line": "فيه اشتراك يتجدّد تلقائيًا\nمتوفّر على آب ستور وجوجل بلاي",
     "url_line": "",
     "duration": 2.4
   },
@@ -74,7 +73,7 @@
     "start": 180.0,
     "notes": "Pixabay Content License (commercial use, no attribution). Page re-read 9 Dec 2026: 6:32 long, no AI label."
   },
-  "post_caption": "تتابع صلواتك في بالك، والأيام تمرّ بسرعة؟\nفي مشمش تسجّل صلواتك، وترجع لسجلّك وتقويمك متى ما بغيت. ويجيك تنبيه عند دخول وقت الصلاة.\nوأنت، كيف تسجّل صلواتك؟\nمشمش على آب ستور وجوجل بلاي، والتطبيق فيه اشتراك.\n#الصلاة #صلاتي #تذكير_الصلاة #مواقيت_الصلاة #تطبيقات_إسلامية",
+  "post_caption": "تتابع صلواتك في بالك، والأيام تمرّ بسرعة؟\nفي مشمش تسجّل صلواتك، وترجع لسجلّك وتقويمك متى ما بغيت. وتقدر تفعّل تنبيهات دخول وقت الصلاة.\nوش رأيك بشكل السجلّ؟\nمشمش على آب ستور وجوجل بلاي، وفيه اشتراك Pro يتجدّد تلقائيًا.\n#الصلاة #صلاتي #تذكير_الصلاة #مواقيت_الصلاة #تطبيقات_إسلامية",
   "_test": {
     "test_id": "T-mm-ar-format-2026-12",
     "arm": "F2-before-after-as-video",
@@ -83,16 +82,16 @@
   },
   "_strategy": {
     "id": "S-mm-ar-F2v-beforeafter-log",
-    "hook_type": "relatable before/after (tracking in your head vs a written log)",
+    "hook_type": "relatable before/after (tracking in your head vs a written log), app at 2 s",
     "format": "F2 before/after as a 2-still video with a hard cut",
     "language": "ar (Gulf-leaning, readable MSA)",
     "mode": "demo",
     "angle": "prayer log"
   },
   "_claims": [
-    {"text": "سجّل صلواتك وراجع تقويمك / ترجع لسجلّك وتقويمك", "source": "live ar description v1.0.4: «اختر تنبيهات دخول الوقت، وسجّل صلواتك، وراجع تقويمك وسجلّك.» (https://itunes.apple.com/lookup?id=6788795610&country=sa&lang=ar, read 9 Dec 2026)"},
-    {"text": "تنبيه عند دخول وقت الصلاة", "source": "same sentence of the live ar description"},
-    {"text": "فيه اشتراك", "source": "live ar description: «مشمش Pro اشتراك اختياري يتجدد تلقائيًا.»; never «اختياري», never free."}
+    {"text": "سجّل صلواتك وراجع تقويمك / ترجع لسجلّك وتقويمك", "source": "live ar description v1.0.4: «اختر تنبيهات دخول الوقت، وسجّل صلواتك، وراجع تقويمك وسجلّك.» (https://itunes.apple.com/lookup?id=6788795610&country=sa&lang=ar, re-read 10 Dec 2026)"},
+    {"text": "وتقدر تفعّل تنبيهات دخول وقت الصلاة", "source": "same sentence of the live ar description («اختر تنبيهات دخول الوقت»)"},
+    {"text": "فيه اشتراك (Pro) يتجدّد تلقائيًا / آب ستور وجوجل بلاي", "source": "App Store ar: «مشمش Pro اشتراك اختياري يتجدد تلقائيًا.»; Play page live 10 Dec (https://play.google.com/store/apps/details?id=com.sahar.app&hl=ar); Play description (OPERATOR_LOG 5 Dec) says new accounts may require Pro, so no «اختياري». Never «مجان…»."}
   ],
   "_tracking": {
     "tiktok": {

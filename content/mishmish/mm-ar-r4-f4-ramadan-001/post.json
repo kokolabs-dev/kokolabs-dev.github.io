@@ -4,7 +4,7 @@
   "lang": "ar",
   "market": "SA",
   "strategy": "S-mm-ar-F4-ramadan-countdown",
-  "test": {"test_id": "T-mm-ar-format-2026-12", "arm": "F4-seasonal-countdown", "format_tag": "F4-text-hook-stock-then-app", "hook_tag": "seasonal-countdown-question"},
+  "test": {"test_id": "T-mm-ar-format-2026-12", "arm": "F4-seasonal-countdown", "format_tag": "F4-text-hook-stock-then-app", "hook_tag": "seasonal-countdown-question", "hashtag_test": "#استقبال_رمضان replaces #مسلم"},
   "status": "draft: do not post or schedule until render3 has produced the MP4 and the contact-sheet review writes PASS for this clip",
   "kind": "video",
   "video": "media/mishmish/mm-ar-r4-f4-ramadan-001.mp4",
@@ -14,9 +14,9 @@
     {"platform": "instagram_reels", "account": "instagram:@mishmish.app.team", "scheduled_utc": "2026-12-12T17:00:00Z"}
   ],
   "hook": "رمضان بعد شهرين تقريبًا / وش العادة اللي تبدأها الحين؟",
-  "on_screen": ["رمضان بعد شهرين تقريبًا", "وش العادة اللي تبدأها الحين؟", "سجّل صلواتك وراجع تقويمك", "والأذكار اليومية مع عدّاد للتكرار", "ورفيق صغير يؤنسك", "مشمش / تطبيق باشتراك / متوفّر على آب ستور وجوجل بلاي"],
-  "caption": "رمضان بعد شهرين تقريبًا.\nفي مشمش تسجّل صلواتك وتراجع تقويمك، وتقرأ الأذكار اليومية مع عدّاد للتكرار. ومعك رفيق صغير يؤنسك 🐱\nوش العادة اللي تبدأها من الحين؟\nمشمش على آب ستور وجوجل بلاي، والتطبيق فيه اشتراك.",
-  "hashtags": ["#رمضان", "#الصلاة", "#أذكار", "#مسلم", "#تطبيقات_إسلامية"],
+  "on_screen": ["رمضان بعد شهرين تقريبًا", "وش العادة اللي تبدأها الحين؟", "سجّل صلواتك وراجع تقويمك", "وأذكار مختارة مع عدّاد للتكرار", "ورفيق صغير يؤنسك", "مشمش / فيه اشتراك يتجدّد تلقائيًا / متوفّر على آب ستور وجوجل بلاي"],
+  "caption": "رمضان بعد شهرين تقريبًا، والبداية حسب رؤية الهلال.\nفي مشمش تسجّل صلواتك وتراجع تقويمك، وتقرأ أذكار مختارة مع عدّاد للتكرار، ومعك رفيق صغير يؤنسك 🐱\nتبدأ بالسجلّ ولا بالأذكار؟\nمشمش على آب ستور وجوجل بلاي، وفيه اشتراك Pro يتجدّد تلقائيًا.",
+  "hashtags": ["#رمضان", "#استقبال_رمضان", "#الصلاة", "#أذكار", "#تطبيقات_إسلامية"],
   "sound": "Pixabay: Vocal Mmms (andrewfai), from 70.0 s, Pixabay Content License; post with the rendered audio, no platform library music",
   "cta": "none in the caption (links are not clickable); bio link set to the tracking link on the posting day",
   "tracking": {
@@ -30,12 +30,13 @@
     }
   },
   "claims": [
-    {"caption": "رمضان بعد شهرين تقريبًا", "listing": "(date, not a feature) Ramadan 1448 expected ~8 Feb 2027, Umm al-Qura estimate, subject to sighting; ~58 days after posting"},
+    {"caption": "رمضان بعد شهرين تقريبًا، والبداية حسب رؤية الهلال", "listing": "(date, not a feature) Ramadan 1448 expected ~8 Feb 2027, Umm al-Qura estimate, subject to sighting; 58-59 days after posting"},
     {"caption": "تسجّل صلواتك وتراجع تقويمك", "listing": "اختر تنبيهات دخول الوقت، وسجّل صلواتك، وراجع تقويمك وسجلّك."},
-    {"caption": "الأذكار اليومية مع عدّاد للتكرار", "listing": "اقرأ مختارات من الأذكار والأدعية اليومية مع النص العربي والمراجع وعدّاد للتكرار."},
+    {"caption": "أذكار مختارة مع عدّاد للتكرار", "listing": "اقرأ مختارات من الأذكار والأدعية اليومية مع النص العربي والمراجع وعدّاد للتكرار."},
     {"caption": "رفيق صغير يؤنسك", "listing": "تابع صلواتك الخمس كل يوم، مع رفيق صغير يؤنسك."},
-    {"caption": "التطبيق فيه اشتراك", "listing": "مشمش Pro اشتراك اختياري يتجدد تلقائيًا.", "note": "never «اختياري», never «مجان…»"}
+    {"caption": "وفيه اشتراك Pro يتجدّد تلقائيًا", "listing": "مشمش Pro اشتراك اختياري يتجدد تلقائيًا.", "note": "no «اختياري» while Google Play is named; never «مجان…»"},
+    {"caption": "آب ستور وجوجل بلاي", "listing": "Play page live on 10 Dec: https://play.google.com/store/apps/details?id=com.sahar.app&hl=ar"}
   ],
-  "listing_checked": "https://itunes.apple.com/lookup?id=6788795610&country=sa&lang=ar on 2026-12-09 (version 1.0.4)",
-  "review": "not yet second-read: CHATGPT_REQUEST.md of ext:mm:content-ar-r4:2026-12-09"
+  "listing_checked": "https://itunes.apple.com/lookup?id=6788795610&country=sa&lang=ar on 2026-12-10 (version 1.0.4); https://play.google.com/store/apps/details?id=com.sahar.app on 2026-12-10",
+  "review": "ChatGPT second read 9 Dec applied by ext:mm:content-ar-r4-chatgpt-fixes:2026-12-09 (moon-sighting clause, #استقبال_رمضان, adhkar wording, product question, footer)"
 }

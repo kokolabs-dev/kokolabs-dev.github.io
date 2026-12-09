@@ -13,9 +13,9 @@
     {"platform": "tiktok", "account": "tiktok:@mishmish548", "scheduled_utc": "2026-12-11T16:30:00Z"},
     {"platform": "instagram_reels", "account": "instagram:@mishmish.app.team", "scheduled_utc": "2026-12-11T17:00:00Z"}
   ],
-  "hook": "قبل: سجلّ صلواتك في بالك / والأيام تمرّ بسرعة",
-  "on_screen": ["قبل: سجلّ صلواتك في بالك", "والأيام تمرّ بسرعة", "بعد: سجلّ صلواتك قدّامك", "سجّل صلواتك وراجع تقويمك", "مشمش / تطبيق باشتراك / متوفّر على آب ستور وجوجل بلاي"],
-  "caption": "تتابع صلواتك في بالك، والأيام تمرّ بسرعة؟\nفي مشمش تسجّل صلواتك، وترجع لسجلّك وتقويمك متى ما بغيت. ويجيك تنبيه عند دخول وقت الصلاة.\nوأنت، كيف تسجّل صلواتك؟\nمشمش على آب ستور وجوجل بلاي، والتطبيق فيه اشتراك.",
+  "hook": "قبل: تتابع صلواتك في بالك؟ / (2 s) بعد: سجلّ صلواتك قدّامك",
+  "on_screen": ["قبل: تتابع صلواتك في بالك؟", "بعد: سجلّ صلواتك قدّامك", "سجّل صلواتك وراجع تقويمك", "مشمش / فيه اشتراك يتجدّد تلقائيًا / متوفّر على آب ستور وجوجل بلاي"],
+  "caption": "تتابع صلواتك في بالك، والأيام تمرّ بسرعة؟\nفي مشمش تسجّل صلواتك، وترجع لسجلّك وتقويمك متى ما بغيت. وتقدر تفعّل تنبيهات دخول وقت الصلاة.\nوش رأيك بشكل السجلّ؟\nمشمش على آب ستور وجوجل بلاي، وفيه اشتراك Pro يتجدّد تلقائيًا.",
   "hashtags": ["#الصلاة", "#صلاتي", "#تذكير_الصلاة", "#مواقيت_الصلاة", "#تطبيقات_إسلامية"],
   "sound": "Pixabay: Nasheed Islamic Background (SufiSama99), from 180.0 s, Pixabay Content License; post with the rendered audio, no platform library music",
   "cta": "none in the caption (links are not clickable); bio link set to the tracking link on the posting day",
@@ -31,9 +31,10 @@
   },
   "claims": [
     {"caption": "تسجّل صلواتك، وترجع لسجلّك وتقويمك", "listing": "اختر تنبيهات دخول الوقت، وسجّل صلواتك، وراجع تقويمك وسجلّك."},
-    {"caption": "يجيك تنبيه عند دخول وقت الصلاة", "listing": "اختر تنبيهات دخول الوقت، وسجّل صلواتك، وراجع تقويمك وسجلّك."},
-    {"caption": "التطبيق فيه اشتراك", "listing": "مشمش Pro اشتراك اختياري يتجدد تلقائيًا.", "note": "never «اختياري», never «مجان…»"}
+    {"caption": "وتقدر تفعّل تنبيهات دخول وقت الصلاة", "listing": "اختر تنبيهات دخول الوقت، وسجّل صلواتك، وراجع تقويمك وسجلّك."},
+    {"caption": "وفيه اشتراك Pro يتجدّد تلقائيًا", "listing": "مشمش Pro اشتراك اختياري يتجدد تلقائيًا.", "note": "no «اختياري» while Google Play is named; never «مجان…»"},
+    {"caption": "آب ستور وجوجل بلاي", "listing": "Play page live on 10 Dec: https://play.google.com/store/apps/details?id=com.sahar.app&hl=ar"}
   ],
-  "listing_checked": "https://itunes.apple.com/lookup?id=6788795610&country=sa&lang=ar on 2026-12-09 (version 1.0.4)",
-  "review": "caption and slide texts identical to mm-ar-r3-f2-log-001 (ChatGPT-read twice on 9 Dec); shot 3 line re-uses the listing phrase; the video form itself is in CHATGPT_REQUEST.md"
+  "listing_checked": "https://itunes.apple.com/lookup?id=6788795610&country=sa&lang=ar on 2026-12-10 (version 1.0.4); https://play.google.com/store/apps/details?id=com.sahar.app on 2026-12-10",
+  "review": "ChatGPT second read 9 Dec applied by ext:mm:content-ar-r4-chatgpt-fixes:2026-12-09 (app at 2 s, alert sentence, product question, footer)"
 }

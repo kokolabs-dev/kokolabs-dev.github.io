@@ -6,7 +6,7 @@
   "lang": "ar-SA",
   "format": "F4",
   "arabic_font": "sans",
-  "notes": "13.2 s, full-bleed. 'Prayer time while scrolling' with the focus/pause promise. No lock or focus captures exist on the branch (searched content/ and media/ on 9 Dec: only 03-companion-room, 04-adhkar and 06-insights are used), so per the brief the app screen is the live ar App Store screenshot 01-prayer-times (v1.0.4, public demo data). The live store also has 02-focus (https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/79/fe/70/79fe70a7-4f31-0641-1065-d433c7286db4/MM-baseline-ar-iphone-02-focus.png/1290x2796bb.jpg); it was NOT used because the brief limits this round to branch captures; swapping it into shot 3 is the obvious next revision. The hook blames the phone, not the viewer (house rule), and differs from the 9 Dec posts «الأذان يؤذن وأنت للحين تتصفح؟» / «دخل وقت الصلاة وأنت تتصفح؟». The pause line keeps the listing's qualifier «على الأجهزة المدعومة». CROPS OF 01-prayer-times ARE ESTIMATES (this screenshot has never been rendered): reviewer confirms no store headline, status bar or bezel, and that shot 3 shows the prayer list readable under the band.",
+  "notes": "13.2 s, full-bleed. 'Prayer time while scrolling'. r4-chatgpt-fixes (10 Dec): ALL focus and app-blocking claims removed, on screen and in the caption, because the footage is the prayer-times screen (01-prayer-times), not the focus screen; «توقّف تطبيقات» could also read as automatic blocking at prayer time. The id keeps 'focus' only as an identifier (brief: keep every id). Shot 2 «أوقات الصلاة قدّامك», shot 3 «اختر تنبيهات دخول وقت الصلاة» (the listing's wording: the user chooses the alerts). Asset URL of 01-prayer-times corrected to PurpleSource221 as returned by the live lookup on 10 Dec (r4 had PurpleSource211). A later version that SHOWS the focus screen (02-focus, https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/79/fe/70/79fe70a7-4f31-0641-1065-d433c7286db4/MM-baseline-ar-iphone-02-focus.png/1290x2796bb.jpg) may use: «تقدر تختار تطبيقات لحظرها خلال جلسة التركيز، على الأجهزة المدعومة وبعد إذن الجهاز. الحظر اختياري، وتقدر توقفه بدون تسجيل صلاة.» The hook blames the phone, not the viewer. CROPS OF 01-prayer-times ARE ESTIMATES (never rendered): reviewer confirms no store headline, status bar or bezel, and that shot 3 shows the prayer list readable under the band.",
   "assets": {
     "minaret_night": {
       "type": "video",
@@ -21,7 +21,7 @@
     "app_prayer_times_ar": {
       "type": "image",
       "source": "app",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/36/87/82/3687829c-573e-473e-b407-1eaafa1f1d59/MM-baseline-ar-iphone-01-prayer-times.png/1290x2796bb.jpg",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/36/87/82/3687829c-573e-473e-b407-1eaafa1f1d59/MM-baseline-ar-iphone-01-prayer-times.png/1290x2796bb.jpg",
       "page_url": "https://apps.apple.com/sa/app/id6788795610"
     },
     "app_companion_ar": {
@@ -50,7 +50,7 @@
       "push_in": 0.03,
       "caption_style": "band",
       "captions": [
-        {"text": "مشمش ينبّهك عند دخول الوقت", "at": 0.0, "until": 3.0}
+        {"text": "أوقات الصلاة قدّامك", "at": 0.0, "until": 3.0}
       ]
     },
     {
@@ -60,8 +60,7 @@
       "push_in": 0.07,
       "caption_style": "band",
       "captions": [
-        {"text": "وشاشة هادئة للتركيز", "at": 0.0, "until": 1.4},
-        {"text": "وتوقّف تطبيقات تختارها، على الأجهزة المدعومة", "at": 1.4, "until": 3.0}
+        {"text": "اختر تنبيهات دخول وقت الصلاة", "at": 0.0, "until": 3.0}
       ]
     },
     {
@@ -77,7 +76,7 @@
   ],
   "end_card": {
     "app_name": "مشمش",
-    "store_line": "تطبيق باشتراك\nمتوفّر على آب ستور وجوجل بلاي",
+    "store_line": "فيه اشتراك يتجدّد تلقائيًا\nمتوفّر على آب ستور وجوجل بلاي",
     "url_line": "",
     "duration": 2.4
   },
@@ -91,12 +90,13 @@
     "start": 15.0,
     "notes": "Pixabay Content License (commercial use, no attribution). Page re-read 9 Dec 2026: 3:37 long, no AI label, humming only."
   },
-  "post_caption": "دخل وقت الصلاة والجوال ما يتركك؟\nمشمش ينبّهك عند دخول الوقت، وفيه شاشة هادئة للتركيز أثناء الصلاة. وتقدر توقّف تطبيقات تختارها، على الأجهزة المدعومة.\nوأنت، أي تطبيق تبي توقفه وقت الصلاة؟\nمشمش على آب ستور وجوجل بلاي، والتطبيق فيه اشتراك.\n#الصلاة #تذكير_الصلاة #صلاتي #مسلم #تطبيقات_إسلامية",
+  "post_caption": "دخل وقت الصلاة والجوال ما يتركك؟\nفي مشمش تختار تنبيهات دخول الوقت، وتتابع صلواتك الخمس كل يوم، مع رفيق صغير يؤنسك 🐱\nوش رأيك بشاشة أوقات الصلاة؟\nمشمش على آب ستور وجوجل بلاي، وفيه اشتراك Pro يتجدّد تلقائيًا.\n#الصلاة #تذكير_الصلاة #صلاتي #مسلم #تطبيقات_إسلامية",
   "_test": {
     "test_id": "T-mm-ar-format-2026-12",
     "arm": "F4-scroll-focus",
     "format_tag": "F4-text-hook-stock-then-app",
-    "hook_tag": "relatable-situation-phone-blamed"
+    "hook_tag": "relatable-situation-phone-blamed",
+    "_label_note": "ids kept from r4; since 10 Dec this clip makes no focus or blocking claim"
   },
   "_strategy": {
     "id": "S-mm-ar-F4-scroll-focus",
@@ -104,14 +104,13 @@
     "format": "F4 text hook over stock footage, then full-bleed app screens",
     "language": "ar (Gulf-leaning, readable MSA)",
     "mode": "demo",
-    "angle": "prayer-time alert + focus screen + optional app pause"
+    "angle": "prayer times + entry-time alerts + companion (no focus/blocking claim)"
   },
   "_claims": [
-    {"text": "ينبّهك عند دخول الوقت", "source": "live ar description v1.0.4: «اختر تنبيهات دخول الوقت، وسجّل صلواتك، وراجع تقويمك وسجلّك.» (https://itunes.apple.com/lookup?id=6788795610&country=sa&lang=ar, read 9 Dec 2026)"},
-    {"text": "شاشة هادئة للتركيز أثناء الصلاة", "source": "live ar description: «افتح شاشة هادئة للتركيز أثناء الصلاة.»"},
-    {"text": "توقّف تطبيقات تختارها، على الأجهزة المدعومة", "source": "live ar description: «على الأجهزة المدعومة، يمكنك أيضًا اختيار تطبيقات لحظرها خلال جلسة التركيز.» and «الحظر اختياري ويتطلب إذن الجهاز واختيار التطبيقات»"},
-    {"text": "رفيق صغير يؤنسك", "source": "live ar description: «تابع صلواتك الخمس كل يوم، مع رفيق صغير يؤنسك.»"},
-    {"text": "فيه اشتراك", "source": "live ar description: «مشمش Pro اشتراك اختياري يتجدد تلقائيًا.»; never «اختياري», never free."}
+    {"text": "أوقات الصلاة قدّامك", "source": "live ar description v1.0.4: «اطّلع على مواقيت الصلاة بحسب المكان وطريقة الحساب اللذين تختارهما.» (https://itunes.apple.com/lookup?id=6788795610&country=sa&lang=ar, read 10 Dec 2026); the shot is that screen"},
+    {"text": "اختر تنبيهات دخول وقت الصلاة / تختار تنبيهات دخول الوقت", "source": "live ar description: «اختر تنبيهات دخول الوقت، وسجّل صلواتك، وراجع تقويمك وسجلّك.»"},
+    {"text": "تتابع صلواتك الخمس كل يوم، مع رفيق صغير يؤنسك", "source": "live ar description: «تابع صلواتك الخمس كل يوم، مع رفيق صغير يؤنسك.»"},
+    {"text": "فيه اشتراك (Pro) يتجدّد تلقائيًا / آب ستور وجوجل بلاي", "source": "App Store ar: «مشمش Pro اشتراك اختياري يتجدد تلقائيًا.»; Play page live 10 Dec (https://play.google.com/store/apps/details?id=com.sahar.app&hl=ar); Play description (OPERATOR_LOG 5 Dec) says new accounts may require Pro, so no «اختياري». Never «مجان…»."}
   ],
   "_tracking": {
     "tiktok": {

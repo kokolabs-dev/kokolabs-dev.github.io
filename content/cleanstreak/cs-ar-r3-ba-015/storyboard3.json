@@ -7,7 +7,7 @@
   "format": "F2",
   "arabic_font": "sans",
   "variant": "before-after",
-  "notes": "Source: cs:marketing:2026-12-09-h12 (content/cleanstreak/2026-12-09-4/storyboard.json), committed as storyboard3.json by ext:cs:content-chatgpt-fixes-r3-012-015 on 9 Dec 2026 with the ChatGPT second read applied (accept/reject table in that task's RESULT.md): slide 2 no longer reads as a guaranteed result ('اليوم ٤٥: العداد يعدّ عنك' -> 'بعد ٤٥ يوم؟ تخيّل عدّادك كذا'), the screen is labelled 'مثال توضيحي', and slide 2 carries 'يتطلب اشتراكًا، وليس علاجًا طبيًا' ('عبر App Store' is in the post caption: a Latin word cannot share an Arabic line and sub allows 2 lines). Colons removed from the slide titles (the line break already separates; avoids depending on ':' coverage in Noto Sans Arabic). Slide 1 frame time moved from 30.0 s to 12.0 s: the Pixabay 3134 clip length is not published on its page and no render has measured it; render3 refuses a frame past the end. TikTok Photo Mode, 2 slides (the 2-slide before/after won most often in the 117-slideshow scan, research viral-formats 8 Dec). Slide 2 is the real ar-SA store screenshot 01 (demo data; the h12 author reports the counter shows ٤٥ يومًا, not seen by this session: the review must confirm it). Crop [0,0.07,1,0.88] inherited, not measured: review must check no status-bar clock, tab bar or clipped card. Slide 1 city frame: fail if any readable sign or logo shows. WRITTEN, NOT YET RENDERED.",
+  "notes": "Source: cs:marketing:2026-12-09-h12 (content/cleanstreak/2026-12-09-4/storyboard.json), committed as storyboard3.json by ext:cs:content-chatgpt-fixes-r3-012-015 on 9 Dec 2026 with the ChatGPT second read applied (accept/reject table in that task's RESULT.md): slide 2 no longer reads as a guaranteed result ('اليوم ٤٥: العداد يعدّ عنك' -> 'بعد ٤٥ يوم؟ تخيّل عدّادك كذا'), the screen is labelled 'مثال توضيحي', and slide 2 carries 'يتطلب اشتراكًا، وليس علاجًا طبيًا' ('عبر App Store' is in the post caption: a Latin word cannot share an Arabic line and sub allows 2 lines). Colons removed from the slide titles (the line break already separates; avoids depending on ':' coverage in Noto Sans Arabic). Slide 1 frame time moved from 30.0 s to 12.0 s: the Pixabay 3134 clip length is not published on its page and no render has measured it; render3 refuses a frame past the end. TikTok Photo Mode, 2 slides (the 2-slide before/after won most often in the 117-slideshow scan, research viral-formats 8 Dec). Slide 2 is the real ar-SA store screenshot 01 (demo data; the h12 author reports the counter shows ٤٥ يومًا, not seen by this session: the review must confirm it). Crop [0,0.07,1,0.88] inherited, not measured: review must check no status-bar clock, tab bar or clipped card. Slide 1 city frame: fail if any readable sign or logo shows. WRITTEN, NOT YET RENDERED. ChatGPT THIRD pass (its second read of this copy) applied 9 Dec 2026 (ext:cs:content-chatgpt-r2-apply-r3-012-015): slide 1 'تعدّ الساعات' -> 'يمكن تعدّ الساعات' (does not assume day 1 is hard; post caption hedged the same way); slide 2 'بعد ٤٥ يوم؟ / تخيّل عدّادك كذا' -> 'مثال / ٤٥ يوم بدون دخان / كذا يظهر العدّاد' (ChatGPT's 'مثال: ...' with the colon replaced by a line break, as before; 8 words; no longer tells the viewer their counter will look like this). Kept: slide 1 sub 'وكل ساعة كأنها يوم' ('ويمكن الساعة تحسّها يوم' would repeat 'يمكن' right under the title). Live ar-SA 3.0.8 description re-read 9 Dec 2026. This copy supersedes any posters rendered from the 18:17 push.",
   "assets": {
     "city_night": {
       "type": "video",
@@ -34,18 +34,18 @@
       "asset": "city_night",
       "at": 12.0,
       "caption_style": "outline",
-      "text": "اليوم ١\nتعدّ الساعات",
+      "text": "اليوم ١\nيمكن تعدّ الساعات",
       "sub": "وكل ساعة كأنها يوم"
     },
     {
       "asset": "counter",
       "crop": [0, 0.07, 1, 0.88],
       "caption_style": "band",
-      "text": "بعد ٤٥ يوم؟\nتخيّل عدّادك كذا",
+      "text": "مثال\n٤٥ يوم بدون دخان\nكذا يظهر العدّاد",
       "sub": "مثال توضيحي من المتجر\nيتطلب اشتراكًا، وليس علاجًا طبيًا"
     }
   ],
-  "post_caption": "اليوم الأول تحسب الساعات، وكل ساعة كأنها يوم.\nكم يوم صار لك؟ اكتب الرقم بالتعليقات.\n\nالعداد في CleanStreak يحسب المدة من يوم وقفت، ويحتفل معك بإنجازاتك. الصورة الثانية مثال توضيحي من صفحة المتجر.\nالتطبيق يتطلب اشتراكًا عبر App Store، وهو ليس علاجًا طبيًا.\n\n#ترك_التدخين #الإقلاع_عن_التدخين #السعودية #تحدي #بدون_دخان",
+  "post_caption": "اليوم الأول يمكن تحسب الساعات، وكل ساعة كأنها يوم.\nكم يوم صار لك؟ اكتب الرقم بالتعليقات.\n\nالعداد في CleanStreak يحسب المدة من يوم وقفت، ويحتفل معك بإنجازاتك. الصورة الثانية مثال توضيحي من صفحة المتجر.\nالتطبيق يتطلب اشتراكًا عبر App Store، وهو ليس علاجًا طبيًا.\n\n#ترك_التدخين #الإقلاع_عن_التدخين #السعودية #تحدي #بدون_دخان",
   "_title": "اليوم ١ وبعد ٤٥ يوم",
   "_strategy": {
     "id": "cs-s10",
@@ -59,8 +59,8 @@
     "tiktok": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-ar-r3-ba-015&mt=8"
   },
   "_claims": [
-    { "on_screen": "بعد ٤٥ يوم؟ تخيّل عدّادك كذا / مثال توضيحي", "description": "تتبّع المدة منذ توقفك; screenshot 01 demo counter (٤٥ يومًا per the h12 author; review confirms)" },
+    { "on_screen": "مثال / ٤٥ يوم بدون دخان / كذا يظهر العدّاد / مثال توضيحي من المتجر", "description": "تتبّع المدة منذ توقفك; screenshot 01 demo counter (٤٥ يومًا per the h12 author; review confirms; if the screen does not show 45 days, the slide fails)" },
     { "on_screen": "ويحتفل معك بإنجازاتك (caption)", "description": "واحتفل بإنجازاتك" },
-    { "on_screen": "اليوم ١ تعدّ الساعات / وكل ساعة كأنها يوم", "description": "relatable scene, no app claim" }
+    { "on_screen": "اليوم ١ يمكن تعدّ الساعات / وكل ساعة كأنها يوم", "description": "relatable scene, hedged ('يمكن'), no app claim" }
   ]
 }

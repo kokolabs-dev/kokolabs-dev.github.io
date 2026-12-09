@@ -1,6 +1,6 @@
 {
   "id": "cs-ar-r3-ba-015",
-  "status": "written, ChatGPT second read applied 9 Dec 2026, not rendered, not reviewed",
+  "status": "written, ChatGPT second and third reads applied 9 Dec 2026 (ext:cs:content-chatgpt-r2-apply-r3-012-015), not rendered, not reviewed",
   "strategy": "cs-s10 before-after-number / F2 2-slide carousel / ar-SA / story+demo / progress-counter",
   "posts": [
     {
@@ -21,7 +21,7 @@
   ],
   "instagram": "not posted: slides are 9:16; Instagram carousels crop to 4:5 and renderer 3 has no 4:5 output",
   "youtube_shorts": "none: CleanStreak has no YouTube channel",
-  "caption": "اليوم الأول تحسب الساعات، وكل ساعة كأنها يوم.\nكم يوم صار لك؟ اكتب الرقم بالتعليقات.\n\nالعداد في CleanStreak يحسب المدة من يوم وقفت، ويحتفل معك بإنجازاتك. الصورة الثانية مثال توضيحي من صفحة المتجر.\nالتطبيق يتطلب اشتراكًا عبر App Store، وهو ليس علاجًا طبيًا.",
+  "caption": "اليوم الأول يمكن تحسب الساعات، وكل ساعة كأنها يوم.\nكم يوم صار لك؟ اكتب الرقم بالتعليقات.\n\nالعداد في CleanStreak يحسب المدة من يوم وقفت، ويحتفل معك بإنجازاتك. الصورة الثانية مثال توضيحي من صفحة المتجر.\nالتطبيق يتطلب اشتراكًا عبر App Store، وهو ليس علاجًا طبيًا.",
   "hashtags": ["#ترك_التدخين", "#الإقلاع_عن_التدخين", "#السعودية", "#تحدي", "#بدون_دخان"],
   "hashtag_changes": "#الاقلاع_عن_التدخين -> #الإقلاع_عن_التدخين (spelling fix); #عادات -> #بدون_دخان (1 unverified swap, ChatGPT 9 Dec); #تحدي -> #بطلت_تدخين rejected (a first-person 'I quit' tag on a brand account reads as a testimonial)",
   "fallback": "if the carousel path is not deployed by the slot: Zernio draft to the TikTok inbox (draft: true) for a manual post, or move the slot",

@@ -1,0 +1,114 @@
+{
+  "result": "fail",
+  "totals": {
+    "files_found": 2,
+    "files_checked": 2,
+    "files_skipped": 0,
+    "files_error": 0,
+    "strings_checked": 6,
+    "requests": 2,
+    "blocking": 2,
+    "justified": 0,
+    "style": 0
+  },
+  "files": [
+    {
+      "file": ".github/lang-check/fixtures/content/c16/strings-nl.json",
+      "kind": "strings",
+      "language": "nl-BE",
+      "language_source": "path",
+      "strings": 3,
+      "requests": 1,
+      "status": "ok",
+      "matches": 1,
+      "warnings": [],
+      "error": null
+    },
+    {
+      "file": ".github/lang-check/fixtures/content/fr-fixture/storyboard.json",
+      "kind": "storyboard",
+      "language": "fr-BE",
+      "language_source": "field",
+      "strings": 3,
+      "requests": 1,
+      "status": "ok",
+      "matches": 1,
+      "warnings": [],
+      "error": null
+    }
+  ],
+  "matches": [
+    {
+      "file": ".github/lang-check/fixtures/content/c16/strings-nl.json",
+      "where": "home.result",
+      "language": "nl-BE",
+      "text": "Je antwoord is korrekt.",
+      "match": "korrekt",
+      "offset": 15,
+      "length": 7,
+      "rule_id": "MORFOLOGIK_RULE_NL_NL",
+      "rule_description": "Waarschijnlijk een spelfout",
+      "category_id": "TYPOS",
+      "category_name": "Mogelijke typefouten",
+      "issue_type": "misspelling",
+      "message": "Er is een mogelijke spelfout gevonden.",
+      "short_message": "Spelfout",
+      "replacements": [
+        "korrelt"
+      ],
+      "severity": "blocking",
+      "justification": null
+    },
+    {
+      "file": ".github/lang-check/fixtures/content/fr-fixture/storyboard.json",
+      "where": "shots[0].text",
+      "language": "fr-BE",
+      "text": "Tes horaires de prière\nsont toujour à jour",
+      "match": "toujour",
+      "offset": 28,
+      "length": 7,
+      "rule_id": "FR_SPELLING_RULE",
+      "rule_description": "Faute de frappe possible",
+      "category_id": "TYPOS",
+      "category_name": "Faute de frappe possible",
+      "issue_type": "misspelling",
+      "message": "Faute de frappe possible trouvée.",
+      "short_message": "Faute de frappe",
+      "replacements": [
+        "toujours"
+      ],
+      "severity": "blocking",
+      "justification": null
+    }
+  ],
+  "errors": [],
+  "unused_allow_entries": [],
+  "tool": "lang-check",
+  "api": "https://api.languagetool.org/v2/check",
+  "branch": "operator/prop-mm-content-commit-render-ar-r3-h12-2026-12-09",
+  "commit": "7e6990a347206c930369ef10578856d3f6f126ab",
+  "generated_utc": "2026-12-09T11:06:17Z",
+  "language_map": {
+    "fr": "fr-BE",
+    "nl": "nl-BE",
+    "ar": "ar",
+    "en": "en-US"
+  },
+  "blocking_rule": {
+    "categories": [
+      "GRAMMAR",
+      "TYPOS"
+    ],
+    "issue_types": [
+      "grammar",
+      "misspelling"
+    ]
+  },
+  "self_test": {
+    "ok": true,
+    "lines": [
+      "FOUND   fr-fixture/storyboard.json: 'toujour' -> FR_SPELLING_RULE (TYPOS/misspelling) suggestions: toujours",
+      "FOUND   c16/strings-nl.json: 'korrekt' -> MORFOLOGIK_RULE_NL_NL (TYPOS/misspelling) suggestions: korrelt"
+    ]
+  }
+}

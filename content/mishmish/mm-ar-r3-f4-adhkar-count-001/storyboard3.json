@@ -1,0 +1,124 @@
+{
+  "schema": 3,
+  "kind": "video",
+  "app": "mishmish",
+  "id": "mm-ar-r3-f4-adhkar-count-001",
+  "lang": "ar-SA",
+  "format": "F4",
+  "arabic_font": "sans",
+  "notes": "12.8 s, full-bleed, hook on screen from 0.0 s. Strategy S-mm-ar-F4-question-adhkar-counter. Created from the h12 storyboard.json (mm:marketing:2026-12-09-h12) with the ChatGPT second read applied by ext:mm:content-chatgpt-fixes-ar-r3-h12:2026-12-09: hook «وتنسى كم عدّيت؟» (ChatGPT rank 1), caption question no longer compares fingers with a counter, end card «متوفّر». App screens are the live ar App Store screenshots 04-adhkar and 03-companion-room (v1.0.4, public demo data). CROPS ARE ESTIMATES (never seen): the reviewer must confirm on the contact sheet that (1) no store headline, status bar or bezel shows, (2) shot 3 shows the repetition counter clearly, (3) the adhkar screen is readable Arabic text with a reference, (4) the end card store line fits on 2 lines. If the counter is not visible on 04-adhkar, drop shot 3 and its caption rather than claim it.",
+  "assets": {
+    "minaret_night": {
+      "type": "video",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2020/03/25/34260-400974076_large.mp4",
+      "page_url": "https://pixabay.com/videos/mosque-minaret-islam-34260/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "title": "Illuminated mosque minaret, night sky",
+      "author": "DesignwithRiyas"
+    },
+    "app_adhkar_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7f/6d/f2/7f6df2ef-597f-4522-a370-9e760ab699f9/MM-baseline-ar-iphone-04-adhkar.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    },
+    "app_companion_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/99/bf/7d99bfa8-bcd9-f3e7-3704-9fe10598ffb7/MM-baseline-ar-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    }
+  },
+  "shots": [
+    {
+      "asset": "minaret_night",
+      "start": 1.0,
+      "duration": 2.4,
+      "push_in": 0.06,
+      "caption_style": "outline",
+      "captions": [
+        {"text": "تقرأ الأذكار", "at": 0.0, "until": 1.1, "pop": "words"},
+        {"text": "وتنسى كم عدّيت؟", "at": 1.1, "until": 2.4, "pop": "words"}
+      ]
+    },
+    {
+      "asset": "app_adhkar_ar",
+      "duration": 3.0,
+      "crop": [0.10, 0.27, 0.90, 0.98],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        {"text": "الأذكار بنصّها ومرجعها", "at": 0.0, "until": 3.0}
+      ]
+    },
+    {
+      "asset": "app_adhkar_ar",
+      "duration": 2.6,
+      "crop": [0.16, 0.62, 0.84, 0.98],
+      "push_in": 0.08,
+      "caption_style": "band",
+      "captions": [
+        {"text": "والعدّاد يحسب عنك", "at": 0.0, "until": 2.6, "pop": "words"}
+      ]
+    },
+    {
+      "asset": "app_companion_ar",
+      "duration": 2.4,
+      "crop": [0.10, 0.27, 0.90, 0.98],
+      "push_in": 0.04,
+      "caption_style": "band",
+      "captions": [
+        {"text": "ورفيق صغير يؤنسك", "at": 0.0, "until": 2.4}
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "مشمش",
+    "store_line": "تطبيق باشتراك\nمتوفّر على آب ستور وجوجل بلاي",
+    "url_line": "",
+    "duration": 2.4
+  },
+  "sound": {
+    "source": "wikimedia-cc0",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/John_Bartmann_-_bee-hive-pad-master_%28audio%29.ogg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:John_Bartmann_-_bee-hive-pad-master_(audio).ogg",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "title": "bee-hive-pad-master",
+    "author": "John Bartmann",
+    "start": 20.0
+  },
+  "post_caption": "تقرأ الأذكار وتنسى كم عدّيت؟\nفي مشمش الأذكار مكتوبة بنصّها العربي مع المرجع، ومعها عدّاد يحسب التكرار عنك. ومعك رفيق صغير يؤنسك 🐱\nوش الوقت اللي تحب تقرأ فيه الأذكار؟\nمشمش على آب ستور وجوجل بلاي، والتطبيق فيه اشتراك.\n#أذكار #الأذكار_اليومية #ذكر #مسلم #تطبيقات_إسلامية",
+  "_hook_variants": {
+    "A_primary": "تقرأ الأذكار / وتنسى كم عدّيت؟",
+    "B": "وسط الأذكار / تنسى وين وصلت؟",
+    "C_only_if_screen_shows_post_prayer_adhkar": "تسبّح بعد الصلاة / وتنسى كم عدّيت؟",
+    "_dropped": "«تنسى عدد التكرار وأنت تذكر الله؟» (ChatGPT rank 3): it puts the lapse inside the act of remembering Allah, closer to judging the viewer's worship."
+  },
+  "_strategy": {
+    "id": "S-mm-ar-F4-question-adhkar-counter",
+    "hook_type": "relatable question (real user problem: losing count during dhikr)",
+    "format": "F4 text hook over stock footage, then full-bleed app screens",
+    "language": "ar (Gulf-leaning, readable MSA)",
+    "mode": "demo",
+    "angle": "adhkar + counter (feature not yet used in any post)"
+  },
+  "_real_question_source": "Users ask how to keep count of dhikr, e.g. islamqa.info/ar/answers/415199 (counting on the fingers, read 9 Dec 2026 by h12). The video gives no ruling and never sets the counter against the fingers: the Sunnah of counting on the fingers is not mentioned, compared or ranked anywhere in the clip or caption.",
+  "_claims": [
+    {"text": "الأذكار بنصّها ومرجعها / عدّاد يحسب التكرار", "source": "live ar description v1.0.4: «اقرأ مختارات من الأذكار والأدعية اليومية مع النص العربي والمراجع وعدّاد للتكرار.» (https://itunes.apple.com/lookup?id=6788795610&country=sa&lang=ar, read 9 Dec 2026)"},
+    {"text": "رفيق صغير يؤنسك", "source": "live ar description (quoted by h12 on 9 Dec): «تابع صلواتك الخمس كل يوم، مع رفيق صغير يؤنسك.»"},
+    {"text": "#الأذكار_اليومية", "source": "live ar description: «الأذكار والأدعية اليومية». Replaces #أذكار_الصباح_والمساء: no source shows morning/evening adhkar in the app."},
+    {"text": "تطبيق باشتراك / فيه اشتراك", "source": "live ar description: «مشمش Pro اشتراك اختياري يتجدد تلقائيًا.» Play full description (OPERATOR_LOG 5 Dec): 'New accounts may require a MishMish Pro subscription'. Stores disagree, so never «اشتراك اختياري», never free."}
+  ],
+  "_tracking": {
+    "tiktok": {
+      "app_store": "https://apps.apple.com/sa/app/id6788795610?ct=tiktok-mm-ar-r3-f4-adhkar-001",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&utm_source=tiktok&utm_medium=social&utm_campaign=mm-ar-r3-f4-adhkar-count-001"
+    },
+    "instagram": {
+      "app_store": "https://apps.apple.com/sa/app/id6788795610?ct=ig-mm-ar-r3-f4-adhkar-001",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&utm_source=instagram&utm_medium=social&utm_campaign=mm-ar-r3-f4-adhkar-count-001"
+    }
+  }
+}

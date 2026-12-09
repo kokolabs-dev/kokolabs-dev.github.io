@@ -1,0 +1,43 @@
+{
+  "id": "mm-ar-r3-f2-log-001",
+  "app": "mishmish",
+  "lang": "ar",
+  "market": "SA",
+  "strategy": "S-mm-ar-F2-beforeafter-question-log",
+  "status": "draft: do not post or schedule until render3 has produced the slides and the contact-sheet review writes PASS for this carousel",
+  "kind": "carousel",
+  "media": ["media/mishmish/mm-ar-r3-f2-log-001/slide-01.jpg", "media/mishmish/mm-ar-r3-f2-log-001/slide-02.jpg"],
+  "posts": [
+    {
+      "platform": "tiktok",
+      "account": "tiktok:@mishmish548",
+      "format": "Photo Mode, 2 slides (mediaType photo, photoCoverIndex 0, autoAddMusic false)",
+      "scheduled_utc": "2026-12-11T16:30:00Z",
+      "title": "تتابع صلواتك في بالك؟"
+    }
+  ],
+  "hook": "قبل: تتابع صلواتك في بالك / والأيام تمرّ بسرعة",
+  "slides_text": [
+    {"text": "قبل: تتابع صلواتك في بالك", "sub": "والأيام تمرّ بسرعة"},
+    {"text": "بعد: سجلّ صلواتك قدّامك", "sub": "سجّل صلواتك وراجع تقويمك، والتطبيق فيه اشتراك"}
+  ],
+  "caption": "تتابع صلواتك في بالك، والأيام تمرّ بسرعة؟\nفي مشمش تسجّل صلواتك، وترجع لسجلّك وتقويمك متى ما بغيت. ويجيك تنبيه عند دخول وقت كل صلاة.\nوأنت، كيف تتابع صلواتك؟\nمشمش على آب ستور وجوجل بلاي، والتطبيق فيه اشتراك.",
+  "hashtags": ["#الصلاة", "#صلاتي", "#تذكير_الصلاة", "#مواقيت_الصلاة", "#تطبيقات_إسلامية"],
+  "hashtag_changes": [
+    {"from": "#مسلم", "to": "#مواقيت_الصلاة", "source": "ChatGPT second read 9 Dec (high relevance per ChatGPT; Saudi usage volume unverified)"}
+  ],
+  "cta": "none in the caption (links are not clickable); bio link set to the tracking link on the posting day",
+  "tracking": {
+    "tiktok": {
+      "app_store": "https://apps.apple.com/sa/app/id6788795610?ct=tiktok-mm-ar-r3-f2-log-001",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&utm_source=tiktok&utm_medium=social&utm_campaign=mm-ar-r3-f2-log-001"
+    }
+  },
+  "claims": [
+    {"caption": "تسجّل صلواتك، وترجع لسجلّك وتقويمك", "listing": "اختر تنبيهات دخول الوقت، وسجّل صلواتك، وراجع تقويمك وسجلّك."},
+    {"caption": "يجيك تنبيه عند دخول وقت كل صلاة", "listing": "اختر تنبيهات دخول الوقت … وتلقَّ تنبيهًا عند دخول وقت كل صلاة"},
+    {"caption": "التطبيق فيه اشتراك", "listing": "مشمش Pro اشتراك اختياري يتجدد تلقائيًا.", "note": "Play description says new accounts may require Pro, so «اشتراك اختياري» is not used; «مجان…» never used."}
+  ],
+  "listing_checked": "https://itunes.apple.com/lookup?id=6788795610&country=sa&lang=ar on 2026-12-09 (version 1.0.4)",
+  "review": "ChatGPT second read applied 2026-12-09 by ext:mm:content-chatgpt-fixes-ar-r3-h12:2026-12-09 (accept/reject table in that task's RESULT.md)"
+}

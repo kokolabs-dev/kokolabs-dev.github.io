@@ -1,0 +1,70 @@
+{
+  "schema": 3,
+  "kind": "carousel",
+  "variant": "before-after",
+  "app": "mishmish",
+  "id": "mm-ar-r3-f2-log-001",
+  "lang": "ar-SA",
+  "format": "F2",
+  "arabic_font": "sans",
+  "notes": "TikTok Photo Mode, 2 slides, 1080x1920 JPEG. Strategy S-mm-ar-F2-beforeafter-question-log. Created from the h12 storyboard.json (mm:marketing:2026-12-09-h12) with the ChatGPT second read applied by ext:mm:content-chatgpt-fixes-ar-r3-h12:2026-12-09: slide 1 no longer asks whether the viewer prayed (no judgement of worship), it contrasts tracking in your head with a written log. Slide 2 is a real app screen (live ar App Store screenshot 06-insights, v1.0.4, public demo data). CROP IS AN ESTIMATE (never seen): the reviewer must confirm on the contact sheet that no store headline, status bar or device bezel shows and that the screen reads as a prayer log/calendar; otherwise adjust the crop, do not post. Slide 1 frame at 3.0 s of the minaret clip is also unseen.",
+  "assets": {
+    "minaret_night": {
+      "type": "video",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2020/03/25/34260-400974076_large.mp4",
+      "page_url": "https://pixabay.com/videos/mosque-minaret-islam-34260/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "title": "Illuminated mosque minaret, night sky",
+      "author": "DesignwithRiyas"
+    },
+    "app_insights_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cd/7d/d3/cd7dd33e-6bb8-0aa9-3bc7-f720c69dd86b/MM-baseline-ar-iphone-06-insights.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    }
+  },
+  "slides": [
+    {
+      "asset": "minaret_night",
+      "at": 3.0,
+      "caption_style": "outline",
+      "text": "قبل: تتابع صلواتك في بالك",
+      "sub": "والأيام تمرّ بسرعة"
+    },
+    {
+      "asset": "app_insights_ar",
+      "crop": [0.10, 0.27, 0.90, 0.98],
+      "caption_style": "band",
+      "text": "بعد: سجلّ صلواتك قدّامك",
+      "sub": "سجّل صلواتك وراجع تقويمك، والتطبيق فيه اشتراك"
+    }
+  ],
+  "post_caption": "تتابع صلواتك في بالك، والأيام تمرّ بسرعة؟\nفي مشمش تسجّل صلواتك، وترجع لسجلّك وتقويمك متى ما بغيت. ويجيك تنبيه عند دخول وقت كل صلاة.\nوأنت، كيف تتابع صلواتك؟\nمشمش على آب ستور وجوجل بلاي، والتطبيق فيه اشتراك.\n#الصلاة #صلاتي #تذكير_الصلاة #مواقيت_الصلاة #تطبيقات_إسلامية",
+  "_hook_variants": {
+    "A_primary": "قبل: تتابع صلواتك في بالك / والأيام تمرّ بسرعة",
+    "B": "قبل: تسجّل صلواتك على ورقة / وتضيع الورقة",
+    "_dropped": "h12 variants «صليت الظهر ولا لا؟» and «٥ صلوات، وما أتذكر إلا ٣» were removed: they question whether the viewer prayed (house rule: nothing that judges the viewer's worship)."
+  },
+  "_strategy": {
+    "id": "S-mm-ar-F2-beforeafter-question-log",
+    "hook_type": "relatable before/after (tracking in your head vs a written log)",
+    "format": "F2 photo carousel, 2 slides",
+    "language": "ar (Gulf-leaning, readable MSA)",
+    "mode": "demo",
+    "angle": "prayer log"
+  },
+  "_claims": [
+    {"text": "سجّل صلواتك وراجع تقويمك / ترجع لسجلّك وتقويمك", "source": "live ar description v1.0.4: «اختر تنبيهات دخول الوقت، وسجّل صلواتك، وراجع تقويمك وسجلّك.» (https://itunes.apple.com/lookup?id=6788795610&country=sa&lang=ar, read 9 Dec 2026)"},
+    {"text": "تنبيه عند دخول وقت كل صلاة", "source": "live ar description: «اختر تنبيهات دخول الوقت…» and «…وتلقَّ تنبيهًا عند دخول وقت كل صلاة…» (quoted by h12)"},
+    {"text": "التطبيق فيه اشتراك", "source": "live ar description: «مشمش Pro اشتراك اختياري يتجدد تلقائيًا.» Play full description (OPERATOR_LOG 5 Dec): 'New accounts may require a MishMish Pro subscription'. The two stores disagree on whether new users can skip paying, so the post only says the app has a subscription, never «اشتراك اختياري», never free."}
+  ],
+  "_tracking": {
+    "tiktok": {
+      "app_store": "https://apps.apple.com/sa/app/id6788795610?ct=tiktok-mm-ar-r3-f2-log-001",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&utm_source=tiktok&utm_medium=social&utm_campaign=mm-ar-r3-f2-log-001"
+    }
+  }
+}

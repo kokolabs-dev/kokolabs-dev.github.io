@@ -14,7 +14,11 @@ Per locale it also writes MM-S02-<loc>-contact-sheet.png: original vs new per sc
 
 Usage: python3 render.py --out OUT_DIR [--sources sources.json] [--captions captions.json]
        [--font-bold PATH --font-regular PATH --font-ar-bold PATH --font-ar-regular PATH]
-       [--band 0.09 0.26] [--prayer-xmax 0.75] [--locales en fr ar id]
+       [--band 0.09 0.26] [--band-max 0.32] [--prayer-xmax 0.75] [--locales en fr ar id]
+Band bottom (2026-12-09, prop:mm:s02-band-bottom-fix-r2): adaptive. From the nominal bottom (0.26 H) it moves
+down to the first row whose 3 rows are plain background (BG_TOL), capped at --band-max H; if none is found
+the guard check fails. Only the repaint grows: captions are still typeset inside the nominal band.
+Width 1206 is accepted only when sources.json has top-level "origin": "live-listing".
 Exit code: 0 = all frames rendered and every check passed; 1 = a check failed (incl. a source download
            error or a caption char missing from its font, both recorded in report.json); 2 = bad inputs.
 Reviewed 2026-12-08 (prop:mm:s02-render-workflow): download errors no longer crash without report.json,
@@ -29,6 +33,8 @@ from PIL import Image, ImageChops, ImageDraw, ImageFont, features
 HERE = os.path.dirname(os.path.abspath(__file__))
 SCREENS = ["prayer", "focus", "room"]
 NATIVE_IPHONE_WIDTHS = {1320, 1290, 1284, 1242, 1179, 1170, 1125}  # portrait iPhone store sizes
+LIVE_LISTING_EXTRA_WIDTHS = {1206}  # accepted only when sources.json has top-level "origin": "live-listing"
+BAND_MAX = 0.32      # adaptive band bottom may move down from the nominal bottom to at most this fraction of H
 FONT_DIR = "/usr/share/fonts/truetype/noto"
 UA = "kokolabs-mm-s02-render/1"
 BG_TOL = 18          # max per-channel distance from the row background to count as background
@@ -186,9 +192,33 @@ def render_frame(loc, screen, url, cap, args, fonts_for):
     rec["source_sha256"] = hashlib.sha256(data).hexdigest()
     W, H = src.size
     rec["size"] = [W, H]
-    rec["checks"]["native_iphone_width"] = W in NATIVE_IPHONE_WIDTHS and H > W
-    y0, y1 = round(H * args.band[0]), round(H * args.band[1])
+    widths = NATIVE_IPHONE_WIDTHS | (LIVE_LISTING_EXTRA_WIDTHS if args.origin == "live-listing" else set())
+    rec["checks"]["native_iphone_width"] = W in widths and H > W
+    y0, y1_nom = round(H * args.band[0]), round(H * args.band[1])
     x0, x1 = 0, (round(W * args.prayer_xmax) if screen == "prayer" else W)
+    nominal_rect = (x0, y0, x1, y1_nom)
+    rec["nominal_rect"] = list(nominal_rect)
+
+    # Adaptive band bottom (2026-12-09): the old caption block can run past the nominal bottom (run on
+    # 5e3ee11: en/room, ar/prayer, ar/room, id/prayer had non-background rows at 0.26*H). Starting at the
+    # nominal bottom, move down to the first y whose 3 rows y..y+2 are plain background (BG_TOL), with
+    # y <= BAND_MAX*H. If none is found, keep the nominal bottom and fail the guard.
+    y_cap = round(H * args.band_max)
+    y1, found = y1_nom, False
+    bg_cache = {}
+
+    def is_bg(y):
+        if y not in bg_cache:
+            bg_cache[y] = row_is_bg(src, y, x0, x1, W)[0] if 0 <= y < H else False
+        return bg_cache[y]
+
+    for y in range(y1_nom, min(y_cap, H - 3) + 1):
+        if is_bg(y) and is_bg(y + 1) and is_bg(y + 2):
+            y1, found = y, True
+            break
+    rec["band_y1"] = y1
+    rec["band_y1_frac"] = round(y1 / H, 4)
+    rec["band_y1_found"] = found
     rect = (x0, y0, x1, y1)
     rec["repaint_rect"] = list(rect)
 
@@ -197,10 +227,10 @@ def render_frame(loc, screen, url, cap, args, fonts_for):
     for y in list(range(max(0, y0 - 3), y0)) + list(range(y1, min(H, y1 + 3))):
         ok, worst = row_is_bg(src, y, x0, x1, W)
         guard[y] = worst
-    rec["checks"]["guard_rows_plain_background"] = all(v <= BG_TOL for v in guard.values())
+    rec["checks"]["guard_rows_plain_background"] = found and all(v <= BG_TOL for v in guard.values())
     rec["guard_row_max_delta"] = guard
 
-    colour = old_text_colour(src, rect, W)
+    colour = old_text_colour(src, nominal_rect, W)
     rec["text_colour"] = colour
     if colour is None:
         rec["error"] = "no old caption pixels found in the band: wrong band or wrong source"
@@ -226,7 +256,10 @@ def render_frame(loc, screen, url, cap, args, fonts_for):
     rec["missing_glyphs"] = missing
     rec["checks"]["all_glyphs_in_font"] = not missing
     align = "right" if rtl else cap.get("align", "left" if screen == "prayer" else "center")
-    fitted, note = typeset(region, cap, fonts_for(rtl), rtl, align, colour, H)
+    # Captions are placed from the nominal band only; rows y1_nom..y1 are just repainted background.
+    cap_region = region.crop((0, 0, x1 - x0, y1_nom - y0))
+    fitted, note = typeset(cap_region, cap, fonts_for(rtl), rtl, align, colour, H)
+    region.paste(cap_region, (0, 0))
     rec["typeset"] = note
     rec["checks"]["caption_fits"] = fitted
     out.paste(region, (x0, y0))
@@ -292,11 +325,16 @@ def main():
     ap.add_argument("--font-ar-bold", default=os.path.join(FONT_DIR, "NotoSansArabic-Bold.ttf"))
     ap.add_argument("--font-ar-regular", default=os.path.join(FONT_DIR, "NotoSansArabic-Regular.ttf"))
     ap.add_argument("--band", nargs=2, type=float, default=[0.09, 0.26])
+    ap.add_argument("--band-max", type=float, default=BAND_MAX)
     ap.add_argument("--prayer-xmax", type=float, default=0.75)
     ap.add_argument("--locales", nargs="+", default=["en", "fr", "ar", "id"])
     args = ap.parse_args()
 
-    sources = json.load(open(args.sources, encoding="utf-8"))["frames"]
+    if not args.band[0] < args.band[1] <= args.band_max < 1:
+        die(f"need band top < band bottom <= --band-max < 1, got {args.band} / {args.band_max}")
+    sources_doc = json.load(open(args.sources, encoding="utf-8"))
+    args.origin = sources_doc.get("origin")
+    sources = sources_doc["frames"]
     captions = json.load(open(args.captions, encoding="utf-8"))
     missing = [f"{l}/{s}" for l in args.locales for s in SCREENS
                if not captions.get(l, {}).get(s, {}).get("headline", "").strip()]
@@ -339,11 +377,18 @@ def main():
     with open(os.path.join(args.out, "report.json"), "w", encoding="utf-8") as f:
         json.dump(report, f, ensure_ascii=False, indent=2)
     with open(os.path.join(args.out, "body.md"), "w", encoding="utf-8") as f:
-        f.write("## MM-S02 frames\n\n| Frame | Size | Checks | Source (native) |\n|---|---|---|---|\n")
+        f.write(f"## MM-S02 frames\n\nsources.json origin: `{args.origin}`; nominal band {args.band[0]}-{args.band[1]} H, "
+                f"adaptive bottom capped at {args.band_max} H, BG_TOL {BG_TOL}.\n\n"
+                "| Frame | Size | Band y1 | Checks | Source (native) |\n|---|---|---|---|---|\n")
         for r in report:
             failed = [k for k, v in r["checks"].items() if not v]
+            if "band_y1" in r:
+                by1 = f"{r['band_y1']} ({r['band_y1_frac']:.3f} H{'' if r['band_y1_found'] else ', not found'})"
+            else:
+                by1 = "-"
             f.write(f"| {r.get('output', r['locale'] + '/' + r['screen'] + ' (not written)')} | "
-                    f"{'x'.join(map(str, r.get('size', [])))} | {'PASS' if r['ok'] else 'FAIL: ' + ', '.join(failed or [r.get('error', '?')])} | "
+                    f"{'x'.join(map(str, r.get('size', []))) or '-'} | {by1} | "
+                    f"{'PASS' if r['ok'] else 'FAIL: ' + ', '.join(failed or [r.get('error', '?')])} | "
                     f"{r['source_native_url']} |\n")
         f.write("\nA PASS here is mechanical only. 'No old headline pixel remains' and caption quality still need a "
                 "visual review of the contact sheets (PRINCIPLES 10).\n")

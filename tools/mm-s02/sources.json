@@ -1,4 +1,6 @@
 {
+  "origin": "live-listing",
+  "_origin_note": "live-listing = every frame below is a screenshot as served by the live App Store listing (lookup API), not a local capture. Only then does render.py accept the 1206 px width (the id-locale frames are 1206x2622 on the live 1.0.4 listing; re-checked 2026-12-09: version 1.0.4, released 2026-11-04, same three id file names).",
   "_note": "Live MishMish (id6788795610) App Store iPhone marketing screenshots, version 1.0.4 (released 2026-11-04). Read 2026-12-08 from https://itunes.apple.com/lookup?id=6788795610&country=<cc>&lang=<lang> (screenshotUrls, positions 1-3). The API returns 320x480bb.jpg thumbnails; render.py swaps that last path segment to fetch the native-size PNG. Re-check with the lookup API before rendering: URLs change whenever the listing's screenshots change (and MM-S01's test treatment is not in the lookup output).",
   "lookup": {
     "en": "https://itunes.apple.com/lookup?id=6788795610&country=us&lang=en_us",

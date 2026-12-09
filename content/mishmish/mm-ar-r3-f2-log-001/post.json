@@ -16,12 +16,12 @@
       "title": "تتابع صلواتك في بالك؟"
     }
   ],
-  "hook": "قبل: تتابع صلواتك في بالك / والأيام تمرّ بسرعة",
+  "hook": "قبل: سجلّ صلواتك في بالك / والأيام تمرّ بسرعة",
   "slides_text": [
-    {"text": "قبل: تتابع صلواتك في بالك", "sub": "والأيام تمرّ بسرعة"},
+    {"text": "قبل: سجلّ صلواتك في بالك", "sub": "والأيام تمرّ بسرعة"},
     {"text": "بعد: سجلّ صلواتك قدّامك", "sub": "سجّل صلواتك وراجع تقويمك، والتطبيق فيه اشتراك"}
   ],
-  "caption": "تتابع صلواتك في بالك، والأيام تمرّ بسرعة؟\nفي مشمش تسجّل صلواتك، وترجع لسجلّك وتقويمك متى ما بغيت. ويجيك تنبيه عند دخول وقت كل صلاة.\nوأنت، كيف تتابع صلواتك؟\nمشمش على آب ستور وجوجل بلاي، والتطبيق فيه اشتراك.",
+  "caption": "تتابع صلواتك في بالك، والأيام تمرّ بسرعة؟\nفي مشمش تسجّل صلواتك، وترجع لسجلّك وتقويمك متى ما بغيت. ويجيك تنبيه عند دخول وقت الصلاة.\nوأنت، كيف تسجّل صلواتك؟\nمشمش على آب ستور وجوجل بلاي، والتطبيق فيه اشتراك.",
   "hashtags": ["#الصلاة", "#صلاتي", "#تذكير_الصلاة", "#مواقيت_الصلاة", "#تطبيقات_إسلامية"],
   "hashtag_changes": [
     {"from": "#مسلم", "to": "#مواقيت_الصلاة", "source": "ChatGPT second read 9 Dec (high relevance per ChatGPT; Saudi usage volume unverified)"}
@@ -35,9 +35,9 @@
   },
   "claims": [
     {"caption": "تسجّل صلواتك، وترجع لسجلّك وتقويمك", "listing": "اختر تنبيهات دخول الوقت، وسجّل صلواتك، وراجع تقويمك وسجلّك."},
-    {"caption": "يجيك تنبيه عند دخول وقت كل صلاة", "listing": "اختر تنبيهات دخول الوقت … وتلقَّ تنبيهًا عند دخول وقت كل صلاة"},
+    {"caption": "يجيك تنبيه عند دخول وقت الصلاة", "listing": "اختر تنبيهات دخول الوقت، وسجّل صلواتك، وراجع تقويمك وسجلّك."},
     {"caption": "التطبيق فيه اشتراك", "listing": "مشمش Pro اشتراك اختياري يتجدد تلقائيًا.", "note": "Play description says new accounts may require Pro, so «اشتراك اختياري» is not used; «مجان…» never used."}
   ],
   "listing_checked": "https://itunes.apple.com/lookup?id=6788795610&country=sa&lang=ar on 2026-12-09 (version 1.0.4)",
-  "review": "ChatGPT second read applied 2026-12-09 by ext:mm:content-chatgpt-fixes-ar-r3-h12:2026-12-09 (accept/reject table in that task's RESULT.md)"
+  "review": "ChatGPT second read applied 2026-12-09 by ext:mm:content-chatgpt-fixes-ar-r3-h12:2026-12-09; ChatGPT's read of that r3 copy (A1, A2) applied 2026-12-09 by ext:mm:content-chatgpt-r2-apply-ar-r3-h12:2026-12-09 (accept/reject tables in each task's RESULT.md)"
 }

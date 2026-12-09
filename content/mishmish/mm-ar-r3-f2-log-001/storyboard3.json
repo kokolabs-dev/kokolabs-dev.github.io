@@ -7,7 +7,7 @@
   "lang": "ar-SA",
   "format": "F2",
   "arabic_font": "sans",
-  "notes": "TikTok Photo Mode, 2 slides, 1080x1920 JPEG. Strategy S-mm-ar-F2-beforeafter-question-log. Created from the h12 storyboard.json (mm:marketing:2026-12-09-h12) with the ChatGPT second read applied by ext:mm:content-chatgpt-fixes-ar-r3-h12:2026-12-09: slide 1 no longer asks whether the viewer prayed (no judgement of worship), it contrasts tracking in your head with a written log. Slide 2 is a real app screen (live ar App Store screenshot 06-insights, v1.0.4, public demo data). CROP IS AN ESTIMATE (never seen): the reviewer must confirm on the contact sheet that no store headline, status bar or device bezel shows and that the screen reads as a prayer log/calendar; otherwise adjust the crop, do not post. Slide 1 frame at 3.0 s of the minaret clip is also unseen.",
+  "notes": "TikTok Photo Mode, 2 slides, 1080x1920 JPEG. Strategy S-mm-ar-F2-beforeafter-question-log. Created from the h12 storyboard.json (mm:marketing:2026-12-09-h12) with the ChatGPT second read applied by ext:mm:content-chatgpt-fixes-ar-r3-h12:2026-12-09: slide 1 no longer asks whether the viewer prayed (no judgement of worship), it contrasts tracking in your head with a written log. ChatGPT's next read applied by ext:mm:content-chatgpt-r2-apply-ar-r3-h12:2026-12-09: slide 1 now mirrors slide 2 («سجلّ صلواتك في بالك» / «سجلّ صلواتك قدّامك»), caption says «وقت الصلاة» and asks «كيف تسجّل صلواتك؟». Slide 2 is a real app screen (live ar App Store screenshot 06-insights, v1.0.4, public demo data). CROP IS AN ESTIMATE (never seen): the reviewer must confirm on the contact sheet that no store headline, status bar or device bezel shows and that the screen reads as a prayer log/calendar; otherwise adjust the crop, do not post. Slide 1 frame at 3.0 s of the minaret clip is also unseen.",
   "assets": {
     "minaret_night": {
       "type": "video",
@@ -31,7 +31,7 @@
       "asset": "minaret_night",
       "at": 3.0,
       "caption_style": "outline",
-      "text": "قبل: تتابع صلواتك في بالك",
+      "text": "قبل: سجلّ صلواتك في بالك",
       "sub": "والأيام تمرّ بسرعة"
     },
     {
@@ -42,10 +42,12 @@
       "sub": "سجّل صلواتك وراجع تقويمك، والتطبيق فيه اشتراك"
     }
   ],
-  "post_caption": "تتابع صلواتك في بالك، والأيام تمرّ بسرعة؟\nفي مشمش تسجّل صلواتك، وترجع لسجلّك وتقويمك متى ما بغيت. ويجيك تنبيه عند دخول وقت كل صلاة.\nوأنت، كيف تتابع صلواتك؟\nمشمش على آب ستور وجوجل بلاي، والتطبيق فيه اشتراك.\n#الصلاة #صلاتي #تذكير_الصلاة #مواقيت_الصلاة #تطبيقات_إسلامية",
+  "post_caption": "تتابع صلواتك في بالك، والأيام تمرّ بسرعة؟\nفي مشمش تسجّل صلواتك، وترجع لسجلّك وتقويمك متى ما بغيت. ويجيك تنبيه عند دخول وقت الصلاة.\nوأنت، كيف تسجّل صلواتك؟\nمشمش على آب ستور وجوجل بلاي، والتطبيق فيه اشتراك.\n#الصلاة #صلاتي #تذكير_الصلاة #مواقيت_الصلاة #تطبيقات_إسلامية",
   "_hook_variants": {
-    "A_primary": "قبل: تتابع صلواتك في بالك / والأيام تمرّ بسرعة",
+    "A_primary": "قبل: سجلّ صلواتك في بالك / والأيام تمرّ بسرعة",
     "B": "قبل: تسجّل صلواتك على ورقة / وتضيع الورقة",
+    "C": "قبل: تتابع صلواتك من الذاكرة / والأيام تمرّ بسرعة",
+    "_r2": "ChatGPT's second read of this r3 copy (9 Dec ~18:35 Brussels) offered «قبل: تتابع صلواتك من الذاكرة» and «قبل: سجلّ صلواتك في بالك». The second is primary because it mirrors slide 2 word for word («سجلّ صلواتك في بالك» -> «سجلّ صلواتك قدّامك»); the first is kept as variant C. Previous primary «قبل: تتابع صلواتك في بالك» stays the caption's opening question.",
     "_dropped": "h12 variants «صليت الظهر ولا لا؟» and «٥ صلوات، وما أتذكر إلا ٣» were removed: they question whether the viewer prayed (house rule: nothing that judges the viewer's worship)."
   },
   "_strategy": {
@@ -58,7 +60,7 @@
   },
   "_claims": [
     {"text": "سجّل صلواتك وراجع تقويمك / ترجع لسجلّك وتقويمك", "source": "live ar description v1.0.4: «اختر تنبيهات دخول الوقت، وسجّل صلواتك، وراجع تقويمك وسجلّك.» (https://itunes.apple.com/lookup?id=6788795610&country=sa&lang=ar, read 9 Dec 2026)"},
-    {"text": "تنبيه عند دخول وقت كل صلاة", "source": "live ar description: «اختر تنبيهات دخول الوقت…» and «…وتلقَّ تنبيهًا عند دخول وقت كل صلاة…» (quoted by h12)"},
+    {"text": "تنبيه عند دخول وقت الصلاة", "source": "live ar description v1.0.4: «اختر تنبيهات دخول الوقت، وسجّل صلواتك، وراجع تقويمك وسجلّك.» (re-read 9 Dec 2026 by ext:mm:content-chatgpt-r2-apply-ar-r3-h12)"},
     {"text": "التطبيق فيه اشتراك", "source": "live ar description: «مشمش Pro اشتراك اختياري يتجدد تلقائيًا.» Play full description (OPERATOR_LOG 5 Dec): 'New accounts may require a MishMish Pro subscription'. The two stores disagree on whether new users can skip paying, so the post only says the app has a subscription, never «اشتراك اختياري», never free."}
   ],
   "_tracking": {

@@ -6,7 +6,7 @@
   "lang": "ar-SA",
   "format": "F4",
   "arabic_font": "sans",
-  "notes": "12.8 s, full-bleed, hook on screen from 0.0 s. Strategy S-mm-ar-F4-question-adhkar-counter. Created from the h12 storyboard.json (mm:marketing:2026-12-09-h12) with the ChatGPT second read applied by ext:mm:content-chatgpt-fixes-ar-r3-h12:2026-12-09: hook «وتنسى كم عدّيت؟» (ChatGPT rank 1), caption question no longer compares fingers with a counter, end card «متوفّر». App screens are the live ar App Store screenshots 04-adhkar and 03-companion-room (v1.0.4, public demo data). CROPS ARE ESTIMATES (never seen): the reviewer must confirm on the contact sheet that (1) no store headline, status bar or bezel shows, (2) shot 3 shows the repetition counter clearly, (3) the adhkar screen is readable Arabic text with a reference, (4) the end card store line fits on 2 lines. If the counter is not visible on 04-adhkar, drop shot 3 and its caption rather than claim it.",
+  "notes": "12.8 s, full-bleed, hook on screen from 0.0 s. Strategy S-mm-ar-F4-question-adhkar-counter. Created from the h12 storyboard.json (mm:marketing:2026-12-09-h12) with the ChatGPT second read applied by ext:mm:content-chatgpt-fixes-ar-r3-h12:2026-12-09: hook «وتنسى كم عدّيت؟» (ChatGPT rank 1), caption question no longer compares fingers with a counter, end card «متوفّر». ChatGPT's read of that copy applied by ext:mm:content-chatgpt-r2-apply-ar-r3-h12:2026-12-09: the counter now «يساعدك بالعدّ / يساعدك في عدّ التكرار» instead of «يحسب عنك», so nothing suggests it replaces counting on the fingers; caption question «متى تحب تقرأ الأذكار؟». App screens are the live ar App Store screenshots 04-adhkar and 03-companion-room (v1.0.4, public demo data). CROPS ARE ESTIMATES (never seen): the reviewer must confirm on the contact sheet that (1) no store headline, status bar or bezel shows, (2) shot 3 shows the repetition counter clearly, (3) the adhkar screen is readable Arabic text with a reference, (4) the end card store line fits on 2 lines. If the counter is not visible on 04-adhkar, drop shot 3 and its caption rather than claim it.",
   "assets": {
     "minaret_night": {
       "type": "video",
@@ -60,7 +60,7 @@
       "push_in": 0.08,
       "caption_style": "band",
       "captions": [
-        {"text": "والعدّاد يحسب عنك", "at": 0.0, "until": 2.6, "pop": "words"}
+        {"text": "وعدّاد يساعدك بالعدّ", "at": 0.0, "until": 2.6, "pop": "words"}
       ]
     },
     {
@@ -89,7 +89,7 @@
     "author": "John Bartmann",
     "start": 20.0
   },
-  "post_caption": "تقرأ الأذكار وتنسى كم عدّيت؟\nفي مشمش الأذكار مكتوبة بنصّها العربي مع المرجع، ومعها عدّاد يحسب التكرار عنك. ومعك رفيق صغير يؤنسك 🐱\nوش الوقت اللي تحب تقرأ فيه الأذكار؟\nمشمش على آب ستور وجوجل بلاي، والتطبيق فيه اشتراك.\n#أذكار #الأذكار_اليومية #ذكر #مسلم #تطبيقات_إسلامية",
+  "post_caption": "تقرأ الأذكار وتنسى كم عدّيت؟\nفي مشمش الأذكار مكتوبة بنصّها العربي مع المرجع، ومعها عدّاد يساعدك في عدّ التكرار. ومعك رفيق صغير يؤنسك 🐱\nمتى تحب تقرأ الأذكار؟\nمشمش على آب ستور وجوجل بلاي، والتطبيق فيه اشتراك.\n#أذكار #الأذكار_اليومية #ذكر #مسلم #تطبيقات_إسلامية",
   "_hook_variants": {
     "A_primary": "تقرأ الأذكار / وتنسى كم عدّيت؟",
     "B": "وسط الأذكار / تنسى وين وصلت؟",
@@ -106,7 +106,7 @@
   },
   "_real_question_source": "Users ask how to keep count of dhikr, e.g. islamqa.info/ar/answers/415199 (counting on the fingers, read 9 Dec 2026 by h12). The video gives no ruling and never sets the counter against the fingers: the Sunnah of counting on the fingers is not mentioned, compared or ranked anywhere in the clip or caption.",
   "_claims": [
-    {"text": "الأذكار بنصّها ومرجعها / عدّاد يحسب التكرار", "source": "live ar description v1.0.4: «اقرأ مختارات من الأذكار والأدعية اليومية مع النص العربي والمراجع وعدّاد للتكرار.» (https://itunes.apple.com/lookup?id=6788795610&country=sa&lang=ar, read 9 Dec 2026)"},
+    {"text": "الأذكار بنصّها ومرجعها / عدّاد يساعدك بالعدّ / يساعدك في عدّ التكرار", "source": "live ar description v1.0.4: «…مع النص العربي والمراجع وعدّاد للتكرار.» (https://itunes.apple.com/lookup?id=6788795610&country=sa&lang=ar, read 9 Dec 2026, re-read the same day by ext:mm:content-chatgpt-r2-apply-ar-r3-h12)"},
     {"text": "رفيق صغير يؤنسك", "source": "live ar description (quoted by h12 on 9 Dec): «تابع صلواتك الخمس كل يوم، مع رفيق صغير يؤنسك.»"},
     {"text": "#الأذكار_اليومية", "source": "live ar description: «الأذكار والأدعية اليومية». Replaces #أذكار_الصباح_والمساء: no source shows morning/evening adhkar in the app."},
     {"text": "تطبيق باشتراك / فيه اشتراك", "source": "live ar description: «مشمش Pro اشتراك اختياري يتجدد تلقائيًا.» Play full description (OPERATOR_LOG 5 Dec): 'New accounts may require a MishMish Pro subscription'. Stores disagree, so never «اشتراك اختياري», never free."}

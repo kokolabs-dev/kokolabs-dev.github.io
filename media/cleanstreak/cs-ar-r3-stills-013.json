@@ -5,10 +5,10 @@
   "lang": "ar",
   "format": "F3",
   "storyboard": "content/cleanstreak/cs-ar-r3-stills-013/storyboard3.json",
-  "storyboard_sha256": "73b80fabcf5a3f51f24f05b1876b969dc8ffe3257d4aef46b859be21f6f462fc",
+  "storyboard_sha256": "280ef961966ea1f193795e44cbfa66350905f19b53d2e268cf7d2b8cdaf65363",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-09T17:20:18Z",
+  "rendered_at_utc": "2026-12-09T17:41:12Z",
   "rendered_from_branch": "operator/content-cs-ar-r3-012-015",
   "assets": [
     {
@@ -57,7 +57,7 @@
       "duration_s": null
     }
   ],
-  "post_caption": "جاتك رغبة تدخّن؟ الرغبة ما تدوم، وتعدّي. هذي ٧ أشياء تسويها بدال السيجارة، مأخوذة من صفحة How to Manage Cravings في smokefree.gov. وإذا تبي تشوف كم وفّرت: CleanStreak يوريك تقريبًا كم وفّرت حسب المبلغ اللي تكتبه، مع المدة من يوم وقفت. التطبيق يتطلب اشتراكًا عبر App Store، وهو ليس علاجًا طبيًا. أي وحدة تنفع معك أكثر؟ #ترك_التدخين #بدون_دخان #السعودية",
+  "post_caption": "جاتك رغبة تدخّن؟ الرغبة ما تدوم، عط نفسك شوي وقت. هذي ٧ أشياء تسويها بدال السيجارة، مأخوذة من صفحة How to Manage Cravings في smokefree.gov. وإذا تبي تشوف كم وفّرت: CleanStreak يوريك تقريبًا كم وفّرت حسب المبلغ اللي تكتبه، مع المدة من يوم وقفت. التطبيق يتطلب اشتراكًا عبر App Store، وهو ليس علاجًا طبيًا. أي وحدة تنفع معك أكثر؟ #ترك_التدخين #بدون_دخان #السعودية",
   "contact_sheet": "cleanstreak-cs-ar-r3-stills-013.contact.png",
   "_tracking": {
     "ct": "tiktok-cs-ar-r3-stills-013",
@@ -104,7 +104,7 @@
       ],
       "caption_style": "outline",
       "text": "الرغبة ما تدوم",
-      "sub": "عط نفسك وقت، وبتعدّي",
+      "sub": "عط نفسك شوي وقت",
       "px": 96,
       "lines": [
         "الرغبة ما تدوم"
@@ -112,7 +112,7 @@
       "sub_layout": {
         "px": 56,
         "lines": [
-          "عط نفسك وقت، وبتعدّي"
+          "عط نفسك شوي وقت"
         ]
       }
     },

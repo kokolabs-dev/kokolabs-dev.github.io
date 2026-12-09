@@ -5,10 +5,10 @@
   "lang": "ar-SA",
   "format": "F4",
   "storyboard": "content/cleanstreak/cs-ar-r3-014/storyboard3.json",
-  "storyboard_sha256": "473f743befee84c64df6d00e816b5fe4536c055eeab345f94f93c54d456cab2f",
+  "storyboard_sha256": "073f819eda4ab254d0a79a254220d5a365f29e692b3f797a512cbf503343ec28",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-09T17:19:03Z",
+  "rendered_at_utc": "2026-12-09T17:40:42Z",
   "rendered_from_branch": "operator/content-cs-ar-r3-012-015",
   "assets": [
     {
@@ -36,7 +36,7 @@
       "page_url": "https://apps.apple.com/sa/app/id6759622418",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "09cca551a91a759c8bc03773fde81f96c5b9f836931403c0a4b76112701f22c3",
+      "sha256": "7cd13ac101af957e394b556fdb2b47124ad6be59ca5896a1d3fc720560723863",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -72,7 +72,7 @@
       "duration_s": null
     }
   ],
-  "post_caption": "الويكند أصعب وقت عندك؟\nوش أكثر شي يخليك تفكر بالدخان: السهر، الطلعات ولا الفراغ؟ اكتبه بالتعليقات.\n\nفي CleanStreak تلقى تمارين يومية عملية، وتتذكّر أسبابك، وتشوف تقريبًا كم وفّرت حسب المبلغ اللي تكتبه، وتتابع المدة من يوم وقفت.\nالشاشات في الفيديو أمثلة من صفحة المتجر.\nالتطبيق يتطلب اشتراكًا عبر App Store، وهو ليس علاجًا طبيًا.\n\n#ترك_التدخين #الإقلاع_عن_التدخين #الويكند #السعودية #بدون_دخان",
+  "post_caption": "الويكند أصعب وقت عندك؟\nوش أكثر شي يخليك تفكّر بالدخان؟ السهر، الطلعات ولا الفراغ؟ علّمنا بالتعليقات.\n\nفي CleanStreak تلقى تمارين يومية عملية، وتتذكّر أسبابك، وتشوف تقريبًا كم وفّرت حسب المبلغ اللي تكتبه، وتتابع المدة من يوم وقفت.\nالشاشات في الفيديو أمثلة من صفحة المتجر.\nالتطبيق يتطلب اشتراكًا عبر App Store، وهو ليس علاجًا طبيًا.\n\n#ترك_التدخين #الإقلاع_عن_التدخين #الويكند #السعودية #بدون_دخان",
   "contact_sheet": "cleanstreak-cs-ar-r3-014.contact.png",
   "_tracking": {
     "tiktok": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-ar-r3-014&mt=8",

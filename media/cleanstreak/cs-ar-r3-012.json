@@ -5,10 +5,10 @@
   "lang": "ar",
   "format": "F4",
   "storyboard": "content/cleanstreak/cs-ar-r3-012/storyboard3.json",
-  "storyboard_sha256": "ebc9760ed9fe59aeff78a87553d15736b554958c9fcf1ddcd4d7094365c973a3",
+  "storyboard_sha256": "1502a4483458996a0055a6a2fe0794cb40fcd96fb0dcd8ef9f338c774e4ddeb4",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-09T17:18:31Z",
+  "rendered_at_utc": "2026-12-09T17:40:13Z",
   "rendered_from_branch": "operator/content-cs-ar-r3-012-015",
   "assets": [
     {
@@ -88,7 +88,7 @@
     "duration_s": 15.4,
     "video_codec": "h264",
     "audio_codec": "aac",
-    "size_bytes": 4206655,
+    "size_bytes": 4219909,
     "crf": 20,
     "integrated_lufs": -14.0
   },
@@ -208,14 +208,13 @@
       "caption_style": "band",
       "captions": [
         {
-          "text": "وكم لك من يوم تركت الدخان",
+          "text": "وكم لك تارك الدخان",
           "at": 0.0,
           "until": 2.6,
           "pop": "none",
           "px": 92,
           "lines": [
-            "وكم لك من يوم تركت",
-            "الدخان"
+            "وكم لك تارك الدخان"
           ]
         }
       ]
@@ -234,13 +233,13 @@
       "caption_style": "band",
       "captions": [
         {
-          "text": "واحتفل بإنجازاتك",
+          "text": "وتابع إنجازاتك",
           "at": 0.0,
           "until": 2.6,
           "pop": "none",
           "px": 92,
           "lines": [
-            "واحتفل بإنجازاتك"
+            "وتابع إنجازاتك"
           ]
         }
       ]

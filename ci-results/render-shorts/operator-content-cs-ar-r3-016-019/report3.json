@@ -1,0 +1,167 @@
+{
+  "renderer_version": "3.0",
+  "ok": false,
+  "results": [
+    {
+      "app": "cleanstreak",
+      "id": "cs-ar-r3-012",
+      "kind": "video",
+      "storyboard": "content/cleanstreak/cs-ar-r3-012/storyboard3.json",
+      "contact_sheet": "cleanstreak-cs-ar-r3-012.contact.png",
+      "video": "media/cleanstreak/cs-ar-r3-012.mp4",
+      "poster": "media/cleanstreak/cs-ar-r3-012.jpg",
+      "size_bytes": 4219909,
+      "duration_s": 15.4,
+      "status": "unchanged"
+    },
+    {
+      "app": "cleanstreak",
+      "id": "cs-ar-r3-014",
+      "kind": "video",
+      "storyboard": "content/cleanstreak/cs-ar-r3-014/storyboard3.json",
+      "contact_sheet": "cleanstreak-cs-ar-r3-014.contact.png",
+      "video": "media/cleanstreak/cs-ar-r3-014.mp4",
+      "poster": "media/cleanstreak/cs-ar-r3-014.jpg",
+      "size_bytes": 4048146,
+      "duration_s": 14.6,
+      "status": "unchanged"
+    },
+    {
+      "app": "cleanstreak",
+      "id": "cs-ar-r3-016",
+      "kind": "video",
+      "storyboard": "content/cleanstreak/cs-ar-r3-016/storyboard3.json",
+      "contact_sheet": "cleanstreak-cs-ar-r3-016.contact.png",
+      "video": "media/cleanstreak/cs-ar-r3-016.mp4",
+      "poster": "media/cleanstreak/cs-ar-r3-016.jpg",
+      "size_bytes": 3773327,
+      "duration_s": 14.2,
+      "lufs": -14.0,
+      "status": "rendered"
+    },
+    {
+      "storyboard": "content/cleanstreak/cs-ar-r3-018/storyboard3.json",
+      "status": "invalid",
+      "error": "shots[3]: start 3.0s + 3.40s runs past the end of hand_cup (5.76s)"
+    },
+    {
+      "app": "cleanstreak",
+      "id": "cs-ar-r3-ba-015",
+      "kind": "carousel",
+      "storyboard": "content/cleanstreak/cs-ar-r3-ba-015/storyboard3.json",
+      "contact_sheet": "cleanstreak-cs-ar-r3-ba-015.contact.png",
+      "slides": [
+        "media/cleanstreak/cs-ar-r3-ba-015/slide-01.jpg",
+        "media/cleanstreak/cs-ar-r3-ba-015/slide-02.jpg"
+      ],
+      "poster": "media/cleanstreak/cs-ar-r3-ba-015/slide-01.jpg",
+      "status": "unchanged"
+    },
+    {
+      "storyboard": "content/cleanstreak/cs-ar-r3-ba-019/storyboard3.json",
+      "status": "invalid",
+      "error": "the last slide must show the app (a real app screen)"
+    },
+    {
+      "app": "cleanstreak",
+      "id": "cs-ar-r3-f3-7tips-001",
+      "kind": "carousel",
+      "storyboard": "content/cleanstreak/cs-ar-r3-f3-7tips-001/storyboard3.json",
+      "contact_sheet": "cleanstreak-cs-ar-r3-f3-7tips-001.contact.png",
+      "slides": [
+        "media/cleanstreak/cs-ar-r3-f3-7tips-001/slide-01.jpg",
+        "media/cleanstreak/cs-ar-r3-f3-7tips-001/slide-02.jpg",
+        "media/cleanstreak/cs-ar-r3-f3-7tips-001/slide-03.jpg",
+        "media/cleanstreak/cs-ar-r3-f3-7tips-001/slide-04.jpg",
+        "media/cleanstreak/cs-ar-r3-f3-7tips-001/slide-05.jpg",
+        "media/cleanstreak/cs-ar-r3-f3-7tips-001/slide-06.jpg",
+        "media/cleanstreak/cs-ar-r3-f3-7tips-001/slide-07.jpg",
+        "media/cleanstreak/cs-ar-r3-f3-7tips-001/slide-08.jpg",
+        "media/cleanstreak/cs-ar-r3-f3-7tips-001/slide-09.jpg",
+        "media/cleanstreak/cs-ar-r3-f3-7tips-001/slide-10.jpg"
+      ],
+      "poster": "media/cleanstreak/cs-ar-r3-f3-7tips-001/slide-01.jpg",
+      "status": "unchanged"
+    },
+    {
+      "app": "cleanstreak",
+      "id": "cs-ar-r3-f4-ramadan-001",
+      "kind": "video",
+      "storyboard": "content/cleanstreak/cs-ar-r3-f4-ramadan-001/storyboard3.json",
+      "contact_sheet": "cleanstreak-cs-ar-r3-f4-ramadan-001.contact.png",
+      "video": "media/cleanstreak/cs-ar-r3-f4-ramadan-001.mp4",
+      "poster": "media/cleanstreak/cs-ar-r3-f4-ramadan-001.jpg",
+      "size_bytes": 4543805,
+      "duration_s": 14.2,
+      "status": "unchanged"
+    },
+    {
+      "app": "cleanstreak",
+      "id": "cs-ar-r3-stills-013",
+      "kind": "carousel",
+      "storyboard": "content/cleanstreak/cs-ar-r3-stills-013/storyboard3.json",
+      "contact_sheet": "cleanstreak-cs-ar-r3-stills-013.contact.png",
+      "slides": [
+        "media/cleanstreak/cs-ar-r3-stills-013/slide-01.jpg",
+        "media/cleanstreak/cs-ar-r3-stills-013/slide-02.jpg",
+        "media/cleanstreak/cs-ar-r3-stills-013/slide-03.jpg",
+        "media/cleanstreak/cs-ar-r3-stills-013/slide-04.jpg",
+        "media/cleanstreak/cs-ar-r3-stills-013/slide-05.jpg",
+        "media/cleanstreak/cs-ar-r3-stills-013/slide-06.jpg",
+        "media/cleanstreak/cs-ar-r3-stills-013/slide-07.jpg",
+        "media/cleanstreak/cs-ar-r3-stills-013/slide-08.jpg",
+        "media/cleanstreak/cs-ar-r3-stills-013/slide-09.jpg",
+        "media/cleanstreak/cs-ar-r3-stills-013/slide-10.jpg"
+      ],
+      "poster": "media/cleanstreak/cs-ar-r3-stills-013/slide-01.jpg",
+      "status": "unchanged"
+    },
+    {
+      "app": "cleanstreak",
+      "id": "cs-ar-r3-stills-017",
+      "kind": "carousel",
+      "storyboard": "content/cleanstreak/cs-ar-r3-stills-017/storyboard3.json",
+      "contact_sheet": "cleanstreak-cs-ar-r3-stills-017.contact.png",
+      "slides": [
+        "media/cleanstreak/cs-ar-r3-stills-017/slide-01.jpg",
+        "media/cleanstreak/cs-ar-r3-stills-017/slide-02.jpg",
+        "media/cleanstreak/cs-ar-r3-stills-017/slide-03.jpg",
+        "media/cleanstreak/cs-ar-r3-stills-017/slide-04.jpg",
+        "media/cleanstreak/cs-ar-r3-stills-017/slide-05.jpg",
+        "media/cleanstreak/cs-ar-r3-stills-017/slide-06.jpg",
+        "media/cleanstreak/cs-ar-r3-stills-017/slide-07.jpg",
+        "media/cleanstreak/cs-ar-r3-stills-017/slide-08.jpg",
+        "media/cleanstreak/cs-ar-r3-stills-017/slide-09.jpg",
+        "media/cleanstreak/cs-ar-r3-stills-017/slide-10.jpg"
+      ],
+      "poster": "media/cleanstreak/cs-ar-r3-stills-017/slide-01.jpg",
+      "size_bytes": 2654826,
+      "status": "rendered"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-fr-r3-f2-30jours-001",
+      "kind": "carousel",
+      "storyboard": "content/mishmish/mm-fr-r3-f2-30jours-001/storyboard3.json",
+      "contact_sheet": "mishmish-mm-fr-r3-f2-30jours-001.contact.png",
+      "slides": [
+        "media/mishmish/mm-fr-r3-f2-30jours-001/slide-01.jpg",
+        "media/mishmish/mm-fr-r3-f2-30jours-001/slide-02.jpg"
+      ],
+      "poster": "media/mishmish/mm-fr-r3-f2-30jours-001/slide-01.jpg",
+      "status": "unchanged"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-fr-r3-f4-asr-001",
+      "kind": "video",
+      "storyboard": "content/mishmish/mm-fr-r3-f4-asr-001/storyboard3.json",
+      "contact_sheet": "mishmish-mm-fr-r3-f4-asr-001.contact.png",
+      "video": "media/mishmish/mm-fr-r3-f4-asr-001.mp4",
+      "poster": "media/mishmish/mm-fr-r3-f4-asr-001.jpg",
+      "size_bytes": 5561481,
+      "duration_s": 14.6,
+      "status": "unchanged"
+    }
+  ]
+}

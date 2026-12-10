@@ -1,0 +1,131 @@
+{
+  "schema": 3,
+  "kind": "video",
+  "app": "cleanstreak",
+  "id": "cs-ar-r3-018",
+  "lang": "ar-SA",
+  "format": "F4",
+  "arabic_font": "sans",
+  "notes": "Source: cs:marketing:2026-12-10-h12 (content/cleanstreak/2026-12-10-3/storyboard.json), committed by ext:cs:content-r3-016-019-commit-render on 10 Dec 2026. Changes: (1) AI-coach shot REMOVED: the full ar-SA screenshot 05 (fetched 10 Dec) shows a user bubble «كل أصدقائي يشربون، وأشعر بالعزلة» (friends drinking), wrong for a Saudi audience and the reason the 6 Dec review excluded it; the coach is still named in the post caption, as in the live listing. 4 shots + end card = 12.0 s. (2) 'declared' turned into the required list; Pixabay pages 69435 and 180 re-read 10 Dec: Pixabay licence, no AI label, descriptions 'coffee poured from a cezve into a white cup, top view' and 'a hand holds a ceramic cup of coffee indoors' (tags include Person/Pink-shirt: confirm on the contact sheet that no face enters the 9:16 centre). (3) '…' and ':' removed from on-screen text (glyphs not proven in Noto Sans Arabic); workbook caption now 'غيّر الروتين / جرّب تمرين من تمارين اليوم' (the screen title is 'تمارين اليوم'). (4) Crops MEASURED on the full 1287x2796 screenshots: workbook [0.041,0,1,0.7845] (top 7 % is blank, header pill and profile whole, three exercise cards whole, cut in the gap before the bottom tiles; window shifted right so the pill at the right edge is not cut), counter [0.035,0.131,0.965,0.892]; both 9:16. (5) End card and caption now say 'يتطلب اشتراكًا' (accusative) and 'App Store' as in cs-ar-r3-014. (6) SOUND: no licence sidecar for the Pixabay 'Vocal Mmms' bed is staged in this task's data/, so per the brief the block is the one in cs-ar-r3-014/storyboard3.json (CC0 drone). A drone alone fails: publish only cs-ar-r3-018-m1, the coordinator remix with Vocal Mmms + taps/whoosh/chime, as for 014-m1. Not rendered, not reviewed.",
+  "_strategy": {
+    "id": "cs-s13",
+    "hook_type": "trigger-ritual question",
+    "format": "F4 text-hook over stock footage, then real app screens",
+    "language": "ar-SA Gulf dialect",
+    "demo_vs_story": "demo",
+    "compare_against": ["cs-s09 weekend trigger (cs-ar-r3-014-m1)", "cs-s14 MSA before/after (cs-ar-r3-ba-019)"]
+  },
+  "_hook_variants": {
+    "A_rendered": ["قهوة الصبح،", "وبعدها على طول سيجارة؟"],
+    "B_next_round": ["أصعب سيجارة؟", "اللي مع قهوة الصبح"],
+    "C_next_round": ["تقدر تشرب قهوتك", "بدون سيجارة؟"]
+  },
+  "assets": {
+    "cezve_pour": {
+      "type": "video",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2021/03/30/69435-531102111_large.mp4",
+      "page_url": "https://pixabay.com/videos/coffee-turkish-coffee-cezve-69435/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "title": "Pouring Turkish coffee into a cup",
+      "author": "MockupGraphics"
+    },
+    "hand_cup": {
+      "type": "video",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2015/08/09/180-135788610_large.mp4",
+      "page_url": "https://pixabay.com/videos/coffee-cup-ceramic-hand-beverage-180/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "title": "Hand holding a coffee cup",
+      "author": "Republica"
+    },
+    "workbook": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/b0/9a/38b09a9b-ad45-e893-c816-a35dfda84a50/2026-11-16-ar-SA-07-daily-workbook.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "title": "CleanStreak ar-SA App Store screenshot 07 (daily exercises, demo data)",
+      "author": "CleanStreak"
+    },
+    "counter": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/ab/95/8dab9504-1169-fe51-2893-7a893eee8051/2026-11-16-ar-SA-01-progress.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "title": "CleanStreak ar-SA App Store screenshot 01 (progress counter, demo data)",
+      "author": "CleanStreak"
+    }
+  },
+  "shots": [
+    {
+      "asset": "cezve_pour",
+      "start": 0.5,
+      "duration": 2.4,
+      "push_in": 0.05,
+      "caption_style": "outline",
+      "captions": [
+        { "text": "قهوة الصبح،", "at": 0.0, "until": 1.0 },
+        { "text": "وبعدها على طول سيجارة؟", "at": 1.0, "until": 2.4, "pop": "words" }
+      ]
+    },
+    {
+      "asset": "hand_cup",
+      "start": 0.5,
+      "duration": 2.2,
+      "push_in": 0.04,
+      "caption_style": "outline",
+      "captions": [
+        { "text": "غالبًا تجي الرغبة بنفس الوقت", "at": 0.0, "until": 2.2 }
+      ]
+    },
+    {
+      "asset": "workbook",
+      "duration": 2.8,
+      "crop": [0.041, 0.0, 1.0, 0.7845],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        { "text": "غيّر الروتين\nجرّب تمرين من تمارين اليوم", "at": 0.0, "until": 2.8 }
+      ]
+    },
+    {
+      "asset": "counter",
+      "duration": 2.4,
+      "crop": [0.035, 0.131, 0.965, 0.892],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        { "text": "وشوف كم صار لك بدون دخان", "at": 0.0, "until": 2.4 }
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "CleanStreak",
+    "store_line": "يتطلب اشتراكًا عبر\nApp Store",
+    "url_line": "ليس علاجًا طبيًا",
+    "duration": 2.2
+  },
+  "sound": {
+    "source": "wikimedia-cc0",
+    "title": "bee-hive-pad-master",
+    "author": "John Bartmann",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/John_Bartmann_-_bee-hive-pad-master_%28audio%29.ogg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:John_Bartmann_-_bee-hive-pad-master_(audio).ogg",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "start": 120.0,
+    "notes": "Same block as cs-ar-r3-014/storyboard3.json (no Vocal Mmms sidecar staged). Render placeholder only: publish the -m1 remix with the Pixabay Vocal Mmms bed plus SFX."
+  },
+  "post_caption": "قهوة الصبح وبعدها سيجارة… كثير منا مربوط بهالروتين أكثر من السيجارة نفسها.\nالرغبة غالبًا ترجع بنفس الوقت كل يوم، فجرّب تغيّر اللي حولها: تمرين من تمارين اليوم، أو سؤال للمدرب داخل التطبيق (اقتراحاته آلية وليست نصيحة طبية).\nوأنت؟ أي وقت باليوم أصعب عليك؟ 👇\nCleanStreak على App Store · يتطلب اشتراكًا · ليس علاجًا طبيًا\n#ترك_التدخين #الإقلاع_عن_التدخين #قهوة_الصباح #عادات #السعودية",
+  "_claims": {
+    "جرّب تمرين من تمارين اليوم": "live ar-SA description: «جرّب تمارين يومية عملية»; screen 07 titled «تمارين اليوم»",
+    "وشوف كم صار لك بدون دخان": "«تتبّع المدة منذ توقفك»; same line passed in cs-ar-r3-014",
+    "المدرب، اقتراحاته آلية وليست نصيحة طبية (caption only)": "live listing: AI coach suggestions based on progress and logged urges; AI suggestions are not medical advice",
+    "قهوة الصبح / غالبًا تجي الرغبة بنفس الوقت": "relatable scene, hedged with «غالبًا», no app claim"
+  },
+  "_tracking": {
+    "tiktok": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-ar-r3-018&mt=8",
+    "instagram": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=ig-cs-ar-r3-018&mt=8"
+  }
+}

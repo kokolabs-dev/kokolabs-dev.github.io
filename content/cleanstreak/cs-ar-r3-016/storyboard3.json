@@ -1,0 +1,149 @@
+{
+  "schema": 3,
+  "kind": "video",
+  "app": "cleanstreak",
+  "id": "cs-ar-r3-016",
+  "lang": "ar-SA",
+  "format": "F1",
+  "arabic_font": "sans",
+  "notes": "Source: cs:marketing:2026-12-10-h00 (content/cleanstreak/2026-12-10-1/storyboard.json), committed by ext:cs:content-r3-016-019-commit-render on 10 Dec 2026. Changes: asset 'source' added (pixabay/app); app-screen crops MEASURED on the full 1287x2796 ar-SA screenshots fetched 10 Dec 2026 (the inherited [0,0.07,1,0.88] cut cards and the reset button): counter [0.035,0.131,0.965,0.892] = below the header pill, ring and both button rows whole, above the teal sheet edge and tab bar (tab bar starts at 0.906); milestones [0.036,0.128,0.964,0.8875] = big streak card plus 8 day cards whole, cut in the gap before the 9th card; books [0.0014,0,0.9986,0.8158] = the top 7 % is blank (these screenshots carry no status bar: nothing is drawn there), header, featured book and the first grid row whole, cut in the gap before the second row. Every crop is 9:16, so nothing is lost to the centre crop. App-screen push_in lowered to 0.04 (less edge creep). Store screens are the public ar-SA App Store screenshots (demo account: 45 days, started 2 Oct 2026), not a real user's numbers. SOUND: the CC0 drone is only a placeholder that keeps render3 valid; a drone alone fails the coordinator's sound rule, so this clip must be remixed as cs-ar-r3-016-m1 (approved Pixabay 'Vocal Mmms' bed + taps/whoosh/chime) before it is published. Never publish the plain render. Not rendered, not reviewed.",
+  "_strategy": {
+    "id": "cs-s11",
+    "hook_type": "numbered-list question",
+    "format": "F1 list video",
+    "language": "ar-SA",
+    "mode": "demo",
+    "angle": "first smoke-free week",
+    "replaces": "cs-s01 day-count question (cs-ar-004, 74 TikTok views at ~16 h)"
+  },
+  "_review_focus": [
+    "Crops measured on the source, confirm on the contact sheet: no header pill, status bar, tab bar or teal sheet edge; no card or button cut at a static edge.",
+    "Counter shows the demo value 45 days while the hook says 'first week': caption carries 'مثال توضيحي'.",
+    "Publish only the -m1 remix (music bed + SFX)."
+  ],
+  "assets": {
+    "city_night": {
+      "type": "video",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2016/05/12/3134-166335905_large.mp4",
+      "page_url": "https://pixabay.com/videos/city-night-cityscape-skyline-3134/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "title": "Nighttime cityscape with illuminated skyscrapers",
+      "author": "Life-Of-Vids",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"]
+    },
+    "crescent": {
+      "type": "video",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2019/09/24/27186-362518474_large.mp4",
+      "page_url": "https://pixabay.com/videos/crescent-moon-cloud-night-sky-27186/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "title": "Crescent moon and moving clouds",
+      "author": "motionstock",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"]
+    },
+    "counter": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/ab/95/8dab9504-1169-fe51-2893-7a893eee8051/2026-11-16-ar-SA-01-progress.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "title": "CleanStreak ar-SA App Store screenshot 01 (progress counter, demo data)",
+      "author": "CleanStreak"
+    },
+    "milestones": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/d3/dc/6bd3dcfb-8978-eab8-b1be-5fc243b44ab9/2026-11-16-ar-SA-03-milestones.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "title": "CleanStreak ar-SA App Store screenshot 03 (milestones, demo data)",
+      "author": "CleanStreak"
+    },
+    "books": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/13/2c/65132c84-e694-3dae-fec1-2849ab2b1b06/2026-11-16-ar-SA-04-books.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "title": "CleanStreak ar-SA App Store screenshot 04 (books library, demo data)",
+      "author": "CleanStreak"
+    }
+  },
+  "shots": [
+    {
+      "asset": "city_night",
+      "start": 3.0,
+      "duration": 2.2,
+      "caption_style": "outline",
+      "captions": [
+        { "text": "أول أسبوع بدون دخان؟", "at": 0.0, "until": 1.2, "pop": "words" },
+        { "text": "٣ أشياء تساعدك", "at": 1.2, "until": 2.2 }
+      ]
+    },
+    {
+      "asset": "counter",
+      "crop": [0.035, 0.131, 0.965, 0.892],
+      "push_in": 0.04,
+      "duration": 2.6,
+      "caption_style": "band",
+      "captions": [
+        { "text": "١ خلّ العداد يحسب أيامك\nمثال توضيحي", "at": 0.0, "until": 2.6 }
+      ]
+    },
+    {
+      "asset": "milestones",
+      "crop": [0.036, 0.128, 0.964, 0.8875],
+      "push_in": 0.04,
+      "duration": 2.6,
+      "caption_style": "band",
+      "captions": [
+        { "text": "٢ احتفل بإنجازاتك يوم بيوم", "at": 0.0, "until": 2.6 }
+      ]
+    },
+    {
+      "asset": "crescent",
+      "start": 2.0,
+      "duration": 2.0,
+      "caption_style": "outline",
+      "captions": [
+        { "text": "والرغبة إذا جات؟", "at": 0.0, "until": 2.0, "pop": "words" }
+      ]
+    },
+    {
+      "asset": "books",
+      "crop": [0.0014, 0.0, 0.9986, 0.8158],
+      "push_in": 0.04,
+      "duration": 2.6,
+      "caption_style": "band",
+      "captions": [
+        { "text": "٣ افتح كتاب من المكتبة", "at": 0.0, "until": 2.6 }
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "CleanStreak",
+    "store_line": "يتطلب اشتراكًا عبر\nApp Store",
+    "url_line": "ليس علاجًا طبيًا",
+    "duration": 2.2
+  },
+  "sound": {
+    "source": "wikimedia-cc0",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/John_Bartmann_-_bee-hive-pad-master_%28audio%29.ogg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:John_Bartmann_-_bee-hive-pad-master_(audio).ogg",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "title": "bee-hive-pad-master (100 Ambient Atmospheric Soundtracks, Straylight Drones Collection)",
+    "author": "John Bartmann",
+    "start": 20.0,
+    "notes": "Render placeholder only. Publish the -m1 remix with the approved Pixabay Vocal Mmms bed plus SFX."
+  },
+  "post_caption": "أول أسبوع بدون دخان يمكن يكون أصعب أسبوع.\n٣ أشياء جرّبها: خلّ العداد يحسب أيامك، احتفل بإنجازاتك يوم بيوم، وإذا جات الرغبة افتح كتاب من مكتبة التطبيق.\nالشاشات مثال توضيحي من صفحة المتجر.\nCleanStreak على App Store · يتطلب اشتراكًا · مو علاج طبي\nوأنت، كم يوم صار لك؟ علّمنا بالتعليقات\n#بدون_دخان #ترك_التدخين #الإقلاع_عن_التدخين #السعودية",
+  "_claims": {
+    "١ خلّ العداد يحسب أيامك": "live ar-SA 3.0.8 description: «تتبّع المدة منذ توقفك»; screen 01 shows the counter",
+    "٢ احتفل بإنجازاتك يوم بيوم": "live ar-SA description: «واحتفل بإنجازاتك»; screen 03 lists day-by-day milestones",
+    "٣ افتح كتاب من المكتبة": "live ar-SA description lists a library of books and guides; screen 04 is that library",
+    "يتطلب اشتراكًا / مو علاج طبي": "description: subscription required to finish setup; not treatment",
+    "no trial claim": "deliberately none"
+  },
+  "_tracking": {
+    "tiktok": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-ar-r3-016&mt=8",
+    "instagram": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=ig-cs-ar-r3-016&mt=8"
+  }
+}

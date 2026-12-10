@@ -1,0 +1,65 @@
+{
+  "schema": 3,
+  "kind": "carousel",
+  "variant": "before-after",
+  "app": "cleanstreak",
+  "id": "cs-ar-r3-ba-019",
+  "lang": "ar",
+  "format": "F2",
+  "arabic_font": "sans",
+  "notes": "Source: cs:marketing:2026-12-10-h12 (content/cleanstreak/2026-12-10-4/storyboard.json), committed by ext:cs:content-r3-016-019-commit-render on 10 Dec 2026, Modern Standard Arabic kept (dialect test vs cs-ar-r3-018). CHANGED SCREEN AND COPY: the planned 'after' screen 06 (savings and reasons) cannot be cropped clean. Measured on the full 1287x2796 ar-SA screenshot (fetched 10 Dec): two cards sit half under the header at 0.12-0.16 of the height, the tab bar starts at 0.906, and the reason cards span 0.046-0.954 of the width, so any 9:16 window that drops the half cards also cuts the reason cards at the sides. The screen also shows '$360', wrong for a Saudi/Arab audience (cs-ar-r3-012 failed on a dollar screen). Slide 2 is now the milestones screen 03 (day-by-day milestones with the date each was reached), crop [0.036,0.128,0.964,0.8875]: below the header pill, streak card and 8 day cards whole, cut in the gap before the 9th card, 9:16. The before/after became 'counting days in my head, losing count' -> 'every day I reached is in front of me'. ':' and '…' removed from slide text (line breaks instead). '#صحة' dropped from the caption (health association). Not rendered, not reviewed; the new copy goes to ChatGPT (CHATGPT_REQUEST.md of this task).",
+  "_strategy": {
+    "id": "cs-s14",
+    "hook_type": "identity before/after (user voice)",
+    "format": "F2 2-slide before/after, TikTok photo + IG carousel",
+    "language": "ar MSA (dialect test vs ar-SA Gulf in cs-s13)",
+    "demo_vs_story": "story with one real app screen",
+    "compare_against": ["cs-s10 day 1 / day 45 before/after (cs-ar-r3-ba-015)", "cs-s13 Gulf video (cs-ar-r3-018)"]
+  },
+  "assets": {
+    "city_night": {
+      "type": "video",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2016/05/12/3134-166335905_large.mp4",
+      "page_url": "https://pixabay.com/videos/city-night-cityscape-skyline-3134/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "title": "Nighttime cityscape",
+      "author": "Life-Of-Vids"
+    },
+    "milestones": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/d3/dc/6bd3dcfb-8978-eab8-b1be-5fc243b44ab9/2026-11-16-ar-SA-03-milestones.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "title": "CleanStreak ar-SA App Store screenshot 03 (milestones, demo data)",
+      "author": "CleanStreak"
+    }
+  },
+  "slides": [
+    {
+      "asset": "city_night",
+      "at": 5.0,
+      "caption_style": "outline",
+      "text": "قبل\nأعدّ الأيام في رأسي",
+      "sub": "ثم أضيع العدّ مع أول رغبة"
+    },
+    {
+      "asset": "milestones",
+      "crop": [0.036, 0.128, 0.964, 0.8875],
+      "caption_style": "band",
+      "text": "بعد\nكل يوم بلغته أمامي",
+      "sub": "مثال توضيحي من المتجر\nيتطلب اشتراكًا، وليس علاجًا طبيًا"
+    }
+  ],
+  "post_caption": "كثيرون يعدّون أيام إقلاعهم في رؤوسهم، ثم تأتي رغبة قوية فيضيع العدّ.\nفي CleanStreak ترى المدة منذ توقفك، وكل إنجاز بلغته مع تاريخه، في مكان واحد. الصورة الثانية مثال توضيحي من صفحة المتجر.\nكم يومًا مضى على قرارك؟ اكتب الرقم في التعليقات 👇\nCleanStreak على App Store · يتطلب اشتراكًا · ليس علاجًا طبيًا\n#الإقلاع_عن_التدخين #ترك_التدخين #تحدي_الإقلاع #عادات",
+  "_claims": {
+    "كل يوم بلغته أمامي / كل إنجاز بلغته مع تاريخه": "live ar-SA description: «تتبّع المدة منذ توقفك، واحتفل بإنجازاتك»; screen 03 lists each day with «تم الوصول إليه في <date>»",
+    "قبل / أعدّ الأيام في رأسي / ثم أضيع العدّ": "relatable scene, no app claim",
+    "يتطلب اشتراكًا / وليس علاجًا طبيًا": "subscription required to finish setup; not treatment"
+  },
+  "_tracking": {
+    "tiktok": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-ar-r3-ba-019&mt=8",
+    "instagram": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=ig-cs-ar-r3-ba-019&mt=8"
+  }
+}

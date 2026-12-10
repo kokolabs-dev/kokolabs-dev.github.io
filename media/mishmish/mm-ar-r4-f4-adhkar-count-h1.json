@@ -1,0 +1,218 @@
+{
+  "app": "mishmish",
+  "id": "mm-ar-r4-f4-adhkar-count-h1",
+  "kind": "video",
+  "lang": "ar-SA",
+  "format": "F4",
+  "storyboard": "content/mishmish/mm-ar-r4-f4-adhkar-count-h1/storyboard3.json",
+  "storyboard_sha256": "64e42662a2aea5c3068912959366f93e2064a69296a38f351e5ce61b2646deb9",
+  "renderer": "render3.py",
+  "renderer_version": "3.0",
+  "rendered_at_utc": "2026-12-10T07:11:04Z",
+  "rendered_from_branch": "operator/content-render-ar-r4-2026-12-10",
+  "assets": [
+    {
+      "name": "minaret_night",
+      "type": "video",
+      "source": "pixabay",
+      "title": "Illuminated mosque minaret, night sky",
+      "author": "DesignwithRiyas",
+      "url": "https://cdn.pixabay.com/video/2020/03/25/34260-400974076_large.mp4",
+      "page_url": "https://pixabay.com/videos/mosque-minaret-islam-34260/",
+      "licence": "Pixabay Content License",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "sha256": "a08a541b8cb235bb1282de675cac1003d8b6e64dcb0aa61ed5f37d370830a8b0",
+      "width": 1440,
+      "height": 2050,
+      "duration_s": 16.0
+    },
+    {
+      "name": "app_adhkar_ar",
+      "type": "image",
+      "source": "app",
+      "title": "",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7f/6d/f2/7f6df2ef-597f-4522-a370-9e760ab699f9/MM-baseline-ar-iphone-04-adhkar.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "bc8c7c4325e53b72f1bd565547446f6abfb50f49a3ff17fe4917fc0a94ad86dd",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "app_companion_ar",
+      "type": "image",
+      "source": "app",
+      "title": "",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/99/bf/7d99bfa8-bcd9-f3e7-3704-9fe10598ffb7/MM-baseline-ar-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "5ec81865c748e4ec5559225698887752e396aad0a303b5f233e3487767941651",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    }
+  ],
+  "post_caption": "٣١، ٣٢، ولا ٣٣؟ تنسى وين وصلت؟\nفي مشمش الأذكار مكتوبة بنصّها العربي مع المرجع، ومعها عدّاد يساعدك في عدّ التكرار. ومعك رفيق صغير يؤنسك 🐱\nوأنت، كيف تحفظ عدّك؟\nمشمش على آب ستور وجوجل بلاي، والتطبيق فيه اشتراك.\n#أذكار #الأذكار_اليومية #ذكر #مسلم #تطبيقات_إسلامية",
+  "contact_sheet": "mishmish-mm-ar-r4-f4-adhkar-count-h1.contact.png",
+  "_tracking": {
+    "tiktok": {
+      "app_store": "https://apps.apple.com/sa/app/id6788795610?ct=tiktok-mm-ar-r4-adhkar-h1",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&utm_source=tiktok&utm_medium=social&utm_campaign=mm-ar-r4-f4-adhkar-count-h1"
+    },
+    "instagram": {
+      "app_store": "https://apps.apple.com/sa/app/id6788795610?ct=ig-mm-ar-r4-adhkar-h1",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&utm_source=instagram&utm_medium=social&utm_campaign=mm-ar-r4-f4-adhkar-count-h1"
+    }
+  },
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_s": 12.8,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "size_bytes": 3852755,
+    "crf": 20,
+    "integrated_lufs": -14.1
+  },
+  "sound": {
+    "source": "pixabay",
+    "title": "Nasheed Islamic Background",
+    "author": "SufiSama99",
+    "url": "https://cdn.pixabay.com/download/audio/2023/01/14/audio_40e0bb0280.mp3?filename=sufisama99-nasheed-islamic-background-133345.mp3",
+    "page_url": "https://pixabay.com/music/ambient-nasheed-islamic-background-133345/",
+    "licence_url": "https://pixabay.com/service/license-summary/",
+    "start": 8.0,
+    "sha256": "c12013c8fc3142d7a6b6a5a7794680667f90b7fdbb96efafd30c58b21c248765",
+    "source_integrated_lufs": -22.49,
+    "source_true_peak_dbtp": -11.73,
+    "target_lufs": -14.0
+  },
+  "shots": [
+    {
+      "asset": "minaret_night",
+      "duration_s": 2.4,
+      "start_s": 4.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "push_in": 0.06,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "٣١، ٣٢، ولا ٣٣؟",
+          "at": 0.0,
+          "until": 1.2,
+          "pop": "words",
+          "px": 92,
+          "lines": [
+            "٣١، ٣٢، ولا ٣٣؟"
+          ]
+        },
+        {
+          "text": "تنسى وين وصلت؟",
+          "at": 1.2,
+          "until": 2.4,
+          "pop": "words",
+          "px": 92,
+          "lines": [
+            "تنسى وين وصلت؟"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_adhkar_ar",
+      "duration_s": 3.0,
+      "start_s": 0.0,
+      "crop": [
+        0.1,
+        0.27,
+        0.9,
+        0.98
+      ],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "الأذكار بنصّها ومرجعها",
+          "at": 0.0,
+          "until": 3.0,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "الأذكار بنصّها ومرجعها"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_adhkar_ar",
+      "duration_s": 2.6,
+      "start_s": 0.0,
+      "crop": [
+        0.16,
+        0.62,
+        0.84,
+        0.98
+      ],
+      "push_in": 0.08,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "وعدّاد يساعدك بالعدّ",
+          "at": 0.0,
+          "until": 2.6,
+          "pop": "words",
+          "px": 92,
+          "lines": [
+            "وعدّاد يساعدك بالعدّ"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_companion_ar",
+      "duration_s": 2.4,
+      "start_s": 0.0,
+      "crop": [
+        0.1,
+        0.27,
+        0.9,
+        0.98
+      ],
+      "push_in": 0.04,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "ورفيق صغير يؤنسك",
+          "at": 0.0,
+          "until": 2.4,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "ورفيق صغير يؤنسك"
+          ]
+        }
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "مشمش",
+    "store_line": "تطبيق باشتراك\nمتوفّر على آب ستور وجوجل بلاي",
+    "url_line": "",
+    "duration": 2.4
+  },
+  "site_url": "https://kokolabs-dev.github.io/media/mishmish/mm-ar-r4-f4-adhkar-count-h1.mp4",
+  "fonts": [
+    "NotoSansArabic-Bold.ttf"
+  ]
+}

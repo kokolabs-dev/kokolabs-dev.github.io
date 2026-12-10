@@ -1,0 +1,237 @@
+{
+  "app": "mishmish",
+  "id": "mm-ar-r4-f4-ramadan-001",
+  "kind": "video",
+  "lang": "ar-SA",
+  "format": "F4",
+  "storyboard": "content/mishmish/mm-ar-r4-f4-ramadan-001/storyboard3.json",
+  "storyboard_sha256": "a422ad21c34f8dee0961292ec8b0fab6a552bd60d37d7cd3cd8a8f4894f75cfd",
+  "renderer": "render3.py",
+  "renderer_version": "3.0",
+  "rendered_at_utc": "2026-12-10T07:12:14Z",
+  "rendered_from_branch": "operator/content-render-ar-r4-2026-12-10",
+  "assets": [
+    {
+      "name": "minaret_night",
+      "type": "video",
+      "source": "pixabay",
+      "title": "Illuminated mosque minaret, night sky",
+      "author": "DesignwithRiyas",
+      "url": "https://cdn.pixabay.com/video/2020/03/25/34260-400974076_large.mp4",
+      "page_url": "https://pixabay.com/videos/mosque-minaret-islam-34260/",
+      "licence": "Pixabay Content License",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "sha256": "a08a541b8cb235bb1282de675cac1003d8b6e64dcb0aa61ed5f37d370830a8b0",
+      "width": 1440,
+      "height": 2050,
+      "duration_s": 16.0
+    },
+    {
+      "name": "app_insights_ar",
+      "type": "image",
+      "source": "app",
+      "title": "",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cd/7d/d3/cd7dd33e-6bb8-0aa9-3bc7-f720c69dd86b/MM-baseline-ar-iphone-06-insights.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "337822d61961066fe50435146402435d3bc082cde56185f3cad734c83e7ca89c",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "app_adhkar_ar",
+      "type": "image",
+      "source": "app",
+      "title": "",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7f/6d/f2/7f6df2ef-597f-4522-a370-9e760ab699f9/MM-baseline-ar-iphone-04-adhkar.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "bc8c7c4325e53b72f1bd565547446f6abfb50f49a3ff17fe4917fc0a94ad86dd",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "app_companion_ar",
+      "type": "image",
+      "source": "app",
+      "title": "",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/99/bf/7d99bfa8-bcd9-f3e7-3704-9fe10598ffb7/MM-baseline-ar-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "5ec81865c748e4ec5559225698887752e396aad0a303b5f233e3487767941651",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    }
+  ],
+  "post_caption": "رمضان بعد شهرين تقريبًا.\nفي مشمش تسجّل صلواتك وتراجع تقويمك، وتقرأ الأذكار اليومية مع عدّاد للتكرار. ومعك رفيق صغير يؤنسك 🐱\nوش العادة اللي تبدأها من الحين؟\nمشمش على آب ستور وجوجل بلاي، والتطبيق فيه اشتراك.\n#رمضان #الصلاة #أذكار #مسلم #تطبيقات_إسلامية",
+  "contact_sheet": "mishmish-mm-ar-r4-f4-ramadan-001.contact.png",
+  "_tracking": {
+    "tiktok": {
+      "app_store": "https://apps.apple.com/sa/app/id6788795610?ct=tiktok-mm-ar-r4-ramadan",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&utm_source=tiktok&utm_medium=social&utm_campaign=mm-ar-r4-f4-ramadan-001"
+    },
+    "instagram": {
+      "app_store": "https://apps.apple.com/sa/app/id6788795610?ct=ig-mm-ar-r4-ramadan",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&utm_source=instagram&utm_medium=social&utm_campaign=mm-ar-r4-f4-ramadan-001"
+    }
+  },
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_s": 13.0,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "size_bytes": 4286571,
+    "crf": 20,
+    "integrated_lufs": -13.7
+  },
+  "sound": {
+    "source": "pixabay",
+    "title": "Vocal Mmms",
+    "author": "andrewfai",
+    "url": "https://cdn.pixabay.com/download/audio/2024/05/31/audio_dfcc64f061.mp3?filename=andrewfai-vocal-mmms-213611.mp3",
+    "page_url": "https://pixabay.com/music/vocal-vocal-mmms-213611/",
+    "licence_url": "https://pixabay.com/service/license-summary/",
+    "start": 70.0,
+    "sha256": "d0c41a9c24365d82d3a544f16cf68b3e55765cf090024885b9ea97600232075a",
+    "source_integrated_lufs": -23.18,
+    "source_true_peak_dbtp": -13.82,
+    "target_lufs": -14.0
+  },
+  "shots": [
+    {
+      "asset": "minaret_night",
+      "duration_s": 2.6,
+      "start_s": 6.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "push_in": 0.06,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "رمضان بعد شهرين تقريبًا",
+          "at": 0.0,
+          "until": 1.2,
+          "pop": "words",
+          "px": 92,
+          "lines": [
+            "رمضان بعد شهرين",
+            "تقريبًا"
+          ]
+        },
+        {
+          "text": "وش العادة اللي تبدأها الحين؟",
+          "at": 1.2,
+          "until": 2.6,
+          "pop": "words",
+          "px": 92,
+          "lines": [
+            "وش العادة اللي تبدأها",
+            "الحين؟"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_insights_ar",
+      "duration_s": 3.0,
+      "start_s": 0.0,
+      "crop": [
+        0.1,
+        0.27,
+        0.9,
+        0.98
+      ],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "سجّل صلواتك وراجع تقويمك",
+          "at": 0.0,
+          "until": 3.0,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "سجّل صلواتك وراجع",
+            "تقويمك"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_adhkar_ar",
+      "duration_s": 2.8,
+      "start_s": 0.0,
+      "crop": [
+        0.1,
+        0.27,
+        0.9,
+        0.98
+      ],
+      "push_in": 0.05,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "والأذكار اليومية مع عدّاد للتكرار",
+          "at": 0.0,
+          "until": 2.8,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "والأذكار اليومية مع",
+            "عدّاد للتكرار"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_companion_ar",
+      "duration_s": 2.2,
+      "start_s": 0.0,
+      "crop": [
+        0.1,
+        0.27,
+        0.9,
+        0.98
+      ],
+      "push_in": 0.04,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "ورفيق صغير يؤنسك",
+          "at": 0.0,
+          "until": 2.2,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "ورفيق صغير يؤنسك"
+          ]
+        }
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "مشمش",
+    "store_line": "تطبيق باشتراك\nمتوفّر على آب ستور وجوجل بلاي",
+    "url_line": "",
+    "duration": 2.4
+  },
+  "site_url": "https://kokolabs-dev.github.io/media/mishmish/mm-ar-r4-f4-ramadan-001.mp4",
+  "fonts": [
+    "NotoSansArabic-Bold.ttf"
+  ]
+}

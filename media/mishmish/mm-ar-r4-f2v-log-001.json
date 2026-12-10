@@ -1,0 +1,181 @@
+{
+  "app": "mishmish",
+  "id": "mm-ar-r4-f2v-log-001",
+  "kind": "video",
+  "lang": "ar-SA",
+  "format": "F2-video",
+  "storyboard": "content/mishmish/mm-ar-r4-f2v-log-001/storyboard3.json",
+  "storyboard_sha256": "68948114c4be762482a89ac6bef490a66a2f719487bcdb36adb236d4fbbab202",
+  "renderer": "render3.py",
+  "renderer_version": "3.0",
+  "rendered_at_utc": "2026-12-10T07:10:35Z",
+  "rendered_from_branch": "operator/content-render-ar-r4-2026-12-10",
+  "assets": [
+    {
+      "name": "minaret_night",
+      "type": "video",
+      "source": "pixabay",
+      "title": "Illuminated mosque minaret, night sky",
+      "author": "DesignwithRiyas",
+      "url": "https://cdn.pixabay.com/video/2020/03/25/34260-400974076_large.mp4",
+      "page_url": "https://pixabay.com/videos/mosque-minaret-islam-34260/",
+      "licence": "Pixabay Content License",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "sha256": "a08a541b8cb235bb1282de675cac1003d8b6e64dcb0aa61ed5f37d370830a8b0",
+      "width": 1440,
+      "height": 2050,
+      "duration_s": 16.0
+    },
+    {
+      "name": "app_insights_ar",
+      "type": "image",
+      "source": "app",
+      "title": "",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cd/7d/d3/cd7dd33e-6bb8-0aa9-3bc7-f720c69dd86b/MM-baseline-ar-iphone-06-insights.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "337822d61961066fe50435146402435d3bc082cde56185f3cad734c83e7ca89c",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    }
+  ],
+  "post_caption": "تتابع صلواتك في بالك، والأيام تمرّ بسرعة؟\nفي مشمش تسجّل صلواتك، وترجع لسجلّك وتقويمك متى ما بغيت. ويجيك تنبيه عند دخول وقت الصلاة.\nوأنت، كيف تسجّل صلواتك؟\nمشمش على آب ستور وجوجل بلاي، والتطبيق فيه اشتراك.\n#الصلاة #صلاتي #تذكير_الصلاة #مواقيت_الصلاة #تطبيقات_إسلامية",
+  "contact_sheet": "mishmish-mm-ar-r4-f2v-log-001.contact.png",
+  "_tracking": {
+    "tiktok": {
+      "app_store": "https://apps.apple.com/sa/app/id6788795610?ct=tiktok-mm-ar-r4-f2v-log",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&utm_source=tiktok&utm_medium=social&utm_campaign=mm-ar-r4-f2v-log-001"
+    },
+    "instagram": {
+      "app_store": "https://apps.apple.com/sa/app/id6788795610?ct=ig-mm-ar-r4-f2v-log",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&utm_source=instagram&utm_medium=social&utm_campaign=mm-ar-r4-f2v-log-001"
+    }
+  },
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_s": 12.6,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "size_bytes": 3437465,
+    "crf": 20,
+    "integrated_lufs": -13.7
+  },
+  "sound": {
+    "source": "pixabay",
+    "title": "Nasheed Islamic Background",
+    "author": "SufiSama99",
+    "url": "https://cdn.pixabay.com/download/audio/2023/01/14/audio_40e0bb0280.mp3?filename=sufisama99-nasheed-islamic-background-133345.mp3",
+    "page_url": "https://pixabay.com/music/ambient-nasheed-islamic-background-133345/",
+    "licence_url": "https://pixabay.com/service/license-summary/",
+    "start": 180.0,
+    "sha256": "c12013c8fc3142d7a6b6a5a7794680667f90b7fdbb96efafd30c58b21c248765",
+    "source_integrated_lufs": -22.86,
+    "source_true_peak_dbtp": -11.71,
+    "target_lufs": -14.0
+  },
+  "shots": [
+    {
+      "asset": "minaret_night",
+      "duration_s": 3.0,
+      "start_s": 2.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "push_in": 0.0,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "قبل: سجلّ صلواتك في بالك",
+          "at": 0.0,
+          "until": 1.6,
+          "pop": "words",
+          "px": 92,
+          "lines": [
+            "قبل: سجلّ صلواتك",
+            "في بالك"
+          ]
+        },
+        {
+          "text": "والأيام تمرّ بسرعة",
+          "at": 1.6,
+          "until": 3.0,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "والأيام تمرّ بسرعة"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_insights_ar",
+      "duration_s": 3.8,
+      "start_s": 0.0,
+      "crop": [
+        0.1,
+        0.27,
+        0.9,
+        0.98
+      ],
+      "push_in": 0.0,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "بعد: سجلّ صلواتك قدّامك",
+          "at": 0.0,
+          "until": 3.8,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "بعد: سجلّ صلواتك",
+            "قدّامك"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_insights_ar",
+      "duration_s": 3.4,
+      "start_s": 0.0,
+      "crop": [
+        0.14,
+        0.4,
+        0.86,
+        0.98
+      ],
+      "push_in": 0.06,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "سجّل صلواتك وراجع تقويمك",
+          "at": 0.0,
+          "until": 3.4,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "سجّل صلواتك وراجع",
+            "تقويمك"
+          ]
+        }
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "مشمش",
+    "store_line": "تطبيق باشتراك\nمتوفّر على آب ستور وجوجل بلاي",
+    "url_line": "",
+    "duration": 2.4
+  },
+  "site_url": "https://kokolabs-dev.github.io/media/mishmish/mm-ar-r4-f2v-log-001.mp4",
+  "fonts": [
+    "NotoSansArabic-Bold.ttf"
+  ]
+}

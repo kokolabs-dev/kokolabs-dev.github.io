@@ -1,0 +1,297 @@
+{
+  "app": "mishmish",
+  "id": "mm-ar-r6-f4-practice-rain-001",
+  "kind": "video",
+  "lang": "ar",
+  "format": "F4 text hook + app demo",
+  "storyboard": "content/mishmish/mm-ar-r6-f4-practice-rain-001/storyboard3.json",
+  "storyboard_sha256": "80216765e5cfaea71d71ae900a408b4c4cb54e60cfb55966f3be21912cb9c46b",
+  "renderer": "render3.py",
+  "renderer_version": "3.0",
+  "rendered_at_utc": "2026-12-10T17:28:18Z",
+  "rendered_from_branch": "operator/content-render-ar-r6-h12-2026-12-10",
+  "assets": [
+    {
+      "name": "rain_window",
+      "type": "video",
+      "source": "pixabay",
+      "title": "Rain, Raindrop, Window, Glass, Water",
+      "author": "Iconikmg",
+      "url": "https://cdn.pixabay.com/video/2017/08/30/11722-231759069_large.mp4",
+      "page_url": "https://pixabay.com/videos/rain-raindrop-window-glass-water-11722/",
+      "licence": "Pixabay Content License",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "sha256": "c6a7f243babb8f21a530fda2176e7fa60c7973dbdbf9b5aa1172900919c4d6a1",
+      "width": 1920,
+      "height": 1080,
+      "duration_s": 33.133
+    },
+    {
+      "name": "app_practice_ar",
+      "type": "image",
+      "source": "app",
+      "title": "",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4a/08/a8/4a08a8d3-a228-47ed-531f-c04e54908b69/MM-baseline-ar-iphone-05-personal-practice.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "511d8d2bd97847796c833ad3dcf7ad39a61bac3626ace6310cda9f433fe8d3e1",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "app_prayer_times_ar",
+      "type": "image",
+      "source": "app",
+      "title": "",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/36/87/82/3687829c-573e-473e-b407-1eaafa1f1d59/MM-baseline-ar-iphone-01-prayer-times.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "0ef86b9a59b19108534ba34249ae16d14b65cd7b23aca1c7ff2191acebf46ba0",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "app_insights_ar",
+      "type": "image",
+      "source": "app",
+      "title": "",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cd/7d/d3/cd7dd33e-6bb8-0aa9-3bc7-f720c69dd86b/MM-baseline-ar-iphone-06-insights.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "337822d61961066fe50435146402435d3bc082cde56185f3cad734c83e7ca89c",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "app_companion_ar",
+      "type": "image",
+      "source": "app",
+      "title": "",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/99/bf/7d99bfa8-bcd9-f3e7-3704-9fe10598ffb7/MM-baseline-ar-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "5ec81865c748e4ec5559225698887752e396aad0a303b5f233e3487767941651",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    }
+  ],
+  "post_caption": "ليالي الشتاء طويلة، وعادة صغيرة واحدة كل يوم تكفي للبداية.\nفي مشمش تضيف ممارسة شخصية إلى يومك، بجانب مواقيت الصلاة وسجلّ صلواتك، وقطّ صغير معك.\nما العادة التي تريد أن تبدأ بها هذا الشتاء؟ اكتبها في التعليقات.\n\nمشمش على آب ستور وجوجل بلاي · فيه اشتراك Pro يتجدّد تلقائيًا\n\n#مواقيت_الصلاة #الصلاة #عادات #تذكير #الشتاء",
+  "contact_sheet": "mishmish-mm-ar-r6-f4-practice-rain-001.contact.png",
+  "_tracking": {
+    "account": {
+      "tiktok": "@mishmish548",
+      "instagram": "@mishmish.app.team",
+      "youtube": "none (no MishMish channel)"
+    },
+    "strategy": "S-mm-ar-F4-scenehook-practice-msa",
+    "strategy_tags": {
+      "hook": "mood scene + question (no number)",
+      "format": "F4 video 14.8 s",
+      "language": "ar-MSA",
+      "mode": "demo",
+      "angle": "one small daily habit (personal practice)"
+    },
+    "tiktok": {
+      "ct": "tiktok-mm-ar-r6-f4-practice-rain-001",
+      "app_store": "https://apps.apple.com/sa/app/id6788795610?ct=tiktok-mm-ar-r6-f4-practice-rain-001",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&utm_source=tiktok&utm_medium=social&utm_campaign=mm-ar-r6-f4-practice-rain-001"
+    },
+    "instagram": {
+      "ct": "ig-mm-ar-r6-f4-practice-rain-001",
+      "app_store": "https://apps.apple.com/sa/app/id6788795610?ct=ig-mm-ar-r6-f4-practice-rain-001",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&utm_source=instagram&utm_medium=social&utm_campaign=mm-ar-r6-f4-practice-rain-001"
+    },
+    "slot_utc": {
+      "tiktok": "2026-12-12T16:30:00Z",
+      "instagram_reel": "2026-12-12T17:00:00Z",
+      "fallback": "2026-12-14 same times"
+    }
+  },
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_s": 14.8,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "size_bytes": 4737716,
+    "crf": 20,
+    "integrated_lufs": -13.9
+  },
+  "sound": {
+    "source": "pixabay",
+    "title": "Vocal Mmms",
+    "author": "andrewfai",
+    "url": "https://cdn.pixabay.com/download/audio/2024/05/31/audio_dfcc64f061.mp3?filename=andrewfai-vocal-mmms-213611.mp3",
+    "page_url": "https://pixabay.com/music/vocal-vocal-mmms-213611/",
+    "licence_url": "https://pixabay.com/service/license-summary/",
+    "start": 20.0,
+    "sha256": "d0c41a9c24365d82d3a544f16cf68b3e55765cf090024885b9ea97600232075a",
+    "source_integrated_lufs": -22.48,
+    "source_true_peak_dbtp": -13.03,
+    "target_lufs": -14.0
+  },
+  "shots": [
+    {
+      "asset": "rain_window",
+      "duration_s": 2.4,
+      "start_s": 0.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "push_in": 0.06,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "ليالي الشتاء طويلة",
+          "at": 0.0,
+          "until": 1.1,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "ليالي الشتاء طويلة"
+          ]
+        },
+        {
+          "text": "عادة صغيرة واحدة كل يوم؟",
+          "at": 1.1,
+          "until": 2.4,
+          "pop": "words",
+          "px": 92,
+          "lines": [
+            "عادة صغيرة واحدة كل",
+            "يوم؟"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_practice_ar",
+      "duration_s": 3.0,
+      "start_s": 0.0,
+      "crop": [
+        0.1,
+        0.27,
+        0.9,
+        0.98
+      ],
+      "push_in": 0.04,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "أضف ممارسة شخصية إلى يومك",
+          "at": 0.0,
+          "until": 3.0,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "أضف ممارسة",
+            "شخصية إلى يومك"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_prayer_times_ar",
+      "duration_s": 2.4,
+      "start_s": 0.0,
+      "crop": [
+        0.1,
+        0.27,
+        0.9,
+        0.98
+      ],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "ومواقيت صلاتك حسب موقعك",
+          "at": 0.0,
+          "until": 2.4,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "ومواقيت صلاتك",
+            "حسب موقعك"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_insights_ar",
+      "duration_s": 2.4,
+      "start_s": 0.0,
+      "crop": [
+        0.1,
+        0.27,
+        0.9,
+        0.98
+      ],
+      "push_in": 0.05,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "سجّل صلواتك وراجع أيامك",
+          "at": 0.0,
+          "until": 2.4,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "سجّل صلواتك وراجع",
+            "أيامك"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_companion_ar",
+      "duration_s": 2.2,
+      "start_s": 0.0,
+      "crop": [
+        0.1,
+        0.27,
+        0.9,
+        0.98
+      ],
+      "push_in": 0.04,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "وبجانبك قطّ لطيف",
+          "at": 0.0,
+          "until": 2.2,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "وبجانبك قطّ لطيف"
+          ]
+        }
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "مشمش",
+    "store_line": "فيه اشتراك يتجدّد تلقائيًا\nمتوفّر على آب ستور وجوجل بلاي",
+    "url_line": "",
+    "duration": 2.4
+  },
+  "site_url": "https://kokolabs-dev.github.io/media/mishmish/mm-ar-r6-f4-practice-rain-001.mp4",
+  "fonts": [
+    "NotoSansArabic-Bold.ttf"
+  ]
+}

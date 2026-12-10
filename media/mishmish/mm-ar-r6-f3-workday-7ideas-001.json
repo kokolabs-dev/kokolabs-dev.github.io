@@ -1,0 +1,372 @@
+{
+  "app": "mishmish",
+  "id": "mm-ar-r6-f3-workday-7ideas-001",
+  "kind": "carousel",
+  "lang": "ar",
+  "format": "F3 10-slide story/list",
+  "storyboard": "content/mishmish/mm-ar-r6-f3-workday-7ideas-001/storyboard3.json",
+  "storyboard_sha256": "a8120bc8d0e6980a512ad8f5cfa005e0de2c470e6d3a74d97540ad3efaba4663",
+  "renderer": "render3.py",
+  "renderer_version": "3.0",
+  "rendered_at_utc": "2026-12-10T17:28:07Z",
+  "rendered_from_branch": "operator/content-render-ar-r6-h12-2026-12-10",
+  "assets": [
+    {
+      "name": "rain_window",
+      "type": "video",
+      "source": "pixabay",
+      "title": "Rain, Raindrop, Window, Glass, Water",
+      "author": "Iconikmg",
+      "url": "https://cdn.pixabay.com/video/2017/08/30/11722-231759069_large.mp4",
+      "page_url": "https://pixabay.com/videos/rain-raindrop-window-glass-water-11722/",
+      "licence": "Pixabay Content License",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "sha256": "c6a7f243babb8f21a530fda2176e7fa60c7973dbdbf9b5aa1172900919c4d6a1",
+      "width": 1920,
+      "height": 1080,
+      "duration_s": 33.133
+    },
+    {
+      "name": "app_prayer_times_ar",
+      "type": "image",
+      "source": "app",
+      "title": "",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/36/87/82/3687829c-573e-473e-b407-1eaafa1f1d59/MM-baseline-ar-iphone-01-prayer-times.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "0ef86b9a59b19108534ba34249ae16d14b65cd7b23aca1c7ff2191acebf46ba0",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "app_focus_ar",
+      "type": "image",
+      "source": "app",
+      "title": "",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/79/fe/70/79fe70a7-4f31-0641-1065-d433c7286db4/MM-baseline-ar-iphone-02-focus.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "cf87cd0e82b53997f666cb4d53da4e818fae9669a7322a27a88e32e062565876",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "app_insights_ar",
+      "type": "image",
+      "source": "app",
+      "title": "",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cd/7d/d3/cd7dd33e-6bb8-0aa9-3bc7-f720c69dd86b/MM-baseline-ar-iphone-06-insights.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "337822d61961066fe50435146402435d3bc082cde56185f3cad734c83e7ca89c",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "app_companion_ar",
+      "type": "image",
+      "source": "app",
+      "title": "",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/99/bf/7d99bfa8-bcd9-f3e7-3704-9fe10598ffb7/MM-baseline-ar-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "5ec81865c748e4ec5559225698887752e396aad0a303b5f233e3487767941651",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    }
+  ],
+  "post_caption": "الشتاء في أوروبا: الظهر والعصر داخل وقت الدوام، والمغرب يأتي قبل أن ننتبه.\nهذه ٧ أفكار صغيرة لصلاة في وقتها في يوم العمل. احفظ المنشور ليوم الإثنين.\nوأنتم، ما الفكرة التي تضيفونها للقائمة؟\n\nمشمش على آب ستور وجوجل بلاي · فيه اشتراك Pro يتجدّد تلقائيًا\n\n#الصلاة #مسلمون_في_أوروبا #مواقيت_الصلاة #الدوام #نصائح",
+  "contact_sheet": "mishmish-mm-ar-r6-f3-workday-7ideas-001.contact.png",
+  "_tracking": {
+    "account": {
+      "tiktok": "@mishmish548",
+      "instagram": "@mishmish.app.team",
+      "youtube": "none (no MishMish channel)"
+    },
+    "strategy": "S-mm-ar-F3-list-workday-msa",
+    "strategy_tags": {
+      "hook": "audience-situation question + number",
+      "format": "F3 10-slide photo carousel",
+      "language": "ar-MSA",
+      "mode": "tips + demo",
+      "angle": "work-day prayer in Europe, winter"
+    },
+    "tiktok": {
+      "ct": "tiktok-mm-ar-r6-f3-workday-7ideas-001",
+      "app_store": "https://apps.apple.com/sa/app/id6788795610?ct=tiktok-mm-ar-r6-f3-workday-7ideas-001",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&utm_source=tiktok&utm_medium=social&utm_campaign=mm-ar-r6-f3-workday-7ideas-001"
+    },
+    "instagram": {
+      "ct": "ig-mm-ar-r6-f3-workday-7ideas-001",
+      "app_store": "https://apps.apple.com/sa/app/id6788795610?ct=ig-mm-ar-r6-f3-workday-7ideas-001",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&utm_source=instagram&utm_medium=social&utm_campaign=mm-ar-r6-f3-workday-7ideas-001"
+    },
+    "slot_utc": {
+      "tiktok_photo": "2026-12-12T10:30:00Z",
+      "instagram_carousel": "2026-12-12T11:00:00Z",
+      "fallback": "2026-12-14 same times"
+    }
+  },
+  "variant": "story",
+  "slides": [
+    {
+      "slide": "slide-01.jpg",
+      "asset": "rain_window",
+      "at_s": 0.2,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "تعمل في أوروبا؟",
+      "sub": "الظهر والعصر في وقت الدوام",
+      "px": 96,
+      "lines": [
+        "تعمل في أوروبا؟"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "الظهر والعصر في وقت الدوام"
+        ]
+      }
+    },
+    {
+      "slide": "slide-02.jpg",
+      "asset": "rain_window",
+      "at_s": 0.6,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "٧ أفكار حتى لا تفوتك الصلاة",
+      "sub": "",
+      "px": 96,
+      "lines": [
+        "٧ أفكار حتى لا تفوتك",
+        "الصلاة"
+      ],
+      "sub_layout": null
+    },
+    {
+      "slide": "slide-03.jpg",
+      "asset": "app_prayer_times_ar",
+      "at_s": 0.0,
+      "crop": [
+        0.1,
+        0.27,
+        0.9,
+        0.98
+      ],
+      "caption_style": "band",
+      "text": "١. اعرف مواقيت اليوم من الصباح",
+      "sub": "مواقيت حسب موقعك وطريقة الحساب",
+      "px": 96,
+      "lines": [
+        "١. اعرف مواقيت",
+        "اليوم من الصباح"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "مواقيت حسب موقعك وطريقة",
+          "الحساب"
+        ]
+      }
+    },
+    {
+      "slide": "slide-04.jpg",
+      "asset": "rain_window",
+      "at_s": 1.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "٢. ضع الصلاة في جدولك",
+      "sub": "عشر دقائق باسم «استراحة»",
+      "px": 96,
+      "lines": [
+        "٢. ضع الصلاة في",
+        "جدولك"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "عشر دقائق باسم «استراحة»"
+        ]
+      }
+    },
+    {
+      "slide": "slide-05.jpg",
+      "asset": "rain_window",
+      "at_s": 1.4,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "٣. سجادة صغيرة في الحقيبة",
+      "sub": "تُطوى ولا تأخذ مكانًا",
+      "px": 96,
+      "lines": [
+        "٣. سجادة صغيرة في",
+        "الحقيبة"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "تُطوى ولا تأخذ مكانًا"
+        ]
+      }
+    },
+    {
+      "slide": "slide-06.jpg",
+      "asset": "rain_window",
+      "at_s": 1.8,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "٤. اسأل عن مكان هادئ",
+      "sub": "غرفة اجتماعات فارغة تكفي أحيانًا",
+      "px": 96,
+      "lines": [
+        "٤. اسأل عن مكان",
+        "هادئ"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "غرفة اجتماعات فارغة تكفي أحيانًا"
+        ]
+      }
+    },
+    {
+      "slide": "slide-07.jpg",
+      "asset": "app_focus_ar",
+      "at_s": 0.0,
+      "crop": [
+        0.1,
+        0.27,
+        0.9,
+        0.98
+      ],
+      "caption_style": "band",
+      "text": "٥. ضع الهاتف جانبًا",
+      "sub": "شاشة هادئة للتركيز أثناء الصلاة",
+      "px": 96,
+      "lines": [
+        "٥. ضع الهاتف جانبًا"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "شاشة هادئة للتركيز أثناء الصلاة"
+        ]
+      }
+    },
+    {
+      "slide": "slide-08.jpg",
+      "asset": "rain_window",
+      "at_s": 2.2,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "٦. صلِّ في أول الوقت",
+      "sub": "المغرب يأتي مبكرًا في الشتاء",
+      "px": 96,
+      "lines": [
+        "٦. صلِّ في أول",
+        "الوقت"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "المغرب يأتي مبكرًا في الشتاء"
+        ]
+      }
+    },
+    {
+      "slide": "slide-09.jpg",
+      "asset": "app_insights_ar",
+      "at_s": 0.0,
+      "crop": [
+        0.1,
+        0.27,
+        0.9,
+        0.98
+      ],
+      "caption_style": "band",
+      "text": "٧. سجّل صلاتك بعدها",
+      "sub": "وراجع أيامك في التقويم",
+      "px": 96,
+      "lines": [
+        "٧. سجّل صلاتك",
+        "بعدها"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "وراجع أيامك في التقويم"
+        ]
+      }
+    },
+    {
+      "slide": "slide-10.jpg",
+      "asset": "app_companion_ar",
+      "at_s": 0.0,
+      "crop": [
+        0.1,
+        0.27,
+        0.9,
+        0.98
+      ],
+      "caption_style": "band",
+      "text": "مشمش: مواقيت الصلاة وقطّ لطيف",
+      "sub": "فيه اشتراك يتجدّد تلقائيًا",
+      "px": 96,
+      "lines": [
+        "مشمش: مواقيت",
+        "الصلاة وقطّ لطيف"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "فيه اشتراك يتجدّد تلقائيًا"
+        ]
+      }
+    }
+  ],
+  "fonts": [
+    "NotoSansArabic-Bold.ttf"
+  ]
+}

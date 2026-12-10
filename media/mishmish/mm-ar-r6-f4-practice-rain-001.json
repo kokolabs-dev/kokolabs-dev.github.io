@@ -5,10 +5,10 @@
   "lang": "ar",
   "format": "F4 text hook + app demo",
   "storyboard": "content/mishmish/mm-ar-r6-f4-practice-rain-001/storyboard3.json",
-  "storyboard_sha256": "80216765e5cfaea71d71ae900a408b4c4cb54e60cfb55966f3be21912cb9c46b",
+  "storyboard_sha256": "4f91dcfd9e2bc6ecc73be82da4d3ffeb6722367944fc08544acd1f745c1a74c1",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-10T17:28:18Z",
+  "rendered_at_utc": "2026-12-10T17:35:04Z",
   "rendered_from_branch": "operator/content-render-ar-r6-h12-2026-12-10",
   "assets": [
     {
@@ -25,21 +25,6 @@
       "width": 1920,
       "height": 1080,
       "duration_s": 33.133
-    },
-    {
-      "name": "app_practice_ar",
-      "type": "image",
-      "source": "app",
-      "title": "",
-      "author": "",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4a/08/a8/4a08a8d3-a228-47ed-531f-c04e54908b69/MM-baseline-ar-iphone-05-personal-practice.png/1290x2796bb.jpg",
-      "page_url": "https://apps.apple.com/sa/app/id6788795610",
-      "licence": "own app: public store screenshot (demo data)",
-      "licence_url": null,
-      "sha256": "511d8d2bd97847796c833ad3dcf7ad39a61bac3626ace6310cda9f433fe8d3e1",
-      "width": 1287,
-      "height": 2796,
-      "duration_s": null
     },
     {
       "name": "app_prayer_times_ar",
@@ -87,7 +72,7 @@
       "duration_s": null
     }
   ],
-  "post_caption": "ليالي الشتاء طويلة، وعادة صغيرة واحدة كل يوم تكفي للبداية.\nفي مشمش تضيف ممارسة شخصية إلى يومك، بجانب مواقيت الصلاة وسجلّ صلواتك، وقطّ صغير معك.\nما العادة التي تريد أن تبدأ بها هذا الشتاء؟ اكتبها في التعليقات.\n\nمشمش على آب ستور وجوجل بلاي · فيه اشتراك Pro يتجدّد تلقائيًا\n\n#مواقيت_الصلاة #الصلاة #عادات #تذكير #الشتاء",
+  "post_caption": "في ليالي الشتاء، ما عادتكم بعد العشاء؟\nفي مشمش تجدون الأذكار ومواقيت الصلاة، ويمكنكم تسجيل صلواتكم. اشتراك مشمش برو يتجدّد تلقائيًا.\n\nمشمش على آب ستور وجوجل بلاي\n\n#مواقيت_الصلاة #الصلاة #الأذكار #تذكير #الشتاء",
   "contact_sheet": "mishmish-mm-ar-r6-f4-practice-rain-001.contact.png",
   "_tracking": {
     "account": {
@@ -97,11 +82,11 @@
     },
     "strategy": "S-mm-ar-F4-scenehook-practice-msa",
     "strategy_tags": {
-      "hook": "mood scene + question (no number)",
-      "format": "F4 video 14.8 s",
+      "hook": "direct question to the viewer over a mood scene (no number)",
+      "format": "F4 video 12.8 s",
       "language": "ar-MSA",
       "mode": "demo",
-      "angle": "one small daily habit (personal practice)"
+      "angle": "after-Isha winter routine (adhkar, prayer times, logging)"
     },
     "tiktok": {
       "ct": "tiktok-mm-ar-r6-f4-practice-rain-001",
@@ -123,10 +108,10 @@
     "width": 1080,
     "height": 1920,
     "fps": 30,
-    "duration_s": 14.8,
+    "duration_s": 12.8,
     "video_codec": "h264",
     "audio_codec": "aac",
-    "size_bytes": 4737716,
+    "size_bytes": 4132288,
     "crf": 20,
     "integrated_lufs": -13.9
   },
@@ -139,8 +124,8 @@
     "licence_url": "https://pixabay.com/service/license-summary/",
     "start": 20.0,
     "sha256": "d0c41a9c24365d82d3a544f16cf68b3e55765cf090024885b9ea97600232075a",
-    "source_integrated_lufs": -22.48,
-    "source_true_peak_dbtp": -13.03,
+    "source_integrated_lufs": -22.55,
+    "source_true_peak_dbtp": -13.07,
     "target_lufs": -14.0
   },
   "shots": [
@@ -158,57 +143,21 @@
       "caption_style": "outline",
       "captions": [
         {
-          "text": "ليالي الشتاء طويلة",
+          "text": "ما عادتكم بعد العشاء في الشتاء؟",
           "at": 0.0,
-          "until": 1.1,
-          "pop": "none",
-          "px": 92,
-          "lines": [
-            "ليالي الشتاء طويلة"
-          ]
-        },
-        {
-          "text": "عادة صغيرة واحدة كل يوم؟",
-          "at": 1.1,
           "until": 2.4,
           "pop": "words",
           "px": 92,
           "lines": [
-            "عادة صغيرة واحدة كل",
-            "يوم؟"
-          ]
-        }
-      ]
-    },
-    {
-      "asset": "app_practice_ar",
-      "duration_s": 3.0,
-      "start_s": 0.0,
-      "crop": [
-        0.1,
-        0.27,
-        0.9,
-        0.98
-      ],
-      "push_in": 0.04,
-      "caption_style": "band",
-      "captions": [
-        {
-          "text": "أضف ممارسة شخصية إلى يومك",
-          "at": 0.0,
-          "until": 3.0,
-          "pop": "none",
-          "px": 92,
-          "lines": [
-            "أضف ممارسة",
-            "شخصية إلى يومك"
+            "ما عادتكم بعد العشاء",
+            "في الشتاء؟"
           ]
         }
       ]
     },
     {
       "asset": "app_prayer_times_ar",
-      "duration_s": 2.4,
+      "duration_s": 3.0,
       "start_s": 0.0,
       "crop": [
         0.1,
@@ -220,21 +169,21 @@
       "caption_style": "band",
       "captions": [
         {
-          "text": "ومواقيت صلاتك حسب موقعك",
+          "text": "مواقيت صلاتكم حسب موقعكم",
           "at": 0.0,
-          "until": 2.4,
+          "until": 3.0,
           "pop": "none",
           "px": 92,
           "lines": [
-            "ومواقيت صلاتك",
-            "حسب موقعك"
+            "مواقيت صلاتكم",
+            "حسب موقعكم"
           ]
         }
       ]
     },
     {
       "asset": "app_insights_ar",
-      "duration_s": 2.4,
+      "duration_s": 2.6,
       "start_s": 0.0,
       "crop": [
         0.1,
@@ -246,21 +195,21 @@
       "caption_style": "band",
       "captions": [
         {
-          "text": "سجّل صلواتك وراجع أيامك",
+          "text": "سجّلوا صلواتكم وراجعوا أيامكم",
           "at": 0.0,
-          "until": 2.4,
+          "until": 2.6,
           "pop": "none",
           "px": 92,
           "lines": [
-            "سجّل صلواتك وراجع",
-            "أيامك"
+            "سجّلوا صلواتكم",
+            "وراجعوا أيامكم"
           ]
         }
       ]
     },
     {
       "asset": "app_companion_ar",
-      "duration_s": 2.2,
+      "duration_s": 2.4,
       "start_s": 0.0,
       "crop": [
         0.1,
@@ -272,13 +221,13 @@
       "caption_style": "band",
       "captions": [
         {
-          "text": "وبجانبك قطّ لطيف",
+          "text": "ومعكم قطّ لطيف",
           "at": 0.0,
-          "until": 2.2,
+          "until": 2.4,
           "pop": "none",
           "px": 92,
           "lines": [
-            "وبجانبك قطّ لطيف"
+            "ومعكم قطّ لطيف"
           ]
         }
       ]

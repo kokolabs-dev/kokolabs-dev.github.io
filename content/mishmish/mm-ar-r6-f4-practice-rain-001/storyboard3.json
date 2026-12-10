@@ -1,0 +1,110 @@
+{
+  "schema": 3,
+  "kind": "video",
+  "app": "mishmish",
+  "id": "mm-ar-r6-f4-practice-rain-001",
+  "lang": "ar",
+  "format": "F4 text hook + app demo",
+  "arabic_font": "sans",
+  "notes": "Written by mm:marketing:2026-12-10-h12; committed and hand-validated against render3 rules by ext:mm:content-commit-render:ar-r6-h12:2026-12-10 (NOT rendered, NOT reviewed yet). 14.8 s: 2.4 s hook (rain on a night window, question on screen from 0.0 s) + 4 real app screens + 2.4 s end card. Opening shot varied on purpose: rain window, not the minaret stock all 11 Dec videos open on. First MishMish video on the personal-practice screen. Neutral MSA. Hook stock: Pixabay 11722 (2017, no AI label re-checked 10 Dec), start 0.0, 2.4 s used; its duration is not shown on the page, so the render itself is the length check (render3 refuses a trim past the clip end). App screens: live App Store ar screenshots v1.0.4. Crop [0.10,0.27,0.90,0.98] proven on insights/companion only: REVIEWER check personal-practice and prayer-times for headline remnants and status-bar clock, adjust y0 if needed. No app-blocking claim, no 'free'. Sound: Pixabay Music 'Vocal Mmms' (genre Vocal, 3:37, no AI label, re-read 10 Dec), start 20.0 (r4 Ramadan used 70.0). render3 embeds one bed only; SFX on cuts are REQUIRED before posting: coordinator adds them as the -m1 remix at the times in _sfx_cues (same tap/whoosh/chime Pixabay files as the 10 Dec -m1 remixes). Do not post the render without the -m1 SFX pass.",
+  "assets": {
+    "rain_window": {
+      "type": "video",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2017/08/30/11722-231759069_large.mp4",
+      "page_url": "https://pixabay.com/videos/rain-raindrop-window-glass-water-11722/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "title": "Rain, Raindrop, Window, Glass, Water",
+      "author": "Iconikmg",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "notes": "Page re-read 10 Dec 2026: published 30 Aug 2017, 1920x1080 MP4, no AI label; duration not shown on the page."
+    },
+    "app_practice_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4a/08/a8/4a08a8d3-a228-47ed-531f-c04e54908b69/MM-baseline-ar-iphone-05-personal-practice.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    },
+    "app_prayer_times_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/36/87/82/3687829c-573e-473e-b407-1eaafa1f1d59/MM-baseline-ar-iphone-01-prayer-times.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    },
+    "app_insights_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cd/7d/d3/cd7dd33e-6bb8-0aa9-3bc7-f720c69dd86b/MM-baseline-ar-iphone-06-insights.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    },
+    "app_companion_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/99/bf/7d99bfa8-bcd9-f3e7-3704-9fe10598ffb7/MM-baseline-ar-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    }
+  },
+  "shots": [
+    {"asset": "rain_window", "start": 0.0, "duration": 2.4, "push_in": 0.06, "caption_style": "outline",
+     "captions": [
+       {"text": "ليالي الشتاء طويلة", "at": 0.0, "until": 1.1},
+       {"text": "عادة صغيرة واحدة كل يوم؟", "at": 1.1, "until": 2.4, "pop": "words"}
+     ]},
+    {"asset": "app_practice_ar", "duration": 3.0, "crop": [0.10, 0.27, 0.90, 0.98], "push_in": 0.04, "caption_style": "band",
+     "captions": [{"text": "أضف ممارسة شخصية إلى يومك", "at": 0.0, "until": 3.0}]},
+    {"asset": "app_prayer_times_ar", "duration": 2.4, "crop": [0.10, 0.27, 0.90, 0.98], "push_in": 0.03, "caption_style": "band",
+     "captions": [{"text": "ومواقيت صلاتك حسب موقعك", "at": 0.0, "until": 2.4}]},
+    {"asset": "app_insights_ar", "duration": 2.4, "crop": [0.10, 0.27, 0.90, 0.98], "push_in": 0.05, "caption_style": "band",
+     "captions": [{"text": "سجّل صلواتك وراجع أيامك", "at": 0.0, "until": 2.4}]},
+    {"asset": "app_companion_ar", "duration": 2.2, "crop": [0.10, 0.27, 0.90, 0.98], "push_in": 0.04, "caption_style": "band",
+     "captions": [{"text": "وبجانبك قطّ لطيف", "at": 0.0, "until": 2.2}]}
+  ],
+  "end_card": {
+    "app_name": "مشمش",
+    "store_line": "فيه اشتراك يتجدّد تلقائيًا\nمتوفّر على آب ستور وجوجل بلاي",
+    "url_line": "",
+    "duration": 2.4
+  },
+  "sound": {
+    "source": "pixabay",
+    "url": "https://cdn.pixabay.com/download/audio/2024/05/31/audio_dfcc64f061.mp3?filename=andrewfai-vocal-mmms-213611.mp3",
+    "page_url": "https://pixabay.com/music/vocal-vocal-mmms-213611/",
+    "licence_url": "https://pixabay.com/service/license-summary/",
+    "title": "Vocal Mmms",
+    "author": "andrewfai",
+    "start": 20.0,
+    "notes": "Pixabay Content License. Page re-read 10 Dec 2026: Pixabay Music, genre Vocal, 3:37, no AI label, 'serene and spiritual ambient vocal track' (melodic humming, a music track, not a drone/pad). SFX on cuts added in the -m1 remix (see _sfx_cues)."
+  },
+  "_sfx_cues": [
+    {"t": 0.0, "sfx": "soft pop", "why": "hook caption appears"},
+    {"t": 2.4, "sfx": "whoosh", "why": "cut stock -> personal-practice screen"},
+    {"t": 5.4, "sfx": "UI tap", "why": "cut -> prayer-times screen"},
+    {"t": 7.8, "sfx": "UI tap", "why": "cut -> insights screen"},
+    {"t": 10.2, "sfx": "cat meow (short, quiet) or pop", "why": "cut -> companion screen"},
+    {"t": 12.4, "sfx": "success chime", "why": "end card"}
+  ],
+  "post_caption": "ليالي الشتاء طويلة، وعادة صغيرة واحدة كل يوم تكفي للبداية.\nفي مشمش تضيف ممارسة شخصية إلى يومك، بجانب مواقيت الصلاة وسجلّ صلواتك، وقطّ صغير معك.\nما العادة التي تريد أن تبدأ بها هذا الشتاء؟ اكتبها في التعليقات.\n\nمشمش على آب ستور وجوجل بلاي · فيه اشتراك Pro يتجدّد تلقائيًا\n\n#مواقيت_الصلاة #الصلاة #عادات #تذكير #الشتاء",
+  "_tracking": {
+    "account": {"tiktok": "@mishmish548", "instagram": "@mishmish.app.team", "youtube": "none (no MishMish channel)"},
+    "strategy": "S-mm-ar-F4-scenehook-practice-msa",
+    "strategy_tags": {"hook": "mood scene + question (no number)", "format": "F4 video 14.8 s", "language": "ar-MSA", "mode": "demo", "angle": "one small daily habit (personal practice)"},
+    "tiktok": {
+      "ct": "tiktok-mm-ar-r6-f4-practice-rain-001",
+      "app_store": "https://apps.apple.com/sa/app/id6788795610?ct=tiktok-mm-ar-r6-f4-practice-rain-001",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&utm_source=tiktok&utm_medium=social&utm_campaign=mm-ar-r6-f4-practice-rain-001"
+    },
+    "instagram": {
+      "ct": "ig-mm-ar-r6-f4-practice-rain-001",
+      "app_store": "https://apps.apple.com/sa/app/id6788795610?ct=ig-mm-ar-r6-f4-practice-rain-001",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&utm_source=instagram&utm_medium=social&utm_campaign=mm-ar-r6-f4-practice-rain-001"
+    },
+    "slot_utc": {"tiktok": "2026-12-12T16:30:00Z", "instagram_reel": "2026-12-12T17:00:00Z", "fallback": "2026-12-14 same times"}
+  },
+  "_claims": [
+    {"text": "أضف ممارسة شخصية إلى يومك", "source": "itunes lookup id 6788795610 country=sa lang=ar, description sentence «وأضف ممارسة شخصية إلى يومك», read 10 Dec 2026"},
+    {"text": "مواقيت صلاتك حسب موقعك", "source": "same description: times based on location and chosen calculation method"},
+    {"text": "سجّل صلواتك وراجع أيامك", "source": "same description: prayer logging, calendar and history"},
+    {"text": "وبجانبك قطّ لطيف", "source": "same description sentence «وبجانبك قط لطيف»"},
+    {"text": "فيه اشتراك يتجدّد تلقائيًا", "source": "same description: auto-renewing Pro; brief: never say free"}
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "cs-ar-r3-018",
+  "status": "written, ChatGPT second read (batch G, 10 Dec 2026 ~18:30) applied by ext:cs:content-chatgpt-fixes-r3-018-019, not rendered, not reviewed",
+  "strategy": "cs-s13 trigger-ritual question / F4 video / ar-SA Gulf / demo / morning-coffee trigger",
+  "publish_variant": "cs-ar-r3-018-m1 only: coordinator remix with the Pixabay 'Vocal Mmms' music bed + taps/whoosh/chime SFX. The render's CC0 drone is a placeholder and fails on its own.",
+  "posts": [
+    {
+      "platform": "tiktok",
+      "account": "@cleanstreak8",
+      "scheduled_for": "2026-12-13T18:00:00Z",
+      "media": "https://kokolabs-dev.github.io/media/cleanstreak/cs-ar-r3-018-m1.mp4 (after render + PASS review + -m1 remix + publish_media)",
+      "cover_ms": 300,
+      "tracking_link": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-ar-r3-018&mt=8",
+      "external_id": "cs-ar-r3-018-tiktok"
+    },
+    {
+      "platform": "instagram",
+      "account": "@cleanstreak.sobriety",
+      "scheduled_for": "2026-12-13T18:30:00Z",
+      "media": "same MP4 file (no TikTok watermark)",
+      "tracking_link": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=ig-cs-ar-r3-018&mt=8",
+      "external_id": "cs-ar-r3-018-ig"
+    }
+  ],
+  "youtube_shorts": "none: CleanStreak has no YouTube channel",
+  "caption": "تشتهي سيجارة بعد القهوة؟ جرّب تمرين اليوم أو اسأل المدرّب. ردوده آلية، مو نصيحة طبية.\nالشاشات في الفيديو أمثلة من صفحة المتجر.\nالتطبيق يتطلب اشتراكًا عبر App Store، وهو ليس علاجًا طبيًا.",
+  "hashtags": ["#الإقلاع_عن_التدخين", "#ترك_التدخين", "#قهوة_الصباح"],
+  "hashtag_changes": "ChatGPT G5 (10 Dec): kept #الإقلاع_عن_التدخين, testing #ترك_التدخين, #قهوة_الصباح kept (coffee topic); dropped #عادات and #السعودية (broad). Not checked against TikTok search volume.",
+  "success_measure": "views at 48 h vs @cleanstreak8 median; <300 views at 48 h = new hook (next: C or «أول رشفة قهوة / تشتهي معها سيجارة؟»), not a repost; comments; ct=tiktok-cs-ar-r3-018 store visits/downloads once the pt token exists. Dialect test vs cs-ar-r3-ba-019 (MSA): compare non-Saudi reach share and hold, noting format and angle differ.",
+  "follow_up": "2026-12-15T18:00:00Z (48 h read)"
+}

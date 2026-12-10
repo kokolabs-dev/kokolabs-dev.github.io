@@ -1,9 +1,9 @@
 # render-shorts: `operator/content-render-ar-r6-h12-2026-12-10`
 
 - Branch: `operator/content-render-ar-r6-h12-2026-12-10`
-- Storyboard commit: `6528208412f51a79c484e8ad2fcd81daaca5637b` (the rendered media are committed on top of it)
-- Run: https://github.com/kokolabs-dev/kokolabs-dev.github.io/actions/runs/48604270537/attempts/1
-- Time (UTC): 2026-12-10T17:28:58Z
+- Storyboard commit: `e6e10941285d1e7f6b72e6a0edbdfc3f057dd5c7` (the rendered media are committed on top of it)
+- Run: https://github.com/kokolabs-dev/kokolabs-dev.github.io/actions/runs/48605710240/attempts/1
+- Time (UTC): 2026-12-10T17:35:39Z
 
 ## render-shorts
 
@@ -49,7 +49,7 @@
 | unchanged | video | `content/mishmish/mm-ar-r4-f4-adhkar-count-h2/storyboard3.json` | 12.8 s, None LUFS | 3.67 MB | [poster](posters/mishmish-mm-ar-r4-f4-adhkar-count-h2.jpg) · [contact sheet](posters/mishmish-mm-ar-r4-f4-adhkar-count-h2.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-render-ar-r6-h12-2026-12-10/media/mishmish/mm-ar-r4-f4-adhkar-count-h2.mp4 |
 | unchanged | video | `content/mishmish/mm-ar-r4-f4-ramadan-001/storyboard3.json` | 13.0 s, None LUFS | 4.11 MB | [poster](posters/mishmish-mm-ar-r4-f4-ramadan-001.jpg) · [contact sheet](posters/mishmish-mm-ar-r4-f4-ramadan-001.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-render-ar-r6-h12-2026-12-10/media/mishmish/mm-ar-r4-f4-ramadan-001.mp4 |
 | unchanged | video | `content/mishmish/mm-ar-r4-f4-scroll-focus-001/storyboard3.json` | 13.2 s, None LUFS | 3.98 MB | [poster](posters/mishmish-mm-ar-r4-f4-scroll-focus-001.jpg) · [contact sheet](posters/mishmish-mm-ar-r4-f4-scroll-focus-001.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-render-ar-r6-h12-2026-12-10/media/mishmish/mm-ar-r4-f4-scroll-focus-001.mp4 |
-| rendered | carousel | `content/mishmish/mm-ar-r6-f3-workday-7ideas-001/storyboard3.json` | 10 slides | 3.24 MB | [poster](posters/mishmish-mm-ar-r6-f3-workday-7ideas-001.jpg) · [contact sheet](posters/mishmish-mm-ar-r6-f3-workday-7ideas-001.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-render-ar-r6-h12-2026-12-10/media/mishmish/mm-ar-r6-f3-workday-7ideas-001/slide-01.jpg |
-| rendered | video | `content/mishmish/mm-ar-r6-f4-practice-rain-001/storyboard3.json` | 14.8 s, -13.9 LUFS | 4.52 MB | [poster](posters/mishmish-mm-ar-r6-f4-practice-rain-001.jpg) · [contact sheet](posters/mishmish-mm-ar-r6-f4-practice-rain-001.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-render-ar-r6-h12-2026-12-10/media/mishmish/mm-ar-r6-f4-practice-rain-001.mp4 |
+| rendered | carousel | `content/mishmish/mm-ar-r6-f3-workday-7ideas-001/storyboard3.json` | 10 slides | 3.22 MB | [poster](posters/mishmish-mm-ar-r6-f3-workday-7ideas-001.jpg) · [contact sheet](posters/mishmish-mm-ar-r6-f3-workday-7ideas-001.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-render-ar-r6-h12-2026-12-10/media/mishmish/mm-ar-r6-f3-workday-7ideas-001/slide-01.jpg |
+| rendered | video | `content/mishmish/mm-ar-r6-f4-practice-rain-001/storyboard3.json` | 12.8 s, -13.9 LUFS | 3.94 MB | [poster](posters/mishmish-mm-ar-r6-f4-practice-rain-001.jpg) · [contact sheet](posters/mishmish-mm-ar-r6-f4-practice-rain-001.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-render-ar-r6-h12-2026-12-10/media/mishmish/mm-ar-r6-f4-practice-rain-001.mp4 |
 | unchanged | carousel | `content/mishmish/mm-fr-r3-f2-30jours-001/storyboard3.json` | 2 slides | 0.00 MB | [poster](posters/mishmish-mm-fr-r3-f2-30jours-001.jpg) · [contact sheet](posters/mishmish-mm-fr-r3-f2-30jours-001.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-render-ar-r6-h12-2026-12-10/media/mishmish/mm-fr-r3-f2-30jours-001/slide-01.jpg |
 | unchanged | video | `content/mishmish/mm-fr-r3-f4-asr-001/storyboard3.json` | 14.6 s, None LUFS | 5.32 MB | [poster](posters/mishmish-mm-fr-r3-f4-asr-001.jpg) · [contact sheet](posters/mishmish-mm-fr-r3-f4-asr-001.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-render-ar-r6-h12-2026-12-10/media/mishmish/mm-fr-r3-f4-asr-001.mp4 |

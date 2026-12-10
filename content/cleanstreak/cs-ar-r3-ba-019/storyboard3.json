@@ -7,13 +7,13 @@
   "lang": "ar",
   "format": "F2",
   "arabic_font": "sans",
-  "notes": "Source: cs:marketing:2026-12-10-h12 (content/cleanstreak/2026-12-10-4/storyboard.json), committed by ext:cs:content-r3-016-019-commit-render on 10 Dec 2026, Modern Standard Arabic kept (dialect test vs cs-ar-r3-018). CHANGED SCREEN AND COPY: the planned 'after' screen 06 (savings and reasons) cannot be cropped clean. Measured on the full 1287x2796 ar-SA screenshot (fetched 10 Dec): two cards sit half under the header at 0.12-0.16 of the height, the tab bar starts at 0.906, and the reason cards span 0.046-0.954 of the width, so any 9:16 window that drops the half cards also cuts the reason cards at the sides. The screen also shows '$360', wrong for a Saudi/Arab audience (cs-ar-r3-012 failed on a dollar screen). Slide 2 is now the milestones screen 03 (day-by-day milestones with the date each was reached), crop [0.036,0.128,0.964,0.8875]: below the header pill, streak card and 8 day cards whole, cut in the gap before the 9th card, 9:16. The before/after became 'counting days in my head, losing count' -> 'every day I reached is in front of me'. ':' and '…' removed from slide text (line breaks instead). '#صحة' dropped from the caption (health association). Not rendered, not reviewed; the new copy goes to ChatGPT (CHATGPT_REQUEST.md of this task).",
+  "notes": "CHATGPT SECOND READ APPLIED 10 Dec 2026 (batch G3/G4/G5, task ext:cs:content-chatgpt-fixes-r3-018-019). Slide 1 'قبل / أعدّ الأيام في رأسي' + sub 'ثم أضيع العدّ مع أول رغبة' -> 'قبل: كنت أكتفي بالقول «سأتوقف».' (no sub; the universal claim is gone). Slide 2 'بعد / كل يوم بلغته أمامي' + sub 'مثال توضيحي من المتجر / يتطلب اشتراكًا، وليس علاجًا طبيًا' -> 'بعد: أعود إلى أسبابي المكتوبة' + sub 'باشتراك. ليس علاجًا طبيًا.'. SCREEN CHANGE (my decision, truthfulness): the new 'after' line is about written reasons, and the milestones screen 03 shows counted days, not reasons; the reasons screen 06 cannot be cropped clean and shows '$360' (measured 10 Dec, see the previous notes in git history). So slide 2 now uses the vetted Pixabay crescent clip (27186, frame 3.0 s, already used by cs-ar-r3-stills-013) and the 'مثال توضيحي من المتجر' line is dropped because no store screen is shown. The milestones asset was removed (render3 rejects unused assets). The reasons feature itself is in the live ar-SA listing ('وتذكّر أسبابك للتغيير'). Caption now opens with 'اكتب أسبابك للإقلاع وارجع إليها وقت الحاجة.', keeps the savings qualifier (estimate from the amount the user enters), and no longer asks people to post anything in the comments. Hashtags #الإقلاع_عن_التدخين #ترك_التدخين only (#تحدي_الإقلاع unverified, #عادات broad: dropped). GLYPH RISK: first Arabic on-screen use of ':' '.' and '« »' in renderer 3; render3 fails closed per line if Noto Sans Arabic lacks them. Fallback if it fails: replace ': ' with a line break and drop the guillemets and full stops. Modern Standard Arabic kept (dialect test vs cs-ar-r3-018). Not rendered, not reviewed.",
   "_strategy": {
     "id": "cs-s14",
     "hook_type": "identity before/after (user voice)",
     "format": "F2 2-slide before/after, TikTok photo + IG carousel",
     "language": "ar MSA (dialect test vs ar-SA Gulf in cs-s13)",
-    "demo_vs_story": "story with one real app screen",
+    "demo_vs_story": "story, no app screen (reasons screen not usable until an ar-SA riyal fixture capture exists)",
     "compare_against": ["cs-s10 day 1 / day 45 before/after (cs-ar-r3-ba-015)", "cs-s13 Gulf video (cs-ar-r3-018)"]
   },
   "assets": {
@@ -27,13 +27,15 @@
       "title": "Nighttime cityscape",
       "author": "Life-Of-Vids"
     },
-    "milestones": {
-      "type": "image",
-      "source": "app",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/d3/dc/6bd3dcfb-8978-eab8-b1be-5fc243b44ab9/2026-11-16-ar-SA-03-milestones.png/1290x2796bb.png",
-      "page_url": "https://apps.apple.com/sa/app/id6759622418",
-      "title": "CleanStreak ar-SA App Store screenshot 03 (milestones, demo data)",
-      "author": "CleanStreak"
+    "crescent": {
+      "type": "video",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2019/09/24/27186-362518474_large.mp4",
+      "page_url": "https://pixabay.com/videos/crescent-moon-cloud-night-sky-27186/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "title": "Crescent moon and moving clouds",
+      "author": "motionstock"
     }
   },
   "slides": [
@@ -41,22 +43,22 @@
       "asset": "city_night",
       "at": 5.0,
       "caption_style": "outline",
-      "text": "قبل\nأعدّ الأيام في رأسي",
-      "sub": "ثم أضيع العدّ مع أول رغبة"
+      "text": "قبل: كنت أكتفي بالقول «سأتوقف»."
     },
     {
-      "asset": "milestones",
-      "crop": [0.036, 0.128, 0.964, 0.8875],
-      "caption_style": "band",
-      "text": "بعد\nكل يوم بلغته أمامي",
-      "sub": "مثال توضيحي من المتجر\nيتطلب اشتراكًا، وليس علاجًا طبيًا"
+      "asset": "crescent",
+      "at": 3.0,
+      "caption_style": "outline",
+      "text": "بعد: أعود إلى أسبابي المكتوبة",
+      "sub": "باشتراك. ليس علاجًا طبيًا."
     }
   ],
-  "post_caption": "كثيرون يعدّون أيام إقلاعهم في رؤوسهم، ثم تأتي رغبة قوية فيضيع العدّ.\nفي CleanStreak ترى المدة منذ توقفك، وكل إنجاز بلغته مع تاريخه، في مكان واحد. الصورة الثانية مثال توضيحي من صفحة المتجر.\nكم يومًا مضى على قرارك؟ اكتب الرقم في التعليقات 👇\nCleanStreak على App Store · يتطلب اشتراكًا · ليس علاجًا طبيًا\n#الإقلاع_عن_التدخين #ترك_التدخين #تحدي_الإقلاع #عادات",
+  "post_caption": "اكتب أسبابك للإقلاع وارجع إليها وقت الحاجة.\nفي CleanStreak تحفظ أسبابك في مكان واحد، وترى المدة منذ توقفك، وتقديرًا لما وفّرته حسب المبلغ الذي تكتبه أنت.\nCleanStreak على App Store · يتطلب اشتراكًا · ليس علاجًا طبيًا\n#الإقلاع_عن_التدخين #ترك_التدخين",
   "_claims": {
-    "كل يوم بلغته أمامي / كل إنجاز بلغته مع تاريخه": "live ar-SA description: «تتبّع المدة منذ توقفك، واحتفل بإنجازاتك»; screen 03 lists each day with «تم الوصول إليه في <date>»",
-    "قبل / أعدّ الأيام في رأسي / ثم أضيع العدّ": "relatable scene, no app claim",
-    "يتطلب اشتراكًا / وليس علاجًا طبيًا": "subscription required to finish setup; not treatment"
+    "بعد: أعود إلى أسبابي المكتوبة / تحفظ أسبابك في مكان واحد": "live ar-SA description: «وتذكّر أسبابك للتغيير»; screen 06 shows a reasons list (demo data)",
+    "قبل: كنت أكتفي بالقول «سأتوقف».": "first-person relatable scene, no app claim, no universal claim",
+    "تقديرًا لما وفّرته حسب المبلغ الذي تكتبه أنت": "savings estimate from the spending the user enters (live listing); qualifier kept per ChatGPT G4",
+    "باشتراك / يتطلب اشتراكًا / ليس علاجًا طبيًا": "subscription required to finish setup; not treatment"
   },
   "_tracking": {
     "tiktok": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-ar-r3-ba-019&mt=8",

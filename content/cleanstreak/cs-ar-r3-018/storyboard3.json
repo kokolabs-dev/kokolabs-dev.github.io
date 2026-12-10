@@ -6,7 +6,7 @@
   "lang": "ar-SA",
   "format": "F4",
   "arabic_font": "sans",
-  "notes": "Source: cs:marketing:2026-12-10-h12 (content/cleanstreak/2026-12-10-3/storyboard.json), committed by ext:cs:content-r3-016-019-commit-render on 10 Dec 2026. Changes: (1) AI-coach shot REMOVED: the full ar-SA screenshot 05 (fetched 10 Dec) shows a user bubble «كل أصدقائي يشربون، وأشعر بالعزلة» (friends drinking), wrong for a Saudi audience and the reason the 6 Dec review excluded it; the coach is still named in the post caption, as in the live listing. 4 shots + end card = 12.0 s. (2) 'declared' turned into the required list; Pixabay pages 69435 and 180 re-read 10 Dec: Pixabay licence, no AI label, descriptions 'coffee poured from a cezve into a white cup, top view' and 'a hand holds a ceramic cup of coffee indoors' (tags include Person/Pink-shirt: confirm on the contact sheet that no face enters the 9:16 centre). (3) '…' and ':' removed from on-screen text (glyphs not proven in Noto Sans Arabic); workbook caption now 'غيّر الروتين / جرّب تمرين من تمارين اليوم' (the screen title is 'تمارين اليوم'). (4) Crops MEASURED on the full 1287x2796 screenshots: workbook [0.041,0,1,0.7845] (top 7 % is blank, header pill and profile whole, three exercise cards whole, cut in the gap before the bottom tiles; window shifted right so the pill at the right edge is not cut), counter [0.035,0.131,0.965,0.892]; both 9:16. (5) End card and caption now say 'يتطلب اشتراكًا' (accusative) and 'App Store' as in cs-ar-r3-014. (6) SOUND: no licence sidecar for the Pixabay 'Vocal Mmms' bed is staged in this task's data/, so per the brief the block is the one in cs-ar-r3-014/storyboard3.json (CC0 drone). A drone alone fails: publish only cs-ar-r3-018-m1, the coordinator remix with Vocal Mmms + taps/whoosh/chime, as for 014-m1. Not rendered, not reviewed.",
+  "notes": "CHATGPT SECOND READ APPLIED 10 Dec 2026 (batch G1/G4/G5, task ext:cs:content-chatgpt-fixes-r3-018-019): craving shot 'غالبًا تجي الرغبة بنفس الوقت' -> 'تجيك الرغبة بعد القهوة؟' (no timing prediction); workbook 'غيّر الروتين / جرّب تمرين من تمارين اليوم' -> 'جرّب تمرين اليوم بعد القهوة'; NEW coach shot 'إذا جتك الرغبة، اسأل المدرّب / ردوده آلية، مو نصيحة طبية' over a second segment of the hand_cup stock clip (start 3.0 s, 3.4 s), as two caption screens of 5 words each (together 10 words, over the 8-word limit), NOT over screen 05 (its demo bubble mentions friends drinking; still excluded); end card 'يتطلب اشتراكًا عبر / App Store' + 'ليس علاجًا طبيًا' -> 'التطبيق على آب ستور باشتراك' + 'مو علاج طبي' (Arabic only, no Latin line); hook A and counter shot unchanged. Total 15.2 s. Caption opens with ChatGPT's line; tags #الإقلاع_عن_التدخين #ترك_التدخين #قهوة_الصباح only. RISK: clip 180's length is not published on its Pixabay page (10 Dec); if it is shorter than 6.4 s render3 fails closed ('runs past the end'); fix by moving the coach shot to start 0.0. Not rendered. PREVIOUS: Source: cs:marketing:2026-12-10-h12 (content/cleanstreak/2026-12-10-3/storyboard.json), committed by ext:cs:content-r3-016-019-commit-render on 10 Dec 2026. Changes: (1) AI-coach shot REMOVED: the full ar-SA screenshot 05 (fetched 10 Dec) shows a user bubble «كل أصدقائي يشربون، وأشعر بالعزلة» (friends drinking), wrong for a Saudi audience and the reason the 6 Dec review excluded it; the coach is still named in the post caption, as in the live listing. 4 shots + end card = 12.0 s. (2) 'declared' turned into the required list; Pixabay pages 69435 and 180 re-read 10 Dec: Pixabay licence, no AI label, descriptions 'coffee poured from a cezve into a white cup, top view' and 'a hand holds a ceramic cup of coffee indoors' (tags include Person/Pink-shirt: confirm on the contact sheet that no face enters the 9:16 centre). (3) '…' and ':' removed from on-screen text (glyphs not proven in Noto Sans Arabic); workbook caption now 'غيّر الروتين / جرّب تمرين من تمارين اليوم' (the screen title is 'تمارين اليوم'). (4) Crops MEASURED on the full 1287x2796 screenshots: workbook [0.041,0,1,0.7845] (top 7 % is blank, header pill and profile whole, three exercise cards whole, cut in the gap before the bottom tiles; window shifted right so the pill at the right edge is not cut), counter [0.035,0.131,0.965,0.892]; both 9:16. (5) End card and caption now say 'يتطلب اشتراكًا' (accusative) and 'App Store' as in cs-ar-r3-014. (6) SOUND: no licence sidecar for the Pixabay 'Vocal Mmms' bed is staged in this task's data/, so per the brief the block is the one in cs-ar-r3-014/storyboard3.json (CC0 drone). A drone alone fails: publish only cs-ar-r3-018-m1, the coordinator remix with Vocal Mmms + taps/whoosh/chime, as for 014-m1. Not rendered, not reviewed.",
   "_strategy": {
     "id": "cs-s13",
     "hook_type": "trigger-ritual question",
@@ -17,8 +17,9 @@
   },
   "_hook_variants": {
     "A_rendered": ["قهوة الصبح،", "وبعدها على طول سيجارة؟"],
-    "B_next_round": ["أصعب سيجارة؟", "اللي مع قهوة الصبح"],
-    "C_next_round": ["تقدر تشرب قهوتك", "بدون سيجارة؟"]
+    "D_next_round_chatgpt_G2": ["أول رشفة قهوة", "تشتهي معها سيجارة؟"],
+    "C_next_round": ["تقدر تشرب قهوتك", "بدون سيجارة؟"],
+    "ranking_chatgpt_G2": "A > C > B; B dropped (assumes 'hardest')"
   },
   "assets": {
     "cezve_pour": {
@@ -77,17 +78,28 @@
       "push_in": 0.04,
       "caption_style": "outline",
       "captions": [
-        { "text": "غالبًا تجي الرغبة بنفس الوقت", "at": 0.0, "until": 2.2 }
+        { "text": "تجيك الرغبة بعد القهوة؟", "at": 0.0, "until": 2.2 }
       ]
     },
     {
       "asset": "workbook",
-      "duration": 2.8,
+      "duration": 2.6,
       "crop": [0.041, 0.0, 1.0, 0.7845],
       "push_in": 0.03,
       "caption_style": "band",
       "captions": [
-        { "text": "غيّر الروتين\nجرّب تمرين من تمارين اليوم", "at": 0.0, "until": 2.8 }
+        { "text": "جرّب تمرين اليوم بعد القهوة", "at": 0.0, "until": 2.6 }
+      ]
+    },
+    {
+      "asset": "hand_cup",
+      "start": 3.0,
+      "duration": 3.4,
+      "push_in": 0.03,
+      "caption_style": "outline",
+      "captions": [
+        { "text": "إذا جتك الرغبة، اسأل المدرّب", "at": 0.0, "until": 1.6 },
+        { "text": "ردوده آلية، مو نصيحة طبية", "at": 1.6, "until": 3.4 }
       ]
     },
     {
@@ -103,8 +115,8 @@
   ],
   "end_card": {
     "app_name": "CleanStreak",
-    "store_line": "يتطلب اشتراكًا عبر\nApp Store",
-    "url_line": "ليس علاجًا طبيًا",
+    "store_line": "التطبيق على آب ستور باشتراك",
+    "url_line": "مو علاج طبي",
     "duration": 2.2
   },
   "sound": {
@@ -117,12 +129,13 @@
     "start": 120.0,
     "notes": "Same block as cs-ar-r3-014/storyboard3.json (no Vocal Mmms sidecar staged). Render placeholder only: publish the -m1 remix with the Pixabay Vocal Mmms bed plus SFX."
   },
-  "post_caption": "قهوة الصبح وبعدها سيجارة… كثير منا مربوط بهالروتين أكثر من السيجارة نفسها.\nالرغبة غالبًا ترجع بنفس الوقت كل يوم، فجرّب تغيّر اللي حولها: تمرين من تمارين اليوم، أو سؤال للمدرب داخل التطبيق (اقتراحاته آلية وليست نصيحة طبية).\nوأنت؟ أي وقت باليوم أصعب عليك؟ 👇\nCleanStreak على App Store · يتطلب اشتراكًا · ليس علاجًا طبيًا\n#ترك_التدخين #الإقلاع_عن_التدخين #قهوة_الصباح #عادات #السعودية",
+  "post_caption": "تشتهي سيجارة بعد القهوة؟ جرّب تمرين اليوم أو اسأل المدرّب. ردوده آلية، مو نصيحة طبية.\nالشاشات في الفيديو أمثلة من صفحة المتجر.\nCleanStreak على App Store · يتطلب اشتراكًا · ليس علاجًا طبيًا\n#الإقلاع_عن_التدخين #ترك_التدخين #قهوة_الصباح",
   "_claims": {
-    "جرّب تمرين من تمارين اليوم": "live ar-SA description: «جرّب تمارين يومية عملية»; screen 07 titled «تمارين اليوم»",
+    "جرّب تمرين اليوم بعد القهوة": "live ar-SA description: «جرّب تمارين يومية عملية»; screen 07 titled «تمارين اليوم». Suggestion, no timing prediction (ChatGPT G1)",
+    "إذا جتك الرغبة، اسأل المدرّب / ردوده آلية، مو نصيحة طبية": "live listing: AI coach suggestions based on progress and logged urges; AI suggestions are not medical advice. Shown over stock footage, NOT over screen 05 (its demo chat bubble mentions friends drinking)",
     "وشوف كم صار لك بدون دخان": "«تتبّع المدة منذ توقفك»; same line passed in cs-ar-r3-014",
-    "المدرب، اقتراحاته آلية وليست نصيحة طبية (caption only)": "live listing: AI coach suggestions based on progress and logged urges; AI suggestions are not medical advice",
-    "قهوة الصبح / غالبًا تجي الرغبة بنفس الوقت": "relatable scene, hedged with «غالبًا», no app claim"
+    "قهوة الصبح / تجيك الرغبة بعد القهوة؟": "relatable scene phrased as a question, no app claim",
+    "التطبيق على آب ستور باشتراك / مو علاج طبي": "subscription required (live listing); not treatment"
   },
   "_tracking": {
     "tiktok": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-ar-r3-018&mt=8",

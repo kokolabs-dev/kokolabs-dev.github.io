@@ -1,0 +1,31 @@
+{
+  "id": "cs-ar-r3-ba-019",
+  "status": "written, ChatGPT second read (batch G, 10 Dec 2026 ~18:30) applied by ext:cs:content-chatgpt-fixes-r3-018-019, not rendered, not reviewed",
+  "strategy": "cs-s14 identity before/after / F2 2-slide carousel / ar MSA / story / written reasons",
+  "posts": [
+    {
+      "platform": "tiktok",
+      "account": "@cleanstreak8",
+      "type": "photo carousel (zernio_post image_urls path, same as cs-ar-r3-ba-015)",
+      "scheduled_for": "2026-12-14T18:00:00Z",
+      "media": [
+        "https://kokolabs-dev.github.io/media/cleanstreak/cs-ar-r3-ba-019/slide-01.jpg",
+        "https://kokolabs-dev.github.io/media/cleanstreak/cs-ar-r3-ba-019/slide-02.jpg"
+      ],
+      "title": "قبل وبعد",
+      "cover_index": 0,
+      "auto_add_music": false,
+      "music": "add a real music bed from the TikTok library at posting (photo posts have no rendered sound); no SFX on photo mode",
+      "tracking_link": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-ar-r3-ba-019&mt=8",
+      "external_id": "cs-ar-r3-ba-019-tiktok"
+    }
+  ],
+  "instagram": "not posted: slides are 9:16; Instagram carousels crop to 4:5 and renderer 3 has no 4:5 output",
+  "youtube_shorts": "none: CleanStreak has no YouTube channel",
+  "caption": "اكتب أسبابك للإقلاع وارجع إليها وقت الحاجة.\nفي CleanStreak تحفظ أسبابك في مكان واحد، وترى المدة منذ توقفك، وتقديرًا لما وفّرته حسب المبلغ الذي تكتبه أنت.\nالتطبيق يتطلب اشتراكًا عبر App Store، وهو ليس علاجًا طبيًا.",
+  "hashtags": ["#الإقلاع_عن_التدخين", "#ترك_التدخين"],
+  "hashtag_changes": "ChatGPT G5 (10 Dec): dropped #تحدي_الإقلاع (unverified) and #عادات (broad); no #قهوة_الصباح (not a coffee post).",
+  "comment_policy": "do NOT ask people to post their reasons in the comments (private); no comment CTA in this caption",
+  "success_measure": "views and saves at 48 h vs account median; compare with cs-ar-r3-ba-015 (Gulf, counter angle) and cs-ar-r3-018 (Gulf video) for the dialect test, noting the angle and format confound",
+  "follow_up": "2026-12-16T18:00:00Z (48 h read)"
+}

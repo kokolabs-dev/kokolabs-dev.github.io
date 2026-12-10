@@ -1,0 +1,324 @@
+{
+  "app": "cleanstreak",
+  "id": "cs-ar-r3-stills-017",
+  "kind": "carousel",
+  "lang": "ar-SA",
+  "format": "F3",
+  "storyboard": "content/cleanstreak/cs-ar-r3-stills-017/storyboard3.json",
+  "storyboard_sha256": "0ca9ae6ed4f7e520cc57e48c4667a7ccb765bd80f9bb438420e58d5ae4382051",
+  "renderer": "render3.py",
+  "renderer_version": "3.0",
+  "rendered_at_utc": "2026-12-10T20:23:00Z",
+  "rendered_from_branch": "operator/content-cs-ar-r3-016-019",
+  "assets": [
+    {
+      "name": "city_night",
+      "type": "video",
+      "source": "pixabay",
+      "title": "Nighttime cityscape with illuminated skyscrapers",
+      "author": "Life-Of-Vids",
+      "url": "https://cdn.pixabay.com/video/2016/05/12/3134-166335905_large.mp4",
+      "page_url": "https://pixabay.com/videos/city-night-cityscape-skyline-3134/",
+      "licence": "Pixabay Content License",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "sha256": "9080c4bc0508c92124c07b0e3ab7e4da18be7325e6555344da8dda0d9332f2f6",
+      "width": 1920,
+      "height": 1080,
+      "duration_s": 54.054
+    },
+    {
+      "name": "crescent",
+      "type": "video",
+      "source": "pixabay",
+      "title": "Crescent moon and moving clouds",
+      "author": "motionstock",
+      "url": "https://cdn.pixabay.com/video/2019/09/24/27186-362518474_large.mp4",
+      "page_url": "https://pixabay.com/videos/crescent-moon-cloud-night-sky-27186/",
+      "licence": "Pixabay Content License",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "sha256": "d2ea684c76e937c8b3000cf7e57e932ce0d5b56d1237a2e120c76eb6803d4e40",
+      "width": 3840,
+      "height": 2160,
+      "duration_s": 10.0
+    },
+    {
+      "name": "counter",
+      "type": "image",
+      "source": "app",
+      "title": "CleanStreak ar-SA App Store screenshot 01 (progress counter, demo data)",
+      "author": "CleanStreak",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/ab/95/8dab9504-1169-fe51-2893-7a893eee8051/2026-11-16-ar-SA-01-progress.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "cd5dffd9885a9b905afadbb748fd970718acae016f6486b52d4b8f7bfd3bc19b",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    }
+  ],
+  "post_caption": "حسبتها مرة: ٢٠ ريال باليوم تطلع ٧٣٠٠ ريال بالسنة. رقمك يمكن أقل أو أكثر، احسبها على مصروفك.\nCleanStreak يعدّ أيامك من يوم وقفت، ويعطيك تقدير للمبلغ اللي وفّرته حسب المصروف اللي تدخله.\nالشاشة مثال توضيحي من صفحة المتجر.\nعلى App Store · يتطلب اشتراكًا · مو علاج طبي\nوش بتسوي بالمبلغ؟\n#بدون_دخان #ترك_التدخين #توفير #السعودية",
+  "contact_sheet": "cleanstreak-cs-ar-r3-stills-017.contact.png",
+  "_tracking": {
+    "tiktok": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-ar-r3-stills-017&mt=8",
+    "instagram": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=ig-cs-ar-r3-stills-017&mt=8"
+  },
+  "variant": "story",
+  "slides": [
+    {
+      "slide": "slide-01.jpg",
+      "asset": "city_night",
+      "at_s": 2.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "لو تصرف ٢٠ ريال باليوم على الدخان",
+      "sub": "احسبها معي لآخر صورة",
+      "px": 96,
+      "lines": [
+        "لو تصرف ٢٠ ريال",
+        "باليوم على الدخان"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "احسبها معي لآخر صورة"
+        ]
+      }
+    },
+    {
+      "slide": "slide-02.jpg",
+      "asset": "crescent",
+      "at_s": 1.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "الحسبة بسيطة",
+      "sub": "بس أغلبنا ما يحسبها",
+      "px": 96,
+      "lines": [
+        "الحسبة بسيطة"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "بس أغلبنا ما يحسبها"
+        ]
+      }
+    },
+    {
+      "slide": "slide-03.jpg",
+      "asset": "city_night",
+      "at_s": 5.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "أسبوع\n١٤٠ ريال",
+      "sub": "٢٠ ريال في ٧ أيام",
+      "px": 96,
+      "lines": [
+        "أسبوع",
+        "١٤٠ ريال"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "٢٠ ريال في ٧ أيام"
+        ]
+      }
+    },
+    {
+      "slide": "slide-04.jpg",
+      "asset": "crescent",
+      "at_s": 3.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "شهر\n٦٠٠ ريال",
+      "sub": "٢٠ ريال في ٣٠ يوم",
+      "px": 96,
+      "lines": [
+        "شهر",
+        "٦٠٠ ريال"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "٢٠ ريال في ٣٠ يوم"
+        ]
+      }
+    },
+    {
+      "slide": "slide-05.jpg",
+      "asset": "city_night",
+      "at_s": 8.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "٣ شهور\n١٨٠٠ ريال",
+      "sub": "٢٠ ريال في ٩٠ يوم",
+      "px": 96,
+      "lines": [
+        "٣ شهور",
+        "١٨٠٠ ريال"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "٢٠ ريال في ٩٠ يوم"
+        ]
+      }
+    },
+    {
+      "slide": "slide-06.jpg",
+      "asset": "crescent",
+      "at_s": 5.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "سنة\n٧٣٠٠ ريال",
+      "sub": "٢٠ ريال في ٣٦٥ يوم",
+      "px": 96,
+      "lines": [
+        "سنة",
+        "٧٣٠٠ ريال"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "٢٠ ريال في ٣٦٥ يوم"
+        ]
+      }
+    },
+    {
+      "slide": "slide-07.jpg",
+      "asset": "city_night",
+      "at_s": 11.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "وش ممكن تسوي فيها؟",
+      "sub": "علّمنا بالتعليقات",
+      "px": 96,
+      "lines": [
+        "وش ممكن تسوي",
+        "فيها؟"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "علّمنا بالتعليقات"
+        ]
+      }
+    },
+    {
+      "slide": "slide-08.jpg",
+      "asset": "crescent",
+      "at_s": 7.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "رقمك يمكن أقل أو أكثر",
+      "sub": "احسبها على مصروفك أنت",
+      "px": 96,
+      "lines": [
+        "رقمك يمكن أقل أو",
+        "أكثر"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "احسبها على مصروفك أنت"
+        ]
+      }
+    },
+    {
+      "slide": "slide-09.jpg",
+      "asset": "city_night",
+      "at_s": 14.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "والأهم\nكم يوم صار لك؟",
+      "sub": "كل يوم ينحسب",
+      "px": 96,
+      "lines": [
+        "والأهم",
+        "كم يوم صار لك؟"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "كل يوم ينحسب"
+        ]
+      }
+    },
+    {
+      "slide": "slide-10.jpg",
+      "asset": "counter",
+      "at_s": 0.0,
+      "crop": [
+        0.035,
+        0.131,
+        0.965,
+        0.892
+      ],
+      "caption_style": "band",
+      "text": "CleanStreak\nيعدّ أيامك من يوم وقفت",
+      "sub": "مثال توضيحي من المتجر\nيتطلب اشتراكًا، وليس علاجًا طبيًا",
+      "px": 96,
+      "lines": [
+        "CleanStreak",
+        "يعدّ أيامك من يوم",
+        "وقفت"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "مثال توضيحي من المتجر",
+          "يتطلب اشتراكًا، وليس علاجًا طبيًا"
+        ]
+      }
+    }
+  ],
+  "fonts": [
+    "NotoSansArabic-Bold.ttf",
+    "NotoSans-Bold.ttf"
+  ]
+}

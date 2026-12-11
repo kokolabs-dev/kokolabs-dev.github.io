@@ -139,7 +139,7 @@
         "media/mishmish/mm-ar-r6-f3-workday-7ideas-001/slide-10.jpg"
       ],
       "poster": "media/mishmish/mm-ar-r6-f3-workday-7ideas-001/slide-01.jpg",
-      "size_bytes": 3007112,
+      "size_bytes": 3038518,
       "status": "rendered"
     },
     {
@@ -152,8 +152,7 @@
       "poster": "media/mishmish/mm-ar-r6-f4-practice-rain-001.jpg",
       "size_bytes": 3392764,
       "duration_s": 10.2,
-      "lufs": -13.6,
-      "status": "rendered"
+      "status": "unchanged"
     },
     {
       "app": "mishmish",

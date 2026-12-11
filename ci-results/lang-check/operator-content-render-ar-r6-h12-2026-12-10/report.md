@@ -1,8 +1,8 @@
 # lang-check: `operator/content-render-ar-r6-h12-2026-12-10`
 
 - Result: **FAIL (red): spelling/grammar matches to fix or justify**
-- Commit: `3d4cdd7208bbaeac83f51db0bce3395ec73b167f`
-- Time (UTC): 2026-12-11T07:40:14Z
+- Commit: `f055028b2c976d9540190e5c031888ab6002eb96`
+- Time (UTC): 2026-12-11T17:38:17Z
 - Checker: LanguageTool public API (https://api.languagetool.org/v2/check), https://languagetool.org
 - Files: 31 found, 31 checked, 0 skipped (no language), 0 error; 205 strings in 31 requests
 - Matches: **67 blocking**, 26 justified, 25 style (never red)
@@ -69,7 +69,7 @@
 | content/mishmish/mm-ar-r6-f4-practice-rain-001/storyboard3.json | end_card.store_line | ar | HUNSPELL_RULE_AR | TYPOS/misspelling | برو | وُجد خطأ إملائي محتمل | ربو, بور, ورب, يرو, قرو | مشمش باشتراك برو على آب ستور وجوجل بلاي |
 | content/mishmish/mm-ar-r6-f4-practice-rain-001/storyboard3.json | end_card.store_line | ar | HUNSPELL_RULE_AR | TYPOS/misspelling | وجوجل | وُجد خطأ إملائي محتمل | وحوجل, لجوجو, وجودل, وجول, ووجل | مشمش باشتراك برو على آب ستور وجوجل بلاي |
 | content/mishmish/mm-ar-r6-f4-practice-rain-001/storyboard3.json | end_card.store_line | ar | HUNSPELL_RULE_AR | TYPOS/misspelling | بلاي | وُجد خطأ إملائي محتمل | لباي, بالي, بليا, لبيا, بيال | مشمش باشتراك برو على آب ستور وجوجل بلاي |
-| content/mishmish/mm-ar-r6-f4-practice-rain-001/storyboard3.json | post_caption | ar | HUNSPELL_RULE_AR | TYPOS/misspelling | وتراجعونها | وُجد خطأ إملائي محتمل | وتراجعانها, وتراجعنها, وتراجعنانها, وتراجعينها | بعد صلاة العشاء، هل تسجّلون صلاتكم؟ ⏎ في مشمش تسجّلون صلواتكم وتراجعونها في التقويم، ومعكم قطّ لطيف. يتطلّب استخدام مشمش اشتراك برو، ويتجدّد الاشتراك تلقائيًا. ⏎  ⏎ مشمش على آب ستور وجوجل بلاي ⏎  ⏎ #الصلاة #تسجيل_الصلاة #الأذكار #تذكير #الشتاء |
+| content/mishmish/mm-ar-r6-f4-practice-rain-001/storyboard3.json | post_caption | ar | HUNSPELL_RULE_AR | TYPOS/misspelling | وتراجعونها | وُجد خطأ إملائي محتمل | وتراجعنها | بعد صلاة العشاء، هل تسجّلون صلاتكم؟ ⏎ في مشمش تسجّلون صلواتكم وتراجعونها في التقويم، ومعكم قطّ لطيف. يتطلّب استخدام مشمش اشتراك برو، ويتجدّد الاشتراك تلقائيًا. ⏎  ⏎ مشمش على آب ستور وجوجل بلاي ⏎  ⏎ #الصلاة #تسجيل_الصلاة #الأذكار #تذكير #الشتاء |
 | content/mishmish/mm-ar-r6-f4-practice-rain-001/storyboard3.json | post_caption | ar | HUNSPELL_RULE_AR | TYPOS/misspelling | برو | وُجد خطأ إملائي محتمل | ربو, بور, ورب, يرو, قرو | بعد صلاة العشاء، هل تسجّلون صلاتكم؟ ⏎ في مشمش تسجّلون صلواتكم وتراجعونها في التقويم، ومعكم قطّ لطيف. يتطلّب استخدام مشمش اشتراك برو، ويتجدّد الاشتراك تلقائيًا. ⏎  ⏎ مشمش على آب ستور وجوجل بلاي ⏎  ⏎ #الصلاة #تسجيل_الصلاة #الأذكار #تذكير #الشتاء |
 | content/mishmish/mm-ar-r6-f4-practice-rain-001/storyboard3.json | post_caption | ar | syntax_125_mobtadaa_nakira_1 | TEST_NEW_FEATURES/grammar | مشمش على | لا يجوز الابتداء بنكرة، فيتقدم الخبر شبه الجملة مثلا "كتابان عندك" تصبح "عندك كتابان" ⏎  ⏎ : "على مشمش" ⏎  ⏎        | على مشمش | بعد صلاة العشاء، هل تسجّلون صلاتكم؟ ⏎ في مشمش تسجّلون صلواتكم وتراجعونها في التقويم، ومعكم قطّ لطيف. يتطلّب استخدام مشمش اشتراك برو، ويتجدّد الاشتراك تلقائيًا. ⏎  ⏎ مشمش على آب ستور وجوجل بلاي ⏎  ⏎ #الصلاة #تسجيل_الصلاة #الأذكار #تذكير #الشتاء |
 | content/mishmish/mm-ar-r6-f4-practice-rain-001/storyboard3.json | post_caption | ar | HUNSPELL_RULE_AR | TYPOS/misspelling | وجوجل | وُجد خطأ إملائي محتمل | وحوجل, لجوجو, وجودل, وجول, ووجل | بعد صلاة العشاء، هل تسجّلون صلاتكم؟ ⏎ في مشمش تسجّلون صلواتكم وتراجعونها في التقويم، ومعكم قطّ لطيف. يتطلّب استخدام مشمش اشتراك برو، ويتجدّد الاشتراك تلقائيًا. ⏎  ⏎ مشمش على آب ستور وجوجل بلاي ⏎  ⏎ #الصلاة #تسجيل_الصلاة #الأذكار #تذكير #الشتاء |

@@ -5,10 +5,10 @@
   "lang": "ar",
   "format": "F3 10-slide story/list",
   "storyboard": "content/mishmish/mm-ar-r6-f3-workday-7ideas-001/storyboard3.json",
-  "storyboard_sha256": "662bc29a025f159b9a0fa94fecec690eebaf52084cdcc8cc1325b6da5936078d",
+  "storyboard_sha256": "749ec937cd8a5c330b3f0cc996775ac27b016c4ec8bf5eae86dd24836c00eeef",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-11T07:38:59Z",
+  "rendered_at_utc": "2026-12-11T17:37:27Z",
   "rendered_from_branch": "operator/content-render-ar-r6-h12-2026-12-10",
   "assets": [
     {
@@ -42,21 +42,6 @@
       "duration_s": null
     },
     {
-      "name": "app_prayer_times_ar",
-      "type": "image",
-      "source": "app",
-      "title": "",
-      "author": "",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/36/87/82/3687829c-573e-473e-b407-1eaafa1f1d59/MM-baseline-ar-iphone-01-prayer-times.png/1290x2796bb.jpg",
-      "page_url": "https://apps.apple.com/sa/app/id6788795610",
-      "licence": "own app: public store screenshot (demo data)",
-      "licence_url": null,
-      "sha256": "0ef86b9a59b19108534ba34249ae16d14b65cd7b23aca1c7ff2191acebf46ba0",
-      "width": 1287,
-      "height": 2796,
-      "duration_s": null
-    },
-    {
       "name": "app_insights_ar",
       "type": "image",
       "source": "app",
@@ -66,7 +51,7 @@
       "page_url": "https://apps.apple.com/sa/app/id6788795610",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "09aee717454effbf3801ee8dd236b24b9bcea0805842b740b4f2275eb27e5937",
+      "sha256": "337822d61961066fe50435146402435d3bc082cde56185f3cad734c83e7ca89c",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -81,7 +66,7 @@
       "page_url": "https://apps.apple.com/sa/app/id6788795610",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "9b243e9b4d33cdde375554147cd55c327cabc67fab497e35b19ef67f7defefec",
+      "sha256": "5ec81865c748e4ec5559225698887752e396aad0a303b5f233e3487767941651",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -149,21 +134,21 @@
     },
     {
       "slide": "slide-02.jpg",
-      "asset": "app_prayer_times_ar",
+      "asset": "office_meeting_room",
       "at_s": 0.0,
       "crop": [
-        0.1,
-        0.27,
-        0.9,
-        0.98
+        0.0,
+        0.0,
+        1.0,
+        1.0
       ],
-      "caption_style": "band",
-      "text": "١. مواقيت اليوم بنظرة صباحية",
+      "caption_style": "outline",
+      "text": "١. راجع مواقيت الصلاة قبل الدوام",
       "sub": "",
       "px": 96,
       "lines": [
-        "١. مواقيت اليوم",
-        "بنظرة صباحية"
+        "١. راجع مواقيت",
+        "الصلاة قبل الدوام"
       ],
       "sub_layout": null
     },

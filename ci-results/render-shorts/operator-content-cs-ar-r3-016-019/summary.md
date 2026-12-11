@@ -1,9 +1,9 @@
 # render-shorts: `operator/content-cs-ar-r3-016-019`
 
 - Branch: `operator/content-cs-ar-r3-016-019`
-- Storyboard commit: `acb4c0a734dcef6e5f11d26eb4a2ddfc73271f41` (the rendered media are committed on top of it)
-- Run: https://github.com/kokolabs-dev/kokolabs-dev.github.io/actions/runs/48639018071/attempts/1
-- Time (UTC): 2026-12-10T20:23:11Z
+- Storyboard commit: `eca190a3fdcd8b9f71e13f2fdfcc628c5413f8c0` (the rendered media are committed on top of it)
+- Run: https://github.com/kokolabs-dev/kokolabs-dev.github.io/actions/runs/48737578456/attempts/1
+- Time (UTC): 2026-12-11T07:37:25Z
 
 ## render-shorts
 
@@ -42,13 +42,13 @@
 |---|---|---|---|---|---|---|
 | unchanged | video | `content/cleanstreak/cs-ar-r3-012/storyboard3.json` | 15.4 s, None LUFS | 4.02 MB | [poster](posters/cleanstreak-cs-ar-r3-012.jpg) · [contact sheet](posters/cleanstreak-cs-ar-r3-012.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-cs-ar-r3-016-019/media/cleanstreak/cs-ar-r3-012.mp4 |
 | unchanged | video | `content/cleanstreak/cs-ar-r3-014/storyboard3.json` | 14.6 s, None LUFS | 3.86 MB | [poster](posters/cleanstreak-cs-ar-r3-014.jpg) · [contact sheet](posters/cleanstreak-cs-ar-r3-014.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-cs-ar-r3-016-019/media/cleanstreak/cs-ar-r3-014.mp4 |
-| rendered | video | `content/cleanstreak/cs-ar-r3-016/storyboard3.json` | 14.2 s, -14.0 LUFS | 3.60 MB | [poster](posters/cleanstreak-cs-ar-r3-016.jpg) · [contact sheet](posters/cleanstreak-cs-ar-r3-016.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-cs-ar-r3-016-019/media/cleanstreak/cs-ar-r3-016.mp4 |
+| rendered | video | `content/cleanstreak/cs-ar-r3-016/storyboard3.json` | 16.1 s, -14.0 LUFS | 4.51 MB | [poster](posters/cleanstreak-cs-ar-r3-016.jpg) · [contact sheet](posters/cleanstreak-cs-ar-r3-016.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-cs-ar-r3-016-019/media/cleanstreak/cs-ar-r3-016.mp4 |
 | **invalid** | | `content/cleanstreak/cs-ar-r3-018/storyboard3.json` | | | shots[3]: start 3.0s + 3.40s runs past the end of hand_cup (5.76s) | |
 | unchanged | carousel | `content/cleanstreak/cs-ar-r3-ba-015/storyboard3.json` | 2 slides | 0.00 MB | [poster](posters/cleanstreak-cs-ar-r3-ba-015.jpg) · [contact sheet](posters/cleanstreak-cs-ar-r3-ba-015.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-cs-ar-r3-016-019/media/cleanstreak/cs-ar-r3-ba-015/slide-01.jpg |
 | **invalid** | | `content/cleanstreak/cs-ar-r3-ba-019/storyboard3.json` | | | the last slide must show the app (a real app screen) | |
 | unchanged | carousel | `content/cleanstreak/cs-ar-r3-f3-7tips-001/storyboard3.json` | 10 slides | 0.00 MB | [poster](posters/cleanstreak-cs-ar-r3-f3-7tips-001.jpg) · [contact sheet](posters/cleanstreak-cs-ar-r3-f3-7tips-001.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-cs-ar-r3-016-019/media/cleanstreak/cs-ar-r3-f3-7tips-001/slide-01.jpg |
 | unchanged | video | `content/cleanstreak/cs-ar-r3-f4-ramadan-001/storyboard3.json` | 14.2 s, None LUFS | 4.33 MB | [poster](posters/cleanstreak-cs-ar-r3-f4-ramadan-001.jpg) · [contact sheet](posters/cleanstreak-cs-ar-r3-f4-ramadan-001.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-cs-ar-r3-016-019/media/cleanstreak/cs-ar-r3-f4-ramadan-001.mp4 |
 | unchanged | carousel | `content/cleanstreak/cs-ar-r3-stills-013/storyboard3.json` | 10 slides | 0.00 MB | [poster](posters/cleanstreak-cs-ar-r3-stills-013.jpg) · [contact sheet](posters/cleanstreak-cs-ar-r3-stills-013.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-cs-ar-r3-016-019/media/cleanstreak/cs-ar-r3-stills-013/slide-01.jpg |
-| rendered | carousel | `content/cleanstreak/cs-ar-r3-stills-017/storyboard3.json` | 10 slides | 2.53 MB | [poster](posters/cleanstreak-cs-ar-r3-stills-017.jpg) · [contact sheet](posters/cleanstreak-cs-ar-r3-stills-017.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-cs-ar-r3-016-019/media/cleanstreak/cs-ar-r3-stills-017/slide-01.jpg |
+| rendered | carousel | `content/cleanstreak/cs-ar-r3-stills-017/storyboard3.json` | 10 slides | 2.55 MB | [poster](posters/cleanstreak-cs-ar-r3-stills-017.jpg) · [contact sheet](posters/cleanstreak-cs-ar-r3-stills-017.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-cs-ar-r3-016-019/media/cleanstreak/cs-ar-r3-stills-017/slide-01.jpg |
 | unchanged | carousel | `content/mishmish/mm-fr-r3-f2-30jours-001/storyboard3.json` | 2 slides | 0.00 MB | [poster](posters/mishmish-mm-fr-r3-f2-30jours-001.jpg) · [contact sheet](posters/mishmish-mm-fr-r3-f2-30jours-001.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-cs-ar-r3-016-019/media/mishmish/mm-fr-r3-f2-30jours-001/slide-01.jpg |
 | unchanged | video | `content/mishmish/mm-fr-r3-f4-asr-001/storyboard3.json` | 14.6 s, None LUFS | 5.30 MB | [poster](posters/mishmish-mm-fr-r3-f4-asr-001.jpg) · [contact sheet](posters/mishmish-mm-fr-r3-f4-asr-001.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-cs-ar-r3-016-019/media/mishmish/mm-fr-r3-f4-asr-001.mp4 |

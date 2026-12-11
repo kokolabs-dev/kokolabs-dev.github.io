@@ -6,21 +6,33 @@
   "lang": "ar-SA",
   "format": "F1",
   "arabic_font": "sans",
-  "notes": "Source: cs:marketing:2026-12-10-h00 (content/cleanstreak/2026-12-10-1/storyboard.json), committed by ext:cs:content-r3-016-019-commit-render on 10 Dec 2026. Changes: asset 'source' added (pixabay/app); app-screen crops MEASURED on the full 1287x2796 ar-SA screenshots fetched 10 Dec 2026 (the inherited [0,0.07,1,0.88] cut cards and the reset button): counter [0.035,0.131,0.965,0.892] = below the header pill, ring and both button rows whole, above the teal sheet edge and tab bar (tab bar starts at 0.906); milestones [0.036,0.128,0.964,0.8875] = big streak card plus 8 day cards whole, cut in the gap before the 9th card; books [0.0014,0,0.9986,0.8158] = the top 7 % is blank (these screenshots carry no status bar: nothing is drawn there), header, featured book and the first grid row whole, cut in the gap before the second row. Every crop is 9:16, so nothing is lost to the centre crop. App-screen push_in lowered to 0.04 (less edge creep). Store screens are the public ar-SA App Store screenshots (demo account: 45 days, started 2 Oct 2026), not a real user's numbers. SOUND: the CC0 drone is only a placeholder that keeps render3 valid; a drone alone fails the coordinator's sound rule, so this clip must be remixed as cs-ar-r3-016-m1 (approved Pixabay 'Vocal Mmms' bed + taps/whoosh/chime) before it is published. Never publish the plain render. Not rendered, not reviewed.",
+  "notes": "Source: cs:marketing:2026-12-10-h00, committed by ext:cs:content-r3-016-019-commit-render on 10 Dec 2026; rendered 10 Dec 20:23Z (acb4c0a7), held 11 Dec after the ChatGPT pre-posting critique (batch H0 C, H8). Revised by ext:cs:content-chatgpt-fixes-r3-016-017-h:2026-12-11: (1) 'first week' hook dropped (the counter shows the demo 45 days): hook «٣ أشياء تساعدك تترك الدخان» then «جرّبها من اليوم», no word pops so the whole hook reads in the first frame/cover. (2) Steps numbered «١.» «٢.» «٣.»; '.' is in the upstream NotoSansArabic and NotoNaskhArabic glyph lists (notofonts/arabic order.plist), '×' is not, so no '×' anywhere. (3) MILESTONES BAND: render3 always centres the band on y=470 (about y=352-589 for one line) and has no band position key; on this screen the 'مدتك الحالية' card runs from the top of the crop to about y=600, so no crop y0 can keep a band off it (the band is about 240 px, the card about 600 px). The step-2 caption therefore moves to a 1.5 s city_night outline shot just before the milestones screen, and the milestones screen is shown caption-free (crop unchanged, measured 10 Dec), so no card is cut. (4) End card: the books shot is 3.0 s with its caption ending at 2.5 s, so the last 0.5 s and the frame render3 blurs for the end card (-sseof -0.1 of the last shot) are caption-free: no ghost caption. (5) End card «CleanStreak» / «على آب ستور باشتراك» / «مو علاج طبي». (6) SOUND: the render block stays the CC0 drone because render3 needs a cdn.pixabay.com file URL for a Pixabay bed and none is available to this session (the Vocal Mmms page exposes no file link without a site session). The bed for the published -m1 is in _sound_m1: Pixabay 'Vocal Mmms' by andrewfai, start 48.0; the coordinator adds the SFX. Never publish the plain render. App screens are the public ar-SA App Store screenshots (demo account: 45 days), not a real user's numbers. Not rendered, not reviewed.",
   "_strategy": {
     "id": "cs-s11",
-    "hook_type": "numbered-list question",
+    "hook_type": "numbered-list",
     "format": "F1 list video",
     "language": "ar-SA",
     "mode": "demo",
-    "angle": "first smoke-free week",
+    "angle": "3 things that help you quit (no time frame claimed)",
     "replaces": "cs-s01 day-count question (cs-ar-004, 74 TikTok views at ~16 h)"
   },
   "_review_focus": [
-    "Crops measured on the source, confirm on the contact sheet: no header pill, status bar, tab bar or teal sheet edge; no card or button cut at a static edge.",
-    "Counter shows the demo value 45 days while the hook says 'first week': caption carries 'مثال توضيحي'.",
-    "Publish only the -m1 remix (music bed + SFX)."
+    "Hook reads whole in the first frame (no pops): «٣ أشياء تساعدك تترك الدخان».",
+    "«١.» «٢.» «٣.»: the period sits left of the digit and the line is not refused for a missing glyph.",
+    "Milestones shot is caption-free: no card cut by a band. Step 2 is the city_night outline shot before it.",
+    "Books shot: the 2-line band may cover the header and the top of the featured card; the grid must stay visible.",
+    "End card background is the caption-free books frame: no ghost caption.",
+    "Publish only the -m1 remix (Vocal Mmms from 48.0 s + SFX)."
   ],
+  "_sound_m1": {
+    "source": "pixabay",
+    "page_url": "https://pixabay.com/music/vocal-vocal-mmms-213611/",
+    "licence_url": "https://pixabay.com/service/license-summary/",
+    "title": "Vocal Mmms",
+    "author": "andrewfai",
+    "start": 48.0,
+    "notes": "Bed for cs-ar-r3-016-m1 (coordinator remix, SFX added there). The page (fetched 11 Dec 2026) shows author Andrewfai, 3:37, no AI-generated label. The cdn.pixabay.com file URL is not known to this session; when it is known, move this block into 'sound' with that url so the render carries the real bed."
+  },
   "assets": {
     "city_night": {
       "type": "video",
@@ -71,11 +83,11 @@
     {
       "asset": "city_night",
       "start": 3.0,
-      "duration": 2.2,
+      "duration": 2.6,
       "caption_style": "outline",
       "captions": [
-        { "text": "أول أسبوع بدون دخان؟", "at": 0.0, "until": 1.2, "pop": "words" },
-        { "text": "٣ أشياء تساعدك", "at": 1.2, "until": 2.2 }
+        { "text": "٣ أشياء تساعدك تترك الدخان", "at": 0.0, "until": 1.6 },
+        { "text": "جرّبها من اليوم", "at": 1.6, "until": 2.6 }
       ]
     },
     {
@@ -85,18 +97,25 @@
       "duration": 2.6,
       "caption_style": "band",
       "captions": [
-        { "text": "١ خلّ العداد يحسب أيامك\nمثال توضيحي", "at": 0.0, "until": 2.6 }
+        { "text": "١. خلّ العداد يحسب أيامك\nبيانات تجريبية", "at": 0.0, "until": 2.6 }
+      ]
+    },
+    {
+      "asset": "city_night",
+      "start": 8.0,
+      "duration": 1.5,
+      "caption_style": "outline",
+      "captions": [
+        { "text": "٢. احتفل بكل يوم يمرّ", "at": 0.0, "until": 1.5 }
       ]
     },
     {
       "asset": "milestones",
       "crop": [0.036, 0.128, 0.964, 0.8875],
       "push_in": 0.04,
-      "duration": 2.6,
+      "duration": 2.2,
       "caption_style": "band",
-      "captions": [
-        { "text": "٢ احتفل بإنجازاتك يوم بيوم", "at": 0.0, "until": 2.6 }
-      ]
+      "captions": []
     },
     {
       "asset": "crescent",
@@ -104,24 +123,24 @@
       "duration": 2.0,
       "caption_style": "outline",
       "captions": [
-        { "text": "والرغبة إذا جات؟", "at": 0.0, "until": 2.0, "pop": "words" }
+        { "text": "جتك الرغبة؟", "at": 0.0, "until": 2.0, "pop": "words" }
       ]
     },
     {
       "asset": "books",
       "crop": [0.0014, 0.0, 0.9986, 0.8158],
       "push_in": 0.04,
-      "duration": 2.6,
+      "duration": 3.0,
       "caption_style": "band",
       "captions": [
-        { "text": "٣ افتح كتاب من المكتبة", "at": 0.0, "until": 2.6 }
+        { "text": "٣. جرّب تقرا شوي من مكتبة التطبيق", "at": 0.0, "until": 2.5 }
       ]
     }
   ],
   "end_card": {
     "app_name": "CleanStreak",
-    "store_line": "يتطلب اشتراكًا عبر\nApp Store",
-    "url_line": "ليس علاجًا طبيًا",
+    "store_line": "على آب ستور باشتراك",
+    "url_line": "مو علاج طبي",
     "duration": 2.2
   },
   "sound": {
@@ -132,14 +151,17 @@
     "title": "bee-hive-pad-master (100 Ambient Atmospheric Soundtracks, Straylight Drones Collection)",
     "author": "John Bartmann",
     "start": 20.0,
-    "notes": "Render placeholder only. Publish the -m1 remix with the approved Pixabay Vocal Mmms bed plus SFX."
+    "notes": "Render placeholder only (render3 needs a cdn.pixabay.com file URL, not available here). The publish bed is _sound_m1: Pixabay 'Vocal Mmms' (andrewfai), start 48.0, + coordinator SFX = cs-ar-r3-016-m1."
   },
-  "post_caption": "أول أسبوع بدون دخان يمكن يكون أصعب أسبوع.\n٣ أشياء جرّبها: خلّ العداد يحسب أيامك، احتفل بإنجازاتك يوم بيوم، وإذا جات الرغبة افتح كتاب من مكتبة التطبيق.\nالشاشات مثال توضيحي من صفحة المتجر.\nCleanStreak على App Store · يتطلب اشتراكًا · مو علاج طبي\nوأنت، كم يوم صار لك؟ علّمنا بالتعليقات\n#بدون_دخان #ترك_التدخين #الإقلاع_عن_التدخين #السعودية",
+  "post_caption": "إعلان\n٣ أشياء تساعدك تترك الدخان:\n١. خلّ العداد يحسب أيامك\n٢. احتفل بكل يوم يمرّ\n٣. جرّب تقرا شوي من مكتبة التطبيق\nالشاشات بيانات تجريبية من صفحة التطبيق في المتجر.\nCleanStreak\nعلى آب ستور · يتطلب اشتراكًا · مو علاج طبي\nأي خطوة من الثلاث تفرق أكثر برأيك؟\n#بدون_دخان #ترك_التدخين #الإقلاع_عن_التدخين",
   "_claims": {
-    "١ خلّ العداد يحسب أيامك": "live ar-SA 3.0.8 description: «تتبّع المدة منذ توقفك»; screen 01 shows the counter",
-    "٢ احتفل بإنجازاتك يوم بيوم": "live ar-SA description: «واحتفل بإنجازاتك»; screen 03 lists day-by-day milestones",
-    "٣ افتح كتاب من المكتبة": "live ar-SA description lists a library of books and guides; screen 04 is that library",
-    "يتطلب اشتراكًا / مو علاج طبي": "description: subscription required to finish setup; not treatment",
+    "١. خلّ العداد يحسب أيامك": "live ar-SA 3.0.8 description: «تتبّع المدة منذ توقفك»; screen 01 shows the counter",
+    "٢. احتفل بكل يوم يمرّ": "live ar-SA description: «واحتفل بإنجازاتك»; screen 03 lists day-by-day milestones",
+    "٣. جرّب تقرا شوي من مكتبة التطبيق": "live ar-SA description lists a library of books and guides; screen 04 is that library",
+    "بيانات تجريبية": "the store screens are a demo account (45 days, started 2 Oct 2026)",
+    "باشتراك / مو علاج طبي": "description: subscription required to finish setup; not treatment",
+    "إعلان": "Saudi Ministry of Commerce guidance: promotional content starts with a visible «إعلان», paid or not (ChatGPT H8.4); also enable TikTok's commercial-content disclosure when posting",
+    "no time-frame claim": "the 'first week' hook was dropped because the demo counter shows 45 days",
     "no trial claim": "deliberately none"
   },
   "_tracking": {

@@ -5,26 +5,41 @@
   "lang": "ar",
   "format": "F3 10-slide story/list",
   "storyboard": "content/mishmish/mm-ar-r6-f3-workday-7ideas-001/storyboard3.json",
-  "storyboard_sha256": "ff6034ec3d0af01e7a1e1371e7e994c4980faf0b35777be2e4d7ddabba5270ec",
+  "storyboard_sha256": "662bc29a025f159b9a0fa94fecec690eebaf52084cdcc8cc1325b6da5936078d",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-10T17:34:54Z",
+  "rendered_at_utc": "2026-12-11T07:38:59Z",
   "rendered_from_branch": "operator/content-render-ar-r6-h12-2026-12-10",
   "assets": [
     {
-      "name": "rain_window",
-      "type": "video",
+      "name": "office_meeting_room",
+      "type": "image",
       "source": "pixabay",
-      "title": "Rain, Raindrop, Window, Glass, Water",
-      "author": "Iconikmg",
-      "url": "https://cdn.pixabay.com/video/2017/08/30/11722-231759069_large.mp4",
-      "page_url": "https://pixabay.com/videos/rain-raindrop-window-glass-water-11722/",
+      "title": "Modern conference room (Chairs, Empty, Office, Room, Table)",
+      "author": "Pexels",
+      "url": "https://cdn.pixabay.com/photo/2017/03/28/12/06/chairs-2181916_1280.jpg",
+      "page_url": "https://pixabay.com/photos/chairs-empty-office-room-table-2181916/",
       "licence": "Pixabay Content License",
       "licence_url": "https://pixabay.com/service/license-summary/",
-      "sha256": "c6a7f243babb8f21a530fda2176e7fa60c7973dbdbf9b5aa1172900919c4d6a1",
-      "width": 1920,
-      "height": 1080,
-      "duration_s": 33.133
+      "sha256": "a4dc03bf94034a40cabb425f3b83bf3d50a79066bf46e43298f2e1db35fa45ff",
+      "width": 1280,
+      "height": 853,
+      "duration_s": null
+    },
+    {
+      "name": "office_open_plan",
+      "type": "image",
+      "source": "pixabay",
+      "title": "Modern empty office (Office, Workplace, Desk, Work, Empty)",
+      "author": "derschoeneali",
+      "url": "https://cdn.pixabay.com/photo/2020/05/23/21/22/office-5211510_1280.jpg",
+      "page_url": "https://pixabay.com/photos/office-workplace-desk-work-5211510/",
+      "licence": "Pixabay Content License",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "sha256": "a783e1dde67e420073bb42b97d18d7b105b0c6401c61723633c55b1686e12a1f",
+      "width": 1280,
+      "height": 720,
+      "duration_s": null
     },
     {
       "name": "app_prayer_times_ar",
@@ -42,21 +57,6 @@
       "duration_s": null
     },
     {
-      "name": "app_focus_ar",
-      "type": "image",
-      "source": "app",
-      "title": "",
-      "author": "",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/79/fe/70/79fe70a7-4f31-0641-1065-d433c7286db4/MM-baseline-ar-iphone-02-focus.png/1290x2796bb.jpg",
-      "page_url": "https://apps.apple.com/sa/app/id6788795610",
-      "licence": "own app: public store screenshot (demo data)",
-      "licence_url": null,
-      "sha256": "cf87cd0e82b53997f666cb4d53da4e818fae9669a7322a27a88e32e062565876",
-      "width": 1287,
-      "height": 2796,
-      "duration_s": null
-    },
-    {
       "name": "app_insights_ar",
       "type": "image",
       "source": "app",
@@ -66,7 +66,7 @@
       "page_url": "https://apps.apple.com/sa/app/id6788795610",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "337822d61961066fe50435146402435d3bc082cde56185f3cad734c83e7ca89c",
+      "sha256": "09aee717454effbf3801ee8dd236b24b9bcea0805842b740b4f2275eb27e5937",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -81,13 +81,13 @@
       "page_url": "https://apps.apple.com/sa/app/id6788795610",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "5ec81865c748e4ec5559225698887752e396aad0a303b5f233e3487767941651",
+      "sha256": "9b243e9b4d33cdde375554147cd55c327cabc67fab497e35b19ef67f7defefec",
       "width": 1287,
       "height": 2796,
       "duration_s": null
     }
   ],
-  "post_caption": "الشتاء في أوروبا: الظهر والعصر داخل وقت الدوام، والمغرب يأتي قبل أن ننتبه.\nهذه ٧ أفكار صغيرة لصلاة في وقتها في يوم العمل. احفظوا المنشور ليوم الإثنين.\nوأنتم، ما الفكرة التي تضيفونها للقائمة؟\n\nمشمش على آب ستور وجوجل بلاي · فيه اشتراك مشمش برو يتجدّد تلقائيًا\n\n#الصلاة #مسلمون_في_أوروبا #مواقيت_الصلاة #الدوام #نصائح",
+  "post_caption": "الشتاء في أوروبا: الظهر والعصر داخل وقت الدوام، والمغرب يأتي قبل أن ننتبه.\nهذه ٧ أفكار صغيرة لصلاة في وقتها في يوم العمل. احفظوا المنشور ليوم الإثنين.\nوأنتم، ما الفكرة التي تضيفونها للقائمة؟\n\nمشمش على آب ستور وجوجل بلاي. يتطلّب استخدام مشمش اشتراك برو، ويتجدّد الاشتراك تلقائيًا.\n\n#الصلاة #مسلمون_في_أوروبا #مواقيت_الصلاة #الدوام #نصائح",
   "contact_sheet": "mishmish-mm-ar-r6-f3-workday-7ideas-001.contact.png",
   "_tracking": {
     "account": {
@@ -97,11 +97,11 @@
     },
     "strategy": "S-mm-ar-F3-list-workday-msa",
     "strategy_tags": {
-      "hook": "audience situation (neutral address) + number",
+      "hook": "number + situation in one opener (singular address)",
       "format": "F3 10-slide photo carousel",
       "language": "ar-MSA",
       "mode": "tips + demo",
-      "angle": "work-day prayer in Europe, winter"
+      "angle": "work-day prayer in Europe, winter; daytime office photos"
     },
     "tiktok": {
       "ct": "tiktok-mm-ar-r6-f3-workday-7ideas-001",
@@ -116,28 +116,29 @@
     "slot_utc": {
       "tiktok_photo": "2026-12-12T10:30:00Z",
       "instagram_carousel": "2026-12-12T11:00:00Z",
-      "fallback": "2026-12-14 same times"
+      "fallback": "2026-12-14 same times",
+      "gate": "only after the re-render and a new pre-posting score >= 8/10"
     }
   },
   "variant": "story",
   "slides": [
     {
       "slide": "slide-01.jpg",
-      "asset": "rain_window",
-      "at_s": 0.2,
+      "asset": "office_open_plan",
+      "at_s": 0.0,
       "crop": [
-        0.0,
+        0.684,
         0.0,
         1.0,
         1.0
       ],
       "caption_style": "outline",
-      "text": "حين يدخل وقت الصلاة أثناء العمل",
+      "text": "٧ أفكار حتى لا تفوتك الصلاة في العمل",
       "sub": "الظهر والعصر في وقت الدوام",
       "px": 96,
       "lines": [
-        "حين يدخل وقت",
-        "الصلاة أثناء العمل"
+        "٧ أفكار حتى لا تفوتك",
+        "الصلاة في العمل"
       ],
       "sub_layout": {
         "px": 56,
@@ -148,26 +149,6 @@
     },
     {
       "slide": "slide-02.jpg",
-      "asset": "rain_window",
-      "at_s": 0.6,
-      "crop": [
-        0.0,
-        0.0,
-        1.0,
-        1.0
-      ],
-      "caption_style": "outline",
-      "text": "٧ أفكار حتى لا تفوتك الصلاة",
-      "sub": "",
-      "px": 96,
-      "lines": [
-        "٧ أفكار حتى لا تفوتك",
-        "الصلاة"
-      ],
-      "sub_layout": null
-    },
-    {
-      "slide": "slide-03.jpg",
       "asset": "app_prayer_times_ar",
       "at_s": 0.0,
       "crop": [
@@ -187,13 +168,13 @@
       "sub_layout": null
     },
     {
-      "slide": "slide-04.jpg",
-      "asset": "rain_window",
-      "at_s": 1.0,
+      "slide": "slide-03.jpg",
+      "asset": "office_meeting_room",
+      "at_s": 0.0,
       "crop": [
         0.0,
         0.0,
-        1.0,
+        0.375,
         1.0
       ],
       "caption_style": "outline",
@@ -207,11 +188,11 @@
       "sub_layout": null
     },
     {
-      "slide": "slide-05.jpg",
-      "asset": "rain_window",
-      "at_s": 1.4,
+      "slide": "slide-04.jpg",
+      "asset": "office_meeting_room",
+      "at_s": 0.0,
       "crop": [
-        0.0,
+        0.625,
         0.0,
         1.0,
         1.0
@@ -227,9 +208,9 @@
       "sub_layout": null
     },
     {
-      "slide": "slide-06.jpg",
-      "asset": "rain_window",
-      "at_s": 1.8,
+      "slide": "slide-05.jpg",
+      "asset": "office_meeting_room",
+      "at_s": 0.0,
       "crop": [
         0.0,
         0.0,
@@ -252,38 +233,32 @@
       }
     },
     {
-      "slide": "slide-07.jpg",
-      "asset": "app_focus_ar",
+      "slide": "slide-06.jpg",
+      "asset": "office_open_plan",
       "at_s": 0.0,
       "crop": [
-        0.1,
-        0.27,
-        0.9,
-        0.98
+        0.684,
+        0.0,
+        1.0,
+        1.0
       ],
-      "caption_style": "band",
-      "text": "٥. وضع عدم الإزعاج وقت الصلاة",
-      "sub": "من إعدادات الهاتف",
+      "caption_style": "outline",
+      "text": "٥. ضع الهاتف جانبًا",
+      "sub": "",
       "px": 96,
       "lines": [
-        "٥. وضع عدم الإزعاج",
-        "وقت الصلاة"
+        "٥. ضع الهاتف جانبًا"
       ],
-      "sub_layout": {
-        "px": 56,
-        "lines": [
-          "من إعدادات الهاتف"
-        ]
-      }
+      "sub_layout": null
     },
     {
-      "slide": "slide-08.jpg",
-      "asset": "rain_window",
-      "at_s": 2.2,
+      "slide": "slide-07.jpg",
+      "asset": "office_meeting_room",
+      "at_s": 0.0,
       "crop": [
         0.0,
         0.0,
-        1.0,
+        0.375,
         1.0
       ],
       "caption_style": "outline",
@@ -298,7 +273,7 @@
       "sub_layout": null
     },
     {
-      "slide": "slide-09.jpg",
+      "slide": "slide-08.jpg",
       "asset": "app_insights_ar",
       "at_s": 0.0,
       "crop": [
@@ -323,6 +298,31 @@
       }
     },
     {
+      "slide": "slide-09.jpg",
+      "asset": "office_meeting_room",
+      "at_s": 0.0,
+      "crop": [
+        0.625,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "وأنت، ما الفكرة الثامنة؟",
+      "sub": "احفظ القائمة ليوم الإثنين",
+      "px": 96,
+      "lines": [
+        "وأنت، ما الفكرة",
+        "الثامنة؟"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "احفظ القائمة ليوم الإثنين"
+        ]
+      }
+    },
+    {
       "slide": "slide-10.jpg",
       "asset": "app_companion_ar",
       "at_s": 0.0,
@@ -334,7 +334,7 @@
       ],
       "caption_style": "band",
       "text": "مشمش للصلاة والأذكار",
-      "sub": "فيه اشتراك يتجدّد تلقائيًا",
+      "sub": "مشمش باشتراك برو على آب ستور وجوجل بلاي",
       "px": 96,
       "lines": [
         "مشمش للصلاة",
@@ -343,7 +343,8 @@
       "sub_layout": {
         "px": 56,
         "lines": [
-          "فيه اشتراك يتجدّد تلقائيًا"
+          "مشمش باشتراك برو على آب ستور",
+          "وجوجل بلاي"
         ]
       }
     }

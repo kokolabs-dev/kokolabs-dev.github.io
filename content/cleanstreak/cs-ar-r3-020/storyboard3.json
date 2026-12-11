@@ -1,0 +1,160 @@
+{
+  "schema": 3,
+  "kind": "video",
+  "app": "cleanstreak",
+  "id": "cs-ar-r3-020",
+  "lang": "ar-SA",
+  "format": "F1",
+  "arabic_font": "sans",
+  "notes": "Source: cs:marketing:2026-12-11-h00 (content/cleanstreak/2026-12-11-1/storyboard.json), committed by ext:cs:content-r3-020-021-commit-render-r2 on 11 Dec 2026 with the H6 patch (data/gpt H6_PATCH_SPEC.md, from the ChatGPT second review of 11 Dec): hook is now one screen «كم مرة قلت بكرة أبطّل؟» (ChatGPT hook 1, colon removed, shown whole from 0.0 s without word pops so the question reads at once); beat 2 «ويجي بكرة وتقول بكرة» (colon removed); post caption starts with «إعلان», 😅 and the slogan removed. Rest unchanged. 14.2 s = 5 shots (12.0 s) + end card 2.2 s. Crops are the MEASURED crops of cs-ar-r3-016 (counter, milestones) and cs-ar-r3-018 (workbook), same ar-SA screenshots. Stock frame windows inside the measured clip lengths (city_night 54.054 s, crescent 10.0 s, from media/cleanstreak/cs-ar-r3-014.json and cs-ar-r3-f3-7tips-001.json). Sound below is the CC0 render placeholder used by 016/018: publish ONLY the -m1 remix (Pixabay Vocal Mmms bed + taps/whoosh/chime SFX, about -14 LUFS), never the plain render. Glyph safety: no ':' '.' or quote marks in on-screen text; Arabic comma and '؟' only. Not rendered, not reviewed.",
+  "_strategy": {
+    "id": "cs-s16",
+    "hook_type": "self-recognition question (procrastination: 'tomorrow I quit')",
+    "format": "F1 video, stock hook + 3 app screens + end card",
+    "language": "ar-SA Gulf dialect",
+    "demo_vs_story": "demo",
+    "compare_with": ["cs-s09 weekend-trigger question", "cs-s13 trigger-ritual question", "cs-s11 numbered list"]
+  },
+  "_review_focus": [
+    "Hook screen readable in the first second on the contact sheet (0.3 s frame).",
+    "Crops: no header pill, status bar, tab bar or teal sheet edge; no card cut at a static edge.",
+    "Counter shows demo data; the 'مثال توضيحي من صفحة المتجر' screen must be visible.",
+    "Publish only the -m1 remix (music bed + SFX)."
+  ],
+  "assets": {
+    "city_night": {
+      "type": "video",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2016/05/12/3134-166335905_large.mp4",
+      "page_url": "https://pixabay.com/videos/city-night-cityscape-skyline-3134/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "title": "Nighttime cityscape with illuminated skyscrapers",
+      "author": "Life-Of-Vids"
+    },
+    "crescent": {
+      "type": "video",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2019/09/24/27186-362518474_large.mp4",
+      "page_url": "https://pixabay.com/videos/crescent-moon-cloud-night-sky-27186/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "title": "Crescent moon and moving clouds",
+      "author": "motionstock"
+    },
+    "counter": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/ab/95/8dab9504-1169-fe51-2893-7a893eee8051/2026-11-16-ar-SA-01-progress.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "title": "CleanStreak ar-SA App Store screenshot 01 (progress counter, demo data)",
+      "author": "CleanStreak"
+    },
+    "workbook": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/b0/9a/38b09a9b-ad45-e893-c816-a35dfda84a50/2026-11-16-ar-SA-07-daily-workbook.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "title": "CleanStreak ar-SA App Store screenshot 07 (daily exercises, demo data)",
+      "author": "CleanStreak"
+    },
+    "milestones": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/d3/dc/6bd3dcfb-8978-eab8-b1be-5fc243b44ab9/2026-11-16-ar-SA-03-milestones.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "title": "CleanStreak ar-SA App Store screenshot 03 (milestones, demo data)",
+      "author": "CleanStreak"
+    }
+  },
+  "shots": [
+    {
+      "asset": "city_night",
+      "start": 8.0,
+      "duration": 2.4,
+      "push_in": 0.05,
+      "caption_style": "outline",
+      "captions": [
+        {"text": "كم مرة قلت بكرة أبطّل؟", "at": 0.0, "until": 2.4}
+      ]
+    },
+    {
+      "asset": "crescent",
+      "start": 4.0,
+      "duration": 2.0,
+      "push_in": 0.04,
+      "caption_style": "outline",
+      "captions": [
+        {"text": "ويجي بكرة وتقول بكرة", "at": 0.0, "until": 2.0}
+      ]
+    },
+    {
+      "asset": "counter",
+      "duration": 2.6,
+      "crop": [0.035, 0.131, 0.965, 0.892],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        {"text": "ابدأ العدّ من اليوم", "at": 0.0, "until": 1.4},
+        {"text": "مثال توضيحي من صفحة المتجر", "at": 1.4, "until": 2.6}
+      ]
+    },
+    {
+      "asset": "workbook",
+      "duration": 2.6,
+      "crop": [0.041, 0.0, 1.0, 0.7845],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        {"text": "إذا جتك الرغبة، جرّب تمرين اليوم", "at": 0.0, "until": 2.6}
+      ]
+    },
+    {
+      "asset": "milestones",
+      "duration": 2.4,
+      "crop": [0.036, 0.128, 0.964, 0.8875],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        {"text": "واحتفل بكل مرحلة توصلها", "at": 0.0, "until": 2.4}
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "CleanStreak",
+    "store_line": "التطبيق على آب ستور باشتراك",
+    "url_line": "مو علاج طبي",
+    "duration": 2.2
+  },
+  "sound": {
+    "source": "wikimedia-cc0",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/John_Bartmann_-_bee-hive-pad-master_%28audio%29.ogg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:John_Bartmann_-_bee-hive-pad-master_(audio).ogg",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "title": "bee-hive-pad-master (100 Ambient Atmospheric Soundtracks, Straylight Drones Collection)",
+    "author": "John Bartmann",
+    "start": 20.0,
+    "notes": "Render placeholder only. Publish the -m1 remix with the approved Pixabay Vocal Mmms bed plus SFX."
+  },
+  "_sfx_cues": [
+    {"t": 0.0, "sfx": "pop"},
+    {"t": 2.4, "sfx": "whoosh"},
+    {"t": 4.4, "sfx": "tap"},
+    {"t": 7.0, "sfx": "tap"},
+    {"t": 9.6, "sfx": "chime"}
+  ],
+  "_claims": {
+    "كم مرة قلت بكرة أبطّل؟ / ويجي بكرة وتقول بكرة": "relatable question over stock footage, no app claim, no promise (ChatGPT H6, 11 Dec)",
+    "ابدأ العدّ من اليوم": "live ar-SA 3.0.8 description: «تتبّع المدة منذ توقفك» (same claim passed in 014, 016, 018); screen 01 shows the demo counter",
+    "مثال توضيحي من صفحة المتجر": "screen 01 is a public App Store screenshot made with demo data (45 days)",
+    "إذا جتك الرغبة، جرّب تمرين اليوم": "live description: «جرّب تمارين يومية عملية»; screen 07 is the daily workbook; no outcome promised",
+    "واحتفل بكل مرحلة توصلها": "live description: «واحتفل بإنجازاتك يومًا بعد يوم»; screen 03 milestones",
+    "التطبيق على آب ستور باشتراك / مو علاج طبي": "subscription required since 3.0.7 (live listing); CleanStreak is not treatment"
+  },
+  "post_caption": "إعلان\nكم مرة قلت: بكرة؟ إذا قررت توقف، العدّاد يحسب من يوم وقفت. وإذا جتك الرغبة، فيه تمرين تقدر تجرّبه.\nالشاشات في الفيديو أمثلة من صفحة المتجر.\nCleanStreak على آب ستور · يتطلب اشتراكًا · مو علاج طبي\n#ترك_التدخين #الإقلاع_عن_التدخين #عادات",
+  "_tracking": {
+    "tiktok": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-ar-r3-020&mt=8",
+    "instagram": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=ig-cs-ar-r3-020&mt=8",
+    "youtube": "n/a: no CleanStreak YouTube channel on record"
+  }
+}

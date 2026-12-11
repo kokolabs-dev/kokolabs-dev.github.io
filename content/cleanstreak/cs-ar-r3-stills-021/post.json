@@ -1,0 +1,29 @@
+{
+  "id": "cs-ar-r3-stills-021",
+  "strategy_id": "cs-s15",
+  "strategy_tags": {"hook": "curiosity question + sourced body timeline", "format": "F3 10-slide photo carousel", "language": "ar-SA", "mode": "education then demo"},
+  "posts": [
+    {
+      "channel": "tiktok_photo",
+      "account": "@cleanstreak8",
+      "scheduled_for": "2026-12-16T18:00:00Z",
+      "local_time": "Wed 16 Dec 21:00 Riyadh / 19:00 Brussels",
+      "music": "add a calm instrumental bed from the TikTok commercial library at posting (no SFX in photo mode)",
+      "tracking_link": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-ar-r3-stills-021&mt=8"
+    },
+    {
+      "channel": "instagram_carousel",
+      "account": "@cleanstreak.sobriety",
+      "scheduled_for": "2026-12-16T18:30:00Z",
+      "condition": "handle like ba-015 / 7tips: post only if the coordinator's 9:16 Instagram carousel path is confirmed, otherwise skip",
+      "tracking_link": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=ig-cs-ar-r3-stills-021&mt=8"
+    }
+  ],
+  "youtube_shorts": "skip: carousel, and no CleanStreak channel on record",
+  "fallback_slot": "2026-12-18T18:00:00Z",
+  "caption": "إعلان\nوش يتغير في جسمك بعد ما تترك الدخان؟ هذي المراحل من منظمة الصحة العالمية، وهي عن ترك التدخين نفسه، مو عن التطبيق.\nهذي مدد تقريبية بعد ترك الدخان. وتطبيق CleanStreak يحسب لك الأيام من يوم وقفت.\nاحفظ المنشور وارجع له وقت الرغبة.\nالشاشات أمثلة من صفحة المتجر.\nCleanStreak على آب ستور · يتطلب اشتراكًا · مو علاج طبي\nالمصدر: https://www.who.int/ar/news-room/questions-and-answers/item/tobacco-health-benefits-of-smoking-cessation",
+  "hashtags": ["#ترك_التدخين", "#الإقلاع_عن_التدخين"],
+  "_patch": "H6 applied 11 Dec 2026 (ext:cs:content-r3-020-021-commit-render-r2): line 1 'إعلان', exact WHO article link, H6 transition line.",
+  "readout_48h": "2026-12-18T18:00:00Z: views, saves, shares, swipe-through to slide 10 if TikTok Studio shows it; under 300 views => new hook in the same strategy (e.g. «أول ١٢ ساعة بدون دخان»), never a repost",
+  "gates_before_posting": ["contact sheet PASS for all 10 slides (crops, no face in hand_cup frames, no cut cards)", "WHO wording checked against the page (done 11 Dec by text; re-check on the slides)", "caption has no free/مجان"]
+}

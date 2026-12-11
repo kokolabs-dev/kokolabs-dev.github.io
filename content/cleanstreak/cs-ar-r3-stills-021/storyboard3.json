@@ -1,0 +1,126 @@
+{
+  "schema": 3,
+  "kind": "carousel",
+  "variant": "story",
+  "app": "cleanstreak",
+  "id": "cs-ar-r3-stills-021",
+  "lang": "ar-SA",
+  "format": "F3",
+  "arabic_font": "sans",
+  "notes": "Source: cs:marketing:2026-12-11-h00 (content/cleanstreak/2026-12-11-2/storyboard.json), committed by ext:cs:content-r3-020-021-commit-render-r2 on 11 Dec 2026 with the H6 patch (data/gpt H6_PATCH_SPEC.md, ChatGPT second review 11 Dec): slide 2 «خلال ٢٠ دقيقة», slide 4 «من أسبوعين إلى ١٢ أسبوعًا», slide 5 «من شهر إلى ٩ أشهر», slide 6 sub «خطر مرض القلب التاجي نحو نصف خطر المدخّن», slide 7 = bridge «تبغى تعرف كم يوم مرّ؟» with the timeline qualifier «هذه مدد تقريبية وقد تختلف من شخص لآخر» as its sub (no final '.'; placed on the slide right after the timeline because slide 6's sub is taken and slide 1's sub at 2 lines may not fit), caption starts with «إعلان» and links the exact WHO article. WHO Arabic page re-read 11 Dec 2026: 20 min heart rate and blood pressure, 12 h carbon monoxide, 2-12 weeks circulation and lung function, 1-9 months cough and shortness of breath, 1 year coronary heart disease risk half a smoker's. 10-slide TikTok photo carousel: slides 2-6 WHO timeline (about quitting, never about the app), slides 8-10 real app screens; slide 10 is a real app screen and names the subscription. Crops are the MEASURED crops of cs-ar-r3-016 (counter, milestones) and cs-ar-r3-018 (workbook). Frame times: city_night (54.054 s) and crescent (10.0 s) are inside the measured clip lengths; hand_cup (1.0 s, 4.0 s) and cezve_pour (2.0 s) lengths not yet measured by a render. hand_cup is tagged Person on Pixabay: check on the contact sheet that no face shows. Glyph safety: no ':' '.' or quote marks on slides; Arabic comma and '؟' only. Music bed added from the TikTok library at posting (photo mode has no rendered sound). Not rendered, not reviewed.",
+  "_strategy": {
+    "id": "cs-s15",
+    "hook_type": "curiosity question + sourced body timeline (viral-benchmark 10 Dec, Arabic quit-smoking top format)",
+    "format": "F3 10-slide story carousel",
+    "language": "ar-SA (Gulf hook, plain MSA facts)",
+    "demo_vs_story": "education then demo",
+    "compare_with": ["cs-s08 10-slide cravings tips", "cs-s12 money math carousel"]
+  },
+  "_review_focus": [
+    "No face in hand_cup frames (slides 3 and 7).",
+    "Crops on slides 8-10: no header pill, status bar, tab bar; no card cut at an edge.",
+    "Slide 7 title and the two-line qualifier sub both fit above y=1000.",
+    "WHO wording on slides 2-6 matches the page."
+  ],
+  "assets": {
+    "city_night": {
+      "type": "video",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2016/05/12/3134-166335905_large.mp4",
+      "page_url": "https://pixabay.com/videos/city-night-cityscape-skyline-3134/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "title": "Nighttime cityscape with illuminated skyscrapers",
+      "author": "Life-Of-Vids"
+    },
+    "crescent": {
+      "type": "video",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2019/09/24/27186-362518474_large.mp4",
+      "page_url": "https://pixabay.com/videos/crescent-moon-cloud-night-sky-27186/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "title": "Crescent moon and moving clouds",
+      "author": "motionstock"
+    },
+    "cezve_pour": {
+      "type": "video",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2021/03/30/69435-531102111_large.mp4",
+      "page_url": "https://pixabay.com/videos/coffee-turkish-coffee-cezve-69435/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "title": "Pouring Turkish coffee into a cup",
+      "author": "MockupGraphics"
+    },
+    "hand_cup": {
+      "type": "video",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2015/08/09/180-135788610_large.mp4",
+      "page_url": "https://pixabay.com/videos/coffee-cup-ceramic-hand-beverage-180/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "title": "Hand holding a coffee cup",
+      "author": "Republica"
+    },
+    "counter": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/ab/95/8dab9504-1169-fe51-2893-7a893eee8051/2026-11-16-ar-SA-01-progress.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "title": "CleanStreak ar-SA App Store screenshot 01 (progress counter, demo data)",
+      "author": "CleanStreak"
+    },
+    "workbook": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/b0/9a/38b09a9b-ad45-e893-c816-a35dfda84a50/2026-11-16-ar-SA-07-daily-workbook.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "title": "CleanStreak ar-SA App Store screenshot 07 (daily exercises, demo data)",
+      "author": "CleanStreak"
+    },
+    "milestones": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/d3/dc/6bd3dcfb-8978-eab8-b1be-5fc243b44ab9/2026-11-16-ar-SA-03-milestones.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "title": "CleanStreak ar-SA App Store screenshot 03 (milestones, demo data)",
+      "author": "CleanStreak"
+    }
+  },
+  "slides": [
+    {"asset": "city_night", "at": 6.0, "caption_style": "outline",
+     "text": "وش يصير لجسمك إذا تركت الدخان؟", "sub": "حسب منظمة الصحة العالمية"},
+    {"asset": "crescent", "at": 1.0, "caption_style": "outline",
+     "text": "خلال ٢٠ دقيقة", "sub": "ينخفض نبض القلب وضغط الدم"},
+    {"asset": "hand_cup", "at": 1.0, "caption_style": "outline",
+     "text": "بعد ١٢ ساعة", "sub": "يرجع أول أكسيد الكربون في الدم لمستواه الطبيعي"},
+    {"asset": "cezve_pour", "at": 2.0, "caption_style": "outline",
+     "text": "من أسبوعين إلى ١٢ أسبوعًا", "sub": "تتحسن الدورة الدموية ووظيفة الرئتين"},
+    {"asset": "city_night", "at": 12.0, "caption_style": "outline",
+     "text": "من شهر إلى ٩ أشهر", "sub": "يقل السعال وضيق التنفس"},
+    {"asset": "crescent", "at": 5.0, "caption_style": "outline",
+     "text": "بعد سنة", "sub": "خطر مرض القلب التاجي نحو نصف خطر المدخّن"},
+    {"asset": "hand_cup", "at": 4.0, "caption_style": "outline",
+     "text": "تبغى تعرف كم يوم مرّ؟", "sub": "هذه مدد تقريبية وقد تختلف من شخص لآخر"},
+    {"asset": "counter", "crop": [0.035, 0.131, 0.965, 0.892], "caption_style": "band",
+     "text": "عدّ أيامك من أول يوم", "sub": "مثال توضيحي من صفحة المتجر"},
+    {"asset": "workbook", "crop": [0.041, 0.0, 1.0, 0.7845], "caption_style": "band",
+     "text": "ووقت الرغبة، تمرين اليوم", "sub": "تمارين يومية داخل التطبيق"},
+    {"asset": "milestones", "crop": [0.036, 0.128, 0.964, 0.8875], "caption_style": "band",
+     "text": "واحتفل بكل مرحلة توصلها", "sub": "التطبيق على آب ستور باشتراك، ومو علاج طبي"}
+  ],
+  "_claims": {
+    "slides 2-6": "WHO, «التبغ: الفوائد الصحية للإقلاع عن التدخين», https://www.who.int/ar/news-room/questions-and-answers/item/tobacco-health-benefits-of-smoking-cessation (re-read 11 Dec 2026): «في غضون 20 دقيقة، ينخفض معدل نبضات قلبك وضغط الدم لديك»؛ «بعد 12 ساعات، يتراجع مستوى أول أكسيد الكربون في دمك إلى مستواه العادي»؛ «بعد أسبوعين إلى 12 أسبوعا، تتحسّن دورتك الدموية وتزداد وظيفة رئتيك»؛ «بعد شهر واحد إلى 9 أشهر، يقل السعال وضيق التنفس»؛ «بعد سنة واحدة، يتراجع احتمال تعرضك لمرض القلب التاجي بمقدار النصف مقارنة بالشخص المدخن». These describe quitting smoking, not the app.",
+    "slide 7": "bridge question + approximate-timeline qualifier (ChatGPT H6); no health or app claim",
+    "slide 8": "live ar-SA 3.0.8 description «تتبّع المدة منذ توقفك»; demo counter on screenshot 01",
+    "slide 9": "live description «جرّب تمارين يومية عملية»; screenshot 07",
+    "slide 10": "live description «واحتفل بإنجازاتك»; subscription required since 3.0.7; not treatment",
+    "not used on purpose": "WHO 5/10/15-year items (stroke, cancers): heavier medical content, kept out of a marketing carousel"
+  },
+  "post_caption": "إعلان\nوش يتغير في جسمك بعد ما تترك الدخان؟ هذي المراحل من منظمة الصحة العالمية، وهي عن ترك التدخين نفسه، مو عن التطبيق.\nهذي مدد تقريبية بعد ترك الدخان. وتطبيق CleanStreak يحسب لك الأيام من يوم وقفت.\nاحفظ المنشور وارجع له وقت الرغبة.\nالشاشات أمثلة من صفحة المتجر.\nCleanStreak على آب ستور · يتطلب اشتراكًا · مو علاج طبي\nالمصدر: https://www.who.int/ar/news-room/questions-and-answers/item/tobacco-health-benefits-of-smoking-cessation\n#ترك_التدخين #الإقلاع_عن_التدخين",
+  "_tracking": {
+    "tiktok": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-ar-r3-stills-021&mt=8",
+    "instagram": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=ig-cs-ar-r3-stills-021&mt=8"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "cs-ar-r3-020",
+  "publish_variant": "cs-ar-r3-020-m1",
+  "strategy_id": "cs-s16",
+  "strategy_tags": {"hook": "self-recognition question", "format": "F1 video", "language": "ar-SA Gulf", "mode": "demo"},
+  "posts": [
+    {
+      "channel": "tiktok",
+      "account": "@cleanstreak8",
+      "scheduled_for": "2026-12-15T18:00:00Z",
+      "local_time": "Tue 15 Dec 21:00 Riyadh / 19:00 Brussels",
+      "tracking_link": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-ar-r3-020&mt=8",
+      "disclosure": "TikTok brand_organic (zernio_post default)"
+    },
+    {
+      "channel": "instagram_reels",
+      "account": "@cleanstreak.sobriety",
+      "scheduled_for": "2026-12-15T18:30:00Z",
+      "tracking_link": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=ig-cs-ar-r3-020&mt=8"
+    }
+  ],
+  "youtube_shorts": "skip: no CleanStreak channel on record",
+  "fallback_slot": "2026-12-17T18:00:00Z",
+  "caption": "إعلان\nكم مرة قلت: بكرة؟ إذا قررت توقف، العدّاد يحسب من يوم وقفت. وإذا جتك الرغبة، فيه تمرين تقدر تجرّبه.\nالشاشات في الفيديو أمثلة من صفحة المتجر.\nCleanStreak على آب ستور · يتطلب اشتراكًا · مو علاج طبي",
+  "hashtags": ["#ترك_التدخين", "#الإقلاع_عن_التدخين", "#عادات"],
+  "cover_ms": 300,
+  "_patch": "H6 applied 11 Dec 2026 (ext:cs:content-r3-020-021-commit-render-r2): line 1 'إعلان', 😅 and slogan removed, ChatGPT H6 body.",
+  "readout_48h": "2026-12-17T18:00:00Z: views, avg watch time, top countries (TikTok Studio); under 300 views => new hook in the same strategy (e.g. «آخر سيجارة… كم مرة؟»), never a repost",
+  "gates_before_posting": ["contact sheet PASS (crops, no cut cards, captions not over UI text)", "-m1 sound remix at about -14 LUFS", "caption has no free/مجان"]
+}

@@ -1,0 +1,108 @@
+{
+  "app": "cleanstreak",
+  "id": "cs-ar-r3-ba-019",
+  "kind": "carousel",
+  "lang": "ar",
+  "format": "F2",
+  "storyboard": "content/cleanstreak/cs-ar-r3-ba-019/storyboard3.json",
+  "storyboard_sha256": "9f359b962da72b260ab717ff26c934ad677e8966a32978aa87465f593f373ee2",
+  "renderer": "render3.py",
+  "renderer_version": "3.0",
+  "rendered_at_utc": "2026-12-11T07:44:04Z",
+  "rendered_from_branch": "operator/content-cs-ar-r3-020-021",
+  "assets": [
+    {
+      "name": "city_night",
+      "type": "video",
+      "source": "pixabay",
+      "title": "Nighttime cityscape",
+      "author": "Life-Of-Vids",
+      "url": "https://cdn.pixabay.com/video/2016/05/12/3134-166335905_large.mp4",
+      "page_url": "https://pixabay.com/videos/city-night-cityscape-skyline-3134/",
+      "licence": "Pixabay Content License",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "sha256": "9080c4bc0508c92124c07b0e3ab7e4da18be7325e6555344da8dda0d9332f2f6",
+      "width": 1920,
+      "height": 1080,
+      "duration_s": 54.054
+    },
+    {
+      "name": "milestones",
+      "type": "image",
+      "source": "app",
+      "title": "CleanStreak ar-SA App Store screenshot 03 (milestones, demo data)",
+      "author": "CleanStreak",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/d3/dc/6bd3dcfb-8978-eab8-b1be-5fc243b44ab9/2026-11-16-ar-SA-03-milestones.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "e3105d31a18cd21eeba9503026eaea28789b7468ea64a219fb5443c62e809887",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    }
+  ],
+  "post_caption": "كثيرون يعدّون أيام إقلاعهم في رؤوسهم، ثم تأتي رغبة قوية فيضيع العدّ.\nفي CleanStreak ترى المدة منذ توقفك، وكل إنجاز بلغته مع تاريخه، في مكان واحد. الصورة الثانية مثال توضيحي من صفحة المتجر.\nكم يومًا مضى على قرارك؟ اكتب الرقم في التعليقات 👇\nCleanStreak على App Store · يتطلب اشتراكًا · ليس علاجًا طبيًا\n#الإقلاع_عن_التدخين #ترك_التدخين #تحدي_الإقلاع #عادات",
+  "contact_sheet": "cleanstreak-cs-ar-r3-ba-019.contact.png",
+  "_tracking": {
+    "tiktok": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-ar-r3-ba-019&mt=8",
+    "instagram": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=ig-cs-ar-r3-ba-019&mt=8"
+  },
+  "variant": "before-after",
+  "slides": [
+    {
+      "slide": "slide-01.jpg",
+      "asset": "city_night",
+      "at_s": 5.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "قبل\nأعدّ الأيام في رأسي",
+      "sub": "ثم أضيع العدّ مع أول رغبة",
+      "px": 96,
+      "lines": [
+        "قبل",
+        "أعدّ الأيام في رأسي"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "ثم أضيع العدّ مع أول رغبة"
+        ]
+      }
+    },
+    {
+      "slide": "slide-02.jpg",
+      "asset": "milestones",
+      "at_s": 0.0,
+      "crop": [
+        0.036,
+        0.128,
+        0.964,
+        0.8875
+      ],
+      "caption_style": "band",
+      "text": "بعد\nكل يوم بلغته أمامي",
+      "sub": "مثال توضيحي من المتجر\nيتطلب اشتراكًا، وليس علاجًا طبيًا",
+      "px": 96,
+      "lines": [
+        "بعد",
+        "كل يوم بلغته أمامي"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "مثال توضيحي من المتجر",
+          "يتطلب اشتراكًا، وليس علاجًا طبيًا"
+        ]
+      }
+    }
+  ],
+  "fonts": [
+    "NotoSansArabic-Bold.ttf"
+  ]
+}

@@ -1,0 +1,273 @@
+{
+  "app": "cleanstreak",
+  "id": "cs-ar-r3-016",
+  "kind": "video",
+  "lang": "ar-SA",
+  "format": "F1",
+  "storyboard": "content/cleanstreak/cs-ar-r3-016/storyboard3.json",
+  "storyboard_sha256": "e60a261979717d6b7dfe46fddce8414a05df6d1d62bd4e386c95aedb00e358c5",
+  "renderer": "render3.py",
+  "renderer_version": "3.0",
+  "rendered_at_utc": "2026-12-11T07:42:50Z",
+  "rendered_from_branch": "operator/content-cs-ar-r3-020-021",
+  "assets": [
+    {
+      "name": "city_night",
+      "type": "video",
+      "source": "pixabay",
+      "title": "Nighttime cityscape with illuminated skyscrapers",
+      "author": "Life-Of-Vids",
+      "url": "https://cdn.pixabay.com/video/2016/05/12/3134-166335905_large.mp4",
+      "page_url": "https://pixabay.com/videos/city-night-cityscape-skyline-3134/",
+      "licence": "Pixabay Content License",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "sha256": "9080c4bc0508c92124c07b0e3ab7e4da18be7325e6555344da8dda0d9332f2f6",
+      "width": 1920,
+      "height": 1080,
+      "duration_s": 54.054
+    },
+    {
+      "name": "crescent",
+      "type": "video",
+      "source": "pixabay",
+      "title": "Crescent moon and moving clouds",
+      "author": "motionstock",
+      "url": "https://cdn.pixabay.com/video/2019/09/24/27186-362518474_large.mp4",
+      "page_url": "https://pixabay.com/videos/crescent-moon-cloud-night-sky-27186/",
+      "licence": "Pixabay Content License",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "sha256": "d2ea684c76e937c8b3000cf7e57e932ce0d5b56d1237a2e120c76eb6803d4e40",
+      "width": 3840,
+      "height": 2160,
+      "duration_s": 10.0
+    },
+    {
+      "name": "counter",
+      "type": "image",
+      "source": "app",
+      "title": "CleanStreak ar-SA App Store screenshot 01 (progress counter, demo data)",
+      "author": "CleanStreak",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/ab/95/8dab9504-1169-fe51-2893-7a893eee8051/2026-11-16-ar-SA-01-progress.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "2df1a08b9bc9f545a2dc4c74ec89b7dc524609e7aa3691867466127028237d52",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "milestones",
+      "type": "image",
+      "source": "app",
+      "title": "CleanStreak ar-SA App Store screenshot 03 (milestones, demo data)",
+      "author": "CleanStreak",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/d3/dc/6bd3dcfb-8978-eab8-b1be-5fc243b44ab9/2026-11-16-ar-SA-03-milestones.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "e3105d31a18cd21eeba9503026eaea28789b7468ea64a219fb5443c62e809887",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "books",
+      "type": "image",
+      "source": "app",
+      "title": "CleanStreak ar-SA App Store screenshot 04 (books library, demo data)",
+      "author": "CleanStreak",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/13/2c/65132c84-e694-3dae-fec1-2849ab2b1b06/2026-11-16-ar-SA-04-books.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "64fbca89ba097a54a203955b0d6a537a43c66d41f1bb192724e7b78f5ab296dd",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    }
+  ],
+  "post_caption": "أول أسبوع بدون دخان يمكن يكون أصعب أسبوع.\n٣ أشياء جرّبها: خلّ العداد يحسب أيامك، احتفل بإنجازاتك يوم بيوم، وإذا جات الرغبة افتح كتاب من مكتبة التطبيق.\nالشاشات مثال توضيحي من صفحة المتجر.\nCleanStreak على App Store · يتطلب اشتراكًا · مو علاج طبي\nوأنت، كم يوم صار لك؟ علّمنا بالتعليقات\n#بدون_دخان #ترك_التدخين #الإقلاع_عن_التدخين #السعودية",
+  "contact_sheet": "cleanstreak-cs-ar-r3-016.contact.png",
+  "_tracking": {
+    "tiktok": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-ar-r3-016&mt=8",
+    "instagram": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=ig-cs-ar-r3-016&mt=8"
+  },
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_s": 14.2,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "size_bytes": 3773327,
+    "crf": 20,
+    "integrated_lufs": -14.0
+  },
+  "sound": {
+    "source": "wikimedia-cc0",
+    "title": "bee-hive-pad-master (100 Ambient Atmospheric Soundtracks, Straylight Drones Collection)",
+    "author": "John Bartmann",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/John_Bartmann_-_bee-hive-pad-master_%28audio%29.ogg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:John_Bartmann_-_bee-hive-pad-master_(audio).ogg",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "start": 20.0,
+    "sha256": "d09c38977a5a28873d1adbd5a5fadd6fee37b6abf5cc64ac29ea16d2f7763c2f",
+    "source_integrated_lufs": -10.3,
+    "source_true_peak_dbtp": -1.39,
+    "target_lufs": -14.0
+  },
+  "shots": [
+    {
+      "asset": "city_night",
+      "duration_s": 2.2,
+      "start_s": 3.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "push_in": 0.04,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "أول أسبوع بدون دخان؟",
+          "at": 0.0,
+          "until": 1.2,
+          "pop": "words",
+          "px": 92,
+          "lines": [
+            "أول أسبوع بدون",
+            "دخان؟"
+          ]
+        },
+        {
+          "text": "٣ أشياء تساعدك",
+          "at": 1.2,
+          "until": 2.2,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "٣ أشياء تساعدك"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "counter",
+      "duration_s": 2.6,
+      "start_s": 0.0,
+      "crop": [
+        0.035,
+        0.131,
+        0.965,
+        0.892
+      ],
+      "push_in": 0.04,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "١ خلّ العداد يحسب أيامك\nمثال توضيحي",
+          "at": 0.0,
+          "until": 2.6,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "١ خلّ العداد يحسب",
+            "أيامك",
+            "مثال توضيحي"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "milestones",
+      "duration_s": 2.6,
+      "start_s": 0.0,
+      "crop": [
+        0.036,
+        0.128,
+        0.964,
+        0.8875
+      ],
+      "push_in": 0.04,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "٢ احتفل بإنجازاتك يوم بيوم",
+          "at": 0.0,
+          "until": 2.6,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "٢ احتفل بإنجازاتك يوم",
+            "بيوم"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "crescent",
+      "duration_s": 2.0,
+      "start_s": 2.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "push_in": 0.04,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "والرغبة إذا جات؟",
+          "at": 0.0,
+          "until": 2.0,
+          "pop": "words",
+          "px": 92,
+          "lines": [
+            "والرغبة إذا جات؟"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "books",
+      "duration_s": 2.6,
+      "start_s": 0.0,
+      "crop": [
+        0.0014,
+        0.0,
+        0.9986,
+        0.8158
+      ],
+      "push_in": 0.04,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "٣ افتح كتاب من المكتبة",
+          "at": 0.0,
+          "until": 2.6,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "٣ افتح كتاب من",
+            "المكتبة"
+          ]
+        }
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "CleanStreak",
+    "store_line": "يتطلب اشتراكًا عبر\nApp Store",
+    "url_line": "ليس علاجًا طبيًا",
+    "duration": 2.2
+  },
+  "site_url": "https://kokolabs-dev.github.io/media/cleanstreak/cs-ar-r3-016.mp4",
+  "fonts": [
+    "NotoSansArabic-Bold.ttf",
+    "NotoSans-Bold.ttf"
+  ]
+}

@@ -5,10 +5,10 @@
   "lang": "ar-SA",
   "format": "F1",
   "storyboard": "content/cleanstreak/cs-ar-r3-016/storyboard3.json",
-  "storyboard_sha256": "e60a261979717d6b7dfe46fddce8414a05df6d1d62bd4e386c95aedb00e358c5",
+  "storyboard_sha256": "6c1ddb6892b520fda127c383d9600a4134eac6c4f805bd9a8cc2c3c0ff95e4cd",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-10T20:22:25Z",
+  "rendered_at_utc": "2026-12-11T07:36:22Z",
   "rendered_from_branch": "operator/content-cs-ar-r3-016-019",
   "assets": [
     {
@@ -51,7 +51,7 @@
       "page_url": "https://apps.apple.com/sa/app/id6759622418",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "cd5dffd9885a9b905afadbb748fd970718acae016f6486b52d4b8f7bfd3bc19b",
+      "sha256": "2df1a08b9bc9f545a2dc4c74ec89b7dc524609e7aa3691867466127028237d52",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -66,7 +66,7 @@
       "page_url": "https://apps.apple.com/sa/app/id6759622418",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "a2b74d3ea953b65d33521f5dd665e3354839663ce09a847c020bef50f2427c56",
+      "sha256": "e3105d31a18cd21eeba9503026eaea28789b7468ea64a219fb5443c62e809887",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -81,13 +81,13 @@
       "page_url": "https://apps.apple.com/sa/app/id6759622418",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "46402ad58ff7f13aa5040cd8c1d19d70a4da8ab96184c4ca87a8aff782bbc0f7",
+      "sha256": "64fbca89ba097a54a203955b0d6a537a43c66d41f1bb192724e7b78f5ab296dd",
       "width": 1287,
       "height": 2796,
       "duration_s": null
     }
   ],
-  "post_caption": "أول أسبوع بدون دخان يمكن يكون أصعب أسبوع.\n٣ أشياء جرّبها: خلّ العداد يحسب أيامك، احتفل بإنجازاتك يوم بيوم، وإذا جات الرغبة افتح كتاب من مكتبة التطبيق.\nالشاشات مثال توضيحي من صفحة المتجر.\nCleanStreak على App Store · يتطلب اشتراكًا · مو علاج طبي\nوأنت، كم يوم صار لك؟ علّمنا بالتعليقات\n#بدون_دخان #ترك_التدخين #الإقلاع_عن_التدخين #السعودية",
+  "post_caption": "إعلان\n٣ أشياء تساعدك تترك الدخان:\n١. خلّ العداد يحسب أيامك\n٢. احتفل بكل يوم يمرّ\n٣. جرّب تقرا شوي من مكتبة التطبيق\nالشاشات بيانات تجريبية من صفحة التطبيق في المتجر.\nCleanStreak\nعلى آب ستور · يتطلب اشتراكًا · مو علاج طبي\nأي خطوة من الثلاث تفرق أكثر برأيك؟\n#بدون_دخان #ترك_التدخين #الإقلاع_عن_التدخين",
   "contact_sheet": "cleanstreak-cs-ar-r3-016.contact.png",
   "_tracking": {
     "tiktok": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-ar-r3-016&mt=8",
@@ -97,10 +97,10 @@
     "width": 1080,
     "height": 1920,
     "fps": 30,
-    "duration_s": 14.2,
+    "duration_s": 16.1,
     "video_codec": "h264",
     "audio_codec": "aac",
-    "size_bytes": 3773327,
+    "size_bytes": 4731112,
     "crf": 20,
     "integrated_lufs": -14.0
   },
@@ -113,14 +113,14 @@
     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
     "start": 20.0,
     "sha256": "d09c38977a5a28873d1adbd5a5fadd6fee37b6abf5cc64ac29ea16d2f7763c2f",
-    "source_integrated_lufs": -10.3,
-    "source_true_peak_dbtp": -1.39,
+    "source_integrated_lufs": -10.2,
+    "source_true_peak_dbtp": -0.61,
     "target_lufs": -14.0
   },
   "shots": [
     {
       "asset": "city_night",
-      "duration_s": 2.2,
+      "duration_s": 2.6,
       "start_s": 3.0,
       "crop": [
         0.0,
@@ -132,24 +132,24 @@
       "caption_style": "outline",
       "captions": [
         {
-          "text": "أول أسبوع بدون دخان؟",
+          "text": "٣ أشياء تساعدك تترك الدخان",
           "at": 0.0,
-          "until": 1.2,
-          "pop": "words",
-          "px": 92,
-          "lines": [
-            "أول أسبوع بدون",
-            "دخان؟"
-          ]
-        },
-        {
-          "text": "٣ أشياء تساعدك",
-          "at": 1.2,
-          "until": 2.2,
+          "until": 1.6,
           "pop": "none",
           "px": 92,
           "lines": [
-            "٣ أشياء تساعدك"
+            "٣ أشياء تساعدك",
+            "تترك الدخان"
+          ]
+        },
+        {
+          "text": "جرّبها من اليوم",
+          "at": 1.6,
+          "until": 2.6,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "جرّبها من اليوم"
           ]
         }
       ]
@@ -168,22 +168,47 @@
       "caption_style": "band",
       "captions": [
         {
-          "text": "١ خلّ العداد يحسب أيامك\nمثال توضيحي",
+          "text": "١. خلّ العداد يحسب أيامك\nبيانات تجريبية",
           "at": 0.0,
           "until": 2.6,
           "pop": "none",
           "px": 92,
           "lines": [
-            "١ خلّ العداد يحسب",
+            "١. خلّ العداد يحسب",
             "أيامك",
-            "مثال توضيحي"
+            "بيانات تجريبية"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "city_night",
+      "duration_s": 1.5,
+      "start_s": 8.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "push_in": 0.04,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "٢. احتفل بكل يوم يمرّ",
+          "at": 0.0,
+          "until": 1.5,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "٢. احتفل بكل يوم يمرّ"
           ]
         }
       ]
     },
     {
       "asset": "milestones",
-      "duration_s": 2.6,
+      "duration_s": 2.2,
       "start_s": 0.0,
       "crop": [
         0.036,
@@ -193,19 +218,7 @@
       ],
       "push_in": 0.04,
       "caption_style": "band",
-      "captions": [
-        {
-          "text": "٢ احتفل بإنجازاتك يوم بيوم",
-          "at": 0.0,
-          "until": 2.6,
-          "pop": "none",
-          "px": 92,
-          "lines": [
-            "٢ احتفل بإنجازاتك يوم",
-            "بيوم"
-          ]
-        }
-      ]
+      "captions": []
     },
     {
       "asset": "crescent",
@@ -221,20 +234,20 @@
       "caption_style": "outline",
       "captions": [
         {
-          "text": "والرغبة إذا جات؟",
+          "text": "جتك الرغبة؟",
           "at": 0.0,
           "until": 2.0,
           "pop": "words",
           "px": 92,
           "lines": [
-            "والرغبة إذا جات؟"
+            "جتك الرغبة؟"
           ]
         }
       ]
     },
     {
       "asset": "books",
-      "duration_s": 2.6,
+      "duration_s": 3.0,
       "start_s": 0.0,
       "crop": [
         0.0014,
@@ -246,14 +259,14 @@
       "caption_style": "band",
       "captions": [
         {
-          "text": "٣ افتح كتاب من المكتبة",
+          "text": "٣. جرّب تقرا شوي من مكتبة التطبيق",
           "at": 0.0,
-          "until": 2.6,
+          "until": 2.5,
           "pop": "none",
           "px": 92,
           "lines": [
-            "٣ افتح كتاب من",
-            "المكتبة"
+            "٣. جرّب تقرا شوي من",
+            "مكتبة التطبيق"
           ]
         }
       ]
@@ -261,8 +274,8 @@
   ],
   "end_card": {
     "app_name": "CleanStreak",
-    "store_line": "يتطلب اشتراكًا عبر\nApp Store",
-    "url_line": "ليس علاجًا طبيًا",
+    "store_line": "على آب ستور باشتراك",
+    "url_line": "مو علاج طبي",
     "duration": 2.2
   },
   "site_url": "https://kokolabs-dev.github.io/media/cleanstreak/cs-ar-r3-016.mp4",

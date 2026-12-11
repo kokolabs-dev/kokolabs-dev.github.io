@@ -6,7 +6,7 @@
   "lang": "ar",
   "format": "F4 text hook + app demo",
   "arabic_font": "sans",
-  "notes": "Written by mm:marketing:2026-12-10-h12; committed by ext:mm:content-commit-render:ar-r6-h12:2026-12-10; ChatGPT batch F (10 Dec ~18:30) applied by ext:mm:content-chatgpt-fixes-ar-r6:2026-12-10 (NOT rendered, NOT reviewed yet). F2: hook scored 4/10, now «ما عادتكم بعد العشاء في الشتاء؟» from 0.0 s with word pops (5 tokens = 0.75 s). F4: «ممارسة شخصية» dropped everywhere (it implies a custom-habit feature), so the personal-practice screen and its shot were removed; captions use neutral plural address like the hook. The id keeps the word 'practice' only so render-shorts re-renders the same id. 12.8 s: 2.4 s hook (rain on a night window) + 3 real app screens + 2.4 s end card. Opening shot varied on purpose: rain window, not the minaret stock all 11 Dec videos open on. Neutral MSA. Hook stock: Pixabay 11722 (2017, no AI label re-checked 10 Dec), start 0.0, 2.4 s used; its duration is not shown on the page, so the render itself is the length check (render3 refuses a trim past the clip end). App screens: live App Store ar screenshots v1.0.4. Crop [0.10,0.27,0.90,0.98] proven on insights/companion only: REVIEWER check prayer-times for headline remnants and status-bar clock, adjust y0 if needed. No app-blocking claim, no 'free'. Sound: Pixabay Music 'Vocal Mmms' (genre Vocal, 3:37, no AI label, re-read 10 Dec), start 20.0 (r4 Ramadan used 70.0). render3 embeds one bed only; SFX on cuts are REQUIRED before posting: coordinator adds them as the -m1 remix at the times in _sfx_cues (same tap/whoosh/chime Pixabay files as the 10 Dec -m1 remixes). Do not post the render without the -m1 SFX pass.",
+  "notes": "Written by mm:marketing:2026-12-10-h12; committed by ext:mm:content-commit-render:ar-r6-h12:2026-12-10; ChatGPT batch F applied by ext:mm:content-chatgpt-fixes-ar-r6:2026-12-10. r6 render scored 5-7/10 in ChatGPT pre-posting batch H (11 Dec, piece A) and was NOT posted. Batch H fixes applied by ext:mm:content-chatgpt-fixes-ar-r6-h:2026-12-11 (coordinator decisions): hook is now one caption without word pops over the rain window «بعد صلاة العشاء، هل تسجّلون صلاتكم؟»; the prayer-times shot is DROPPED (its demo times 07:00/14:00 look wrong to viewers); the cut goes straight from the hook to the prayer log/calendar screen (store screenshot 06 'insights', the same screen the carousel uses for «راجع أيامك في التقويم»); the cat shot stays; end card «مشمش» / «مشمش باشتراك برو على آب ستور وجوجل بلاي». Asset app_prayer_times_ar removed (every declared asset must be used). New length 10.2 s: 2.4 s hook + 3.0 s log screen + 2.4 s cat + 2.4 s end card. The id keeps 'practice' only so render-shorts re-renders the same id. Hook stock: Pixabay 11722 (2017, no AI label re-checked 10 Dec), start 0.0, 2.4 s used; duration not shown on the page, so the render itself is the length check. App screens: live App Store ar screenshots v1.0.4; crop [0.10,0.27,0.90,0.98] proven on insights/companion. No app-blocking claim, no 'free'. Sound: Pixabay Music 'Vocal Mmms' unchanged, start 20.0. render3 embeds one bed only; SFX on cuts are REQUIRED before posting: coordinator adds them as the -m1 remix at the (updated) times in _sfx_cues. Do not post the render without the -m1 SFX pass and a new >= 8/10 pre-posting score.",
   "assets": {
     "rain_window": {
       "type": "video",
@@ -18,12 +18,6 @@
       "author": "Iconikmg",
       "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
       "notes": "Page re-read 10 Dec 2026: published 30 Aug 2017, 1920x1080 MP4, no AI label; duration not shown on the page."
-    },
-    "app_prayer_times_ar": {
-      "type": "image",
-      "source": "app",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/36/87/82/3687829c-573e-473e-b407-1eaafa1f1d59/MM-baseline-ar-iphone-01-prayer-times.png/1290x2796bb.jpg",
-      "page_url": "https://apps.apple.com/sa/app/id6788795610"
     },
     "app_insights_ar": {
       "type": "image",
@@ -41,18 +35,16 @@
   "shots": [
     {"asset": "rain_window", "start": 0.0, "duration": 2.4, "push_in": 0.06, "caption_style": "outline",
      "captions": [
-       {"text": "ما عادتكم بعد العشاء في الشتاء؟", "at": 0.0, "until": 2.4, "pop": "words"}
+       {"text": "بعد صلاة العشاء، هل تسجّلون صلاتكم؟", "at": 0.0, "until": 2.4}
      ]},
-    {"asset": "app_prayer_times_ar", "duration": 3.0, "crop": [0.10, 0.27, 0.90, 0.98], "push_in": 0.03, "caption_style": "band",
-     "captions": [{"text": "مواقيت صلاتكم حسب موقعكم", "at": 0.0, "until": 3.0}]},
-    {"asset": "app_insights_ar", "duration": 2.6, "crop": [0.10, 0.27, 0.90, 0.98], "push_in": 0.05, "caption_style": "band",
-     "captions": [{"text": "سجّلوا صلواتكم وراجعوا أيامكم", "at": 0.0, "until": 2.6}]},
+    {"asset": "app_insights_ar", "duration": 3.0, "crop": [0.10, 0.27, 0.90, 0.98], "push_in": 0.05, "caption_style": "band",
+     "captions": [{"text": "يمكنكم مراجعة صلواتكم في التقويم", "at": 0.0, "until": 3.0}]},
     {"asset": "app_companion_ar", "duration": 2.4, "crop": [0.10, 0.27, 0.90, 0.98], "push_in": 0.04, "caption_style": "band",
      "captions": [{"text": "ومعكم قطّ لطيف", "at": 0.0, "until": 2.4}]}
   ],
   "end_card": {
     "app_name": "مشمش",
-    "store_line": "فيه اشتراك يتجدّد تلقائيًا\nمتوفّر على آب ستور وجوجل بلاي",
+    "store_line": "مشمش باشتراك برو على آب ستور وجوجل بلاي",
     "url_line": "",
     "duration": 2.4
   },
@@ -64,20 +56,19 @@
     "title": "Vocal Mmms",
     "author": "andrewfai",
     "start": 20.0,
-    "notes": "Pixabay Content License. Page re-read 10 Dec 2026: Pixabay Music, genre Vocal, 3:37, no AI label, 'serene and spiritual ambient vocal track' (melodic humming, a music track, not a drone/pad). SFX on cuts added in the -m1 remix (see _sfx_cues)."
+    "notes": "Pixabay Content License. Page re-read 10 Dec 2026: Pixabay Music, genre Vocal, 3:37, no AI label, 'serene and spiritual ambient vocal track'. Kept unchanged on 11 Dec (batch H decision). SFX on cuts added in the -m1 remix (see _sfx_cues)."
   },
   "_sfx_cues": [
-    {"t": 0.0, "sfx": "soft pop", "why": "hook caption appears"},
-    {"t": 2.4, "sfx": "whoosh", "why": "cut stock -> prayer-times screen"},
-    {"t": 5.4, "sfx": "UI tap", "why": "cut -> insights screen"},
-    {"t": 8.0, "sfx": "cat meow (short, quiet) or pop", "why": "cut -> companion screen"},
-    {"t": 10.4, "sfx": "success chime", "why": "end card"}
+    {"t": 0.0, "sfx": "soft rain-friendly pop (quiet)", "why": "hook caption appears (single caption, no word pops)"},
+    {"t": 2.4, "sfx": "whoosh", "why": "cut stock -> prayer log / calendar screen"},
+    {"t": 5.4, "sfx": "cat meow (short, quiet) or pop", "why": "cut -> companion (cat) screen"},
+    {"t": 7.8, "sfx": "success chime", "why": "end card"}
   ],
-  "post_caption": "في ليالي الشتاء، ما عادتكم بعد العشاء؟\nفي مشمش تجدون الأذكار ومواقيت الصلاة، ويمكنكم تسجيل صلواتكم. اشتراك مشمش برو يتجدّد تلقائيًا.\n\nمشمش على آب ستور وجوجل بلاي\n\n#مواقيت_الصلاة #الصلاة #الأذكار #تذكير #الشتاء",
+  "post_caption": "بعد صلاة العشاء، هل تسجّلون صلاتكم؟\nفي مشمش تسجّلون صلواتكم وتراجعونها في التقويم، ومعكم قطّ لطيف. يتطلّب استخدام مشمش اشتراك برو، ويتجدّد الاشتراك تلقائيًا.\n\nمشمش على آب ستور وجوجل بلاي\n\n#الصلاة #تسجيل_الصلاة #الأذكار #تذكير #الشتاء",
   "_tracking": {
     "account": {"tiktok": "@mishmish548", "instagram": "@mishmish.app.team", "youtube": "none (no MishMish channel)"},
     "strategy": "S-mm-ar-F4-scenehook-practice-msa",
-    "strategy_tags": {"hook": "direct question to the viewer over a mood scene (no number)", "format": "F4 video 12.8 s", "language": "ar-MSA", "mode": "demo", "angle": "after-Isha winter routine (adhkar, prayer times, logging)"},
+    "strategy_tags": {"hook": "direct question to the viewer over a mood scene (no number, no word pops)", "format": "F4 video 10.2 s", "language": "ar-MSA", "mode": "demo", "angle": "after-Isha: log your prayer, review it in the calendar"},
     "tiktok": {
       "ct": "tiktok-mm-ar-r6-f4-practice-rain-001",
       "app_store": "https://apps.apple.com/sa/app/id6788795610?ct=tiktok-mm-ar-r6-f4-practice-rain-001",
@@ -88,13 +79,11 @@
       "app_store": "https://apps.apple.com/sa/app/id6788795610?ct=ig-mm-ar-r6-f4-practice-rain-001",
       "play": "https://play.google.com/store/apps/details?id=com.sahar.app&utm_source=instagram&utm_medium=social&utm_campaign=mm-ar-r6-f4-practice-rain-001"
     },
-    "slot_utc": {"tiktok": "2026-12-12T16:30:00Z", "instagram_reel": "2026-12-12T17:00:00Z", "fallback": "2026-12-14 same times"}
+    "slot_utc": {"tiktok": "2026-12-12T16:30:00Z", "instagram_reel": "2026-12-12T17:00:00Z", "fallback": "2026-12-14 same times", "gate": "only after the re-render, the -m1 SFX remix and a new pre-posting score >= 8/10"}
   },
   "_claims": [
-    {"text": "مواقيت صلاتكم حسب موقعكم", "source": "itunes lookup id 6788795610 country=sa lang=ar (live v1.0.4, released 2026-11-04), re-read 10 Dec 2026: times based on location and chosen calculation method"},
-    {"text": "سجّلوا صلواتكم وراجعوا أيامكم / يمكنكم تسجيل صلواتكم", "source": "same description: prayer logging, calendar and history"},
+    {"text": "هل تسجّلون صلاتكم؟ / يمكنكم مراجعة صلواتكم في التقويم / تسجّلون صلواتكم وتراجعونها في التقويم", "source": "itunes lookup id 6788795610 country=sa lang=ar (live v1.0.4, released 2026-11-04), re-read 10 Dec 2026: prayer logging, calendar and history"},
     {"text": "ومعكم قطّ لطيف", "source": "same description sentence «وبجانبك قط لطيف»"},
-    {"text": "تجدون الأذكار", "source": "same description: curated adhkar and duas with references and a counter; guided adhkar in the free-tier list"},
-    {"text": "فيه اشتراك يتجدّد تلقائيًا / اشتراك مشمش برو يتجدّد تلقائيًا", "source": "same description: Pro renews automatically. ChatGPT F4's «اختياري» NOT used: the listing says optional, but the live iOS 1.0.4 shipped with HARD_PAYWALL_ENABLED=true (OPERATOR_LOG 8 Dec) and soft-paywall 1.0.20 (46) was still in review on 10 Dec. Brief: never say free"}
+    {"text": "يتطلّب استخدام مشمش اشتراك برو، ويتجدّد الاشتراك تلقائيًا / مشمش باشتراك برو", "source": "coordinator decision 11 Dec: the live build still has a required paywall (iOS 1.0.4 shipped with HARD_PAYWALL_ENABLED=true, OPERATOR_LOG 8 Dec); the listing says Pro renews automatically. Never say free."}
   ]
 }

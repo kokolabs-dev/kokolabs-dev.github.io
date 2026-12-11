@@ -7,29 +7,34 @@
   "lang": "ar",
   "format": "F3 10-slide story/list",
   "arabic_font": "sans",
-  "notes": "Written by mm:marketing:2026-12-10-h12; committed and hand-validated against render3 rules by ext:mm:content-commit-render:ar-r6-h12:2026-12-10 (NOT rendered, NOT reviewed yet). Audience = what TikTok serves @mishmish548 (FR/BE/NL/Maghreb diaspora, 92% women, 25-34; research tiktok-audience-2026-12-09): praying at work in Europe in winter, neutral MSA. Opening shot = rain on a night window (Pixabay 11722), not the minaret stock used by the 11 Dec videos. Commit changes: (1) Pixabay 11722 duration is NOT shown on its page (re-read 10 Dec) and could not be confirmed, so the stock frame times were moved from 1.0-5.0 s to 0.2-2.2 s (distinct frames 0.4 s apart; the video storyboard already needs >= 2.4 s of this clip). (2) Slide 7 headline was «٥. دقائق بلا إشعارات», which over the app's focus screen reads as a notification-silencing feature the live listing does not claim; now user advice «٥. ضع الهاتف جانبًا», the sub keeps the listed claim. App screens = live App Store ar screenshots (v1.0.4); crop [0.10,0.27,0.90,0.98] proven only on insights/companion: REVIEWER: check no store headline, device frame or status-bar clock on slides 3, 7, 9, 10 and adjust y0 if needed. Nothing about app blocking is claimed. ChatGPT batch F (10 Dec ~18:30) applied by ext:mm:content-chatgpt-fixes-ar-r6:2026-12-10: F3 neutral address on slides 1, 4, 6; F1 whole-screen rewrites of slides 3, 5, 7, 8, 10 (subs dropped on 3, 5, 8; slide 4's sub dropped too because it repeated «استراحة»; slide 7 keeps a 3-word sub «من إعدادات الهاتف» so the DND tip does not read as an app feature); slide 10 keeps «فيه اشتراك يتجدّد تلقائيًا» without «اختياري» (live build not yet the soft paywall). Post caption: neutral plural imperative, 'Pro' written in Arabic script. NOT rendered yet.",
+  "notes": "Written by mm:marketing:2026-12-10-h12; committed by ext:mm:content-commit-render:ar-r6-h12:2026-12-10; ChatGPT batch F applied by ext:mm:content-chatgpt-fixes-ar-r6:2026-12-10. r6 render scored 6-8/10 in ChatGPT pre-posting batch H (11 Dec, piece B) and was NOT posted. Batch H fixes applied by ext:mm:content-chatgpt-fixes-ar-r6-h:2026-12-11 (coordinator decisions): (1) old slides 1 and 2 merged into one opener «٧ أفكار حتى لا تفوتك الصلاة في العمل» / «الظهر والعصر في وقت الدوام». (2) render3 requires exactly 10 slides for a story carousel, so the freed slot became slide 9, a comment/save prompt on stock «وأنت، ما الفكرة الثامنة؟» / «احفظ القائمة ليوم الإثنين» (no product claim; worker decision, flagged for the coordinator). (3) The night rain photo is replaced on every text slide by two DAYTIME Pixabay office photos, varied across slides: office_meeting_room (Pixabay 2181916, empty conference room with large windows) and office_open_plan (Pixabay 5211510, empty open-plan office, daylight). Both were looked at on 11 Dec: no people, no logos, no AI label. office_open_plan is always cropped to its right third [0.684,0,1,1] (9:16 at full height) to keep out a small boxed label near the centre and the framed posters on the left. office_meeting_room uses centre / left / right crops for variety. Both files are the public _1280 CDN size (1280x853 and 1280x720), so render3 upscales them ~2.25x / ~2.67x to 1920 px tall: REVIEWER check softness on the contact sheet. (4) Tip 5 moved OFF the app focus screen to stock: «٥. ضع الهاتف جانبًا», no sub; asset app_focus_ar removed. (5) Tips 1 and 7 stay on their app screens; last slide stays the cat room. Singular address on slides. REVIEWER: slide 2 still shows the store prayer-times screenshot whose demo times (07:00/14:00) were judged wrong-looking in the video; kept here by coordinator decision (tip 1 stays on its app screen). Crop [0.10,0.27,0.90,0.98] proven only on insights/companion: check no store headline, device frame or status-bar clock on slides 2, 8, 10.",
   "assets": {
-    "rain_window": {
-      "type": "video",
+    "office_meeting_room": {
+      "type": "image",
       "source": "pixabay",
-      "url": "https://cdn.pixabay.com/video/2017/08/30/11722-231759069_large.mp4",
-      "page_url": "https://pixabay.com/videos/rain-raindrop-window-glass-water-11722/",
+      "url": "https://cdn.pixabay.com/photo/2017/03/28/12/06/chairs-2181916_1280.jpg",
+      "page_url": "https://pixabay.com/photos/chairs-empty-office-room-table-2181916/",
       "licence_url": "https://pixabay.com/service/license-summary/",
-      "title": "Rain, Raindrop, Window, Glass, Water",
-      "author": "Iconikmg",
+      "title": "Modern conference room (Chairs, Empty, Office, Room, Table)",
+      "author": "Pexels",
       "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
-      "notes": "Page re-read 10 Dec 2026: published 30 Aug 2017, 1920x1080 MP4, no AI label, tags rain/window/night/bokeh; duration not shown on the page."
+      "notes": "Page read 11 Dec 2026: uploaded 28 Mar 2017, 5695x3797, Canon EOS 5D Mark III, no AI label. The 1280 px file was looked at: empty white conference table, black chairs, three large windows onto brick buildings in daylight, plant and white cabinet on the right; no people, no logos, no readable signs."
+    },
+    "office_open_plan": {
+      "type": "image",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/photo/2020/05/23/21/22/office-5211510_1280.jpg",
+      "page_url": "https://pixabay.com/photos/office-workplace-desk-work-5211510/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "title": "Modern empty office (Office, Workplace, Desk, Work, Empty)",
+      "author": "derschoeneali",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "notes": "Page read 11 Dec 2026: 4608x2592, Panasonic DMC-GH4, no AI label. The 1280 px file was looked at: empty open-plan office in daylight, rows of desks with switched-off monitors, chairs, plants, tall windows with curtains; no people. Always cropped to [0.684,0,1,1]: excludes a small boxed label and a sticky note near the centre and two framed posters on the left wall."
     },
     "app_prayer_times_ar": {
       "type": "image",
       "source": "app",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/36/87/82/3687829c-573e-473e-b407-1eaafa1f1d59/MM-baseline-ar-iphone-01-prayer-times.png/1290x2796bb.jpg",
-      "page_url": "https://apps.apple.com/sa/app/id6788795610"
-    },
-    "app_focus_ar": {
-      "type": "image",
-      "source": "app",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/79/fe/70/79fe70a7-4f31-0641-1065-d433c7286db4/MM-baseline-ar-iphone-02-focus.png/1290x2796bb.jpg",
       "page_url": "https://apps.apple.com/sa/app/id6788795610"
     },
     "app_insights_ar": {
@@ -46,22 +51,22 @@
     }
   },
   "slides": [
-    {"asset": "rain_window", "at": 0.2, "text": "حين يدخل وقت الصلاة أثناء العمل", "sub": "الظهر والعصر في وقت الدوام", "caption_style": "outline"},
-    {"asset": "rain_window", "at": 0.6, "text": "٧ أفكار حتى لا تفوتك الصلاة", "caption_style": "outline"},
+    {"asset": "office_open_plan", "crop": [0.684, 0.0, 1.0, 1.0], "text": "٧ أفكار حتى لا تفوتك الصلاة في العمل", "sub": "الظهر والعصر في وقت الدوام", "caption_style": "outline"},
     {"asset": "app_prayer_times_ar", "crop": [0.10, 0.27, 0.90, 0.98], "text": "١. مواقيت اليوم بنظرة صباحية", "caption_style": "band"},
-    {"asset": "rain_window", "at": 1.0, "text": "٢. استراحة للصلاة في جدول العمل", "caption_style": "outline"},
-    {"asset": "rain_window", "at": 1.4, "text": "٣. سجادة خفيفة تُطوى في الحقيبة", "caption_style": "outline"},
-    {"asset": "rain_window", "at": 1.8, "text": "٤. هل في المكتب مكان هادئ للصلاة؟", "sub": "غرفة اجتماعات فارغة تكفي أحيانًا", "caption_style": "outline"},
-    {"asset": "app_focus_ar", "crop": [0.10, 0.27, 0.90, 0.98], "text": "٥. وضع عدم الإزعاج وقت الصلاة", "sub": "من إعدادات الهاتف", "caption_style": "band"},
-    {"asset": "rain_window", "at": 2.2, "text": "٦. مراجعة وقت المغرب قبل مغادرة العمل", "caption_style": "outline"},
+    {"asset": "office_meeting_room", "crop": [0.0, 0.0, 0.375, 1.0], "text": "٢. استراحة للصلاة في جدول العمل", "caption_style": "outline"},
+    {"asset": "office_meeting_room", "crop": [0.625, 0.0, 1.0, 1.0], "text": "٣. سجادة خفيفة تُطوى في الحقيبة", "caption_style": "outline"},
+    {"asset": "office_meeting_room", "text": "٤. هل في المكتب مكان هادئ للصلاة؟", "sub": "غرفة اجتماعات فارغة تكفي أحيانًا", "caption_style": "outline"},
+    {"asset": "office_open_plan", "crop": [0.684, 0.0, 1.0, 1.0], "text": "٥. ضع الهاتف جانبًا", "caption_style": "outline"},
+    {"asset": "office_meeting_room", "crop": [0.0, 0.0, 0.375, 1.0], "text": "٦. مراجعة وقت المغرب قبل مغادرة العمل", "caption_style": "outline"},
     {"asset": "app_insights_ar", "crop": [0.10, 0.27, 0.90, 0.98], "text": "٧. سجّل صلاتك بعدها", "sub": "وراجع أيامك في التقويم", "caption_style": "band"},
-    {"asset": "app_companion_ar", "crop": [0.10, 0.27, 0.90, 0.98], "text": "مشمش للصلاة والأذكار", "sub": "فيه اشتراك يتجدّد تلقائيًا", "caption_style": "band"}
+    {"asset": "office_meeting_room", "crop": [0.625, 0.0, 1.0, 1.0], "text": "وأنت، ما الفكرة الثامنة؟", "sub": "احفظ القائمة ليوم الإثنين", "caption_style": "outline"},
+    {"asset": "app_companion_ar", "crop": [0.10, 0.27, 0.90, 0.98], "text": "مشمش للصلاة والأذكار", "sub": "مشمش باشتراك برو على آب ستور وجوجل بلاي", "caption_style": "band"}
   ],
-  "post_caption": "الشتاء في أوروبا: الظهر والعصر داخل وقت الدوام، والمغرب يأتي قبل أن ننتبه.\nهذه ٧ أفكار صغيرة لصلاة في وقتها في يوم العمل. احفظوا المنشور ليوم الإثنين.\nوأنتم، ما الفكرة التي تضيفونها للقائمة؟\n\nمشمش على آب ستور وجوجل بلاي · فيه اشتراك مشمش برو يتجدّد تلقائيًا\n\n#الصلاة #مسلمون_في_أوروبا #مواقيت_الصلاة #الدوام #نصائح",
+  "post_caption": "الشتاء في أوروبا: الظهر والعصر داخل وقت الدوام، والمغرب يأتي قبل أن ننتبه.\nهذه ٧ أفكار صغيرة لصلاة في وقتها في يوم العمل. احفظوا المنشور ليوم الإثنين.\nوأنتم، ما الفكرة التي تضيفونها للقائمة؟\n\nمشمش على آب ستور وجوجل بلاي. يتطلّب استخدام مشمش اشتراك برو، ويتجدّد الاشتراك تلقائيًا.\n\n#الصلاة #مسلمون_في_أوروبا #مواقيت_الصلاة #الدوام #نصائح",
   "_tracking": {
     "account": {"tiktok": "@mishmish548", "instagram": "@mishmish.app.team", "youtube": "none (no MishMish channel)"},
     "strategy": "S-mm-ar-F3-list-workday-msa",
-    "strategy_tags": {"hook": "audience situation (neutral address) + number", "format": "F3 10-slide photo carousel", "language": "ar-MSA", "mode": "tips + demo", "angle": "work-day prayer in Europe, winter"},
+    "strategy_tags": {"hook": "number + situation in one opener (singular address)", "format": "F3 10-slide photo carousel", "language": "ar-MSA", "mode": "tips + demo", "angle": "work-day prayer in Europe, winter; daytime office photos"},
     "tiktok": {
       "ct": "tiktok-mm-ar-r6-f3-workday-7ideas-001",
       "app_store": "https://apps.apple.com/sa/app/id6788795610?ct=tiktok-mm-ar-r6-f3-workday-7ideas-001",
@@ -72,14 +77,14 @@
       "app_store": "https://apps.apple.com/sa/app/id6788795610?ct=ig-mm-ar-r6-f3-workday-7ideas-001",
       "play": "https://play.google.com/store/apps/details?id=com.sahar.app&utm_source=instagram&utm_medium=social&utm_campaign=mm-ar-r6-f3-workday-7ideas-001"
     },
-    "slot_utc": {"tiktok_photo": "2026-12-12T10:30:00Z", "instagram_carousel": "2026-12-12T11:00:00Z", "fallback": "2026-12-14 same times"}
+    "slot_utc": {"tiktok_photo": "2026-12-12T10:30:00Z", "instagram_carousel": "2026-12-12T11:00:00Z", "fallback": "2026-12-14 same times", "gate": "only after the re-render and a new pre-posting score >= 8/10"}
   },
   "_claims": [
     {"text": "١. مواقيت اليوم بنظرة صباحية", "source": "user advice over the real prayer-times screen; the listing (itunes lookup id 6788795610 country=sa lang=ar, re-read 10 Dec 2026, live v1.0.4) describes prayer times by location and calculation method"},
-    {"text": "٥. وضع عدم الإزعاج وقت الصلاة / من إعدادات الهاتف", "source": "user advice about the PHONE's own Do Not Disturb, not an app feature; the sub «من إعدادات الهاتف» is kept on purpose so the focus screen behind it does not read as a MishMish DND feature (the listing names a calm focus screen, not DND)"},
+    {"text": "٥. ضع الهاتف جانبًا", "source": "plain user advice on a stock slide; no app feature is implied (moved off the focus screen, batch H)"},
     {"text": "سجّل صلاتك / راجع أيامك في التقويم", "source": "same description: prayer logging, calendar and history"},
-    {"text": "مشمش للصلاة والأذكار", "source": "same description: prayer times and tracking, guided adhkar (also in the free tier list)"},
-    {"text": "فيه اشتراك يتجدّد تلقائيًا", "source": "same description: Pro renews automatically. «اختياري» NOT used: the listing says optional, but the live iOS build 1.0.4 shipped with HARD_PAYWALL_ENABLED=true (OPERATOR_LOG 8 Dec, 30 Oct production receipt) and the soft-paywall 1.0.20 (46) was still in App Review on 10 Dec; brief: never say free"},
+    {"text": "مشمش للصلاة والأذكار", "source": "same description: prayer times and tracking, guided adhkar"},
+    {"text": "مشمش باشتراك برو / يتطلّب استخدام مشمش اشتراك برو، ويتجدّد الاشتراك تلقائيًا", "source": "coordinator decision 11 Dec: the live build still has a required paywall (iOS 1.0.4 shipped with HARD_PAYWALL_ENABLED=true, OPERATOR_LOG 8 Dec); the listing says Pro renews automatically. Never say free."},
     {"text": "٦. مراجعة وقت المغرب قبل مغادرة العمل / الظهر والعصر في وقت الدوام", "source": "general fact for Western Europe in December (e.g. Brussels Maghrib ~16:40); no exact time is shown"}
   ]
 }

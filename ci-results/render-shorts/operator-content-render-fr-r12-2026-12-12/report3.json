@@ -66,7 +66,8 @@
         "media/mishmish/mm-ar-r10-f3-which-cat-001/slide-10.jpg"
       ],
       "poster": "media/mishmish/mm-ar-r10-f3-which-cat-001/slide-01.jpg",
-      "status": "unchanged"
+      "size_bytes": 2537098,
+      "status": "rendered"
     },
     {
       "app": "mishmish",
@@ -274,8 +275,7 @@
       "poster": "media/mishmish/mm-fr-r12-f1-pov-002.jpg",
       "size_bytes": 2832673,
       "duration_s": 14.4,
-      "lufs": -13.9,
-      "status": "rendered"
+      "status": "unchanged"
     },
     {
       "app": "mishmish",
@@ -287,8 +287,7 @@
       "poster": "media/mishmish/mm-fr-r12-f1-pov-003.jpg",
       "size_bytes": 2914971,
       "duration_s": 14.4,
-      "lufs": -13.9,
-      "status": "rendered"
+      "status": "unchanged"
     },
     {
       "app": "mishmish",
@@ -301,7 +300,7 @@
         "media/mishmish/mm-fr-r12-f2-before-after-001/slide-02.jpg"
       ],
       "poster": "media/mishmish/mm-fr-r12-f2-before-after-001/slide-01.jpg",
-      "size_bytes": 602050,
+      "size_bytes": 480014,
       "status": "rendered"
     },
     {

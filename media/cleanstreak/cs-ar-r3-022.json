@@ -1,0 +1,264 @@
+{
+  "app": "cleanstreak",
+  "id": "cs-ar-r3-022",
+  "kind": "video",
+  "lang": "ar-SA",
+  "format": "F1",
+  "storyboard": "content/cleanstreak/cs-ar-r3-022/storyboard3.json",
+  "storyboard_sha256": "e24894edead20c3b5090e281e17a2efbb962ddb5a9b0926804139b68a85fe605",
+  "renderer": "render3.py",
+  "renderer_version": "3.0",
+  "rendered_at_utc": "2026-12-12T12:25:20Z",
+  "rendered_from_branch": "operator/content-cs-ar-r3-022-023",
+  "assets": [
+    {
+      "name": "city_night",
+      "type": "video",
+      "source": "pixabay",
+      "title": "City Night Cityscape Skyline",
+      "author": "Life-Of-Vids",
+      "url": "https://cdn.pixabay.com/video/2016/05/12/3134-166335905_large.mp4",
+      "page_url": "https://pixabay.com/videos/city-night-cityscape-skyline-3134/",
+      "licence": "Pixabay Content License",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "sha256": "9080c4bc0508c92124c07b0e3ab7e4da18be7325e6555344da8dda0d9332f2f6",
+      "width": 1920,
+      "height": 1080,
+      "duration_s": 54.054
+    },
+    {
+      "name": "crescent",
+      "type": "video",
+      "source": "pixabay",
+      "title": "Crescent Moon Cloud Night Sky",
+      "author": "motionstock",
+      "url": "https://cdn.pixabay.com/video/2019/09/24/27186-362518474_large.mp4",
+      "page_url": "https://pixabay.com/videos/crescent-moon-cloud-night-sky-27186/",
+      "licence": "Pixabay Content License",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "sha256": "d2ea684c76e937c8b3000cf7e57e932ce0d5b56d1237a2e120c76eb6803d4e40",
+      "width": 3840,
+      "height": 2160,
+      "duration_s": 10.0
+    },
+    {
+      "name": "counter",
+      "type": "image",
+      "source": "app",
+      "title": "ar-SA screenshot 01 progress",
+      "author": "CleanStreak",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/ab/95/8dab9504-1169-fe51-2893-7a893eee8051/2026-11-16-ar-SA-01-progress.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "2df1a08b9bc9f545a2dc4c74ec89b7dc524609e7aa3691867466127028237d52",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "books",
+      "type": "image",
+      "source": "app",
+      "title": "ar-SA screenshot 04 books",
+      "author": "CleanStreak",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/13/2c/65132c84-e694-3dae-fec1-2849ab2b1b06/2026-11-16-ar-SA-04-books.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "64fbca89ba097a54a203955b0d6a537a43c66d41f1bb192724e7b78f5ab296dd",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "workbook",
+      "type": "image",
+      "source": "app",
+      "title": "ar-SA screenshot 07 daily workbook",
+      "author": "CleanStreak",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/b0/9a/38b09a9b-ad45-e893-c816-a35dfda84a50/2026-11-16-ar-SA-07-daily-workbook.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "7cd13ac101af957e394b556fdb2b47124ad6be59ca5896a1d3fc720560723863",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    }
+  ],
+  "post_caption": "إعلان\nأحد تحبه يبي يترك الدخان؟ أرسل له هذا، وقل له إنك معه.\n١ يشوف كم يوم صار له من يوم وقف\n٢ يقرأ من مكتبة الكتب في التطبيق\n٣ يسوي تمرين اليوم إذا جته الرغبة\nالشاشات بيانات تجريبية من صفحة التطبيق في المتجر.\nCleanStreak\nعلى آب ستور · يتطلب اشتراكًا · مو علاج طبي\nمين أول شخص جا في بالك؟\n#ترك_التدخين #بدون_دخان #الإقلاع_عن_التدخين",
+  "contact_sheet": "cleanstreak-cs-ar-r3-022.contact.png",
+  "_tracking": {
+    "tiktok": "https://apps.apple.com/sa/app/id6759622418?ct=tiktok-cs-ar-r3-022&mt=8",
+    "instagram": "https://apps.apple.com/sa/app/id6759622418?ct=ig-cs-ar-r3-022&mt=8",
+    "note": "pt provider token still missing: append pt=<token> when known; ct is not counted until then.",
+    "play": "n/a (CleanStreak not live on Google Play)"
+  },
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_s": 13.2,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "size_bytes": 3391494,
+    "crf": 20,
+    "integrated_lufs": -14.0
+  },
+  "sound": {
+    "source": "wikimedia-cc0",
+    "title": "bee-hive-pad-master (100 Ambient Atmospheric Soundtracks, Straylight Drones Collection)",
+    "author": "John Bartmann",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/John_Bartmann_-_bee-hive-pad-master_%28audio%29.ogg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:John_Bartmann_-_bee-hive-pad-master_(audio).ogg",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "start": 20.0,
+    "sha256": "d09c38977a5a28873d1adbd5a5fadd6fee37b6abf5cc64ac29ea16d2f7763c2f",
+    "source_integrated_lufs": -10.4,
+    "source_true_peak_dbtp": -1.39,
+    "target_lufs": -14.0
+  },
+  "shots": [
+    {
+      "asset": "city_night",
+      "duration_s": 2.2,
+      "start_s": 14.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "push_in": 0.04,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "أحد تحبه يبي يترك الدخان؟",
+          "at": 0.0,
+          "until": 2.2,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "أحد تحبه يبي يترك",
+            "الدخان؟"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "crescent",
+      "duration_s": 1.8,
+      "start_s": 6.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "push_in": 0.04,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "أرسل له هذا",
+          "at": 0.0,
+          "until": 1.8,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "أرسل له هذا"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "counter",
+      "duration_s": 2.4,
+      "start_s": 0.0,
+      "crop": [
+        0.035,
+        0.131,
+        0.965,
+        0.892
+      ],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "١ يشوف كم يوم صار له",
+          "at": 0.0,
+          "until": 2.4,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "١ يشوف كم يوم صار",
+            "له"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "books",
+      "duration_s": 2.4,
+      "start_s": 0.0,
+      "crop": [
+        0.0014,
+        0.0,
+        0.9986,
+        0.8158
+      ],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "٢ يقرأ شوي من مكتبة التطبيق",
+          "at": 0.0,
+          "until": 2.4,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "٢ يقرأ شوي من مكتبة",
+            "التطبيق"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "workbook",
+      "duration_s": 2.4,
+      "start_s": 0.0,
+      "crop": [
+        0.041,
+        0.0,
+        1.0,
+        0.7845
+      ],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "٣ يسوي تمرين اليوم وقت الرغبة",
+          "at": 0.0,
+          "until": 1.9,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "٣ يسوي تمرين اليوم",
+            "وقت الرغبة"
+          ]
+        }
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "CleanStreak",
+    "store_line": "على آب ستور باشتراك",
+    "url_line": "مو علاج طبي",
+    "duration": 2.0
+  },
+  "site_url": "https://kokolabs-dev.github.io/media/cleanstreak/cs-ar-r3-022.mp4",
+  "fonts": [
+    "NotoSansArabic-Bold.ttf",
+    "NotoSans-Bold.ttf"
+  ]
+}

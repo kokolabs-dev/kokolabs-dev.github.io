@@ -1,0 +1,309 @@
+{
+  "app": "cleanstreak",
+  "id": "cs-ar-r3-stills-023",
+  "kind": "carousel",
+  "lang": "ar-SA",
+  "format": "F3",
+  "storyboard": "content/cleanstreak/cs-ar-r3-stills-023/storyboard3.json",
+  "storyboard_sha256": "f5e5d0f47b89eaa69757468a0843f743b43f2452b52d400a98e62726fa568a3c",
+  "renderer": "render3.py",
+  "renderer_version": "3.0",
+  "rendered_at_utc": "2026-12-12T12:26:07Z",
+  "rendered_from_branch": "operator/content-cs-ar-r3-022-023",
+  "assets": [
+    {
+      "name": "city_night",
+      "type": "video",
+      "source": "pixabay",
+      "title": "City Night Cityscape Skyline",
+      "author": "Life-Of-Vids",
+      "url": "https://cdn.pixabay.com/video/2016/05/12/3134-166335905_large.mp4",
+      "page_url": "https://pixabay.com/videos/city-night-cityscape-skyline-3134/",
+      "licence": "Pixabay Content License",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "sha256": "9080c4bc0508c92124c07b0e3ab7e4da18be7325e6555344da8dda0d9332f2f6",
+      "width": 1920,
+      "height": 1080,
+      "duration_s": 54.054
+    },
+    {
+      "name": "crescent",
+      "type": "video",
+      "source": "pixabay",
+      "title": "Crescent Moon Cloud Night Sky",
+      "author": "motionstock",
+      "url": "https://cdn.pixabay.com/video/2019/09/24/27186-362518474_large.mp4",
+      "page_url": "https://pixabay.com/videos/crescent-moon-cloud-night-sky-27186/",
+      "licence": "Pixabay Content License",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "sha256": "d2ea684c76e937c8b3000cf7e57e932ce0d5b56d1237a2e120c76eb6803d4e40",
+      "width": 3840,
+      "height": 2160,
+      "duration_s": 10.0
+    },
+    {
+      "name": "workbook",
+      "type": "image",
+      "source": "app",
+      "title": "ar-SA screenshot 07 daily workbook",
+      "author": "CleanStreak",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/b0/9a/38b09a9b-ad45-e893-c816-a35dfda84a50/2026-11-16-ar-SA-07-daily-workbook.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "7cd13ac101af957e394b556fdb2b47124ad6be59ca5896a1d3fc720560723863",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    }
+  ],
+  "post_caption": "إعلان\nأول ما تترك الدخان، الكل صار عنده رأي 😂\nوش أكثر جملة سمعتها؟ اكتبها تحت.\nCleanStreak يحسب أيامك من يوم وقفت، وفيه تمرين يومي لوقت الرغبة.\nالشاشة بيانات تجريبية من صفحة التطبيق في المتجر.\nعلى آب ستور · يتطلب اشتراكًا · مو علاج طبي\n#ترك_التدخين #بدون_دخان #الإقلاع_عن_التدخين",
+  "contact_sheet": "cleanstreak-cs-ar-r3-stills-023.contact.png",
+  "_tracking": {
+    "tiktok": "https://apps.apple.com/sa/app/id6759622418?ct=tiktok-cs-ar-r3-stills-023&mt=8",
+    "note": "pt provider token still missing: append pt=<token> when known; ct is not counted until then.",
+    "instagram": "not posted (carousels on IG: 1-7 views, 11 Dec rule; not 4:5 safe)",
+    "play": "n/a (CleanStreak not live on Google Play)"
+  },
+  "variant": "story",
+  "slides": [
+    {
+      "slide": "slide-01.jpg",
+      "asset": "city_night",
+      "at_s": 5.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "جمل تسمعها أول ما تترك الدخان",
+      "sub": "كمّل لآخر صورة",
+      "px": 96,
+      "lines": [
+        "جمل تسمعها أول ما",
+        "تترك الدخان"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "كمّل لآخر صورة"
+        ]
+      }
+    },
+    {
+      "slide": "slide-02.jpg",
+      "asset": "crescent",
+      "at_s": 1.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "وحدة بس ما بتضر",
+      "sub": "أول واحد يقولها لك",
+      "px": 96,
+      "lines": [
+        "وحدة بس ما بتضر"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "أول واحد يقولها لك"
+        ]
+      }
+    },
+    {
+      "slide": "slide-03.jpg",
+      "asset": "city_night",
+      "at_s": 15.0,
+      "crop": [
+        0.0,
+        0.0,
+        0.6,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "متى بترجع؟ أسبوع بالكثير",
+      "sub": "",
+      "px": 96,
+      "lines": [
+        "متى بترجع؟ أسبوع",
+        "بالكثير"
+      ],
+      "sub_layout": null
+    },
+    {
+      "slide": "slide-04.jpg",
+      "asset": "crescent",
+      "at_s": 3.5,
+      "crop": [
+        0.2,
+        0.0,
+        0.8,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "وش فيك معصّب اليوم؟",
+      "sub": "وهو ما يدري إنك بيومك الثالث",
+      "px": 96,
+      "lines": [
+        "وش فيك معصّب",
+        "اليوم؟"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "وهو ما يدري إنك بيومك الثالث"
+        ]
+      }
+    },
+    {
+      "slide": "slide-05.jpg",
+      "asset": "city_night",
+      "at_s": 24.0,
+      "crop": [
+        0.4,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "ترى كلنا حاولنا قبلك",
+      "sub": "",
+      "px": 96,
+      "lines": [
+        "ترى كلنا حاولنا قبلك"
+      ],
+      "sub_layout": null
+    },
+    {
+      "slide": "slide-06.jpg",
+      "asset": "crescent",
+      "at_s": 6.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "طيب اجلس معنا بس، لا تدخن",
+      "sub": "وكلهم يدخنون حولك",
+      "px": 96,
+      "lines": [
+        "طيب اجلس معنا",
+        "بس، لا تدخن"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "وكلهم يدخنون حولك"
+        ]
+      }
+    },
+    {
+      "slide": "slide-07.jpg",
+      "asset": "city_night",
+      "at_s": 33.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "من جدك؟ أنت بالذات؟",
+      "sub": "",
+      "px": 96,
+      "lines": [
+        "من جدك؟ أنت",
+        "بالذات؟"
+      ],
+      "sub_layout": null
+    },
+    {
+      "slide": "slide-08.jpg",
+      "asset": "crescent",
+      "at_s": 8.5,
+      "crop": [
+        0.1,
+        0.0,
+        0.7,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "وأحلى جملة تسمعها",
+      "sub": "أنا فخور فيك",
+      "px": 96,
+      "lines": [
+        "وأحلى جملة تسمعها"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "أنا فخور فيك"
+        ]
+      }
+    },
+    {
+      "slide": "slide-09.jpg",
+      "asset": "city_night",
+      "at_s": 42.0,
+      "crop": [
+        0.2,
+        0.0,
+        0.8,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "وأنت، وش أكثر جملة سمعتها؟",
+      "sub": "اكتبها بالتعليقات",
+      "px": 96,
+      "lines": [
+        "وأنت، وش أكثر جملة",
+        "سمعتها؟"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "اكتبها بالتعليقات"
+        ]
+      }
+    },
+    {
+      "slide": "slide-10.jpg",
+      "asset": "workbook",
+      "at_s": 0.0,
+      "crop": [
+        0.041,
+        0.0,
+        1.0,
+        0.7845
+      ],
+      "caption_style": "band",
+      "text": "CleanStreak\nتمرين يومي لوقت الرغبة",
+      "sub": "بيانات تجريبية من صفحة المتجر\nعلى آب ستور باشتراك، مو علاج طبي",
+      "px": 96,
+      "lines": [
+        "CleanStreak",
+        "تمرين يومي لوقت",
+        "الرغبة"
+      ],
+      "sub_layout": {
+        "px": 50,
+        "lines": [
+          "بيانات تجريبية من صفحة المتجر",
+          "على آب ستور باشتراك، مو علاج طبي"
+        ]
+      }
+    }
+  ],
+  "fonts": [
+    "NotoSansArabic-Bold.ttf",
+    "NotoSans-Bold.ttf"
+  ]
+}

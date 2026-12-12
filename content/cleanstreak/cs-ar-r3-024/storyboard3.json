@@ -6,7 +6,7 @@
   "lang": "ar",
   "format": "F4",
   "arabic_font": "sans",
-  "notes": "Source: cs:marketing:2026-12-12-h00 (content/cleanstreak/2026-12-12-1/storyboard.json), committed by prop:cs:content-r3-024-027-commit-render:2026-12-12 on 12 Dec 2026. Only change: tea_pour 'declared' turned into the exact required list after re-reading https://pixabay.com/videos/tea-black-tea-tea-glass-glass-143163/ on 12 Dec 2026 (title 'Pouring black tea into a glass', muhammedguv, published 17 Dec 2022, 'Free for use under the Pixabay Content License', no AI label, tags list no person; faces/logos still to be confirmed on the contact sheet). Clip length is NOT stated on the page (desk: 0:11 from the search listing); shot 6 ends at 10.4 s, and a trim past the end fails loudly: if so, set shot 6 start to 3.0. Desk notes: replicates the only CleanStreak structure above the floor (cs-ar-r3-014-m1, struggle question, 262 TT views) with three changes under test: Modern Standard Arabic instead of Gulf dialect, a numbered series line for follows, and a situation opener instead of scenery. Crops: workbook = measured 9:16 crop from cs-ar-r3-018; counter and milestones = measured crops from cs-ar-r3-016. Total 14.4 s incl. end card. Not rendered, not reviewed.",
+  "notes": "Source: cs:marketing:2026-12-12-h00 (content/cleanstreak/2026-12-12-1/storyboard.json), committed by prop:cs:content-r3-024-027-commit-render:2026-12-12 on 12 Dec 2026. Only change: tea_pour 'declared' turned into the exact required list after re-reading https://pixabay.com/videos/tea-black-tea-tea-glass-glass-143163/ on 12 Dec 2026 (title 'Pouring black tea into a glass', muhammedguv, published 17 Dec 2022, 'Free for use under the Pixabay Content License', no AI label, tags list no person; faces/logos still to be confirmed on the contact sheet). Clip length is NOT stated on the page (desk: 0:11 from the search listing); shot 6 ends at 10.4 s, and a trim past the end fails loudly: if so, set shot 6 start to 3.0. Desk notes: replicates the only CleanStreak structure above the floor (cs-ar-r3-014-m1, struggle question, 262 TT views) with three changes under test: Modern Standard Arabic instead of Gulf dialect, a numbered series line for follows, and a situation opener instead of scenery. Crops: workbook = measured 9:16 crop from cs-ar-r3-018; counter and milestones = measured crops from cs-ar-r3-016. Total 14.4 s incl. end card. Not rendered, not reviewed. Review prop:cs:review-r3-022-027-renders:2026-12-12: rendered GREEN at 5590654 but contact sheet missing in the review checkout (FAIL not reviewable); shot 3 (first real app screen) had no demo label, so 'بيانات تجريبية' was added as its third line (8 words); post_caption no longer promises part 2 'tomorrow' (stills-025 is on a rights hold). Re-render needed; rebuild the -m1 remix from the new render.",
   "_strategy": {
     "id": "cs-s-series-craving-1-aftermeal-msa-F4",
     "hook_type": "struggle-question (situation)",
@@ -98,7 +98,7 @@
       "duration": 2.6,
       "caption_style": "band",
       "captions": [
-        {"text": "جرّب تمرين اليوم\nبعد الوجبة مباشرة", "at": 0.0, "until": 2.6}
+        {"text": "جرّب تمرين اليوم\nبعد الوجبة مباشرة\nبيانات تجريبية", "at": 0.0, "until": 2.6}
       ]
     },
     {
@@ -148,7 +148,7 @@
     "start": 60.0,
     "notes": "Render placeholder only. Publish the -m1 remix."
   },
-  "post_caption": "إعلان\nبعد الأكل بالذات؟ هل هذا أصعب وقت عندك؟\nCleanStreak يحسب أيامك من يوم توقفت، وفيه تمرين يومي تجرّبه حين تأتي الرغبة.\nالشاشات بيانات تجريبية. التطبيق يتطلب اشتراكًا عبر App Store، وليس علاجًا طبيًا.\nمتى تأتيك الرغبة أنت؟ اكتبها في التعليقات، والجزء الثاني غدًا.\n#ترك_التدخين #الإقلاع_عن_التدخين #بدون_دخان #بعد_الأكل",
+  "post_caption": "إعلان\nبعد الأكل بالذات؟ هل هذا أصعب وقت عندك؟\nCleanStreak يحسب أيامك من يوم توقفت، وفيه تمرين يومي تجرّبه حين تأتي الرغبة.\nالشاشات بيانات تجريبية. التطبيق يتطلب اشتراكًا عبر App Store، وليس علاجًا طبيًا.\nمتى تأتيك الرغبة أنت؟ اكتبها في التعليقات.\n#ترك_التدخين #الإقلاع_عن_التدخين #بدون_دخان #بعد_الأكل",
   "_claims": {
     "انتهيت من الأكل… وأول ما تفكر فيه سيجارة؟": "question about the viewer's moment; no app claim",
     "جرّب تمرين اليوم": "live ar-SA 3.0.8 description: daily practical exercises / workbook (screenshot 07). Workbook is Pro: covered by the subscription line",
@@ -157,7 +157,7 @@
     "بيانات تجريبية": "store screenshots use demo data (KNOWN_ISSUES rule)",
     "يتطلب اشتراكًا / ليس علاجًا طبيًا": "listing requires a subscription; app is not treatment",
     "إعلان": "own-brand ad label; also tick TikTok commercial-content disclosure (brand_organic)",
-    "والجزء الثاني غدًا": "OPEN (12 Dec commit session): part 2 (cs-ar-r3-stills-025) is held and not slotted for the next day; the coordinator must drop this clause before posting unless part 2 is scheduled for the next day. See CHATGPT_REQUEST Q2."
+    "والجزء الثاني غدًا": "RESOLVED 12 Dec review: clause removed from post_caption and post.json. Original note: OPEN (12 Dec commit session): part 2 (cs-ar-r3-stills-025) is held and not slotted for the next day; the coordinator must drop this clause before posting unless part 2 is scheduled for the next day. See CHATGPT_REQUEST Q2."
   },
   "_tracking": {
     "tiktok": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-ar-r3-024&mt=8",

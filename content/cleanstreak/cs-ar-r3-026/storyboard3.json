@@ -6,7 +6,7 @@
   "lang": "ar",
   "format": "F1",
   "arabic_font": "sans",
-  "notes": "Source: cs:marketing:2026-12-12-h12 (content/cleanstreak/2026-12-12-3/storyboard.json), committed by prop:cs:content-r3-024-027-commit-render:2026-12-12 on 12 Dec 2026. Only change: 'format' shortened to 'F1' (render3 allows max 40 characters); the desk's full value was 'F1 struggle moment (social trigger: the late-night text) + real app screens'. Pixabay page 9490 re-read 12 Dec 2026: 'Hands typing a message on a smartphone', chayka1270, published 3 Jun 2017, 'Free for use under the Pixabay Content License', no AI label; tags include Person / Blue Shirt / Text Message (hands only, no face described): contact sheet must confirm no face, no phone logo, no readable Latin chat text. Clip length not stated on the page (desk: about 9 s); both trims end by 6.8 s. Desk notes: replaces the cs-ar-r3-014-m1 slot family (262 TT views at 48 h): same struggle-moment structure, NEW situation (texting a friend for a cigarette at 2 am), not a repost. Light MSA. App screens = live ar-SA App Store screenshots (demo data), crops copied from passed renders 016/018. Not rendered, not reviewed.",
+  "notes": "Source: cs:marketing:2026-12-12-h12 (content/cleanstreak/2026-12-12-3/storyboard.json), committed by prop:cs:content-r3-024-027-commit-render:2026-12-12 on 12 Dec 2026. Only change: 'format' shortened to 'F1' (render3 allows max 40 characters); the desk's full value was 'F1 struggle moment (social trigger: the late-night text) + real app screens'. Pixabay page 9490 re-read 12 Dec 2026: 'Hands typing a message on a smartphone', chayka1270, published 3 Jun 2017, 'Free for use under the Pixabay Content License', no AI label; tags include Person / Blue Shirt / Text Message (hands only, no face described): contact sheet must confirm no face, no phone logo, no readable Latin chat text. Clip length not stated on the page (desk: about 9 s); both trims end by 6.8 s. Desk notes: replaces the cs-ar-r3-014-m1 slot family (262 TT views at 48 h): same struggle-moment structure, NEW situation (texting a friend for a cigarette at 2 am), not a repost. Light MSA. App screens = live ar-SA App Store screenshots (demo data), crops copied from passed renders 016/018. Not rendered, not reviewed. Review prop:cs:review-r3-022-027-renders:2026-12-12: rendered GREEN at 5590654 but contact sheet missing in the review checkout (FAIL not reviewable); no demo label anywhere (screen or caption), so 'بيانات تجريبية' was added under the workbook and counter captions (7 words each) and a demo sentence to post_caption. Re-render needed; rebuild the -m1 remix from the new render.",
   "_strategy": {
     "id": "cs-s21",
     "hook_type": "struggle-moment question",
@@ -85,7 +85,7 @@
       "crop": [0.041, 0.0, 1.0, 0.7845],
       "caption_style": "band",
       "captions": [
-        {"text": "افتح تمرين اليوم بدلًا منها", "at": 0.0, "until": 2.6}
+        {"text": "افتح تمرين اليوم بدلًا منها\nبيانات تجريبية", "at": 0.0, "until": 2.6}
       ]
     },
     {
@@ -94,7 +94,7 @@
       "crop": [0.035, 0.131, 0.965, 0.892],
       "caption_style": "band",
       "captions": [
-        {"text": "وعدّادك يكمل، يومًا بعد يوم", "at": 0.0, "until": 2.4}
+        {"text": "وعدّادك يكمل، يومًا بعد يوم\nبيانات تجريبية", "at": 0.0, "until": 2.4}
       ]
     },
     {
@@ -121,5 +121,5 @@
     "start": 20.0
   },
   "_sound_m1": "Render bed is a CC0 placeholder (a pad alone failed the sound check on 014). Publish only the coordinator's -m1 remix: a licensed Pixabay bed different from the last three CleanStreak posts, plus real UI taps on shot 1 (typing) and a soft whoosh into shot 3. Target -14 LUFS.",
-  "post_caption": "إعلان | الساعة ٢ ليلًا، والرسالة جاهزة… من جرّبها يعرف هذه اللحظة. قبل أن ترسلها، افتح تمرين اليوم في CleanStreak وخلّ العدّاد يكمل. التطبيق يتطلّب اشتراكًا، وهو ليس علاجًا طبيًا. الجزء ١ من «لحظات الرغبة»: ما الذي تكتبه لنفسك بدلها؟"
+  "post_caption": "إعلان | الساعة ٢ ليلًا، والرسالة جاهزة… من جرّبها يعرف هذه اللحظة. قبل أن ترسلها، افتح تمرين اليوم في CleanStreak وخلّ العدّاد يكمل. الشاشات بيانات تجريبية من صفحة التطبيق في المتجر. التطبيق يتطلّب اشتراكًا، وهو ليس علاجًا طبيًا. الجزء ١ من «لحظات الرغبة»: ما الذي تكتبه لنفسك بدلها؟"
 }

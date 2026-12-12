@@ -21,7 +21,7 @@
   "desk_slot": {"tiktok_photo": "2026-12-22T14:00:00Z"},
   "instagram": "not posted: carousels get 1-7 views on IG (11 Dec rule)",
   "youtube_shorts": "skip",
-  "caption": "إعلان | الأسبوع الأول بدون سيجارة… الليل فيه أطول من النهار. أي ليلة كانت الأصعب عليك؟ اكتبها في التعليقات، وأجمل ردّ يكون الجزء ٣. في CleanStreak العدّاد يحسب كل يوم تكمله. التطبيق يتطلّب اشتراكًا، وهو ليس علاجًا طبيًا.",
+  "caption": "إعلان | الأسبوع الأول بدون سيجارة… الليل فيه أطول من النهار. أي ليلة كانت الأصعب عليك؟ اكتبها في التعليقات، وأجمل ردّ يكون الجزء ٣. في CleanStreak العدّاد يحسب كل يوم تكمله. الشاشة بيانات تجريبية من صفحة التطبيق في المتجر. التطبيق يتطلّب اشتراكًا، وهو ليس علاجًا طبيًا.",
   "hashtags": ["#ترك_التدخين", "#الإقلاع_عن_التدخين", "#لحظات_الرغبة", "#CleanStreak"],
   "dependency": "If cs-ar-r3-026 fails review or is not posted first, post this alone and remove «وأجمل ردّ يكون الجزء ٣» (desk rule).",
   "follow_through": "Reply in the brand voice (short, plain, no medical advice) to the first comments within 24 h. Part 3 only if a real comment gives the line, paraphrased without a name or quoted with permission. Never invent a testimonial.",

@@ -6,7 +6,7 @@
   "lang": "ar-SA",
   "format": "F1",
   "arabic_font": "sans",
-  "notes": "Written by cs:marketing:2026-12-11-h12 (desk folder content/cleanstreak/2026-12-11-3), committed with unchanged on-screen text, timings, crops and assets by prop:cs:content-r3-022-023-commit-render-r2:2026-12-12 after a read-through against render3.py validate() and README-renderer3.md. Share hook aimed at the person who wants someone else to quit. App screens are the public ar-SA App Store screenshots of live 3.0.8 (demo data), cropped with the crops already measured and passed on cs-ar-r3-016/018. Stock clip lengths city_night 54.054 s, crescent 10.0 s (as recorded on cs-ar-r3-020). Pixabay pages re-read 12 Dec 2026: same author, Pixabay Content License, no AI label. No ':' '.' or quotes on screen. Total 13.2 s. NOT yet rendered, NOT yet reviewed.",
+  "notes": "Written by cs:marketing:2026-12-11-h12 (desk folder content/cleanstreak/2026-12-11-3), committed with unchanged on-screen text, timings, crops and assets by prop:cs:content-r3-022-023-commit-render-r2:2026-12-12 after a read-through against render3.py validate() and README-renderer3.md. Share hook aimed at the person who wants someone else to quit. App screens are the public ar-SA App Store screenshots of live 3.0.8 (demo data), cropped with the crops already measured and passed on cs-ar-r3-016/018. Stock clip lengths city_night 54.054 s, crescent 10.0 s (as recorded on cs-ar-r3-020). Pixabay pages re-read 12 Dec 2026: same author, Pixabay Content License, no AI label. No ':' '.' or quotes on screen. Total 13.2 s. NOT yet rendered, NOT yet reviewed. Review prop:cs:review-r3-022-027-renders:2026-12-12: rendered GREEN at 76f9c1e but contact sheet missing in the review checkout (FAIL not reviewable); shot 3 (first real app screen) had no on-screen demo label, so the line 'بيانات تجريبية' was added under its caption (8 words, max 3 lines). Re-render needed; rebuild the -m1 remix from the new render.",
   "_ai_media": false,
   "_strategy": {
     "id": "cs-s17",
@@ -114,7 +114,7 @@
       "push_in": 0.03,
       "caption_style": "band",
       "captions": [
-        {"text": "١ يشوف كم يوم صار له", "at": 0.0, "until": 2.4}
+        {"text": "١ يشوف كم يوم صار له\nبيانات تجريبية", "at": 0.0, "until": 2.4}
       ]
     },
     {

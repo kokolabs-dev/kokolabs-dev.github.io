@@ -1,0 +1,380 @@
+{
+  "app": "mishmish",
+  "id": "mm-ar-r8-f3-ramadan-8weeks-001",
+  "kind": "carousel",
+  "lang": "ar",
+  "format": "F3 story carousel",
+  "storyboard": "content/mishmish/mm-ar-r8-f3-ramadan-8weeks-001/storyboard3.json",
+  "storyboard_sha256": "d0929061bc2bf6cbc71638e08a3d14868444a2f9af0d8c2a2977af45565e1435",
+  "renderer": "render3.py",
+  "renderer_version": "3.0",
+  "rendered_at_utc": "2026-12-12T00:42:14Z",
+  "rendered_from_branch": "operator/content-render-ar-r9-h00-2026-12-12",
+  "assets": [
+    {
+      "name": "ramadan_lantern_tea",
+      "type": "image",
+      "source": "pixabay",
+      "title": "Lantern, Ramadan, Tea, Egypt",
+      "author": "Ahmedsaborty",
+      "url": "https://cdn.pixabay.com/photo/2018/05/27/22/55/lantern-3434857_1280.jpg",
+      "page_url": "https://pixabay.com/photos/lantern-ramadan-tea-egypt-3434857/",
+      "licence": "Pixabay Content License",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "sha256": "c3c62cdc7db0600e2174812c7de61c9e761695a714143cadad5dd7ceb5a6c2c6",
+      "width": 1280,
+      "height": 854,
+      "duration_s": null
+    },
+    {
+      "name": "winter_dawn_stream",
+      "type": "video",
+      "source": "pixabay",
+      "title": "Sunrise, Winter, Forest, River, Ice",
+      "author": "Joe_hackney",
+      "url": "https://cdn.pixabay.com/video/2020/01/24/31549-387675144_large.mp4",
+      "page_url": "https://pixabay.com/videos/sunrise-winter-forest-river-ice-31549/",
+      "licence": "Pixabay Content License",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "sha256": "89b273782773c5722ae9ef91fd3575d9079e003922bc4f970d62e683260c18c8",
+      "width": 1920,
+      "height": 1080,
+      "duration_s": 18.033
+    },
+    {
+      "name": "app_adhkar_ar",
+      "type": "image",
+      "source": "app",
+      "title": "",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7f/6d/f2/7f6df2ef-597f-4522-a370-9e760ab699f9/MM-baseline-ar-iphone-04-adhkar.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "bc8c7c4325e53b72f1bd565547446f6abfb50f49a3ff17fe4917fc0a94ad86dd",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "app_insights_ar",
+      "type": "image",
+      "source": "app",
+      "title": "",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cd/7d/d3/cd7dd33e-6bb8-0aa9-3bc7-f720c69dd86b/MM-baseline-ar-iphone-06-insights.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "09aee717454effbf3801ee8dd236b24b9bcea0805842b740b4f2275eb27e5937",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "app_focus_ar",
+      "type": "image",
+      "source": "app",
+      "title": "",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/79/fe/70/79fe70a7-4f31-0641-1065-d433c7286db4/MM-baseline-ar-iphone-02-focus.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "cf87cd0e82b53997f666cb4d53da4e818fae9669a7322a27a88e32e062565876",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "app_companion_ar",
+      "type": "image",
+      "source": "app",
+      "title": "",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/99/bf/7d99bfa8-bcd9-f3e7-3704-9fe10598ffb7/MM-baseline-ar-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "9b243e9b4d33cdde375554147cd55c327cabc67fab497e35b19ef67f7defefec",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    }
+  ],
+  "post_caption": "رمضان بعد ثمانية أسابيع تقريبًا، ويُتوقّع أن يبدأ نحو ٨ فبراير ٢٠٢٧ والموعد يتأكد برؤية الهلال.\nسبع عادات صغيرة نبدأ بها من الآن، احفظ المنشور لترجع إليه.\nوأنت، ما العادة التي بدأت بها؟\nفي مشمش: أذكار مع عدّاد، سجلّ لصلواتك في التقويم، وشاشة هادئة وقت الصلاة مع قفل للتطبيقات التي تختارها على الأجهزة المدعومة.\nمشمش على آب ستور وجوجل بلاي، وقد يحتاج الحساب الجديد إلى اشتراك برو يتجدّد تلقائيًا.\n#رمضان #استعداد_لرمضان #الصلاة #أذكار #مسلم",
+  "contact_sheet": "mishmish-mm-ar-r8-f3-ramadan-8weeks-001.contact.png",
+  "_tracking": {
+    "account": {
+      "tiktok": "@mishmish548 (photo mode)",
+      "instagram": "@mishmish.app.team (carousel)",
+      "youtube": "n/a (carousel; no MishMish channel)"
+    },
+    "strategy": "S-mm-ar-F3-ramadan-countdown-msa",
+    "strategy_tags": {
+      "hook": "countdown-number",
+      "format": "F3-story-10",
+      "language": "ar-MSA",
+      "mode": "tips+demo",
+      "angle": "ramadan-prep"
+    },
+    "tiktok": {
+      "ct": "tiktok-mm-ar-r8-f3-ramadan-8weeks-001",
+      "app_store": "https://apps.apple.com/sa/app/id6788795610?ct=tiktok-mm-ar-r8-f3-ramadan-8weeks-001",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&utm_source=tiktok&utm_medium=social&utm_campaign=mm-ar-r8-f3-ramadan-8weeks-001"
+    },
+    "instagram": {
+      "ct": "ig-mm-ar-r8-f3-ramadan-8weeks-001",
+      "app_store": "https://apps.apple.com/sa/app/id6788795610?ct=ig-mm-ar-r8-f3-ramadan-8weeks-001",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&utm_source=instagram&utm_medium=social&utm_campaign=mm-ar-r8-f3-ramadan-8weeks-001"
+    },
+    "slot_utc": {
+      "tiktok_photo": "2026-12-16T10:30:00Z",
+      "instagram_carousel": "2026-12-16T11:00:00Z",
+      "fallback": "2026-12-18 same times (then change slide 1 to 'about 7 weeks')"
+    },
+    "gate": "render + contact-sheet review + ChatGPT pre-posting score >= 8/10"
+  },
+  "variant": "story",
+  "slides": [
+    {
+      "slide": "slide-01.jpg",
+      "asset": "ramadan_lantern_tea",
+      "at_s": 0.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "رمضان بعد ٨ أسابيع تقريبًا",
+      "sub": "ابدأ الاستعداد من هذا الأسبوع",
+      "px": 96,
+      "lines": [
+        "رمضان بعد ٨ أسابيع",
+        "تقريبًا"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "ابدأ الاستعداد من هذا الأسبوع"
+        ]
+      }
+    },
+    {
+      "slide": "slide-02.jpg",
+      "asset": "winter_dawn_stream",
+      "at_s": 4.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "٧ عادات صغيرة تبدأ بها الآن",
+      "sub": "احفظ المنشور وارجع إليه",
+      "px": 96,
+      "lines": [
+        "٧ عادات صغيرة تبدأ",
+        "بها الآن"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "احفظ المنشور وارجع إليه"
+        ]
+      }
+    },
+    {
+      "slide": "slide-03.jpg",
+      "asset": "winter_dawn_stream",
+      "at_s": 9.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "١. صلاة الفجر في وقتها",
+      "sub": "ولو مرة إضافية كل أسبوع",
+      "px": 96,
+      "lines": [
+        "١. صلاة الفجر في",
+        "وقتها"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "ولو مرة إضافية كل أسبوع"
+        ]
+      }
+    },
+    {
+      "slide": "slide-04.jpg",
+      "asset": "ramadan_lantern_tea",
+      "at_s": 0.0,
+      "crop": [
+        0.05,
+        0.0,
+        0.425,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "٢. صفحة من القرآن كل يوم",
+      "sub": "",
+      "px": 96,
+      "lines": [
+        "٢. صفحة من القرآن",
+        "كل يوم"
+      ],
+      "sub_layout": null
+    },
+    {
+      "slide": "slide-05.jpg",
+      "asset": "app_adhkar_ar",
+      "at_s": 0.0,
+      "crop": [
+        0.1,
+        0.27,
+        0.9,
+        0.98
+      ],
+      "caption_style": "band",
+      "text": "٣. أذكار الصباح والمساء",
+      "sub": "مع عدّاد للتسبيح",
+      "px": 96,
+      "lines": [
+        "٣. أذكار الصباح",
+        "والمساء"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "مع عدّاد للتسبيح"
+        ]
+      }
+    },
+    {
+      "slide": "slide-06.jpg",
+      "asset": "app_insights_ar",
+      "at_s": 0.0,
+      "crop": [
+        0.1,
+        0.27,
+        0.9,
+        0.98
+      ],
+      "caption_style": "band",
+      "text": "٤. سجّل صلواتك وراجع أيامك",
+      "sub": "",
+      "px": 96,
+      "lines": [
+        "٤. سجّل صلواتك",
+        "وراجع أيامك"
+      ],
+      "sub_layout": null
+    },
+    {
+      "slide": "slide-07.jpg",
+      "asset": "winter_dawn_stream",
+      "at_s": 14.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "٥. نَم أبكر قليلًا",
+      "sub": "تمرين صغير على السحور",
+      "px": 96,
+      "lines": [
+        "٥. نَم أبكر قليلًا"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "تمرين صغير على السحور"
+        ]
+      }
+    },
+    {
+      "slide": "slide-08.jpg",
+      "asset": "ramadan_lantern_tea",
+      "at_s": 0.0,
+      "crop": [
+        0.55,
+        0.0,
+        0.925,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "٦. جرّب صيام الإثنين أو الخميس",
+      "sub": "",
+      "px": 96,
+      "lines": [
+        "٦. جرّب صيام الإثنين",
+        "أو الخميس"
+      ],
+      "sub_layout": null
+    },
+    {
+      "slide": "slide-09.jpg",
+      "asset": "app_focus_ar",
+      "at_s": 0.0,
+      "crop": [
+        0.1,
+        0.27,
+        0.9,
+        0.98
+      ],
+      "caption_style": "band",
+      "text": "٧. أبعد الهاتف وقت الصلاة",
+      "sub": "شاشة هادئة في مشمش وقفل للتطبيقات على الأجهزة المدعومة",
+      "px": 96,
+      "lines": [
+        "٧. أبعد الهاتف وقت",
+        "الصلاة"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "شاشة هادئة في مشمش وقفل",
+          "للتطبيقات على الأجهزة المدعومة"
+        ]
+      }
+    },
+    {
+      "slide": "slide-10.jpg",
+      "asset": "app_companion_ar",
+      "at_s": 0.0,
+      "crop": [
+        0.1,
+        0.27,
+        0.9,
+        0.98
+      ],
+      "caption_style": "band",
+      "text": "مشمش يرافقك حتى رمضان",
+      "sub": "مشمش باشتراك برو على آب ستور وجوجل بلاي",
+      "px": 96,
+      "lines": [
+        "مشمش يرافقك",
+        "حتى رمضان"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "مشمش باشتراك برو على آب ستور",
+          "وجوجل بلاي"
+        ]
+      }
+    }
+  ],
+  "fonts": [
+    "NotoSansArabic-Bold.ttf"
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "app": "mishmish",
+  "id": "mm-ar-r8-f4-fajr-winter-001",
+  "kind": "video",
+  "lang": "ar",
+  "format": "F4 text hook + app demo",
+  "storyboard": "content/mishmish/mm-ar-r8-f4-fajr-winter-001/storyboard3.json",
+  "storyboard_sha256": "0d1d0ccc16738baf060bea8b93406c812a46e5357939725d0330e58e2dd26b66",
+  "renderer": "render3.py",
+  "renderer_version": "3.0",
+  "rendered_at_utc": "2026-12-12T00:42:20Z",
+  "rendered_from_branch": "operator/content-render-ar-r9-h00-2026-12-12",
+  "assets": [
+    {
+      "name": "winter_dawn_stream",
+      "type": "video",
+      "source": "pixabay",
+      "title": "Sunrise, Winter, Forest, River, Ice",
+      "author": "Joe_hackney",
+      "url": "https://cdn.pixabay.com/video/2020/01/24/31549-387675144_large.mp4",
+      "page_url": "https://pixabay.com/videos/sunrise-winter-forest-river-ice-31549/",
+      "licence": "Pixabay Content License",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "sha256": "89b273782773c5722ae9ef91fd3575d9079e003922bc4f970d62e683260c18c8",
+      "width": 1920,
+      "height": 1080,
+      "duration_s": 18.033
+    },
+    {
+      "name": "app_focus_ar",
+      "type": "image",
+      "source": "app",
+      "title": "",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/79/fe/70/79fe70a7-4f31-0641-1065-d433c7286db4/MM-baseline-ar-iphone-02-focus.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "cf87cd0e82b53997f666cb4d53da4e818fae9669a7322a27a88e32e062565876",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "app_insights_ar",
+      "type": "image",
+      "source": "app",
+      "title": "",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cd/7d/d3/cd7dd33e-6bb8-0aa9-3bc7-f720c69dd86b/MM-baseline-ar-iphone-06-insights.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "09aee717454effbf3801ee8dd236b24b9bcea0805842b740b4f2275eb27e5937",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "app_companion_ar",
+      "type": "image",
+      "source": "app",
+      "title": "",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/99/bf/7d99bfa8-bcd9-f3e7-3704-9fe10598ffb7/MM-baseline-ar-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "9b243e9b4d33cdde375554147cd55c327cabc67fab497e35b19ef67f7defefec",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    }
+  ],
+  "post_caption": "برد الشتاء والفراش دافئ، وأذان الفجر يناديك.\nما الذي يساعدكم على القيام لصلاة الفجر في الشتاء؟ اكتبوه في التعليقات، قد يفيد غيركم.\nفي مشمش: مواقيت الصلاة حسب موقعك مع تنبيه عند دخول الوقت، شاشة هادئة وقت الصلاة، سجلّ لصلواتك في التقويم، ومعك قطّ لطيف.\nمشمش على آب ستور وجوجل بلاي، وقد يحتاج الحساب الجديد إلى اشتراك برو يتجدّد تلقائيًا.\n#صلاة_الفجر #الفجر #الصلاة #تذكير #مسلم",
+  "contact_sheet": "mishmish-mm-ar-r8-f4-fajr-winter-001.contact.png",
+  "_tracking": {
+    "account": {
+      "tiktok": "@mishmish548",
+      "instagram": "@mishmish.app.team",
+      "youtube": "none (no MishMish channel)"
+    },
+    "strategy": "S-mm-ar-F4-relatable-fajr-winter-msa",
+    "strategy_tags": {
+      "hook": "relatable-scene",
+      "format": "F4",
+      "language": "ar-MSA",
+      "mode": "demo",
+      "angle": "fajr-winter"
+    },
+    "tiktok": {
+      "ct": "tiktok-mm-ar-r8-f4-fajr-winter-001",
+      "app_store": "https://apps.apple.com/sa/app/id6788795610?ct=tiktok-mm-ar-r8-f4-fajr-winter-001",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&utm_source=tiktok&utm_medium=social&utm_campaign=mm-ar-r8-f4-fajr-winter-001"
+    },
+    "instagram": {
+      "ct": "ig-mm-ar-r8-f4-fajr-winter-001",
+      "app_store": "https://apps.apple.com/sa/app/id6788795610?ct=ig-mm-ar-r8-f4-fajr-winter-001",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&utm_source=instagram&utm_medium=social&utm_campaign=mm-ar-r8-f4-fajr-winter-001"
+    },
+    "slot_utc": {
+      "tiktok": "2026-12-15T16:30:00Z",
+      "instagram_reel": "2026-12-15T17:00:00Z",
+      "fallback": "2026-12-17 same times"
+    },
+    "gate": "render + contact-sheet review + -m1 SFX remix + ChatGPT pre-posting score >= 8/10"
+  },
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_s": 13.2,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "size_bytes": 4228719,
+    "crf": 20,
+    "integrated_lufs": -13.7
+  },
+  "sound": {
+    "source": "pixabay",
+    "title": "Vocal Mmms",
+    "author": "andrewfai",
+    "url": "https://cdn.pixabay.com/download/audio/2024/05/31/audio_dfcc64f061.mp3?filename=andrewfai-vocal-mmms-213611.mp3",
+    "page_url": "https://pixabay.com/music/vocal-vocal-mmms-213611/",
+    "licence_url": "https://pixabay.com/service/license-summary/",
+    "start": 60.0,
+    "sha256": "d0c41a9c24365d82d3a544f16cf68b3e55765cf090024885b9ea97600232075a",
+    "source_integrated_lufs": -22.32,
+    "source_true_peak_dbtp": -12.1,
+    "target_lufs": -14.0
+  },
+  "shots": [
+    {
+      "asset": "winter_dawn_stream",
+      "duration_s": 2.6,
+      "start_s": 0.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "push_in": 0.06,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "برد الشتاء والفراش دافئ",
+          "at": 0.0,
+          "until": 1.3,
+          "pop": "words",
+          "px": 92,
+          "lines": [
+            "برد الشتاء والفراش",
+            "دافئ"
+          ]
+        },
+        {
+          "text": "وأذان الفجر يناديك",
+          "at": 1.3,
+          "until": 2.6,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "وأذان الفجر يناديك"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_focus_ar",
+      "duration_s": 3.0,
+      "start_s": 0.0,
+      "crop": [
+        0.1,
+        0.27,
+        0.9,
+        0.98
+      ],
+      "push_in": 0.04,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "شاشة هادئة وقت الصلاة",
+          "at": 0.2,
+          "until": 2.9,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "شاشة هادئة وقت",
+            "الصلاة"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_insights_ar",
+      "duration_s": 2.8,
+      "start_s": 0.0,
+      "crop": [
+        0.1,
+        0.27,
+        0.9,
+        0.98
+      ],
+      "push_in": 0.05,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "سجّل صلاة الفجر في التقويم",
+          "at": 0.2,
+          "until": 2.7,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "سجّل صلاة الفجر في",
+            "التقويم"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_companion_ar",
+      "duration_s": 2.4,
+      "start_s": 0.0,
+      "crop": [
+        0.1,
+        0.27,
+        0.9,
+        0.98
+      ],
+      "push_in": 0.04,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "ومعك قطّ لطيف",
+          "at": 0.2,
+          "until": 2.3,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "ومعك قطّ لطيف"
+          ]
+        }
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "مشمش",
+    "store_line": "مشمش باشتراك برو على آب ستور وجوجل بلاي",
+    "url_line": "",
+    "duration": 2.4
+  },
+  "site_url": "https://kokolabs-dev.github.io/media/mishmish/mm-ar-r8-f4-fajr-winter-001.mp4",
+  "fonts": [
+    "NotoSansArabic-Bold.ttf"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "id": "cs-ar-r3-022",
+  "publish_variant": "cs-ar-r3-022-m1",
+  "strategy_tag": "cs-s17",
+  "strategy_tags": {"hook": "send-to-someone (share hook, about a loved one)", "audience": "supporter / family member, not the smoker", "format": "F1 video", "language": "ar-SA Gulf", "mode": "demo"},
+  "ai_media": false,
+  "status": "written, committed, NOT rendered, NOT reviewed",
+  "publish_media": "cs-ar-r3-022-m1.mp4 only (Pixabay Vocal Mmms bed from 48.0 s + SFX, about -14 LUFS); never the CC0 drone placeholder render",
+  "slot": {
+    "proposed_by": "prop:cs:content-r3-022-023-commit-render-r2:2026-12-12 (earliest free 18:00Z CleanStreak TikTok slot from Tue 15 Dec, after base-branch post.json files 020, 024, 026, stills-021, stills-025, stills-027 and the 13 Dec hand-car-001 post)",
+    "status": "PROPOSAL: 15 Dec 18:00Z is taken twice (020 and 024), 16 Dec 18:00Z by stills-021; 17 Dec 18:00Z has no CleanStreak post on file (stills-025 is held and was at 14:00Z). Check Zernio before queuing."
+  },
+  "posts": [
+    {
+      "channel": "tiktok",
+      "account": "@cleanstreak8",
+      "scheduled_for": "2026-12-17T18:00:00Z",
+      "local_time": "Thu 17 Dec 21:00 Riyadh / 19:00 Brussels",
+      "cover": "first frame (hook visible from 0.0 s)",
+      "tracking_link": "https://apps.apple.com/sa/app/id6759622418?ct=tiktok-cs-ar-r3-022&mt=8",
+      "disclosure": "TikTok brand_organic (commercial content on)"
+    },
+    {
+      "channel": "instagram_reels",
+      "account": "@cleanstreak.sobriety",
+      "scheduled_for": "2026-12-17T18:30:00Z",
+      "local_time": "Thu 17 Dec 21:30 Riyadh / 19:30 Brussels",
+      "type": "Reel, share to feed",
+      "tracking_link": "https://apps.apple.com/sa/app/id6759622418?ct=ig-cs-ar-r3-022&mt=8"
+    }
+  ],
+  "desk_slot": {"tiktok": "2026-12-17T18:00:00Z", "instagram_reels": "2026-12-17T18:30:00Z", "fallback": "2026-12-19T18:00:00Z"},
+  "youtube_shorts": "skip: no CleanStreak channel on record",
+  "caption": "إعلان\nأحد تحبه يبي يترك الدخان؟ أرسل له هذا، وقل له إنك معه.\n١ يشوف كم يوم صار له من يوم وقف\n٢ يقرأ من مكتبة الكتب في التطبيق\n٣ يسوي تمرين اليوم إذا جته الرغبة\nالشاشات بيانات تجريبية من صفحة التطبيق في المتجر.\nCleanStreak\nعلى آب ستور · يتطلب اشتراكًا · مو علاج طبي\nمين أول شخص جا في بالك؟",
+  "hashtags": ["#ترك_التدخين", "#بدون_دخان", "#الإقلاع_عن_التدخين"],
+  "tracking_note": "pt provider token missing since 9 Dec: ct is not counted until it is appended.",
+  "success_measure": "shares per 1,000 views above the account median of the 9-16 Dec posts; >= 300 TikTok views at 48 h; profile visits from TikTok Studio",
+  "readout": "2026-12-19 (48 h) and 2026-12-24 (7 days). If it wins on shares but not profile visits, keep the supporter angle only as an opener for other formats.",
+  "gates_before_posting": [
+    "contact sheet PASS (hook readable at 0.3 s; city/moon cells without face, logo or readable sign; counter band not over the day number; books band only over the top of the featured card; workbook crop as on 018; no store headline or status bar; end card says اشتراك and مو علاج طبي, no ghost caption)",
+    "-m1 sound remix at about -14 LUFS; never the CC0 placeholder",
+    "ChatGPT pre-posting score >= 8/10 (CHATGPT_REQUEST.md Q1)",
+    "caption has no free/مجان (checked 12 Dec)"
+  ]
+}

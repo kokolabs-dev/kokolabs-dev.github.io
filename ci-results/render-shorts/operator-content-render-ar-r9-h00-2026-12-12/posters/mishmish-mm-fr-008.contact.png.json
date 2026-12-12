@@ -1,0 +1,38 @@
+{
+  "mp4": "mm-fr-008.mp4",
+  "duration_s": 13.8,
+  "xfade_s": 0.0,
+  "grid": "4x2",
+  "cell": "540x960",
+  "cells": [
+    {
+      "label": "hook 0.3s",
+      "t": 0.3
+    },
+    {
+      "label": "shot 1",
+      "t": 1.0
+    },
+    {
+      "label": "shot 2",
+      "t": 3.2
+    },
+    {
+      "label": "shot 3",
+      "t": 5.5
+    },
+    {
+      "label": "shot 4",
+      "t": 7.8
+    },
+    {
+      "label": "shot 5",
+      "t": 10.0
+    },
+    {
+      "label": "end card",
+      "t": 12.4
+    }
+  ],
+  "labels_drawn": true
+}

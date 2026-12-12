@@ -1,0 +1,284 @@
+{
+  "app": "mishmish",
+  "id": "mm-ar-r10-f1-dhuhr-lunch-001",
+  "kind": "video",
+  "lang": "ar",
+  "format": "F1 POV screen-only",
+  "storyboard": "content/mishmish/mm-ar-r10-f1-dhuhr-lunch-001/storyboard3.json",
+  "storyboard_sha256": "a0a36d3a0a708d4e8e316bdfe52e1674b36c3a89e75e7e569a39dcce7460f350",
+  "renderer": "render3.py",
+  "renderer_version": "3.0",
+  "rendered_at_utc": "2026-12-12T12:07:12Z",
+  "rendered_from_branch": "operator/content-render-ar-r10-h12-2026-12-12",
+  "assets": [
+    {
+      "name": "app_focus_ar",
+      "type": "image",
+      "source": "app",
+      "title": "",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/79/fe/70/79fe70a7-4f31-0641-1065-d433c7286db4/MM-baseline-ar-iphone-02-focus.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "a3c26c0c6467d75bd29a9c63e926c6b744e1140e51797b402273f6dfca908daa",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "app_insights_ar",
+      "type": "image",
+      "source": "app",
+      "title": "",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cd/7d/d3/cd7dd33e-6bb8-0aa9-3bc7-f720c69dd86b/MM-baseline-ar-iphone-06-insights.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "fceee642d2b64f37ed4cd1e84e2e50161847d5aa94f0ba0fb10e30a428581139",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "app_companion_ar",
+      "type": "image",
+      "source": "app",
+      "title": "",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/99/bf/7d99bfa8-bcd9-f3e7-3704-9fe10598ffb7/MM-baseline-ar-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "5ec81865c748e4ec5559225698887752e396aad0a303b5f233e3487767941651",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    }
+  ],
+  "post_caption": "استراحة الغداء قصيرة، والظهر لا ينتظر.\nمشمش يذكّرك بوقت الصلاة، ويوقف التطبيقات التي تختارها على الأجهزة المدعومة، وتسجّل صلاتك بضغطة.\nبعض الميزات تتطلب اشتراك برو.\nأين تصلّي الظهر في العمل أو الدراسة؟ أخبرنا في التعليقات.",
+  "contact_sheet": "mishmish-mm-ar-r10-f1-dhuhr-lunch-001.contact.png",
+  "_tracking": {
+    "account": {
+      "tiktok": "@mishmish548",
+      "instagram": "@mishmishprayer",
+      "youtube": "none (no MishMish channel)"
+    },
+    "strategy": "S-mm-ar-F1-screenpov-dhuhr-work-msa",
+    "strategy_tags": {
+      "hook": "pov-own-moment",
+      "format": "F1-screen-only",
+      "language": "ar-MSA",
+      "mode": "story+demo",
+      "angle": "dhuhr-lunch-break",
+      "footage": "app-screens-only"
+    },
+    "tiktok": {
+      "ct": "tiktok-mm-ar-r10-f1-dhuhr-lunch-001",
+      "app_store": "https://apps.apple.com/app/id6788795610?ct=tiktok-mm-ar-r10-f1-dhuhr-lunch-001",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&utm_source=tiktok&utm_medium=social&utm_campaign=mm-ar-r10-f1-dhuhr-lunch-001"
+    },
+    "instagram": {
+      "ct": "ig-mm-ar-r10-f1-dhuhr-lunch-001",
+      "app_store": "https://apps.apple.com/app/id6788795610?ct=ig-mm-ar-r10-f1-dhuhr-lunch-001",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&utm_source=instagram&utm_medium=social&utm_campaign=mm-ar-r10-f1-dhuhr-lunch-001"
+    },
+    "_links_note": "Author's links kept as written. The posting links in post.json use the r9 convention (pt placeholder + Play referrer=), which is the form Apple and Google Play actually attribute.",
+    "slot_utc": {
+      "tiktok": "2026-12-17T10:30:00Z",
+      "instagram_reel": "2026-12-17T11:00:00Z",
+      "fallback": "2026-12-19 same times"
+    },
+    "ai_media": false,
+    "gate": "render + contact-sheet review + -m1 SFX remix + ChatGPT pre-posting score >= 8/10"
+  },
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_s": 14.0,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "size_bytes": 3278369,
+    "crf": 20,
+    "integrated_lufs": -13.8
+  },
+  "sound": {
+    "source": "pixabay",
+    "title": "Vocal Mmms",
+    "author": "andrewfai",
+    "url": "https://cdn.pixabay.com/download/audio/2024/05/31/audio_dfcc64f061.mp3?filename=andrewfai-vocal-mmms-213611.mp3",
+    "page_url": "https://pixabay.com/music/vocal-vocal-mmms-213611/",
+    "licence_url": "https://pixabay.com/service/license-summary/",
+    "start": 60.0,
+    "sha256": "d0c41a9c24365d82d3a544f16cf68b3e55765cf090024885b9ea97600232075a",
+    "source_integrated_lufs": -22.11,
+    "source_true_peak_dbtp": -12.1,
+    "target_lufs": -14.0
+  },
+  "shots": [
+    {
+      "asset": "app_focus_ar",
+      "duration_s": 2.4,
+      "start_s": 0.0,
+      "crop": [
+        0.2,
+        0.36,
+        0.79,
+        0.843
+      ],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "استراحة الغداء، ودخل وقت الظهر",
+          "at": 0.0,
+          "until": 1.4,
+          "pop": "words",
+          "px": 92,
+          "lines": [
+            "استراحة الغداء، ودخل",
+            "وقت الظهر"
+          ]
+        },
+        {
+          "text": "والجوال ما زال في يدك",
+          "at": 1.4,
+          "until": 2.4,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "والجوال ما زال في",
+            "يدك"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_focus_ar",
+      "duration_s": 2.6,
+      "start_s": 0.0,
+      "crop": [
+        0.2,
+        0.36,
+        0.79,
+        0.843
+      ],
+      "push_in": 0.1,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "مشمش يوقف تطبيقاتك وقت الصلاة",
+          "at": 0.1,
+          "until": 1.5,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "مشمش يوقف",
+            "تطبيقاتك وقت",
+            "الصلاة"
+          ]
+        },
+        {
+          "text": "على الأجهزة المدعومة",
+          "at": 1.5,
+          "until": 2.5,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "على الأجهزة المدعومة"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_focus_ar",
+      "duration_s": 2.2,
+      "start_s": 0.0,
+      "crop": [
+        0.2,
+        0.36,
+        0.79,
+        0.843
+      ],
+      "push_in": 0.06,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "صلِّ، ثم اضغط: لقد صلّيت",
+          "at": 0.1,
+          "until": 2.1,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "صلِّ، ثم اضغط: لقد",
+            "صلّيت"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_insights_ar",
+      "duration_s": 2.4,
+      "start_s": 0.0,
+      "crop": [
+        0.2,
+        0.36,
+        0.79,
+        0.843
+      ],
+      "push_in": 0.05,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "وتُسجَّل صلاتك في تقويمك",
+          "at": 0.2,
+          "until": 2.3,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "وتُسجَّل صلاتك في",
+            "تقويمك"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_companion_ar",
+      "duration_s": 2.2,
+      "start_s": 0.0,
+      "crop": [
+        0.2,
+        0.36,
+        0.79,
+        0.843
+      ],
+      "push_in": 0.04,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "ومشمش ينتظرك في غرفته",
+          "at": 0.2,
+          "until": 2.1,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "ومشمش ينتظرك في",
+            "غرفته"
+          ]
+        }
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "مشمش",
+    "store_line": "مشمش باشتراك برو على آب ستور وجوجل بلاي",
+    "url_line": "",
+    "duration": 2.2
+  },
+  "site_url": "https://kokolabs-dev.github.io/media/mishmish/mm-ar-r10-f1-dhuhr-lunch-001.mp4",
+  "fonts": [
+    "NotoSansArabic-Bold.ttf"
+  ]
+}

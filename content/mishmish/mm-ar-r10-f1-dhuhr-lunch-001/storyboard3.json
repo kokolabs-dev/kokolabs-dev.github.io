@@ -1,0 +1,128 @@
+{
+  "schema": 3,
+  "kind": "video",
+  "app": "mishmish",
+  "id": "mm-ar-r10-f1-dhuhr-lunch-001",
+  "lang": "ar",
+  "format": "F1 POV screen-only",
+  "_format_detail": "F1 POV, screen-only (no stock): the app's own Dhuhr screen is the situation in second 1",
+  "_commit": "prop:mm:content-commit-render-ar-r10-h12-r2:2026-12-12 (12 Dec). Copied from data/mm_r10_storyboards/mm_marketing_2026-12-12-h12__content__mishmish__2026-12-12-3__storyboard.json. Only mechanical fix: \"format\" shortened to <= 40 characters (render3 text_field limit; the author's text was ~90 characters and would have been refused); the original is kept in _format_detail. No copy changed. Copy questions are in CHATGPT_REQUEST.md of that task.",
+  "arabic_font": "sans",
+  "notes": "mm:marketing:2026-12-12-h12. Viewer's own moment (lunch break at work/school, Dhuhr comes in, phone in hand), the structure behind the only >300-view posts (pov-002, cat-001: 548). New angle: Dhuhr at work, which none of r6-r9 or hand-fajr covers. Strategy arm: screen-POV WITHOUT stock footage, to compare against stock/hand POV (r9 asr-scroll, hand-fajr). No stock, so no no-logos hold. All screens are live ar App Store screenshots (1.0.20, itunes lookup 12 Dec), looked at by this session: 02-focus shows 'حان وقت صلاة الظهر' + praying cat + 'لقد صلّيت' + 'اكتشف Pro'; 06-insights shows the 7-day log + Sept 2026 calendar (demo data); 03-companion-room shows the cat's room. Crop [0.20,0.36,0.79,0.843] = inside the tilted phone screen, below the status bar (status bar at y~0.33), no store headline (headline ends y~0.26), ratio ~0.56. Review checks: (1) the band (y 250-800) covers the focus subtitle and the top of the cat circle but must leave the title 'حان وقت صلاة الظهر' readable at the top; (2) no phone bezel visible at the crop's left edge near the bottom (tilt); (3) shot 2 caption says 'على الأجهزة المدعومة' as the listing does. Truth: lock = 'optional app blocking on supported devices' (live ar description); logging = 'الصلوات التي سجّلتها' on the insights screen; Pro named on end card and post caption; no 'free'; no testimonial. ai_media false (no generated pixel). Gate before posting: render + contact-sheet review + -m1 SFX remix + ChatGPT pre-posting score >= 8/10. COMMIT SESSION (12 Dec) adds review check (4): the commit session could not view the 02-focus pixels; confirm on the contact sheet that no clock or prayer-time digits show inside the crop (a demo Dhuhr like 14:00 would be wrong for the audience, cf. the 7ideas slide-2 fix of 11 Dec); if any show, hold and re-crop. Review check (5): the Latin 'Pro' of the 'اكتشف Pro' button is screen UI, not a caption, so render3's mixed-script rule does not apply; check the band does not cover the 'لقد صلّيت' button in shot 3, which the caption names.",
+  "assets": {
+    "app_focus_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/79/fe/70/79fe70a7-4f31-0641-1065-d433c7286db4/MM-baseline-ar-iphone-02-focus.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    },
+    "app_insights_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cd/7d/d3/cd7dd33e-6bb8-0aa9-3bc7-f720c69dd86b/MM-baseline-ar-iphone-06-insights.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    },
+    "app_companion_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/99/bf/7d99bfa8-bcd9-f3e7-3704-9fe10598ffb7/MM-baseline-ar-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    }
+  },
+  "shots": [
+    {
+      "asset": "app_focus_ar",
+      "duration": 2.4,
+      "crop": [0.20, 0.36, 0.79, 0.843],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        {"text": "استراحة الغداء، ودخل وقت الظهر", "at": 0.0, "until": 1.4, "pop": "words"},
+        {"text": "والجوال ما زال في يدك", "at": 1.4, "until": 2.4}
+      ]
+    },
+    {
+      "asset": "app_focus_ar",
+      "duration": 2.6,
+      "crop": [0.20, 0.36, 0.79, 0.843],
+      "push_in": 0.10,
+      "caption_style": "band",
+      "captions": [
+        {"text": "مشمش يوقف تطبيقاتك وقت الصلاة", "at": 0.1, "until": 1.5},
+        {"text": "على الأجهزة المدعومة", "at": 1.5, "until": 2.5}
+      ]
+    },
+    {
+      "asset": "app_focus_ar",
+      "duration": 2.2,
+      "crop": [0.20, 0.36, 0.79, 0.843],
+      "push_in": 0.06,
+      "caption_style": "band",
+      "captions": [
+        {"text": "صلِّ، ثم اضغط: لقد صلّيت", "at": 0.1, "until": 2.1}
+      ]
+    },
+    {
+      "asset": "app_insights_ar",
+      "duration": 2.4,
+      "crop": [0.20, 0.36, 0.79, 0.843],
+      "push_in": 0.05,
+      "caption_style": "band",
+      "captions": [
+        {"text": "وتُسجَّل صلاتك في تقويمك", "at": 0.2, "until": 2.3}
+      ]
+    },
+    {
+      "asset": "app_companion_ar",
+      "duration": 2.2,
+      "crop": [0.20, 0.36, 0.79, 0.843],
+      "push_in": 0.04,
+      "caption_style": "band",
+      "captions": [
+        {"text": "ومشمش ينتظرك في غرفته", "at": 0.2, "until": 2.1}
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "مشمش",
+    "store_line": "مشمش باشتراك برو على آب ستور وجوجل بلاي",
+    "url_line": "",
+    "duration": 2.2
+  },
+  "sound": {
+    "source": "pixabay",
+    "url": "https://cdn.pixabay.com/download/audio/2024/05/31/audio_dfcc64f061.mp3?filename=andrewfai-vocal-mmms-213611.mp3",
+    "page_url": "https://pixabay.com/music/vocal-vocal-mmms-213611/",
+    "licence_url": "https://pixabay.com/service/license-summary/",
+    "title": "Vocal Mmms",
+    "author": "andrewfai",
+    "start": 60.0
+  },
+  "post_caption": "استراحة الغداء قصيرة، والظهر لا ينتظر.\nمشمش يذكّرك بوقت الصلاة، ويوقف التطبيقات التي تختارها على الأجهزة المدعومة، وتسجّل صلاتك بضغطة.\nبعض الميزات تتطلب اشتراك برو.\nأين تصلّي الظهر في العمل أو الدراسة؟ أخبرنا في التعليقات.",
+  "_sfx_cues": [
+    {"at": 0.0, "sfx": "notification"},
+    {"at": 2.4, "sfx": "whoosh"},
+    {"at": 5.4, "sfx": "tap"},
+    {"at": 7.2, "sfx": "success chime"},
+    {"at": 9.6, "sfx": "meow"}
+  ],
+  "_tracking": {
+    "account": {"tiktok": "@mishmish548", "instagram": "@mishmishprayer", "youtube": "none (no MishMish channel)"},
+    "strategy": "S-mm-ar-F1-screenpov-dhuhr-work-msa",
+    "strategy_tags": {"hook": "pov-own-moment", "format": "F1-screen-only", "language": "ar-MSA", "mode": "story+demo", "angle": "dhuhr-lunch-break", "footage": "app-screens-only"},
+    "tiktok": {
+      "ct": "tiktok-mm-ar-r10-f1-dhuhr-lunch-001",
+      "app_store": "https://apps.apple.com/app/id6788795610?ct=tiktok-mm-ar-r10-f1-dhuhr-lunch-001",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&utm_source=tiktok&utm_medium=social&utm_campaign=mm-ar-r10-f1-dhuhr-lunch-001"
+    },
+    "instagram": {
+      "ct": "ig-mm-ar-r10-f1-dhuhr-lunch-001",
+      "app_store": "https://apps.apple.com/app/id6788795610?ct=ig-mm-ar-r10-f1-dhuhr-lunch-001",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&utm_source=instagram&utm_medium=social&utm_campaign=mm-ar-r10-f1-dhuhr-lunch-001"
+    },
+    "_links_note": "Author's links kept as written. The posting links in post.json use the r9 convention (pt placeholder + Play referrer=), which is the form Apple and Google Play actually attribute.",
+    "slot_utc": {"tiktok": "2026-12-17T10:30:00Z", "instagram_reel": "2026-12-17T11:00:00Z", "fallback": "2026-12-19 same times"},
+    "ai_media": false,
+    "gate": "render + contact-sheet review + -m1 SFX remix + ChatGPT pre-posting score >= 8/10"
+  }
+}

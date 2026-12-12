@@ -1,0 +1,50 @@
+{
+  "id": "mm-ar-r10-f1-dhuhr-lunch-001",
+  "post_id": "mm-r10-dhuhr01",
+  "app": "mishmish",
+  "lang": "ar",
+  "market": "SA",
+  "strategy": "S-mm-ar-F1-screenpov-dhuhr-work-msa",
+  "strategy_tags": {"hook": "pov-own-moment", "format": "F1-screen-only", "language": "ar-msa", "mode": "story+demo", "angle": "dhuhr-lunch-break", "footage": "app-screens-only", "prayer": "dhuhr"},
+  "status": "WRITTEN, NOT RENDERED, NOT REVIEWED. No _hold (no stock assets). Do not post or schedule until render3 has produced the MP4, the contact-sheet review writes PASS (incl. check 4: no clock/prayer-time digits inside the 02-focus crop), the coordinator's -m1 SFX remix exists, ChatGPT scores it >= 8/10, and the paywall wording is confirmed (see truth_check.paywall).",
+  "kind": "video",
+  "video": "media/mishmish/mm-ar-r10-f1-dhuhr-lunch-001.mp4",
+  "poster": "media/mishmish/mm-ar-r10-f1-dhuhr-lunch-001.jpg",
+  "duration_s": 14.0,
+  "ai_media": false,
+  "ai_media_basis": "no stock and no generated pixel: all shots are live ar App Store screenshots (02-focus, 06-insights, 03-companion-room); sound is Pixabay 'Vocal Mmms' (andrewfai)",
+  "posts": [
+    {"platform": "tiktok", "account": "tiktok:@mishmish548", "scheduled_utc": "2026-12-17T10:30:00Z"},
+    {"platform": "instagram_reels", "account": "instagram:@mishmishprayer", "scheduled_utc": "2026-12-17T11:00:00Z"}
+  ],
+  "not_posted_on": {"youtube_shorts": "no MishMish channel"},
+  "fallback_utc": "Sat 19 Dec 2026, same times",
+  "caption": "استراحة الغداء قصيرة، والظهر لا ينتظر.\nمشمش يذكّرك بوقت الصلاة، ويوقف التطبيقات التي تختارها على الأجهزة المدعومة، وتسجّل صلاتك بضغطة.\nبعض الميزات تتطلب اشتراك برو.\nأين تصلّي الظهر في العمل أو الدراسة؟ أخبرنا في التعليقات.",
+  "hashtags": ["#صلاة_الظهر", "#تذكير_بالصلاة", "#مسلم", "#muslimtiktok", "#مشمش"],
+  "sound": "Pixabay: Vocal Mmms (andrewfai), from 60.0 s, Pixabay Content License; post with the rendered (-m1 remixed) audio, no platform library music",
+  "truth_check": {
+    "lock": "shot 2 «مشمش يوقف تطبيقاتك وقت الصلاة» is followed by «على الأجهزة المدعومة»; caption says «التطبيقات التي تختارها على الأجهزة المدعومة» (live ar 1.0.20 description: optional app blocking on supported devices)",
+    "pro": "end card «مشمش باشتراك برو على آب ستور وجوجل بلاي»; caption «بعض الميزات تتطلب اشتراك برو»",
+    "paywall": "OPEN: «بعض الميزات» implies part of the app works without Pro. True for the soft-paywall 1.0.20 builds (posting plan 9 Dec: HARD_PAYWALL_OVERRIDE=false), but the 11 Dec coordinator claim on r6 says the live build has a required paywall. The coordinator confirms which build is live on BOTH stores before posting; if either store still has the hard paywall, use «باشتراك برو» wording (as r9) instead.",
+    "free": "no free / مجان anywhere",
+    "testimonials": "none; no invented users",
+    "prayer_times": "no time digits in captions; Dhuhr during a lunch break is plausible for SA (~12:00) and France/Maghreb (~12:45 Paris) in December; screen digits unverified (review check 4)"
+  },
+  "tracking": {
+    "tiktok": {
+      "app_store": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=tiktok-mm-ar-r10-f1-dhuhr-lunch-001&mt=8",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dtiktok%26utm_medium%3Dsocial%26utm_campaign%3Dmm-ar-r10-f1-dhuhr-lunch-001"
+    },
+    "instagram": {
+      "app_store": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=ig-mm-ar-r10-f1-dhuhr-lunch-001&mt=8",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dmm-ar-r10-f1-dhuhr-lunch-001"
+    },
+    "note": "ct / utm_campaign values are the author's; link form follows the r9 post.json convention (Apple counts ct only with pt; Play attributes only via referrer=). MM_PT_PLACEHOLDER = App Store provider token, not in data/; the coordinator reads it in App Store Connect > Campaigns. Captions can't carry links: bio / pinned comment."
+  },
+  "decision_rule": {
+    "readout": "TikTok at 7 days, IG at 24 h, against MM medians (TT ~73, IG ~70) and the quality bar (avg watch >= 4 s, completion >= 10 %, 1 follow / 100 views); shared readout with r9 asr-scroll (stock POV) and hand-fajr (hand POV)",
+    "expand": ">= 300 TT views: screen-only POV works without footage; make Asr-in-a-meeting and Isha-after-dinner on this template",
+    "stop": "~70 views: screen-only reads as a demo; stop the arm, keep POV on footage or hand POV"
+  },
+  "source": "data/mm_r10_storyboards/mm_marketing_2026-12-12-h12__content__mishmish__2026-12-12-3__post.md"
+}

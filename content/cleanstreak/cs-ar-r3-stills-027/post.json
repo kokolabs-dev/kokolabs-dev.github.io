@@ -1,0 +1,35 @@
+{
+  "id": "cs-ar-r3-stills-027",
+  "strategy_tag": "cs-s22",
+  "strategy_tags": {"hook": "struggle feeling (first-week nights) + comment prompt", "format": "F2 before-after TikTok photo", "language": "ar-MSA", "mode": "demo", "series": "«لحظات الرغبة» part 2"},
+  "ai_media": false,
+  "slot": {
+    "proposed_by": "prop:cs:content-r3-024-027-commit-render:2026-12-12 (earliest free day from Mon 14 Dec, order 026, 024, stills-027, stills-025)",
+    "status": "PROPOSAL: same day as cs-ar-r3-stills-021 (post.json on the base branch: TikTok photo 2026-12-16T18:00:00Z). If 021 is already in Zernio and two CleanStreak TikToks a day are not wanted, shift (see handoff). Must stay after cs-ar-r3-026 (series part 1)."
+  },
+  "posts": [
+    {
+      "channel": "tiktok_photo",
+      "account": "@cleanstreak8",
+      "scheduled_for": "2026-12-16T14:00:00Z",
+      "local_time": "Wed 16 Dec 17:00 Riyadh / 15:00 Brussels",
+      "music": "add a calm instrumental bed from the TikTok commercial library at posting (photo mode has no rendered sound)",
+      "tracking_link": "https://apps.apple.com/sa/app/id6759622418?ct=tiktok-cs-ar-r3-stills-027&mt=8",
+      "disclosure": "TikTok commercial content on"
+    }
+  ],
+  "desk_slot": {"tiktok_photo": "2026-12-22T14:00:00Z"},
+  "instagram": "not posted: carousels get 1-7 views on IG (11 Dec rule)",
+  "youtube_shorts": "skip",
+  "caption": "إعلان | الأسبوع الأول بدون سيجارة… الليل فيه أطول من النهار. أي ليلة كانت الأصعب عليك؟ اكتبها في التعليقات، وأجمل ردّ يكون الجزء ٣. في CleanStreak العدّاد يحسب كل يوم تكمله. التطبيق يتطلّب اشتراكًا، وهو ليس علاجًا طبيًا.",
+  "hashtags": ["#ترك_التدخين", "#الإقلاع_عن_التدخين", "#لحظات_الرغبة", "#CleanStreak"],
+  "dependency": "If cs-ar-r3-026 fails review or is not posted first, post this alone and remove «وأجمل ردّ يكون الجزء ٣» (desk rule).",
+  "follow_through": "Reply in the brand voice (short, plain, no medical advice) to the first comments within 24 h. Part 3 only if a real comment gives the line, paraphrased without a name or quoted with permission. Never invent a testimonial.",
+  "tracking_note": "pt provider token missing: ct is not counted until it is appended.",
+  "readout": "TikTok at 48 h and 7 days vs ba-015 (82 views, 9.0% completion); count comments.",
+  "gates_before_posting": [
+    "contact sheet PASS (slide 1 text readable over moon/clouds, max 3 lines; slide 2 band does not hide the counter number; last slide is a real app screen naming the subscription)",
+    "ChatGPT pre-posting score >= 8/10 (CHATGPT_REQUEST.md Q1)",
+    "caption has no free/مجان (checked 12 Dec)"
+  ]
+}

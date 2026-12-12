@@ -1,0 +1,30 @@
+{
+  "id": "cs-ar-r3-stills-025",
+  "strategy_tag": "cs-s-series-craving-2-traffic-msa-F3",
+  "strategy_tags": {"hook": "struggle-question (situation)", "format": "F3 story carousel, TikTok photo mode", "language": "ar-MSA", "mode": "demo", "series": "«متى تأتيك الرغبة؟» part 2"},
+  "ai_media": false,
+  "status": "HELD (storyboard3.json _hold): stock declarations not confirmable + 6-slide story invalid. Do not post. The slot below is void until the hold is lifted and a contact sheet passes.",
+  "slot": {
+    "proposed_by": "prop:cs:content-r3-024-027-commit-render:2026-12-12 (earliest free day from Mon 14 Dec, order 026, 024, stills-027, stills-025)",
+    "status": "PROPOSAL, void while held. Must stay after cs-ar-r3-024 (series part 1)."
+  },
+  "posts": [
+    {
+      "channel": "tiktok_photo",
+      "account": "@cleanstreak8",
+      "scheduled_for": "2026-12-17T14:00:00Z",
+      "local_time": "Thu 17 Dec 17:00 Riyadh / 15:00 Brussels",
+      "music": "add a calm instrumental bed from the TikTok commercial library at posting (photo mode has no rendered sound)",
+      "tracking_link": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-ar-r3-stills-025&mt=8",
+      "disclosure": "TikTok commercial content on"
+    }
+  ],
+  "desk_slot": {"tiktok_photo": "2026-12-20T18:00:00Z"},
+  "instagram": "not posted: carousels got 1-7 views on IG (11 Dec rule)",
+  "youtube_shorts": "skip",
+  "caption": "إعلان\nالزحمة، والتأخير، وأول ما تفكر فيه سيجارة؟\nهذا الجزء الثاني من «متى تأتيك الرغبة؟». الجزء الأول كان عن وقت ما بعد الأكل.\nCleanStreak يحسب أيامك من يوم توقفت، وتسجّل فيه مزاجك وتجرّب تمرين اليوم.\nالشاشات بيانات تجريبية. التطبيق يتطلب اشتراكًا عبر App Store، وليس علاجًا طبيًا.\nأين تشتد عليك الرغبة أكثر؟ الجواب الأكثر تكرارًا يكون الجزء الثالث.",
+  "hashtags": ["#ترك_التدخين", "#الإقلاع_عن_التدخين", "#بدون_دخان", "#الزحمة"],
+  "dependency": "If part 1 (cs-ar-r3-024) is not posted before this, delete «الجزء الأول كان عن وقت ما بعد الأكل.» and change slide 2 sub to «في الزحمة» (desk rule).",
+  "readout": "TikTok at 48 h and 7 days vs the carousel floor of 43-82 views and 4-5 s average watch; count comments (part 3 promise).",
+  "gates_before_posting": ["hold lifted with a re-sourced traffic clip and a valid slide count", "contact sheet PASS", "ChatGPT score >= 8/10", "caption has no free/مجان (checked 12 Dec)"]
+}

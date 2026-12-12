@@ -1,0 +1,61 @@
+{
+  "schema": 3,
+  "kind": "carousel",
+  "variant": "before-after",
+  "app": "cleanstreak",
+  "id": "cs-ar-r3-stills-027",
+  "lang": "ar",
+  "format": "F2",
+  "arabic_font": "sans",
+  "notes": "Source: cs:marketing:2026-12-12-h12 (content/cleanstreak/2026-12-12-4/storyboard.json), committed by prop:cs:content-r3-024-027-commit-render:2026-12-12 on 12 Dec 2026. Changes (layout/schema only, no word changed): (1) 'format' shortened to 'F2' (render3 allows max 40 characters); desk value was 'F2 2-slide before/after, TikTok photo mode only (carousels get 1-7 views on Instagram, 11 Dec rule)'. (2) Slide 2 sub was «CleanStreak · يتطلّب اشتراكًا · ليس علاجًا طبيًا» on one line: render3 refuses a line mixing Latin and Arabic letters, and '·' is a known font gap (desk note on stills-025), so the app name is on its own line and the second '·' is the Arabic comma: «CleanStreak\\nيتطلّب اشتراكًا، ليس علاجًا طبيًا» (2 lines, the sub maximum). Pixabay page 27186 re-read 12 Dec 2026: 'Crescent moon and moving clouds', motionstock, published 26 Sep 2019, 'Free for use under the Pixabay Content License', no AI label, no person (clip already passed in cs-ar-r3-016; frame 4.0 s inside the measured 10 s). Desk notes: F2 had the best CleanStreak TikTok completion of the week (ba-015: 9.0%) but only 82 views. NEW hook, not a repost of ba-015: the feeling of the first week's nights, plus a comment prompt. Light MSA. Slide 2 uses the real ar-SA counter screenshot with the crop and band that passed in 016. Every word was checked by the desk against the live ar-SA 3.0.8 listing (itunes lookup, 12 Dec). Not rendered, not reviewed.",
+  "_strategy": {
+    "id": "cs-s22",
+    "hook_type": "struggle feeling (first-week nights) + comment prompt",
+    "trigger": "night / time-based",
+    "format": "F2 before-after TikTok photo",
+    "language": "ar-MSA",
+    "mode": "demo payoff (counter)",
+    "series": "لحظات الرغبة, part 2"
+  },
+  "_tracking": {
+    "tiktok": "https://apps.apple.com/sa/app/id6759622418?ct=tiktok-cs-ar-r3-stills-027&mt=8",
+    "note": "ct is only counted once pt is appended (missing). TikTok only; there is no Instagram post for this asset."
+  },
+  "assets": {
+    "crescent": {
+      "type": "video",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2019/09/24/27186-362518474_large.mp4",
+      "page_url": "https://pixabay.com/videos/crescent-moon-cloud-night-sky-27186/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "title": "Crescent moon and moving clouds",
+      "author": "motionstock"
+    },
+    "counter": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/ab/95/8dab9504-1169-fe51-2893-7a893eee8051/2026-11-16-ar-SA-01-progress.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "title": "CleanStreak ar-SA App Store screenshot 01 (progress counter, demo data)",
+      "author": "CleanStreak"
+    }
+  },
+  "slides": [
+    {
+      "asset": "crescent",
+      "at": 4.0,
+      "caption_style": "outline",
+      "text": "أول أسبوع بدون سيجارة:\nكل ليلة أطول؟",
+      "sub": "اكتب في التعليقات: أي ليلة كانت الأصعب؟"
+    },
+    {
+      "asset": "counter",
+      "crop": [0.035, 0.131, 0.965, 0.892],
+      "caption_style": "band",
+      "text": "وكل ليلة تتجاوزها تُحسب لك",
+      "sub": "CleanStreak\nيتطلّب اشتراكًا، ليس علاجًا طبيًا"
+    }
+  ],
+  "post_caption": "إعلان | الأسبوع الأول بدون سيجارة… الليل فيه أطول من النهار. أي ليلة كانت الأصعب عليك؟ اكتبها في التعليقات، وأجمل ردّ يكون الجزء ٣. في CleanStreak العدّاد يحسب كل يوم تكمله. التطبيق يتطلّب اشتراكًا، وهو ليس علاجًا طبيًا."
+}

@@ -1,0 +1,40 @@
+{
+  "id": "cs-ar-r3-024",
+  "publish_variant": "cs-ar-r3-024-m1",
+  "strategy_tag": "cs-s-series-craving-1-aftermeal-msa-F4",
+  "strategy_tags": {"hook": "struggle-question (situation)", "format": "F4 video", "language": "ar-MSA", "mode": "demo", "series": "«متى تأتيك الرغبة؟» part 1"},
+  "ai_media": false,
+  "slot": {
+    "proposed_by": "prop:cs:content-r3-024-027-commit-render:2026-12-12 (earliest free day from Mon 14 Dec, order 026, 024, stills-027, stills-025)",
+    "status": "PROPOSAL: collides with cs-ar-r3-020 (post.json on the base branch: TikTok 2026-12-15T18:00:00Z, IG 18:30:00Z). If 020 is already in Zernio, shift this post (see content-cs-r3-024-027-handoff.md)."
+  },
+  "posts": [
+    {
+      "channel": "tiktok",
+      "account": "@cleanstreak8",
+      "scheduled_for": "2026-12-15T18:00:00Z",
+      "local_time": "Tue 15 Dec 21:00 Riyadh / 19:00 Brussels",
+      "tracking_link": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-ar-r3-024&mt=8",
+      "disclosure": "TikTok brand_organic (commercial content on)"
+    },
+    {
+      "channel": "instagram_reels",
+      "account": "@cleanstreak.sobriety",
+      "scheduled_for": "2026-12-15T18:30:00Z",
+      "local_time": "Tue 15 Dec 21:30 Riyadh / 19:30 Brussels",
+      "tracking_link": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=ig-cs-ar-r3-024&mt=8"
+    }
+  ],
+  "desk_slot": {"tiktok": "2026-12-19T18:00:00Z", "instagram_reels": "2026-12-19T18:30:00Z"},
+  "youtube_shorts": "skip: no CleanStreak channel on record",
+  "caption": "إعلان\nبعد الأكل بالذات؟ هل هذا أصعب وقت عندك؟\nCleanStreak يحسب أيامك من يوم توقفت، وفيه تمرين يومي تجرّبه حين تأتي الرغبة.\nالشاشات بيانات تجريبية. التطبيق يتطلب اشتراكًا عبر App Store، وليس علاجًا طبيًا.\nمتى تأتيك الرغبة أنت؟ اكتبها في التعليقات، والجزء الثاني غدًا.",
+  "hashtags": ["#ترك_التدخين", "#الإقلاع_عن_التدخين", "#بدون_دخان", "#بعد_الأكل"],
+  "readout": "TikTok at 48 h and 7 days, Instagram at 24 h. Win: >= 300 TikTok views at 48 h, or >= 262 with a lower IG skip rate than 014's 83%. Under 300 at 48 h: next part gets a new hook type; never repost this cut.",
+  "gates_before_posting": [
+    "contact sheet PASS (no face/logo/readable text in tea_pour frames, crops show no store headline or status bar, bands not over counter digits or milestone rows)",
+    "-m1 sound remix (Pixabay Vocal Mmms, start 30 s) at about -14 LUFS; never the CC0 placeholder",
+    "ChatGPT pre-posting score >= 8/10 (CHATGPT_REQUEST.md Q1)",
+    "caption: remove «والجزء الثاني غدًا» unless cs-ar-r3-stills-025 is scheduled for the next day (it is held)",
+    "caption has no free/مجان (checked 12 Dec)"
+  ]
+}

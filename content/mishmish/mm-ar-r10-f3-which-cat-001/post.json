@@ -1,0 +1,44 @@
+{
+  "id": "mm-ar-r10-f3-which-cat-001",
+  "post_id": "mm-r10-whichcat01",
+  "app": "mishmish",
+  "lang": "ar",
+  "market": "SA",
+  "strategy": "S-mm-ar-F3-identity-quiz-cats-msa",
+  "strategy_tags": {"hook": "identity-quiz", "format": "F3-carousel-10", "language": "ar-msa", "mode": "story", "angle": "companions", "footage": "app-screens-only", "cta": "comment-your-pick + series part 2"},
+  "status": "WRITTEN, NOT RENDERED, NOT REVIEWED. No _hold (no stock assets). Do not post or schedule until render3 has produced the 10 slides, the contact-sheet review at full size writes PASS (sharpness of slides 3-9, names match, no store subtitle/headline/footer, no clock digits on slide 2), ChatGPT scores it >= 8/10, and the paywall wording is confirmed (see truth_check.paywall).",
+  "kind": "carousel",
+  "slides_dir": "media/mishmish/mm-ar-r10-f3-which-cat-001/",
+  "ai_media": false,
+  "ai_media_basis": "no stock and no generated pixel: the cat art is the app's own illustration on the live ar App Store screenshots 07-friends, 02-focus and 03-companion-room",
+  "posts": [
+    {"platform": "tiktok_photo", "account": "tiktok:@mishmish548", "scheduled_utc": "2026-12-18T19:30:00Z"}
+  ],
+  "not_posted_on": {"instagram": "carousels got 1-7 views there (readout 11 Dec); if it is ever reused on IG, only on @mishmishprayer, never @mishmishapp", "youtube_shorts": "n/a (photo carousel)"},
+  "fallback_utc": "Sun 20 Dec 2026 19:30",
+  "caption": "أيّ قطّ يشبهك؟ أنا أقرب إلى زوزو قبل الفجر.\nاكتب اسم قطّك في التعليقات، والقطّ الأكثر اختيارًا يأخذ الجزء الثاني.\nفي مشمش تختار رفيقًا يرافق صلواتك وعاداتك اليومية. بعض الميزات ضمن اشتراك برو.",
+  "hashtags": ["#مشمش", "#قطط", "#أي_واحد_أنت", "#مسلم", "#muslimtiktok"],
+  "sound": "TikTok photo mode needs a sound: use the Pixabay 'Vocal Mmms' bed if Zernio accepts an uploaded track; otherwise no library sound (owner rule)",
+  "truth_check": {
+    "names": "the 8 names are those printed on store screenshot 07 (author); slide-to-cat match is review check 4",
+    "traits": "playful character lines, not features or user results",
+    "companion_choice": "real feature (screenshot 07 subtitle «اختر رفيقًا لممارساتك اليومية»)",
+    "pro": "slide 10 sub «بعض الميزات ضمن اشتراك برو»; caption ends with the same line",
+    "paywall": "OPEN: same as mm-ar-r10-f1-dhuhr-lunch-001: «بعض الميزات» is only true if the live build on both stores has the soft paywall (1.0.20, HARD_PAYWALL_OVERRIDE=false); otherwise switch to «باشتراك برو» wording before posting.",
+    "brand_voice": "«أنا أقرب إلى زوزو قبل الفجر» is the brand speaking in first person, not a user or testimonial (flagged to ChatGPT)",
+    "free": "no free / مجان anywhere"
+  },
+  "tracking": {
+    "tiktok": {
+      "app_store": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=tiktok-mm-ar-r10-f3-which-cat-001&mt=8",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dtiktok%26utm_medium%3Dsocial%26utm_campaign%3Dmm-ar-r10-f3-which-cat-001"
+    },
+    "note": "Captions can't carry links: bio / pinned comment. ct / utm_campaign values are the author's; link form follows the r9 convention. MM_PT_PLACEHOLDER = App Store provider token, not in data/."
+  },
+  "decision_rule": {
+    "readout": "7 days; comments are the main measure",
+    "expand": ">= 10 comments naming a cat: part 2 (the winner + focus screen) within 48 h; >= 300 views: identity-quiz arm continues (next «أي رفيق لكل صلاة»)",
+    "stop": "~70 views and 0 comments: stop the arm"
+  },
+  "source": "data/mm_r10_storyboards/mm_marketing_2026-12-12-h12__content__mishmish__2026-12-12-4__post.md"
+}

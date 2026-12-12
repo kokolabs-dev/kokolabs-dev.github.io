@@ -1,0 +1,70 @@
+{
+  "schema": 3,
+  "kind": "carousel",
+  "variant": "story",
+  "app": "mishmish",
+  "id": "mm-ar-r10-f3-which-cat-001",
+  "lang": "ar",
+  "format": "F3 identity-quiz story carousel",
+  "_format_detail": "F3 10-slide story carousel, personality pick ('which one are you?'), TikTok photo mode only",
+  "_commit": "prop:mm:content-commit-render-ar-r10-h12-r2:2026-12-12 (12 Dec). Copied from data/mm_r10_storyboards/mm_marketing_2026-12-12-h12__content__mishmish__2026-12-12-4__storyboard.json. Only mechanical fix: \"format\" shortened to <= 40 characters (render3 text_field limit; the author's text was ~90 characters and would have been refused); the original is kept in _format_detail. No copy changed. Copy questions are in CHATGPT_REQUEST.md of that task.",
+  "arabic_font": "sans",
+  "notes": "mm:marketing:2026-12-12-h12. New strategy arm: identity/quiz carousel built on the cat companions (cat-001 meme = 548 views, the cat is the brand's most shareable asset). Goal of the format: comments ('I'm Koko') and saves, plus a reason to follow (part 2 = the cat chosen most in comments). All images are the live ar App Store screenshot 07 (8 companions, names printed under each cat), 02-focus and 03-companion-room, looked at by this session on 12 Dec. Crops avoid the store headline ('رفاقٌ إلى جانبك', y 0.03-0.22 at x 0.46-0.93) and the store subtitle (y ~0.25, x 0.52-0.93) and the footer '07 / 07' (y ~0.975). The per-cat crops are ~350 px wide, so the renderer upscales ~3x: REVIEW CHECK 1 = sharpness of slides 3-9 at full size (redo with two cats per slide if soft). REVIEW CHECK 2 = the outline text block (y 250-800) sits over the cats' ears/caps; acceptable if the face stays clear. Traits are playful personality lines, not app features or user claims. Companion choice is real (screenshot 07: 'اختر رفيقًا لممارساتك اليومية'). Slide 10 is a real app screen and names Pro. Carousels go to TikTok only (IG carousels got 1-7 views). ai_media false: the cat art is the app's own illustration shipped in the store listing, nothing generated for this post. COMMIT SESSION (12 Dec) adds: REVIEW CHECK 3 = slides 1 and 4 start at y 0.265, only ~0.015 below the store subtitle (y ~0.25): confirm no subtitle descenders show at the top edge; slide 1's crop is ~0.66 wide:tall, so cover-scaling trims ~15 % from each side: confirm the outer cats and their printed names are not cut. REVIEW CHECK 4 = the printed name under each cat on slides 3-9 must match the slide text (the commit session could not view the pixels; the per-cat crops were chosen by the author). REVIEW CHECK 5 = slide 2 (02-focus): no clock or prayer-time digits inside the crop.",
+  "assets": {
+    "app_companions_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/92/49/d4/9249d467-c2fe-2b45-b0bb-d4a736f53200/MM-baseline-ar-iphone-07-friends.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    },
+    "app_focus_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/79/fe/70/79fe70a7-4f31-0641-1065-d433c7286db4/MM-baseline-ar-iphone-02-focus.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    },
+    "app_companion_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/99/bf/7d99bfa8-bcd9-f3e7-3704-9fe10598ffb7/MM-baseline-ar-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    }
+  },
+  "slides": [
+    {"asset": "app_companions_ar", "crop": [0.0, 0.265, 1.0, 0.965], "caption_style": "outline",
+     "text": "أيّ قطّ في مشمش يشبهك؟", "sub": "اختر واحدًا قبل أن تقلب"},
+    {"asset": "app_focus_ar", "crop": [0.20, 0.36, 0.79, 0.843], "caption_style": "band",
+     "text": "ثمانية رفاق يرافقون يومك وصلاتك", "sub": "واحد منهم فقط يشبهك. اكتب اسمه في التعليقات"},
+    {"asset": "app_companions_ar", "crop": [0.0, 0.235, 0.33, 0.505], "caption_style": "outline",
+     "text": "مومو", "sub": "متحمّس دائمًا، أول من يقف للصلاة"},
+    {"asset": "app_companions_ar", "crop": [0.67, 0.265, 0.98, 0.52], "caption_style": "outline",
+     "text": "سمسم", "sub": "الحكيم. عنده نصيحة لكل موقف"},
+    {"asset": "app_companions_ar", "crop": [0.165, 0.47, 0.465, 0.715], "caption_style": "outline",
+     "text": "كوكو", "sub": "أناقة يوم الجمعة طوال الأسبوع"},
+    {"asset": "app_companions_ar", "crop": [0.54, 0.47, 0.84, 0.715], "caption_style": "outline",
+     "text": "لولو", "sub": "هادئة. أذكار الصباح قبل القهوة"},
+    {"asset": "app_companions_ar", "crop": [0.69, 0.70, 0.97, 0.92], "caption_style": "outline",
+     "text": "لوزة", "sub": "تحب الترتيب: كل صلاة في وقتها"},
+    {"asset": "app_companions_ar", "crop": [0.355, 0.70, 0.635, 0.92], "caption_style": "outline",
+     "text": "زوزو", "sub": "نعسان قليلًا، لكنه لا يفوّت الفجر"},
+    {"asset": "app_companions_ar", "crop": [0.03, 0.70, 0.31, 0.92], "caption_style": "outline",
+     "text": "توتة", "sub": "تشجّع الجميع وتفرح بكل خطوة"},
+    {"asset": "app_companion_ar", "crop": [0.20, 0.36, 0.79, 0.843], "caption_style": "band",
+     "text": "اختر رفيقك في مشمش", "sub": "بعض الميزات ضمن اشتراك برو"}
+  ],
+  "post_caption": "أيّ قطّ يشبهك؟ أنا أقرب إلى زوزو قبل الفجر.\nاكتب اسم قطّك في التعليقات، والقطّ الأكثر اختيارًا يأخذ الجزء الثاني.\nفي مشمش تختار رفيقًا يرافق صلواتك وعاداتك اليومية. بعض الميزات ضمن اشتراك برو.",
+  "_tracking": {
+    "account": {"tiktok": "@mishmish548 (photo mode)", "instagram": "none: carousels die on IG (1-7 views)", "youtube": "none (no MishMish channel)"},
+    "strategy": "S-mm-ar-F3-identity-quiz-cats-msa",
+    "strategy_tags": {"hook": "identity-quiz", "format": "F3-story-carousel", "language": "ar-MSA", "mode": "story", "angle": "companions", "footage": "app-screens-only", "cta": "comment-your-pick + series part 2"},
+    "tiktok": {
+      "ct": "tiktok-mm-ar-r10-f3-which-cat-001",
+      "app_store": "https://apps.apple.com/app/id6788795610?ct=tiktok-mm-ar-r10-f3-which-cat-001",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&utm_source=tiktok&utm_medium=social&utm_campaign=mm-ar-r10-f3-which-cat-001"
+    },
+    "_links_note": "Author's links kept as written. The posting links in post.json use the r9 convention (pt placeholder + Play referrer=).",
+    "slot_utc": {"tiktok_photo": "2026-12-18T19:30:00Z", "fallback": "2026-12-20T19:30:00Z"},
+    "ai_media": false,
+    "gate": "render + contact-sheet review at full size (sharpness of slides 3-9) + ChatGPT pre-posting score >= 8/10"
+  }
+}

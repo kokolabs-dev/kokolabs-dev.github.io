@@ -1,0 +1,400 @@
+{
+  "app": "mishmish",
+  "id": "mm-fr-r11-f3-ramadan-001",
+  "kind": "carousel",
+  "lang": "fr",
+  "format": "F3 story carousel, Ramadan countdown",
+  "storyboard": "content/mishmish/mm-fr-r11-f3-ramadan-001/storyboard3.json",
+  "storyboard_sha256": "ef02da273493fac301d078d2499ac34e24ee43ab92100fbc048aef9d3612bb92",
+  "renderer": "render3.py",
+  "renderer_version": "3.0",
+  "rendered_at_utc": "2026-12-12T13:47:27Z",
+  "rendered_from_branch": "operator/content-render-fr-r11-2026-12-12",
+  "assets": [
+    {
+      "name": "app_room_fr",
+      "type": "image",
+      "source": "app",
+      "title": "MishMish FR App Store screenshot 03 (companion room)",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/8b/f4/5d8bf444-295d-03be-b09b-9e408a0e3757/MM-baseline-fr-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/fr/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "a28d965c103a7b6bde1c24b817227c043e1c22bf95c4ae5cea36c4646f21016b",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "winter_dawn_stream",
+      "type": "video",
+      "source": "pixabay",
+      "title": "Sunrise, Winter, Forest, River, Ice",
+      "author": "Joe_hackney",
+      "url": "https://cdn.pixabay.com/video/2020/01/24/31549-387675144_large.mp4",
+      "page_url": "https://pixabay.com/videos/sunrise-winter-forest-river-ice-31549/",
+      "licence": "Pixabay Content License",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "sha256": "89b273782773c5722ae9ef91fd3575d9079e003922bc4f970d62e683260c18c8",
+      "width": 1920,
+      "height": 1080,
+      "duration_s": 18.033
+    },
+    {
+      "name": "tea_tray",
+      "type": "image",
+      "source": "pixabay",
+      "title": "Lantern, Ramadan, Tea, Egypt (only the crops without the lantern are used)",
+      "author": "Ahmedsaborty",
+      "url": "https://cdn.pixabay.com/photo/2018/05/27/22/55/lantern-3434857_1280.jpg",
+      "page_url": "https://pixabay.com/photos/lantern-ramadan-tea-egypt-3434857/",
+      "licence": "Pixabay Content License",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "sha256": "c3c62cdc7db0600e2174812c7de61c9e761695a714143cadad5dd7ceb5a6c2c6",
+      "width": 1280,
+      "height": 854,
+      "duration_s": null
+    },
+    {
+      "name": "app_insights_fr",
+      "type": "image",
+      "source": "app",
+      "title": "MishMish FR App Store screenshot 06 (insights, demo data)",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/c6/53/84c65376-e4e6-03d9-6f6e-128d7969345e/MM-baseline-fr-iphone-06-insights.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/fr/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "9abc2977eb94120a5354217e6919c92eb05a8652a51268f6a8e1925260686f16",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "app_adhkar_fr",
+      "type": "image",
+      "source": "app",
+      "title": "MishMish FR App Store screenshot 04 (adhkar)",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/64/57/15/6457159f-88b1-5485-fffe-b11c689b5c29/MM-baseline-fr-iphone-04-adhkar.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/fr/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "0e4168faee17c781d0845ec01f7658df2668337b5a3c176f9be4adddc320f09c",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "app_focus_fr",
+      "type": "image",
+      "source": "app",
+      "title": "MishMish FR App Store screenshot 02 (focus screen)",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/03/0e/50030e0e-b684-e17d-5de7-4800565d99de/MM-baseline-fr-iphone-02-focus.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/fr/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "6b4b1f50c13113fbff05116c6100a68085f230c861754d943707d5b20f5b2b5e",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    }
+  ],
+  "post_caption": "Ramadan 2027 commence dans environ 8 semaines : début attendu le lundi 8 février, à confirmer avec le croissant.\nÀ Paris, le ftour tombe à 17h59 le premier jour et vers 18h45 à la fin du mois. Pour le shour, tout dépend du calendrier de ta mosquée : le premier jour, Fajr est à 6h24 avec un calcul à 18° et à 7h00 avec le calcul UOIF (12°). Suis toujours l’horaire de ta mosquée.\nEnregistre ce post et dis-nous en commentaire quel calendrier suit ta mosquée.\nDans MishMish : les horaires de prière pour ton lieu et la méthode de ton choix, une alerte à chaque adhan, tes adhkar avec compteur, le suivi de tes prières et un écran calme pour prier (blocage d’applis sur les appareils compatibles).\nMishMish Pro est un abonnement facultatif, sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
+  "contact_sheet": "mishmish-mm-fr-r11-f3-ramadan-001.contact.png",
+  "_tracking": {
+    "post_id": "mm-fr-r11-ramadan01",
+    "strategy": "S-mm-fr-F3-ramadan-countdown",
+    "strategy_tags": {
+      "hook": "countdown-number",
+      "format": "F3-story-10",
+      "language": "fr",
+      "mode": "utility+demo",
+      "angle": "ramadan-2027-shour-ftour-times"
+    },
+    "account": {
+      "tiktok": "French MishMish account once created and connected in Zernio (photo mode); until then tiktok:@mishmish548",
+      "instagram": "none: carousels die on IG (1-7 views)"
+    },
+    "slot_utc": {
+      "tiktok_photo": "2026-12-16T12:00:00Z",
+      "fallback": "2026-12-18T12:00:00Z (after 19 Dec: slide 1 and caption say 'environ 7 semaines')"
+    },
+    "ai_media": false,
+    "gate": "render + contact-sheet review (incl. slide 6 sharpness) + ChatGPT pre-posting score >= 8/10"
+  },
+  "variant": "story",
+  "slides": [
+    {
+      "slide": "slide-01.jpg",
+      "asset": "app_room_fr",
+      "at_s": 0.0,
+      "crop": [
+        0.215,
+        0.36,
+        0.795,
+        0.84
+      ],
+      "caption_style": "outline",
+      "text": "Ramadan 2027 dans environ 8 semaines",
+      "sub": "Début attendu le lundi 8 février, selon le croissant",
+      "px": 96,
+      "lines": [
+        "Ramadan 2027",
+        "dans environ 8",
+        "semaines"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "Début attendu le lundi 8",
+          "février, selon le croissant"
+        ]
+      }
+    },
+    {
+      "slide": "slide-02.jpg",
+      "asset": "winter_dawn_stream",
+      "at_s": 4.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "Shour et ftour à Paris : les horaires",
+      "sub": "Enregistre ce post pour le retrouver pendant le mois",
+      "px": 96,
+      "lines": [
+        "Shour et ftour à",
+        "Paris : les",
+        "horaires"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "Enregistre ce post pour le",
+          "retrouver pendant le mois"
+        ]
+      }
+    },
+    {
+      "slide": "slide-03.jpg",
+      "asset": "winter_dawn_stream",
+      "at_s": 9.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "Jour 1 : shour jusqu’à 6h24 ou 7h00",
+      "sub": "Selon ta mosquée : calcul à 18° ou 12°",
+      "px": 96,
+      "lines": [
+        "Jour 1 : shour",
+        "jusqu’à 6h24 ou",
+        "7h00"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "Selon ta mosquée : calcul à 18°",
+          "ou 12°"
+        ]
+      }
+    },
+    {
+      "slide": "slide-04.jpg",
+      "asset": "tea_tray",
+      "at_s": 0.0,
+      "crop": [
+        0.55,
+        0.0,
+        0.925,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "Jour 1 : ftour à 17h59",
+      "sub": "Lundi 8 février, heure du Maghrib à Paris",
+      "px": 96,
+      "lines": [
+        "Jour 1 : ftour à",
+        "17h59"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "Lundi 8 février, heure du",
+          "Maghrib à Paris"
+        ]
+      }
+    },
+    {
+      "slide": "slide-05.jpg",
+      "asset": "winter_dawn_stream",
+      "at_s": 14.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "Fin du mois : shour jusqu’à 5h34 ou 6h11",
+      "sub": "Lundi 8 mars, calcul à 18° ou 12°",
+      "px": 96,
+      "lines": [
+        "Fin du mois :",
+        "shour jusqu’à",
+        "5h34 ou 6h11"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "Lundi 8 mars, calcul à 18° ou",
+          "12°"
+        ]
+      }
+    },
+    {
+      "slide": "slide-06.jpg",
+      "asset": "tea_tray",
+      "at_s": 0.0,
+      "crop": [
+        0.08,
+        0.22,
+        0.3,
+        0.92
+      ],
+      "caption_style": "outline",
+      "text": "Fin du mois : ftour à 18h45",
+      "sub": "46 minutes plus tard qu’au jour 1",
+      "px": 96,
+      "lines": [
+        "Fin du mois :",
+        "ftour à 18h45"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "46 minutes plus tard qu’au jour",
+          "1"
+        ]
+      }
+    },
+    {
+      "slide": "slide-07.jpg",
+      "asset": "app_insights_fr",
+      "at_s": 0.0,
+      "crop": [
+        0.215,
+        0.36,
+        0.795,
+        0.84
+      ],
+      "caption_style": "band",
+      "text": "Note tes prières pendant tout le mois",
+      "sub": "Ton calendrier et ton historique dans MishMish",
+      "px": 96,
+      "lines": [
+        "Note tes prières",
+        "pendant tout le",
+        "mois"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "Ton calendrier et ton",
+          "historique dans MishMish"
+        ]
+      }
+    },
+    {
+      "slide": "slide-08.jpg",
+      "asset": "app_adhkar_fr",
+      "at_s": 0.0,
+      "crop": [
+        0.215,
+        0.43,
+        0.795,
+        0.93
+      ],
+      "caption_style": "band",
+      "text": "Tes adhkar, avec un compteur",
+      "sub": "Texte arabe et références, à ton rythme",
+      "px": 96,
+      "lines": [
+        "Tes adhkar, avec",
+        "un compteur"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "Texte arabe et références, à",
+          "ton rythme"
+        ]
+      }
+    },
+    {
+      "slide": "slide-09.jpg",
+      "asset": "app_focus_fr",
+      "at_s": 0.0,
+      "crop": [
+        0.215,
+        0.36,
+        0.795,
+        0.84
+      ],
+      "caption_style": "band",
+      "text": "Un écran calme pour ta prière",
+      "sub": "Et le blocage d’applis sur les appareils compatibles",
+      "px": 96,
+      "lines": [
+        "Un écran calme",
+        "pour ta prière"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "Et le blocage d’applis sur les",
+          "appareils compatibles"
+        ]
+      }
+    },
+    {
+      "slide": "slide-10.jpg",
+      "asset": "app_room_fr",
+      "at_s": 0.0,
+      "crop": [
+        0.215,
+        0.4,
+        0.795,
+        0.88
+      ],
+      "caption_style": "band",
+      "text": "Prépare ton Ramadan avec MishMish",
+      "sub": "MishMish Pro : abonnement facultatif",
+      "px": 96,
+      "lines": [
+        "Prépare ton",
+        "Ramadan avec",
+        "MishMish"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "MishMish Pro : abonnement",
+          "facultatif"
+        ]
+      }
+    }
+  ],
+  "fonts": [
+    "NotoSans-Bold.ttf"
+  ]
+}

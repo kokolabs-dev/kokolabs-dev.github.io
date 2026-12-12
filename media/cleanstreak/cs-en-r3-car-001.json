@@ -1,0 +1,225 @@
+{
+  "app": "cleanstreak",
+  "id": "cs-en-r3-car-001",
+  "kind": "video",
+  "lang": "en-US",
+  "format": "F5-en (render3, no AI)",
+  "storyboard": "content/cleanstreak/cs-en-r3-car-001/storyboard3.json",
+  "storyboard_sha256": "bec8c009c35598e2ba2ccb89bb67d12f06ddbc0f3c604f2ccc6797b4b9a4fed3",
+  "renderer": "render3.py",
+  "renderer_version": "3.0",
+  "rendered_at_utc": "2026-12-12T17:34:55Z",
+  "rendered_from_branch": "operator/content-cs-en-r3-001-2026-12-12",
+  "assets": [
+    {
+      "name": "car_hands",
+      "type": "video",
+      "source": "pexels",
+      "title": "A Person's Hands on a Steering Wheel",
+      "author": "cottonbro studio",
+      "url": "https://videos.pexels.com/video-files/8388280/8388280-uhd_2732_1440_25fps.mp4",
+      "page_url": "https://www.pexels.com/video/a-person-s-hands-on-a-steering-wheel-8388280/",
+      "licence": "Pexels License",
+      "licence_url": "https://www.pexels.com/license/",
+      "sha256": "4ea8eb3a2d6397b450f86635fbb315d8772ffa95bacb10f819e5e09143d80307",
+      "width": 2732,
+      "height": 1440,
+      "duration_s": 33.6
+    },
+    {
+      "name": "counter",
+      "type": "image",
+      "source": "app",
+      "title": "CleanStreak US store screenshot 1 Streak (demo data)",
+      "author": "CleanStreak",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2a/87/15/2a8715ea-28f3-8d71-7ff3-1222c145bb55/1-Streak.jpg/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/us/app/id6759622418",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "89d7b89f79c03a24578bf495493237d99da662c6b38cd2c19ad4efb9b6f550eb",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "workbook",
+      "type": "image",
+      "source": "app",
+      "title": "CleanStreak en-GB store screenshot 07 daily workbook (demo data)",
+      "author": "CleanStreak",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bf/8e/37/bf8e376c-af93-23c3-3d59-960342c05f8e/2026-11-16-en-GB-07-daily-workbook.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/us/app/id6759622418",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "1ed7afcbc17f17a17e2ae06627b5c096f96f78cdefbe4b96c57d6d552a8b036b",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "reasons",
+      "type": "image",
+      "source": "app",
+      "title": "CleanStreak en-GB store screenshot 06 savings and reasons (demo data)",
+      "author": "CleanStreak",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/69/e6/83/69e6832b-a9e1-0f39-ab2c-cb8d37f98bd0/2026-11-16-en-GB-06-savings-and-reasons.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/us/app/id6759622418",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "e046cd759231ce0fae1d02a26bf52d26853b5057556fbb962d4a63be431feaf9",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    }
+  ],
+  "post_caption": "Just parked after work and the craving hits.\nBefore you light up or drive off, try box breathing: in for 4, hold for 4, out for 4, hold for 4. Then remember why you stopped.\n\nWhen does the craving hit you hardest? Tell us in the comments.\n\nCleanStreak counts your streak, lets you log urges and has short breathing exercises. App screens in this video show demo data.\nSubscription required (App Store), renews automatically unless canceled. Not medical treatment.\n\n#quitsmoking #stopsmoking #cravings #boxbreathing",
+  "contact_sheet": "cleanstreak-cs-en-r3-car-001.contact.png",
+  "_tracking": {
+    "account": "tiktok:@cleanstreak.app4",
+    "tiktok": "https://apps.apple.com/us/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-en-r3-car-001&mt=8",
+    "ai_media": false
+  },
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_s": 12.6,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "size_bytes": 3260294,
+    "crf": 20,
+    "integrated_lufs": -13.9
+  },
+  "sound": {
+    "source": "wikimedia-cc0",
+    "title": "bee-hive-pad-master",
+    "author": "John Bartmann",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/John_Bartmann_-_bee-hive-pad-master_%28audio%29.ogg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:John_Bartmann_-_bee-hive-pad-master_(audio).ogg",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "start": 120.0,
+    "sha256": "d09c38977a5a28873d1adbd5a5fadd6fee37b6abf5cc64ac29ea16d2f7763c2f",
+    "source_integrated_lufs": -10.01,
+    "source_true_peak_dbtp": -0.65,
+    "target_lufs": -14.0
+  },
+  "shots": [
+    {
+      "asset": "car_hands",
+      "duration_s": 2.4,
+      "start_s": 2.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "push_in": 0.05,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "Just parked after work\nand craving a smoke?",
+          "at": 0.0,
+          "until": 2.4,
+          "pop": "words",
+          "px": 76,
+          "lines": [
+            "Just parked after work",
+            "and craving a smoke?"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "counter",
+      "duration_s": 2.4,
+      "start_s": 0.0,
+      "crop": [
+        0.105,
+        0.255,
+        0.895,
+        0.888
+      ],
+      "push_in": 0.0,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "Light up?\nCheck your streak first\nDemo data",
+          "at": 0.0,
+          "until": 2.4,
+          "pop": "none",
+          "px": 76,
+          "lines": [
+            "Light up?",
+            "Check your streak first",
+            "Demo data"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "workbook",
+      "duration_s": 2.8,
+      "start_s": 0.0,
+      "crop": [
+        0.0,
+        0.065,
+        1.0,
+        0.8
+      ],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "Try box breathing\nbefore you drive\nDemo data",
+          "at": 0.0,
+          "until": 2.8,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Try box breathing",
+            "before you drive",
+            "Demo data"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "reasons",
+      "duration_s": 2.4,
+      "start_s": 0.0,
+      "crop": [
+        0.0,
+        0.065,
+        1.0,
+        0.88
+      ],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "And remember\nwhy you stopped\nDemo data",
+          "at": 0.0,
+          "until": 2.4,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "And remember",
+            "why you stopped",
+            "Demo data"
+          ]
+        }
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "CleanStreak",
+    "store_line": "Subscription required, auto-renews\nApp Store",
+    "url_line": "Not medical treatment",
+    "duration": 2.6
+  },
+  "site_url": "https://kokolabs-dev.github.io/media/cleanstreak/cs-en-r3-car-001.mp4",
+  "fonts": [
+    "NotoSans-Bold.ttf"
+  ]
+}

@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="nl-BE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#fbf7f0">
+<title>Angle Mort: privacy</title>
+<meta name="description" content="Welke gegevens de app Angle Mort doorstuurt, wanneer en naar wie. Geen account, geen reclame, je resultaten blijven op je iPhone.">
+<link rel="canonical" href="https://kokolabs-dev.github.io/anglemort/nl/privacy/">
+<link rel="alternate" hreflang="fr-BE" href="https://kokolabs-dev.github.io/anglemort/confidentialite/">
+<link rel="alternate" hreflang="nl-BE" href="https://kokolabs-dev.github.io/anglemort/nl/privacy/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="site"><a class="brand" href="/">Kokolabs</a></header>
+<main>
+  <h1>Privacy in Angle Mort</h1>
+  <p class="lead">Angle Mort is een iPhone-app om je voor te bereiden op het theorie-examen voor rijbewijs B in België. Hier lees je welke gegevens je iPhone verlaten, wanneer, en naar wie.</p>
+  <p class="small">Laatst aangepast op 12 december 2026. <a href="/anglemort/confidentialite/" lang="fr-BE" hreflang="fr-BE">Français</a> · <a href="/anglemort/support/">Hulp en contact</a></p>
+
+  <h2>Kort samengevat</h2>
+  <ul>
+    <li>Je hebt geen account nodig. De app vraagt niet naar je naam of je e-mailadres.</li>
+    <li>Je proefexamens en oefenresultaten worden op je iPhone bewaard. Wij krijgen er geen kopie van.</li>
+    <li>Koop je de Pass, dan regelt Apple de betaling en controleert RevenueCat de aankoop voor ons.</li>
+    <li>Geen reclame, geen advertentie-ID, geen locatie.</li>
+    <li>Gebruiksstatistieken (PostHog) en crashrapporten (Sentry) staan uit in de huidige versie van de app. Verderop staat precies wat er zou worden doorgestuurd als een latere versie ze aanzet.</li>
+  </ul>
+
+  <h2>Wie is verantwoordelijk</h2>
+  <p>Karim Karim, die de app uitbrengt onder de naam Kokolabs. Ondernemingsnummer BE 1046.060.173, België. Contact: <a href="mailto:ope.kokolabs@gmail.com">ope.kokolabs@gmail.com</a>.</p>
+
+  <h2>Wat op je iPhone blijft</h2>
+  <p>Je proefexamens, je antwoorden en je scores staan in een databank op je iPhone. Ze gaan niet naar onze servers: die hebben we niet.</p>
+  <p>De vragen worden voorgelezen met de Franse stem die op je iPhone staat.</p>
+  <p>Maak je een back-up van je iPhone (iCloud of computer), dan kan die back-up deze gegevens ook bevatten. Die back-up beheren Apple en jij, niet wij.</p>
+
+  <h2>De Pass kopen</h2>
+  <p>De Pass Permis B koop je één keer in de App Store. Apple regelt de betaling: wij zien je kaart en je Apple-ID niet. Voor die betaling geldt het <a href="https://www.apple.com/legal/privacy/">privacybeleid van Apple</a>.</p>
+  <p>Om te weten of je de Pass hebt, gebruikt de app RevenueCat, een dienst die aankopen voor ons controleert. Als de app nagaat of je de Pass hebt, als je hem koopt en als je hem herstelt, krijgt RevenueCat:</p>
+  <ul>
+    <li>de gegevens van de aankoop die Apple doorgeeft (product, datum, transactie);</li>
+    <li>een anonieme, willekeurige code die RevenueCat aanmaakt, los van je naam en je Apple-ID;</li>
+    <li>het IP-adres van de verbinding, zoals bij elke internetverbinding.</li>
+  </ul>
+  <p>Waarom: je toegang geven tot de Pass, hem laten herstellen en onze boekhouding bijhouden. Rechtsgrond: de uitvoering van de koopovereenkomst (artikel 6.1.b AVG).</p>
+  <p>RevenueCat, Inc. is een Amerikaans bedrijf dat deze gegevens in onze opdracht verwerkt, op servers in de Verenigde Staten. Zie het <a href="https://www.revenuecat.com/privacy">privacybeleid van RevenueCat</a>.</p>
+
+  <h2>Gebruiksstatistieken (PostHog): staan uit</h2>
+  <p>De huidige versie van de app stuurt niets naar PostHog. Zet een latere versie dit aan, dan passen we deze pagina eerst aan. Dit zou dan naar de Europese server van PostHog (eu.i.posthog.com) gaan:</p>
+  <ul>
+    <li>als het scherm van de Pass opengaat: alleen dat het is opengegaan;</li>
+    <li>als een proefexamen begint: het gewest waar je examen doet en het soort examen;</li>
+    <li>als je een proefexamen stopt: het gewest, het soort examen en bij welke vraag je stopte;</li>
+    <li>als een proefexamen afloopt: het gewest, het soort examen, de score, geslaagd of niet, en waarom het examen eindigde;</li>
+    <li>na een poging om te kopen of te herstellen: hoe die poging afliep.</li>
+  </ul>
+  <p>Bij elk van die meldingen voegt PostHog een anonieme, willekeurige code toe die op je iPhone blijft, een sessiecode, de taal van de app, het soort toestel, het model, de versie van het besturingssysteem en de versie van de app. De server ziet het IP-adres van de verbinding, maar de app vraagt PostHog om daar geen locatie uit af te leiden.</p>
+  <p>Wat we niet zouden gebruiken: geen naam, geen e-mail, geen opvolging van schermen, geen opname van sessies, geen meldingen bij het openen van de app. Je antwoorden op de vragen gaan niet mee.</p>
+  <p>Waarom: zien waar mensen vastlopen en de app beter maken. Rechtsgrond: ons gerechtvaardigd belang (artikel 6.1.f AVG). Je kunt daartegen bezwaar maken met een mailtje.</p>
+
+  <h2>Crashrapporten (Sentry): staan uit</h2>
+  <p>De huidige versie van de app stuurt niets naar Sentry. Zet een latere versie dit aan, dan passen we deze pagina eerst aan. Dit zou dan naar een Sentry-project in de Europese Unie gaan:</p>
+  <ul>
+    <li>als de app crasht of een fout tegenkomt: de technische beschrijving van die fout;</li>
+    <li>als een afgewerkt proefexamen niet kon worden bewaard: een foutmelding;</li>
+    <li>bij elke start van de app: een technische sessie om crashes te kunnen tellen;</li>
+    <li>daarbij: het model van je toestel, de versie van het besturingssysteem, het geheugen, de taal, de tijdzone, de versie van de app en de laatste technische stappen van de app.</li>
+  </ul>
+  <p>De app vraagt Sentry om geen IP-adres of gebruiker te bewaren, en stuurt geen prestatiemetingen door.</p>
+  <p>Waarom: crashes oplossen. Rechtsgrond: ons gerechtvaardigd belang (artikel 6.1.f AVG).</p>
+
+  <h2>Hoe lang</h2>
+  <p>Wat op je iPhone staat, blijft daar tot je de app verwijdert. Aankoopgegevens bij RevenueCat laten we op jouw vraag op elk moment wissen. Voor we PostHog of Sentry aanzetten, zetten we hier hoe lang die gegevens bewaard blijven.</p>
+
+  <h2>Je rechten</h2>
+  <p>Je kunt vragen om je gegevens in te kijken, te verbeteren, te wissen, de verwerking te laten beperken of mee te nemen, en je kunt bezwaar maken tegen verwerking op basis van ons gerechtvaardigd belang. Mail naar <a href="mailto:ope.kokolabs@gmail.com">ope.kokolabs@gmail.com</a>. Je krijgt binnen een maand antwoord. Omdat we je naam niet kennen, vragen we je misschien een paar details om je gegevens terug te vinden, zoals de datum van je aankoop.</p>
+  <p>Je kunt ook klacht indienen bij de <a href="https://www.gegevensbeschermingsautoriteit.be">Gegevensbeschermingsautoriteit</a>.</p>
+
+  <h2>Wijzigingen</h2>
+  <p>Verandert wat de app doorstuurt, dan passen we deze pagina en de datum aan voor de nieuwe versie uitkomt.</p>
+</main>
+<footer class="site">
+  <p lang="en">Kokolabs is an independent project by Karim Karim, Belgium. Enterprise no. BE 1046.060.173. Contact: <a href="mailto:ope.kokolabs@gmail.com">ope.kokolabs@gmail.com</a>.</p>
+  <p>Deze pagina plaatst geen cookies en gebruikt geen statistieken of scripts van derden.</p>
+</footer>
+</body>
+</html>

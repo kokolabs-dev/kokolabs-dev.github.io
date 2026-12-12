@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="fr-BE">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#fbf7f0">
+<title>Angle Mort&#8239;: vie privée</title>
+<meta name="description" content="Quelles données l’appli Angle Mort envoie, quand et vers qui. Pas de compte, pas de publicité, historique enregistré sur ton téléphone.">
+<link rel="canonical" href="https://kokolabs-dev.github.io/anglemort/confidentialite/">
+<link rel="alternate" hreflang="fr-BE" href="https://kokolabs-dev.github.io/anglemort/confidentialite/">
+<link rel="alternate" hreflang="nl-BE" href="https://kokolabs-dev.github.io/anglemort/nl/privacy/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header class="site"><a class="brand" href="/">Kokolabs</a></header>
+<main>
+  <h1>Vie privée dans Angle Mort</h1>
+  <p class="lead">Angle Mort est une appli iPhone pour préparer l’examen théorique du permis B en Belgique. Cette page dit quelles données quittent ton téléphone, quand, et vers qui.</p>
+  <p class="small">Mise à jour le 12 décembre 2026. <a href="/anglemort/nl/privacy/" lang="nl-BE" hreflang="nl-BE">Nederlands</a> · <a href="/anglemort/support/">Aide et contact</a></p>
+
+  <h2>En bref</h2>
+  <ul>
+    <li>Pas de compte. L’appli ne te demande ni ton nom ni ton adresse e-mail.</li>
+    <li>Ton historique d’examens blancs et d’entraînement est enregistré sur ton téléphone. Nous n’en recevons pas de copie.</li>
+    <li>Si tu achètes le Pass, Apple encaisse le paiement et RevenueCat vérifie l’achat pour nous.</li>
+    <li>Pas de publicité, pas d’identifiant publicitaire, pas de localisation.</li>
+    <li>La mesure d’audience (PostHog) et les rapports de plantage (Sentry) sont désactivés dans la version actuelle de l’appli. Plus bas, nous disons exactement ce qui serait envoyé si une future version les activait.</li>
+  </ul>
+
+  <h2>Qui est responsable</h2>
+  <p>Karim Karim, qui publie l’appli sous le nom Kokolabs. Numéro d’entreprise BE 1046.060.173, Belgique. Contact&#8239;: <a href="mailto:ope.kokolabs@gmail.com">ope.kokolabs@gmail.com</a>.</p>
+
+  <h2>Ce qui reste sur ton téléphone</h2>
+  <p>Tes examens blancs, tes réponses et tes scores sont enregistrés dans une base de données sur ton téléphone. Ils ne sont pas envoyés vers nos serveurs&#8239;: nous n’en avons pas.</p>
+  <p>Les questions sont lues avec la voix française installée sur ton iPhone.</p>
+  <p>Si tu sauvegardes ton iPhone (iCloud ou ordinateur), cette sauvegarde peut aussi contenir ces données. Elle est gérée par Apple et par toi, pas par nous.</p>
+
+  <h2>L’achat du Pass</h2>
+  <p>Le Pass Permis B est un achat unique dans l’App Store. Apple encaisse le paiement&#8239;: nous ne voyons ni ta carte ni ton identifiant Apple. La <a href="https://www.apple.com/legal/privacy/">politique de confidentialité d’Apple</a> s’applique à ce paiement.</p>
+  <p>Pour savoir si tu as le Pass, l’appli utilise RevenueCat, un service qui vérifie les achats pour nous. Quand l’appli vérifie ton accès, quand tu achètes et quand tu restaures le Pass, RevenueCat reçoit&#8239;:</p>
+  <ul>
+    <li>les données de l’achat transmises par Apple (produit, date, transaction)&#8239;;</li>
+    <li>un identifiant anonyme et aléatoire créé par RevenueCat, sans lien avec ton nom ni ton identifiant Apple&#8239;;</li>
+    <li>l’adresse IP de la connexion, comme pour toute connexion à internet.</li>
+  </ul>
+  <p>Pourquoi&#8239;: te donner accès au Pass, te permettre de le restaurer et tenir nos comptes. Base légale&#8239;: l’exécution du contrat d’achat (article 6.1.b du RGPD).</p>
+  <p>RevenueCat, Inc. est une société américaine qui traite ces données pour notre compte, sur des serveurs aux États-Unis. Voir la <a href="https://www.revenuecat.com/privacy">politique de confidentialité de RevenueCat</a>.</p>
+
+  <h2>Mesure d’audience (PostHog)&#8239;: désactivée</h2>
+  <p>La version actuelle de l’appli n’envoie rien à PostHog. Si une future version l’active, nous mettrons cette page à jour avant sa sortie. Voici alors ce qui serait envoyé, vers le serveur européen de PostHog (eu.i.posthog.com)&#8239;:</p>
+  <ul>
+    <li>quand l’écran du Pass s’ouvre&#8239;: seulement le fait qu’il s’est ouvert&#8239;;</li>
+    <li>quand un examen blanc commence&#8239;: ta Région d’examen et le type d’examen&#8239;;</li>
+    <li>quand tu quittes un examen blanc&#8239;: la Région, le type d’examen et le numéro de la question à laquelle tu as quitté&#8239;;</li>
+    <li>quand un examen blanc se termine&#8239;: la Région, le type d’examen, le score, réussi ou non, et la raison de la fin&#8239;;</li>
+    <li>après une tentative d’achat ou de restauration&#8239;: le résultat de cette tentative.</li>
+  </ul>
+  <p>Avec chaque événement, PostHog ajoute un identifiant anonyme et aléatoire gardé sur ton téléphone, un identifiant de session, la langue de l’appli, le type d’appareil, le modèle, la version du système et la version de l’appli. Le serveur reçoit l’adresse IP de la connexion, mais l’appli lui demande de ne pas en déduire de localisation.</p>
+  <p>Ce que nous n’utiliserions pas&#8239;: ni nom, ni e-mail, ni suivi des écrans, ni enregistrement de session, ni événements d’ouverture de l’appli. Tes réponses aux questions ne sont pas envoyées.</p>
+  <p>Pourquoi&#8239;: voir où l’appli bloque et l’améliorer. Base légale&#8239;: notre intérêt légitime (article 6.1.f du RGPD). Tu pourras t’y opposer en nous écrivant.</p>
+
+  <h2>Rapports de plantage (Sentry)&#8239;: désactivés</h2>
+  <p>La version actuelle de l’appli n’envoie rien à Sentry. Si une future version l’active, nous mettrons cette page à jour avant sa sortie. Voici alors ce qui serait envoyé, vers un projet Sentry hébergé dans l’Union européenne&#8239;:</p>
+  <ul>
+    <li>quand l’appli plante ou rencontre une erreur&#8239;: la description technique de l’erreur&#8239;;</li>
+    <li>si un examen terminé n’a pas pu être enregistré&#8239;: un rapport d’erreur&#8239;;</li>
+    <li>à chaque lancement&#8239;: une session technique qui sert à compter les plantages&#8239;;</li>
+    <li>avec ces envois&#8239;: le modèle de l’appareil, la version du système, la mémoire, la langue, le fuseau horaire, la version de l’appli et la liste des dernières actions techniques de l’appli.</li>
+  </ul>
+  <p>L’appli demande à Sentry de ne pas enregistrer d’adresse IP ni d’utilisateur, et n’envoie pas de mesures de performance.</p>
+  <p>Pourquoi&#8239;: corriger les plantages. Base légale&#8239;: notre intérêt légitime (article 6.1.f du RGPD).</p>
+
+  <h2>Combien de temps</h2>
+  <p>Les données sur ton téléphone restent jusqu’à ce que tu supprimes l’appli. Pour les données d’achat chez RevenueCat, tu peux nous demander de les effacer à tout moment. Avant d’activer PostHog ou Sentry, nous indiquerons ici la durée de conservation.</p>
+
+  <h2>Tes droits</h2>
+  <p>Tu peux demander l’accès à tes données, leur correction, leur effacement, la limitation de leur traitement ou leur portabilité, et t’opposer à un traitement basé sur notre intérêt légitime. Écris à <a href="mailto:ope.kokolabs@gmail.com">ope.kokolabs@gmail.com</a>. Nous répondons dans le mois. Comme nous ne connaissons pas ton nom, nous te demanderons peut-être des détails pour retrouver tes données (par exemple la date de ton achat).</p>
+  <p>Tu peux aussi porter plainte auprès de l’<a href="https://www.autoriteprotectiondonnees.be">Autorité de protection des données</a>.</p>
+
+  <h2>Changements</h2>
+  <p>Si ce que l’appli envoie change, nous modifions cette page et sa date avant la sortie de la version concernée.</p>
+</main>
+<footer class="site">
+  <p lang="en">Kokolabs is an independent project by Karim Karim, Belgium. Enterprise no. BE 1046.060.173. Contact: <a href="mailto:ope.kokolabs@gmail.com">ope.kokolabs@gmail.com</a>.</p>
+  <p>Cette page ne dépose aucun cookie et n’utilise ni statistiques ni scripts externes.</p>
+</footer>
+</body>
+</html>

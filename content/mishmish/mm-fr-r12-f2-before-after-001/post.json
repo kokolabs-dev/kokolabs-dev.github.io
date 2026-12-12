@@ -1,0 +1,67 @@
+{
+  "id": "mm-fr-r12-f2-before-after-001",
+  "post_id": "mm-fr-r12-ba01",
+  "app": "mishmish",
+  "lang": "fr",
+  "market": "FR (+ BE, Maghreb francophone)",
+  "strategy_tag": "S-mm-fr-F2-before-after-did-i-pray",
+  "strategy_tags": {"hook": "customer-question", "format": "F2-before-after-2", "language": "fr", "mode": "problem+demo", "angle": "did-i-pray-asr-today", "prayer": "asr", "footage": "stock+app-screen"},
+  "status": "WRITTEN, NOT RENDERED, NOT REVIEWED. Do not post or schedule until render3 has produced the 2 slides, the contact-sheet review writes PASS (checks 1-4 in storyboard notes) and ChatGPT scores it >= 8/10.",
+  "kind": "carousel",
+  "slides_dir": "media/mishmish/mm-fr-r12-f2-before-after-001/",
+  "ai_media": false,
+  "ai_media_basis": "no generated pixel: Pixabay photo 2181916 (Canon EOS 5D Mark III, 2017, no AI label, vetted 11 Dec 2026 in mm-ar-r6) + live FR App Store screenshot 06-insights",
+  "caption": "Toi aussi, le soir, tu te demandes : « Attends… j’ai prié Asr aujourd’hui ? » Entre le boulot, les cours et le téléphone, la journée file.\nAvec MishMish, tu notes chaque prière d’un appui sur « J’ai prié » et tu retrouves ton calendrier et ton historique. Tu reçois aussi une alerte à l’heure de chaque adhan.\nEt toi, c’est quelle prière qui te fait douter le soir ?\nMishMish Pro est un abonnement facultatif, sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
+  "hashtags": ["#prière", "#asr", "#musulman", "#muslimtok", "#avantaprès"],
+  "hashtags_note": "Separate line after the caption (or first comment), so the caption text ends with « Lien de téléchargement dans la bio ».",
+  "on_screen_text": [
+    "Slide 1: Avant : « Attends… j’ai prié Asr ? » / sub: La journée passe, et tu ne sais plus",
+    "Slide 2: Après : chaque prière notée / sub: Un appui sur « J’ai prié », ton calendrier garde la trace"
+  ],
+  "hook_variants": [
+    {"id": "H1", "text": "Avant : « Attends… j’ai prié Asr ? »", "status": "in the storyboard (slide 1)"},
+    {"id": "H2", "text": "« J’ai prié Asr ou pas ? » Avant / après", "status": "alternative (question first)"},
+    {"id": "H3", "text": "Avant : tes prières, comptées de tête", "status": "alternative (no prayer name; closer to the AR r3 log carousel)"}
+  ],
+  "suggested_slot": {
+    "tiktok_photo_utc": "2026-12-18T12:00:00Z",
+    "local": "Fri 18 Dec 2026, 13:00 Paris (lunch scroll)",
+    "why": "lunch slot like the r11 carousel; keeps the evening slots for the videos",
+    "collision_rule": "18 Dec 12:00Z is the r11 Ramadan carousel FALLBACK slot. If r11 slips to it, this post moves to Sat 19 Dec 2026 12:00Z."
+  },
+  "posts": [
+    {"platform": "tiktok_photo", "account": "tiktok:@mishmish548 (French MishMish TikTok once created and connected in Zernio)", "scheduled_utc": "2026-12-18T12:00:00Z"}
+  ],
+  "not_posted_on": {"instagram": "carousels got 1-7 views there (readout 11 Dec)", "youtube_shorts": "n/a (photo carousel)"},
+  "sound": "TikTok photo mode needs a sound: upload the Pixabay 'Vocal Mmms' bed (andrewfai, https://pixabay.com/music/vocal-vocal-mmms-213611/, licence https://pixabay.com/service/license-summary/) if Zernio accepts a track; otherwise post without library music (owner rule).",
+  "licences": [
+    {"asset": "office_meeting_room", "source": "Pixabay photo 2181916", "page_url": "https://pixabay.com/photos/chairs-empty-office-room-table-2181916/", "file_url": "https://cdn.pixabay.com/photo/2017/03/28/12/06/chairs-2181916_1280.jpg", "licence_url": "https://pixabay.com/service/license-summary/"},
+    {"asset": "app_insights_fr", "source": "own app, public FR App Store screenshot 06 (demo data)", "page_url": "https://apps.apple.com/fr/app/id6788795610", "licence_url": null}
+  ],
+  "times_source": "none: no prayer time is printed in this asset",
+  "truth_table": [
+    {"claim": "«Après : chaque prière notée» / caption «tu notes chaque prière»", "listing": "l.6 «note tes prières et retrouve ton calendrier et ton historique.»"},
+    {"claim": "«Un appui sur « J’ai prié »»", "listing": "02-focus screenshot button «J’ai prié»"},
+    {"claim": "«ton calendrier garde la trace» / caption «tu retrouves ton calendrier et ton historique»", "listing": "l.6 «retrouve ton calendrier et ton historique» + 06-insights screenshot (calendar, demo data)"},
+    {"claim": "caption «une alerte à l’heure de chaque adhan»", "listing": "l.3 «reçois une alerte à l’heure de chaque adhan»"},
+    {"claim": "caption «MishMish Pro est un abonnement facultatif»", "listing": "l.25 «MishMish Pro est un abonnement facultatif à renouvellement automatique.»"},
+    {"claim": "«App Store et Google Play»", "listing": "MishMish is on both (id6788795610, com.sahar.app)"},
+    {"claim": "«Attends… j’ai prié Asr ?»", "listing": "no app claim: the viewer's own question, not attributed to a user; no testimonial"},
+    {"claim": "no prayer time, no «gratuit» / «free», no app-blocking claim", "listing": "blocking not mentioned, so no 'sur les appareils compatibles' needed"}
+  ],
+  "listing_source": "https://itunes.apple.com/lookup?id=6788795610&country=fr&lang=fr, version 1.0.20, read 12 Dec 2026 (same line numbering as the r11 record)",
+  "tracking": {
+    "ct": "tiktok-mm-fr-r12-3",
+    "tiktok": {
+      "app_store": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=tiktok-mm-fr-r12-3&mt=8",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dtiktok%26utm_medium%3Dsocial%26utm_campaign%3Dmm-fr-r12-3"
+    },
+    "note": "r9-r11 link convention. MM_PT_PLACEHOLDER = App Store provider token, not in data/. Bio / pinned comment only."
+  },
+  "decision_rule": {
+    "baseline": "MishMish TikTok photo-mode carousels so far: 70 views (r3 log carousel); CS ba-015 F2: 82 views, 9% completion",
+    "readout": "TikTok at 7 days (25 Dec): views, completion, saves, comments naming a prayer",
+    "expand": ">= 150 views or completion >= 9%: F2 before/after works for MishMish in French; make one F2 a week from real comment questions",
+    "stop": "~70 views and completion < 5%: drop MishMish F2 and put the 'did I pray?' question into a POV video"
+  }
+}

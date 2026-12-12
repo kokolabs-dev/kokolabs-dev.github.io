@@ -1,0 +1,86 @@
+{
+  "id": "mm-fr-r12-f1-pov-003",
+  "post_id": "mm-fr-r12-pov03",
+  "app": "mishmish",
+  "lang": "fr",
+  "market": "FR (+ BE, Maghreb francophone)",
+  "strategy_tag": "S-mm-fr-F1-pov-bed-scroll-last-prayer",
+  "strategy_tags": {"hook": "pov-own-moment+self-talk", "format": "F1-screen-only", "language": "fr", "mode": "story+demo", "angle": "last-prayer-put-off-while-scrolling-in-bed", "prayer": "last-of-the-day", "footage": "app-screens-only"},
+  "status": "WRITTEN, NOT RENDERED, NOT REVIEWED. Do not post or schedule until render3 has produced the MP4, the contact-sheet review writes PASS (checks 1-5 in storyboard notes) and ChatGPT scores it >= 8/10.",
+  "kind": "video",
+  "video": "media/mishmish/mm-fr-r12-f1-pov-003.mp4",
+  "poster": "media/mishmish/mm-fr-r12-f1-pov-003.jpg",
+  "duration_s": 14.4,
+  "ai_media": false,
+  "ai_media_basis": "no stock and no generated pixel: all shots are live FR App Store screenshots (03-companion-room, 02-focus lower crop, 06-insights); sound is Pixabay 'Vocal Mmms' (andrewfai), Pixabay Content License",
+  "caption": "Lumière éteinte, téléphone allumé… et ta dernière prière de la journée attend « après cette vidéo ».\nAvec MishMish, tu ouvres un écran calme pour prier et, sur les appareils compatibles, tu peux bloquer les applis de ton choix pendant la session. Tu appuies sur « J’ai prié » et tu retrouves ta journée dans ton calendrier. Et pour les prochains soirs, une alerte à l’heure de chaque adhan.\nDis-nous en commentaire : c’est quelle appli qui te retient le soir ?\nMishMish Pro est un abonnement facultatif, sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
+  "hashtags": ["#prière", "#musulman", "#muslimtok", "#rappel", "#scroll"],
+  "hashtags_note": "Hashtags go after the caption as a separate line (or the first comment), so the caption text itself ends with « Lien de téléchargement dans la bio ».",
+  "on_screen_text": [
+    "Au lit, tu scrolles… ta dernière prière attend",
+    "« Je prie après cette vidéo »",
+    "Ouvre plutôt l’écran calme de MishMish",
+    "Bloque les applis qui te retiennent",
+    "sur les appareils compatibles",
+    "Tu pries, tu appuies sur « J’ai prié »",
+    "Ta dernière prière, notée dans ton calendrier",
+    "Maintenant, tu peux dormir. Le chat aussi.",
+    "End card: MishMish / Abonnement Pro facultatif / App Store et Google Play / Lien dans la bio"
+  ],
+  "hook_variants": [
+    {"id": "H1", "text": "Au lit, tu scrolles… ta dernière prière attend", "status": "in the storyboard (shot 1, followed by « Je prie après cette vidéo »)"},
+    {"id": "H2", "text": "« Je prie juste après cette vidéo »", "status": "alternative (self-talk first, 6 words); swap into shot 1 caption 1 if ChatGPT rates it higher"},
+    {"id": "H3", "text": "Lumière éteinte, téléphone allumé… et ta prière ?", "status": "alternative (image-first, same line opens the caption)"}
+  ],
+  "hook_variants_note": "Checked on api.languagetool.org fr-BE (12 Dec 2026): no blocking match except allowlisted words. 'POV' and 'Isha'/'Icha' are blocking and not allowlisted, so none of the variants uses them.",
+  "naming_decision": "The prayer is 'ta dernière prière (de la journée)', not 'Isha': lang-check would block 'Isha' and this task may not edit content/lang-check-allow.json. Revisit if ChatGPT says the unnamed prayer reads vague (CHATGPT_REQUEST Q2).",
+  "suggested_slot": {
+    "tiktok_utc": "2026-12-17T19:30:00Z",
+    "instagram_reel_utc": "2026-12-17T20:00:00Z",
+    "local": "Thu 17 Dec 2026, 20:30 Paris (TikTok), 21:00 Paris (IG Reel)",
+    "why": "same evening slot as pov-002, one video a day per slot",
+    "collision_rule": "17 Dec 19:30Z is the r11 pov-001 FALLBACK slot. If r11 pov-001 slips to its fallback, this post moves to Fri 18 Dec 2026 19:30Z (TikTok) / 20:00Z (IG)."
+  },
+  "posts": [
+    {"platform": "tiktok", "account": "tiktok:@mishmish548 (French MishMish TikTok once Karim has created it and it is connected in Zernio)", "scheduled_utc": "2026-12-17T19:30:00Z"},
+    {"platform": "instagram_reels", "account": "instagram:@mishmishprayer (never @mishmishapp)", "scheduled_utc": "2026-12-17T20:00:00Z"}
+  ],
+  "not_posted_on": {"youtube_shorts": "no MishMish channel"},
+  "sound": "Embedded bed: Pixabay 'Vocal Mmms' (andrewfai) from 120.0 s, https://pixabay.com/music/vocal-vocal-mmms-213611/, licence https://pixabay.com/service/license-summary/. Post with the rendered audio, no platform library music.",
+  "licences": [
+    {"asset": "app_room_fr / app_focus_fr / app_insights_fr", "source": "own app, public FR App Store screenshots 03, 02, 06 (demo data)", "page_url": "https://apps.apple.com/fr/app/id6788795610", "licence_url": null},
+    {"asset": "sound", "source": "Pixabay", "page_url": "https://pixabay.com/music/vocal-vocal-mmms-213611/", "licence_url": "https://pixabay.com/service/license-summary/"}
+  ],
+  "times_source": "none: no prayer time is printed in this asset",
+  "truth_table": [
+    {"claim": "«Ouvre plutôt l’écran calme de MishMish» / caption «tu ouvres un écran calme pour prier»", "listing": "l.9 «Ouvre un écran de concentration calme pour la prière.»"},
+    {"claim": "«Bloque les applis qui te retiennent» + «sur les appareils compatibles» / caption «sur les appareils compatibles, tu peux bloquer les applis de ton choix pendant la session»", "listing": "l.9 «Sur les appareils compatibles, tu peux aussi choisir des applications à bloquer pendant une session» (the viewer chooses which apps: 'qui te retiennent' = the ones they pick)"},
+    {"claim": "«Tu pries, tu appuies sur « J’ai prié »»", "listing": "02-focus screenshot button «J’ai prié» + l.6 «note tes prières»"},
+    {"claim": "«Ta dernière prière, notée dans ton calendrier» / caption «tu retrouves ta journée dans ton calendrier»", "listing": "l.6 «note tes prières et retrouve ton calendrier et ton historique.»"},
+    {"claim": "caption «une alerte à l’heure de chaque adhan»", "listing": "l.3 «reçois une alerte à l’heure de chaque adhan»"},
+    {"claim": "«Maintenant, tu peux dormir. Le chat aussi.»", "listing": "no feature claim (humour); the cat companion = l.3 «avec un petit chat à tes côtés»"},
+    {"claim": "end card «Abonnement Pro facultatif»; caption «MishMish Pro est un abonnement facultatif»", "listing": "l.25 «MishMish Pro est un abonnement facultatif à renouvellement automatique.»"},
+    {"claim": "«App Store et Google Play»", "listing": "MishMish is on both (id6788795610, com.sahar.app)"},
+    {"claim": "no prayer time, no «gratuit» / «free», no testimonial", "listing": "«Je prie après cette vidéo» is the viewer's own inner voice, not a quote attributed to anyone"}
+  ],
+  "listing_source": "https://itunes.apple.com/lookup?id=6788795610&country=fr&lang=fr, version 1.0.20, read 12 Dec 2026 (same line numbering as the r11 record)",
+  "tracking": {
+    "ct": "tiktok-mm-fr-r12-2",
+    "tiktok": {
+      "app_store": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=tiktok-mm-fr-r12-2&mt=8",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dtiktok%26utm_medium%3Dsocial%26utm_campaign%3Dmm-fr-r12-2"
+    },
+    "instagram": {
+      "app_store": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=ig-mm-fr-r12-2&mt=8",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dmm-fr-r12-2"
+    },
+    "note": "r9-r11 link convention. MM_PT_PLACEHOLDER = App Store provider token, not in data/. Captions carry no links: bio / pinned comment."
+  },
+  "decision_rule": {
+    "baseline": "MishMish TikTok median ~73 views; pov-002 = 548 TT / 143 IG",
+    "readout": "TikTok at 7 days (24 Dec), IG at 24 h (18 Dec), plus audience countries and the apps named in comments",
+    "expand": ">= 300 TT views with France the top country: the bed-scroll moment works; make a Fajr-alarm version on the same template",
+    "revise": "100-300 views: test H2 (self-talk first) or name the prayer (after an allowlist entry for Isha)",
+    "stop": "~70 views: screen-only openers do not carry a bed moment; wait for cleared hand-in-bed footage before another night POV"
+  }
+}

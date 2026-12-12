@@ -1,0 +1,42 @@
+{
+  "id": "cs-ar-r3-026",
+  "publish_variant": "cs-ar-r3-026-m1",
+  "strategy_tag": "cs-s21",
+  "strategy_tags": {"hook": "struggle-moment question", "trigger": "social / late-night text", "format": "F1 video", "language": "ar-MSA", "mode": "demo", "series": "«لحظات الرغبة» part 1"},
+  "ai_media": false,
+  "slot": {
+    "proposed_by": "prop:cs:content-r3-024-027-commit-render:2026-12-12 (earliest free day from Mon 14 Dec, order 026, 024, stills-027, stills-025)",
+    "status": "PROPOSAL: no known collision (no CleanStreak post on file for 14 Dec). Check Zernio before queuing."
+  },
+  "posts": [
+    {
+      "channel": "tiktok",
+      "account": "@cleanstreak8",
+      "scheduled_for": "2026-12-14T18:00:00Z",
+      "local_time": "Mon 14 Dec 21:00 Riyadh / 19:00 Brussels",
+      "tracking_link": "https://apps.apple.com/sa/app/id6759622418?ct=tiktok-cs-ar-r3-026&mt=8",
+      "disclosure": "TikTok brand_organic (commercial content on)"
+    },
+    {
+      "channel": "instagram_reels",
+      "account": "@cleanstreak.sobriety",
+      "scheduled_for": "2026-12-14T18:30:00Z",
+      "local_time": "Mon 14 Dec 21:30 Riyadh / 19:30 Brussels",
+      "note": "Trial reel if offered",
+      "tracking_link": "https://apps.apple.com/sa/app/id6759622418?ct=instagram-cs-ar-r3-026&mt=8"
+    }
+  ],
+  "desk_slot": {"tiktok": "2026-12-21T18:00:00Z", "instagram_reels": "2026-12-21T18:30:00Z"},
+  "youtube_shorts": "skip: no CleanStreak channel on record",
+  "caption": "إعلان | الساعة ٢ ليلًا، والرسالة جاهزة… من جرّبها يعرف هذه اللحظة. قبل أن ترسلها، افتح تمرين اليوم في CleanStreak وخلّ العدّاد يكمل. التطبيق يتطلّب اشتراكًا، وهو ليس علاجًا طبيًا. الجزء ١ من «لحظات الرغبة»: ما الذي تكتبه لنفسك بدلها؟",
+  "hashtags": ["#ترك_التدخين", "#الإقلاع_عن_التدخين", "#لحظات_الرغبة", "#CleanStreak"],
+  "pinned_comment": "«الجزء ٢ غدًا: ليالي الأسبوع الأول.» — OPEN: part 2 (cs-ar-r3-stills-027) is proposed for Wed 16 Dec, not the next day; use «الجزء ٢ يوم الأربعاء: ليالي الأسبوع الأول.» or skip the comment (CHATGPT_REQUEST Q2).",
+  "tracking_note": "pt provider token missing since 9 Dec: ct is not counted until it is appended.",
+  "readout": "TikTok at 48 h and 7 days, Instagram at 24 h. Under 300 TikTok views at 48 h: next round uses hook B «فتحت المحادثة… وكتبت: عندك سيجارة؟» or C «٢ ليلًا. رسالة واحدة وترجع للصفر؟»; never repost this cut.",
+  "gates_before_posting": [
+    "contact sheet PASS (stock phone screen: no readable logo, brand UI or Latin chat text; no face; hook readable in frame 1; band on shot 3 not over the exercise title; milestones caption-free; end card says اشتراك and «ليس علاجًا طبيًا»; «٢» in Arabic-Indic digits)",
+    "-m1 sound remix at about -14 LUFS",
+    "ChatGPT pre-posting score >= 8/10 (CHATGPT_REQUEST.md Q1)",
+    "caption has no free/مجان (checked 12 Dec)"
+  ]
+}

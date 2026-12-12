@@ -1,0 +1,84 @@
+{
+  "schema": 3,
+  "kind": "carousel",
+  "variant": "story",
+  "app": "cleanstreak",
+  "id": "cs-ar-r3-stills-025",
+  "lang": "ar",
+  "format": "F3",
+  "arabic_font": "sans",
+  "_hold": "Held by prop:cs:content-r3-024-027-commit-render:2026-12-12. (1) traffic_jam declarations not confirmable: the Pixabay page 140078, re-read 12 Dec 2026, is 'Taipei night traffic and historic gate' (MagicTV, Pixabay Content License, no AI label) with Neon Sign / City Gate / Taxi in its terms, so no-logos / no readable signs or plates cannot be declared; pick another clip. (2) Schema: variant 'story' needs exactly 10 slides, this has 6 (render3.py validate). (3) Slide 6 sub has 3 lines (max 2) and a line mixing Arabic with 'App Store' (refused by the font check). Fixes 2-3 change the copy/structure: desk decision, see CHATGPT_REQUEST.md Q3.",
+  "notes": "Source: cs:marketing:2026-12-12-h00 (content/cleanstreak/2026-12-12-2/storyboard.json), committed unchanged except _hold by prop:cs:content-r3-024-027-commit-render:2026-12-12. Desk notes: WRITTEN, NOT YET RENDERED, NOT REVIEWED. TikTok photo mode only (carousels got 1-7 views on Instagram, content-posted-2026-12-11 rule 4). 6 slides: the 017 cut to 6 slides scored 8.3 vs 7.0 at 10. Tests the struggle-question hook in carousel form against the tips/before-after carousels (43-82 TT). Slide 3/4/6 crops are the measured crops used in cs-ar-r3-016 / 018 / stills-017. No '×' or '·' glyphs (font gaps): line breaks instead. traffic_jam clip is 0:23 per the Pixabay listing; frames used at 1.0, 9.0 and 17.0 s.",
+  "_strategy": {
+    "id": "cs-s-series-craving-2-traffic-msa-F3",
+    "hook_type": "struggle-question (situation)",
+    "format": "F3 story carousel (TikTok photo mode)",
+    "language": "ar-MSA",
+    "mode": "demo",
+    "angle": "stress in traffic; series «متى تأتيك الرغبة؟» part 2",
+    "series": "craving-moments",
+    "compare_with": ["cs-s08 7tips carousel (43 TT)", "cs-s10 ba-015 carousel (82 TT)", "cs-s12 stills-017 money carousel (posted 12 Dec, no reading yet)", "cs-s-series-craving-1-aftermeal-msa-F4 (same hook as video)"]
+  },
+  "_review_focus": [
+    "Slides 1, 2, 5: no readable licence plate, shop sign, logo or face in the 9:16 centre of the traffic frames; pick another 'at' second if one shows.",
+    "Slide 1 must work alone as a cover in the TikTok grid: text large, question readable without the sub line.",
+    "Band on slides 3, 4, 6 must not hide counter digits, workbook text fields or milestone rows.",
+    "Caption opens with the ad label; tick TikTok's commercial-content disclosure."
+  ],
+  "assets": {
+    "traffic_jam": {
+      "type": "video",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2022/11/22/140078-774032962_large.mp4",
+      "page_url": "https://pixabay.com/videos/traffic-jam-car-bus-taxi-road-140078/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "title": "Traffic jam, car, bus, taxi, road",
+      "author": "MagicTV",
+      "declared": ["no-identifiable-faces (to confirm)", "no-logos / no readable plates (to confirm)", "not-ai-generated (uploaded Nov 2022; no AI label in search)"]
+    },
+    "counter": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/ab/95/8dab9504-1169-fe51-2893-7a893eee8051/2026-11-16-ar-SA-01-progress.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "title": "CleanStreak ar-SA App Store screenshot 01 (progress counter, demo data)",
+      "author": "CleanStreak"
+    },
+    "workbook": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/b0/9a/38b09a9b-ad45-e893-c816-a35dfda84a50/2026-11-16-ar-SA-07-daily-workbook.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "title": "CleanStreak ar-SA App Store screenshot 07 (daily exercises, demo data)",
+      "author": "CleanStreak"
+    },
+    "milestones": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/d3/dc/6bd3dcfb-8978-eab8-b1be-5fc243b44ab9/2026-11-16-ar-SA-03-milestones.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "title": "CleanStreak ar-SA App Store screenshot 03 (milestones, demo data)",
+      "author": "CleanStreak"
+    }
+  },
+  "slides": [
+    {"asset": "traffic_jam", "at": 1.0, "caption_style": "outline", "text": "زحمة وتأخير…", "sub": "وأول ما تفكر فيه سيجارة؟"},
+    {"asset": "traffic_jam", "at": 9.0, "caption_style": "outline", "text": "متى تأتيك الرغبة؟", "sub": "الجزء ٢: في الزحمة"},
+    {"asset": "counter", "crop": [0.035, 0.131, 0.965, 0.892], "caption_style": "band", "text": "بدل السيجارة\nافتح العداد", "sub": "وانظر كم يومًا صمدت\nبيانات تجريبية"},
+    {"asset": "workbook", "crop": [0.041, 0.0, 1.0, 0.7845], "caption_style": "band", "text": "سجّل مزاجك", "sub": "وجرّب تمرين اليوم"},
+    {"asset": "traffic_jam", "at": 17.0, "caption_style": "outline", "text": "وأنت، متى تشتد عليك أكثر؟", "sub": "في الزحمة؟ بعد الأكل؟ مع القهوة؟\nاكتب في التعليقات"},
+    {"asset": "milestones", "crop": [0.036, 0.128, 0.964, 0.8875], "caption_style": "band", "text": "CleanStreak\nواحتفل بمحطّاتك", "sub": "بيانات تجريبية من صفحة المتجر\nعلى App Store باشتراك\nليس علاجًا طبيًا"}
+  ],
+  "post_caption": "إعلان\nالزحمة، والتأخير، وأول ما تفكر فيه سيجارة؟\nهذا الجزء الثاني من «متى تأتيك الرغبة؟». الجزء الأول كان عن وقت ما بعد الأكل.\nCleanStreak يحسب أيامك من يوم توقفت، وتسجّل فيه مزاجك وتجرّب تمرين اليوم.\nالشاشات بيانات تجريبية. التطبيق يتطلب اشتراكًا عبر App Store، وليس علاجًا طبيًا.\nأين تشتد عليك الرغبة أكثر؟ الجواب الأكثر تكرارًا يكون الجزء الثالث.\n#ترك_التدخين #الإقلاع_عن_التدخين #بدون_دخان #الزحمة",
+  "_claims": {
+    "زحمة وتأخير… وأول ما تفكر فيه سيجارة؟": "question about the viewer's moment; no app claim",
+    "افتح العداد وانظر كم يومًا صمدت": "live description: tracks time since quitting (screenshot 01)",
+    "سجّل مزاجك وجرّب تمرين اليوم": "live description: log mood and notes, daily practical exercises (screenshot 07; Pro, covered by subscription line)",
+    "واحتفل بمحطّاتك": "live description: milestones (screenshot 03); not 'every day'",
+    "الجواب الأكثر تكرارًا يكون الجزء الثالث": "a promise we must keep: the next craving-series asset uses the top comment answer (or the caption is edited if there are no comments)",
+    "بيانات تجريبية / باشتراك / ليس علاجًا طبيًا / إعلان": "as in cs-ar-r3-stills-017"
+  },
+  "_tracking": {
+    "tiktok": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-ar-r3-stills-025&mt=8"
+  }
+}

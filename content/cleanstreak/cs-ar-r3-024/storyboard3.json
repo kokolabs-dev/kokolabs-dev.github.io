@@ -1,0 +1,166 @@
+{
+  "schema": 3,
+  "kind": "video",
+  "app": "cleanstreak",
+  "id": "cs-ar-r3-024",
+  "lang": "ar",
+  "format": "F4",
+  "arabic_font": "sans",
+  "notes": "Source: cs:marketing:2026-12-12-h00 (content/cleanstreak/2026-12-12-1/storyboard.json), committed by prop:cs:content-r3-024-027-commit-render:2026-12-12 on 12 Dec 2026. Only change: tea_pour 'declared' turned into the exact required list after re-reading https://pixabay.com/videos/tea-black-tea-tea-glass-glass-143163/ on 12 Dec 2026 (title 'Pouring black tea into a glass', muhammedguv, published 17 Dec 2022, 'Free for use under the Pixabay Content License', no AI label, tags list no person; faces/logos still to be confirmed on the contact sheet). Clip length is NOT stated on the page (desk: 0:11 from the search listing); shot 6 ends at 10.4 s, and a trim past the end fails loudly: if so, set shot 6 start to 3.0. Desk notes: replicates the only CleanStreak structure above the floor (cs-ar-r3-014-m1, struggle question, 262 TT views) with three changes under test: Modern Standard Arabic instead of Gulf dialect, a numbered series line for follows, and a situation opener instead of scenery. Crops: workbook = measured 9:16 crop from cs-ar-r3-018; counter and milestones = measured crops from cs-ar-r3-016. Total 14.4 s incl. end card. Not rendered, not reviewed.",
+  "_strategy": {
+    "id": "cs-s-series-craving-1-aftermeal-msa-F4",
+    "hook_type": "struggle-question (situation)",
+    "format": "F4 video: stock situation opener, then real app screens",
+    "language": "ar-MSA",
+    "mode": "demo",
+    "angle": "after-meal craving; series «متى تأتيك الرغبة؟» part 1",
+    "series": "craving-moments",
+    "compare_with": ["cs-s09 (cs-ar-r3-014-m1, Gulf, 262 TT)", "cs-s-series-craving-2-traffic-msa-F3 (cs-ar-r3-stills-025, same hook as carousel)"],
+    "replaces": "carousel tips formats cs-s08 (7tips, 43 TT) and cs-s10 (ba-015, 82 TT): all under 300 views at 48 h"
+  },
+  "_review_focus": [
+    "Frame 0-1 s must read as 'just finished eating, tea is poured': if the tea clip shows no table or meal context, it still passes only if the caption is fully readable by 0.3 s.",
+    "No face, logo, brand mark or readable text in the 9:16 centre of tea_pour at 0.0-2.4, 6.0-7.6 and 9.0-10.4.",
+    "Band captions must not cover counter digits or milestone rows; no status bar or store headline visible.",
+    "Sound: publish only the coordinator -m1 remix (Vocal Mmms bed + taps/whoosh/chime, about -13 to -14 LUFS), never the CC0 placeholder."
+  ],
+  "_sound_m1": {
+    "source": "pixabay",
+    "page_url": "https://pixabay.com/music/vocal-vocal-mmms-213611/",
+    "licence_url": "https://pixabay.com/service/license-summary/",
+    "title": "Vocal Mmms",
+    "author": "andrewfai",
+    "start": 30.0,
+    "notes": "Coordinator remix as for 014-m1/016-m1; different start than 016 (48.0). Page re-read 12 Dec 2026: Pixabay Content License, no AI label, 3:37."
+  },
+  "assets": {
+    "tea_pour": {
+      "type": "video",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2022/12/16/143163-781991202_large.mp4",
+      "page_url": "https://pixabay.com/videos/tea-black-tea-tea-glass-glass-143163/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "title": "Pouring black tea into a glass",
+      "author": "muhammedguv",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"]
+    },
+    "workbook": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/b0/9a/38b09a9b-ad45-e893-c816-a35dfda84a50/2026-11-16-ar-SA-07-daily-workbook.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "title": "CleanStreak ar-SA App Store screenshot 07 (daily exercises, demo data)",
+      "author": "CleanStreak"
+    },
+    "counter": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/ab/95/8dab9504-1169-fe51-2893-7a893eee8051/2026-11-16-ar-SA-01-progress.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "title": "CleanStreak ar-SA App Store screenshot 01 (progress counter, demo data)",
+      "author": "CleanStreak"
+    },
+    "milestones": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/d3/dc/6bd3dcfb-8978-eab8-b1be-5fc243b44ab9/2026-11-16-ar-SA-03-milestones.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "title": "CleanStreak ar-SA App Store screenshot 03 (milestones, demo data)",
+      "author": "CleanStreak"
+    }
+  },
+  "shots": [
+    {
+      "asset": "tea_pour",
+      "start": 0.0,
+      "duration": 2.4,
+      "push_in": 0.05,
+      "caption_style": "outline",
+      "captions": [
+        {"text": "انتهيت من الأكل…", "at": 0.0, "until": 1.0},
+        {"text": "وأول ما تفكر فيه\nسيجارة؟", "at": 1.0, "until": 2.4, "pop": "words"}
+      ]
+    },
+    {
+      "asset": "tea_pour",
+      "start": 6.0,
+      "duration": 1.6,
+      "push_in": 0.04,
+      "caption_style": "outline",
+      "captions": [
+        {"text": "متى تأتيك الرغبة؟\nالجزء ١: بعد الأكل", "at": 0.0, "until": 1.6}
+      ]
+    },
+    {
+      "asset": "workbook",
+      "crop": [0.041, 0.0, 1.0, 0.7845],
+      "push_in": 0.03,
+      "duration": 2.6,
+      "caption_style": "band",
+      "captions": [
+        {"text": "جرّب تمرين اليوم\nبعد الوجبة مباشرة", "at": 0.0, "until": 2.6}
+      ]
+    },
+    {
+      "asset": "counter",
+      "crop": [0.035, 0.131, 0.965, 0.892],
+      "push_in": 0.03,
+      "duration": 2.4,
+      "caption_style": "band",
+      "captions": [
+        {"text": "وانظر كم يومًا مضى\nبلا تدخين\nبيانات تجريبية", "at": 0.0, "until": 2.4}
+      ]
+    },
+    {
+      "asset": "milestones",
+      "crop": [0.036, 0.128, 0.964, 0.8875],
+      "push_in": 0.03,
+      "duration": 1.8,
+      "caption_style": "band",
+      "captions": [
+        {"text": "واحتفل بمحطّاتك", "at": 0.0, "until": 1.8}
+      ]
+    },
+    {
+      "asset": "tea_pour",
+      "start": 9.0,
+      "duration": 1.4,
+      "push_in": 0.03,
+      "caption_style": "outline",
+      "captions": [
+        {"text": "وأنت، متى تأتيك أكثر؟", "at": 0.0, "until": 1.4, "pop": "words"}
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "CleanStreak",
+    "store_line": "يتطلب اشتراكًا عبر\nApp Store",
+    "url_line": "ليس علاجًا طبيًا",
+    "duration": 2.2
+  },
+  "sound": {
+    "source": "wikimedia-cc0",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/John_Bartmann_-_bee-hive-pad-master_%28audio%29.ogg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:John_Bartmann_-_bee-hive-pad-master_(audio).ogg",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "title": "bee-hive-pad-master",
+    "author": "John Bartmann",
+    "start": 60.0,
+    "notes": "Render placeholder only. Publish the -m1 remix."
+  },
+  "post_caption": "إعلان\nبعد الأكل بالذات؟ هل هذا أصعب وقت عندك؟\nCleanStreak يحسب أيامك من يوم توقفت، وفيه تمرين يومي تجرّبه حين تأتي الرغبة.\nالشاشات بيانات تجريبية. التطبيق يتطلب اشتراكًا عبر App Store، وليس علاجًا طبيًا.\nمتى تأتيك الرغبة أنت؟ اكتبها في التعليقات، والجزء الثاني غدًا.\n#ترك_التدخين #الإقلاع_عن_التدخين #بدون_دخان #بعد_الأكل",
+  "_claims": {
+    "انتهيت من الأكل… وأول ما تفكر فيه سيجارة؟": "question about the viewer's moment; no app claim",
+    "جرّب تمرين اليوم": "live ar-SA 3.0.8 description: daily practical exercises / workbook (screenshot 07). Workbook is Pro: covered by the subscription line",
+    "وانظر كم يومًا مضى بلا تدخين": "live description: tracks time since quitting (screenshot 01, Arabic screen names cigarettes)",
+    "واحتفل بمحطّاتك": "live description: celebrate milestones (screenshot 03). Deliberately NOT 'every day' (cs-ar-005 failed on that)",
+    "بيانات تجريبية": "store screenshots use demo data (KNOWN_ISSUES rule)",
+    "يتطلب اشتراكًا / ليس علاجًا طبيًا": "listing requires a subscription; app is not treatment",
+    "إعلان": "own-brand ad label; also tick TikTok commercial-content disclosure (brand_organic)",
+    "والجزء الثاني غدًا": "OPEN (12 Dec commit session): part 2 (cs-ar-r3-stills-025) is held and not slotted for the next day; the coordinator must drop this clause before posting unless part 2 is scheduled for the next day. See CHATGPT_REQUEST Q2."
+  },
+  "_tracking": {
+    "tiktok": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-ar-r3-024&mt=8",
+    "instagram": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=ig-cs-ar-r3-024&mt=8"
+  }
+}

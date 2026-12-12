@@ -1,0 +1,125 @@
+{
+  "schema": 3,
+  "kind": "video",
+  "app": "cleanstreak",
+  "id": "cs-ar-r3-026",
+  "lang": "ar",
+  "format": "F1",
+  "arabic_font": "sans",
+  "notes": "Source: cs:marketing:2026-12-12-h12 (content/cleanstreak/2026-12-12-3/storyboard.json), committed by prop:cs:content-r3-024-027-commit-render:2026-12-12 on 12 Dec 2026. Only change: 'format' shortened to 'F1' (render3 allows max 40 characters); the desk's full value was 'F1 struggle moment (social trigger: the late-night text) + real app screens'. Pixabay page 9490 re-read 12 Dec 2026: 'Hands typing a message on a smartphone', chayka1270, published 3 Jun 2017, 'Free for use under the Pixabay Content License', no AI label; tags include Person / Blue Shirt / Text Message (hands only, no face described): contact sheet must confirm no face, no phone logo, no readable Latin chat text. Clip length not stated on the page (desk: about 9 s); both trims end by 6.8 s. Desk notes: replaces the cs-ar-r3-014-m1 slot family (262 TT views at 48 h): same struggle-moment structure, NEW situation (texting a friend for a cigarette at 2 am), not a repost. Light MSA. App screens = live ar-SA App Store screenshots (demo data), crops copied from passed renders 016/018. Not rendered, not reviewed.",
+  "_strategy": {
+    "id": "cs-s21",
+    "hook_type": "struggle-moment question",
+    "trigger": "social / late-night text",
+    "format": "F1 video",
+    "language": "ar-MSA",
+    "mode": "demo payoff (workbook, counter, milestones)",
+    "series": "لحظات الرغبة, part 1"
+  },
+  "_tracking": {
+    "tiktok": "https://apps.apple.com/sa/app/id6759622418?ct=tiktok-cs-ar-r3-026&mt=8",
+    "instagram": "https://apps.apple.com/sa/app/id6759622418?ct=instagram-cs-ar-r3-026&mt=8",
+    "note": "ct is only counted once the provider token pt is appended (missing since 9 Dec). Google Play: CleanStreak not live."
+  },
+  "assets": {
+    "hand_typing": {
+      "type": "video",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2017/06/02/9490-220088148_large.mp4",
+      "page_url": "https://pixabay.com/videos/smartphone-mobile-phone-hand-finger-9490/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "title": "Hands typing a message on a smartphone",
+      "author": "chayka1270"
+    },
+    "workbook": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/b0/9a/38b09a9b-ad45-e893-c816-a35dfda84a50/2026-11-16-ar-SA-07-daily-workbook.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "title": "CleanStreak ar-SA App Store screenshot 07 (daily exercises, demo data)",
+      "author": "CleanStreak"
+    },
+    "counter": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/ab/95/8dab9504-1169-fe51-2893-7a893eee8051/2026-11-16-ar-SA-01-progress.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "title": "CleanStreak ar-SA App Store screenshot 01 (progress counter, demo data)",
+      "author": "CleanStreak"
+    },
+    "milestones": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/d3/dc/6bd3dcfb-8978-eab8-b1be-5fc243b44ab9/2026-11-16-ar-SA-03-milestones.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "title": "CleanStreak ar-SA App Store screenshot 03 (milestones, demo data)",
+      "author": "CleanStreak"
+    }
+  },
+  "shots": [
+    {
+      "asset": "hand_typing",
+      "start": 1.0,
+      "duration": 2.6,
+      "push_in": 0.06,
+      "caption_style": "outline",
+      "captions": [
+        {"text": "تكتب لصديقك: عندك سيجارة؟", "at": 0.0, "until": 1.5},
+        {"text": "الساعة ٢ ليلًا", "at": 1.5, "until": 2.6}
+      ]
+    },
+    {
+      "asset": "hand_typing",
+      "start": 5.0,
+      "duration": 1.8,
+      "push_in": 0.04,
+      "caption_style": "outline",
+      "captions": [
+        {"text": "قبل أن ترسلها، توقّف.", "at": 0.0, "until": 1.8, "pop": "words"}
+      ]
+    },
+    {
+      "asset": "workbook",
+      "duration": 2.6,
+      "crop": [0.041, 0.0, 1.0, 0.7845],
+      "caption_style": "band",
+      "captions": [
+        {"text": "افتح تمرين اليوم بدلًا منها", "at": 0.0, "until": 2.6}
+      ]
+    },
+    {
+      "asset": "counter",
+      "duration": 2.4,
+      "crop": [0.035, 0.131, 0.965, 0.892],
+      "caption_style": "band",
+      "captions": [
+        {"text": "وعدّادك يكمل، يومًا بعد يوم", "at": 0.0, "until": 2.4}
+      ]
+    },
+    {
+      "asset": "milestones",
+      "duration": 1.8,
+      "crop": [0.036, 0.128, 0.964, 0.8875],
+      "caption_style": "band",
+      "captions": []
+    }
+  ],
+  "end_card": {
+    "app_name": "CleanStreak",
+    "store_line": "يتطلّب اشتراكًا على آب ستور",
+    "url_line": "ليس علاجًا طبيًا",
+    "duration": 2.2
+  },
+  "sound": {
+    "source": "wikimedia-cc0",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/John_Bartmann_-_bee-hive-pad-master_%28audio%29.ogg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:John_Bartmann_-_bee-hive-pad-master_(audio).ogg",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "title": "bee-hive-pad-master (100 Ambient Atmospheric Soundtracks, Straylight Drones Collection)",
+    "author": "John Bartmann",
+    "start": 20.0
+  },
+  "_sound_m1": "Render bed is a CC0 placeholder (a pad alone failed the sound check on 014). Publish only the coordinator's -m1 remix: a licensed Pixabay bed different from the last three CleanStreak posts, plus real UI taps on shot 1 (typing) and a soft whoosh into shot 3. Target -14 LUFS.",
+  "post_caption": "إعلان | الساعة ٢ ليلًا، والرسالة جاهزة… من جرّبها يعرف هذه اللحظة. قبل أن ترسلها، افتح تمرين اليوم في CleanStreak وخلّ العدّاد يكمل. التطبيق يتطلّب اشتراكًا، وهو ليس علاجًا طبيًا. الجزء ١ من «لحظات الرغبة»: ما الذي تكتبه لنفسك بدلها؟"
+}

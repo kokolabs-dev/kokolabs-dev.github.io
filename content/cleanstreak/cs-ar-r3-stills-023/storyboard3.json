@@ -1,0 +1,83 @@
+{
+  "schema": 3,
+  "kind": "carousel",
+  "variant": "story",
+  "app": "cleanstreak",
+  "id": "cs-ar-r3-stills-023",
+  "lang": "ar-SA",
+  "format": "F3",
+  "arabic_font": "sans",
+  "notes": "Written by cs:marketing:2026-12-11-h12 (desk folder content/cleanstreak/2026-12-11-4), committed with unchanged slide text, frame times, crops and assets by prop:cs:content-r3-022-023-commit-render-r2:2026-12-12 after a read-through against render3.py validate() (SLIDE_KEYS includes crop, so stock-slide crops are accepted) and README-renderer3.md. Relatable 'things people say when you quit' list, no health or money claim on any slide. Exactly 10 slides; last slide is a real app screen (workbook, crop from 018). Stock clip lengths city_night 54.054 s, crescent 10.0 s (as recorded on cs-ar-r3-020); all frame times inside. Pixabay pages re-read 12 Dec 2026: same author, Pixabay Content License, no AI label. No ':' '.' or quotation marks on screen; quoted lines are written as plain speech. TikTok Photo Mode only (vertical captions sit at y 250-800 and are not 4:5 safe; carousels get 1-7 IG views, 11 Dec rule). NOT yet rendered, NOT yet reviewed.",
+  "_ai_media": false,
+  "_strategy": {
+    "id": "cs-s18",
+    "hook_type": "relatable list (things people say to you when you quit), comment prompt",
+    "format": "F3 10-slide story carousel, TikTok Photo Mode",
+    "language": "ar-SA Gulf dialect",
+    "mode": "story (social situation), app only on the last slide",
+    "angle": "humour and social pressure, the comedy-skit theme from the 10 Dec viral benchmark turned into text slides",
+    "replaces": "nothing (new strategy); compare with cs-s08 tips carousel (7tips) and cs-s12 money-math carousel (017)",
+    "compare_against": "cs-s08, cs-s12, cs-s15 (WHO timeline carousel 021)"
+  },
+  "_review_focus": [
+    "Each line readable over the footage (text shadow); slide 4 and 8 sublines fit on 2 lines",
+    "Different frames/crops so the 9 stock slides do not look identical",
+    "Slide 10 workbook band must not hide the exercise card title",
+    "Slide 6 must not read as encouraging smoking: it is a quoted pressure line followed by the turn on slide 8"
+  ],
+  "assets": {
+    "city_night": {
+      "type": "video",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2016/05/12/3134-166335905_large.mp4",
+      "page_url": "https://pixabay.com/videos/city-night-cityscape-skyline-3134/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "title": "City Night Cityscape Skyline",
+      "author": "Life-Of-Vids",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"]
+    },
+    "crescent": {
+      "type": "video",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2019/09/24/27186-362518474_large.mp4",
+      "page_url": "https://pixabay.com/videos/crescent-moon-cloud-night-sky-27186/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "title": "Crescent Moon Cloud Night Sky",
+      "author": "motionstock",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"]
+    },
+    "workbook": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/b0/9a/38b09a9b-ad45-e893-c816-a35dfda84a50/2026-11-16-ar-SA-07-daily-workbook.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "title": "ar-SA screenshot 07 daily workbook",
+      "author": "CleanStreak"
+    }
+  },
+  "slides": [
+    {"asset": "city_night", "at": 5.0, "caption_style": "outline", "text": "جمل تسمعها أول ما تترك الدخان", "sub": "كمّل لآخر صورة"},
+    {"asset": "crescent", "at": 1.0, "caption_style": "outline", "text": "وحدة بس ما بتضر", "sub": "أول واحد يقولها لك"},
+    {"asset": "city_night", "at": 15.0, "crop": [0.0, 0.0, 0.6, 1.0], "caption_style": "outline", "text": "متى بترجع؟ أسبوع بالكثير"},
+    {"asset": "crescent", "at": 3.5, "crop": [0.2, 0.0, 0.8, 1.0], "caption_style": "outline", "text": "وش فيك معصّب اليوم؟", "sub": "وهو ما يدري إنك بيومك الثالث"},
+    {"asset": "city_night", "at": 24.0, "crop": [0.4, 0.0, 1.0, 1.0], "caption_style": "outline", "text": "ترى كلنا حاولنا قبلك"},
+    {"asset": "crescent", "at": 6.0, "caption_style": "outline", "text": "طيب اجلس معنا بس، لا تدخن", "sub": "وكلهم يدخنون حولك"},
+    {"asset": "city_night", "at": 33.0, "caption_style": "outline", "text": "من جدك؟ أنت بالذات؟"},
+    {"asset": "crescent", "at": 8.5, "crop": [0.1, 0.0, 0.7, 1.0], "caption_style": "outline", "text": "وأحلى جملة تسمعها", "sub": "أنا فخور فيك"},
+    {"asset": "city_night", "at": 42.0, "crop": [0.2, 0.0, 0.8, 1.0], "caption_style": "outline", "text": "وأنت، وش أكثر جملة سمعتها؟", "sub": "اكتبها بالتعليقات"},
+    {"asset": "workbook", "crop": [0.041, 0.0, 1.0, 0.7845], "caption_style": "band", "text": "CleanStreak\nتمرين يومي لوقت الرغبة", "sub": "بيانات تجريبية من صفحة المتجر\nعلى آب ستور باشتراك، مو علاج طبي"}
+  ],
+  "post_caption": "إعلان\nأول ما تترك الدخان، الكل صار عنده رأي 😂\nوش أكثر جملة سمعتها؟ اكتبها تحت.\nCleanStreak يحسب أيامك من يوم وقفت، وفيه تمرين يومي لوقت الرغبة.\nالشاشة بيانات تجريبية من صفحة التطبيق في المتجر.\nعلى آب ستور · يتطلب اشتراكًا · مو علاج طبي\n#ترك_التدخين #بدون_دخان #الإقلاع_عن_التدخين",
+  "_claims": [
+    {"claim": "counts days since the user stopped (caption only)", "source": "live ar-SA 3.0.8 screenshot 01 + description (itunes lookup, 11 Dec 2026)"},
+    {"claim": "daily workbook exercise", "source": "screenshot 07 + description (daily workbook is Pro)"},
+    {"claim": "requires a subscription", "source": "description"},
+    {"claim": "slides 2-8 are common phrases, not quotes from real users or testimonials", "source": "editorial; no testimonial"}
+  ],
+  "_tracking": {
+    "tiktok": "https://apps.apple.com/sa/app/id6759622418?ct=tiktok-cs-ar-r3-stills-023&mt=8",
+    "note": "pt provider token still missing: append pt=<token> when known; ct is not counted until then.",
+    "instagram": "not posted (carousels on IG: 1-7 views, 11 Dec rule; not 4:5 safe)",
+    "play": "n/a (CleanStreak not live on Google Play)"
+  }
+}

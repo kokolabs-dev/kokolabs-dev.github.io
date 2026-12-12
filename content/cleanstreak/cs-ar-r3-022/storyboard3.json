@@ -1,0 +1,171 @@
+{
+  "schema": 3,
+  "kind": "video",
+  "app": "cleanstreak",
+  "id": "cs-ar-r3-022",
+  "lang": "ar-SA",
+  "format": "F1",
+  "arabic_font": "sans",
+  "notes": "Written by cs:marketing:2026-12-11-h12 (desk folder content/cleanstreak/2026-12-11-3), committed with unchanged on-screen text, timings, crops and assets by prop:cs:content-r3-022-023-commit-render-r2:2026-12-12 after a read-through against render3.py validate() and README-renderer3.md. Share hook aimed at the person who wants someone else to quit. App screens are the public ar-SA App Store screenshots of live 3.0.8 (demo data), cropped with the crops already measured and passed on cs-ar-r3-016/018. Stock clip lengths city_night 54.054 s, crescent 10.0 s (as recorded on cs-ar-r3-020). Pixabay pages re-read 12 Dec 2026: same author, Pixabay Content License, no AI label. No ':' '.' or quotes on screen. Total 13.2 s. NOT yet rendered, NOT yet reviewed.",
+  "_ai_media": false,
+  "_strategy": {
+    "id": "cs-s17",
+    "hook_type": "send-to-someone (share hook, second person about a loved one)",
+    "format": "F1 text hook over stock footage, then 3 numbered real app screens",
+    "language": "ar-SA Gulf dialect",
+    "mode": "demo",
+    "angle": "supporter / family member, not the smoker; optimises shares and sends rather than likes",
+    "replaces": "cs-s01 (cs-ar-004 plain day-count question, 74 views at ~17 h, under 300 at 48 h)",
+    "compare_against": "cs-s11 (016 numbered list to the smoker), cs-s16 (020 self-recognition)"
+  },
+  "_review_focus": [
+    "Hook fully readable in the first frame (no pops) and on the cover",
+    "Counter band must not hide the counter number or buttons (same crop as 016, passed)",
+    "Books band covers only the top of the featured card (accepted on 016)",
+    "Workbook crop as on 018",
+    "End card blurred over a frame WITHOUT a caption (no ghost text)",
+    "Publish only the -m1 remix (Vocal Mmms bed + SFX), never the drone placeholder"
+  ],
+  "_sound_m1": {
+    "source": "pixabay",
+    "title": "Vocal Mmms",
+    "author": "andrewfai",
+    "page_url": "https://pixabay.com/music/vocal-vocal-mmms-213611/",
+    "licence_url": "https://pixabay.com/service/license-summary/",
+    "page_reread": "2026-12-12: 3:37 long, Pixabay Content License, no AI label, no Content ID note",
+    "start": 48.0,
+    "sfx_cues": [
+      {"t": 0.0, "sfx": "soft pop"},
+      {"t": 4.0, "sfx": "whoosh"},
+      {"t": 6.4, "sfx": "tap"},
+      {"t": 8.8, "sfx": "tap"},
+      {"t": 11.2, "sfx": "chime"}
+    ]
+  },
+  "assets": {
+    "city_night": {
+      "type": "video",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2016/05/12/3134-166335905_large.mp4",
+      "page_url": "https://pixabay.com/videos/city-night-cityscape-skyline-3134/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "title": "City Night Cityscape Skyline",
+      "author": "Life-Of-Vids",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"]
+    },
+    "crescent": {
+      "type": "video",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2019/09/24/27186-362518474_large.mp4",
+      "page_url": "https://pixabay.com/videos/crescent-moon-cloud-night-sky-27186/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "title": "Crescent Moon Cloud Night Sky",
+      "author": "motionstock",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"]
+    },
+    "counter": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/ab/95/8dab9504-1169-fe51-2893-7a893eee8051/2026-11-16-ar-SA-01-progress.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "title": "ar-SA screenshot 01 progress",
+      "author": "CleanStreak"
+    },
+    "books": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/13/2c/65132c84-e694-3dae-fec1-2849ab2b1b06/2026-11-16-ar-SA-04-books.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "title": "ar-SA screenshot 04 books",
+      "author": "CleanStreak"
+    },
+    "workbook": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/b0/9a/38b09a9b-ad45-e893-c816-a35dfda84a50/2026-11-16-ar-SA-07-daily-workbook.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "title": "ar-SA screenshot 07 daily workbook",
+      "author": "CleanStreak"
+    }
+  },
+  "shots": [
+    {
+      "asset": "city_night",
+      "start": 14.0,
+      "duration": 2.2,
+      "caption_style": "outline",
+      "captions": [
+        {"text": "أحد تحبه يبي يترك الدخان؟", "at": 0.0, "until": 2.2}
+      ]
+    },
+    {
+      "asset": "crescent",
+      "start": 6.0,
+      "duration": 1.8,
+      "caption_style": "outline",
+      "captions": [
+        {"text": "أرسل له هذا", "at": 0.0, "until": 1.8}
+      ]
+    },
+    {
+      "asset": "counter",
+      "duration": 2.4,
+      "crop": [0.035, 0.131, 0.965, 0.892],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        {"text": "١ يشوف كم يوم صار له", "at": 0.0, "until": 2.4}
+      ]
+    },
+    {
+      "asset": "books",
+      "duration": 2.4,
+      "crop": [0.0014, 0.0, 0.9986, 0.8158],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        {"text": "٢ يقرأ شوي من مكتبة التطبيق", "at": 0.0, "until": 2.4}
+      ]
+    },
+    {
+      "asset": "workbook",
+      "duration": 2.4,
+      "crop": [0.041, 0.0, 1.0, 0.7845],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        {"text": "٣ يسوي تمرين اليوم وقت الرغبة", "at": 0.0, "until": 1.9}
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "CleanStreak",
+    "store_line": "على آب ستور باشتراك",
+    "url_line": "مو علاج طبي",
+    "duration": 2.0
+  },
+  "sound": {
+    "source": "wikimedia-cc0",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/John_Bartmann_-_bee-hive-pad-master_%28audio%29.ogg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:John_Bartmann_-_bee-hive-pad-master_(audio).ogg",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "title": "bee-hive-pad-master (100 Ambient Atmospheric Soundtracks, Straylight Drones Collection)",
+    "author": "John Bartmann",
+    "start": 20.0,
+    "notes": "Render placeholder only. Publish the -m1 remix (see _sound_m1)."
+  },
+  "post_caption": "إعلان\nأحد تحبه يبي يترك الدخان؟ أرسل له هذا، وقل له إنك معه.\n١ يشوف كم يوم صار له من يوم وقف\n٢ يقرأ من مكتبة الكتب في التطبيق\n٣ يسوي تمرين اليوم إذا جته الرغبة\nالشاشات بيانات تجريبية من صفحة التطبيق في المتجر.\nCleanStreak\nعلى آب ستور · يتطلب اشتراكًا · مو علاج طبي\nمين أول شخص جا في بالك؟\n#ترك_التدخين #بدون_دخان #الإقلاع_عن_التدخين",
+  "_claims": [
+    {"claim": "counts days since the user stopped", "source": "live ar-SA 3.0.8 screenshot 01 + description (itunes lookup, 11 Dec 2026)"},
+    {"claim": "library of books", "source": "screenshot 04 + description (books and guidance content; full library is Pro)"},
+    {"claim": "daily workbook exercise", "source": "screenshot 07 + description (daily workbook is Pro)"},
+    {"claim": "requires a subscription", "source": "description: subscription required to finish new-user setup"},
+    {"claim": "not medical treatment", "source": "operator rule; description says AI suggestions are not medical advice"}
+  ],
+  "_tracking": {
+    "tiktok": "https://apps.apple.com/sa/app/id6759622418?ct=tiktok-cs-ar-r3-022&mt=8",
+    "instagram": "https://apps.apple.com/sa/app/id6759622418?ct=ig-cs-ar-r3-022&mt=8",
+    "note": "pt provider token still missing: append pt=<token> when known; ct is not counted until then.",
+    "play": "n/a (CleanStreak not live on Google Play)"
+  }
+}

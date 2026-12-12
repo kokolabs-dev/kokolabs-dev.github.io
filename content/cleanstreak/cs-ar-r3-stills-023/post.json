@@ -1,0 +1,36 @@
+{
+  "id": "cs-ar-r3-stills-023",
+  "strategy_tag": "cs-s18",
+  "strategy_tags": {"hook": "relatable list (things people say when you quit) + comment prompt", "tone": "humour / social pressure", "format": "F3 10-slide story carousel, TikTok photo mode", "language": "ar-SA Gulf", "mode": "story, app screen on slide 10 (demo)"},
+  "ai_media": false,
+  "status": "written, committed, NOT rendered, NOT reviewed",
+  "slot": {
+    "proposed_by": "prop:cs:content-r3-022-023-commit-render-r2:2026-12-12 (next free 18:00Z CleanStreak TikTok slot after cs-ar-r3-022 on 17 Dec)",
+    "status": "PROPOSAL: no CleanStreak post on file for 18 Dec. Check Zernio before queuing."
+  },
+  "posts": [
+    {
+      "channel": "tiktok_photo",
+      "account": "@cleanstreak8",
+      "scheduled_for": "2026-12-18T18:00:00Z",
+      "local_time": "Fri 18 Dec 21:00 Riyadh / 19:00 Brussels",
+      "music": "add a calm instrumental bed from the TikTok commercial library at posting if offered for business content, otherwise none (photo mode has no rendered sound)",
+      "tracking_link": "https://apps.apple.com/sa/app/id6759622418?ct=tiktok-cs-ar-r3-stills-023&mt=8",
+      "disclosure": "TikTok commercial content on"
+    }
+  ],
+  "desk_slot": {"tiktok_photo": "2026-12-18T18:00:00Z", "instagram_carousel": "2026-12-18T18:30:00Z", "fallback": "2026-12-20T18:00:00Z"},
+  "instagram": "not posted: carousels get 1-7 views on IG (11 Dec rule), and the 1080x1920 slides are not 4:5 safe (caption block at y 250-800 is cut by a centred 1080x1350 crop)",
+  "youtube_shorts": "skip",
+  "caption": "إعلان\nأول ما تترك الدخان، الكل صار عنده رأي 😂\nوش أكثر جملة سمعتها؟ اكتبها تحت.\nCleanStreak يحسب أيامك من يوم وقفت، وفيه تمرين يومي لوقت الرغبة.\nالشاشة بيانات تجريبية من صفحة التطبيق في المتجر.\nعلى آب ستور · يتطلب اشتراكًا · مو علاج طبي",
+  "hashtags": ["#ترك_التدخين", "#بدون_دخان", "#الإقلاع_عن_التدخين"],
+  "tracking_note": "pt provider token missing since 9 Dec: ct is not counted until it is appended.",
+  "follow_through": "Reply in the brand voice (short, plain, no medical advice) to the first comments within 24 h. Never quote a commenter in a later post without permission; never invent a testimonial.",
+  "success_measure": "comments per 1,000 views and swipe-through (TikTok Studio photo stats) above cs-s08 (7tips, 84 views, 1.1% completion) and cs-s12; >= 300 TikTok views at 48 h",
+  "readout": "2026-12-20 (48 h) and 2026-12-25 (7 days). If comments are high but swipe-through to slide 10 is low, move the app slide earlier or drop the format.",
+  "gates_before_posting": [
+    "contact sheet PASS (every slide line readable over the footage, max 3 lines; sub lines on slides 4 and 8 within 2 lines; the 9 stock slides visibly different; no face, logo or readable sign; slide 10 band not over the exercise title, no store headline or status bar, names اشتراك)",
+    "ChatGPT pre-posting score >= 8/10 (CHATGPT_REQUEST.md Q1), including the tobacco-rule question on slides 2 and 6 (Q3)",
+    "caption has no free/مجان (checked 12 Dec)"
+  ]
+}

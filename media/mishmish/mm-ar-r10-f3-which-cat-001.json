@@ -5,11 +5,11 @@
   "lang": "ar",
   "format": "F3 identity-quiz story carousel",
   "storyboard": "content/mishmish/mm-ar-r10-f3-which-cat-001/storyboard3.json",
-  "storyboard_sha256": "80561393ec9b3462875f166d9f80f50f32e68ba21b61b4cb32770df99c897d42",
+  "storyboard_sha256": "a819b3c6f800b06d4aefec21ef246395177e0d3fe763f6397c6831766bbb0c01",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-12T12:07:40Z",
-  "rendered_from_branch": "operator/content-render-ar-r10-h12-2026-12-12",
+  "rendered_at_utc": "2026-12-12T18:51:44Z",
+  "rendered_from_branch": "operator/content-render-fr-r12-2026-12-12",
   "assets": [
     {
       "name": "app_companions_ar",
@@ -21,22 +21,7 @@
       "page_url": "https://apps.apple.com/sa/app/id6788795610",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "e56c71676b496e7d24103e3d76cb23b5a0315a2cf1fb4d2ff94e60e7ece688a2",
-      "width": 1287,
-      "height": 2796,
-      "duration_s": null
-    },
-    {
-      "name": "app_focus_ar",
-      "type": "image",
-      "source": "app",
-      "title": "",
-      "author": "",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/79/fe/70/79fe70a7-4f31-0641-1065-d433c7286db4/MM-baseline-ar-iphone-02-focus.png/1290x2796bb.jpg",
-      "page_url": "https://apps.apple.com/sa/app/id6788795610",
-      "licence": "own app: public store screenshot (demo data)",
-      "licence_url": null,
-      "sha256": "a3c26c0c6467d75bd29a9c63e926c6b744e1140e51797b402273f6dfca908daa",
+      "sha256": "a9f3812d4dff383f62a2ed10da0663a44fa301a32308aaec272eaf7b65959a09",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -117,21 +102,22 @@
     },
     {
       "slide": "slide-02.jpg",
-      "asset": "app_focus_ar",
+      "asset": "app_companion_ar",
       "at_s": 0.0,
       "crop": [
         0.2,
-        0.36,
+        0.4,
         0.79,
-        0.843
+        0.88
       ],
       "caption_style": "band",
-      "text": "ثمانية رفاق يرافقون يومك وصلاتك",
+      "text": "رفاق مشمش يرافقون يومك وصلاتك",
       "sub": "واحد منهم فقط يشبهك. اكتب اسمه في التعليقات",
       "px": 96,
       "lines": [
-        "ثمانية رفاق يرافقون",
-        "يومك وصلاتك"
+        "رفاق مشمش",
+        "يرافقون يومك",
+        "وصلاتك"
       ],
       "sub_layout": {
         "px": 56,
@@ -152,18 +138,13 @@
         0.505
       ],
       "caption_style": "outline",
-      "text": "مومو",
-      "sub": "متحمّس دائمًا، أول من يقف للصلاة",
+      "text": "أول من يقف للصلاة",
+      "sub": "",
       "px": 96,
       "lines": [
-        "مومو"
+        "أول من يقف للصلاة"
       ],
-      "sub_layout": {
-        "px": 56,
-        "lines": [
-          "متحمّس دائمًا، أول من يقف للصلاة"
-        ]
-      }
+      "sub_layout": null
     },
     {
       "slide": "slide-04.jpg",
@@ -176,18 +157,14 @@
         0.52
       ],
       "caption_style": "outline",
-      "text": "سمسم",
-      "sub": "الحكيم. عنده نصيحة لكل موقف",
+      "text": "عنده نصيحة لكل موقف",
+      "sub": "",
       "px": 96,
       "lines": [
-        "سمسم"
+        "عنده نصيحة لكل",
+        "موقف"
       ],
-      "sub_layout": {
-        "px": 56,
-        "lines": [
-          "الحكيم. عنده نصيحة لكل موقف"
-        ]
-      }
+      "sub_layout": null
     },
     {
       "slide": "slide-05.jpg",
@@ -195,23 +172,19 @@
       "at_s": 0.0,
       "crop": [
         0.165,
-        0.47,
+        0.485,
         0.465,
         0.715
       ],
       "caption_style": "outline",
-      "text": "كوكو",
-      "sub": "أناقة يوم الجمعة طوال الأسبوع",
+      "text": "أناقة الجمعة طوال الأسبوع",
+      "sub": "",
       "px": 96,
       "lines": [
-        "كوكو"
+        "أناقة الجمعة طوال",
+        "الأسبوع"
       ],
-      "sub_layout": {
-        "px": 56,
-        "lines": [
-          "أناقة يوم الجمعة طوال الأسبوع"
-        ]
-      }
+      "sub_layout": null
     },
     {
       "slide": "slide-06.jpg",
@@ -219,23 +192,19 @@
       "at_s": 0.0,
       "crop": [
         0.54,
-        0.47,
+        0.485,
         0.84,
         0.715
       ],
       "caption_style": "outline",
-      "text": "لولو",
-      "sub": "هادئة. أذكار الصباح قبل القهوة",
+      "text": "أذكار الصباح قبل القهوة",
+      "sub": "",
       "px": 96,
       "lines": [
-        "لولو"
+        "أذكار الصباح قبل",
+        "القهوة"
       ],
-      "sub_layout": {
-        "px": 56,
-        "lines": [
-          "هادئة. أذكار الصباح قبل القهوة"
-        ]
-      }
+      "sub_layout": null
     },
     {
       "slide": "slide-07.jpg",
@@ -248,18 +217,13 @@
         0.92
       ],
       "caption_style": "outline",
-      "text": "لوزة",
-      "sub": "تحب الترتيب: كل صلاة في وقتها",
+      "text": "كل صلاة في وقتها",
+      "sub": "",
       "px": 96,
       "lines": [
-        "لوزة"
+        "كل صلاة في وقتها"
       ],
-      "sub_layout": {
-        "px": 56,
-        "lines": [
-          "تحب الترتيب: كل صلاة في وقتها"
-        ]
-      }
+      "sub_layout": null
     },
     {
       "slide": "slide-08.jpg",
@@ -272,18 +236,14 @@
         0.92
       ],
       "caption_style": "outline",
-      "text": "زوزو",
-      "sub": "نعسان قليلًا، لكنه لا يفوّت الفجر",
+      "text": "نعسان، ويصحى للفجر",
+      "sub": "",
       "px": 96,
       "lines": [
-        "زوزو"
+        "نعسان، ويصحى",
+        "للفجر"
       ],
-      "sub_layout": {
-        "px": 56,
-        "lines": [
-          "نعسان قليلًا، لكنه لا يفوّت الفجر"
-        ]
-      }
+      "sub_layout": null
     },
     {
       "slide": "slide-09.jpg",
@@ -296,18 +256,13 @@
         0.92
       ],
       "caption_style": "outline",
-      "text": "توتة",
-      "sub": "تشجّع الجميع وتفرح بكل خطوة",
+      "text": "تفرح بكل خطوة",
+      "sub": "",
       "px": 96,
       "lines": [
-        "توتة"
+        "تفرح بكل خطوة"
       ],
-      "sub_layout": {
-        "px": 56,
-        "lines": [
-          "تشجّع الجميع وتفرح بكل خطوة"
-        ]
-      }
+      "sub_layout": null
     },
     {
       "slide": "slide-10.jpg",

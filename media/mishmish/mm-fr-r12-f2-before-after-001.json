@@ -5,25 +5,25 @@
   "lang": "fr",
   "format": "F2 before/after photo",
   "storyboard": "content/mishmish/mm-fr-r12-f2-before-after-001/storyboard3.json",
-  "storyboard_sha256": "0007353801f5757f2e7a7799bd789a6d2eb302af8f97de96ed1bf3c9e47db732",
+  "storyboard_sha256": "86da4b767aada712ca2bf04bc61ebaa5892dacdb1b78416bb79f9a5b4828d941",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-12T16:53:02Z",
+  "rendered_at_utc": "2026-12-12T18:52:06Z",
   "rendered_from_branch": "operator/content-render-fr-r12-2026-12-12",
   "assets": [
     {
-      "name": "office_meeting_room",
+      "name": "app_focus_fr",
       "type": "image",
-      "source": "pixabay",
-      "title": "Modern conference room (Chairs, Empty, Office, Room, Table)",
-      "author": "Pexels",
-      "url": "https://cdn.pixabay.com/photo/2017/03/28/12/06/chairs-2181916_1280.jpg",
-      "page_url": "https://pixabay.com/photos/chairs-empty-office-room-table-2181916/",
-      "licence": "Pixabay Content License",
-      "licence_url": "https://pixabay.com/service/license-summary/",
-      "sha256": "a4dc03bf94034a40cabb425f3b83bf3d50a79066bf46e43298f2e1db35fa45ff",
-      "width": 1280,
-      "height": 853,
+      "source": "app",
+      "title": "MishMish FR App Store screenshot 02 (focus screen, demo data), lower crop only",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/03/0e/50030e0e-b684-e17d-5de7-4800565d99de/MM-baseline-fr-iphone-02-focus.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/fr/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "816f266955f3eefa42dcc116e1c722208ef48cab389b87936640f4206d12c68e",
+      "width": 1287,
+      "height": 2796,
       "duration_s": null
     },
     {
@@ -72,28 +72,25 @@
   "slides": [
     {
       "slide": "slide-01.jpg",
-      "asset": "office_meeting_room",
+      "asset": "app_focus_fr",
       "at_s": 0.0,
       "crop": [
-        0.0,
-        0.0,
-        1.0,
-        1.0
+        0.215,
+        0.46,
+        0.795,
+        0.94
       ],
-      "caption_style": "outline",
-      "text": "Avant : « Attends… j’ai prié Asr ? »",
-      "sub": "La journée passe, et tu ne sais plus",
+      "caption_style": "band",
+      "text": "« J’ai prié Asr ? »",
+      "sub": "Avant : le soir, tu ne sais plus",
       "px": 96,
       "lines": [
-        "Avant : «",
-        "Attends… j’ai prié",
-        "Asr ? »"
+        "« J’ai prié Asr ? »"
       ],
       "sub_layout": {
         "px": 56,
         "lines": [
-          "La journée passe, et tu ne sais",
-          "plus"
+          "Avant : le soir, tu ne sais plus"
         ]
       }
     },

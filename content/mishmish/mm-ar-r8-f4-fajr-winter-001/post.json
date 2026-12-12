@@ -1,0 +1,36 @@
+{
+  "id": "mm-ar-r8-f4-fajr-winter-001",
+  "app": "mishmish",
+  "lang": "ar",
+  "market": "SA",
+  "strategy": "S-mm-ar-F4-relatable-fajr-winter-msa",
+  "strategy_tags": {"hook": "relatable-scene", "format": "F4", "language": "ar-MSA", "mode": "demo", "angle": "fajr-winter"},
+  "status": "draft: do not post or schedule until render3 has produced the MP4, the contact-sheet review writes PASS (check screen 02 crop: no store headline, band not over the focus UI), the coordinator's -m1 SFX remix exists and ChatGPT scores it >= 8/10",
+  "kind": "video",
+  "video": "media/mishmish/mm-ar-r8-f4-fajr-winter-001.mp4",
+  "video_to_post": "https://kokolabs-dev.github.io/media/mishmish/mm-ar-r8-f4-fajr-winter-001-m1.mp4 (after the -m1 remix + publish_media)",
+  "poster": "media/mishmish/mm-ar-r8-f4-fajr-winter-001.jpg",
+  "ai_media": false,
+  "ai_media_basis": "stock clip declared not-ai-generated (Pixabay 31549); app shots are live App Store screenshots; sound is Pixabay 'Vocal Mmms' (andrewfai)",
+  "posts": [
+    {"platform": "tiktok", "account": "tiktok:@mishmish548", "scheduled_utc": "2026-12-15T16:30:00Z"},
+    {"platform": "instagram_reels", "account": "instagram:@mishmishprayer", "scheduled_utc": "2026-12-15T17:00:00Z", "note": "post.md names @mishmish.app.team; KNOWN_ISSUES 11 Dec: Zernio shows this connection as @mishmishprayer and posts to the old handle fail"}
+  ],
+  "fallback_utc": "Thu 17 Dec 2026, same times",
+  "caption": "برد الشتاء والفراش دافئ، وأذان الفجر يناديك.\nما الذي يساعدكم على القيام لصلاة الفجر في الشتاء؟ اكتبوه في التعليقات، قد يفيد غيركم.\nفي مشمش: مواقيت الصلاة حسب موقعك مع تنبيه عند دخول الوقت، شاشة هادئة وقت الصلاة، سجلّ لصلواتك في التقويم، ومعك قطّ لطيف.\nمشمش على آب ستور وجوجل بلاي، وقد يحتاج الحساب الجديد إلى اشتراك برو يتجدّد تلقائيًا.",
+  "hashtags": ["#صلاة_الفجر", "#الفجر", "#الصلاة", "#تذكير", "#مسلم"],
+  "sound": "Pixabay: Vocal Mmms (andrewfai), from 60.0 s, Pixabay Content License; SFX cues 0.0 pop / 2.6 whoosh / 5.6 tap / 8.4 meow / 10.8 chime for -m1; no platform library music",
+  "tracking": {
+    "tiktok": {
+      "app_store": "https://apps.apple.com/sa/app/id6788795610?ct=tiktok-mm-ar-r8-f4-fajr-winter-001",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&utm_source=tiktok&utm_medium=social&utm_campaign=mm-ar-r8-f4-fajr-winter-001"
+    },
+    "instagram": {
+      "app_store": "https://apps.apple.com/sa/app/id6788795610?ct=ig-mm-ar-r8-f4-fajr-winter-001",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&utm_source=instagram&utm_medium=social&utm_campaign=mm-ar-r8-f4-fajr-winter-001"
+    },
+    "note": "ct counts in App Store Connect only once the provider token pt is added (open since 6 Dec)"
+  },
+  "reply_plan": "Answer real comments about Fajr tips briefly, in the commenter's language, signed as the MishMish team (maker disclosed). No prayer-time numbers in replies unless checked for that city.",
+  "source": "data/r9_r8_storyboards/mm_marketing_2026-12-11-h12__content__mishmish__2026-12-11-3__post.md"
+}

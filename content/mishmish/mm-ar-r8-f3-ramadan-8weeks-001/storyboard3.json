@@ -1,0 +1,143 @@
+{
+  "schema": 3,
+  "kind": "carousel",
+  "app": "mishmish",
+  "id": "mm-ar-r8-f3-ramadan-8weeks-001",
+  "lang": "ar",
+  "format": "F3 story carousel",
+  "arabic_font": "sans",
+  "notes": "mm:marketing:2026-12-11-h12. Ramadan countdown + 7 small habits, MSA, 10 slides (render3 story template: 1 hook, 2 second hook, 3-9 body, 10 app). Posting date 16 Dec 2026: 54 days before the expected start (about 8 Feb 2027, subject to moon sighting), so the slide says 'about 8 weeks'. Advice slides are general practice, not app claims; app slides map to the live ar listing (adhkar with counter, prayer log + calendar, focus screen with optional app blocking on supported devices, cat companion). Stock: lantern photo 3434857 (landscape 5881x3926, Nikon D610, 2018) used 3x with default centre crop and two side crops; stream clip 31549 (0:18) used 3x at frames 4.0/9.0/14.0 s. CHECK on the contact sheet: side crops of the lantern still show the lantern or tray (no shop sign, no faces), and screen 02/04 crops hide the store headline.",
+  "variant": "story",
+  "assets": {
+    "ramadan_lantern_tea": {
+      "type": "image",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/photo/2018/05/27/22/55/lantern-3434857_1280.jpg",
+      "page_url": "https://pixabay.com/photos/lantern-ramadan-tea-egypt-3434857/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "title": "Lantern, Ramadan, Tea, Egypt",
+      "author": "Ahmedsaborty"
+    },
+    "winter_dawn_stream": {
+      "type": "video",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2020/01/24/31549-387675144_large.mp4",
+      "page_url": "https://pixabay.com/videos/sunrise-winter-forest-river-ice-31549/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "title": "Sunrise, Winter, Forest, River, Ice",
+      "author": "Joe_hackney"
+    },
+    "app_adhkar_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7f/6d/f2/7f6df2ef-597f-4522-a370-9e760ab699f9/MM-baseline-ar-iphone-04-adhkar.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    },
+    "app_insights_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cd/7d/d3/cd7dd33e-6bb8-0aa9-3bc7-f720c69dd86b/MM-baseline-ar-iphone-06-insights.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    },
+    "app_focus_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/79/fe/70/79fe70a7-4f31-0641-1065-d433c7286db4/MM-baseline-ar-iphone-02-focus.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    },
+    "app_companion_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/99/bf/7d99bfa8-bcd9-f3e7-3704-9fe10598ffb7/MM-baseline-ar-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    }
+  },
+  "slides": [
+    {
+      "asset": "ramadan_lantern_tea",
+      "text": "رمضان بعد ٨ أسابيع تقريبًا",
+      "sub": "ابدأ الاستعداد من هذا الأسبوع",
+      "caption_style": "outline"
+    },
+    {
+      "asset": "winter_dawn_stream",
+      "at": 4.0,
+      "text": "٧ عادات صغيرة تبدأ بها الآن",
+      "sub": "احفظ المنشور وارجع إليه",
+      "caption_style": "outline"
+    },
+    {
+      "asset": "winter_dawn_stream",
+      "at": 9.0,
+      "text": "١. صلاة الفجر في وقتها",
+      "sub": "ولو مرة إضافية كل أسبوع",
+      "caption_style": "outline"
+    },
+    {
+      "asset": "ramadan_lantern_tea",
+      "crop": [0.05, 0.0, 0.425, 1.0],
+      "text": "٢. صفحة من القرآن كل يوم",
+      "caption_style": "outline"
+    },
+    {
+      "asset": "app_adhkar_ar",
+      "crop": [0.10, 0.27, 0.90, 0.98],
+      "text": "٣. أذكار الصباح والمساء",
+      "sub": "مع عدّاد للتسبيح",
+      "caption_style": "band"
+    },
+    {
+      "asset": "app_insights_ar",
+      "crop": [0.10, 0.27, 0.90, 0.98],
+      "text": "٤. سجّل صلواتك وراجع أيامك",
+      "caption_style": "band"
+    },
+    {
+      "asset": "winter_dawn_stream",
+      "at": 14.0,
+      "text": "٥. نَم أبكر قليلًا",
+      "sub": "تمرين صغير على السحور",
+      "caption_style": "outline"
+    },
+    {
+      "asset": "ramadan_lantern_tea",
+      "crop": [0.55, 0.0, 0.925, 1.0],
+      "text": "٦. جرّب صيام الإثنين أو الخميس",
+      "caption_style": "outline"
+    },
+    {
+      "asset": "app_focus_ar",
+      "crop": [0.10, 0.27, 0.90, 0.98],
+      "text": "٧. أبعد الهاتف وقت الصلاة",
+      "sub": "شاشة هادئة في مشمش وقفل للتطبيقات على الأجهزة المدعومة",
+      "caption_style": "band"
+    },
+    {
+      "asset": "app_companion_ar",
+      "crop": [0.10, 0.27, 0.90, 0.98],
+      "text": "مشمش يرافقك حتى رمضان",
+      "sub": "مشمش باشتراك برو على آب ستور وجوجل بلاي",
+      "caption_style": "band"
+    }
+  ],
+  "post_caption": "رمضان بعد ثمانية أسابيع تقريبًا، ويُتوقّع أن يبدأ نحو ٨ فبراير ٢٠٢٧ والموعد يتأكد برؤية الهلال.\nسبع عادات صغيرة نبدأ بها من الآن، احفظ المنشور لترجع إليه.\nوأنت، ما العادة التي بدأت بها؟\nفي مشمش: أذكار مع عدّاد، سجلّ لصلواتك في التقويم، وشاشة هادئة وقت الصلاة مع قفل للتطبيقات التي تختارها على الأجهزة المدعومة.\nمشمش على آب ستور وجوجل بلاي، وقد يحتاج الحساب الجديد إلى اشتراك برو يتجدّد تلقائيًا.\n#رمضان #استعداد_لرمضان #الصلاة #أذكار #مسلم",
+  "_tracking": {
+    "account": {"tiktok": "@mishmish548 (photo mode)", "instagram": "@mishmish.app.team (carousel)", "youtube": "n/a (carousel; no MishMish channel)"},
+    "strategy": "S-mm-ar-F3-ramadan-countdown-msa",
+    "strategy_tags": {"hook": "countdown-number", "format": "F3-story-10", "language": "ar-MSA", "mode": "tips+demo", "angle": "ramadan-prep"},
+    "tiktok": {
+      "ct": "tiktok-mm-ar-r8-f3-ramadan-8weeks-001",
+      "app_store": "https://apps.apple.com/sa/app/id6788795610?ct=tiktok-mm-ar-r8-f3-ramadan-8weeks-001",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&utm_source=tiktok&utm_medium=social&utm_campaign=mm-ar-r8-f3-ramadan-8weeks-001"
+    },
+    "instagram": {
+      "ct": "ig-mm-ar-r8-f3-ramadan-8weeks-001",
+      "app_store": "https://apps.apple.com/sa/app/id6788795610?ct=ig-mm-ar-r8-f3-ramadan-8weeks-001",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&utm_source=instagram&utm_medium=social&utm_campaign=mm-ar-r8-f3-ramadan-8weeks-001"
+    },
+    "slot_utc": {"tiktok_photo": "2026-12-16T10:30:00Z", "instagram_carousel": "2026-12-16T11:00:00Z", "fallback": "2026-12-18 same times (then change slide 1 to 'about 7 weeks')"},
+    "gate": "render + contact-sheet review + ChatGPT pre-posting score >= 8/10"
+  }
+}

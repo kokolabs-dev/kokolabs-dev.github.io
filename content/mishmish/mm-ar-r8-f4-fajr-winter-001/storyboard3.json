@@ -1,0 +1,123 @@
+{
+  "schema": 3,
+  "kind": "video",
+  "app": "mishmish",
+  "id": "mm-ar-r8-f4-fajr-winter-001",
+  "lang": "ar",
+  "format": "F4 text hook + app demo",
+  "arabic_font": "sans",
+  "notes": "mm:marketing:2026-12-11-h12. Relatable winter-Fajr scene hook (new hook type on @mishmish548), MSA. 13.2 s: 4 shots (10.8 s) + end card 2.4 s. App screens = live ar App Store screenshots of 1.0.20 (itunes lookup 11 Dec), crop copied from the r6 storyboard for screens 03/06; screen 02 (focus) uses the same crop but has never been seen on a contact sheet: CHECK that no store headline shows and the band does not cover the focus UI. Stock clip 31549 is 0:18 (Pixabay search listing), we use 0.0-2.6 s. Every caption maps to the live ar listing: focus screen at prayer time, prayer log + calendar, cat companion. No prayer-times screen (its demo times looked wrong in r6). Must NOT be posted without the coordinator's -m1 SFX remix (cues in _sfx_cues) and a ChatGPT pre-posting score >= 8/10.",
+  "assets": {
+    "winter_dawn_stream": {
+      "type": "video",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2020/01/24/31549-387675144_large.mp4",
+      "page_url": "https://pixabay.com/videos/sunrise-winter-forest-river-ice-31549/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "title": "Sunrise, Winter, Forest, River, Ice",
+      "author": "Joe_hackney"
+    },
+    "app_focus_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/79/fe/70/79fe70a7-4f31-0641-1065-d433c7286db4/MM-baseline-ar-iphone-02-focus.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    },
+    "app_insights_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cd/7d/d3/cd7dd33e-6bb8-0aa9-3bc7-f720c69dd86b/MM-baseline-ar-iphone-06-insights.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    },
+    "app_companion_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/99/bf/7d99bfa8-bcd9-f3e7-3704-9fe10598ffb7/MM-baseline-ar-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    }
+  },
+  "shots": [
+    {
+      "asset": "winter_dawn_stream",
+      "start": 0.0,
+      "duration": 2.6,
+      "push_in": 0.06,
+      "caption_style": "outline",
+      "captions": [
+        {"text": "برد الشتاء والفراش دافئ", "at": 0.0, "until": 1.3, "pop": "words"},
+        {"text": "وأذان الفجر يناديك", "at": 1.3, "until": 2.6}
+      ]
+    },
+    {
+      "asset": "app_focus_ar",
+      "crop": [0.10, 0.27, 0.90, 0.98],
+      "duration": 3.0,
+      "push_in": 0.04,
+      "caption_style": "band",
+      "captions": [
+        {"text": "شاشة هادئة وقت الصلاة", "at": 0.2, "until": 2.9}
+      ]
+    },
+    {
+      "asset": "app_insights_ar",
+      "crop": [0.10, 0.27, 0.90, 0.98],
+      "duration": 2.8,
+      "push_in": 0.05,
+      "caption_style": "band",
+      "captions": [
+        {"text": "سجّل صلاة الفجر في التقويم", "at": 0.2, "until": 2.7}
+      ]
+    },
+    {
+      "asset": "app_companion_ar",
+      "crop": [0.10, 0.27, 0.90, 0.98],
+      "duration": 2.4,
+      "push_in": 0.04,
+      "caption_style": "band",
+      "captions": [
+        {"text": "ومعك قطّ لطيف", "at": 0.2, "until": 2.3}
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "مشمش",
+    "store_line": "مشمش باشتراك برو على آب ستور وجوجل بلاي",
+    "url_line": "",
+    "duration": 2.4
+  },
+  "sound": {
+    "source": "pixabay",
+    "url": "https://cdn.pixabay.com/download/audio/2024/05/31/audio_dfcc64f061.mp3?filename=andrewfai-vocal-mmms-213611.mp3",
+    "page_url": "https://pixabay.com/music/vocal-vocal-mmms-213611/",
+    "licence_url": "https://pixabay.com/service/license-summary/",
+    "title": "Vocal Mmms",
+    "author": "andrewfai",
+    "start": 60.0
+  },
+  "post_caption": "برد الشتاء والفراش دافئ، وأذان الفجر يناديك.\nما الذي يساعدكم على القيام لصلاة الفجر في الشتاء؟ اكتبوه في التعليقات، قد يفيد غيركم.\nفي مشمش: مواقيت الصلاة حسب موقعك مع تنبيه عند دخول الوقت، شاشة هادئة وقت الصلاة، سجلّ لصلواتك في التقويم، ومعك قطّ لطيف.\nمشمش على آب ستور وجوجل بلاي، وقد يحتاج الحساب الجديد إلى اشتراك برو يتجدّد تلقائيًا.\n#صلاة_الفجر #الفجر #الصلاة #تذكير #مسلم",
+  "_sfx_cues": [
+    {"at": 0.0, "sfx": "soft pop"},
+    {"at": 2.6, "sfx": "whoosh"},
+    {"at": 5.6, "sfx": "tap"},
+    {"at": 8.4, "sfx": "meow"},
+    {"at": 10.8, "sfx": "chime"}
+  ],
+  "_tracking": {
+    "account": {"tiktok": "@mishmish548", "instagram": "@mishmish.app.team", "youtube": "none (no MishMish channel)"},
+    "strategy": "S-mm-ar-F4-relatable-fajr-winter-msa",
+    "strategy_tags": {"hook": "relatable-scene", "format": "F4", "language": "ar-MSA", "mode": "demo", "angle": "fajr-winter"},
+    "tiktok": {
+      "ct": "tiktok-mm-ar-r8-f4-fajr-winter-001",
+      "app_store": "https://apps.apple.com/sa/app/id6788795610?ct=tiktok-mm-ar-r8-f4-fajr-winter-001",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&utm_source=tiktok&utm_medium=social&utm_campaign=mm-ar-r8-f4-fajr-winter-001"
+    },
+    "instagram": {
+      "ct": "ig-mm-ar-r8-f4-fajr-winter-001",
+      "app_store": "https://apps.apple.com/sa/app/id6788795610?ct=ig-mm-ar-r8-f4-fajr-winter-001",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&utm_source=instagram&utm_medium=social&utm_campaign=mm-ar-r8-f4-fajr-winter-001"
+    },
+    "slot_utc": {"tiktok": "2026-12-15T16:30:00Z", "instagram_reel": "2026-12-15T17:00:00Z", "fallback": "2026-12-17 same times"},
+    "gate": "render + contact-sheet review + -m1 SFX remix + ChatGPT pre-posting score >= 8/10"
+  }
+}

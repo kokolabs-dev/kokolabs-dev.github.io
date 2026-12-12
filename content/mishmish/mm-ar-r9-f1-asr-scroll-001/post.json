@@ -1,0 +1,39 @@
+{
+  "id": "mm-ar-r9-f1-asr-scroll-001",
+  "post_id": "mm-r9-asr01",
+  "app": "mishmish",
+  "lang": "ar",
+  "market": "SA",
+  "strategy": "S-mm-ar-F1-pov-asr-scroll-msa",
+  "strategy_tags": {"hook": "pov-own-moment", "format": "F1-video", "language": "ar-msa", "angle": "story+demo-payoff", "prayer": "asr"},
+  "status": "HELD: storyboard3.json carries _hold (stock clip 6945 lacks the no-logos declaration). Do not post or schedule until the hold is cleared, render3 has produced the MP4, the contact-sheet review writes PASS, the coordinator's -m1 SFX remix exists and ChatGPT scores it >= 8/10.",
+  "kind": "video",
+  "video": "media/mishmish/mm-ar-r9-f1-asr-scroll-001.mp4",
+  "poster": "media/mishmish/mm-ar-r9-f1-asr-scroll-001.jpg",
+  "ai_media": false,
+  "ai_media_basis": "stock clip declared not-ai-generated (Pixabay 6945, no AI label on the page, read 12 Dec by the author); app shots are live App Store screenshots; sound is Pixabay 'Vocal Mmms' (andrewfai)",
+  "posts": [
+    {"platform": "tiktok", "account": "tiktok:@mishmish548", "scheduled_utc": "2026-12-16T16:30:00Z"},
+    {"platform": "instagram_reels", "account": "instagram:@mishmishprayer", "scheduled_utc": "2026-12-16T17:00:00Z"}
+  ],
+  "fallback_utc": "Thu 17 Dec 2026, same times",
+  "caption": "«دقيقة واحدة»… وتأخرت صلاة العصر ساعة؟ أي صلاة تتأخر عندكم أكثر؟\nمشمش يعرض شاشة تركيز عند دخول وقت الصلاة، ويمكنه قفل التطبيقات التي تختارونها على الأجهزة المدعومة. باشتراك برو على آب ستور وجوجل بلاي. رابط التحميل في البايو.",
+  "hashtags": ["#صلاة_العصر", "#الصلاة", "#مشمش", "#إدمان_الهاتف", "#تطبيقات_إسلامية", "#salat"],
+  "sound": "Pixabay: Vocal Mmms (andrewfai), from 5.0 s, Pixabay Content License; post with the rendered (-m1 remixed) audio, no platform library music",
+  "tracking": {
+    "tiktok": {
+      "app_store": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=tiktok-mm-r9-asr01&mt=8",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dtiktok%26utm_medium%3Dsocial%26utm_campaign%3Dmm-r9-asr01"
+    },
+    "instagram": {
+      "app_store": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=ig-mm-r9-asr01&mt=8",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dmm-r9-asr01"
+    },
+    "note": "MM_PT_PLACEHOLDER = App Store provider token, not in data/; the coordinator reads it in App Store Connect > Campaigns. Until it is set, Apple does not count ct=."
+  },
+  "decision_rule": {
+    "expand": "TikTok > ~300 views at 48 h with average watch time > 2.5 s: POV own-moment structure confirmed; make Maghrib and Isha versions plus «الجزء ٢»",
+    "revise": "at the ~73-view demo floor: the 9 Dec win came from the meme/cat; next test is a cat-first hook"
+  },
+  "source": "data/r9_r8_storyboards/mm_marketing_2026-12-12-h00__content__mishmish__2026-12-12-1__post.md"
+}

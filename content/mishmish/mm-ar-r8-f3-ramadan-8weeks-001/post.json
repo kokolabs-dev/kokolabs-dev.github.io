@@ -1,0 +1,31 @@
+{
+  "id": "mm-ar-r8-f3-ramadan-8weeks-001",
+  "app": "mishmish",
+  "lang": "ar",
+  "market": "SA",
+  "strategy": "S-mm-ar-F3-ramadan-countdown-msa",
+  "strategy_tags": {"hook": "countdown-number", "format": "F3-story-10", "language": "ar-MSA", "mode": "tips+demo", "angle": "ramadan-prep"},
+  "status": "draft: do not post or schedule until render3 has produced the 10 slides, the contact-sheet review writes PASS (lantern side crops show lantern/tray, no sign or face; screen 02/04 crops hide the store headline) and ChatGPT scores it >= 8/10",
+  "kind": "carousel",
+  "slides_dir": "media/mishmish/mm-ar-r8-f3-ramadan-8weeks-001/",
+  "ai_media": false,
+  "ai_media_basis": "stock photo 3434857 and clip 31549 declared not-ai-generated (Pixabay); app slides are live App Store screenshots",
+  "posts": [
+    {"platform": "tiktok_photo", "account": "tiktok:@mishmish548", "scheduled_utc": "2026-12-16T10:30:00Z"},
+    {"platform": "instagram_carousel", "account": "instagram:@mishmishprayer", "scheduled_utc": "2026-12-16T11:00:00Z", "note": "post.md names @mishmish.app.team; KNOWN_ISSUES 11 Dec: Zernio shows this connection as @mishmishprayer. The later r9 brief notes carousels got 1-7 views on Instagram (readout 11 Dec); the coordinator decides whether this slot is still worth it"}
+  ],
+  "fallback_utc": "Fri 18 Dec 2026, same times; then slide 1 must read «رمضان بعد ٧ أسابيع تقريبًا»",
+  "caption": "رمضان بعد ثمانية أسابيع تقريبًا، ويُتوقّع أن يبدأ نحو ٨ فبراير ٢٠٢٧ والموعد يتأكد برؤية الهلال.\nسبع عادات صغيرة نبدأ بها من الآن، احفظ المنشور لترجع إليه.\nوأنت، ما العادة التي بدأت بها؟\nفي مشمش: أذكار مع عدّاد، سجلّ لصلواتك في التقويم، وشاشة هادئة وقت الصلاة مع قفل للتطبيقات التي تختارها على الأجهزة المدعومة.\nمشمش على آب ستور وجوجل بلاي، وقد يحتاج الحساب الجديد إلى اشتراك برو يتجدّد تلقائيًا.",
+  "hashtags": ["#رمضان", "#استعداد_لرمضان", "#الصلاة", "#أذكار", "#مسلم"],
+  "tracking": {
+    "tiktok": {
+      "app_store": "https://apps.apple.com/sa/app/id6788795610?ct=tiktok-mm-ar-r8-f3-ramadan-8weeks-001",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&utm_source=tiktok&utm_medium=social&utm_campaign=mm-ar-r8-f3-ramadan-8weeks-001"
+    },
+    "instagram": {
+      "app_store": "https://apps.apple.com/sa/app/id6788795610?ct=ig-mm-ar-r8-f3-ramadan-8weeks-001",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&utm_source=instagram&utm_medium=social&utm_campaign=mm-ar-r8-f3-ramadan-8weeks-001"
+    }
+  },
+  "source": "data/r9_r8_storyboards/mm_marketing_2026-12-11-h12__content__mishmish__2026-12-11-4__post.md"
+}

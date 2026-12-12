@@ -1,0 +1,126 @@
+{
+  "schema": 3,
+  "kind": "video",
+  "app": "cleanstreak",
+  "id": "cs-en-r3-car-001",
+  "lang": "en-US",
+  "format": "F5-en (render3, no AI)",
+  "notes": "English version of cs-ar-hand-car-001 (F5 phone-in-hand POV, posted 12 Dec on @cleanstreak8, ChatGPT batch O 8.0 POST) for the new TikTok account @cleanstreak.app4 (owner request 12 Dec; no post there yet). Task ext:cs:content-en-app4-first-pieces:2026-12-12. WRITTEN, NOT YET RENDERED. DECISION: render3 refuses AI imagery and cannot composite a hand frame (the Arabic piece was made with operator/content_tools/handpov.py, which is not in this repo), so this version uses a Pexels clip of hands on a steering wheel as the hook instead of the AI hand frame: ai_media FALSE. Same beat order as the Arabic piece: craving in the parked car after work -> streak counter -> box breathing -> remember why you stopped -> end card. English captions written for English speakers, not translated: 'Just parked after work / and craving a smoke?' (second person, situation, no first-person hook). SCREENS: real English CleanStreak App Store screenshots from the live US listing, v3.0.8 released 2026-12-03 (screenshotUrls read from https://itunes.apple.com/lookup?id=6759622418&country=us on 12 Dec 2026). Per KNOWN_ISSUES ('Which screens may appear in videos', coordinator rule) store screenshots are demo data and allowed; the r5 privacy hold on cs-en-002/003 is superseded by that rule. Every app-screen caption carries 'Demo data' as its last line (render3 has no label pill). CROPS: counter (1-Streak) crop [0.105, 0.255, 0.895, 0.888] MEASURED on the cs-en-003 poster (which shows this image with crop [0.06,0.26,0.94,0.96]): the device bezel ends at x ~0.102 / starts at ~0.898, the ring top is at y ~0.273, the Share/Log Urge buttons end at y ~0.883 and Reset Streak starts at ~0.893, so this crop keeps the ring, '2 YEARS / without cigarettes', Log Urge and Share, and leaves out the bezel and Reset Streak; push_in 0 on that shot so the bottom edge is not eaten. workbook (en-GB-07) and reasons (en-GB-06) crops are inherited from cs-en-003/002 and NOT measured: the review must check no status-bar clock, tab bar or clipped card. REVIEW MUST CONFIRM: (1) the en-GB-07 daily workbook frame shows a 'Box breathing' entry (the ar-SA-07 capture of the same set lists «التنفس المربع», per content/cleanstreak/cs-ar-002/post.json); if it does not, change the shot-3 caption to 'Try a breathing exercise / before you drive / Demo data' (promo text: 'try short breathing exercises'). (2) en-GB-06 shows reasons for change (cs-en-002 _hold describes it as 'personal reasons and savings'). (3) Pexels 8388280 frames: car interior, hands on the wheel, no face, no readable steering-wheel badge or logo, nothing that reads as fast driving; if any fails, swap for another Pexels/Pixabay interior clip (candidates in RESULT.md). Clip page read 12 Dec 2026: 0:34, 4096x2160 listed, cottonbro studio, no AI label; the page describes it as 'while driving', so the hook frame must not show a moving road. Sound bed reused from cs-ar-r3-014 (rendered before, start 120 s inside the 4 min 4 s file).",
+  "_lesson_applied": "Struggle moment in second 1 (the cs-014 / cs-ar-hand-car-001 structure): the viewer's own situation, hands on the wheel in a parked car after work, with the question on screen from 0.0 s; never scenery. App screens prove each step (counter, box breathing, reasons) with a 'Demo data' label.",
+  "_ai_media": false,
+  "assets": {
+    "car_hands": {
+      "type": "video",
+      "source": "pexels",
+      "title": "A Person's Hands on a Steering Wheel",
+      "author": "cottonbro studio",
+      "url": "https://videos.pexels.com/video-files/8388280/8388280-uhd_2732_1440_25fps.mp4",
+      "page_url": "https://www.pexels.com/video/a-person-s-hands-on-a-steering-wheel-8388280/",
+      "licence_url": "https://www.pexels.com/license/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "notes": "declared from the page text (close-up of hands, no AI label); frames not yet seen: the contact sheet decides"
+    },
+    "counter": {
+      "type": "image",
+      "source": "app",
+      "title": "CleanStreak US store screenshot 1 Streak (demo data)",
+      "author": "CleanStreak",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2a/87/15/2a8715ea-28f3-8d71-7ff3-1222c145bb55/1-Streak.jpg/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/us/app/id6759622418"
+    },
+    "workbook": {
+      "type": "image",
+      "source": "app",
+      "title": "CleanStreak en-GB store screenshot 07 daily workbook (demo data)",
+      "author": "CleanStreak",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bf/8e/37/bf8e376c-af93-23c3-3d59-960342c05f8e/2026-11-16-en-GB-07-daily-workbook.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/us/app/id6759622418"
+    },
+    "reasons": {
+      "type": "image",
+      "source": "app",
+      "title": "CleanStreak en-GB store screenshot 06 savings and reasons (demo data)",
+      "author": "CleanStreak",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/69/e6/83/69e6832b-a9e1-0f39-ab2c-cb8d37f98bd0/2026-11-16-en-GB-06-savings-and-reasons.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/us/app/id6759622418"
+    }
+  },
+  "shots": [
+    {
+      "asset": "car_hands",
+      "start": 2.0,
+      "duration": 2.4,
+      "push_in": 0.05,
+      "caption_style": "outline",
+      "captions": [
+        { "text": "Just parked after work\nand craving a smoke?", "at": 0.0, "until": 2.4, "pop": "words" }
+      ]
+    },
+    {
+      "asset": "counter",
+      "duration": 2.4,
+      "crop": [0.105, 0.255, 0.895, 0.888],
+      "push_in": 0.0,
+      "caption_style": "band",
+      "captions": [
+        { "text": "Light up?\nCheck your streak first\nDemo data", "at": 0.0, "until": 2.4 }
+      ]
+    },
+    {
+      "asset": "workbook",
+      "duration": 2.8,
+      "crop": [0.0, 0.065, 1.0, 0.8],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        { "text": "Try box breathing\nbefore you drive\nDemo data", "at": 0.0, "until": 2.8 }
+      ]
+    },
+    {
+      "asset": "reasons",
+      "duration": 2.4,
+      "crop": [0.0, 0.065, 1.0, 0.88],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        { "text": "And remember\nwhy you stopped\nDemo data", "at": 0.0, "until": 2.4 }
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "CleanStreak",
+    "store_line": "Subscription required, auto-renews\nApp Store",
+    "url_line": "Not medical treatment",
+    "duration": 2.6
+  },
+  "sound": {
+    "source": "wikimedia-cc0",
+    "title": "bee-hive-pad-master",
+    "author": "John Bartmann",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/John_Bartmann_-_bee-hive-pad-master_%28audio%29.ogg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:John_Bartmann_-_bee-hive-pad-master_(audio).ogg",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "start": 120.0
+  },
+  "post_caption": "Just parked after work and the craving hits.\nBefore you light up or drive off, try box breathing: in for 4, hold for 4, out for 4, hold for 4. Then remember why you stopped.\n\nWhen does the craving hit you hardest? Tell us in the comments.\n\nCleanStreak counts your streak, lets you log urges and has short breathing exercises. App screens in this video show demo data.\nSubscription required (App Store), renews automatically unless canceled. Not medical treatment.\n\n#quitsmoking #stopsmoking #cravings #boxbreathing",
+  "_strategy": {
+    "id": "cs-en-s01",
+    "hook": "struggle-moment-question",
+    "format": "F5-en-render3",
+    "lang": "en-US",
+    "mode": "story+demo",
+    "angle": "after-work-car-craving"
+  },
+  "_tracking": {
+    "account": "tiktok:@cleanstreak.app4",
+    "tiktok": "https://apps.apple.com/us/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-en-r3-car-001&mt=8",
+    "ai_media": false
+  },
+  "_claims": [
+    { "on_screen": "Light up? Check your streak first", "description": "US listing: 'Follow your streak, celebrate milestones, and keep your reasons for change close.' Screen 1-Streak (seen on the cs-en-003 poster): 2 YEARS without cigarettes, Log Urge, Share" },
+    { "on_screen": "Try box breathing", "description": "US promo text (9 Dec): 'Log cravings, try short breathing exercises...'; listing: 'work through practical daily exercises'. Box breathing entry on en-GB-07: REVIEW CONFIRMS" },
+    { "on_screen": "And remember why you stopped", "description": "US listing: 'keep your reasons for change close'; screen en-GB-06 savings and reasons" },
+    { "on_screen": "Subscription required, auto-renews / Not medical treatment", "description": "US listing: 'New users need a subscription to complete setup.' / 'Subscriptions renew automatically at the displayed price unless canceled.' / 'AI suggestions ... are not medical advice.'" },
+    { "on_screen": "Just parked after work and craving a smoke?", "description": "question and situation only, no app claim" }
+  ]
+}

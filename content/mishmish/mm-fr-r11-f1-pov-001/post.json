@@ -1,0 +1,67 @@
+{
+  "id": "mm-fr-r11-f1-pov-001",
+  "post_id": "mm-fr-r11-pov01",
+  "app": "mishmish",
+  "lang": "fr",
+  "market": "FR (+ BE, Maghreb francophone)",
+  "strategy_tag": "S-mm-fr-F1-pov-adhan-scroll",
+  "strategy_tags": {"hook": "pov-own-moment", "format": "F1-screen-only", "language": "fr", "mode": "story+demo", "angle": "adhan-while-scrolling", "prayer": "dhuhr", "footage": "app-screens-only"},
+  "status": "WRITTEN, NOT RENDERED, NOT REVIEWED. Do not post or schedule until render3 has produced the MP4, the contact-sheet review writes PASS (checks 1-4 in storyboard notes) and ChatGPT scores it >= 8/10 against pov-002.",
+  "kind": "video",
+  "video": "media/mishmish/mm-fr-r11-f1-pov-001.mp4",
+  "poster": "media/mishmish/mm-fr-r11-f1-pov-001.jpg",
+  "duration_s": 14.6,
+  "ai_media": false,
+  "ai_media_basis": "no stock and no generated pixel: all shots are live FR App Store screenshots (02-focus, 06-insights, 03-companion-room); sound is Pixabay 'Vocal Mmms' (andrewfai), Pixabay Content License",
+  "caption": "L’adhan de Dhuhr tombe et toi, tu scrolles « encore deux minutes »…\nAvec MishMish : une alerte à l’heure de chaque adhan, un écran calme pour te concentrer sur ta prière et, sur les appareils compatibles, le blocage des applis de ton choix. Tu notes ta prière et tu la retrouves dans ton calendrier.\nEt toi, c’est quelle prière qui te file entre les doigts ?\nMishMish Pro est un abonnement facultatif, sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
+  "hashtags": ["#prière", "#adhan", "#musulman", "#muslimtok", "#rappel"],
+  "hashtags_note": "Hashtags go after the caption as a separate line (or the first comment), so the caption text itself ends with « Lien de téléchargement dans la bio ».",
+  "hook_variants": [
+    {"id": "H1", "text": "L’adhan de Dhuhr tombe… et tu scrolles encore", "status": "in the storyboard (shot 1)"},
+    {"id": "H2", "text": "POV : l’adhan tombe en plein scroll", "status": "alternative; swap into shot 1 if ChatGPT rates it higher"},
+    {"id": "H3", "text": "« Encore une vidéo et j’y vais »", "status": "alternative (self-talk hook, no prayer name)"}
+  ],
+  "suggested_slot": {
+    "tiktok_utc": "2026-12-15T19:30:00Z",
+    "instagram_reel_utc": "2026-12-15T20:00:00Z",
+    "local": "Tue 15 Dec 2026, 20:30 Paris (TikTok), 21:00 Paris (IG Reel)",
+    "why": "pov-002 (548 TT views, best IG watch time) went out at 19:30 UTC; France is the main audience",
+    "fallback_utc": "Thu 17 Dec 2026, same times"
+  },
+  "posts": [
+    {"platform": "tiktok", "account": "French MishMish TikTok once Karim has created it and it is connected in Zernio; until then tiktok:@mishmish548", "scheduled_utc": "2026-12-15T19:30:00Z"},
+    {"platform": "instagram_reels", "account": "French MishMish Instagram once connected; until then instagram:@mishmishprayer (never @mishmishapp)", "scheduled_utc": "2026-12-15T20:00:00Z"}
+  ],
+  "not_posted_on": {"youtube_shorts": "no MishMish channel"},
+  "sound": "Embedded bed: Pixabay 'Vocal Mmms' (andrewfai) from 30.0 s, https://pixabay.com/music/vocal-vocal-mmms-213611/, licence https://pixabay.com/service/license-summary/. Post with the rendered audio, no platform library music.",
+  "truth_check": {
+    "alert": "«Une alerte à l’heure de l’adhan» / caption «une alerte à l’heure de chaque adhan» = FR listing l.3b «reçois une alerte à l’heure de chaque adhan»",
+    "focus": "«Un écran calme pour ta prière» = l.9a «Ouvre un écran de concentration calme pour la prière»",
+    "lock": "«Tu peux bloquer les applis de ton choix» + «sur les appareils compatibles» = l.9a-9b «Sur les appareils compatibles, tu peux aussi choisir des applications à bloquer pendant une session»",
+    "log": "«Tu pries, puis tu appuies sur « J’ai prié »» = 02-focus button «J’ai prié» + l.6b «note tes prières»; «Ta prière s’ajoute à ton calendrier» = l.6b «retrouve ton calendrier et ton historique»",
+    "cat": "«Et un petit chat à tes côtés» = l.3c «avec un petit chat à tes côtés»",
+    "pro": "end card «Abonnement Pro facultatif»; caption «MishMish Pro est un abonnement facultatif» = l.25a «MishMish Pro est un abonnement facultatif à renouvellement automatique»",
+    "stores": "«App Store et Google Play»: MishMish is on both (com.sahar.app on Play, id6788795610 on the App Store)",
+    "free": "no «gratuit» / «free» anywhere, although the listing (l.17-18) says the core is free",
+    "testimonials": "none; no invented users; «encore deux minutes» is the viewer’s own inner voice, not a quote attributed to anyone",
+    "prayer_times": "no time digits in captions; the 00:00 on screen is the focus timer"
+  },
+  "tracking": {
+    "tiktok": {
+      "app_store": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=tiktok-mm-fr-r11-f1-pov-001&mt=8",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dtiktok%26utm_medium%3Dsocial%26utm_campaign%3Dmm-fr-r11-f1-pov-001"
+    },
+    "instagram": {
+      "app_store": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=ig-mm-fr-r11-f1-pov-001&mt=8",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dmm-fr-r11-f1-pov-001"
+    },
+    "note": "r9/r10 link convention (Apple counts ct only with pt; Play attributes via referrer=). MM_PT_PLACEHOLDER = App Store provider token, not in data/. Captions carry no links: bio / pinned comment."
+  },
+  "decision_rule": {
+    "baseline": "MishMish TikTok median ~73 views; pov-002 = 548 TT / 143 IG, IG skip 47%",
+    "readout": "TikTok at 7 days (22 Dec), IG at 24 h (16 Dec), plus audience countries",
+    "expand": ">= 300 TT views with France the top country: French POV works; make the next two (Asr at work, Fajr alarm) on this template and keep 2 French videos a day",
+    "revise": "100-300 views: keep the language, test H2 or H3 as the hook",
+    "stop": "~70 views and France < 30%: French screen-only POV does not travel; try the French POV on footage (hand scroll) before dropping the arm"
+  }
+}

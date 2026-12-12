@@ -5,10 +5,10 @@
     "files_checked": 42,
     "files_skipped": 0,
     "files_error": 0,
-    "strings_checked": 338,
+    "strings_checked": 331,
     "requests": 42,
-    "blocking": 123,
-    "justified": 57,
+    "blocking": 109,
+    "justified": 66,
     "style": 52
   },
   "files": [
@@ -125,10 +125,10 @@
       "kind": "storyboard",
       "language": "ar",
       "language_source": "field",
-      "strings": 21,
+      "strings": 14,
       "requests": 1,
       "status": "ok",
-      "matches": 9,
+      "matches": 4,
       "warnings": [],
       "error": null
     },
@@ -1122,8 +1122,8 @@
         "يرو",
         "قرو"
       ],
-      "severity": "blocking",
-      "justification": null
+      "severity": "justified",
+      "justification": "Transliteration of the subscription name Pro (اشتراك برو), as in the MishMish Arabic store listing; added 12 Dec 2026 for the r10 storyboards."
     },
     {
       "file": "content/mishmish/mm-ar-r10-f1-dhuhr-lunch-001/storyboard3.json",
@@ -1147,8 +1147,8 @@
         "وجول",
         "ووجل"
       ],
-      "severity": "blocking",
-      "justification": null
+      "severity": "justified",
+      "justification": "\"and Google\" (و + جوجل) in the store line 'آب ستور وجوجل بلاي'; added 12 Dec 2026 for the r10 storyboards."
     },
     {
       "file": "content/mishmish/mm-ar-r10-f1-dhuhr-lunch-001/storyboard3.json",
@@ -1172,8 +1172,8 @@
         "لبيا",
         "بيال"
       ],
-      "severity": "blocking",
-      "justification": null
+      "severity": "justified",
+      "justification": "\"Play\" transliterated, as in the Arabic store name Google Play (جوجل بلاي); added 12 Dec 2026 for the r10 storyboards."
     },
     {
       "file": "content/mishmish/mm-ar-r10-f1-dhuhr-lunch-001/storyboard3.json",
@@ -1193,8 +1193,8 @@
       "replacements": [
         "لا ينتظر"
       ],
-      "severity": "blocking",
-      "justification": null
+      "severity": "justified",
+      "justification": "'والظهر لا ينتظر': لا النافية + present indicative, a grammatical statement; the flagged rule targets لا الناهية (prohibition, which takes the jussive)."
     },
     {
       "file": "content/mishmish/mm-ar-r10-f1-dhuhr-lunch-001/storyboard3.json",
@@ -1218,8 +1218,8 @@
         "يرو",
         "قرو"
       ],
-      "severity": "blocking",
-      "justification": null
+      "severity": "justified",
+      "justification": "Transliteration of the subscription name Pro (اشتراك برو), as in the MishMish Arabic store listing; added 12 Dec 2026 for the r10 storyboards."
     },
     {
       "file": "content/mishmish/mm-ar-r10-f3-which-cat-001/storyboard3.json",
@@ -1239,129 +1239,8 @@
       "replacements": [
         "منهم واحد"
       ],
-      "severity": "blocking",
-      "justification": null
-    },
-    {
-      "file": "content/mishmish/mm-ar-r10-f3-which-cat-001/storyboard3.json",
-      "where": "slides[2].text",
-      "language": "ar",
-      "text": "مومو",
-      "match": "مومو",
-      "offset": 0,
-      "length": 4,
-      "rule_id": "HUNSPELL_RULE_AR",
-      "rule_description": "خطأ إملائي محتمل",
-      "category_id": "TYPOS",
-      "category_name": "أخطاء إملائية محتملة",
-      "issue_type": "misspelling",
-      "message": "وُجد خطأ إملائي محتمل",
-      "short_message": "خطأ إملائي",
-      "replacements": [
-        "منمو",
-        "مونو",
-        "مومن",
-        "مومضو",
-        "مصومو"
-      ],
-      "severity": "blocking",
-      "justification": null
-    },
-    {
-      "file": "content/mishmish/mm-ar-r10-f3-which-cat-001/storyboard3.json",
-      "where": "slides[4].text",
-      "language": "ar",
-      "text": "كوكو",
-      "match": "كوكو",
-      "offset": 0,
-      "length": 4,
-      "rule_id": "HUNSPELL_RULE_AR",
-      "rule_description": "خطأ إملائي محتمل",
-      "category_id": "TYPOS",
-      "category_name": "أخطاء إملائية محتملة",
-      "issue_type": "misspelling",
-      "message": "وُجد خطأ إملائي محتمل",
-      "short_message": "خطأ إملائي",
-      "replacements": [
-        "وكوك",
-        "كزكو",
-        "كوكز",
-        "كوكن",
-        "كوك"
-      ],
-      "severity": "blocking",
-      "justification": null
-    },
-    {
-      "file": "content/mishmish/mm-ar-r10-f3-which-cat-001/storyboard3.json",
-      "where": "slides[5].text",
-      "language": "ar",
-      "text": "لولو",
-      "match": "لولو",
-      "offset": 0,
-      "length": 4,
-      "rule_id": "HUNSPELL_RULE_AR",
-      "rule_description": "خطأ إملائي محتمل",
-      "category_id": "TYPOS",
-      "category_name": "أخطاء إملائية محتملة",
-      "issue_type": "misspelling",
-      "message": "وُجد خطأ إملائي محتمل",
-      "short_message": "خطأ إملائي",
-      "replacements": [
-        "ولول",
-        "بولو",
-        "لنلو",
-        "لواو",
-        "ولو"
-      ],
-      "severity": "blocking",
-      "justification": null
-    },
-    {
-      "file": "content/mishmish/mm-ar-r10-f3-which-cat-001/storyboard3.json",
-      "where": "slides[7].text",
-      "language": "ar",
-      "text": "زوزو",
-      "match": "زوزو",
-      "offset": 0,
-      "length": 4,
-      "rule_id": "HUNSPELL_RULE_AR",
-      "rule_description": "خطأ إملائي محتمل",
-      "category_id": "TYPOS",
-      "category_name": "أخطاء إملائية محتملة",
-      "issue_type": "misspelling",
-      "message": "وُجد خطأ إملائي محتمل",
-      "short_message": "خطأ إملائي",
-      "replacements": [
-        "وزوز",
-        "عوزو",
-        "لوزو",
-        "جزوز",
-        "نزوز"
-      ],
-      "severity": "blocking",
-      "justification": null
-    },
-    {
-      "file": "content/mishmish/mm-ar-r10-f3-which-cat-001/storyboard3.json",
-      "where": "slides[7].sub",
-      "language": "ar",
-      "text": "نعسان قليلًا، لكنه لا يفوّت الفجر",
-      "match": "لا يفوّت",
-      "offset": 19,
-      "length": 8,
-      "rule_id": "grammar_0011_notjazem_lam_nafia",
-      "rule_description": "حروف غير جازمة لا النافية",
-      "category_id": "GRAMMAR_ERROR",
-      "category_name": "أخطاء نحوية",
-      "issue_type": "grammar",
-      "message": "\nالفرق بين لا الناهية ولا النافية، لا الناهية تأتي مع ضمائر المخاطب فقط. لذا فإن لا النافية لا تجزم الفعل المضارع أتقصد؟\n\n        \"لا يفوت\"\n\n      ",
-      "short_message": "",
-      "replacements": [
-        "لا يفوت"
-      ],
-      "severity": "blocking",
-      "justification": null
+      "severity": "justified",
+      "justification": "'واحد منهم فقط يشبهك': indefinite subject specified by منهم, grammatical as a nominal-sentence subject."
     },
     {
       "file": "content/mishmish/mm-ar-r10-f3-which-cat-001/storyboard3.json",
@@ -1385,8 +1264,8 @@
         "يرو",
         "قرو"
       ],
-      "severity": "blocking",
-      "justification": null
+      "severity": "justified",
+      "justification": "Transliteration of the subscription name Pro (اشتراك برو), as in the MishMish Arabic store listing; added 12 Dec 2026 for the r10 storyboards."
     },
     {
       "file": "content/mishmish/mm-ar-r10-f3-which-cat-001/storyboard3.json",
@@ -1410,8 +1289,8 @@
         "جزوز",
         "نزوز"
       ],
-      "severity": "blocking",
-      "justification": null
+      "severity": "justified",
+      "justification": "Name of a MishMish companion cat, printed under the cat in the app (store screenshot 07-friends)."
     },
     {
       "file": "content/mishmish/mm-ar-r10-f3-which-cat-001/storyboard3.json",
@@ -1435,8 +1314,8 @@
         "يرو",
         "قرو"
       ],
-      "severity": "blocking",
-      "justification": null
+      "severity": "justified",
+      "justification": "Transliteration of the subscription name Pro (اشتراك برو), as in the MishMish Arabic store listing; added 12 Dec 2026 for the r10 storyboards."
     },
     {
       "file": "content/mishmish/mm-ar-r3-f2-log-001/storyboard3.json",
@@ -2533,7 +2412,10 @@
       "short_message": "خطأ إملائي",
       "replacements": [
         "وضيفتنها",
-        "تضيفنها"
+        "تضيفنها",
+        "وتضيفنها",
+        "تضيفانها",
+        "تليفونها"
       ],
       "severity": "blocking",
       "justification": null
@@ -3538,7 +3420,11 @@
       "message": "وُجد خطأ إملائي محتمل",
       "short_message": "خطأ إملائي",
       "replacements": [
-        "تختارنها"
+        "تختارنها",
+        "تختارانها",
+        "تختارينها",
+        "تخت ارونها",
+        "تختا رونها"
       ],
       "severity": "blocking",
       "justification": null
@@ -3635,7 +3521,8 @@
       "short_message": "خطأ إملائي",
       "replacements": [
         "الباثو",
-        "البانو"
+        "البانو",
+        "يولبا"
       ],
       "severity": "blocking",
       "justification": null
@@ -5862,8 +5749,8 @@
   "tool": "lang-check",
   "api": "https://api.languagetool.org/v2/check",
   "branch": "operator/content-render-fr-r12-2026-12-12",
-  "commit": "a5a2ed46ef1550f2e069a03882641ca5e29b3f07",
-  "generated_utc": "2026-12-12T16:53:23Z",
+  "commit": "0d0ecd942f5430955e61805639b95c908073002f",
+  "generated_utc": "2026-12-12T18:53:54Z",
   "language_map": {
     "fr": "fr-BE",
     "nl": "nl-BE",

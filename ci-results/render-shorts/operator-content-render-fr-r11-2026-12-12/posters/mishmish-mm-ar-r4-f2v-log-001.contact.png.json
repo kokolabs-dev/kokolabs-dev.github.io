@@ -1,0 +1,30 @@
+{
+  "mp4": "mm-ar-r4-f2v-log-001.mp4",
+  "duration_s": 11.4,
+  "xfade_s": 0.0,
+  "grid": "4x2",
+  "cell": "540x960",
+  "cells": [
+    {
+      "label": "hook 0.3s",
+      "t": 0.3
+    },
+    {
+      "label": "shot 1",
+      "t": 1.0
+    },
+    {
+      "label": "shot 2",
+      "t": 3.5
+    },
+    {
+      "label": "shot 3",
+      "t": 7.0
+    },
+    {
+      "label": "end card",
+      "t": 10.2
+    }
+  ],
+  "labels_drawn": true
+}

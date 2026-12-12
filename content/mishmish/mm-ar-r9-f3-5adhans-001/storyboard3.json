@@ -1,0 +1,81 @@
+{
+  "schema": 3,
+  "_hold": "commit-render-ar-r8-r9-r3 (12 Dec): assets.bed_scroll.declared and assets.hand_scroll.declared lack \"no-logos\", which render3.py requires. The author left it out on purpose (notes: check for readable third-party logos). Adding it means looking at Pixabay 295383 at 0.5/3.0/8.0 s and 6945 at 2.0/8.0/14.0 s. If no readable logo or face shows, add \"no-logos\" to both and delete this _hold. Otherwise pick other 'at' values.",
+  "kind": "carousel",
+  "variant": "story",
+  "app": "mishmish",
+  "id": "mm-ar-r9-f3-5adhans-001",
+  "lang": "ar",
+  "format": "F3 POV story carousel",
+  "arabic_font": "sans",
+  "notes": "Strategy S-mm-ar-F3-pov-5adhans-msa. TikTok photo carousel ONLY (carousels get 1-7 views on Instagram, content-posted-2026-12-11 rule 4). New angle: the 9 Dec winning 'adhan while scrolling' moment told as a first-person day across the five prayers (slides 1-6), then the app as the answer (7-10). Tests whether the POV hook lifts carousels above the 43-82 photo-mode floor. Modern Standard Arabic. Slide texts <= 8 words, subs <= 12 words. Feature lines map to the live ar 1.0.20 App Store description (itunes lookup 12 Dec 2026): focus screen, optional blocking of selected apps on supported devices, adhkar with counter, prayer log + calendar, cat companion room. No prayer-times screen (demo times issue in r6). Slide 7 is phrased as the brand speaking ('this is where MishMish comes in'), not as a user testimonial. Reviewer: stock frames must show a hand and phone only, no readable third-party logo or face after the 9:16 crop; pick another 'at' if needed. The frame times on 295383 stay below 11 s and on 6945 below 18 s (page durations: 0:12 and 0:21 in Pixabay search, read 12 Dec).",
+  "assets": {
+    "bed_scroll": {
+      "type": "video",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2025/08/04/295383_large.mp4",
+      "page_url": "https://pixabay.com/videos/hand-bed-room-cellphone-295383/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": ["no-identifiable-faces", "not-ai-generated"],
+      "title": "Hand, Bed, Room (person scrolling a touchscreen on a bed)",
+      "author": "Natures_Embrace"
+    },
+    "hand_scroll": {
+      "type": "video",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2016/12/29/6945-197509768_large.mp4",
+      "page_url": "https://pixabay.com/videos/smartphone-scroll-phone-touch-6945/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": ["no-identifiable-faces", "not-ai-generated"],
+      "title": "Hand using smartphone touchscreen",
+      "author": "MikeyD"
+    },
+    "app_focus_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/79/fe/70/79fe70a7-4f31-0641-1065-d433c7286db4/MM-baseline-ar-iphone-02-focus.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    },
+    "app_adhkar_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7f/6d/f2/7f6df2ef-597f-4522-a370-9e760ab699f9/MM-baseline-ar-iphone-04-adhkar.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    },
+    "app_insights_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cd/7d/d3/cd7dd33e-6bb8-0aa9-3bc7-f720c69dd86b/MM-baseline-ar-iphone-06-insights.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    },
+    "app_companion_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/99/bf/7d99bfa8-bcd9-f3e7-3704-9fe10598ffb7/MM-baseline-ar-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    }
+  },
+  "slides": [
+    {"asset": "bed_scroll", "at": 0.5, "caption_style": "outline", "text": "خمسة أذانات في يوم… وأين كان هاتفي؟", "sub": "قصة يوم عادي"},
+    {"asset": "bed_scroll", "at": 3.0, "caption_style": "outline", "text": "الفجر: أطفأت المنبّه وفتحت الإشعارات"},
+    {"asset": "hand_scroll", "at": 2.0, "caption_style": "outline", "text": "الظهر: سأرد على رسالة واحدة فقط"},
+    {"asset": "hand_scroll", "at": 8.0, "caption_style": "outline", "text": "العصر: مقطع قصير… ثم عشرة مقاطع"},
+    {"asset": "hand_scroll", "at": 14.0, "caption_style": "outline", "text": "المغرب: الأذان في الخلفية وأنا أتصفح"},
+    {"asset": "bed_scroll", "at": 8.0, "caption_style": "outline", "text": "العشاء: بعد هذا المقطع، أعدك"},
+    {"asset": "app_focus_ar", "crop": [0.10, 0.27, 0.90, 0.98], "caption_style": "band", "text": "هنا يأتي دور مشمش", "sub": "شاشة تركيز وقت الصلاة، وقفل التطبيقات التي تختارها على الأجهزة المدعومة"},
+    {"asset": "app_adhkar_ar", "crop": [0.10, 0.27, 0.90, 0.98], "caption_style": "band", "text": "أذكار بعد الصلاة مع عدّاد"},
+    {"asset": "app_insights_ar", "crop": [0.10, 0.27, 0.90, 0.98], "caption_style": "band", "text": "سجلّ صلواتك في تقويم واحد"},
+    {"asset": "app_companion_ar", "crop": [0.10, 0.27, 0.90, 0.98], "caption_style": "band", "text": "ومشمش القط يرافقك", "sub": "مشمش باشتراك برو على آب ستور وجوجل بلاي. الرابط في البايو"}
+  ],
+  "post_caption": "في أي أذان تكونون على الهاتف غالبًا؟ اكتبوه في التعليقات.\nمشمش: شاشة تركيز عند دخول وقت الصلاة، وقفل التطبيقات التي تختارونها على الأجهزة المدعومة، وأذكار وسجلّ للصلوات. باشتراك برو على آب ستور وجوجل بلاي. رابط التحميل في البايو.",
+  "_tracking": {
+    "post_id": "mm-r9-5adhan01",
+    "strategy_id": "S-mm-ar-F3-pov-5adhans-msa",
+    "strategy_tags": {"hook": "pov-own-moment", "format": "F3-carousel-10", "language": "ar-msa", "angle": "story+demo-payoff", "prayer": "all-five"},
+    "tiktok_photo": {"account": "@mishmish548", "scheduled_utc": "2026-12-15T10:30:00Z"},
+    "instagram": "not posted (carousels die on Instagram, rule 4)",
+    "youtube_shorts": "n/a (photo carousel)",
+    "appstore_tiktok": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=tiktok-mm-r9-5adhan01&mt=8",
+    "play_tiktok": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dtiktok%26utm_medium%3Dsocial%26utm_campaign%3Dmm-r9-5adhan01"
+  }
+}

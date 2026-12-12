@@ -1,0 +1,130 @@
+{
+  "schema": 3,
+  "_hold": "commit-render-ar-r8-r9-r3 (12 Dec): assets.hand_scroll.declared lacks \"no-logos\", which render3.py requires. The author left it out on purpose (notes: check for third-party logos on the phone screen). Adding it means looking at Pixabay 6945 at 0.0-2.2 s and 6.0-8.0 s. If no readable logo or face shows, add \"no-logos\" and delete this _hold. Otherwise change start or swap the clip.",
+  "kind": "video",
+  "app": "mishmish",
+  "id": "mm-ar-r9-f1-asr-scroll-001",
+  "lang": "ar",
+  "format": "F1 POV moment + app payoff",
+  "arabic_font": "sans",
+  "notes": "Strategy S-mm-ar-F1-pov-asr-scroll-msa. Rebuilds the only structure that cleared 500 TikTok views (9 Dec mm-ar-pov-002 / cat-001: the viewer's own moment while scrolling, app as the answer) with a NEW moment (Asr, 'just one minute') and a new hook. Modern Standard Arabic, not Gulf dialect (content-posted-2026-12-11 rule 5). First frame = a hand scrolling a phone, never scenery (rule 2). Every feature line maps to the live ar 1.0.20 App Store description (itunes lookup id 6788795610 country=sa, read 12 Dec 2026): focus screen at prayer time, optional blocking of selected apps on supported devices, prayer log + calendar, cat companion room. Prayer-times screen deliberately NOT used (demo times looked wrong in r6). Reviewer: (1) check that the stock clip's phone screen shows no readable third-party logo or face in the cropped 9:16 window; if it does, move 'start' or push_in; (2) store headline must be cropped off the app screens; (3) no caption over UI text. Posting gate: NOT to be posted without the coordinator's -m1 SFX remix (renderer embeds one bed only; cues in _sfx_cues) and a ChatGPT pre-posting score >= 8/10.",
+  "assets": {
+    "hand_scroll": {
+      "type": "video",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2016/12/29/6945-197509768_large.mp4",
+      "page_url": "https://pixabay.com/videos/smartphone-scroll-phone-touch-6945/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": ["no-identifiable-faces", "not-ai-generated"],
+      "title": "Hand using smartphone touchscreen",
+      "author": "MikeyD"
+    },
+    "app_focus_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/79/fe/70/79fe70a7-4f31-0641-1065-d433c7286db4/MM-baseline-ar-iphone-02-focus.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    },
+    "app_insights_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cd/7d/d3/cd7dd33e-6bb8-0aa9-3bc7-f720c69dd86b/MM-baseline-ar-iphone-06-insights.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    },
+    "app_companion_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/99/bf/7d99bfa8-bcd9-f3e7-3704-9fe10598ffb7/MM-baseline-ar-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    }
+  },
+  "shots": [
+    {
+      "asset": "hand_scroll",
+      "start": 0.0,
+      "duration": 2.2,
+      "push_in": 0.08,
+      "caption_style": "outline",
+      "captions": [
+        {"text": "أذّن العصر… وأنا: دقيقة واحدة فقط", "at": 0.0, "until": 2.2, "pop": "words"}
+      ]
+    },
+    {
+      "asset": "hand_scroll",
+      "start": 6.0,
+      "duration": 2.0,
+      "push_in": 0.04,
+      "caption_style": "outline",
+      "captions": [
+        {"text": "وبعد ساعة… ما زلت أتصفح", "at": 0.0, "until": 2.0}
+      ]
+    },
+    {
+      "asset": "app_focus_ar",
+      "duration": 3.2,
+      "crop": [0.10, 0.27, 0.90, 0.98],
+      "push_in": 0.05,
+      "caption_style": "band",
+      "captions": [
+        {"text": "مشمش يعرض شاشة تركيز وقت الصلاة", "at": 0.0, "until": 1.7},
+        {"text": "ويمكنه قفل التطبيقات التي تختارها", "at": 1.7, "until": 3.2}
+      ]
+    },
+    {
+      "asset": "app_insights_ar",
+      "duration": 2.4,
+      "crop": [0.10, 0.27, 0.90, 0.98],
+      "push_in": 0.05,
+      "caption_style": "band",
+      "captions": [
+        {"text": "تسجّل صلاتك وتراها في التقويم", "at": 0.0, "until": 2.4}
+      ]
+    },
+    {
+      "asset": "app_companion_ar",
+      "duration": 2.2,
+      "crop": [0.10, 0.27, 0.90, 0.98],
+      "push_in": 0.04,
+      "caption_style": "band",
+      "captions": [
+        {"text": "وقطّ صغير يرافقك كل يوم", "at": 0.0, "until": 2.2}
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "مشمش",
+    "store_line": "مشمش باشتراك برو على آب ستور وجوجل بلاي",
+    "url_line": "قفل التطبيقات على الأجهزة المدعومة",
+    "duration": 2.4
+  },
+  "sound": {
+    "source": "pixabay",
+    "url": "https://cdn.pixabay.com/download/audio/2024/05/31/audio_dfcc64f061.mp3?filename=andrewfai-vocal-mmms-213611.mp3",
+    "page_url": "https://pixabay.com/music/vocal-vocal-mmms-213611/",
+    "licence_url": "https://pixabay.com/service/license-summary/",
+    "title": "Vocal Mmms",
+    "author": "andrewfai",
+    "start": 5.0
+  },
+  "_sfx_cues": [
+    {"t": 0.0, "sfx": "UI tap"},
+    {"t": 2.2, "sfx": "whoosh"},
+    {"t": 4.2, "sfx": "notification"},
+    {"t": 7.4, "sfx": "UI tap"},
+    {"t": 9.8, "sfx": "cat meow"},
+    {"t": 12.0, "sfx": "success chime"}
+  ],
+  "post_caption": "«دقيقة واحدة»… وتأخرت صلاة العصر ساعة؟ أي صلاة تتأخر عندكم أكثر؟\nمشمش يعرض شاشة تركيز عند دخول وقت الصلاة، ويمكنه قفل التطبيقات التي تختارونها على الأجهزة المدعومة. باشتراك برو على آب ستور وجوجل بلاي. رابط التحميل في البايو.",
+  "_tracking": {
+    "post_id": "mm-r9-asr01",
+    "strategy_id": "S-mm-ar-F1-pov-asr-scroll-msa",
+    "strategy_tags": {"hook": "pov-own-moment", "format": "F1-video", "language": "ar-msa", "angle": "story+demo-payoff", "prayer": "asr"},
+    "tiktok": {"account": "@mishmish548", "scheduled_utc": "2026-12-16T16:30:00Z"},
+    "instagram_reels": {"account": "@mishmishprayer", "scheduled_utc": "2026-12-16T17:00:00Z"},
+    "youtube_shorts": "no MishMish channel",
+    "appstore_tiktok": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=tiktok-mm-r9-asr01&mt=8",
+    "appstore_instagram": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=ig-mm-r9-asr01&mt=8",
+    "play_tiktok": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dtiktok%26utm_medium%3Dsocial%26utm_campaign%3Dmm-r9-asr01",
+    "play_instagram": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dmm-r9-asr01"
+  }
+}

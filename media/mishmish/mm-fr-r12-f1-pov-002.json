@@ -1,0 +1,303 @@
+{
+  "app": "mishmish",
+  "id": "mm-fr-r12-f1-pov-002",
+  "kind": "video",
+  "lang": "fr",
+  "format": "F1 POV screen-only",
+  "storyboard": "content/mishmish/mm-fr-r12-f1-pov-002/storyboard3.json",
+  "storyboard_sha256": "341a4686287550078525febf993f6d0ccd85315835136da1a44e0d3d897cdc34",
+  "renderer": "render3.py",
+  "renderer_version": "3.0",
+  "rendered_at_utc": "2026-12-12T16:52:01Z",
+  "rendered_from_branch": "operator/content-render-fr-r12-2026-12-12",
+  "assets": [
+    {
+      "name": "app_focus_fr",
+      "type": "image",
+      "source": "app",
+      "title": "MishMish FR App Store screenshot 02 (focus screen, demo data), lower crop only",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/03/0e/50030e0e-b684-e17d-5de7-4800565d99de/MM-baseline-fr-iphone-02-focus.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/fr/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "816f266955f3eefa42dcc116e1c722208ef48cab389b87936640f4206d12c68e",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "app_room_fr",
+      "type": "image",
+      "source": "app",
+      "title": "MishMish FR App Store screenshot 03 (companion room)",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/8b/f4/5d8bf444-295d-03be-b09b-9e408a0e3757/MM-baseline-fr-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/fr/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "a28d965c103a7b6bde1c24b817227c043e1c22bf95c4ae5cea36c4646f21016b",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "app_insights_fr",
+      "type": "image",
+      "source": "app",
+      "title": "MishMish FR App Store screenshot 06 (insights, demo data)",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/c6/53/84c65376-e4e6-03d9-6f6e-128d7969345e/MM-baseline-fr-iphone-06-insights.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/fr/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "31a1185fae59c4c3ab79bc7a34ccd056eae1fbbdaf6f92a7162aea8249ab97da",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    }
+  ],
+  "post_caption": "Paris, 16 décembre : Asr tombe à 14h38 et Maghrib à 16h54. Et toi, à cette heure-là, t’es encore en cours ou au boulot…\nAvec MishMish, tu reçois une alerte à l’heure de chaque adhan. À la pause, tu ouvres un écran calme pour prier et, sur les appareils compatibles, tu peux bloquer les applis de ton choix pendant la session. Tu appuies sur « J’ai prié » et ta prière s’ajoute à ton calendrier.\nDans l’appli, les horaires sont calculés pour ton lieu et la méthode de ton choix. Certaines mosquées suivent un autre calcul pour Asr (15h09 à Paris ce jour-là) : vérifie toujours l’horaire de ta mosquée.\nEt toi, en hiver, tu fais Asr où ? Au bureau, à la fac, dans une salle de prière ?\nMishMish Pro est un abonnement facultatif, sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
+  "contact_sheet": "mishmish-mm-fr-r12-f1-pov-002.contact.png",
+  "_tracking": {
+    "post_id": "mm-fr-r12-pov02",
+    "ct": "tiktok-mm-fr-r12-1",
+    "strategy": "S-mm-fr-F1-pov-winter-asr-early",
+    "strategy_tags": {
+      "hook": "pov-own-moment+real-time",
+      "format": "F1-screen-only",
+      "language": "fr",
+      "mode": "story+demo",
+      "angle": "asr-early-in-winter-at-class-or-work",
+      "prayer": "asr",
+      "footage": "app-screens-only"
+    },
+    "account": {
+      "tiktok": "tiktok:@mishmish548 (French MishMish account once created and connected in Zernio)",
+      "instagram": "instagram:@mishmishprayer (never @mishmishapp)"
+    },
+    "slot_utc": {
+      "tiktok": "2026-12-16T19:30:00Z",
+      "instagram_reel": "2026-12-16T20:00:00Z"
+    },
+    "ai_media": false,
+    "gate": "render + contact-sheet review + ChatGPT pre-posting score >= 8/10"
+  },
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_s": 14.4,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "size_bytes": 2832673,
+    "crf": 20,
+    "integrated_lufs": -13.9
+  },
+  "sound": {
+    "source": "pixabay",
+    "title": "Vocal Mmms",
+    "author": "andrewfai",
+    "url": "https://cdn.pixabay.com/download/audio/2024/05/31/audio_dfcc64f061.mp3?filename=andrewfai-vocal-mmms-213611.mp3",
+    "page_url": "https://pixabay.com/music/vocal-vocal-mmms-213611/",
+    "licence_url": "https://pixabay.com/service/license-summary/",
+    "start": 90.0,
+    "sha256": "d0c41a9c24365d82d3a544f16cf68b3e55765cf090024885b9ea97600232075a",
+    "source_integrated_lufs": -22.52,
+    "source_true_peak_dbtp": -12.52,
+    "target_lufs": -14.0
+  },
+  "shots": [
+    {
+      "asset": "app_focus_fr",
+      "duration_s": 2.6,
+      "start_s": 0.0,
+      "crop": [
+        0.215,
+        0.46,
+        0.795,
+        0.94
+      ],
+      "push_in": 0.04,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "Paris, 16 décembre : Asr à 14h38",
+          "at": 0.0,
+          "until": 1.3,
+          "pop": "words",
+          "px": 92,
+          "lines": [
+            "Paris, 16",
+            "décembre : Asr à",
+            "14h38"
+          ]
+        },
+        {
+          "text": "Et toi, encore en cours ou au boulot",
+          "at": 1.3,
+          "until": 2.6,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Et toi, encore en",
+            "cours ou au boulot"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_room_fr",
+      "duration_s": 2.2,
+      "start_s": 0.0,
+      "crop": [
+        0.215,
+        0.36,
+        0.795,
+        0.84
+      ],
+      "push_in": 0.05,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "MishMish t’envoie une alerte à l’heure de l’adhan",
+          "at": 0.0,
+          "until": 2.2,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "MishMish t’envoie",
+            "une alerte à",
+            "l’heure de l’adhan"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_focus_fr",
+      "duration_s": 2.2,
+      "start_s": 0.0,
+      "crop": [
+        0.215,
+        0.46,
+        0.795,
+        0.94
+      ],
+      "push_in": 0.08,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "À la pause, un écran calme pour prier",
+          "at": 0.0,
+          "until": 2.2,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "À la pause, un",
+            "écran calme pour",
+            "prier"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_focus_fr",
+      "duration_s": 2.2,
+      "start_s": 0.0,
+      "crop": [
+        0.215,
+        0.46,
+        0.795,
+        0.94
+      ],
+      "push_in": 0.1,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "Tu bloques les applis de ton choix",
+          "at": 0.0,
+          "until": 1.2,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Tu bloques les",
+            "applis de ton choix"
+          ]
+        },
+        {
+          "text": "sur les appareils compatibles",
+          "at": 1.2,
+          "until": 2.2,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "sur les appareils",
+            "compatibles"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_focus_fr",
+      "duration_s": 1.6,
+      "start_s": 0.0,
+      "crop": [
+        0.215,
+        0.46,
+        0.795,
+        0.94
+      ],
+      "push_in": 0.05,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "Puis un appui sur « J’ai prié »",
+          "at": 0.0,
+          "until": 1.6,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Puis un appui sur",
+            "« J’ai prié »"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_insights_fr",
+      "duration_s": 1.6,
+      "start_s": 0.0,
+      "crop": [
+        0.215,
+        0.36,
+        0.795,
+        0.84
+      ],
+      "push_in": 0.04,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "Ton Asr s’ajoute à ton calendrier",
+          "at": 0.0,
+          "until": 1.6,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Ton Asr s’ajoute à",
+            "ton calendrier"
+          ]
+        }
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "MishMish",
+    "store_line": "Abonnement Pro facultatif\nApp Store et Google Play",
+    "url_line": "Lien dans la bio",
+    "duration": 2.0
+  },
+  "site_url": "https://kokolabs-dev.github.io/media/mishmish/mm-fr-r12-f1-pov-002.mp4",
+  "fonts": [
+    "NotoSans-Bold.ttf"
+  ]
+}

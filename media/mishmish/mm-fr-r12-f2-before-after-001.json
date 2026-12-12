@@ -1,0 +1,130 @@
+{
+  "app": "mishmish",
+  "id": "mm-fr-r12-f2-before-after-001",
+  "kind": "carousel",
+  "lang": "fr",
+  "format": "F2 before/after photo",
+  "storyboard": "content/mishmish/mm-fr-r12-f2-before-after-001/storyboard3.json",
+  "storyboard_sha256": "0007353801f5757f2e7a7799bd789a6d2eb302af8f97de96ed1bf3c9e47db732",
+  "renderer": "render3.py",
+  "renderer_version": "3.0",
+  "rendered_at_utc": "2026-12-12T16:53:02Z",
+  "rendered_from_branch": "operator/content-render-fr-r12-2026-12-12",
+  "assets": [
+    {
+      "name": "office_meeting_room",
+      "type": "image",
+      "source": "pixabay",
+      "title": "Modern conference room (Chairs, Empty, Office, Room, Table)",
+      "author": "Pexels",
+      "url": "https://cdn.pixabay.com/photo/2017/03/28/12/06/chairs-2181916_1280.jpg",
+      "page_url": "https://pixabay.com/photos/chairs-empty-office-room-table-2181916/",
+      "licence": "Pixabay Content License",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "sha256": "a4dc03bf94034a40cabb425f3b83bf3d50a79066bf46e43298f2e1db35fa45ff",
+      "width": 1280,
+      "height": 853,
+      "duration_s": null
+    },
+    {
+      "name": "app_insights_fr",
+      "type": "image",
+      "source": "app",
+      "title": "MishMish FR App Store screenshot 06 (insights, demo data)",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/c6/53/84c65376-e4e6-03d9-6f6e-128d7969345e/MM-baseline-fr-iphone-06-insights.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/fr/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "31a1185fae59c4c3ab79bc7a34ccd056eae1fbbdaf6f92a7162aea8249ab97da",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    }
+  ],
+  "post_caption": "Toi aussi, le soir, tu te demandes : « Attends… j’ai prié Asr aujourd’hui ? » Entre le boulot, les cours et le téléphone, la journée file.\nAvec MishMish, tu notes chaque prière d’un appui sur « J’ai prié » et tu retrouves ton calendrier et ton historique. Tu reçois aussi une alerte à l’heure de chaque adhan.\nEt toi, c’est quelle prière qui te fait douter le soir ?\nMishMish Pro est un abonnement facultatif, sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
+  "contact_sheet": "mishmish-mm-fr-r12-f2-before-after-001.contact.png",
+  "_tracking": {
+    "post_id": "mm-fr-r12-ba01",
+    "ct": "tiktok-mm-fr-r12-3",
+    "strategy": "S-mm-fr-F2-before-after-did-i-pray",
+    "strategy_tags": {
+      "hook": "customer-question",
+      "format": "F2-before-after-2",
+      "language": "fr",
+      "mode": "problem+demo",
+      "angle": "did-i-pray-asr-today",
+      "prayer": "asr",
+      "footage": "stock+app-screen"
+    },
+    "account": {
+      "tiktok": "tiktok:@mishmish548, photo mode (French MishMish account once created and connected in Zernio)",
+      "instagram": "none: carousels die on IG (1-7 views)"
+    },
+    "slot_utc": {
+      "tiktok_photo": "2026-12-18T12:00:00Z",
+      "if_r11_fallback_used": "2026-12-19T12:00:00Z"
+    },
+    "ai_media": false,
+    "gate": "render + contact-sheet review + ChatGPT pre-posting score >= 8/10"
+  },
+  "variant": "before-after",
+  "slides": [
+    {
+      "slide": "slide-01.jpg",
+      "asset": "office_meeting_room",
+      "at_s": 0.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "Avant : « Attends… j’ai prié Asr ? »",
+      "sub": "La journée passe, et tu ne sais plus",
+      "px": 96,
+      "lines": [
+        "Avant : «",
+        "Attends… j’ai prié",
+        "Asr ? »"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "La journée passe, et tu ne sais",
+          "plus"
+        ]
+      }
+    },
+    {
+      "slide": "slide-02.jpg",
+      "asset": "app_insights_fr",
+      "at_s": 0.0,
+      "crop": [
+        0.215,
+        0.36,
+        0.795,
+        0.84
+      ],
+      "caption_style": "band",
+      "text": "Après : chaque prière notée",
+      "sub": "Un appui sur « J’ai prié », ton calendrier garde la trace",
+      "px": 96,
+      "lines": [
+        "Après : chaque",
+        "prière notée"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "Un appui sur « J’ai prié », ton",
+          "calendrier garde la trace"
+        ]
+      }
+    }
+  ],
+  "fonts": [
+    "NotoSans-Bold.ttf"
+  ]
+}

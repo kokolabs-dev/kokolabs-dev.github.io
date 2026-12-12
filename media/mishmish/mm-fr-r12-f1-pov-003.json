@@ -1,0 +1,306 @@
+{
+  "app": "mishmish",
+  "id": "mm-fr-r12-f1-pov-003",
+  "kind": "video",
+  "lang": "fr",
+  "format": "F1 POV screen-only",
+  "storyboard": "content/mishmish/mm-fr-r12-f1-pov-003/storyboard3.json",
+  "storyboard_sha256": "e1167726b5a4ca055a2509f78e56b9dc2ccb9e8c073c76b2a549f77a81ac1f8d",
+  "renderer": "render3.py",
+  "renderer_version": "3.0",
+  "rendered_at_utc": "2026-12-12T16:52:31Z",
+  "rendered_from_branch": "operator/content-render-fr-r12-2026-12-12",
+  "assets": [
+    {
+      "name": "app_room_fr",
+      "type": "image",
+      "source": "app",
+      "title": "MishMish FR App Store screenshot 03 (companion room)",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/8b/f4/5d8bf444-295d-03be-b09b-9e408a0e3757/MM-baseline-fr-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/fr/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "a28d965c103a7b6bde1c24b817227c043e1c22bf95c4ae5cea36c4646f21016b",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "app_focus_fr",
+      "type": "image",
+      "source": "app",
+      "title": "MishMish FR App Store screenshot 02 (focus screen, demo data), lower crop only",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/03/0e/50030e0e-b684-e17d-5de7-4800565d99de/MM-baseline-fr-iphone-02-focus.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/fr/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "816f266955f3eefa42dcc116e1c722208ef48cab389b87936640f4206d12c68e",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "app_insights_fr",
+      "type": "image",
+      "source": "app",
+      "title": "MishMish FR App Store screenshot 06 (insights, demo data)",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/c6/53/84c65376-e4e6-03d9-6f6e-128d7969345e/MM-baseline-fr-iphone-06-insights.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/fr/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "31a1185fae59c4c3ab79bc7a34ccd056eae1fbbdaf6f92a7162aea8249ab97da",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    }
+  ],
+  "post_caption": "Lumière éteinte, téléphone allumé… et ta dernière prière de la journée attend « après cette vidéo ».\nAvec MishMish, tu ouvres un écran calme pour prier et, sur les appareils compatibles, tu peux bloquer les applis de ton choix pendant la session. Tu appuies sur « J’ai prié » et tu retrouves ta journée dans ton calendrier. Et pour les prochains soirs, une alerte à l’heure de chaque adhan.\nDis-nous en commentaire : c’est quelle appli qui te retient le soir ?\nMishMish Pro est un abonnement facultatif, sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
+  "contact_sheet": "mishmish-mm-fr-r12-f1-pov-003.contact.png",
+  "_tracking": {
+    "post_id": "mm-fr-r12-pov03",
+    "ct": "tiktok-mm-fr-r12-2",
+    "strategy": "S-mm-fr-F1-pov-bed-scroll-last-prayer",
+    "strategy_tags": {
+      "hook": "pov-own-moment+self-talk",
+      "format": "F1-screen-only",
+      "language": "fr",
+      "mode": "story+demo",
+      "angle": "last-prayer-put-off-while-scrolling-in-bed",
+      "prayer": "last-of-the-day",
+      "footage": "app-screens-only"
+    },
+    "account": {
+      "tiktok": "tiktok:@mishmish548 (French MishMish account once created and connected in Zernio)",
+      "instagram": "instagram:@mishmishprayer (never @mishmishapp)"
+    },
+    "slot_utc": {
+      "tiktok": "2026-12-17T19:30:00Z",
+      "instagram_reel": "2026-12-17T20:00:00Z",
+      "if_r11_fallback_used": "2026-12-18T19:30:00Z / 20:00:00Z"
+    },
+    "ai_media": false,
+    "gate": "render + contact-sheet review + ChatGPT pre-posting score >= 8/10"
+  },
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_s": 14.4,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "size_bytes": 2914971,
+    "crf": 20,
+    "integrated_lufs": -13.9
+  },
+  "sound": {
+    "source": "pixabay",
+    "title": "Vocal Mmms",
+    "author": "andrewfai",
+    "url": "https://cdn.pixabay.com/download/audio/2024/05/31/audio_dfcc64f061.mp3?filename=andrewfai-vocal-mmms-213611.mp3",
+    "page_url": "https://pixabay.com/music/vocal-vocal-mmms-213611/",
+    "licence_url": "https://pixabay.com/service/license-summary/",
+    "start": 120.0,
+    "sha256": "d0c41a9c24365d82d3a544f16cf68b3e55765cf090024885b9ea97600232075a",
+    "source_integrated_lufs": -22.25,
+    "source_true_peak_dbtp": -13.53,
+    "target_lufs": -14.0
+  },
+  "shots": [
+    {
+      "asset": "app_room_fr",
+      "duration_s": 2.6,
+      "start_s": 0.0,
+      "crop": [
+        0.215,
+        0.36,
+        0.795,
+        0.84
+      ],
+      "push_in": 0.04,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "Au lit, tu scrolles… ta dernière prière attend",
+          "at": 0.0,
+          "until": 1.5,
+          "pop": "words",
+          "px": 92,
+          "lines": [
+            "Au lit, tu scrolles…",
+            "ta dernière prière",
+            "attend"
+          ]
+        },
+        {
+          "text": "« Je prie après cette vidéo »",
+          "at": 1.5,
+          "until": 2.6,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "« Je prie après",
+            "cette vidéo »"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_focus_fr",
+      "duration_s": 2.2,
+      "start_s": 0.0,
+      "crop": [
+        0.215,
+        0.46,
+        0.795,
+        0.94
+      ],
+      "push_in": 0.06,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "Ouvre plutôt l’écran calme de MishMish",
+          "at": 0.0,
+          "until": 2.2,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Ouvre plutôt",
+            "l’écran calme de",
+            "MishMish"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_focus_fr",
+      "duration_s": 2.2,
+      "start_s": 0.0,
+      "crop": [
+        0.215,
+        0.46,
+        0.795,
+        0.94
+      ],
+      "push_in": 0.09,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "Bloque les applis qui te retiennent",
+          "at": 0.0,
+          "until": 1.2,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Bloque les applis",
+            "qui te retiennent"
+          ]
+        },
+        {
+          "text": "sur les appareils compatibles",
+          "at": 1.2,
+          "until": 2.2,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "sur les appareils",
+            "compatibles"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_focus_fr",
+      "duration_s": 2.0,
+      "start_s": 0.0,
+      "crop": [
+        0.215,
+        0.46,
+        0.795,
+        0.94
+      ],
+      "push_in": 0.05,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "Tu pries, tu appuies sur « J’ai prié »",
+          "at": 0.0,
+          "until": 2.0,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Tu pries, tu",
+            "appuies sur « J’ai",
+            "prié »"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_insights_fr",
+      "duration_s": 1.8,
+      "start_s": 0.0,
+      "crop": [
+        0.215,
+        0.36,
+        0.795,
+        0.84
+      ],
+      "push_in": 0.04,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "Ta dernière prière, notée dans ton calendrier",
+          "at": 0.0,
+          "until": 1.8,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Ta dernière prière,",
+            "notée dans ton",
+            "calendrier"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_room_fr",
+      "duration_s": 1.6,
+      "start_s": 0.0,
+      "crop": [
+        0.215,
+        0.4,
+        0.795,
+        0.88
+      ],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "Maintenant, tu peux dormir. Le chat aussi.",
+          "at": 0.0,
+          "until": 1.6,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Maintenant, tu",
+            "peux dormir. Le",
+            "chat aussi."
+          ]
+        }
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "MishMish",
+    "store_line": "Abonnement Pro facultatif\nApp Store et Google Play",
+    "url_line": "Lien dans la bio",
+    "duration": 2.0
+  },
+  "site_url": "https://kokolabs-dev.github.io/media/mishmish/mm-fr-r12-f1-pov-003.mp4",
+  "fonts": [
+    "NotoSans-Bold.ttf"
+  ]
+}

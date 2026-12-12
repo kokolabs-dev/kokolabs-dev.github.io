@@ -1,0 +1,50 @@
+{
+  "schema": 3,
+  "kind": "carousel",
+  "variant": "before-after",
+  "app": "mishmish",
+  "id": "mm-fr-r12-f2-before-after-001",
+  "lang": "fr",
+  "format": "F2 before/after photo",
+  "arabic_font": "sans",
+  "notes": "prop:mm:content-fr-r12-posts:2026-12-12. TikTok photo mode ONLY, no Instagram (carousels got 1-7 IG views, readout 11 Dec; r11 record). F2 before/after = 2 slides (render3 variant 'before-after'), the format of cs ba-015 which had the best TikTok completion of the week (9%, research__content-posted-2026-12-12.md). Real customer question as the 'before': at the end of the day, «Attends… j’ai prié Asr ?»; 'after': each prayer noted, the calendar keeps track. Schema copied from the r11 carousel (slides with asset/crop/text/sub/caption_style). SLIDE 1 stock: Pixabay photo 2181916 (empty conference room, daylight), already vetted and used in mm-ar-r6-f3-workday-7ideas-001: page read 11 Dec 2026 by that session (uploaded 28 Mar 2017, Canon EOS 5D Mark III, no AI label), the 1280 px file looked at: empty table, black chairs, three windows onto brick buildings, plant and white cabinet on the right; no people, no logos, no readable signs. No crop given = render3 centre crop to 9:16 (the same centre crop r6 slide 2 uses). This session could not view images. SLIDE 2 app: live FR App Store screenshot 06-insights of MishMish 1.0.20 ('Tes sept derniers jours', '27 prières enregistrées', September 2026 calendar, demo data; itunes lookup id 6788795610 country=fr, read 12 Dec 2026), r11 crop [0.215,0.36,0.795,0.84]. 01-prayer-times NOT used. No prayer time printed. REVIEW CHECKS: (1) slide 1 is upscaled ~2.25x from 1280x853: check softness; (2) slide 1 shows no person, logo or readable sign after the centre crop; (3) slide 2: no status bar, store headline or phone bezel; the calendar visible below the band; (4) slide 1 must read as 'end of a work/class day', not as empty scenery: if the reviewer judges it too empty, the fallback is slide 1 on 02-focus lower crop [0.215,0.46,0.795,0.94] with the same text. Gate before posting: render + contact-sheet PASS + ChatGPT pre-posting score >= 8/10. ai_media false. lang-check: tested 12 Dec 2026 against api.languagetool.org fr-BE with the exact strings: blocking hits only MishMish and adhan (allowlisted).",
+  "assets": {
+    "office_meeting_room": {
+      "type": "image",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/photo/2017/03/28/12/06/chairs-2181916_1280.jpg",
+      "page_url": "https://pixabay.com/photos/chairs-empty-office-room-table-2181916/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "title": "Modern conference room (Chairs, Empty, Office, Room, Table)",
+      "author": "Pexels",
+      "notes": "Vetted by mm-ar-r6-f3-workday-7ideas-001 (page and file looked at 11 Dec 2026: no people, no logos, no readable signs, no AI label). Reused unchanged."
+    },
+    "app_insights_fr": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/c6/53/84c65376-e4e6-03d9-6f6e-128d7969345e/MM-baseline-fr-iphone-06-insights.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/fr/app/id6788795610",
+      "title": "MishMish FR App Store screenshot 06 (insights, demo data)"
+    }
+  },
+  "slides": [
+    {"asset": "office_meeting_room", "caption_style": "outline",
+     "text": "Avant : « Attends… j’ai prié Asr ? »",
+     "sub": "La journée passe, et tu ne sais plus"},
+    {"asset": "app_insights_fr", "crop": [0.215, 0.36, 0.795, 0.84], "caption_style": "band",
+     "text": "Après : chaque prière notée",
+     "sub": "Un appui sur « J’ai prié », ton calendrier garde la trace"}
+  ],
+  "post_caption": "Toi aussi, le soir, tu te demandes : « Attends… j’ai prié Asr aujourd’hui ? » Entre le boulot, les cours et le téléphone, la journée file.\nAvec MishMish, tu notes chaque prière d’un appui sur « J’ai prié » et tu retrouves ton calendrier et ton historique. Tu reçois aussi une alerte à l’heure de chaque adhan.\nEt toi, c’est quelle prière qui te fait douter le soir ?\nMishMish Pro est un abonnement facultatif, sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
+  "_tracking": {
+    "post_id": "mm-fr-r12-ba01",
+    "ct": "tiktok-mm-fr-r12-3",
+    "strategy": "S-mm-fr-F2-before-after-did-i-pray",
+    "strategy_tags": {"hook": "customer-question", "format": "F2-before-after-2", "language": "fr", "mode": "problem+demo", "angle": "did-i-pray-asr-today", "prayer": "asr", "footage": "stock+app-screen"},
+    "account": {"tiktok": "tiktok:@mishmish548, photo mode (French MishMish account once created and connected in Zernio)", "instagram": "none: carousels die on IG (1-7 views)"},
+    "slot_utc": {"tiktok_photo": "2026-12-18T12:00:00Z", "if_r11_fallback_used": "2026-12-19T12:00:00Z"},
+    "ai_media": false,
+    "gate": "render + contact-sheet review + ChatGPT pre-posting score >= 8/10"
+  }
+}

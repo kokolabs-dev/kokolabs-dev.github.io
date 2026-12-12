@@ -1,0 +1,123 @@
+{
+  "schema": 3,
+  "kind": "video",
+  "app": "mishmish",
+  "id": "mm-fr-r11-f1-pov-001",
+  "lang": "fr",
+  "format": "F1 POV screen-only",
+  "arabic_font": "sans",
+  "notes": "prop:mm:content-fr-first-posts:2026-12-12. First French MishMish post since the mm-fr-001..010 clips were pulled on 8 Dec. Structure of the only MishMish posts above 300 TikTok views (pov-002 and cat-001, 548 each, 9 Dec): the viewer's own moment, the adhan arriving while they scroll, then the app as the answer. Audience of those posts: France 45-48% (research__content-posted-2026-12-11.md). Screen-only POV like mm-ar-r10-f1-dhuhr-lunch-001: no stock footage, because the hand-scroll clip (Pixabay 6945) is still on a no-logos hold. All screens are live FR App Store screenshots of MishMish 1.0.20 (itunes lookup id 6788795610 country=fr, read 12 Dec 2026), looked at full size by this session: 02-focus shows 'C'est l'heure de Dhuhr', subtitle 'Prends ton temps. Tu peux quitter cet écran quand tu le souhaites.', the cat on a prayer mat, 'Temps de concentration 00:00', button 'J'ai prié', 'Appuie longuement pour quitter', 'Découvrir Pro'; 06-insights shows 'Tes sept derniers jours', '27 prières enregistrées' and a September 2026 calendar (demo data); 03-companion-room shows the cat in its room, 'Décorer / Collection / Amis'. The hook names Dhuhr because the screen does. The 00:00 is a focus timer, not a clock; the status bar (9:41, y ~0.33) is above every crop. 01-prayer-times is deliberately NOT used: its demo times (Bruxelles, Fajr 07:00, Dhuhr 14:00, Asr 17:00, Maghrib 20:00, Isha 22:00) are wrong for any real day. Crops (looked at): full [0.215,0.36,0.795,0.84] = inside the tilted phone screen, below the status bar, no store headline (headline ends y ~0.25), ratio 0.556; lower [0.215,0.45,0.795,0.93] = cat, timer and 'J'ai prié' button for shot 4 (bottom stays above the home bar at y ~0.95). REVIEW CHECKS on the contact sheet: (1) no phone bezel at the left edge near the bottom of either crop (the phone is tilted); (2) 'C'est l'heure de Dhuhr' readable above the band in shots 1-3; (3) the 'J'ai prié' button visible below the band in shot 4, since the caption names it; (4) in shot 6 the cat is below the band. Gate before posting: render + contact-sheet review + ChatGPT pre-posting score >= 8/10 (CHATGPT_REQUEST.md of this task). ai_media false: no generated pixel.",
+  "assets": {
+    "app_focus_fr": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/03/0e/50030e0e-b684-e17d-5de7-4800565d99de/MM-baseline-fr-iphone-02-focus.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/fr/app/id6788795610",
+      "title": "MishMish FR App Store screenshot 02 (focus screen, demo data)"
+    },
+    "app_insights_fr": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/c6/53/84c65376-e4e6-03d9-6f6e-128d7969345e/MM-baseline-fr-iphone-06-insights.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/fr/app/id6788795610",
+      "title": "MishMish FR App Store screenshot 06 (insights, demo data)"
+    },
+    "app_room_fr": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/8b/f4/5d8bf444-295d-03be-b09b-9e408a0e3757/MM-baseline-fr-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/fr/app/id6788795610",
+      "title": "MishMish FR App Store screenshot 03 (companion room)"
+    }
+  },
+  "shots": [
+    {
+      "asset": "app_focus_fr",
+      "duration": 2.4,
+      "crop": [0.215, 0.36, 0.795, 0.84],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        {"text": "L’adhan de Dhuhr tombe… et tu scrolles encore", "at": 0.0, "until": 2.4, "pop": "words"}
+      ]
+    },
+    {
+      "asset": "app_focus_fr",
+      "duration": 2.4,
+      "crop": [0.215, 0.36, 0.795, 0.84],
+      "push_in": 0.08,
+      "caption_style": "band",
+      "captions": [
+        {"text": "Une alerte à l’heure de l’adhan", "at": 0.0, "until": 1.2},
+        {"text": "Un écran calme pour ta prière", "at": 1.2, "until": 2.4}
+      ]
+    },
+    {
+      "asset": "app_focus_fr",
+      "duration": 2.2,
+      "crop": [0.215, 0.36, 0.795, 0.84],
+      "push_in": 0.10,
+      "caption_style": "band",
+      "captions": [
+        {"text": "Tu peux bloquer les applis de ton choix", "at": 0.0, "until": 1.3},
+        {"text": "sur les appareils compatibles", "at": 1.3, "until": 2.2}
+      ]
+    },
+    {
+      "asset": "app_focus_fr",
+      "duration": 2.0,
+      "crop": [0.215, 0.45, 0.795, 0.93],
+      "push_in": 0.05,
+      "caption_style": "band",
+      "captions": [
+        {"text": "Tu pries, puis tu appuies sur « J’ai prié »", "at": 0.0, "until": 2.0}
+      ]
+    },
+    {
+      "asset": "app_insights_fr",
+      "duration": 1.8,
+      "crop": [0.215, 0.36, 0.795, 0.84],
+      "push_in": 0.04,
+      "caption_style": "band",
+      "captions": [
+        {"text": "Ta prière s’ajoute à ton calendrier", "at": 0.0, "until": 1.8}
+      ]
+    },
+    {
+      "asset": "app_room_fr",
+      "duration": 1.8,
+      "crop": [0.215, 0.36, 0.795, 0.84],
+      "push_in": 0.04,
+      "caption_style": "band",
+      "captions": [
+        {"text": "Et un petit chat à tes côtés", "at": 0.0, "until": 1.8}
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "MishMish",
+    "store_line": "Abonnement Pro facultatif\nApp Store et Google Play",
+    "url_line": "Lien dans la bio",
+    "duration": 2.0
+  },
+  "sound": {
+    "source": "pixabay",
+    "url": "https://cdn.pixabay.com/download/audio/2024/05/31/audio_dfcc64f061.mp3?filename=andrewfai-vocal-mmms-213611.mp3",
+    "page_url": "https://pixabay.com/music/vocal-vocal-mmms-213611/",
+    "licence_url": "https://pixabay.com/service/license-summary/",
+    "title": "Vocal Mmms",
+    "author": "andrewfai",
+    "start": 30.0,
+    "notes": "Page read 12 Dec 2026: 'Free for use under the Pixabay Content License', 3:37, published 3 Jun 2024, mood Relaxing / Hopeful, no AI label, no Content ID note. Same file as r9/r10 (download URL taken from those storyboards); start 30.0 s so the bed differs from r9 (5.0) and r10 (60.0). Not heard by this session: the reviewer listens once."
+  },
+  "post_caption": "L’adhan de Dhuhr tombe et toi, tu scrolles « encore deux minutes »…\nAvec MishMish : une alerte à l’heure de chaque adhan, un écran calme pour te concentrer sur ta prière et, sur les appareils compatibles, le blocage des applis de ton choix. Tu notes ta prière et tu la retrouves dans ton calendrier.\nEt toi, c’est quelle prière qui te file entre les doigts ?\nMishMish Pro est un abonnement facultatif, sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
+  "_tracking": {
+    "post_id": "mm-fr-r11-pov01",
+    "strategy": "S-mm-fr-F1-pov-adhan-scroll",
+    "strategy_tags": {"hook": "pov-own-moment", "format": "F1-screen-only", "language": "fr", "mode": "story+demo", "angle": "adhan-while-scrolling", "prayer": "dhuhr", "footage": "app-screens-only"},
+    "account": {"tiktok": "French MishMish account once created and connected in Zernio; until then tiktok:@mishmish548", "instagram": "French MishMish IG once connected; until then instagram:@mishmishprayer"},
+    "slot_utc": {"tiktok": "2026-12-15T19:30:00Z", "instagram_reel": "2026-12-15T20:00:00Z", "fallback": "2026-12-17 same times"},
+    "ai_media": false,
+    "gate": "render + contact-sheet review + ChatGPT pre-posting score >= 8/10"
+  }
+}

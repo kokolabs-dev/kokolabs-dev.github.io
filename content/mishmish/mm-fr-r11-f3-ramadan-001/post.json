@@ -1,0 +1,66 @@
+{
+  "id": "mm-fr-r11-f3-ramadan-001",
+  "post_id": "mm-fr-r11-ramadan01",
+  "app": "mishmish",
+  "lang": "fr",
+  "market": "FR (Paris times; caption sends other cities to their mosque)",
+  "strategy_tag": "S-mm-fr-F3-ramadan-countdown",
+  "strategy_tags": {"hook": "countdown-number", "format": "F3-story-10", "language": "fr", "mode": "utility+demo", "angle": "ramadan-2027-shour-ftour-times"},
+  "status": "WRITTEN, NOT RENDERED, NOT REVIEWED. Do not post or schedule until render3 has produced the 10 slides, the contact-sheet review writes PASS (checks 1-4 in storyboard notes) and ChatGPT scores it >= 8/10, including the shour wording (CHATGPT_REQUEST.md Q3).",
+  "kind": "carousel",
+  "slides_dir": "media/mishmish/mm-fr-r11-f3-ramadan-001/",
+  "ai_media": false,
+  "ai_media_basis": "no generated pixel: live FR App Store screenshots (03, 06, 04, 02) + Pixabay photo 3434857 (Nikon D610, 2018) + Pixabay video 31549 (2020), neither labelled AI-generated on its page (read 12 Dec 2026)",
+  "caption": "Ramadan 2027 commence dans environ 8 semaines : début attendu le lundi 8 février, à confirmer avec le croissant.\nÀ Paris, le ftour tombe à 17h59 le premier jour et vers 18h45 à la fin du mois. Pour le shour, tout dépend du calendrier de ta mosquée : le premier jour, Fajr est à 6h24 avec un calcul à 18° et à 7h00 avec le calcul UOIF (12°). Suis toujours l’horaire de ta mosquée.\nEnregistre ce post et dis-nous en commentaire quel calendrier suit ta mosquée.\nDans MishMish : les horaires de prière pour ton lieu et la méthode de ton choix, une alerte à chaque adhan, tes adhkar avec compteur, le suivi de tes prières et un écran calme pour prier (blocage d’applis sur les appareils compatibles).\nMishMish Pro est un abonnement facultatif, sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
+  "hashtags": ["#ramadan2027", "#ramadan", "#shour", "#ftour", "#musulman"],
+  "hashtags_note": "Separate line after the caption (or first comment), so the caption text ends with « Lien de téléchargement dans la bio ».",
+  "hook_variants": [
+    {"id": "H1", "text": "Ramadan 2027 dans environ 8 semaines", "status": "in the storyboard (slide 1)"},
+    {"id": "H2", "text": "Tes horaires de shour et ftour 2027", "status": "alternative"},
+    {"id": "H3", "text": "1er jour du Ramadan : ftour à 17h59", "status": "alternative (number-first, Paris)"}
+  ],
+  "suggested_slot": {
+    "tiktok_photo_utc": "2026-12-16T12:00:00Z",
+    "local": "Wed 16 Dec 2026, 13:00 Paris (lunch scroll)",
+    "why": "54 days before 8 Feb = 'environ 8 semaines'; keeps the evening slot of 15 Dec for the video",
+    "fallback_utc": "Fri 18 Dec 2026 12:00 (after 19 Dec: change slide 1 and caption to 'environ 7 semaines')"
+  },
+  "posts": [
+    {"platform": "tiktok_photo", "account": "French MishMish TikTok once created and connected in Zernio; until then tiktok:@mishmish548", "scheduled_utc": "2026-12-16T12:00:00Z"}
+  ],
+  "not_posted_on": {"instagram": "carousels got 1-7 views there (readout 11 Dec)", "youtube_shorts": "n/a (photo carousel)"},
+  "sound": "TikTok photo mode needs a sound: upload the Pixabay 'Vocal Mmms' bed (andrewfai, https://pixabay.com/music/vocal-vocal-mmms-213611/, licence https://pixabay.com/service/license-summary/) if Zernio accepts a track; otherwise post without library music (owner rule).",
+  "times_source": {
+    "api": "https://api.aladhan.com/v1/timingsByCity/<DD-MM-YYYY>?city=Paris&country=France&method=<12|3>, read 12 Dec 2026",
+    "2027-02-08": {"hijri": "1 Ramadan 1448 (HJCoSA)", "uoif_12": {"imsak": "06:50", "fajr": "07:00", "maghrib": "17:59"}, "mwl_18": {"imsak": "06:14", "fajr": "06:24", "maghrib": "17:59"}},
+    "2027-03-08": {"hijri": "29 Ramadan 1448", "uoif_12": {"imsak": "06:01", "fajr": "06:11", "maghrib": "18:45"}, "mwl_18": {"imsak": "05:24", "fajr": "05:34", "maghrib": "18:45"}},
+    "2027-03-09": {"hijri": "1 Shawwal 1448 (Eid al-Fitr in that calendar)", "uoif_12": {"fajr": "06:09", "maghrib": "18:46"}},
+    "start_date_basis": "PROTOCOL Focus: expected Monday 8 Feb 2027, subject to moon sighting"
+  },
+  "truth_check": {
+    "times": "general calendar facts, not app claims; both Fajr methods shown; slide 3/5 subs and caption send the viewer to their mosque, as the FR listing l.23b does («vérifie-les auprès de ta mosquée de confiance»)",
+    "start_date": "«Début attendu … selon le croissant» = expected, not announced",
+    "insights": "«Note tes prières … Ton calendrier et ton historique» = l.6b «note tes prières et retrouve ton calendrier et ton historique»",
+    "adhkar": "«Tes adhkar, avec un compteur» / «Texte arabe et références» = l.12a «avec le texte arabe, les références et un compteur de répétitions»; «à ton rythme» = 04-adhkar screenshot subtitle «Lis et avance à ton rythme»",
+    "focus": "«Un écran calme pour ta prière» = l.9a",
+    "lock": "«Et le blocage d’applis sur les appareils compatibles» = l.9a-9b",
+    "location_method": "caption «pour ton lieu et la méthode de ton choix» = l.6a «horaires calculés pour le lieu et la méthode de ton choix»",
+    "alert": "caption «une alerte à chaque adhan» = l.3b",
+    "pro": "slide 10 «MishMish Pro : abonnement facultatif»; caption = l.25a",
+    "free": "no «gratuit» / «free» anywhere",
+    "testimonials": "none"
+  },
+  "tracking": {
+    "tiktok": {
+      "app_store": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=tiktok-mm-fr-r11-f3-ramadan-001&mt=8",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dtiktok%26utm_medium%3Dsocial%26utm_campaign%3Dmm-fr-r11-f3-ramadan-001"
+    },
+    "note": "r9/r10 link convention. MM_PT_PLACEHOLDER = App Store provider token, not in data/. Bio / pinned comment only."
+  },
+  "decision_rule": {
+    "baseline": "MishMish TikTok photo-mode carousels so far: 70 views (r3 log carousel); median video ~73",
+    "readout": "TikTok at 7 days (23 Dec): views, saves, comments naming a mosque or a city",
+    "expand": ">= 200 views or >= 10 saves: make city versions (Lyon, Marseille, Bruxelles) and a 'J-30' update in early January",
+    "stop": "~70 views and 0 saves: countdown carousels don't work in French either; move the Ramadan angle into POV videos"
+  }
+}

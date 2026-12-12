@@ -1,0 +1,103 @@
+{
+  "schema": 3,
+  "kind": "carousel",
+  "variant": "story",
+  "app": "mishmish",
+  "id": "mm-fr-r11-f3-ramadan-001",
+  "lang": "fr",
+  "format": "F3 story carousel, Ramadan countdown",
+  "arabic_font": "sans",
+  "notes": "prop:mm:content-fr-first-posts:2026-12-12. TikTok photo mode only (IG carousels got 1-7 views, readout 11 Dec). 10 slides, story template: 1 hook, 2 second hook, 3-9 body, 10 app + Pro. TIMES (api.aladhan.com timingsByCity, city=Paris, read 12 Dec 2026): 8 Feb 2027 (1 Ramadan 1448, HJCoSA) method 12 UOIF (Fajr/Isha 12°) Fajr 07:00, Maghrib 17:59; method 3 Muslim World League (18°) Fajr 06:24, Maghrib 17:59. 8 Mar 2027 (29 Ramadan) UOIF Fajr 06:11, Maghrib 18:45; MWL Fajr 05:34, Maghrib 18:45. 9 Mar 2027 = 1 Shawwal in that calendar. Fajr differs by 36-37 min between the two methods, so the shour slides show BOTH times and send the viewer to their mosque (the live FR listing says the same: 'vérifie-les auprès de ta mosquée de confiance'); one shour time alone could make people eat after their mosque's Fajr. Start date: PROTOCOL 'expected Monday 8 Feb 2027, subject to moon sighting'. Countdown: posting 16 Dec 2026 = 54 days = about 8 weeks; if posted after 19 Dec, change slide 1 to 'environ 7 semaines'. App screens: live FR App Store screenshots, 1.0.20 (itunes lookup id 6788795610 country=fr, 12 Dec 2026), looked at full size: 03-companion-room (cat in its room), 06-insights (7-day log + Sept 2026 calendar, demo), 04-adhkar ('Matin : une sélection d'adhkar', Arabic text, 'Sens', counter '0 sur 3', 'Suivante'; this phone is tilted the other way and sits higher), 02-focus ('C'est l'heure de Dhuhr', cat, 'J'ai prié'). 01-prayer-times NOT used: its demo times (Bruxelles, Maghrib 20:00) would contradict the slides. Stock (looked at): Pixabay 3434857 lantern + tea tray, 1280x854: the lantern's paper panels carry READABLE Arabic newsprint (incl. a politician's name), so only crops without the lantern are used: tea glass [0.55,0,0.925,1] (the crop already rendered and seen on mm-ar-r8 slide 8) and the blue teapot [0.08,0.22,0.30,0.92] (x1 = 384 px stays left of the lantern at ~390 px). Pixabay video 31549 (snowy forest at sunrise, 1920x1080, 18.03 s; frames 4/9/14 s seen on mm-ar-r8 slides 2/3/7: no people, no logos, no text). REVIEW CHECKS: (1) slide 6 teapot crop is upscaled ~3.8x: if it looks soft or any lantern panel text shows at its right edge, change slide 6 to the tea-glass crop; (2) slide 8 (adhkar) the band covers part of the Arabic text and 'Sens'; the counter '0 sur 3' must stay visible below the band, since the slide names it; (3) slide 1 outline text sits on the room's wall, the cat must stay visible below it; (4) no status bar, store headline or phone bezel on slides 1, 7, 8, 9, 10.",
+  "assets": {
+    "app_room_fr": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/8b/f4/5d8bf444-295d-03be-b09b-9e408a0e3757/MM-baseline-fr-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/fr/app/id6788795610",
+      "title": "MishMish FR App Store screenshot 03 (companion room)"
+    },
+    "winter_dawn_stream": {
+      "type": "video",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2020/01/24/31549-387675144_large.mp4",
+      "page_url": "https://pixabay.com/videos/sunrise-winter-forest-river-ice-31549/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "title": "Sunrise, Winter, Forest, River, Ice",
+      "author": "Joe_hackney"
+    },
+    "tea_tray": {
+      "type": "image",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/photo/2018/05/27/22/55/lantern-3434857_1280.jpg",
+      "page_url": "https://pixabay.com/photos/lantern-ramadan-tea-egypt-3434857/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "title": "Lantern, Ramadan, Tea, Egypt (only the crops without the lantern are used)",
+      "author": "Ahmedsaborty"
+    },
+    "app_insights_fr": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/c6/53/84c65376-e4e6-03d9-6f6e-128d7969345e/MM-baseline-fr-iphone-06-insights.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/fr/app/id6788795610",
+      "title": "MishMish FR App Store screenshot 06 (insights, demo data)"
+    },
+    "app_adhkar_fr": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/64/57/15/6457159f-88b1-5485-fffe-b11c689b5c29/MM-baseline-fr-iphone-04-adhkar.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/fr/app/id6788795610",
+      "title": "MishMish FR App Store screenshot 04 (adhkar)"
+    },
+    "app_focus_fr": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/03/0e/50030e0e-b684-e17d-5de7-4800565d99de/MM-baseline-fr-iphone-02-focus.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/fr/app/id6788795610",
+      "title": "MishMish FR App Store screenshot 02 (focus screen)"
+    }
+  },
+  "slides": [
+    {"asset": "app_room_fr", "crop": [0.215, 0.36, 0.795, 0.84], "caption_style": "outline",
+     "text": "Ramadan 2027 dans environ 8 semaines",
+     "sub": "Début attendu le lundi 8 février, selon le croissant"},
+    {"asset": "winter_dawn_stream", "at": 4.0, "caption_style": "outline",
+     "text": "Shour et ftour à Paris : les horaires",
+     "sub": "Enregistre ce post pour le retrouver pendant le mois"},
+    {"asset": "winter_dawn_stream", "at": 9.0, "caption_style": "outline",
+     "text": "Jour 1 : shour jusqu’à 6h24 ou 7h00",
+     "sub": "Selon ta mosquée : calcul à 18° ou 12°"},
+    {"asset": "tea_tray", "crop": [0.55, 0.0, 0.925, 1.0], "caption_style": "outline",
+     "text": "Jour 1 : ftour à 17h59",
+     "sub": "Lundi 8 février, heure du Maghrib à Paris"},
+    {"asset": "winter_dawn_stream", "at": 14.0, "caption_style": "outline",
+     "text": "Fin du mois : shour jusqu’à 5h34 ou 6h11",
+     "sub": "Lundi 8 mars, calcul à 18° ou 12°"},
+    {"asset": "tea_tray", "crop": [0.08, 0.22, 0.30, 0.92], "caption_style": "outline",
+     "text": "Fin du mois : ftour à 18h45",
+     "sub": "46 minutes plus tard qu’au jour 1"},
+    {"asset": "app_insights_fr", "crop": [0.215, 0.36, 0.795, 0.84], "caption_style": "band",
+     "text": "Note tes prières pendant tout le mois",
+     "sub": "Ton calendrier et ton historique dans MishMish"},
+    {"asset": "app_adhkar_fr", "crop": [0.215, 0.43, 0.795, 0.93], "caption_style": "band",
+     "text": "Tes adhkar, avec un compteur",
+     "sub": "Texte arabe et références, à ton rythme"},
+    {"asset": "app_focus_fr", "crop": [0.215, 0.36, 0.795, 0.84], "caption_style": "band",
+     "text": "Un écran calme pour ta prière",
+     "sub": "Et le blocage d’applis sur les appareils compatibles"},
+    {"asset": "app_room_fr", "crop": [0.215, 0.40, 0.795, 0.88], "caption_style": "band",
+     "text": "Prépare ton Ramadan avec MishMish",
+     "sub": "MishMish Pro : abonnement facultatif"}
+  ],
+  "post_caption": "Ramadan 2027 commence dans environ 8 semaines : début attendu le lundi 8 février, à confirmer avec le croissant.\nÀ Paris, le ftour tombe à 17h59 le premier jour et vers 18h45 à la fin du mois. Pour le shour, tout dépend du calendrier de ta mosquée : le premier jour, Fajr est à 6h24 avec un calcul à 18° et à 7h00 avec le calcul UOIF (12°). Suis toujours l’horaire de ta mosquée.\nEnregistre ce post et dis-nous en commentaire quel calendrier suit ta mosquée.\nDans MishMish : les horaires de prière pour ton lieu et la méthode de ton choix, une alerte à chaque adhan, tes adhkar avec compteur, le suivi de tes prières et un écran calme pour prier (blocage d’applis sur les appareils compatibles).\nMishMish Pro est un abonnement facultatif, sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
+  "_tracking": {
+    "post_id": "mm-fr-r11-ramadan01",
+    "strategy": "S-mm-fr-F3-ramadan-countdown",
+    "strategy_tags": {"hook": "countdown-number", "format": "F3-story-10", "language": "fr", "mode": "utility+demo", "angle": "ramadan-2027-shour-ftour-times"},
+    "account": {"tiktok": "French MishMish account once created and connected in Zernio (photo mode); until then tiktok:@mishmish548", "instagram": "none: carousels die on IG (1-7 views)"},
+    "slot_utc": {"tiktok_photo": "2026-12-16T12:00:00Z", "fallback": "2026-12-18T12:00:00Z (after 19 Dec: slide 1 and caption say 'environ 7 semaines')"},
+    "ai_media": false,
+    "gate": "render + contact-sheet review (incl. slide 6 sharpness) + ChatGPT pre-posting score >= 8/10"
+  }
+}

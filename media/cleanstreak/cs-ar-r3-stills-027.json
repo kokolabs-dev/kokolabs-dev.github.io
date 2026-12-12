@@ -5,11 +5,11 @@
   "lang": "ar",
   "format": "F2",
   "storyboard": "content/cleanstreak/cs-ar-r3-stills-027/storyboard3.json",
-  "storyboard_sha256": "13ad93b61389cc7c9cebb7af4144e7348307ad7b025fc3e85907c27e33c4ac5d",
+  "storyboard_sha256": "fc069a79fcc57772bc11766dee42cb0bd9cf7d2a9139661ee05485bac96de380",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-12T12:08:44Z",
-  "rendered_from_branch": "operator/content-cs-ar-r3-024-027",
+  "rendered_at_utc": "2026-12-12T16:18:00Z",
+  "rendered_from_branch": "operator/content-cs-ar-r3-022-023",
   "assets": [
     {
       "name": "crescent",
@@ -42,7 +42,7 @@
       "duration_s": null
     }
   ],
-  "post_caption": "إعلان | الأسبوع الأول بدون سيجارة… الليل فيه أطول من النهار. أي ليلة كانت الأصعب عليك؟ اكتبها في التعليقات، وأجمل ردّ يكون الجزء ٣. في CleanStreak العدّاد يحسب كل يوم تكمله. التطبيق يتطلّب اشتراكًا، وهو ليس علاجًا طبيًا.",
+  "post_caption": "إعلان | الأسبوع الأول بدون سيجارة… الليل فيه أطول من النهار. أي ليلة كانت الأصعب عليك؟ اكتبها في التعليقات، وأجمل ردّ يكون الجزء ٣. في CleanStreak العدّاد يحسب كل يوم تكمله. الشاشة بيانات تجريبية من صفحة التطبيق في المتجر. التطبيق يتطلّب اشتراكًا، وهو ليس علاجًا طبيًا.",
   "contact_sheet": "cleanstreak-cs-ar-r3-stills-027.contact.png",
   "_tracking": {
     "tiktok": "https://apps.apple.com/sa/app/id6759622418?ct=tiktok-cs-ar-r3-stills-027&mt=8",
@@ -88,17 +88,18 @@
         0.892
       ],
       "caption_style": "band",
-      "text": "وكل ليلة تتجاوزها تُحسب لك",
-      "sub": "CleanStreak\nيتطلّب اشتراكًا، ليس علاجًا طبيًا",
+      "text": "وكل ليلة تتجاوزها تُحسب لك\nCleanStreak",
+      "sub": "بيانات تجريبية\nيتطلّب اشتراكًا، ليس علاجًا طبيًا",
       "px": 96,
       "lines": [
         "وكل ليلة تتجاوزها",
-        "تُحسب لك"
+        "تُحسب لك",
+        "CleanStreak"
       ],
       "sub_layout": {
         "px": 56,
         "lines": [
-          "CleanStreak",
+          "بيانات تجريبية",
           "يتطلّب اشتراكًا، ليس علاجًا طبيًا"
         ]
       }

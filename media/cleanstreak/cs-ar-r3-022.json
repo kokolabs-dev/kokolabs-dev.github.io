@@ -5,10 +5,10 @@
   "lang": "ar-SA",
   "format": "F1",
   "storyboard": "content/cleanstreak/cs-ar-r3-022/storyboard3.json",
-  "storyboard_sha256": "e24894edead20c3b5090e281e17a2efbb962ddb5a9b0926804139b68a85fe605",
+  "storyboard_sha256": "6a31f5b0fd3b3849e8f095d34ed69fe616d47406e71956d6836963dae33dc8db",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-12T12:25:20Z",
+  "rendered_at_utc": "2026-12-12T16:16:05Z",
   "rendered_from_branch": "operator/content-cs-ar-r3-022-023",
   "assets": [
     {
@@ -66,7 +66,7 @@
       "page_url": "https://apps.apple.com/sa/app/id6759622418",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "64fbca89ba097a54a203955b0d6a537a43c66d41f1bb192724e7b78f5ab296dd",
+      "sha256": "ea2e9f139d66e8b021df0d56996dc625bfe94f1c48e597a83dc881ef19c90687",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -81,7 +81,7 @@
       "page_url": "https://apps.apple.com/sa/app/id6759622418",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "7cd13ac101af957e394b556fdb2b47124ad6be59ca5896a1d3fc720560723863",
+      "sha256": "09cca551a91a759c8bc03773fde81f96c5b9f836931403c0a4b76112701f22c3",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -102,7 +102,7 @@
     "duration_s": 13.2,
     "video_codec": "h264",
     "audio_codec": "aac",
-    "size_bytes": 3391494,
+    "size_bytes": 3362621,
     "crf": 20,
     "integrated_lufs": -14.0
   },
@@ -185,14 +185,15 @@
       "caption_style": "band",
       "captions": [
         {
-          "text": "١ يشوف كم يوم صار له",
+          "text": "١ يشوف كم يوم صار له\nبيانات تجريبية",
           "at": 0.0,
           "until": 2.4,
           "pop": "none",
           "px": 92,
           "lines": [
             "١ يشوف كم يوم صار",
-            "له"
+            "له",
+            "بيانات تجريبية"
           ]
         }
       ]

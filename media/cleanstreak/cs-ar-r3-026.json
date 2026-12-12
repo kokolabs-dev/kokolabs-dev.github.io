@@ -5,11 +5,11 @@
   "lang": "ar",
   "format": "F1",
   "storyboard": "content/cleanstreak/cs-ar-r3-026/storyboard3.json",
-  "storyboard_sha256": "4d98da381466b55fbc474d0289a673d155507aea970834094b352ea52a3979df",
+  "storyboard_sha256": "f11634af808ca00288825928dd6a2583f5eb0fbfcf359d63c35c7fb0392620ae",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-12T12:08:01Z",
-  "rendered_from_branch": "operator/content-cs-ar-r3-024-027",
+  "rendered_at_utc": "2026-12-12T16:17:16Z",
+  "rendered_from_branch": "operator/content-cs-ar-r3-022-023",
   "assets": [
     {
       "name": "hand_typing",
@@ -72,7 +72,7 @@
       "duration_s": null
     }
   ],
-  "post_caption": "إعلان | الساعة ٢ ليلًا، والرسالة جاهزة… من جرّبها يعرف هذه اللحظة. قبل أن ترسلها، افتح تمرين اليوم في CleanStreak وخلّ العدّاد يكمل. التطبيق يتطلّب اشتراكًا، وهو ليس علاجًا طبيًا. الجزء ١ من «لحظات الرغبة»: ما الذي تكتبه لنفسك بدلها؟",
+  "post_caption": "إعلان | الساعة ٢ ليلًا، والرسالة جاهزة… من جرّبها يعرف هذه اللحظة. قبل أن ترسلها، افتح تمرين اليوم في CleanStreak وخلّ العدّاد يكمل. الشاشات بيانات تجريبية من صفحة التطبيق في المتجر. التطبيق يتطلّب اشتراكًا، وهو ليس علاجًا طبيًا. الجزء ١ من «لحظات الرغبة»: ما الذي تكتبه لنفسك بدلها؟",
   "contact_sheet": "cleanstreak-cs-ar-r3-026.contact.png",
   "_tracking": {
     "tiktok": "https://apps.apple.com/sa/app/id6759622418?ct=tiktok-cs-ar-r3-026&mt=8",
@@ -86,7 +86,7 @@
     "duration_s": 13.4,
     "video_codec": "h264",
     "audio_codec": "aac",
-    "size_bytes": 3822033,
+    "size_bytes": 3791794,
     "crf": 20,
     "integrated_lufs": -14.0
   },
@@ -180,14 +180,15 @@
       "caption_style": "band",
       "captions": [
         {
-          "text": "افتح تمرين اليوم بدلًا منها",
+          "text": "افتح تمرين اليوم بدلًا منها\nبيانات تجريبية",
           "at": 0.0,
           "until": 2.6,
           "pop": "none",
           "px": 92,
           "lines": [
             "افتح تمرين اليوم بدلًا",
-            "منها"
+            "منها",
+            "بيانات تجريبية"
           ]
         }
       ]
@@ -206,14 +207,15 @@
       "caption_style": "band",
       "captions": [
         {
-          "text": "وعدّادك يكمل، يومًا بعد يوم",
+          "text": "وعدّادك يكمل، يومًا بعد يوم\nبيانات تجريبية",
           "at": 0.0,
           "until": 2.4,
           "pop": "none",
           "px": 92,
           "lines": [
             "وعدّادك يكمل، يومًا",
-            "بعد يوم"
+            "بعد يوم",
+            "بيانات تجريبية"
           ]
         }
       ]

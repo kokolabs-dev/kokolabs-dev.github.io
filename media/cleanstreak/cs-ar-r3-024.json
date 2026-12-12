@@ -5,11 +5,11 @@
   "lang": "ar",
   "format": "F4",
   "storyboard": "content/cleanstreak/cs-ar-r3-024/storyboard3.json",
-  "storyboard_sha256": "988841060d83cd52e0990b57015577e7dffc5b69377a5cc5378b2d85cf7f391d",
+  "storyboard_sha256": "3dd81f6785ef6050ad8c4e206267facbf2500d17937c073069b35c7447f3f0e0",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-12T12:07:23Z",
-  "rendered_from_branch": "operator/content-cs-ar-r3-024-027",
+  "rendered_at_utc": "2026-12-12T16:16:38Z",
+  "rendered_from_branch": "operator/content-cs-ar-r3-022-023",
   "assets": [
     {
       "name": "tea_pour",
@@ -72,7 +72,7 @@
       "duration_s": null
     }
   ],
-  "post_caption": "إعلان\nبعد الأكل بالذات؟ هل هذا أصعب وقت عندك؟\nCleanStreak يحسب أيامك من يوم توقفت، وفيه تمرين يومي تجرّبه حين تأتي الرغبة.\nالشاشات بيانات تجريبية. التطبيق يتطلب اشتراكًا عبر App Store، وليس علاجًا طبيًا.\nمتى تأتيك الرغبة أنت؟ اكتبها في التعليقات، والجزء الثاني غدًا.\n#ترك_التدخين #الإقلاع_عن_التدخين #بدون_دخان #بعد_الأكل",
+  "post_caption": "إعلان\nبعد الأكل بالذات؟ هل هذا أصعب وقت عندك؟\nCleanStreak يحسب أيامك من يوم توقفت، وفيه تمرين يومي تجرّبه حين تأتي الرغبة.\nالشاشات بيانات تجريبية. التطبيق يتطلب اشتراكًا عبر App Store، وليس علاجًا طبيًا.\nمتى تأتيك الرغبة أنت؟ اكتبها في التعليقات.\n#ترك_التدخين #الإقلاع_عن_التدخين #بدون_دخان #بعد_الأكل",
   "contact_sheet": "cleanstreak-cs-ar-r3-024.contact.png",
   "_tracking": {
     "tiktok": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-ar-r3-024&mt=8",
@@ -85,7 +85,7 @@
     "duration_s": 14.4,
     "video_codec": "h264",
     "audio_codec": "aac",
-    "size_bytes": 3841574,
+    "size_bytes": 3840898,
     "crf": 20,
     "integrated_lufs": -13.9
   },
@@ -179,14 +179,15 @@
       "caption_style": "band",
       "captions": [
         {
-          "text": "جرّب تمرين اليوم\nبعد الوجبة مباشرة",
+          "text": "جرّب تمرين اليوم\nبعد الوجبة مباشرة\nبيانات تجريبية",
           "at": 0.0,
           "until": 2.6,
           "pop": "none",
           "px": 92,
           "lines": [
             "جرّب تمرين اليوم",
-            "بعد الوجبة مباشرة"
+            "بعد الوجبة مباشرة",
+            "بيانات تجريبية"
           ]
         }
       ]

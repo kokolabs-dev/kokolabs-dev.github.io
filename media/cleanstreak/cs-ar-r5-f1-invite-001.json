@@ -1,0 +1,235 @@
+{
+  "app": "cleanstreak",
+  "id": "cs-ar-r5-f1-invite-001",
+  "kind": "video",
+  "lang": "ar-SA",
+  "format": "F1",
+  "storyboard": "content/cleanstreak/cs-ar-r5-f1-invite-001/storyboard3.json",
+  "storyboard_sha256": "045670016e26352bf120f88fb7223bf2a3c535e2d6da76cf97a3cca4be911b05",
+  "renderer": "render3.py",
+  "renderer_version": "3.0",
+  "rendered_at_utc": "2026-12-13T11:26:40Z",
+  "rendered_from_branch": "operator/content-cs-ar-r5-invite-newyear",
+  "assets": [
+    {
+      "name": "city_night",
+      "type": "video",
+      "source": "pixabay",
+      "title": "Nighttime cityscape with illuminated skyscrapers",
+      "author": "Life-Of-Vids",
+      "url": "https://cdn.pixabay.com/video/2016/05/12/3134-166335905_large.mp4",
+      "page_url": "https://pixabay.com/videos/city-night-cityscape-skyline-3134/",
+      "licence": "Pixabay Content License",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "sha256": "9080c4bc0508c92124c07b0e3ab7e4da18be7325e6555344da8dda0d9332f2f6",
+      "width": 1920,
+      "height": 1080,
+      "duration_s": 54.054
+    },
+    {
+      "name": "counter",
+      "type": "image",
+      "source": "app",
+      "title": "CleanStreak ar-SA App Store screenshot 01 (progress counter, demo data)",
+      "author": "CleanStreak",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/ab/95/8dab9504-1169-fe51-2893-7a893eee8051/2026-11-16-ar-SA-01-progress.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "2df1a08b9bc9f545a2dc4c74ec89b7dc524609e7aa3691867466127028237d52",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "workbook",
+      "type": "image",
+      "source": "app",
+      "title": "CleanStreak ar-SA App Store screenshot 07 (daily exercises, demo data)",
+      "author": "CleanStreak",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/b0/9a/38b09a9b-ad45-e893-c816-a35dfda84a50/2026-11-16-ar-SA-07-daily-workbook.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "7cd13ac101af957e394b556fdb2b47124ad6be59ca5896a1d3fc720560723863",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    }
+  ],
+  "post_caption": "الشباب يقولون تعال الاستراحة، والكل هناك يدخّن.\nتروح ولا تعتذر؟\n\nإذا رحت، خلّ عدّادك قريب منك. CleanStreak يحسب لك الأيام من يوم وقفت، وفيه تمرين يومي لما تضيق عليك.\n\nالشاشات من صفحة التطبيق ببيانات تجريبية. يتطلّب اشتراكًا على آب ستور، وليس علاجًا طبيًا.\n\nوأنت، وش تسوي؟ اكتبها بالتعليقات.\n\n#ترك_التدخين #الإقلاع_عن_التدخين #بدون_دخان #السعودية",
+  "contact_sheet": "cleanstreak-cs-ar-r5-f1-invite-001.contact.png",
+  "_tracking": {
+    "tiktok": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-ar-r5-invite&mt=8",
+    "instagram": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=ig-cs-ar-r5-invite&mt=8"
+  },
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_s": 11.6,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "size_bytes": 3343694,
+    "crf": 20,
+    "integrated_lufs": -13.8
+  },
+  "sound": {
+    "source": "wikimedia-cc0",
+    "title": "bee-hive-pad-master (100 Ambient Atmospheric Soundtracks, Straylight Drones Collection)",
+    "author": "John Bartmann",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/John_Bartmann_-_bee-hive-pad-master_%28audio%29.ogg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:John_Bartmann_-_bee-hive-pad-master_(audio).ogg",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "start": 60.0,
+    "sha256": "d09c38977a5a28873d1adbd5a5fadd6fee37b6abf5cc64ac29ea16d2f7763c2f",
+    "source_integrated_lufs": -10.04,
+    "source_true_peak_dbtp": -0.81,
+    "target_lufs": -14.0
+  },
+  "shots": [
+    {
+      "asset": "city_night",
+      "duration_s": 1.8,
+      "start_s": 1.4,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "push_in": 0.06,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "الشباب يقولون تعال الاستراحة\nوالكل هناك يدخّن",
+          "at": 0.0,
+          "until": 1.8,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "الشباب يقولون تعال",
+            "الاستراحة",
+            "والكل هناك يدخّن"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "city_night",
+      "duration_s": 1.2,
+      "start_s": 7.6,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "push_in": 0.04,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "تروح ولا تعتذر؟",
+          "at": 0.0,
+          "until": 1.2,
+          "pop": "words",
+          "px": 92,
+          "lines": [
+            "تروح ولا تعتذر؟"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "counter",
+      "duration_s": 2.4,
+      "start_s": 0.0,
+      "crop": [
+        0.035,
+        0.131,
+        0.965,
+        0.892
+      ],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "إذا رحت، خذ عدّادك معك\nبيانات تجريبية",
+          "at": 0.0,
+          "until": 2.4,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "إذا رحت، خذ عدّادك",
+            "معك",
+            "بيانات تجريبية"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "workbook",
+      "duration_s": 2.4,
+      "start_s": 0.0,
+      "crop": [
+        0.041,
+        0.0,
+        1.0,
+        0.7845
+      ],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "وإذا ضاقت، افتح تمرين اليوم\nبيانات تجريبية",
+          "at": 0.0,
+          "until": 2.4,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "وإذا ضاقت، افتح",
+            "تمرين اليوم",
+            "بيانات تجريبية"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "city_night",
+      "duration_s": 1.6,
+      "start_s": 10.6,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "push_in": 0.04,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "وأنت، وش تسوي؟\nاكتبها بالتعليقات",
+          "at": 0.0,
+          "until": 1.6,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "وأنت، وش تسوي؟",
+            "اكتبها بالتعليقات"
+          ]
+        }
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "CleanStreak",
+    "store_line": "يتطلّب اشتراكًا على آب ستور",
+    "url_line": "ليس علاجًا طبيًا",
+    "duration": 2.2
+  },
+  "site_url": "https://kokolabs-dev.github.io/media/cleanstreak/cs-ar-r5-f1-invite-001.mp4",
+  "fonts": [
+    "NotoSansArabic-Bold.ttf",
+    "NotoSans-Bold.ttf"
+  ]
+}

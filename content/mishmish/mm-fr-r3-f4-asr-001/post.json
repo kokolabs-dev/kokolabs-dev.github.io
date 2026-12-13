@@ -1,0 +1,78 @@
+{
+  "id": "mm-fr-r3-f4-asr-001",
+  "post_id": "mm-fr-r3-asr01",
+  "app": "mishmish",
+  "lang": "fr",
+  "market": "FR (+ BE, Maghreb francophone)",
+  "strategy_tag": "S-mm-fr-F4-winter-asr-number-hook",
+  "strategy_tags": {"hook": "number-first-time", "format": "F4-text-over-footage", "language": "fr", "mode": "utility+demo", "angle": "winter-asr-comes-early", "prayer": "asr", "footage": "stock+app-screen"},
+  "status": "HOLD CLEARED (W3, prop:mm:fr-r13w2-holds-recut:2026-12-13): WRITTEN, NOT YET RENDERED. Do not post or schedule until render3 has produced the MP4, the contact-sheet review writes PASS (checks 1-4 in storyboard notes) and ChatGPT scores it >= 8/10. The slot is provisional: the r14 post.json files were not in this session's checkout (see RESULT.md); the integrate/review must confirm 22 Dec 19:30Z is still empty.",
+  "kind": "video",
+  "video": "media/mishmish/mm-fr-r3-f4-asr-001.mp4",
+  "poster": "media/mishmish/mm-fr-r3-f4-asr-001.jpg",
+  "duration_s": 14.4,
+  "ai_media": false,
+  "ai_media_basis": "no generated pixel: Pixabay video 31549 (Joe_hackney), Pixabay video 34260 (DesignwithRiyas), live FR App Store screenshot 01 (crop); sound Pixabay 'Vocal Mmms' (andrewfai)",
+  "caption": "Mardi 22 décembre à Paris, Asr est à 14h40 et Maghrib à 16h57 (calcul UOIF ; vérifie auprès de ta mosquée). En hiver, entre le travail, les cours et la nuit qui tombe tôt, la prière de l’après-midi passe vite.\nMishMish t’envoie une alerte à l’heure de chaque adhan, et tu notes chaque prière.\nEt toi, Asr tombe à quelle heure chez toi ?\nMishMish est sur l’App Store et Google Play, lien dans la bio.\nMishMish Pro est un abonnement à renouvellement automatique.",
+  "hashtags": ["#asr", "#prière", "#hiver", "#musulman", "#muslimtok"],
+  "hashtags_note": "Separate line after the caption (or first comment), so the caption text ends with the subscription line.",
+  "on_screen_text": [
+    "1: Paris, 22 déc. : / Asr à 14h40 (word pops)",
+    "2: Maghrib à 16h57.",
+    "3: En hiver, Asr / passe vite",
+    "4: MishMish t’alerte / à chaque adhan (stock minaret)",
+    "5: Note chaque prière (01 list crop, one line)",
+    "End card: MishMish / MishMish Pro est un abonnement à renouvellement automatique. / App Store et Google Play"
+  ],
+  "suggested_slot": {
+    "tiktok_utc": "2026-12-22T19:30:00Z",
+    "instagram_reel_utc": "2026-12-22T20:00:00Z",
+    "local": "Tue 22 Dec 2026, 20:30 Paris (TikTok), 21:00 Paris (IG Reel)",
+    "why": "first empty French video slot between 22 and 24 Dec in this checkout (French slots seen: 15-20 Dec videos 19:30Z, carousels 16/18/21 Dec 12:00Z; nothing on 22-24 Dec)",
+    "if_moved": "the video names the date and two times: re-fetch both (api.aladhan.com, Paris, method 12) and change shot 1, shot 2 and the caption together"
+  },
+  "posts": [
+    {"platform": "tiktok", "account": "tiktok:@mishmish548 (French MishMish TikTok once created and connected in Zernio)", "scheduled_utc": "2026-12-22T19:30:00Z"},
+    {"platform": "instagram_reels", "account": "instagram:@mishmishprayer (never @mishmishapp)", "scheduled_utc": "2026-12-22T20:00:00Z"}
+  ],
+  "not_posted_on": {"youtube_shorts": "no MishMish channel"},
+  "sound": "Embedded bed: Pixabay 'Vocal Mmms' (andrewfai) from 195.0 s, https://pixabay.com/music/vocal-vocal-mmms-213611/, licence https://pixabay.com/service/license-summary/. Post with the rendered audio, no platform library music.",
+  "licences": [
+    {"asset": "winter_dawn_stream", "source": "Pixabay video 31549 (Joe_hackney)", "page_url": "https://pixabay.com/videos/sunrise-winter-forest-river-ice-31549/", "licence_url": "https://pixabay.com/service/license-summary/"},
+    {"asset": "minaret_night", "source": "Pixabay video 34260 (DesignwithRiyas)", "page_url": "https://pixabay.com/videos/mosque-minaret-islam-34260/", "licence_url": "https://pixabay.com/service/license-summary/"},
+    {"asset": "app_times_fr", "source": "own app, public FR App Store screenshot 01 (demo data), crop without times", "page_url": "https://apps.apple.com/fr/app/id6788795610", "licence_url": null},
+    {"asset": "sound", "source": "Pixabay", "page_url": "https://pixabay.com/music/vocal-vocal-mmms-213611/", "licence_url": "https://pixabay.com/service/license-summary/"}
+  ],
+  "times_source": {
+    "printed": "Asr 14:40, Maghrib 16:57, Paris, Tue 22 Dec 2026",
+    "source": "https://api.aladhan.com/v1/timings/22-12-2026?latitude=48.8566&longitude=2.3522&method=12&timezonestring=Europe/Paris and https://api.aladhan.com/v1/timingsByCity/22-12-2026?city=Paris&country=France&method=12, both read 13 Dec 2026, same values (school standard = Shafi'i/Maliki shadow factor 1; Hanafi Asr is later)",
+    "app_note": "the video does not say the app shows these numbers; the app screen shown has no times"
+  },
+  "truth_table": [
+    {"claim": "«Paris, 22 déc. : Asr à 14h40» / «Maghrib à 16h57»", "listing": "not an app claim: times_source; caption adds «calcul UOIF ; vérifie auprès de ta mosquée»"},
+    {"claim": "«MishMish t’alerte à chaque adhan» / caption «une alerte à l’heure de chaque adhan»", "listing": "l.3 «reçois une alerte à l’heure de chaque adhan»"},
+    {"claim": "«Note chaque prière»", "listing": "l.6 «note tes prières» + 01 screenshot («Priée · dans les temps»)"},
+    {"claim": "end card + caption end line «MishMish Pro est un abonnement à renouvellement automatique.»", "listing": "l.25; no «gratuit» / «facultatif» / «optionnel»"},
+    {"claim": "«sur l’App Store et Google Play»", "listing": "MishMish is on both (id6788795610, com.sahar.app)"}
+  ],
+  "listing_source": "https://itunes.apple.com/lookup?id=6788795610&country=fr&lang=fr, version 1.0.20, line numbering as recorded by the r11-r13 sessions (not re-read by W3)",
+  "tracking": {
+    "ct": "tiktok-mm-fr-r3-f4-asr-001",
+    "tiktok": {
+      "app_store": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=tiktok-mm-fr-r3-f4-asr-001&mt=8",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dtiktok%26utm_medium%3Dsocial%26utm_campaign%3Dmm-fr-r3-f4-asr-001"
+    },
+    "instagram": {
+      "app_store": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=ig-mm-fr-r3-f4-asr-001&mt=8",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dmm-fr-r3-f4-asr-001"
+    },
+    "note": "MM_PT_PLACEHOLDER = App Store provider token, not in data/. Captions carry no links."
+  },
+  "decision_rule": {
+    "baseline": "MishMish TikTok median ~73 views; best = 548",
+    "readout": "TikTok and IG at 48 h (24 Dec 19:30Z), then 7 days (29 Dec) store visits by ct; comments giving a local Asr time",
+    "replace": "under 300 TikTok views at 48 h: no more dated-time hooks this winter; next French video uses a moment hook",
+    "expand": ">= 300 views: one dated winter-time hook per week with re-fetched times (next: Fajr, early January)",
+    "compare": "number-first arm, against r13 pov-005 (no number)"
+  }
+}

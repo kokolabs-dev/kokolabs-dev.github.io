@@ -5,10 +5,10 @@
   "lang": "en-US",
   "format": "F2-en video (render3, no AI)",
   "storyboard": "content/cleanstreak/cs-en-r3-day730-001/storyboard3.json",
-  "storyboard_sha256": "25cbaf0224382adab319f67f47e8828e4a0b97fc2a6785ede93bba74e39f004e",
+  "storyboard_sha256": "6a2dfce497f5e8eaeca48394cd324a952f30cb407a56bbd74e2df4a2c037b992",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-13T09:49:29Z",
+  "rendered_at_utc": "2026-12-13T10:53:33Z",
   "rendered_from_branch": "operator/content-cs-en-r3-001-2026-12-12",
   "assets": [
     {
@@ -36,13 +36,13 @@
       "page_url": "https://apps.apple.com/us/app/id6759622418",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "0764cb0d629efb970bce50eac1eda7cf4dfb966b54eb55dd1297bbab56e128c0",
+      "sha256": "89d7b89f79c03a24578bf495493237d99da662c6b38cd2c19ad4efb9b6f550eb",
       "width": 1287,
       "height": 2796,
       "duration_s": null
     }
   ],
-  "post_caption": "Day 1 vs day 730.\nOn day 1 you might be counting the hours. On day 730 the counter says 2 years.\n\nWhich day are you on? Drop the number in the comments.\n\nCleanStreak counts the time since you stopped and marks your milestones. The app screen in this video is an example with demo data from the App Store page.\nSubscription required (App Store), renews automatically unless canceled. Not medical treatment.\n\n#quitsmoking #stopsmoking #day1 #quitsmokingjourney",
+  "post_caption": "Day 1 vs 2 years in.\nOn day 1 you might be counting the hours. Two years in, the counter just says 2 years.\n\nWhich day are you on? Drop the number in the comments.\n\nCleanStreak counts the time since you stopped and marks your milestones. The app screen in this video is an example with demo data from the App Store page.\nSubscription required (App Store), renews automatically unless canceled. Not medical treatment.\n\n#quitsmoking #stopsmoking #day1 #quitsmokingjourney",
   "contact_sheet": "cleanstreak-cs-en-r3-day730-001.contact.png",
   "_tracking": {
     "account": "tiktok:@cleanstreak.app4",
@@ -57,7 +57,7 @@
     "duration_s": 11.6,
     "video_codec": "h264",
     "audio_codec": "aac",
-    "size_bytes": 4011134,
+    "size_bytes": 4016069,
     "crf": 20,
     "integrated_lufs": -13.8
   },
@@ -89,13 +89,14 @@
       "caption_style": "outline",
       "captions": [
         {
-          "text": "Day 1 vs day 730",
+          "text": "Day 1 vs\n2 years in",
           "at": 0.0,
           "until": 2.4,
-          "pop": "words",
+          "pop": "none",
           "px": 92,
           "lines": [
-            "Day 1 vs day 730"
+            "Day 1 vs",
+            "2 years in"
           ]
         }
       ]
@@ -140,13 +141,13 @@
       "caption_style": "band",
       "captions": [
         {
-          "text": "Day 730: 2 years\nDemo data",
+          "text": "2 years in\nDemo data",
           "at": 0.0,
           "until": 2.4,
           "pop": "none",
           "px": 92,
           "lines": [
-            "Day 730: 2 years",
+            "2 years in",
             "Demo data"
           ]
         }

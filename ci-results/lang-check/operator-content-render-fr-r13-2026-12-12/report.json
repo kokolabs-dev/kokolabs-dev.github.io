@@ -7,9 +7,9 @@
     "files_error": 0,
     "strings_checked": 390,
     "requests": 47,
-    "blocking": 109,
-    "justified": 131,
-    "style": 61
+    "blocking": 103,
+    "justified": 137,
+    "style": 60
   },
   "files": [
     {
@@ -308,7 +308,7 @@
       "strings": 12,
       "requests": 1,
       "status": "ok",
-      "matches": 9,
+      "matches": 8,
       "warnings": [],
       "error": null
     },
@@ -2601,11 +2601,7 @@
       "message": "وُجد خطأ إملائي محتمل",
       "short_message": "خطأ إملائي",
       "replacements": [
-        "وضيفتنها",
-        "تضيفنها",
-        "وتضيفنها",
-        "تضيفانها",
-        "تليفونها"
+        "وضيفتنها"
       ],
       "severity": "blocking",
       "justification": null
@@ -2833,7 +2829,10 @@
       "message": "وُجد خطأ إملائي محتمل",
       "short_message": "خطأ إملائي",
       "replacements": [
-        "وتراجعنها"
+        "وتراجعانها",
+        "وتراجعنها",
+        "وتراجعنانها",
+        "وتراجعينها"
       ],
       "severity": "blocking",
       "justification": null
@@ -3216,8 +3215,8 @@
       "message": "وُجد خطأ إملائي محتمل",
       "short_message": "خطأ إملائي",
       "replacements": [],
-      "severity": "blocking",
-      "justification": null
+      "severity": "justified",
+      "justification": "Subscription name MishMish Pro, written in Latin letters as in the app and store listing, in the neutral post-caption sentence «مشمش Pro اشتراك يتجدد تلقائيًا.»; the Arabic spell-checker (HUNSPELL) does not know Latin product names. Flagged on mm-ar-r8-f4-fajr-winter-001 (review prop:mm:review-ar-slots-15-16dec-contact-sheets:2026-12-14); the r9 post captions carry the same sentence. Added 13 Dec 2026 by ext:mm:fix-render-ar-15-16dec-slots-requeue."
     },
     {
       "file": "content/mishmish/mm-ar-r8-f4-fajr-winter-001/storyboard3.json",
@@ -3450,8 +3449,8 @@
       "message": "وُجد خطأ إملائي محتمل",
       "short_message": "خطأ إملائي",
       "replacements": [],
-      "severity": "blocking",
-      "justification": null
+      "severity": "justified",
+      "justification": "Subscription name MishMish Pro, written in Latin letters as in the app and store listing, in the neutral post-caption sentence «مشمش Pro اشتراك يتجدد تلقائيًا.»; the Arabic spell-checker (HUNSPELL) does not know Latin product names. Flagged on mm-ar-r8-f4-fajr-winter-001 (review prop:mm:review-ar-slots-15-16dec-contact-sheets:2026-12-14); the r9 post captions carry the same sentence. Added 13 Dec 2026 by ext:mm:fix-render-ar-15-16dec-slots-requeue."
     },
     {
       "file": "content/mishmish/mm-ar-r9-f1-asr-scroll-001/storyboard3.json",
@@ -3678,8 +3677,8 @@
       "message": "وُجد خطأ إملائي محتمل",
       "short_message": "خطأ إملائي",
       "replacements": [],
-      "severity": "blocking",
-      "justification": null
+      "severity": "justified",
+      "justification": "Subscription name MishMish Pro, written in Latin letters as in the app and store listing, in the neutral post-caption sentence «مشمش Pro اشتراك يتجدد تلقائيًا.»; the Arabic spell-checker (HUNSPELL) does not know Latin product names. Flagged on mm-ar-r8-f4-fajr-winter-001 (review prop:mm:review-ar-slots-15-16dec-contact-sheets:2026-12-14); the r9 post captions carry the same sentence. Added 13 Dec 2026 by ext:mm:fix-render-ar-15-16dec-slots-requeue."
     },
     {
       "file": "content/mishmish/mm-ar-r9-f1-asr-scroll-001/storyboard3.json",
@@ -3697,8 +3696,7 @@
       "message": "وُجد خطأ إملائي محتمل",
       "short_message": "خطأ إملائي",
       "replacements": [
-        "الباثو",
-        "البانو"
+        "الباثو"
       ],
       "severity": "blocking",
       "justification": null
@@ -3911,8 +3909,8 @@
       "message": "وُجد خطأ إملائي محتمل",
       "short_message": "خطأ إملائي",
       "replacements": [],
-      "severity": "blocking",
-      "justification": null
+      "severity": "justified",
+      "justification": "Subscription name MishMish Pro, written in Latin letters as in the app and store listing, in the neutral post-caption sentence «مشمش Pro اشتراك يتجدد تلقائيًا.»; the Arabic spell-checker (HUNSPELL) does not know Latin product names. Flagged on mm-ar-r8-f4-fajr-winter-001 (review prop:mm:review-ar-slots-15-16dec-contact-sheets:2026-12-14); the r9 post captions carry the same sentence. Added 13 Dec 2026 by ext:mm:fix-render-ar-15-16dec-slots-requeue."
     },
     {
       "file": "content/mishmish/mm-ar-r9-f1-asr-scroll-002/storyboard3.json",
@@ -3930,9 +3928,7 @@
       "message": "وُجد خطأ إملائي محتمل",
       "short_message": "خطأ إملائي",
       "replacements": [
-        "الباثو",
-        "البانو",
-        "يولبا"
+        "الباثو"
       ],
       "severity": "blocking",
       "justification": null
@@ -4049,7 +4045,9 @@
       "message": "وُجد خطأ إملائي محتمل",
       "short_message": "خطأ إملائي",
       "replacements": [
-        "الباثو"
+        "الباثو",
+        "البانو",
+        "يولبا"
       ],
       "severity": "blocking",
       "justification": null
@@ -4095,7 +4093,11 @@
       "message": "وُجد خطأ إملائي محتمل",
       "short_message": "خطأ إملائي",
       "replacements": [
-        "تختارنها"
+        "تختارنها",
+        "تختارانها",
+        "تختارينها",
+        "تخت ارونها",
+        "تختا رونها"
       ],
       "severity": "blocking",
       "justification": null
@@ -4187,8 +4189,8 @@
       "message": "وُجد خطأ إملائي محتمل",
       "short_message": "خطأ إملائي",
       "replacements": [],
-      "severity": "blocking",
-      "justification": null
+      "severity": "justified",
+      "justification": "Subscription name MishMish Pro, written in Latin letters as in the app and store listing, in the neutral post-caption sentence «مشمش Pro اشتراك يتجدد تلقائيًا.»; the Arabic spell-checker (HUNSPELL) does not know Latin product names. Flagged on mm-ar-r8-f4-fajr-winter-001 (review prop:mm:review-ar-slots-15-16dec-contact-sheets:2026-12-14); the r9 post captions carry the same sentence. Added 13 Dec 2026 by ext:mm:fix-render-ar-15-16dec-slots-requeue."
     },
     {
       "file": "content/mishmish/mm-ar-r9-f3-5adhans-001/storyboard3.json",
@@ -4207,30 +4209,10 @@
       "short_message": "خطأ إملائي",
       "replacements": [
         "الباثو",
-        "البانو"
+        "البانو",
+        "يولبا"
       ],
       "severity": "blocking",
-      "justification": null
-    },
-    {
-      "file": "content/mishmish/mm-ar-r9-f3-5adhans-002/storyboard3.json",
-      "where": "slides[0].text",
-      "language": "ar",
-      "text": "خمسة أذانات في يومي",
-      "match": "خمسة",
-      "offset": 0,
-      "length": 4,
-      "rule_id": "number_under_10_feminin",
-      "rule_description": "الأعداد المفردة المؤنثة",
-      "category_id": "NUMBER_AGREEMENT",
-      "category_name": "الأخطاء المتعلقة بالأعداد",
-      "issue_type": "numbers",
-      "message": "أتقصد \"خمس\"؟\nالأعداد المفردة من ثلاثة إلى تسعة، تكون مذكرة قبل الأسماء المؤنثة.      قل ثلاث طالبات ولا تقل ثلاثة طالبات.\n      ",
-      "short_message": "",
-      "replacements": [
-        "خمس"
-      ],
-      "severity": "style",
       "justification": null
     },
     {
@@ -4299,7 +4281,9 @@
       "message": "وُجد خطأ إملائي محتمل",
       "short_message": "خطأ إملائي",
       "replacements": [
-        "تختارنها"
+        "تختارنها",
+        "تختارانها",
+        "تختارينها"
       ],
       "severity": "blocking",
       "justification": null
@@ -4391,8 +4375,8 @@
       "message": "وُجد خطأ إملائي محتمل",
       "short_message": "خطأ إملائي",
       "replacements": [],
-      "severity": "blocking",
-      "justification": null
+      "severity": "justified",
+      "justification": "Subscription name MishMish Pro, written in Latin letters as in the app and store listing, in the neutral post-caption sentence «مشمش Pro اشتراك يتجدد تلقائيًا.»; the Arabic spell-checker (HUNSPELL) does not know Latin product names. Flagged on mm-ar-r8-f4-fajr-winter-001 (review prop:mm:review-ar-slots-15-16dec-contact-sheets:2026-12-14); the r9 post captions carry the same sentence. Added 13 Dec 2026 by ext:mm:fix-render-ar-15-16dec-slots-requeue."
     },
     {
       "file": "content/mishmish/mm-ar-r9-f3-5adhans-002/storyboard3.json",
@@ -7490,8 +7474,8 @@
   "tool": "lang-check",
   "api": "https://api.languagetool.org/v2/check",
   "branch": "operator/content-render-fr-r13-2026-12-12",
-  "commit": "4c621249e9f9a3189ac7ded979046cb0c6987f90",
-  "generated_utc": "2026-12-13T10:24:38Z",
+  "commit": "e00bc8b0c9ca1de297195f1f831916f696fa5718",
+  "generated_utc": "2026-12-13T12:42:25Z",
   "language_map": {
     "fr": "fr-BE",
     "nl": "nl-BE",

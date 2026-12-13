@@ -1,0 +1,81 @@
+{
+  "id": "mm-fr-r15-f1-isha-winter-001",
+  "post_id": "mm-fr-r15-isha01",
+  "app": "mishmish",
+  "lang": "fr",
+  "market": "FR (+ BE, Maghreb francophone)",
+  "strategy_tag": "S-mm-fr-F1-seasonal-fact-isha-winter",
+  "strategy_tags": {"hook": "seasonal-fact (lived right now)", "format": "F1-screen-only", "language": "fr", "mode": "demo", "angle": "isha-before-dinner-in-winter", "prayer": "isha", "footage": "app-screens-only (proven crops A/B/F)"},
+  "status": "WRITTEN, NOT RENDERED, NOT REVIEWED. Do not post or schedule until render3 has produced the MP4, mm:review-render-fr-r15 writes PASS for every contact-sheet cell and ChatGPT scores it >= 8/10 (native French + the Isha-before-dinner domain check).",
+  "kind": "video",
+  "video": "media/mishmish/mm-fr-r15-f1-isha-winter-001.mp4",
+  "poster": "media/mishmish/mm-fr-r15-f1-isha-winter-001.jpg",
+  "duration_s": 11.0,
+  "ai_media": false,
+  "ai_media_basis": "no stock and no generated pixel: live FR App Store screenshots 02 (focus) and 03 (companion room); sound Pixabay 'Vocal Mmms' (andrewfai)",
+  "caption": "En décembre, Isha arrive tôt. Souvent avant même de passer à table.\nMishMish t'envoie une alerte à l'heure de l'adhan, ouvre un écran calme pour prier, et tu notes « J'ai prié ». Ton chat t'attend dans sa chambre.\nLes horaires dépendent de ta ville et de la méthode de calcul : vérifie avec ta mosquée.\nChez toi, Isha c'est avant ou après le dîner ?\nMishMish Pro est un abonnement à renouvellement automatique. App Store et Google Play, lien dans la bio.",
+  "hashtags": ["#isha", "#salat", "#priere", "#musulman", "#mishmish"],
+  "hashtags_note": "Desk post.md pastes the hashtags as the last caption line (storyboard post_caption keeps them inline). Paste text = caption + newline + hashtags joined by spaces.",
+  "on_screen_text": [
+    "En hiver, Isha / tombe souvent / avant le dîner  (hook, room crop A, solid band)",
+    "Une alerte à / l'heure de l'adhan  (focus crop F, solid band)",
+    "Un écran calme / pour prier  (focus crop F, solid band)",
+    "Tu pries, puis / « J'ai prié »  (focus crop F, solid band)",
+    "Et le dîner / peut commencer  (room crop B, solid band)",
+    "End card: MishMish / MishMish Pro est un abonnement à renouvellement automatique. / Lien dans la bio"
+  ],
+  "hook_variants": [
+    {"id": "H1", "text": "En hiver, Isha tombe souvent avant le dîner", "status": "in the storyboard (shot 1); domain claim pending ChatGPT Q2"},
+    {"id": "H2", "text": "En hiver, Isha arrive avant le dîner ?", "status": "fallback as a question if Q2 says the fact is too strong"}
+  ],
+  "suggested_slot": {
+    "tiktok_utc": "2026-12-21T19:30:00Z",
+    "instagram_utc": "2026-12-21T20:00:00Z",
+    "local": "Mon 21 Dec 2026, 20:30 / 21:00 Paris",
+    "if_moved": "no date, time or city on screen; seasonal, valid until ~31 Jan 2027"
+  },
+  "posts": [
+    {"platform": "tiktok", "account": "tiktok:@mishmish548", "scheduled_utc": "2026-12-21T19:30:00Z"},
+    {"platform": "instagram", "account": "instagram:@mishmishprayer", "scheduled_utc": "2026-12-21T20:00:00Z", "note": "same original MP4, no TikTok watermark"}
+  ],
+  "not_posted_on": {"youtube_shorts": "no MishMish channel"},
+  "sound": "Embedded bed: Pixabay 'Vocal Mmms' (andrewfai) from 125.0 s, https://pixabay.com/music/vocal-vocal-mmms-213611/, licence https://pixabay.com/service/license-summary/. Track length ~217 s per the r14 cat-first-002 sound notes, so 125 + 11.0 s fits; fallback start 5.0 s if render3 measures silence.",
+  "licences": [
+    {"asset": "app_room_fr / app_focus_fr", "source": "own app, public FR App Store screenshots 03, 02 (demo data)", "page_url": "https://apps.apple.com/fr/app/id6788795610", "licence_url": null},
+    {"asset": "sound", "source": "Pixabay", "page_url": "https://pixabay.com/music/vocal-vocal-mmms-213611/", "licence_url": "https://pixabay.com/service/license-summary/"}
+  ],
+  "crops": {
+    "app_room_fr": "[0.256, 0.41, 0.744, 0.81] crop A (hook) and [0.329, 0.46, 0.671, 0.74] crop B (shot 4), text-free, band solid",
+    "app_focus_fr": "[0.262, 0.46, 0.774, 0.88] crop F (shots 2-3), band solid"
+  },
+  "times_source": "none on screen. Caption names Isha without a time; viewers are sent to their mosque timetable.",
+  "truth_table": [
+    {"claim": "«En hiver, Isha tombe souvent avant le dîner» / «En décembre, Isha arrive tôt»", "listing": "domain fact, not an app claim. Estimate: Paris mid-December sunset ~16:55, Isha ~18:15-18:50 depending on method; usual French dinner 19:30-20:30. Hedged with «souvent»; NOT independently verified, ChatGPT Q2"},
+    {"claim": "«Une alerte à l'heure de l'adhan»", "listing": "«reçois une alerte à l'heure de chaque adhan»"},
+    {"claim": "«Un écran calme pour prier»", "listing": "«Ouvre un écran de concentration calme pour la prière.» + screen 02"},
+    {"claim": "«« J'ai prié »»", "listing": "«note tes prières» + button «J'ai prié» on screen 02"},
+    {"claim": "«Ton chat t'attend dans sa chambre»", "listing": "«Salue ton chat dans sa chambre douillette» + screen 03"},
+    {"claim": "horaires / ville / méthode / mosquée", "listing": "«Consulte les horaires calculés pour le lieu et la méthode de ton choix» + «vérifie-les auprès de ta mosquée de confiance»"},
+    {"claim": "«MishMish Pro est un abonnement à renouvellement automatique.»", "listing": "neutral r14 line verbatim; no «facultatif», no «gratuit»"}
+  ],
+  "listing_source": "https://itunes.apple.com/lookup?id=6788795610&country=fr&lang=fr, version 1.0.20 (released 2026-12-10T00:11:02Z), re-read 13 Dec 2026 by ext:mm:content-commit-render-fr-r15-requeue",
+  "tracking": {
+    "ct": "tiktok-mm-fr-r15-isha01",
+    "ct_instagram": "instagram-mm-fr-r15-isha01",
+    "tiktok": {
+      "app_store": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=tiktok-mm-fr-r15-isha01&mt=8",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dtiktok%26utm_medium%3Dsocial%26utm_campaign%3Dmm-fr-r15-isha01"
+    },
+    "instagram": {
+      "app_store": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=instagram-mm-fr-r15-isha01&mt=8",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dmm-fr-r15-isha01"
+    },
+    "note": "r9-r14 link convention. MM_PT_PLACEHOLDER = App Store provider token, not in data/. Bio / pinned comment only."
+  },
+  "decision_rule": {
+    "baseline": "MishMish TikTok demo posts ~70 views, avg watch 1.5-2.6 s",
+    "readout": "TikTok at 48 h (23 Dec 19:30Z), IG at 24 h (22 Dec 20:00Z)",
+    "replace": "under 300 TikTok views at 48 h: new hook in the next French slot, never a repost",
+    "expand": "beats mm-fr-r15-f1-episode-001 by >= 1.5x on views and avg watch: seasonal-fact series (Fajr late in winter, short Asr window); comments answering «avant ou après» count as the engagement signal"
+  }
+}

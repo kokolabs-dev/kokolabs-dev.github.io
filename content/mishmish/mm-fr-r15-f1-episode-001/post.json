@@ -1,0 +1,83 @@
+{
+  "id": "mm-fr-r15-f1-episode-001",
+  "post_id": "mm-fr-r15-ep01",
+  "app": "mishmish",
+  "lang": "fr",
+  "market": "FR (+ BE, Maghreb francophone)",
+  "strategy_tag": "S-mm-fr-F1-selftalk-humour-episode",
+  "strategy_tags": {"hook": "self-talk-humour (viewer's own excuse, quoted)", "format": "F1-screen-only", "language": "fr", "mode": "story+demo", "angle": "procrastinating-prayer-with-a-series", "prayer": "none-named", "footage": "app-screens-only (proven crops A/B/F)"},
+  "status": "WRITTEN, NOT RENDERED, NOT REVIEWED. Do not post or schedule until render3 has produced the MP4, mm:review-render-fr-r15 writes PASS for every contact-sheet cell and ChatGPT scores it >= 8/10 (native French).",
+  "kind": "video",
+  "video": "media/mishmish/mm-fr-r15-f1-episode-001.mp4",
+  "poster": "media/mishmish/mm-fr-r15-f1-episode-001.jpg",
+  "duration_s": 12.8,
+  "ai_media": false,
+  "ai_media_basis": "no stock and no generated pixel: live FR App Store screenshots 02 (focus) and 03 (companion room); sound Pixabay 'Vocal Mmms' (andrewfai)",
+  "caption": "« Juste un épisode et je prie. » On connaît tous.\nMishMish t'envoie une alerte à l'heure de l'adhan et ouvre un écran calme le temps de prier. Tu peux aussi choisir des applis à bloquer pendant la session (selon l'appareil, avec ton autorisation).\nTu notes « J'ai prié », puis tu passes voir ton chat.\nLes horaires dépendent de ta ville et de la méthode de calcul : vérifie avec ta mosquée.\nEt toi, c'est quoi ta série du moment ?\nMishMish Pro est un abonnement à renouvellement automatique. App Store et Google Play, lien dans la bio.",
+  "hashtags": ["#salat", "#priere", "#rappel", "#musulmane", "#mishmish"],
+  "hashtags_note": "Desk post.md pastes the hashtags as the last caption line (storyboard post_caption keeps them inline). Paste text = caption + newline + hashtags joined by spaces.",
+  "on_screen_text": [
+    "« Je prie après / cet épisode »  (hook, room crop B, solid band)",
+    "Trois épisodes / plus tard…  (room crop A, solid band)",
+    "Une alerte à / l'heure de l'adhan  (focus crop F, solid band)",
+    "Un écran calme / pour prier  (focus crop F, solid band)",
+    "Tu pries, puis / « J'ai prié »  (focus crop F, solid band)",
+    "L'épisode / peut attendre  (room crop B, solid band)",
+    "End card: MishMish / MishMish Pro est un abonnement à renouvellement automatique. / Lien dans la bio"
+  ],
+  "hook_variants": [
+    {"id": "H1", "text": "« Je prie après cet épisode »", "status": "in the storyboard (shot 1)"},
+    {"id": "H2", "text": "« Après ce match, je prie »", "status": "follow-up variant if the readout expands (desk decision rule)"},
+    {"id": "H3", "text": "« Après ce niveau, je prie »", "status": "follow-up variant if the readout expands (desk decision rule)"}
+  ],
+  "suggested_slot": {
+    "tiktok_utc": "2026-12-19T12:00:00Z",
+    "instagram_utc": "2026-12-19T12:30:00Z",
+    "local": "Sat 19 Dec 2026, 13:00 / 13:30 Paris",
+    "if_moved": "no date, time or prayer name on screen: may fill any earlier empty French slot whose piece fails review"
+  },
+  "posts": [
+    {"platform": "tiktok", "account": "tiktok:@mishmish548", "scheduled_utc": "2026-12-19T12:00:00Z"},
+    {"platform": "instagram", "account": "instagram:@mishmishprayer", "scheduled_utc": "2026-12-19T12:30:00Z", "note": "same original MP4, no TikTok watermark"}
+  ],
+  "not_posted_on": {"youtube_shorts": "no MishMish channel"},
+  "sound": "Embedded bed: Pixabay 'Vocal Mmms' (andrewfai) from 20.0 s, https://pixabay.com/music/vocal-vocal-mmms-213611/, licence https://pixabay.com/service/license-summary/.",
+  "licences": [
+    {"asset": "app_room_fr / app_focus_fr", "source": "own app, public FR App Store screenshots 03, 02 (demo data)", "page_url": "https://apps.apple.com/fr/app/id6788795610", "licence_url": null},
+    {"asset": "sound", "source": "Pixabay", "page_url": "https://pixabay.com/music/vocal-vocal-mmms-213611/", "licence_url": "https://pixabay.com/service/license-summary/"}
+  ],
+  "crops": {
+    "app_room_fr": "[0.329, 0.46, 0.671, 0.74] crop B (hook + shot 5) and [0.256, 0.41, 0.744, 0.81] crop A (shot 2), text-free, band solid",
+    "app_focus_fr": "[0.262, 0.46, 0.774, 0.88] crop F (shots 3-4), band solid"
+  },
+  "times_source": "none: no prayer time and no prayer name on screen or in the caption",
+  "truth_table": [
+    {"claim": "«Une alerte à l'heure de l'adhan» / «t'envoie une alerte à l'heure de l'adhan»", "listing": "«reçois une alerte à l'heure de chaque adhan»"},
+    {"claim": "«Un écran calme pour prier» / «ouvre un écran calme le temps de prier»", "listing": "«Ouvre un écran de concentration calme pour la prière.» + screen 02"},
+    {"claim": "«choisir des applis à bloquer pendant la session (selon l'appareil, avec ton autorisation)»", "listing": "«Sur les appareils compatibles, … tu peux aussi choisir des applications à bloquer pendant une session» + «nécessite une autorisation et une sélection d'applications»; device qualifier kept"},
+    {"claim": "«Tu pries, puis « J'ai prié »» / «Tu notes « J'ai prié »»", "listing": "«note tes prières» + button «J'ai prié» on screen 02 (the phrase itself is not in the description text)"},
+    {"claim": "«tu passes voir ton chat»", "listing": "«Salue ton chat dans sa chambre douillette» + screen 03"},
+    {"claim": "horaires / ville / méthode / mosquée", "listing": "«Consulte les horaires calculés pour le lieu et la méthode de ton choix» + «vérifie-les auprès de ta mosquée de confiance»"},
+    {"claim": "«MishMish Pro est un abonnement à renouvellement automatique.»", "listing": "listing says «abonnement facultatif à renouvellement automatique»; neutral r14 line used verbatim, no «facultatif», no «gratuit» (paywall truth unresolved, KNOWN_ISSUES)"}
+  ],
+  "listing_source": "https://itunes.apple.com/lookup?id=6788795610&country=fr&lang=fr, version 1.0.20 (released 2026-12-10T00:11:02Z), re-read 13 Dec 2026 by ext:mm:content-commit-render-fr-r15-requeue",
+  "tracking": {
+    "ct": "tiktok-mm-fr-r15-ep01",
+    "ct_instagram": "instagram-mm-fr-r15-ep01",
+    "tiktok": {
+      "app_store": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=tiktok-mm-fr-r15-ep01&mt=8",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dtiktok%26utm_medium%3Dsocial%26utm_campaign%3Dmm-fr-r15-ep01"
+    },
+    "instagram": {
+      "app_store": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=instagram-mm-fr-r15-ep01&mt=8",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dmm-fr-r15-ep01"
+    },
+    "note": "r9-r14 link convention. MM_PT_PLACEHOLDER = App Store provider token, not in data/. Bio / pinned comment only (TikTok captions are not clickable)."
+  },
+  "decision_rule": {
+    "baseline": "MishMish TikTok demo posts ~70 views, avg watch 1.5-2.6 s; mm-ar-cat-001 548 views (9 Dec)",
+    "readout": "TikTok at 48 h (21 Dec 12:00Z), IG at 24 h (20 Dec 12:30Z); compare with r14 cat-first-002 (18 Dec, same crops, different hook)",
+    "replace": "under 300 TikTok views at 48 h: the self-talk hook failed; next French slot uses a different hook, never a repost",
+    "expand": ">= 300 views, or avg watch >= 4 s, or >= 1 follow per 100 views: two more self-talk variants (H2, H3)"
+  }
+}

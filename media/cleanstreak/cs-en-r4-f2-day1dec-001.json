@@ -1,0 +1,108 @@
+{
+  "app": "cleanstreak",
+  "id": "cs-en-r4-f2-day1dec-001",
+  "kind": "carousel",
+  "lang": "en-US",
+  "format": "F2",
+  "storyboard": "content/cleanstreak/cs-en-r4-f2-day1dec-001/storyboard3.json",
+  "storyboard_sha256": "022e9754fc87548632fbb861371a2f771b32e6ce5b0e599dda15c50a0fdde524",
+  "renderer": "render3.py",
+  "renderer_version": "3.0",
+  "rendered_at_utc": "2026-12-13T11:52:07Z",
+  "rendered_from_branch": "operator/content-cs-en-r3-001-2026-12-12",
+  "assets": [
+    {
+      "name": "car_hands",
+      "type": "video",
+      "source": "pexels",
+      "title": "A Person's Hands on a Steering Wheel",
+      "author": "cottonbro studio",
+      "url": "https://videos.pexels.com/video-files/8388280/8388280-uhd_2732_1440_25fps.mp4",
+      "page_url": "https://www.pexels.com/video/a-person-s-hands-on-a-steering-wheel-8388280/",
+      "licence": "Pexels License",
+      "licence_url": "https://www.pexels.com/license/",
+      "sha256": "4ea8eb3a2d6397b450f86635fbb315d8772ffa95bacb10f819e5e09143d80307",
+      "width": 2732,
+      "height": 1440,
+      "duration_s": 33.6
+    },
+    {
+      "name": "counter",
+      "type": "image",
+      "source": "app",
+      "title": "CleanStreak US store screenshot 1 Streak (demo data)",
+      "author": "CleanStreak",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2a/87/15/2a8715ea-28f3-8d71-7ff3-1222c145bb55/1-Streak.jpg/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/us/app/id6759622418",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "89d7b89f79c03a24578bf495493237d99da662c6b38cd2c19ad4efb9b6f550eb",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    }
+  ],
+  "post_caption": "Day 1 in December, 3 days before Christmas. Hard timing, and you might be counting the hours.\nWhat day are you on? Drop the number in the comments.\n\nCleanStreak follows your streak and celebrates milestones. The second photo is an example screen with demo data from the App Store page.\nSubscription required (App Store), renews automatically unless canceled. Not medical treatment.\n\n#quitsmoking #stopsmoking #day1 #quitsmokingjourney",
+  "contact_sheet": "cleanstreak-cs-en-r4-f2-day1dec-001.contact.png",
+  "_tracking": {
+    "account": "tiktok:@cleanstreak.app4",
+    "tiktok": "https://apps.apple.com/us/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-en-r4-day1dec&mt=8",
+    "ai_media": false
+  },
+  "variant": "before-after",
+  "slides": [
+    {
+      "slide": "slide-01.jpg",
+      "asset": "car_hands",
+      "at_s": 8.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "Day 1\nin December",
+      "sub": "3 days before Christmas",
+      "px": 96,
+      "lines": [
+        "Day 1",
+        "in December"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "3 days before Christmas"
+        ]
+      }
+    },
+    {
+      "slide": "slide-02.jpg",
+      "asset": "counter",
+      "at_s": 0.0,
+      "crop": [
+        0.1285,
+        0.28,
+        0.8715,
+        0.888
+      ],
+      "caption_style": "band",
+      "text": "Demo data",
+      "sub": "Subscription required, auto-renews.\nNot medical treatment.",
+      "px": 96,
+      "lines": [
+        "Demo data"
+      ],
+      "sub_layout": {
+        "px": 44,
+        "lines": [
+          "Subscription required, auto-renews.",
+          "Not medical treatment."
+        ]
+      }
+    }
+  ],
+  "fonts": [
+    "NotoSans-Bold.ttf"
+  ]
+}

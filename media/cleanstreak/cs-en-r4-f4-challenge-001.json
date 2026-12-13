@@ -1,0 +1,259 @@
+{
+  "app": "cleanstreak",
+  "id": "cs-en-r4-f4-challenge-001",
+  "kind": "video",
+  "lang": "en-US",
+  "format": "F4-en (render3, no AI)",
+  "storyboard": "content/cleanstreak/cs-en-r4-f4-challenge-001/storyboard3.json",
+  "storyboard_sha256": "4b73f7b48d9315fee232bfbb7193b12583c327458ab8891b0cd7f5775a5f305e",
+  "renderer": "render3.py",
+  "renderer_version": "3.0",
+  "rendered_at_utc": "2026-12-13T11:52:17Z",
+  "rendered_from_branch": "operator/content-cs-en-r3-001-2026-12-12",
+  "assets": [
+    {
+      "name": "hand_typing",
+      "type": "video",
+      "source": "pixabay",
+      "title": "Hands typing a message on a smartphone",
+      "author": "chayka1270",
+      "url": "https://cdn.pixabay.com/video/2017/06/02/9490-220088148_large.mp4",
+      "page_url": "https://pixabay.com/videos/smartphone-mobile-phone-hand-finger-9490/",
+      "licence": "Pixabay Content License",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "sha256": "a4927255f91a4238c49dde14e0b61e4083044cd0bfd20134effe37db0ad75b3d",
+      "width": 1920,
+      "height": 1080,
+      "duration_s": 9.44
+    },
+    {
+      "name": "cezve_pour",
+      "type": "video",
+      "source": "pixabay",
+      "title": "Pouring Turkish coffee into a cup",
+      "author": "MockupGraphics",
+      "url": "https://cdn.pixabay.com/video/2021/03/30/69435-531102111_large.mp4",
+      "page_url": "https://pixabay.com/videos/coffee-turkish-coffee-cezve-69435/",
+      "licence": "Pixabay Content License",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "sha256": "2f55576a14418a9063b49db99e1238d3e11250f9389f6bf0887a591cb805f411",
+      "width": 1920,
+      "height": 1080,
+      "duration_s": 9.685
+    },
+    {
+      "name": "hand_cup",
+      "type": "video",
+      "source": "pixabay",
+      "title": "Hand holding a coffee cup",
+      "author": "Republica",
+      "url": "https://cdn.pixabay.com/video/2015/08/09/180-135788610_large.mp4",
+      "page_url": "https://pixabay.com/videos/coffee-cup-ceramic-hand-beverage-180/",
+      "licence": "Pixabay Content License",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "sha256": "027bdca099575541ebfc8ad0caee4c4e93107208a9dbe97605345833b77a48b9",
+      "width": 1920,
+      "height": 1080,
+      "duration_s": 5.76
+    },
+    {
+      "name": "counter",
+      "type": "image",
+      "source": "app",
+      "title": "CleanStreak US store screenshot 1 Streak (demo data)",
+      "author": "CleanStreak",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2a/87/15/2a8715ea-28f3-8d71-7ff3-1222c145bb55/1-Streak.jpg/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/us/app/id6759622418",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "89d7b89f79c03a24578bf495493237d99da662c6b38cd2c19ad4efb9b6f550eb",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    }
+  ],
+  "post_caption": "3-day challenge: no cigarettes from Christmas Eve to Dec 26.\nWhen a craving hits, log it and wait it out. Check your streak each night.\n\nJoining? Comment \"in\" and we'll check back on the 27th.\n\nCleanStreak follows your streak and lets you log urges and how strong they were. The app screen in this video shows demo data.\nSubscription required (App Store), renews automatically unless canceled. Not medical treatment.\n\n#quitsmoking #stopsmoking #christmaseve #3daychallenge",
+  "contact_sheet": "cleanstreak-cs-en-r4-f4-challenge-001.contact.png",
+  "_tracking": {
+    "account": "tiktok:@cleanstreak.app4",
+    "tiktok": "https://apps.apple.com/us/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-en-r4-challenge&mt=8",
+    "instagram": "https://apps.apple.com/us/app/id6759622418?pt=<PT_TOKEN>&ct=ig-cs-en-r4-challenge&mt=8",
+    "ai_media": false
+  },
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_s": 14.4,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "size_bytes": 5529210,
+    "crf": 20,
+    "integrated_lufs": -13.9
+  },
+  "sound": {
+    "source": "wikimedia-cc0",
+    "title": "bee-hive-pad-master",
+    "author": "John Bartmann",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/John_Bartmann_-_bee-hive-pad-master_%28audio%29.ogg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:John_Bartmann_-_bee-hive-pad-master_(audio).ogg",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "start": 180.0,
+    "sha256": "d09c38977a5a28873d1adbd5a5fadd6fee37b6abf5cc64ac29ea16d2f7763c2f",
+    "source_integrated_lufs": -9.59,
+    "source_true_peak_dbtp": -0.7,
+    "target_lufs": -14.0
+  },
+  "shots": [
+    {
+      "asset": "hand_typing",
+      "duration_s": 2.8,
+      "start_s": 1.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "push_in": 0.06,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "3-day challenge\nstarts tonight",
+          "at": 0.0,
+          "until": 1.4,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "3-day challenge",
+            "starts tonight"
+          ]
+        },
+        {
+          "text": "Dec 24 to Dec 26",
+          "at": 1.4,
+          "until": 2.8,
+          "pop": "words",
+          "px": 92,
+          "lines": [
+            "Dec 24 to Dec 26"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "hand_typing",
+      "duration_s": 1.8,
+      "start_s": 5.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "push_in": 0.04,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "No cigarettes.\nThree days.",
+          "at": 0.0,
+          "until": 1.8,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "No cigarettes.",
+            "Three days."
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "cezve_pour",
+      "duration_s": 2.6,
+      "start_s": 0.3,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "push_in": 0.05,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "Craving hits?\nLog the urge.",
+          "at": 0.0,
+          "until": 2.6,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Craving hits?",
+            "Log the urge."
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "counter",
+      "duration_s": 2.4,
+      "start_s": 0.0,
+      "crop": [
+        0.15116,
+        0.2995,
+        0.84884,
+        0.87175
+      ],
+      "push_in": 0.0,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "Watch the streak\nDemo data",
+          "at": 0.0,
+          "until": 2.4,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Watch the streak",
+            "Demo data"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "hand_cup",
+      "duration_s": 2.2,
+      "start_s": 0.5,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "push_in": 0.04,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "Comment “in”\nto join",
+          "at": 0.0,
+          "until": 2.2,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Comment “in”",
+            "to join"
+          ]
+        }
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "CleanStreak",
+    "store_line": "Subscription required, auto-renews\nApp Store",
+    "url_line": "Not medical treatment",
+    "duration": 2.6
+  },
+  "site_url": "https://kokolabs-dev.github.io/media/cleanstreak/cs-en-r4-f4-challenge-001.mp4",
+  "fonts": [
+    "NotoSans-Bold.ttf"
+  ]
+}

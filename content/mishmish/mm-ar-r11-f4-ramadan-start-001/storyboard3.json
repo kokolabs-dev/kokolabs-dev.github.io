@@ -1,0 +1,108 @@
+{
+  "schema": 3,
+  "kind": "video",
+  "app": "mishmish",
+  "id": "mm-ar-r11-f4-ramadan-start-001",
+  "lang": "ar",
+  "format": "F4 countdown goal + app demo",
+  "arabic_font": "sans",
+  "band": "solid",
+  "notes": "prop:mm:content-ar-r11-posts:2026-12-13. Ramadan audience build (Ramadan expected ~8 Feb 2027; on 21 Dec that is 49 days = seven weeks, hence «تقريبًا»). One idea: start the on-time prayer habit now, not on the first night of Ramadan. Hook = countdown + the viewer's own goal in first person («وأريد أن أدخله وصلاتي منتظمة»), the countdown family of mm-ar-r8-f3-ramadan-8weeks-001 but as a video with a goal line, so it is tagged countdown-goal. Payoff on the visible 'لقد صلّيت' button, then adhkar with counter. Crops (all proven): ar 02 focus cat [0.39,0.43,0.597,0.60] (hook, 2-line captions); ar 01 prayer list [0.444,0.487,0.81,0.787] one-line captions, push_in 0; ar 02 lower [0.215,0.432,0.795,0.908] one-line captions; ar 04 adhkar counter [0.356,0.738,0.6,0.938] at most 2 lines, push_in 0 (only shown static so far). No ar 06, no stock, no AI media. VALID POSTING WINDOW 19-25 Dec 2026 (seven weeks ± 3 days); after 25 Dec change the hook and caption to «ستة أسابيع». Claims map to the live ar listing (alert at prayer time, focus screen, log, adhkar with counter); blocking only in the post caption with «على الأجهزة المتوافقة». REVIEW CHECKS: (1) shot 1 captions at most 2 lines, cat circle readable below; (2) shots 2 and 3 captions on ONE line; (3) shot 4 at most 2 lines, counter not cut at the band edges; (4) no status bar, bezel or store headline. Status: written, not yet rendered.",
+  "assets": {
+    "app_prayers_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/36/87/82/3687829c-573e-473e-b407-1eaafa1f1d59/MM-baseline-ar-iphone-01-prayer-times.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    },
+    "app_focus_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/79/fe/70/79fe70a7-4f31-0641-1065-d433c7286db4/MM-baseline-ar-iphone-02-focus.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    },
+    "app_adhkar_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7f/6d/f2/7f6df2ef-597f-4522-a370-9e760ab699f9/MM-baseline-ar-iphone-04-adhkar.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    }
+  },
+  "shots": [
+    {
+      "asset": "app_focus_ar",
+      "crop": [0.39, 0.43, 0.597, 0.60],
+      "duration": 2.8,
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        {"text": "رمضان بعد سبعة أسابيع تقريبًا", "at": 0.0, "until": 1.4, "pop": "words"},
+        {"text": "وأريد أن أدخله وصلاتي منتظمة", "at": 1.4, "until": 2.8}
+      ]
+    },
+    {
+      "asset": "app_prayers_ar",
+      "crop": [0.444, 0.487, 0.81, 0.787],
+      "duration": 2.2,
+      "push_in": 0,
+      "caption_style": "band",
+      "captions": [
+        {"text": "أبدأ من اليوم", "at": 0.0, "until": 1.0},
+        {"text": "صلاة بعد صلاة", "at": 1.0, "until": 2.2}
+      ]
+    },
+    {
+      "asset": "app_focus_ar",
+      "crop": [0.215, 0.432, 0.795, 0.908],
+      "duration": 3.0,
+      "push_in": 0.04,
+      "caption_style": "band",
+      "captions": [
+        {"text": "شاشة هادئة وقت الصلاة", "at": 0.0, "until": 1.5},
+        {"text": "ثم: لقد صلّيت", "at": 1.5, "until": 3.0}
+      ]
+    },
+    {
+      "asset": "app_adhkar_ar",
+      "crop": [0.356, 0.738, 0.6, 0.938],
+      "duration": 2.4,
+      "push_in": 0,
+      "caption_style": "band",
+      "captions": [
+        {"text": "وأذكار بعد الصلاة مع عدّاد", "at": 0.0, "until": 2.4}
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "مشمش",
+    "store_line": "مشمش برو اشتراك يتجدد تلقائيًا.\nآب ستور وجوجل بلاي",
+    "url_line": "",
+    "duration": 2.2
+  },
+  "sound": {
+    "source": "pixabay",
+    "url": "https://cdn.pixabay.com/download/audio/2024/05/31/audio_dfcc64f061.mp3?filename=andrewfai-vocal-mmms-213611.mp3",
+    "page_url": "https://pixabay.com/music/vocal-vocal-mmms-213611/",
+    "licence_url": "https://pixabay.com/service/license-summary/",
+    "title": "Vocal Mmms",
+    "author": "andrewfai",
+    "start": 90.0
+  },
+  "post_caption": "رمضان بعد سبعة أسابيع تقريبًا. لا تنتظر الليلة الأولى، ابدأ من اليوم، صلاة بعد صلاة.\nفي مشمش يصلك تنبيه عند دخول وقت الصلاة، وتظهر شاشة هادئة، وتسجّل صلاتك بضغطة على «لقد صلّيت»، ومعك أذكار بعد الصلاة مع عدّاد. ويمكنه قفل التطبيقات التي تختارها على الأجهزة المتوافقة.\nمشمش على آب ستور وجوجل بلاي. مشمش Pro اشتراك يتجدد تلقائيًا.\nالشاشات من صور المتجر ببيانات تجريبية.\nبأي صلاة ستبدأ؟ اكتبها في التعليقات.\n#رمضان #الاستعداد_لرمضان #الصلاة #مشمش",
+  "_sfx_cues": [
+    {"at": 0.0, "sfx": "soft pop per word (countdown)"},
+    {"at": 2.8, "sfx": "whoosh"},
+    {"at": 6.5, "sfx": "tap"},
+    {"at": 8.0, "sfx": "soft bead click x3 (counter)"},
+    {"at": 10.4, "sfx": "success chime"}
+  ],
+  "_tracking": {
+    "account": {"tiktok": "@mishmish548", "instagram": "@mishmishprayer", "youtube": "none (no MishMish channel)"},
+    "strategy": "S-mm-ar-F4-countdowngoal-ramadan-start-msa",
+    "strategy_tags": {"hook": "countdown-goal", "format": "F4-screen-only", "language": "ar-msa", "mode": "demo", "angle": "ramadan-prep-start-now", "footage": "app-screens-only", "season": "ramadan-2027-build"},
+    "slot_utc": {"tiktok": "2026-12-21T10:30:00Z", "instagram_reel": "2026-12-21T11:00:00Z"},
+    "valid_until": "2026-12-25 (then «ستة أسابيع»)",
+    "ai_media": false,
+    "gate": "render + contact-sheet review + -m1 SFX remix + ChatGPT pre-posting score >= 8/10"
+  }
+}

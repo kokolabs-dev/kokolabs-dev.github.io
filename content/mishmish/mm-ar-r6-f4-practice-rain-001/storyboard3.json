@@ -6,6 +6,7 @@
   "lang": "ar",
   "format": "F4 text hook + app demo",
   "arabic_font": "sans",
+  "_hold": "prop:mm:fix-render-r13-line-mechanical:2026-12-13: shot 2 (06-insights, caption 'يمكنكم مراجعة صلواتكم في التقويم') cannot pass with a crop. Measured on the live ar 06-insights screenshot: no full-width text-free strip exists between the status bar and the tab bar (largest gaps ~45-55 px of 2576, y ~0.452-0.470 and ~0.494-0.514), while the render3 band needs ~12-21 % of the crop height (y 250-800 of 1920), and BAND_ALPHA 224 (88 %) lets the header or calendar text read through it. Every 9:16 crop that starts below the 'أيامك السبعة الأخيرة / 27 صلاة' header cuts calendar cells at the sides (full card width needs a crop 0.52 of the image tall, and only ~0.36 is left between the card top and the 'تفاصيل الصلوات' line). Unblock with either an opaque band in render3 (BAND_ALPHA 255, a renderer task) or a re-cut on renderer 2 (schema 1: solid band beside the image). Shot 3 and the H items (9:41, bezel, store background) are fixed.",
   "notes": "Written by mm:marketing:2026-12-10-h12; committed by ext:mm:content-commit-render:ar-r6-h12:2026-12-10; ChatGPT batch F applied by ext:mm:content-chatgpt-fixes-ar-r6:2026-12-10. r6 render scored 5-7/10 in ChatGPT pre-posting batch H (11 Dec, piece A) and was NOT posted. Batch H fixes applied by ext:mm:content-chatgpt-fixes-ar-r6-h:2026-12-11 (coordinator decisions): hook is now one caption without word pops over the rain window «بعد صلاة العشاء، هل تسجّلون صلاتكم؟»; the prayer-times shot is DROPPED (its demo times 07:00/14:00 look wrong to viewers); the cut goes straight from the hook to the prayer log/calendar screen (store screenshot 06 'insights', the same screen the carousel uses for «راجع أيامك في التقويم»); the cat shot stays; end card «مشمش» / «مشمش باشتراك برو على آب ستور وجوجل بلاي». Asset app_prayer_times_ar removed (every declared asset must be used). New length 10.2 s: 2.4 s hook + 3.0 s log screen + 2.4 s cat + 2.4 s end card. The id keeps 'practice' only so render-shorts re-renders the same id. Hook stock: Pixabay 11722 (2017, no AI label re-checked 10 Dec), start 0.0, 2.4 s used; duration not shown on the page, so the render itself is the length check. App screens: live App Store ar screenshots v1.0.4; crop [0.10,0.27,0.90,0.98] proven on insights/companion. No app-blocking claim, no 'free'. Sound: Pixabay Music 'Vocal Mmms' unchanged, start 20.0. render3 embeds one bed only; SFX on cuts are REQUIRED before posting: coordinator adds them as the -m1 remix at the (updated) times in _sfx_cues. Do not post the render without the -m1 SFX pass and a new >= 8/10 pre-posting score.",
   "assets": {
     "rain_window": {
@@ -37,9 +38,11 @@
      "captions": [
        {"text": "بعد صلاة العشاء، هل تسجّلون صلاتكم؟", "at": 0.0, "until": 2.4}
      ]},
-    {"asset": "app_insights_ar", "duration": 3.0, "crop": [0.10, 0.27, 0.90, 0.98], "push_in": 0.05, "caption_style": "band",
+    {"asset": "app_insights_ar", "duration": 3.0, "crop": [0.19, 0.35, 0.807, 0.855], "push_in": 0.05, "caption_style": "band",
+     "notes": "fix 13 Dec (prop:mm:fix-render-r13-line-mechanical): was [0.10,0.27,0.90,0.98] = full phone, '9:41', bezel, store background (review cells 3-4). Now the screen-only insights crop of mm-ar-r8-f4-fajr-winter-001 shot 3 (below the status bar, exact 9:16), which clears the H items. It does NOT clear the see-through band: see _hold.",
      "captions": [{"text": "يمكنكم مراجعة صلواتكم في التقويم", "at": 0.0, "until": 3.0}]},
-    {"asset": "app_companion_ar", "duration": 2.4, "crop": [0.10, 0.27, 0.90, 0.98], "push_in": 0.04, "caption_style": "band",
+    {"asset": "app_companion_ar", "duration": 2.4, "crop": [0.228, 0.385, 0.772, 0.83], "push_in": 0.04, "caption_style": "band",
+     "notes": "fix 13 Dec (prop:mm:fix-render-r13-line-mechanical): was [0.10,0.27,0.90,0.98] = full phone, '9:41', bezel, store background (review cells 3-4). Now the companion crop of mm-ar-r8-f4-fajr-winter-001 shot 4, which the same review passed (fajr cell 5 clean): below the status bar and the in-app 'مشمش' title (y ~0.36-0.38), above the زيّن/المجموعة pill (y ~0.833), inside the screen.",
      "captions": [{"text": "ومعكم قطّ لطيف", "at": 0.0, "until": 2.4}]}
   ],
   "end_card": {

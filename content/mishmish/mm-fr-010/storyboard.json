@@ -27,7 +27,8 @@
       "duration": 2.4,
       "text": "Une alerte à l’heure\nde chaque adhan",
       "caption_band": "bottom",
-      "crop": [0.06, 0.36, 0.94, 0.96]
+      "crop": [0.195, 0.582, 0.797, 0.85],
+      "notes": "fix 13 Dec (prop:mm:fix-render-r13-line-mechanical): was [0.06,0.36,0.94,0.96] = whole phone on the store background (review cell 4). Now screen-only: same x and bottom edge as shot 2 (passed, cell 3), top moved below the '2 prières sur 5 · série de 3 jours' line (y ~0.56-0.575) so the cell shows the Fajr..Isha list with times, not a copy of shot 2."
     },
     {
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/c6/53/84c65376-e4e6-03d9-6f6e-128d7969345e/MM-baseline-fr-iphone-06-insights.png/1290x2796bb.jpg",
@@ -41,7 +42,8 @@
       "duration": 2.0,
       "text": "Avec un petit chat\nà tes côtés",
       "caption_band": "bottom",
-      "crop": [0.1, 0.55, 0.9, 0.815]
+      "crop": [0.215, 0.55, 0.795, 0.815],
+      "notes": "fix 13 Dec (prop:mm:fix-render-r13-line-mechanical): was [0.1,0.55,0.9,0.815] = phone edges + store strip (review cell 6). x narrowed to the screen; y unchanged (no text in this band of the room)."
     }
   ],
   "end_card": {"app_name": "MishMish", "store_line": "MishMish Pro est un abonnement à renouvellement automatique.", "url_line": "App Store et Google Play", "duration": 2.8},

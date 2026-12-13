@@ -5,10 +5,10 @@
   "lang": "en",
   "format": "IAE-NY27",
   "storyboard": "content/cleanstreak/cs-ny27-event-en/storyboard3.json",
-  "storyboard_sha256": "c974d0d721f673f4333bf47c0698d12ac510978eeb54d3dc60b34519f8e61034",
+  "storyboard_sha256": "161a45e0b072ed074c566690d6c86126ca0b9f49b7128ed0e8cad0e381ac4c89",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-13T15:04:58Z",
+  "rendered_at_utc": "2026-12-13T23:25:16Z",
   "rendered_from_branch": "operator/content-render-cs-ny27-event-2026-12-13",
   "assets": [
     {
@@ -21,7 +21,7 @@
       "page_url": "https://apps.apple.com/us/app/id6759622418",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "bf41b2f0923a99331c0e0f82ecd1cd939a55bd9f6fea747463f4ef5c6fc932ac",
+      "sha256": "89d7b89f79c03a24578bf495493237d99da662c6b38cd2c19ad4efb9b6f550eb",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -47,10 +47,10 @@
       "asset": "counter",
       "at_s": 0.0,
       "crop": [
-        0.1,
-        0.275,
-        0.9,
-        0.8
+        0.115,
+        0.285,
+        0.885,
+        0.81
       ],
       "caption_style": "band",
       "text": "",
@@ -71,9 +71,9 @@
         0.74
       ],
       "screen_box": [
-        729,
+        737,
         140,
-        1191,
+        1182,
         799
       ],
       "label": "Demo data"
@@ -83,10 +83,10 @@
       "asset": "counter",
       "at_s": 0.0,
       "crop": [
-        0.085,
+        0.115,
         0.245,
-        0.915,
-        0.915
+        0.885,
+        0.815
       ],
       "caption_style": "band",
       "text": "",
@@ -99,13 +99,13 @@
         0.07,
         0.1,
         0.93,
-        0.76
+        0.72
       ],
       "screen_box": [
-        178,
+        170,
         192,
-        901,
-        1459
+        910,
+        1382
       ],
       "label": "Demo data"
     }

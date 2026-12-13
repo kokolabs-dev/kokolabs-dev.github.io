@@ -7,8 +7,8 @@
     "files_error": 0,
     "strings_checked": 313,
     "requests": 39,
-    "blocking": 123,
-    "justified": 44,
+    "blocking": 114,
+    "justified": 54,
     "style": 45
   },
   "files": [
@@ -404,7 +404,7 @@
       "strings": 10,
       "requests": 1,
       "status": "ok",
-      "matches": 9,
+      "matches": 10,
       "warnings": [],
       "error": null
     },
@@ -4174,9 +4174,34 @@
     },
     {
       "file": "content/mishmish/mm-fr-r11-f1-pov-001/storyboard3.json",
+      "where": "end_card.store_line",
+      "language": "fr-BE",
+      "text": "MishMish Pro est un abonnement à renouvellement automatique.",
+      "match": "MishMish",
+      "offset": 0,
+      "length": 8,
+      "rule_id": "FR_SPELLING_RULE",
+      "rule_description": "Faute de frappe possible",
+      "category_id": "TYPOS",
+      "category_name": "Faute de frappe possible",
+      "issue_type": "misspelling",
+      "message": "Faute de frappe possible trouvée.",
+      "short_message": "Faute de frappe",
+      "replacements": [
+        "Minimise",
+        "Minimisé",
+        "Minimisa",
+        "Mimis",
+        "Misais"
+      ],
+      "severity": "justified",
+      "justification": "Brand name (app)."
+    },
+    {
+      "file": "content/mishmish/mm-fr-r11-f1-pov-001/storyboard3.json",
       "where": "post_caption",
       "language": "fr-BE",
-      "text": "L’adhan de Dhuhr tombe et toi, tu scrolles « encore deux minutes »…\nAvec MishMish : une alerte à l’heure de chaque adhan, un écran calme pour te concentrer sur ta prière et, sur les appareils compatibles, le blocage des applis de ton choix. Tu notes ta prière et tu la retrouves dans ton calendrier.\nEt toi, c’est quelle prière qui te file entre les doigts ?\nMishMish Pro est un abonnement facultatif, sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
+      "text": "L’adhan de Dhuhr tombe et toi, tu scrolles « encore deux minutes »…\nAvec MishMish : une alerte à l’heure de chaque adhan, un écran calme pour te concentrer sur ta prière et, sur les appareils compatibles, le blocage des applis de ton choix. Tu notes ta prière et tu la retrouves dans ton calendrier.\nEt toi, c’est quelle prière qui te file entre les doigts ?\nMishMish Pro est un abonnement à renouvellement automatique.\nDisponible sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
       "match": "adhan",
       "offset": 2,
       "length": 5,
@@ -4198,7 +4223,7 @@
       "file": "content/mishmish/mm-fr-r11-f1-pov-001/storyboard3.json",
       "where": "post_caption",
       "language": "fr-BE",
-      "text": "L’adhan de Dhuhr tombe et toi, tu scrolles « encore deux minutes »…\nAvec MishMish : une alerte à l’heure de chaque adhan, un écran calme pour te concentrer sur ta prière et, sur les appareils compatibles, le blocage des applis de ton choix. Tu notes ta prière et tu la retrouves dans ton calendrier.\nEt toi, c’est quelle prière qui te file entre les doigts ?\nMishMish Pro est un abonnement facultatif, sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
+      "text": "L’adhan de Dhuhr tombe et toi, tu scrolles « encore deux minutes »…\nAvec MishMish : une alerte à l’heure de chaque adhan, un écran calme pour te concentrer sur ta prière et, sur les appareils compatibles, le blocage des applis de ton choix. Tu notes ta prière et tu la retrouves dans ton calendrier.\nEt toi, c’est quelle prière qui te file entre les doigts ?\nMishMish Pro est un abonnement à renouvellement automatique.\nDisponible sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
       "match": "Dhuhr",
       "offset": 11,
       "length": 5,
@@ -4223,7 +4248,7 @@
       "file": "content/mishmish/mm-fr-r11-f1-pov-001/storyboard3.json",
       "where": "post_caption",
       "language": "fr-BE",
-      "text": "L’adhan de Dhuhr tombe et toi, tu scrolles « encore deux minutes »…\nAvec MishMish : une alerte à l’heure de chaque adhan, un écran calme pour te concentrer sur ta prière et, sur les appareils compatibles, le blocage des applis de ton choix. Tu notes ta prière et tu la retrouves dans ton calendrier.\nEt toi, c’est quelle prière qui te file entre les doigts ?\nMishMish Pro est un abonnement facultatif, sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
+      "text": "L’adhan de Dhuhr tombe et toi, tu scrolles « encore deux minutes »…\nAvec MishMish : une alerte à l’heure de chaque adhan, un écran calme pour te concentrer sur ta prière et, sur les appareils compatibles, le blocage des applis de ton choix. Tu notes ta prière et tu la retrouves dans ton calendrier.\nEt toi, c’est quelle prière qui te file entre les doigts ?\nMishMish Pro est un abonnement à renouvellement automatique.\nDisponible sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
       "match": "MishMish",
       "offset": 73,
       "length": 8,
@@ -4248,7 +4273,7 @@
       "file": "content/mishmish/mm-fr-r11-f1-pov-001/storyboard3.json",
       "where": "post_caption",
       "language": "fr-BE",
-      "text": "L’adhan de Dhuhr tombe et toi, tu scrolles « encore deux minutes »…\nAvec MishMish : une alerte à l’heure de chaque adhan, un écran calme pour te concentrer sur ta prière et, sur les appareils compatibles, le blocage des applis de ton choix. Tu notes ta prière et tu la retrouves dans ton calendrier.\nEt toi, c’est quelle prière qui te file entre les doigts ?\nMishMish Pro est un abonnement facultatif, sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
+      "text": "L’adhan de Dhuhr tombe et toi, tu scrolles « encore deux minutes »…\nAvec MishMish : une alerte à l’heure de chaque adhan, un écran calme pour te concentrer sur ta prière et, sur les appareils compatibles, le blocage des applis de ton choix. Tu notes ta prière et tu la retrouves dans ton calendrier.\nEt toi, c’est quelle prière qui te file entre les doigts ?\nMishMish Pro est un abonnement à renouvellement automatique.\nDisponible sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
       "match": "adhan",
       "offset": 115,
       "length": 5,
@@ -4270,7 +4295,7 @@
       "file": "content/mishmish/mm-fr-r11-f1-pov-001/storyboard3.json",
       "where": "post_caption",
       "language": "fr-BE",
-      "text": "L’adhan de Dhuhr tombe et toi, tu scrolles « encore deux minutes »…\nAvec MishMish : une alerte à l’heure de chaque adhan, un écran calme pour te concentrer sur ta prière et, sur les appareils compatibles, le blocage des applis de ton choix. Tu notes ta prière et tu la retrouves dans ton calendrier.\nEt toi, c’est quelle prière qui te file entre les doigts ?\nMishMish Pro est un abonnement facultatif, sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
+      "text": "L’adhan de Dhuhr tombe et toi, tu scrolles « encore deux minutes »…\nAvec MishMish : une alerte à l’heure de chaque adhan, un écran calme pour te concentrer sur ta prière et, sur les appareils compatibles, le blocage des applis de ton choix. Tu notes ta prière et tu la retrouves dans ton calendrier.\nEt toi, c’est quelle prière qui te file entre les doigts ?\nMishMish Pro est un abonnement à renouvellement automatique.\nDisponible sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
       "match": "MishMish",
       "offset": 359,
       "length": 8,
@@ -4310,8 +4335,8 @@
         "Shou",
         "Shou r"
       ],
-      "severity": "blocking",
-      "justification": null
+      "severity": "justified",
+      "justification": "Same word as 'shour' at the start of a caption (slide 2 of mm-fr-r11-f3-ramadan-001); added 13 Dec 2026."
     },
     {
       "file": "content/mishmish/mm-fr-r11-f3-ramadan-001/storyboard3.json",
@@ -4334,8 +4359,8 @@
         "atour",
         "Four"
       ],
-      "severity": "blocking",
-      "justification": null
+      "severity": "justified",
+      "justification": "Breaking of the fast at Maghrib (Arabic iftar), the usual word among French-speaking Muslims of Maghrebi background; added 13 Dec 2026 for mm-fr-r11-f3-ramadan-001."
     },
     {
       "file": "content/mishmish/mm-fr-r11-f3-ramadan-001/storyboard3.json",
@@ -4355,8 +4380,8 @@
       "replacements": [
         "Shou"
       ],
-      "severity": "blocking",
-      "justification": null
+      "severity": "justified",
+      "justification": "Pre-dawn Ramadan meal (Arabic suhur), the spelling French-speaking Muslims of Maghrebi background use; added 13 Dec 2026 for mm-fr-r11-f3-ramadan-001 (slides 3, 5 and caption)."
     },
     {
       "file": "content/mishmish/mm-fr-r11-f3-ramadan-001/storyboard3.json",
@@ -4423,8 +4448,8 @@
         "atour",
         "Four"
       ],
-      "severity": "blocking",
-      "justification": null
+      "severity": "justified",
+      "justification": "Breaking of the fast at Maghrib (Arabic iftar), the usual word among French-speaking Muslims of Maghrebi background; added 13 Dec 2026 for mm-fr-r11-f3-ramadan-001."
     },
     {
       "file": "content/mishmish/mm-fr-r11-f3-ramadan-001/storyboard3.json",
@@ -4487,8 +4512,8 @@
       "replacements": [
         "Shou"
       ],
-      "severity": "blocking",
-      "justification": null
+      "severity": "justified",
+      "justification": "Pre-dawn Ramadan meal (Arabic suhur), the spelling French-speaking Muslims of Maghrebi background use; added 13 Dec 2026 for mm-fr-r11-f3-ramadan-001 (slides 3, 5 and caption)."
     },
     {
       "file": "content/mishmish/mm-fr-r11-f3-ramadan-001/storyboard3.json",
@@ -4555,8 +4580,8 @@
         "atour",
         "Four"
       ],
-      "severity": "blocking",
-      "justification": null
+      "severity": "justified",
+      "justification": "Breaking of the fast at Maghrib (Arabic iftar), the usual word among French-speaking Muslims of Maghrebi background; added 13 Dec 2026 for mm-fr-r11-f3-ramadan-001."
     },
     {
       "file": "content/mishmish/mm-fr-r11-f3-ramadan-001/storyboard3.json",
@@ -4657,7 +4682,7 @@
       "file": "content/mishmish/mm-fr-r11-f3-ramadan-001/storyboard3.json",
       "where": "slides[9].sub",
       "language": "fr-BE",
-      "text": "MishMish Pro : abonnement facultatif",
+      "text": "MishMish Pro est un abonnement à renouvellement automatique.",
       "match": "MishMish",
       "offset": 0,
       "length": 8,
@@ -4682,7 +4707,7 @@
       "file": "content/mishmish/mm-fr-r11-f3-ramadan-001/storyboard3.json",
       "where": "post_caption",
       "language": "fr-BE",
-      "text": "Ramadan 2027 commence dans environ 8 semaines : début attendu le lundi 8 février, à confirmer avec le croissant.\nÀ Paris, le ftour tombe à 17h59 le premier jour et vers 18h45 à la fin du mois. Pour le shour, tout dépend du calendrier de ta mosquée : le premier jour, Fajr est à 6h24 avec un calcul à 18° et à 7h00 avec le calcul UOIF (12°). Suis toujours l’horaire de ta mosquée.\nEnregistre ce post et dis-nous en commentaire quel calendrier suit ta mosquée.\nDans MishMish : les horaires de prière pour ton lieu et la méthode de ton choix, une alerte à chaque adhan, tes adhkar avec compteur, le suivi de tes prières et un écran calme pour prier (blocage d’applis sur les appareils compatibles).\nMishMish Pro est un abonnement facultatif, sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
+      "text": "Ramadan 2027 commence dans environ 8 semaines : début attendu le lundi 8 février, à confirmer avec le croissant.\nÀ Paris, le ftour tombe à 17h59 le premier jour et vers 18h45 à la fin du mois. Pour le shour, tout dépend du calendrier de ta mosquée : le premier jour, Fajr est à 6h24 avec un calcul à 18° et à 7h00 avec le calcul UOIF (12°). Suis toujours l’horaire de ta mosquée.\nEnregistre ce post et dis-nous en commentaire quel calendrier suit ta mosquée.\nDans MishMish : les horaires de prière pour ton lieu et la méthode de ton choix, une alerte à chaque adhan, tes adhkar avec compteur, le suivi de tes prières et un écran calme pour prier (blocage d’applis sur les appareils compatibles).\nMishMish Pro est un abonnement à renouvellement automatique.\nDisponible sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
       "match": "ftour",
       "offset": 125,
       "length": 5,
@@ -4699,14 +4724,14 @@
         "atour",
         "Four"
       ],
-      "severity": "blocking",
-      "justification": null
+      "severity": "justified",
+      "justification": "Breaking of the fast at Maghrib (Arabic iftar), the usual word among French-speaking Muslims of Maghrebi background; added 13 Dec 2026 for mm-fr-r11-f3-ramadan-001."
     },
     {
       "file": "content/mishmish/mm-fr-r11-f3-ramadan-001/storyboard3.json",
       "where": "post_caption",
       "language": "fr-BE",
-      "text": "Ramadan 2027 commence dans environ 8 semaines : début attendu le lundi 8 février, à confirmer avec le croissant.\nÀ Paris, le ftour tombe à 17h59 le premier jour et vers 18h45 à la fin du mois. Pour le shour, tout dépend du calendrier de ta mosquée : le premier jour, Fajr est à 6h24 avec un calcul à 18° et à 7h00 avec le calcul UOIF (12°). Suis toujours l’horaire de ta mosquée.\nEnregistre ce post et dis-nous en commentaire quel calendrier suit ta mosquée.\nDans MishMish : les horaires de prière pour ton lieu et la méthode de ton choix, une alerte à chaque adhan, tes adhkar avec compteur, le suivi de tes prières et un écran calme pour prier (blocage d’applis sur les appareils compatibles).\nMishMish Pro est un abonnement facultatif, sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
+      "text": "Ramadan 2027 commence dans environ 8 semaines : début attendu le lundi 8 février, à confirmer avec le croissant.\nÀ Paris, le ftour tombe à 17h59 le premier jour et vers 18h45 à la fin du mois. Pour le shour, tout dépend du calendrier de ta mosquée : le premier jour, Fajr est à 6h24 avec un calcul à 18° et à 7h00 avec le calcul UOIF (12°). Suis toujours l’horaire de ta mosquée.\nEnregistre ce post et dis-nous en commentaire quel calendrier suit ta mosquée.\nDans MishMish : les horaires de prière pour ton lieu et la méthode de ton choix, une alerte à chaque adhan, tes adhkar avec compteur, le suivi de tes prières et un écran calme pour prier (blocage d’applis sur les appareils compatibles).\nMishMish Pro est un abonnement à renouvellement automatique.\nDisponible sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
       "match": "17h59",
       "offset": 139,
       "length": 5,
@@ -4728,7 +4753,7 @@
       "file": "content/mishmish/mm-fr-r11-f3-ramadan-001/storyboard3.json",
       "where": "post_caption",
       "language": "fr-BE",
-      "text": "Ramadan 2027 commence dans environ 8 semaines : début attendu le lundi 8 février, à confirmer avec le croissant.\nÀ Paris, le ftour tombe à 17h59 le premier jour et vers 18h45 à la fin du mois. Pour le shour, tout dépend du calendrier de ta mosquée : le premier jour, Fajr est à 6h24 avec un calcul à 18° et à 7h00 avec le calcul UOIF (12°). Suis toujours l’horaire de ta mosquée.\nEnregistre ce post et dis-nous en commentaire quel calendrier suit ta mosquée.\nDans MishMish : les horaires de prière pour ton lieu et la méthode de ton choix, une alerte à chaque adhan, tes adhkar avec compteur, le suivi de tes prières et un écran calme pour prier (blocage d’applis sur les appareils compatibles).\nMishMish Pro est un abonnement facultatif, sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
+      "text": "Ramadan 2027 commence dans environ 8 semaines : début attendu le lundi 8 février, à confirmer avec le croissant.\nÀ Paris, le ftour tombe à 17h59 le premier jour et vers 18h45 à la fin du mois. Pour le shour, tout dépend du calendrier de ta mosquée : le premier jour, Fajr est à 6h24 avec un calcul à 18° et à 7h00 avec le calcul UOIF (12°). Suis toujours l’horaire de ta mosquée.\nEnregistre ce post et dis-nous en commentaire quel calendrier suit ta mosquée.\nDans MishMish : les horaires de prière pour ton lieu et la méthode de ton choix, une alerte à chaque adhan, tes adhkar avec compteur, le suivi de tes prières et un écran calme pour prier (blocage d’applis sur les appareils compatibles).\nMishMish Pro est un abonnement à renouvellement automatique.\nDisponible sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
       "match": "18h45",
       "offset": 169,
       "length": 5,
@@ -4750,7 +4775,7 @@
       "file": "content/mishmish/mm-fr-r11-f3-ramadan-001/storyboard3.json",
       "where": "post_caption",
       "language": "fr-BE",
-      "text": "Ramadan 2027 commence dans environ 8 semaines : début attendu le lundi 8 février, à confirmer avec le croissant.\nÀ Paris, le ftour tombe à 17h59 le premier jour et vers 18h45 à la fin du mois. Pour le shour, tout dépend du calendrier de ta mosquée : le premier jour, Fajr est à 6h24 avec un calcul à 18° et à 7h00 avec le calcul UOIF (12°). Suis toujours l’horaire de ta mosquée.\nEnregistre ce post et dis-nous en commentaire quel calendrier suit ta mosquée.\nDans MishMish : les horaires de prière pour ton lieu et la méthode de ton choix, une alerte à chaque adhan, tes adhkar avec compteur, le suivi de tes prières et un écran calme pour prier (blocage d’applis sur les appareils compatibles).\nMishMish Pro est un abonnement facultatif, sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
+      "text": "Ramadan 2027 commence dans environ 8 semaines : début attendu le lundi 8 février, à confirmer avec le croissant.\nÀ Paris, le ftour tombe à 17h59 le premier jour et vers 18h45 à la fin du mois. Pour le shour, tout dépend du calendrier de ta mosquée : le premier jour, Fajr est à 6h24 avec un calcul à 18° et à 7h00 avec le calcul UOIF (12°). Suis toujours l’horaire de ta mosquée.\nEnregistre ce post et dis-nous en commentaire quel calendrier suit ta mosquée.\nDans MishMish : les horaires de prière pour ton lieu et la méthode de ton choix, une alerte à chaque adhan, tes adhkar avec compteur, le suivi de tes prières et un écran calme pour prier (blocage d’applis sur les appareils compatibles).\nMishMish Pro est un abonnement à renouvellement automatique.\nDisponible sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
       "match": "shour",
       "offset": 201,
       "length": 5,
@@ -4764,14 +4789,14 @@
       "replacements": [
         "Shou"
       ],
-      "severity": "blocking",
-      "justification": null
+      "severity": "justified",
+      "justification": "Pre-dawn Ramadan meal (Arabic suhur), the spelling French-speaking Muslims of Maghrebi background use; added 13 Dec 2026 for mm-fr-r11-f3-ramadan-001 (slides 3, 5 and caption)."
     },
     {
       "file": "content/mishmish/mm-fr-r11-f3-ramadan-001/storyboard3.json",
       "where": "post_caption",
       "language": "fr-BE",
-      "text": "Ramadan 2027 commence dans environ 8 semaines : début attendu le lundi 8 février, à confirmer avec le croissant.\nÀ Paris, le ftour tombe à 17h59 le premier jour et vers 18h45 à la fin du mois. Pour le shour, tout dépend du calendrier de ta mosquée : le premier jour, Fajr est à 6h24 avec un calcul à 18° et à 7h00 avec le calcul UOIF (12°). Suis toujours l’horaire de ta mosquée.\nEnregistre ce post et dis-nous en commentaire quel calendrier suit ta mosquée.\nDans MishMish : les horaires de prière pour ton lieu et la méthode de ton choix, une alerte à chaque adhan, tes adhkar avec compteur, le suivi de tes prières et un écran calme pour prier (blocage d’applis sur les appareils compatibles).\nMishMish Pro est un abonnement facultatif, sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
+      "text": "Ramadan 2027 commence dans environ 8 semaines : début attendu le lundi 8 février, à confirmer avec le croissant.\nÀ Paris, le ftour tombe à 17h59 le premier jour et vers 18h45 à la fin du mois. Pour le shour, tout dépend du calendrier de ta mosquée : le premier jour, Fajr est à 6h24 avec un calcul à 18° et à 7h00 avec le calcul UOIF (12°). Suis toujours l’horaire de ta mosquée.\nEnregistre ce post et dis-nous en commentaire quel calendrier suit ta mosquée.\nDans MishMish : les horaires de prière pour ton lieu et la méthode de ton choix, une alerte à chaque adhan, tes adhkar avec compteur, le suivi de tes prières et un écran calme pour prier (blocage d’applis sur les appareils compatibles).\nMishMish Pro est un abonnement à renouvellement automatique.\nDisponible sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
       "match": "Fajr",
       "offset": 267,
       "length": 4,
@@ -4786,14 +4811,14 @@
         "Far",
         "FAR"
       ],
-      "severity": "blocking",
-      "justification": null
+      "severity": "justified",
+      "justification": "Name of the dawn prayer, as written in the MishMish app and api.aladhan.com; added 13 Dec 2026 for the mm-fr-r11-f3-ramadan-001 caption."
     },
     {
       "file": "content/mishmish/mm-fr-r11-f3-ramadan-001/storyboard3.json",
       "where": "post_caption",
       "language": "fr-BE",
-      "text": "Ramadan 2027 commence dans environ 8 semaines : début attendu le lundi 8 février, à confirmer avec le croissant.\nÀ Paris, le ftour tombe à 17h59 le premier jour et vers 18h45 à la fin du mois. Pour le shour, tout dépend du calendrier de ta mosquée : le premier jour, Fajr est à 6h24 avec un calcul à 18° et à 7h00 avec le calcul UOIF (12°). Suis toujours l’horaire de ta mosquée.\nEnregistre ce post et dis-nous en commentaire quel calendrier suit ta mosquée.\nDans MishMish : les horaires de prière pour ton lieu et la méthode de ton choix, une alerte à chaque adhan, tes adhkar avec compteur, le suivi de tes prières et un écran calme pour prier (blocage d’applis sur les appareils compatibles).\nMishMish Pro est un abonnement facultatif, sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
+      "text": "Ramadan 2027 commence dans environ 8 semaines : début attendu le lundi 8 février, à confirmer avec le croissant.\nÀ Paris, le ftour tombe à 17h59 le premier jour et vers 18h45 à la fin du mois. Pour le shour, tout dépend du calendrier de ta mosquée : le premier jour, Fajr est à 6h24 avec un calcul à 18° et à 7h00 avec le calcul UOIF (12°). Suis toujours l’horaire de ta mosquée.\nEnregistre ce post et dis-nous en commentaire quel calendrier suit ta mosquée.\nDans MishMish : les horaires de prière pour ton lieu et la méthode de ton choix, une alerte à chaque adhan, tes adhkar avec compteur, le suivi de tes prières et un écran calme pour prier (blocage d’applis sur les appareils compatibles).\nMishMish Pro est un abonnement à renouvellement automatique.\nDisponible sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
       "match": "6h24",
       "offset": 278,
       "length": 4,
@@ -4815,7 +4840,7 @@
       "file": "content/mishmish/mm-fr-r11-f3-ramadan-001/storyboard3.json",
       "where": "post_caption",
       "language": "fr-BE",
-      "text": "Ramadan 2027 commence dans environ 8 semaines : début attendu le lundi 8 février, à confirmer avec le croissant.\nÀ Paris, le ftour tombe à 17h59 le premier jour et vers 18h45 à la fin du mois. Pour le shour, tout dépend du calendrier de ta mosquée : le premier jour, Fajr est à 6h24 avec un calcul à 18° et à 7h00 avec le calcul UOIF (12°). Suis toujours l’horaire de ta mosquée.\nEnregistre ce post et dis-nous en commentaire quel calendrier suit ta mosquée.\nDans MishMish : les horaires de prière pour ton lieu et la méthode de ton choix, une alerte à chaque adhan, tes adhkar avec compteur, le suivi de tes prières et un écran calme pour prier (blocage d’applis sur les appareils compatibles).\nMishMish Pro est un abonnement facultatif, sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
+      "text": "Ramadan 2027 commence dans environ 8 semaines : début attendu le lundi 8 février, à confirmer avec le croissant.\nÀ Paris, le ftour tombe à 17h59 le premier jour et vers 18h45 à la fin du mois. Pour le shour, tout dépend du calendrier de ta mosquée : le premier jour, Fajr est à 6h24 avec un calcul à 18° et à 7h00 avec le calcul UOIF (12°). Suis toujours l’horaire de ta mosquée.\nEnregistre ce post et dis-nous en commentaire quel calendrier suit ta mosquée.\nDans MishMish : les horaires de prière pour ton lieu et la méthode de ton choix, une alerte à chaque adhan, tes adhkar avec compteur, le suivi de tes prières et un écran calme pour prier (blocage d’applis sur les appareils compatibles).\nMishMish Pro est un abonnement à renouvellement automatique.\nDisponible sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
       "match": "7h00",
       "offset": 309,
       "length": 4,
@@ -4837,7 +4862,7 @@
       "file": "content/mishmish/mm-fr-r11-f3-ramadan-001/storyboard3.json",
       "where": "post_caption",
       "language": "fr-BE",
-      "text": "Ramadan 2027 commence dans environ 8 semaines : début attendu le lundi 8 février, à confirmer avec le croissant.\nÀ Paris, le ftour tombe à 17h59 le premier jour et vers 18h45 à la fin du mois. Pour le shour, tout dépend du calendrier de ta mosquée : le premier jour, Fajr est à 6h24 avec un calcul à 18° et à 7h00 avec le calcul UOIF (12°). Suis toujours l’horaire de ta mosquée.\nEnregistre ce post et dis-nous en commentaire quel calendrier suit ta mosquée.\nDans MishMish : les horaires de prière pour ton lieu et la méthode de ton choix, une alerte à chaque adhan, tes adhkar avec compteur, le suivi de tes prières et un écran calme pour prier (blocage d’applis sur les appareils compatibles).\nMishMish Pro est un abonnement facultatif, sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
+      "text": "Ramadan 2027 commence dans environ 8 semaines : début attendu le lundi 8 février, à confirmer avec le croissant.\nÀ Paris, le ftour tombe à 17h59 le premier jour et vers 18h45 à la fin du mois. Pour le shour, tout dépend du calendrier de ta mosquée : le premier jour, Fajr est à 6h24 avec un calcul à 18° et à 7h00 avec le calcul UOIF (12°). Suis toujours l’horaire de ta mosquée.\nEnregistre ce post et dis-nous en commentaire quel calendrier suit ta mosquée.\nDans MishMish : les horaires de prière pour ton lieu et la méthode de ton choix, une alerte à chaque adhan, tes adhkar avec compteur, le suivi de tes prières et un écran calme pour prier (blocage d’applis sur les appareils compatibles).\nMishMish Pro est un abonnement à renouvellement automatique.\nDisponible sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
       "match": "UOIF",
       "offset": 329,
       "length": 4,
@@ -4860,7 +4885,7 @@
       "file": "content/mishmish/mm-fr-r11-f3-ramadan-001/storyboard3.json",
       "where": "post_caption",
       "language": "fr-BE",
-      "text": "Ramadan 2027 commence dans environ 8 semaines : début attendu le lundi 8 février, à confirmer avec le croissant.\nÀ Paris, le ftour tombe à 17h59 le premier jour et vers 18h45 à la fin du mois. Pour le shour, tout dépend du calendrier de ta mosquée : le premier jour, Fajr est à 6h24 avec un calcul à 18° et à 7h00 avec le calcul UOIF (12°). Suis toujours l’horaire de ta mosquée.\nEnregistre ce post et dis-nous en commentaire quel calendrier suit ta mosquée.\nDans MishMish : les horaires de prière pour ton lieu et la méthode de ton choix, une alerte à chaque adhan, tes adhkar avec compteur, le suivi de tes prières et un écran calme pour prier (blocage d’applis sur les appareils compatibles).\nMishMish Pro est un abonnement facultatif, sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
+      "text": "Ramadan 2027 commence dans environ 8 semaines : début attendu le lundi 8 février, à confirmer avec le croissant.\nÀ Paris, le ftour tombe à 17h59 le premier jour et vers 18h45 à la fin du mois. Pour le shour, tout dépend du calendrier de ta mosquée : le premier jour, Fajr est à 6h24 avec un calcul à 18° et à 7h00 avec le calcul UOIF (12°). Suis toujours l’horaire de ta mosquée.\nEnregistre ce post et dis-nous en commentaire quel calendrier suit ta mosquée.\nDans MishMish : les horaires de prière pour ton lieu et la méthode de ton choix, une alerte à chaque adhan, tes adhkar avec compteur, le suivi de tes prières et un écran calme pour prier (blocage d’applis sur les appareils compatibles).\nMishMish Pro est un abonnement à renouvellement automatique.\nDisponible sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
       "match": "MishMish",
       "offset": 464,
       "length": 8,
@@ -4885,7 +4910,7 @@
       "file": "content/mishmish/mm-fr-r11-f3-ramadan-001/storyboard3.json",
       "where": "post_caption",
       "language": "fr-BE",
-      "text": "Ramadan 2027 commence dans environ 8 semaines : début attendu le lundi 8 février, à confirmer avec le croissant.\nÀ Paris, le ftour tombe à 17h59 le premier jour et vers 18h45 à la fin du mois. Pour le shour, tout dépend du calendrier de ta mosquée : le premier jour, Fajr est à 6h24 avec un calcul à 18° et à 7h00 avec le calcul UOIF (12°). Suis toujours l’horaire de ta mosquée.\nEnregistre ce post et dis-nous en commentaire quel calendrier suit ta mosquée.\nDans MishMish : les horaires de prière pour ton lieu et la méthode de ton choix, une alerte à chaque adhan, tes adhkar avec compteur, le suivi de tes prières et un écran calme pour prier (blocage d’applis sur les appareils compatibles).\nMishMish Pro est un abonnement facultatif, sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
+      "text": "Ramadan 2027 commence dans environ 8 semaines : début attendu le lundi 8 février, à confirmer avec le croissant.\nÀ Paris, le ftour tombe à 17h59 le premier jour et vers 18h45 à la fin du mois. Pour le shour, tout dépend du calendrier de ta mosquée : le premier jour, Fajr est à 6h24 avec un calcul à 18° et à 7h00 avec le calcul UOIF (12°). Suis toujours l’horaire de ta mosquée.\nEnregistre ce post et dis-nous en commentaire quel calendrier suit ta mosquée.\nDans MishMish : les horaires de prière pour ton lieu et la méthode de ton choix, une alerte à chaque adhan, tes adhkar avec compteur, le suivi de tes prières et un écran calme pour prier (blocage d’applis sur les appareils compatibles).\nMishMish Pro est un abonnement à renouvellement automatique.\nDisponible sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
       "match": "adhan",
       "offset": 560,
       "length": 5,
@@ -4907,7 +4932,7 @@
       "file": "content/mishmish/mm-fr-r11-f3-ramadan-001/storyboard3.json",
       "where": "post_caption",
       "language": "fr-BE",
-      "text": "Ramadan 2027 commence dans environ 8 semaines : début attendu le lundi 8 février, à confirmer avec le croissant.\nÀ Paris, le ftour tombe à 17h59 le premier jour et vers 18h45 à la fin du mois. Pour le shour, tout dépend du calendrier de ta mosquée : le premier jour, Fajr est à 6h24 avec un calcul à 18° et à 7h00 avec le calcul UOIF (12°). Suis toujours l’horaire de ta mosquée.\nEnregistre ce post et dis-nous en commentaire quel calendrier suit ta mosquée.\nDans MishMish : les horaires de prière pour ton lieu et la méthode de ton choix, une alerte à chaque adhan, tes adhkar avec compteur, le suivi de tes prières et un écran calme pour prier (blocage d’applis sur les appareils compatibles).\nMishMish Pro est un abonnement facultatif, sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
+      "text": "Ramadan 2027 commence dans environ 8 semaines : début attendu le lundi 8 février, à confirmer avec le croissant.\nÀ Paris, le ftour tombe à 17h59 le premier jour et vers 18h45 à la fin du mois. Pour le shour, tout dépend du calendrier de ta mosquée : le premier jour, Fajr est à 6h24 avec un calcul à 18° et à 7h00 avec le calcul UOIF (12°). Suis toujours l’horaire de ta mosquée.\nEnregistre ce post et dis-nous en commentaire quel calendrier suit ta mosquée.\nDans MishMish : les horaires de prière pour ton lieu et la méthode de ton choix, une alerte à chaque adhan, tes adhkar avec compteur, le suivi de tes prières et un écran calme pour prier (blocage d’applis sur les appareils compatibles).\nMishMish Pro est un abonnement à renouvellement automatique.\nDisponible sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
       "match": "adhkar",
       "offset": 571,
       "length": 6,
@@ -4930,7 +4955,7 @@
       "file": "content/mishmish/mm-fr-r11-f3-ramadan-001/storyboard3.json",
       "where": "post_caption",
       "language": "fr-BE",
-      "text": "Ramadan 2027 commence dans environ 8 semaines : début attendu le lundi 8 février, à confirmer avec le croissant.\nÀ Paris, le ftour tombe à 17h59 le premier jour et vers 18h45 à la fin du mois. Pour le shour, tout dépend du calendrier de ta mosquée : le premier jour, Fajr est à 6h24 avec un calcul à 18° et à 7h00 avec le calcul UOIF (12°). Suis toujours l’horaire de ta mosquée.\nEnregistre ce post et dis-nous en commentaire quel calendrier suit ta mosquée.\nDans MishMish : les horaires de prière pour ton lieu et la méthode de ton choix, une alerte à chaque adhan, tes adhkar avec compteur, le suivi de tes prières et un écran calme pour prier (blocage d’applis sur les appareils compatibles).\nMishMish Pro est un abonnement facultatif, sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
+      "text": "Ramadan 2027 commence dans environ 8 semaines : début attendu le lundi 8 février, à confirmer avec le croissant.\nÀ Paris, le ftour tombe à 17h59 le premier jour et vers 18h45 à la fin du mois. Pour le shour, tout dépend du calendrier de ta mosquée : le premier jour, Fajr est à 6h24 avec un calcul à 18° et à 7h00 avec le calcul UOIF (12°). Suis toujours l’horaire de ta mosquée.\nEnregistre ce post et dis-nous en commentaire quel calendrier suit ta mosquée.\nDans MishMish : les horaires de prière pour ton lieu et la méthode de ton choix, une alerte à chaque adhan, tes adhkar avec compteur, le suivi de tes prières et un écran calme pour prier (blocage d’applis sur les appareils compatibles).\nMishMish Pro est un abonnement à renouvellement automatique.\nDisponible sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
       "match": "MishMish",
       "offset": 696,
       "length": 8,
@@ -5373,8 +5398,8 @@
   "tool": "lang-check",
   "api": "https://api.languagetool.org/v2/check",
   "branch": "operator/content-render-fr-r11-2026-12-12",
-  "commit": "b3a9f355bb63285d6932539f35486e00a96c400d",
-  "generated_utc": "2026-12-12T13:48:23Z",
+  "commit": "2ca5a8abef3ce4770838ae9d04b5a88b396352f8",
+  "generated_utc": "2026-12-13T07:41:50Z",
   "language_map": {
     "fr": "fr-BE",
     "nl": "nl-BE",

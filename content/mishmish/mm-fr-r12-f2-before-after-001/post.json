@@ -10,13 +10,13 @@
   "kind": "carousel",
   "slides_dir": "media/mishmish/mm-fr-r12-f2-before-after-001/",
   "ai_media": false,
-  "ai_media_basis": "no generated pixel: Pixabay photo 2181916 (Canon EOS 5D Mark III, 2017, no AI label, vetted 11 Dec 2026 in mm-ar-r6) + live FR App Store screenshot 06-insights",
+  "ai_media_basis": "no stock and no generated pixel: live FR App Store screenshots 03-companion-room (slide 1) and 01-prayer-times list crop (slide 2), wave2 13 Dec",
   "caption": "Toi aussi, le soir, tu te demandes : « Attends… j’ai prié Asr aujourd’hui ? » Entre le boulot, les cours et le téléphone, la journée file.\nAvec MishMish, tu notes chaque prière d’un appui sur « J’ai prié » et tu retrouves ton calendrier et ton historique. Tu reçois aussi une alerte à l’heure de chaque adhan.\nEt toi, c’est quelle prière qui te fait douter le soir ?\nMishMish est sur l’App Store et Google Play.\nMishMish Pro est un abonnement à renouvellement automatique.\nLien de téléchargement dans la bio",
   "hashtags": ["#prière", "#asr", "#musulman", "#muslimtok", "#avantaprès"],
   "hashtags_note": "Separate line after the caption (or first comment), so the caption text ends with « Lien de téléchargement dans la bio ».",
   "on_screen_text": [
-    "Slide 1: Avant : « Attends… j’ai prié Asr ? » / sub: La journée passe, et tu ne sais plus",
-    "Slide 2: Après : chaque prière notée / sub: Un appui, et ton calendrier garde la trace"
+    "Slide 1: « J’ai prié Asr ? » / sub: Avant : le soir, tu ne sais plus (cat room)",
+    "Slide 2: Après : tu sais (prayer list: Fajr and Dhuhr « Priée · dans les temps », Asr and Maghrib « À venir », no times)"
   ],
   "hook_variants": [
     {"id": "H1", "text": "Avant : « Attends… j’ai prié Asr ? »", "status": "in the storyboard (slide 1)"},

@@ -12,7 +12,7 @@
   "poster": "media/mishmish/mm-ar-r10-f1-dhuhr-lunch-001.jpg",
   "duration_s": 14.0,
   "ai_media": false,
-  "ai_media_basis": "no stock and no generated pixel: all shots are live ar App Store screenshots (02-focus, 06-insights, 03-companion-room); sound is Pixabay 'Vocal Mmms' (andrewfai)",
+  "ai_media_basis": "no stock and no generated pixel: all shots are live ar App Store screenshots (02-focus, 01-prayer-times list crop without times, 03-companion-room; 06-insights replaced in wave2 13 Dec); sound is Pixabay 'Vocal Mmms' (andrewfai)",
   "posts": [
     {"platform": "tiktok", "account": "tiktok:@mishmish548", "scheduled_utc": "2026-12-17T10:30:00Z"},
     {"platform": "instagram_reels", "account": "instagram:@mishmishprayer", "scheduled_utc": "2026-12-17T11:00:00Z"}

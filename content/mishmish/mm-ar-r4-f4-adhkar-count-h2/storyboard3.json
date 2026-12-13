@@ -6,7 +6,8 @@
   "lang": "ar-SA",
   "format": "F4",
   "arabic_font": "sans",
-  "notes": "12.8 s, full-bleed. HOOK VARIANT H2 of mm-ar-r3-f4-adhkar-count-001. r4-chatgpt-fixes (10 Dec): 'after Fajr' removed (it could imply a morning-adhkar list the listing does not name); new hook «وأنت تقرأ أذكارك» / «تنسى كم عدّيت؟» (second-person, the viewer's moment, no time of day). This is now close to the control's wording: H2 mostly measures the 'وأنت … أذكارك' framing and slot variance; H1 vs H2 stays a clean comparison (same bed, same body). The arm id 'H2-fajr-question' and hook_tag are kept unchanged as identifiers (brief: keep every id); they are historical labels. Shot 2 now «أذكار مختارة بنصّها ومراجعها» (listing says a selection), as in H1. Shots 3-4, crops, timings and the minaret trim unchanged. End card: «مشمش Pro اشتراك يتجدد تلقائيًا.» (neutral sweep 13 Dec).",
+  "band": "solid",
+  "notes": "WAVE2 13 Dec (prop:mm:fix-render-r13-line-wave2:2026-12-13), after review FAIL (H: status-bar '9:41' in cells 3 and 6; R: bezel, store background, header fragments): the full-phone adhkar shot « أذكار مختارة بنصّها ومراجعها » was removed (no 9:16 crop of the live ar 04 screen shows the text and references whole with the band in a gap: the gaps between the verse, transliteration and meaning blocks are ~0.02 of the image height, the band needs >= 0.035), the counter shot moved to a measured counter-only crop (3.0 s), the room to the text-free crop, solid band. Now 2.4 + 3.0 + 2.4 s + 2.4 s end card = 10.2 s. The text-and-references claim stays in the post caption (listing claim). Minaret hook unchanged (no blocker). ORIGINAL NOTES: 12.8 s, full-bleed. HOOK VARIANT H2 of mm-ar-r3-f4-adhkar-count-001. r4-chatgpt-fixes (10 Dec): 'after Fajr' removed (it could imply a morning-adhkar list the listing does not name); new hook «وأنت تقرأ أذكارك» / «تنسى كم عدّيت؟» (second-person, the viewer's moment, no time of day). This is now close to the control's wording: H2 mostly measures the 'وأنت … أذكارك' framing and slot variance; H1 vs H2 stays a clean comparison (same bed, same body). The arm id 'H2-fajr-question' and hook_tag are kept unchanged as identifiers (brief: keep every id); they are historical labels. Shot 2 now «أذكار مختارة بنصّها ومراجعها» (listing says a selection), as in H1. Shots 3-4, crops, timings and the minaret trim unchanged. End card: «مشمش Pro اشتراك يتجدد تلقائيًا.» (neutral sweep 13 Dec).",
   "assets": {
     "minaret_night": {
       "type": "video",
@@ -46,27 +47,19 @@
     {
       "asset": "app_adhkar_ar",
       "duration": 3.0,
-      "crop": [0.10, 0.27, 0.90, 0.98],
-      "push_in": 0.03,
+      "crop": [0.356, 0.738, 0.6, 0.938],
+      "push_in": 0.02,
       "caption_style": "band",
+      "notes": "wave2 13 Dec: was [0.16,0.62,0.84,0.98] (status bar / bezel / store background and header fragments, review cells 3-4). Counter-only crop measured on the live ar 04-adhkar screenshot: the note « هذا العدد من العمل المتّبع… » ends y ~0.734 (above), « أتممت هذا الذكر » y ~0.753-0.765 (x ~0.41-0.56, whole, above the band), counter circle y ~0.775-0.883 (x ~0.36-0.596) with « 0 / من 3 » from y ~0.807, « التالي » y ~0.90-0.914, home bar from y ~0.947 (outside). Band for a 1-2 line caption ~0.158-0.332 of the frame = source y ~0.770-0.805, above the '0'. Exact 9:16, upscale ~3.4x: check softness. Duration 3.0 s (absorbs the removed shot).",
       "captions": [
-        {"text": "أذكار مختارة بنصّها ومراجعها", "at": 0.0, "until": 3.0}
-      ]
-    },
-    {
-      "asset": "app_adhkar_ar",
-      "duration": 2.6,
-      "crop": [0.16, 0.62, 0.84, 0.98],
-      "push_in": 0.08,
-      "caption_style": "band",
-      "captions": [
-        {"text": "وعدّاد يساعدك بالعدّ", "at": 0.0, "until": 2.6, "pop": "words"}
+        {"text": "وعدّاد يساعدك بالعدّ", "at": 0.0, "until": 3.0, "pop": "words"}
       ]
     },
     {
       "asset": "app_companion_ar",
       "duration": 2.4,
-      "crop": [0.10, 0.27, 0.90, 0.98],
+      "crop": [0.246, 0.398, 0.766, 0.823],
+      "notes": "wave2 13 Dec: was [0.10,0.27,0.90,0.98] ('9:41', bezel, store background; this frame also feeds the end card, review cell 6). Text-free room crop of the live ar 03 screenshot.",
       "push_in": 0.04,
       "caption_style": "band",
       "captions": [

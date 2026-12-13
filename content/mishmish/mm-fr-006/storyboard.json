@@ -4,13 +4,13 @@
   "id": "mm-fr-006",
   "lang": "fr",
   "transition": "cut",
-  "notes": "Rajab/Ramadan-prep angle; claims from FR App Store description 1.0.4 read 8 Dec 2026; 05-personal-practice crop not yet seen on a contact sheet. Not for posting until review PASS.",
+  "notes": "WAVE2 13 Dec (prop:mm:fix-render-r13-line-wave2:2026-12-13): shots 2-5 re-cropped to the phone screen (measured on the live fr 05/04/06/03 screenshots or reused from crops that passed review); hook text « Rajab commence. » -> « Rajab est là. » because 1 Rajab 1448 was ~10 Dec 2026 (api.aladhan.com/v1/gToH/19-12-2026 = 10 Rajab 1448), so 'commence' is stale for any post from 19 Dec; « Rajab est là » stays true until ~8 Jan 2027. Hook (blur) and end card unchanged. Rajab/Ramadan-prep angle; claims from FR App Store description 1.0.4 read 8 Dec 2026; 05-personal-practice crop not yet seen on a contact sheet. Not for posting until review PASS.",
   "brand": {"bg": "#1c1917", "accent": "#c2410c"},
   "shots": [
     {
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/ad/f8/65adf8bd-5072-3873-c2a7-d42f2be4765b/MM-baseline-fr-iphone-05-personal-practice.png/1290x2796bb.jpg",
       "duration": 2.0,
-      "text": "Rajab commence.\nRamadan approche.",
+      "text": "Rajab est là.\nRamadan approche.",
       "caption_band": "top",
       "hook_visual": "blur",
       "crop": [0.06, 0.36, 0.94, 0.96]
@@ -20,28 +20,32 @@
       "duration": 2.4,
       "text": "Ajoute une pratique\npersonnelle",
       "caption_band": "bottom",
-      "crop": [0.14, 0.36, 0.86, 0.90]
+      "crop": [0.178, 0.508, 0.81, 0.648],
+      "notes": "wave2 13 Dec: was [0.14,0.36,0.86,0.90] (phone edge in the contain frame). Rows-only crop measured on the live fr 05 screenshot: '0 sur 2 faites' ends y ~0.503, 'Lecture du Coran' starts y ~0.516 at x ~0.186, 'Aucune série en cours' ends y ~0.639 (starts x ~0.198), 'Détail des séries' starts y ~0.658; 'Valider' ends x ~0.793; the tilted screen edge is at x ~0.15-0.17 at these heights. Same crop as mm-fr-007 shot 4."
     },
     {
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/64/57/15/6457159f-88b1-5485-fffe-b11c689b5c29/MM-baseline-fr-iphone-04-adhkar.png/1290x2796bb.jpg",
       "duration": 2.4,
       "text": "Adhkar et compteur\nde répétitions",
       "caption_band": "top",
-      "crop": [0.20, 0.40, 0.87, 0.96]
+      "crop": [0.24, 0.75, 0.76, 0.89],
+      "notes": "wave2 13 Dec: was [0.20,0.40,0.87,0.96] (adhkar header cut at the top, yellow store strip at the right; review cell 4). Counter crop already passed in mm-fr-007 shot 3: circle with « 0 / sur 3 » (y ~0.775-0.883), below « J'ai terminé ce dhikr » (ends y ~0.736), above « Suivante » (y ~0.90)."
     },
     {
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/c6/53/84c65376-e4e6-03d9-6f6e-128d7969345e/MM-baseline-fr-iphone-06-insights.png/1290x2796bb.jpg",
       "duration": 2.4,
       "text": "Note tes prières,\nvois ton historique",
       "caption_band": "bottom",
-      "crop": [0.14, 0.503, 0.86, 0.872]
+      "crop": [0.19, 0.505, 0.80, 0.862],
+      "notes": "wave2 13 Dec: was [0.14,0.503,0.86,0.872] (phone bezel and store strip; review cell 5). Calendar-card crop that passed in mm-fr-008/010 (shot 4 'Note tes prières')."
     },
     {
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/8b/f4/5d8bf444-295d-03be-b09b-9e408a0e3757/MM-baseline-fr-iphone-03-companion-room.png/1290x2796bb.jpg",
       "duration": 2.0,
       "text": "Avec un peu\nde compagnie",
       "caption_band": "bottom",
-      "crop": [0.18, 0.55, 0.85, 0.815]
+      "crop": [0.215, 0.55, 0.795, 0.815],
+      "notes": "wave2 13 Dec: was [0.18,0.55,0.85,0.815]; x narrowed to the screen (same as the mechanical fix of mm-fr-009/010 shot 5), no text in this strip of the room."
     }
   ],
   "end_card": {

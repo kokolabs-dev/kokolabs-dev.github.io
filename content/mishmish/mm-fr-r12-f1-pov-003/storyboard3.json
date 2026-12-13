@@ -6,7 +6,8 @@
   "lang": "fr",
   "format": "F1 POV screen-only",
   "arabic_font": "sans",
-  "notes": "prop:mm:content-fr-r12-posts:2026-12-12. Third French F1 POV, same template as mm-fr-r11-f1-pov-001 (schema and crops copied from it), structure of the 9 Dec 548-view posts (viewer's own moment while scrolling, then the app; France 45-48%, research__content-posted-2026-12-11.md). Moment: in bed, lights off, still scrolling, the last prayer of the day put off 'after this video'. WORDING DECISION: the prayer is called 'ta dernière prière' (the last prayer of the day), not by its name: LanguageTool fr-BE flags 'Isha' and 'Icha' as blocking misspellings (tested 12 Dec 2026), they are not in content/lang-check-allow.json, and this task may change nothing outside its three folders. A follow-up can add an 'Isha' allowlist entry and switch the wording if ChatGPT prefers it. No time is printed (Isha differs by method: Paris 16 Dec 18:12 UOIF vs 18:44 MWL). SCREENS: live FR App Store screenshots of MishMish 1.0.20 (itunes lookup id 6788795610 country=fr, read 12 Dec 2026), files and crops from the r11 record (looked at full size by the r11 session; this session could not view images). 01-prayer-times NOT used. 03-companion-room opens on the cat in its room (full crop [0.215,0.36,0.795,0.84]) and closes the video on a second crop [0.215,0.40,0.795,0.88] (r11 carousel slide 10), a callback to the opener. 02-focus ONLY with the lower crop [0.215,0.46,0.795,0.94], so the title 'C'est l'heure de Dhuhr' (above y ~0.45 per the r11 record) never shows in a night video. 06-insights full crop. REVIEW CHECKS on the contact sheet: (1) no 'Dhuhr' text visible in shots 2-4 (if it shows, use [0.215,0.48,0.795,0.94]); (2) the cat visible below the band in shots 1 and 6; (3) the 'J'ai prié' button visible below the band in shot 4, since the caption names it; (4) no phone bezel, status bar clock or store headline in any cell; (5) the opener is an app screen, not the viewer's phone/feed: if the reviewer judges second 1 does not read as 'in bed scrolling', hold it for the hand-in-bed clip (Pixabay 295383, on a no-logos hold in mm-ar-r9-f3-5adhans-001) once that clip is cleared. Gate before posting: render + contact-sheet PASS + ChatGPT pre-posting score >= 8/10. ai_media false: no generated pixel. lang-check: tested 12 Dec 2026 against api.languagetool.org fr-BE with the exact strings: blocking hits only MishMish and adhan (both allowlisted).",
+  "band": "solid",
+  "notes": "WAVE2 13 Dec (prop:mm:fix-render-r13-line-wave2:2026-12-13), after review FAIL (R only): hook re-cropped below the in-app 'MishMish' title ('shMish' fragment, cells 1-2); shot 5 on 06-insights (« Ta dernière prière, notée dans ton calendrier », calendar fragments through the band, cell 6) removed: no clean 9:16 crop of the tilted fr 06 screen exists, and its September demo calendar does not show 'tonight'. Solid band on every shot. Now 10.6 s + 2.0 s end card. ORIGINAL NOTES: prop:mm:content-fr-r12-posts:2026-12-12. Third French F1 POV, same template as mm-fr-r11-f1-pov-001 (schema and crops copied from it), structure of the 9 Dec 548-view posts (viewer's own moment while scrolling, then the app; France 45-48%, research__content-posted-2026-12-11.md). Moment: in bed, lights off, still scrolling, the last prayer of the day put off 'after this video'. WORDING DECISION: the prayer is called 'ta dernière prière' (the last prayer of the day), not by its name: LanguageTool fr-BE flags 'Isha' and 'Icha' as blocking misspellings (tested 12 Dec 2026), they are not in content/lang-check-allow.json, and this task may change nothing outside its three folders. A follow-up can add an 'Isha' allowlist entry and switch the wording if ChatGPT prefers it. No time is printed (Isha differs by method: Paris 16 Dec 18:12 UOIF vs 18:44 MWL). SCREENS: live FR App Store screenshots of MishMish 1.0.20 (itunes lookup id 6788795610 country=fr, read 12 Dec 2026), files and crops from the r11 record (looked at full size by the r11 session; this session could not view images). 01-prayer-times NOT used. 03-companion-room opens on the cat in its room (full crop [0.215,0.36,0.795,0.84]) and closes the video on a second crop [0.215,0.40,0.795,0.88] (r11 carousel slide 10), a callback to the opener. 02-focus ONLY with the lower crop [0.215,0.46,0.795,0.94], so the title 'C'est l'heure de Dhuhr' (above y ~0.45 per the r11 record) never shows in a night video. 06-insights full crop. REVIEW CHECKS on the contact sheet: (1) no 'Dhuhr' text visible in shots 2-4 (if it shows, use [0.215,0.48,0.795,0.94]); (2) the cat visible below the band in shots 1 and 6; (3) the 'J'ai prié' button visible below the band in shot 4, since the caption names it; (4) no phone bezel, status bar clock or store headline in any cell; (5) the opener is an app screen, not the viewer's phone/feed: if the reviewer judges second 1 does not read as 'in bed scrolling', hold it for the hand-in-bed clip (Pixabay 295383, on a no-logos hold in mm-ar-r9-f3-5adhans-001) once that clip is cleared. Gate before posting: render + contact-sheet PASS + ChatGPT pre-posting score >= 8/10. ai_media false: no generated pixel. lang-check: tested 12 Dec 2026 against api.languagetool.org fr-BE with the exact strings: blocking hits only MishMish and adhan (both allowlisted).",
   "assets": {
     "app_room_fr": {
       "type": "image",
@@ -21,20 +22,14 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/03/0e/50030e0e-b684-e17d-5de7-4800565d99de/MM-baseline-fr-iphone-02-focus.png/1290x2796bb.jpg",
       "page_url": "https://apps.apple.com/fr/app/id6788795610",
       "title": "MishMish FR App Store screenshot 02 (focus screen, demo data), lower crop only"
-    },
-    "app_insights_fr": {
-      "type": "image",
-      "source": "app",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/c6/53/84c65376-e4e6-03d9-6f6e-128d7969345e/MM-baseline-fr-iphone-06-insights.png/1290x2796bb.jpg",
-      "page_url": "https://apps.apple.com/fr/app/id6788795610",
-      "title": "MishMish FR App Store screenshot 06 (insights, demo data)"
     }
   },
   "shots": [
     {
       "asset": "app_room_fr",
       "duration": 2.6,
-      "crop": [0.215, 0.36, 0.795, 0.84],
+      "crop": [0.246, 0.398, 0.766, 0.823],
+      "notes": "wave2 13 Dec: was [0.215,0.36,0.795,0.84]; the in-app 'MishMish' title (x ~0.17-0.33, y ~0.373-0.388 on the live fr 03 screenshot) showed as 'shMish' in the hook (review cells 1-2). Text-free room crop: below the title, above the pill (y ~0.833).",
       "push_in": 0.04,
       "caption_style": "band",
       "captions": [
@@ -71,16 +66,6 @@
       "caption_style": "band",
       "captions": [
         {"text": "Tu pries, tu appuies sur « J’ai prié »", "at": 0.0, "until": 2.0}
-      ]
-    },
-    {
-      "asset": "app_insights_fr",
-      "duration": 1.8,
-      "crop": [0.215, 0.36, 0.795, 0.84],
-      "push_in": 0.04,
-      "caption_style": "band",
-      "captions": [
-        {"text": "Ta dernière prière, notée dans ton calendrier", "at": 0.0, "until": 1.8}
       ]
     },
     {

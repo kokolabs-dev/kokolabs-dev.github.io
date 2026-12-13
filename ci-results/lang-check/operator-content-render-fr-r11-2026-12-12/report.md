@@ -1,10 +1,10 @@
 # lang-check: `operator/content-render-fr-r11-2026-12-12`
 
 - Result: **FAIL (red): spelling/grammar matches to fix or justify**
-- Commit: `2ca5a8abef3ce4770838ae9d04b5a88b396352f8`
-- Time (UTC): 2026-12-13T07:41:50Z
+- Commit: `e81e03bc83456d57801f909cc10766a15ce77a1b`
+- Time (UTC): 2026-12-13T10:20:43Z
 - Checker: LanguageTool public API (https://api.languagetool.org/v2/check), https://languagetool.org
-- Files: 39 found, 39 checked, 0 skipped (no language), 0 error; 313 strings in 39 requests
+- Files: 39 found, 39 checked, 0 skipped (no language), 0 error; 312 strings in 39 requests
 - Matches: **114 blocking**, 54 justified, 45 style (never red)
 - Rule: see content/README-lang-check.md
 
@@ -83,7 +83,7 @@
 | content/mishmish/mm-ar-r6-f4-practice-rain-001/storyboard3.json | end_card.store_line | ar | HUNSPELL_RULE_AR | TYPOS/misspelling | برو | وُجد خطأ إملائي محتمل | ربو, بور, ورب, يرو, قرو | مشمش باشتراك برو على آب ستور وجوجل بلاي |
 | content/mishmish/mm-ar-r6-f4-practice-rain-001/storyboard3.json | end_card.store_line | ar | HUNSPELL_RULE_AR | TYPOS/misspelling | وجوجل | وُجد خطأ إملائي محتمل | وحوجل, لجوجو, وجودل, وجول, ووجل | مشمش باشتراك برو على آب ستور وجوجل بلاي |
 | content/mishmish/mm-ar-r6-f4-practice-rain-001/storyboard3.json | end_card.store_line | ar | HUNSPELL_RULE_AR | TYPOS/misspelling | بلاي | وُجد خطأ إملائي محتمل | لباي, بالي, بليا, لبيا, بيال | مشمش باشتراك برو على آب ستور وجوجل بلاي |
-| content/mishmish/mm-ar-r6-f4-practice-rain-001/storyboard3.json | post_caption | ar | HUNSPELL_RULE_AR | TYPOS/misspelling | وتراجعونها | وُجد خطأ إملائي محتمل | وتراجعنها | بعد صلاة العشاء، هل تسجّلون صلاتكم؟ ⏎ في مشمش تسجّلون صلواتكم وتراجعونها في التقويم، ومعكم قطّ لطيف. يتطلّب استخدام مشمش اشتراك برو، ويتجدّد الاشتراك تلقائيًا. ⏎  ⏎ مشمش على آب ستور وجوجل بلاي ⏎  ⏎ #الصلاة #تسجيل_الصلاة #الأذكار #تذكير #الشتاء |
+| content/mishmish/mm-ar-r6-f4-practice-rain-001/storyboard3.json | post_caption | ar | HUNSPELL_RULE_AR | TYPOS/misspelling | وتراجعونها | وُجد خطأ إملائي محتمل | وتراجعانها, وتراجعنها, وتراجعنانها, وتراجعينها | بعد صلاة العشاء، هل تسجّلون صلاتكم؟ ⏎ في مشمش تسجّلون صلواتكم وتراجعونها في التقويم، ومعكم قطّ لطيف. يتطلّب استخدام مشمش اشتراك برو، ويتجدّد الاشتراك تلقائيًا. ⏎  ⏎ مشمش على آب ستور وجوجل بلاي ⏎  ⏎ #الصلاة #تسجيل_الصلاة #الأذكار #تذكير #الشتاء |
 | content/mishmish/mm-ar-r6-f4-practice-rain-001/storyboard3.json | post_caption | ar | HUNSPELL_RULE_AR | TYPOS/misspelling | برو | وُجد خطأ إملائي محتمل | ربو, بور, ورب, يرو, قرو | بعد صلاة العشاء، هل تسجّلون صلاتكم؟ ⏎ في مشمش تسجّلون صلواتكم وتراجعونها في التقويم، ومعكم قطّ لطيف. يتطلّب استخدام مشمش اشتراك برو، ويتجدّد الاشتراك تلقائيًا. ⏎  ⏎ مشمش على آب ستور وجوجل بلاي ⏎  ⏎ #الصلاة #تسجيل_الصلاة #الأذكار #تذكير #الشتاء |
 | content/mishmish/mm-ar-r6-f4-practice-rain-001/storyboard3.json | post_caption | ar | syntax_125_mobtadaa_nakira_1 | TEST_NEW_FEATURES/grammar | مشمش على | لا يجوز الابتداء بنكرة، فيتقدم الخبر شبه الجملة مثلا "كتابان عندك" تصبح "عندك كتابان" ⏎  ⏎ : "على مشمش" ⏎  ⏎        | على مشمش | بعد صلاة العشاء، هل تسجّلون صلاتكم؟ ⏎ في مشمش تسجّلون صلواتكم وتراجعونها في التقويم، ومعكم قطّ لطيف. يتطلّب استخدام مشمش اشتراك برو، ويتجدّد الاشتراك تلقائيًا. ⏎  ⏎ مشمش على آب ستور وجوجل بلاي ⏎  ⏎ #الصلاة #تسجيل_الصلاة #الأذكار #تذكير #الشتاء |
 | content/mishmish/mm-ar-r6-f4-practice-rain-001/storyboard3.json | post_caption | ar | HUNSPELL_RULE_AR | TYPOS/misspelling | وجوجل | وُجد خطأ إملائي محتمل | وحوجل, لجوجو, وجودل, وجول, ووجل | بعد صلاة العشاء، هل تسجّلون صلاتكم؟ ⏎ في مشمش تسجّلون صلواتكم وتراجعونها في التقويم، ومعكم قطّ لطيف. يتطلّب استخدام مشمش اشتراك برو، ويتجدّد الاشتراك تلقائيًا. ⏎  ⏎ مشمش على آب ستور وجوجل بلاي ⏎  ⏎ #الصلاة #تسجيل_الصلاة #الأذكار #تذكير #الشتاء |
@@ -106,7 +106,7 @@
 | content/mishmish/mm-ar-r9-f1-asr-scroll-001/storyboard3.json | end_card.store_line | ar | HUNSPELL_RULE_AR | TYPOS/misspelling | برو | وُجد خطأ إملائي محتمل | ربو, بور, ورب, يرو, قرو | مشمش باشتراك برو على آب ستور وجوجل بلاي |
 | content/mishmish/mm-ar-r9-f1-asr-scroll-001/storyboard3.json | end_card.store_line | ar | HUNSPELL_RULE_AR | TYPOS/misspelling | وجوجل | وُجد خطأ إملائي محتمل | وحوجل, لجوجو, وجودل, وجول, ووجل | مشمش باشتراك برو على آب ستور وجوجل بلاي |
 | content/mishmish/mm-ar-r9-f1-asr-scroll-001/storyboard3.json | end_card.store_line | ar | HUNSPELL_RULE_AR | TYPOS/misspelling | بلاي | وُجد خطأ إملائي محتمل | لباي, بالي, بليا, لبيا, بيال | مشمش باشتراك برو على آب ستور وجوجل بلاي |
-| content/mishmish/mm-ar-r9-f1-asr-scroll-001/storyboard3.json | post_caption | ar | HUNSPELL_RULE_AR | TYPOS/misspelling | تختارونها | وُجد خطأ إملائي محتمل | تختارنها, تختارانها, تختارينها, تخت ارونها, تختا رونها | «دقيقة واحدة»… وتأخرت صلاة العصر ساعة؟ أي صلاة تتأخر عندكم أكثر؟ ⏎ مشمش يعرض شاشة تركيز عند دخول وقت الصلاة، ويمكنه قفل التطبيقات التي تختارونها على الأجهزة المدعومة. باشتراك برو على آب ستور وجوجل بلاي. رابط التحميل في البايو. |
+| content/mishmish/mm-ar-r9-f1-asr-scroll-001/storyboard3.json | post_caption | ar | HUNSPELL_RULE_AR | TYPOS/misspelling | تختارونها | وُجد خطأ إملائي محتمل | تختارنها | «دقيقة واحدة»… وتأخرت صلاة العصر ساعة؟ أي صلاة تتأخر عندكم أكثر؟ ⏎ مشمش يعرض شاشة تركيز عند دخول وقت الصلاة، ويمكنه قفل التطبيقات التي تختارونها على الأجهزة المدعومة. باشتراك برو على آب ستور وجوجل بلاي. رابط التحميل في البايو. |
 | content/mishmish/mm-ar-r9-f1-asr-scroll-001/storyboard3.json | post_caption | ar | HUNSPELL_RULE_AR | TYPOS/misspelling | برو | وُجد خطأ إملائي محتمل | ربو, بور, ورب, يرو, قرو | «دقيقة واحدة»… وتأخرت صلاة العصر ساعة؟ أي صلاة تتأخر عندكم أكثر؟ ⏎ مشمش يعرض شاشة تركيز عند دخول وقت الصلاة، ويمكنه قفل التطبيقات التي تختارونها على الأجهزة المدعومة. باشتراك برو على آب ستور وجوجل بلاي. رابط التحميل في البايو. |
 | content/mishmish/mm-ar-r9-f1-asr-scroll-001/storyboard3.json | post_caption | ar | HUNSPELL_RULE_AR | TYPOS/misspelling | وجوجل | وُجد خطأ إملائي محتمل | وحوجل, لجوجو, وجودل, وجول, ووجل | «دقيقة واحدة»… وتأخرت صلاة العصر ساعة؟ أي صلاة تتأخر عندكم أكثر؟ ⏎ مشمش يعرض شاشة تركيز عند دخول وقت الصلاة، ويمكنه قفل التطبيقات التي تختارونها على الأجهزة المدعومة. باشتراك برو على آب ستور وجوجل بلاي. رابط التحميل في البايو. |
 | content/mishmish/mm-ar-r9-f1-asr-scroll-001/storyboard3.json | post_caption | ar | HUNSPELL_RULE_AR | TYPOS/misspelling | بلاي | وُجد خطأ إملائي محتمل | لباي, بالي, بليا, لبيا, بيال | «دقيقة واحدة»… وتأخرت صلاة العصر ساعة؟ أي صلاة تتأخر عندكم أكثر؟ ⏎ مشمش يعرض شاشة تركيز عند دخول وقت الصلاة، ويمكنه قفل التطبيقات التي تختارونها على الأجهزة المدعومة. باشتراك برو على آب ستور وجوجل بلاي. رابط التحميل في البايو. |
@@ -272,7 +272,7 @@
 | content/mishmish/mm-fr-008/storyboard.json | storyboard | fr-BE (field) | 6 | 1 | ok | 0 |
 | content/mishmish/mm-fr-009/storyboard.json | storyboard | fr-BE (field) | 6 | 1 | ok | 1 |
 | content/mishmish/mm-fr-010/storyboard.json | storyboard | fr-BE (field) | 6 | 1 | ok | 1 |
-| content/mishmish/mm-fr-r11-f1-pov-001/storyboard3.json | storyboard | fr-BE (field) | 10 | 1 | ok | 10 |
+| content/mishmish/mm-fr-r11-f1-pov-001/storyboard3.json | storyboard | fr-BE (field) | 9 | 1 | ok | 10 |
 | content/mishmish/mm-fr-r11-f3-ramadan-001/storyboard3.json | storyboard | fr-BE (field) | 21 | 1 | ok | 29 |
 | content/mishmish/mm-fr-r3-f2-30jours-001/storyboard3.json | storyboard | fr-BE (field) | 4 | 1 | ok | 1 |
 | content/mishmish/mm-fr-r3-f4-asr-001/storyboard3.json | storyboard | fr-BE (field) | 7 | 1 | ok | 11 |

@@ -5,7 +5,7 @@
     "files_checked": 39,
     "files_skipped": 0,
     "files_error": 0,
-    "strings_checked": 313,
+    "strings_checked": 312,
     "requests": 39,
     "blocking": 114,
     "justified": 54,
@@ -401,7 +401,7 @@
       "kind": "storyboard",
       "language": "fr-BE",
       "language_source": "field",
-      "strings": 10,
+      "strings": 9,
       "requests": 1,
       "status": "ok",
       "matches": 10,
@@ -2734,7 +2734,10 @@
       "message": "وُجد خطأ إملائي محتمل",
       "short_message": "خطأ إملائي",
       "replacements": [
-        "وتراجعنها"
+        "وتراجعانها",
+        "وتراجعنها",
+        "وتراجعنانها",
+        "وتراجعينها"
       ],
       "severity": "blocking",
       "justification": null
@@ -3505,11 +3508,7 @@
       "message": "وُجد خطأ إملائي محتمل",
       "short_message": "خطأ إملائي",
       "replacements": [
-        "تختارنها",
-        "تختارانها",
-        "تختارينها",
-        "تخت ارونها",
-        "تختا رونها"
+        "تختارنها"
       ],
       "severity": "blocking",
       "justification": null
@@ -5398,8 +5397,8 @@
   "tool": "lang-check",
   "api": "https://api.languagetool.org/v2/check",
   "branch": "operator/content-render-fr-r11-2026-12-12",
-  "commit": "2ca5a8abef3ce4770838ae9d04b5a88b396352f8",
-  "generated_utc": "2026-12-13T07:41:50Z",
+  "commit": "e81e03bc83456d57801f909cc10766a15ce77a1b",
+  "generated_utc": "2026-12-13T10:20:43Z",
   "language_map": {
     "fr": "fr-BE",
     "nl": "nl-BE",

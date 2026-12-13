@@ -1,0 +1,42 @@
+{
+  "id": "mm-ar-r12-f2-dhuhr-doubt-001",
+  "post_id": "mm-r12-ba01",
+  "app": "mishmish",
+  "lang": "ar",
+  "market": "SA",
+  "strategy": "S-mm-ar-F2-before-after-did-i-pray",
+  "strategy_tags": {"hook": "customer-question", "format": "F2-before-after-2", "language": "ar-msa", "mode": "problem+demo", "angle": "did-i-pray-dhuhr", "prayer": "dhuhr", "footage": "app-screens-only"},
+  "status": "WRITTEN, NOT RENDERED, NOT REVIEWED (13 Dec). Do not post or schedule until render3 has produced the 2 slides, the contact-sheet review writes PASS under content/REVIEW-RULE.md (checks 1-5 in storyboard notes) and ChatGPT scores it >= 8/10.",
+  "kind": "carousel",
+  "slides_dir": "media/mishmish/mm-ar-r12-f2-dhuhr-doubt-001/",
+  "slides": 2,
+  "ai_media": false,
+  "ai_media_basis": "live ar App Store screenshots of 1.0.20 only (01, 02); no stock, no generated pixel",
+  "posts": [
+    {"platform": "tiktok_photo", "account": "tiktok:@mishmish548", "scheduled_utc": "2026-12-23T10:30:00Z"}
+  ],
+  "not_posted_on": {"instagram": "carousels die on IG (1-7 views)", "youtube_shorts": "photo carousel"},
+  "fallback_utc": "next free 10:30Z Arabic slot (the hook is an early-afternoon doubt about Dhuhr); never a 16:30Z slot",
+  "caption": "الساعة تمضي، ثم تسأل نفسك فجأة: صلّيت الظهر أم لا؟\nفي مشمش تضغط «لقد صلّيت» بعد كل صلاة، فتُسجَّل في تقويمك وتعرف أين أنت من يومك. ومعها تذكير عند دخول الوقت وشاشة هادئة للصلاة.\nوأنت، أيّ صلاة تشكّ فيها أكثر؟\nمشمش على آب ستور وجوجل بلاي. مشمش Pro اشتراك يتجدد تلقائيًا.",
+  "hashtags": ["#صلاة_الظهر", "#الصلاة", "#تذكير_بالصلاة", "#مشمش"],
+  "sound": "TikTok photo mode: no sound bed from render3; if the coordinator adds audio, Pixabay only with page + licence URL",
+  "truth_check": {
+    "log": "«كل صلاة تُسجَّل بضغطة» / caption «تضغط لقد صلّيت»: the 'لقد صلّيت' button on live ar screenshot 02 and the logged-prayer view on 06 (same claim as mm-ar-r10-f1-dhuhr-lunch-001)",
+    "alert_focus": "caption only: prayer-time alert and focus screen, both in the live ar 1.0.20 description",
+    "pro": "caption «مشمش Pro اشتراك يتجدد تلقائيًا.»; no free / optional / مجان / اختياري (a before-after carousel has no end card)",
+    "prayer_times": "none printed or claimed; the 01 crop excludes the demo times",
+    "testimonials": "none; the question is the viewer's, not a quoted user"
+  },
+  "tracking": {
+    "tiktok": {
+      "app_store": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=tiktok-mm-ar-r12-f2-dhuhr-doubt-001&mt=8",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dtiktok%26utm_medium%3Dsocial%26utm_campaign%3Dmm-ar-r12-f2-dhuhr-doubt-001"
+    },
+    "note": "r9/r10 link convention; links in bio / pinned comment"
+  },
+  "decision_rule": {
+    "readout": "TikTok at 7 days (30 Dec): completion / swipe-through, comments, follows; compare with mm-fr-r12-f2-before-after-001 (same idea in French) and cs ba-015 (9 % completion)",
+    "expand": "completion >= 9 % or >= 3 comments naming a prayer: make the before/after series per prayer",
+    "stop": "< 70 views and no comment: the 2-slide format does not carry in Arabic; return the slot to F1 POV"
+  }
+}

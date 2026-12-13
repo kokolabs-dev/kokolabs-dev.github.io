@@ -1,0 +1,111 @@
+{
+  "schema": 3,
+  "kind": "video",
+  "app": "mishmish",
+  "id": "mm-ar-r12-f4-ramadan-7weeks-001",
+  "lang": "ar",
+  "format": "F4 Ramadan countdown + app demo",
+  "arabic_font": "sans",
+  "band": "solid",
+  "notes": "prop:mm:content-ar-r12-posts:2026-12-13. Ramadan-preparation countdown for the ar-SA Ramadan audience, the follow-on of mm-ar-r8-f3-ramadan-8weeks-001 (carousel, 16 Dec) as a VIDEO so it also reaches Instagram. Slot Tue 22 Dec 2026 16:30Z: 48 days before the expected start (about Mon 8 Feb 2027, subject to moon sighting) = 6.9 weeks, so only 'about seven weeks' is said; no date anywhere on screen or in the caption. VALID ONLY 21-24 Dec 2026 (46-49 days = 6.6-7.0 weeks); from 25 Dec the hook would be wrong: do not post, do not move to a later fallback. Only features live in 1.0.20 are shown (adhkar with counter, prayer log + calendar, focus screen with the cat, companion room); nothing that 1.0.21 adds for Ramadan. ONLY live ar App Store screenshots of 1.0.20 (itunes lookup id 6788795610 country=sa lang=ar, read 13 Dec 2026). CROPS copied unchanged from pieces the brief names as PASS: shot 1 ar 03 room [0.228,0.385,0.772,0.83] (mm-ar-r8-f4-fajr-winter-001 shot 4, ar-slots-15-16dec); shot 2 ar 04 adhkar counter [0.356,0.721,0.6,0.921] (mm-ar-r9-f3-5adhans-002 slides 4/9, 15-16 Dec requeue fix; caption at most 2 lines); shot 3 ar 06 insights [0.20,0.36,0.79,0.843] (mm-ar-r10-f1-dhuhr-lunch-001 shot 4; one short line); shot 4 ar 02 focus cat [0.39,0.43,0.597,0.60] (wave2, 5adhans-002). No 02 crop with the 'اكتشف Pro' link (Latin). Arabic-Indic digit ٧ in the hook. Punctuation: Arabic comma and '.' only. REVIEW CHECKS: (1) hook cell 0.3 s: only the hook over the room, nothing else readable; (2) shot 2: heading «أتممت هذا الذكر» under the band, counter visible; adhkar crop upscaled ~3.4x, judge softness; (3) shot 3: no text cut at the band edges; (4) shot 4: cat visible below the band, ~4x upscale; (5) no Latin letters, status bar, store headline or bezel. Gate: render + contact-sheet PASS + -m1 SFX remix + ChatGPT pre-posting score >= 8/10. ai_media false.",
+  "assets": {
+    "app_companion_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/99/bf/7d99bfa8-bcd9-f3e7-3704-9fe10598ffb7/MM-baseline-ar-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    },
+    "app_adhkar_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7f/6d/f2/7f6df2ef-597f-4522-a370-9e760ab699f9/MM-baseline-ar-iphone-04-adhkar.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    },
+    "app_insights_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cd/7d/d3/cd7dd33e-6bb8-0aa9-3bc7-f720c69dd86b/MM-baseline-ar-iphone-06-insights.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    },
+    "app_focus_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/79/fe/70/79fe70a7-4f31-0641-1065-d433c7286db4/MM-baseline-ar-iphone-02-focus.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    }
+  },
+  "shots": [
+    {
+      "asset": "app_companion_ar",
+      "duration": 2.6,
+      "crop": [0.228, 0.385, 0.772, 0.83],
+      "push_in": 0.04,
+      "caption_style": "band",
+      "captions": [
+        {"text": "رمضان بعد ٧ أسابيع تقريبًا", "at": 0.0, "until": 1.4, "pop": "words"},
+        {"text": "ابدأ الاستعداد من صلاتك", "at": 1.4, "until": 2.6}
+      ]
+    },
+    {
+      "asset": "app_adhkar_ar",
+      "duration": 2.6,
+      "crop": [0.356, 0.721, 0.6, 0.921],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        {"text": "أذكار الصباح والمساء بعدّاد", "at": 0.2, "until": 2.5}
+      ]
+    },
+    {
+      "asset": "app_insights_ar",
+      "duration": 2.4,
+      "crop": [0.20, 0.36, 0.79, 0.843],
+      "push_in": 0.05,
+      "caption_style": "band",
+      "captions": [
+        {"text": "راجع صلوات أسبوعك", "at": 0.2, "until": 2.3}
+      ]
+    },
+    {
+      "asset": "app_focus_ar",
+      "duration": 2.4,
+      "crop": [0.39, 0.43, 0.597, 0.60],
+      "push_in": 0.05,
+      "caption_style": "band",
+      "captions": [
+        {"text": "ومشمش معك حتى رمضان", "at": 0.2, "until": 2.3}
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "مشمش",
+    "store_line": "مشمش برو اشتراك يتجدد تلقائيًا.\nآب ستور وجوجل بلاي",
+    "url_line": "",
+    "duration": 2.4
+  },
+  "sound": {
+    "source": "pixabay",
+    "url": "https://cdn.pixabay.com/download/audio/2023/01/14/audio_40e0bb0280.mp3?filename=sufisama99-nasheed-islamic-background-133345.mp3",
+    "page_url": "https://pixabay.com/music/ambient-nasheed-islamic-background-133345/",
+    "licence_url": "https://pixabay.com/service/license-summary/",
+    "title": "Nasheed Islamic Background",
+    "author": "SufiSama99",
+    "start": 120.0
+  },
+  "post_caption": "رمضان بعد سبعة أسابيع تقريبًا، والموعد يتأكد برؤية الهلال.\nنبدأ الاستعداد من الآن بخطوات صغيرة: أذكار الصباح والمساء، وصلوات في وقتها نراجعها كل أسبوع.\nفي مشمش: أذكار مع عدّاد، وسجلّ لصلواتك في التقويم، وشاشة هادئة وقت الصلاة مع قفل التطبيقات التي تختارها على الأجهزة المدعومة.\nمشمش على آب ستور وجوجل بلاي. مشمش Pro اشتراك يتجدد تلقائيًا.\nبماذا بدأت استعدادك لرمضان؟\n#رمضان #استعداد_لرمضان #الصلاة #أذكار #مشمش",
+  "_sfx_cues": [
+    {"at": 0.0, "sfx": "soft pop"},
+    {"at": 2.6, "sfx": "whoosh"},
+    {"at": 5.2, "sfx": "tap"},
+    {"at": 7.6, "sfx": "meow"},
+    {"at": 10.0, "sfx": "chime"}
+  ],
+  "_tracking": {
+    "account": {"tiktok": "@mishmish548", "instagram": "@mishmishprayer", "youtube": "none (no MishMish channel)"},
+    "strategy": "S-mm-ar-F4-ramadan-countdown-video-msa",
+    "strategy_tags": {"hook": "countdown-number", "format": "F4-text-hook+demo", "language": "ar-MSA", "mode": "seasonal+demo", "angle": "ramadan-prep-7-weeks", "prayer": "all-unnamed", "footage": "app-screens-only"},
+    "slot_utc": {"tiktok": "2026-12-22T16:30:00Z", "instagram_reel": "2026-12-22T17:00:00Z", "valid_until": "2026-12-24T23:59:00Z"},
+    "ai_media": false,
+    "gate": "render + contact-sheet PASS + -m1 SFX remix + ChatGPT pre-posting score >= 8/10"
+  }
+}

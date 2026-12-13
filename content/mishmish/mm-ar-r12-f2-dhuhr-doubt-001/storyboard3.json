@@ -1,0 +1,40 @@
+{
+  "schema": 3,
+  "kind": "carousel",
+  "variant": "before-after",
+  "app": "mishmish",
+  "id": "mm-ar-r12-f2-dhuhr-doubt-001",
+  "lang": "ar",
+  "format": "F2 before/after, app screens",
+  "arabic_font": "sans",
+  "band": "solid",
+  "notes": "prop:mm:content-ar-r12-posts:2026-12-13. TikTok photo mode ONLY (IG carousels got 1-7 views). F2 before/after = 2 slides (render3 variant 'before-after'); the format of cs ba-015, best TikTok completion of its week (9 %). Arabic counterpart of mm-fr-r12-f2-before-after-001: a real customer question as the 'before' (the doubt «صلّيت الظهر؟» an hour or two after Dhuhr), the 'after' = each prayer logged with one tap. Slot Wed 23 Dec 2026 10:30Z = 13:30 Riyadh, after Dhuhr has passed across SA; no time printed or claimed. ONLY live ar App Store screenshots of 1.0.20 (itunes lookup id 6788795610 country=sa lang=ar, read 13 Dec 2026), crops copied unchanged from mm-ar-r9-f3-5adhans-002 (wave2, a piece the brief names as PASS) with its text rules: slide 1 ar 01 prayer list [0.444,0.487,0.81,0.787] one-line text, NO sub ('صلّيت الظهر؟' is shorter than the rendered one-line 'أذاناتي الخمسة'); slide 2 ar 02 focus cat [0.39,0.43,0.597,0.60] text only (5adhans-002 used 6-word texts on this crop). The 06 insights crop is proven only in video (dhuhr-lunch), and every 02 crop with the 'لقد صلّيت' button shows the Latin 'اكتشف Pro' link, so neither is used here. Punctuation: Arabic comma and ؟ only. REVIEW CHECKS: (1) slide 1 text on one line, band clear of «الفجر»; (2) slide 1: prayer names and status visible, no clock or prayer-time digits; if a status already marks Dhuhr as done, the before slide still reads as the viewer's doubt (judge); (3) slide 2: cat visible below the band, ~4x upscale, judge softness; (4) the pair reads as before/after without labels; (5) no Latin letters, status bar, store headline or bezel. Gate: render + contact-sheet PASS + ChatGPT pre-posting score >= 8/10. ai_media false.",
+  "assets": {
+    "app_prayers_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/36/87/82/3687829c-573e-473e-b407-1eaafa1f1d59/MM-baseline-ar-iphone-01-prayer-times.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    },
+    "app_focus_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/79/fe/70/79fe70a7-4f31-0641-1065-d433c7286db4/MM-baseline-ar-iphone-02-focus.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    }
+  },
+  "slides": [
+    {"asset": "app_prayers_ar", "crop": [0.444, 0.487, 0.81, 0.787], "text": "صلّيت الظهر؟", "notes": "ar 01: one-line text only, no sub"},
+    {"asset": "app_focus_ar", "crop": [0.39, 0.43, 0.597, 0.60], "text": "بعدها، كل صلاة تُسجَّل بضغطة"}
+  ],
+  "post_caption": "الساعة تمضي، ثم تسأل نفسك فجأة: صلّيت الظهر أم لا؟\nفي مشمش تضغط «لقد صلّيت» بعد كل صلاة، فتُسجَّل في تقويمك وتعرف أين أنت من يومك. ومعها تذكير عند دخول الوقت وشاشة هادئة للصلاة.\nوأنت، أيّ صلاة تشكّ فيها أكثر؟\nمشمش على آب ستور وجوجل بلاي. مشمش Pro اشتراك يتجدد تلقائيًا.\n#صلاة_الظهر #الصلاة #تذكير_بالصلاة #مشمش",
+  "_tracking": {
+    "post_id": "mm-r12-ba01",
+    "strategy": "S-mm-ar-F2-before-after-did-i-pray",
+    "strategy_tags": {"hook": "customer-question", "format": "F2-before-after-2", "language": "ar-MSA", "mode": "problem+demo", "angle": "did-i-pray-dhuhr", "prayer": "dhuhr", "footage": "app-screens-only"},
+    "account": {"tiktok": "@mishmish548 (photo mode)", "instagram": "none: carousels die on IG (1-7 views)"},
+    "slot_utc": {"tiktok_photo": "2026-12-23T10:30:00Z"},
+    "ai_media": false,
+    "gate": "render + contact-sheet PASS + ChatGPT pre-posting score >= 8/10"
+  }
+}

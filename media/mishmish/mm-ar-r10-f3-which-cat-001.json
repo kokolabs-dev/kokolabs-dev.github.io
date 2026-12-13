@@ -5,10 +5,10 @@
   "lang": "ar",
   "format": "F3 identity-quiz story carousel",
   "storyboard": "content/mishmish/mm-ar-r10-f3-which-cat-001/storyboard3.json",
-  "storyboard_sha256": "3bdecbf7e3274f1e8df4ab5ca0bc980fc48e095b036bf860ff0ff70839938ce8",
+  "storyboard_sha256": "9d3881dc92e26532ce36935ebec9529e56e44a0ec6db1ef8d0e2eb9bdf5c846a",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-13T05:32:02Z",
+  "rendered_at_utc": "2026-12-13T06:47:49Z",
   "rendered_from_branch": "operator/content-render-fr-r13-2026-12-12",
   "assets": [
     {
@@ -21,7 +21,7 @@
       "page_url": "https://apps.apple.com/sa/app/id6788795610",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "a9f3812d4dff383f62a2ed10da0663a44fa301a32308aaec272eaf7b65959a09",
+      "sha256": "1915bf7ad43f544f03235a0dfb0a1275d21c944fa3f61555d318395576c16697",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -36,7 +36,7 @@
       "page_url": "https://apps.apple.com/sa/app/id6788795610",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "5ec81865c748e4ec5559225698887752e396aad0a303b5f233e3487767941651",
+      "sha256": "9b243e9b4d33cdde375554147cd55c327cabc67fab497e35b19ef67f7defefec",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -80,9 +80,9 @@
       "asset": "app_companions_ar",
       "at_s": 0.0,
       "crop": [
-        0.0,
-        0.265,
-        1.0,
+        0.2211,
+        0.5085,
+        0.7791,
         0.965
       ],
       "caption_style": "outline",

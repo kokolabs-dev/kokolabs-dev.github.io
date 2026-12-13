@@ -3,9 +3,9 @@
   "id": "mm-fr-009",
   "lang": "fr",
   "storyboard": "content/mishmish/mm-fr-009/storyboard.json",
-  "storyboard_sha256": "613e7cb3520c73a57ea46dd5cf81a45ae30075679ecfdc18f7a5b88172587e13",
+  "storyboard_sha256": "64cdbb0a82674decf6fa304cdb4327b5c8b951d675e39631197523571f5ad963",
   "renderer_version": "2",
-  "rendered_at_utc": "2026-12-13T05:31:15Z",
+  "rendered_at_utc": "2026-12-13T06:47:36Z",
   "rendered_from_branch": "operator/content-render-fr-r13-2026-12-12",
   "font": "NotoSans-Bold.ttf",
   "output": {
@@ -14,9 +14,9 @@
     "fps": 30,
     "duration_s": 13.8,
     "video_codec": "h264",
-    "size_bytes": 680229,
+    "size_bytes": 684315,
     "crf": 21,
-    "poster_bytes": 78819
+    "poster_bytes": 78645
   },
   "transition": "cut",
   "contact_sheet": "mishmish-mm-fr-009.contact.png",
@@ -25,7 +25,7 @@
     {
       "source": {
         "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/03/0e/50030e0e-b684-e17d-5de7-4800565d99de/MM-baseline-fr-iphone-02-focus.png/1290x2796bb.jpg",
-        "sha256": "816f266955f3eefa42dcc116e1c722208ef48cab389b87936640f4206d12c68e"
+        "sha256": "6b4b1f50c13113fbff05116c6100a68085f230c861754d943707d5b20f5b2b5e"
       },
       "duration_s": 2.0,
       "text": "Besoin de calme\npour prier ?",
@@ -46,15 +46,15 @@
     {
       "source": {
         "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2d/e0/bb/2de0bb75-2504-65da-59a8-37a80f8f72fc/MM-baseline-fr-iphone-01-prayer-times.png/1290x2796bb.jpg",
-        "sha256": "485bf560f9c739aa4e7c9e70077aa1bc05b39e5161551abd523881b15d1779b5"
+        "sha256": "26a949a2b4455e63d8e0ef13c4e7d309640eff96189a62db9f67fbd1e2e2c65f"
       },
       "duration_s": 2.4,
       "text": "Une alerte à l’heure\nde chaque adhan",
       "crop": [
-        0.06,
-        0.36,
-        0.94,
-        0.96
+        0.195,
+        0.385,
+        0.797,
+        0.85
       ],
       "caption_band": "bottom",
       "caption_px": 88,
@@ -67,7 +67,7 @@
     {
       "source": {
         "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/03/0e/50030e0e-b684-e17d-5de7-4800565d99de/MM-baseline-fr-iphone-02-focus.png/1290x2796bb.jpg",
-        "sha256": "816f266955f3eefa42dcc116e1c722208ef48cab389b87936640f4206d12c68e"
+        "sha256": "6b4b1f50c13113fbff05116c6100a68085f230c861754d943707d5b20f5b2b5e"
       },
       "duration_s": 2.4,
       "text": "Ouvre un écran\nde concentration",
@@ -88,7 +88,7 @@
     {
       "source": {
         "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/c6/53/84c65376-e4e6-03d9-6f6e-128d7969345e/MM-baseline-fr-iphone-06-insights.png/1290x2796bb.jpg",
-        "sha256": "31a1185fae59c4c3ab79bc7a34ccd056eae1fbbdaf6f92a7162aea8249ab97da"
+        "sha256": "9abc2977eb94120a5354217e6919c92eb05a8652a51268f6a8e1925260686f16"
       },
       "duration_s": 2.2,
       "text": "Note tes\nprières",
@@ -114,9 +114,9 @@
       "duration_s": 2.0,
       "text": "Avec un petit chat\nà tes côtés",
       "crop": [
-        0.1,
+        0.215,
         0.55,
-        0.9,
+        0.795,
         0.815
       ],
       "caption_band": "bottom",

@@ -1,0 +1,303 @@
+{
+  "app": "anglemort",
+  "id": "am-fr-f-001-41-sur-50",
+  "kind": "video",
+  "lang": "fr-BE",
+  "format": "S-c16-format text-over-footage",
+  "storyboard": "content/anglemort/am-fr-f-001-41-sur-50/storyboard3.json",
+  "storyboard_sha256": "b5f204a3ef7cb2c7fad4b9c0a36422d0662650b579bb942a53efa4be5fcfbb48",
+  "renderer": "render3.py",
+  "renderer_version": "3.0",
+  "rendered_at_utc": "2026-12-13T06:11:11Z",
+  "rendered_from_branch": "operator/content-render-c16-r1b-2026-12-13",
+  "assets": [
+    {
+      "name": "windshield",
+      "type": "image",
+      "source": "pexels",
+      "title": "From car view of empty rural road in autumn forest",
+      "author": "Lisa Fotios (https://www.pexels.com/@fotios-photos/)",
+      "url": "https://images.pexels.com/photos/5898609/pexels-photo-5898609.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "page_url": "https://www.pexels.com/photo/from-car-view-of-empty-rural-road-in-autumn-forest-5898609/",
+      "licence": "Pexels License",
+      "licence_url": "https://www.pexels.com/license/",
+      "sha256": "4c21435f5b1dd70bf173c574c4ab23ca46a86431077df8a212a16affb309ddeb",
+      "width": 1600,
+      "height": 2133,
+      "duration_s": null
+    }
+  ],
+  "post_caption": "Le théorique du permis B, en chiffres.\n\n50 questions. Il faut 41/50 pour réussir, à Bruxelles, en Wallonie et en Flandre.\nUne erreur : −1. Une erreur sur une infraction grave : −5.\nUne infraction grave, c'est une infraction du 3e ou du 4e degré. Par exemple passer au rouge (art. 61.1, 1°) ou entrer dans un sens interdit (art. 68, signal C1). Les questions sur la vitesse maximale comptent aussi.\nDeux fautes graves : tu as 40/50 au mieux. C'est raté.\n\nSources : be.brussels, communiqué du ministre wallon de la Mobilité (07.12.2026), vlaanderen.be.\n\nAngle Mort arrive bientôt sur l'App Store. 12,99 €, une seule fois. Pas d'abonnement.\n\n#permistheorique #examentheorique #permisB #belgique #bruxelles #wallonie",
+  "contact_sheet": "anglemort-am-fr-f-001-41-sur-50.contact.png",
+  "_tracking": {
+    "post_id": "am-fr-f-001",
+    "ct": "tiktok-am-fr-f-001",
+    "strategy": "S-c16-format",
+    "strategy_tags": {
+      "hook": "number-question",
+      "format": "text-over-footage",
+      "language": "fr-BE",
+      "topic": "scoring"
+    },
+    "account": {
+      "tiktok": "tiktok:@anglemort.be (to be created by Karim)",
+      "instagram": "instagram:@anglemort.be (to be created by Karim)"
+    },
+    "slot": "warm-up day 8 (D+7, first post after the warm-up), 17:30 UTC TikTok, 18:00 UTC Instagram Reel (trial reel)",
+    "ai_media": false
+  },
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_s": 24.9,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "size_bytes": 6972739,
+    "crf": 20,
+    "integrated_lufs": -14.0
+  },
+  "sound": {
+    "source": "pixabay",
+    "title": "Vocal Mmms",
+    "author": "andrewfai",
+    "url": "https://cdn.pixabay.com/download/audio/2024/05/31/audio_dfcc64f061.mp3?filename=andrewfai-vocal-mmms-213611.mp3",
+    "page_url": "https://pixabay.com/music/vocal-vocal-mmms-213611/",
+    "licence_url": "https://pixabay.com/service/license-summary/",
+    "start": 80.0,
+    "sha256": "d0c41a9c24365d82d3a544f16cf68b3e55765cf090024885b9ea97600232075a",
+    "source_integrated_lufs": -22.51,
+    "source_true_peak_dbtp": -12.52,
+    "target_lufs": -14.0
+  },
+  "shots": [
+    {
+      "asset": "windshield",
+      "duration_s": 3.0,
+      "start_s": 0.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "push_in": 0.05,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "50 questions. Il t'en faut combien ?",
+          "at": 0.0,
+          "until": 3.0,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "50 questions. Il",
+            "t'en faut combien",
+            "?"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "windshield",
+      "duration_s": 2.5,
+      "start_s": 0.0,
+      "crop": [
+        0.05,
+        0.0,
+        0.95,
+        0.85
+      ],
+      "push_in": 0.03,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "41 sur 50 pour réussir.",
+          "at": 0.0,
+          "until": 2.5,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "41 sur 50 pour",
+            "réussir."
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "windshield",
+      "duration_s": 2.5,
+      "start_s": 0.0,
+      "crop": [
+        0.1,
+        0.0,
+        0.9,
+        0.8
+      ],
+      "push_in": 0.03,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "Une erreur : −1 point.",
+          "at": 0.0,
+          "until": 2.5,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Une erreur : −1",
+            "point."
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "windshield",
+      "duration_s": 2.5,
+      "start_s": 0.0,
+      "crop": [
+        0.15,
+        0.0,
+        0.85,
+        0.75
+      ],
+      "push_in": 0.03,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "Une faute grave : −5 points.",
+          "at": 0.0,
+          "until": 2.5,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Une faute grave :",
+            "−5 points."
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "windshield",
+      "duration_s": 3.5,
+      "start_s": 0.0,
+      "crop": [
+        0.1,
+        0.0,
+        0.9,
+        0.8
+      ],
+      "push_in": 0.04,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "Deux fautes graves : 40 au mieux.",
+          "at": 0.0,
+          "until": 2.0,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Deux fautes",
+            "graves : 40 au",
+            "mieux."
+          ]
+        },
+        {
+          "text": "Donc c'est raté.",
+          "at": 2.0,
+          "until": 3.5,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Donc c'est raté."
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "windshield",
+      "duration_s": 5.4,
+      "start_s": 0.0,
+      "crop": [
+        0.05,
+        0.0,
+        0.95,
+        0.85
+      ],
+      "push_in": 0.03,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "Grave = infraction du 3e ou 4e degré.",
+          "at": 0.0,
+          "until": 1.9,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Grave = infraction",
+            "du 3e ou 4e degré."
+          ]
+        },
+        {
+          "text": "Ex. : feu rouge, sens interdit.",
+          "at": 1.9,
+          "until": 3.7,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Ex. : feu rouge,",
+            "sens interdit."
+          ]
+        },
+        {
+          "text": "Et les questions de vitesse maximale.",
+          "at": 3.7,
+          "until": 5.4,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Et les questions de",
+            "vitesse maximale."
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "windshield",
+      "duration_s": 2.5,
+      "start_s": 0.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "push_in": 0.02,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "Sources : be.brussels, Wallonie, vlaanderen.be",
+          "at": 0.0,
+          "until": 2.5,
+          "pop": "none",
+          "px": 76,
+          "lines": [
+            "Sources : be.brussels,",
+            "Wallonie,",
+            "vlaanderen.be"
+          ]
+        }
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "Angle Mort",
+    "store_line": "Bientôt sur l'App Store. 12,99 €, une seule fois. Pas d'abonnement.",
+    "url_line": "",
+    "duration": 3.0
+  },
+  "site_url": "https://kokolabs-dev.github.io/media/anglemort/am-fr-f-001-41-sur-50.mp4",
+  "fonts": [
+    "NotoSans-Bold.ttf",
+    "DejaVuSans-Bold.ttf"
+  ]
+}

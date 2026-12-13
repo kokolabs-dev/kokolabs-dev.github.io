@@ -1,0 +1,277 @@
+{
+  "app": "anglemort",
+  "id": "am-fr-f-002-15-ou-20-secondes",
+  "kind": "video",
+  "lang": "fr-BE",
+  "format": "S-c16-format text-over-footage",
+  "storyboard": "content/anglemort/am-fr-f-002-15-ou-20-secondes/storyboard3.json",
+  "storyboard_sha256": "5e8941436d6d0c3de6853216d0651da94c8880df5925010af831111cdb500369",
+  "renderer": "render3.py",
+  "renderer_version": "3.0",
+  "rendered_at_utc": "2026-12-13T06:11:56Z",
+  "rendered_from_branch": "operator/content-render-c16-r1b-2026-12-13",
+  "assets": [
+    {
+      "name": "redlight",
+      "type": "image",
+      "source": "pexels",
+      "title": "A Traffic Light (glowing traffic light at night)",
+      "author": "Zeeshaan Shabbir (https://www.pexels.com/@zeeshaanshabbir/)",
+      "url": "https://images.pexels.com/photos/9367700/pexels-photo-9367700.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "page_url": "https://www.pexels.com/photo/a-traffic-light-9367700/",
+      "licence": "Pexels License",
+      "licence_url": "https://www.pexels.com/license/",
+      "sha256": "1f5f9089d9c9c7f359fd222501638bc2b84fb93b926e15ed18d87f51c0a5b244",
+      "width": 1600,
+      "height": 2400,
+      "duration_s": null
+    }
+  ],
+  "post_caption": "15 ou 20 secondes par question ? Ça dépend de la Région où tu passes ton théorique.\n\nBruxelles : 15 secondes maximum par question (be.brussels).\nFlandre : 15 secondes, une fois la question lue en entier (vlaanderen.be).\nWallonie : 20 secondes depuis le 19 novembre 2026. Tu vas aussi jusqu'au bout de l'épreuve, même après le seuil d'échec, et tu peux voir un corrigé à la fin (communiqué du ministre wallon de la Mobilité, 07.12.2026).\nPartout : 50 questions, 41/50 pour réussir.\n\nAngle Mort arrive bientôt sur l'App Store. Son examen blanc suit le temps de ta Région. 12,99 €, une seule fois. Pas d'abonnement.\n\n#permistheorique #examentheorique #wallonie #bruxelles #permisB #belgique",
+  "contact_sheet": "anglemort-am-fr-f-002-15-ou-20-secondes.contact.png",
+  "_tracking": {
+    "post_id": "am-fr-f-002",
+    "ct": "tiktok-am-fr-f-002",
+    "strategy": "S-c16-format",
+    "strategy_tags": {
+      "hook": "news-change",
+      "format": "text-over-footage",
+      "language": "fr-BE",
+      "topic": "time-per-question-by-region"
+    },
+    "account": {
+      "tiktok": "tiktok:@anglemort.be (to be created by Karim)",
+      "instagram": "instagram:@anglemort.be (to be created by Karim)"
+    },
+    "slot": "warm-up day 12 (D+11), 17:30 UTC TikTok, 18:00 UTC Instagram Reel (trial reel)",
+    "ai_media": false
+  },
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_s": 21.6,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "size_bytes": 5045190,
+    "crf": 20,
+    "integrated_lufs": -14.1
+  },
+  "sound": {
+    "source": "pixabay",
+    "title": "Vocal Mmms",
+    "author": "andrewfai",
+    "url": "https://cdn.pixabay.com/download/audio/2024/05/31/audio_dfcc64f061.mp3?filename=andrewfai-vocal-mmms-213611.mp3",
+    "page_url": "https://pixabay.com/music/vocal-vocal-mmms-213611/",
+    "licence_url": "https://pixabay.com/service/license-summary/",
+    "start": 120.0,
+    "sha256": "d0c41a9c24365d82d3a544f16cf68b3e55765cf090024885b9ea97600232075a",
+    "source_integrated_lufs": -21.97,
+    "source_true_peak_dbtp": -12.42,
+    "target_lufs": -14.0
+  },
+  "shots": [
+    {
+      "asset": "redlight",
+      "duration_s": 3.5,
+      "start_s": 0.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "push_in": 0.05,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "Tu as 15 secondes. Ou 20.",
+          "at": 0.0,
+          "until": 1.8,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Tu as 15 secondes.",
+            "Ou 20."
+          ]
+        },
+        {
+          "text": "Ça dépend de ta Région.",
+          "at": 1.8,
+          "until": 3.5,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Ça dépend de ta",
+            "Région."
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "redlight",
+      "duration_s": 2.5,
+      "start_s": 0.0,
+      "crop": [
+        0.05,
+        0.05,
+        0.95,
+        0.9
+      ],
+      "push_in": 0.03,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "Bruxelles : 15 secondes par question.",
+          "at": 0.0,
+          "until": 2.5,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Bruxelles : 15",
+            "secondes par",
+            "question."
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "redlight",
+      "duration_s": 2.8,
+      "start_s": 0.0,
+      "crop": [
+        0.1,
+        0.05,
+        0.9,
+        0.85
+      ],
+      "push_in": 0.03,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "Flandre : 15 secondes, après la lecture.",
+          "at": 0.0,
+          "until": 2.8,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Flandre : 15",
+            "secondes, après la",
+            "lecture."
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "redlight",
+      "duration_s": 3.6,
+      "start_s": 0.0,
+      "crop": [
+        0.15,
+        0.1,
+        0.85,
+        0.85
+      ],
+      "push_in": 0.04,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "Wallonie : 20 secondes.",
+          "at": 0.0,
+          "until": 1.6,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Wallonie : 20",
+            "secondes."
+          ]
+        },
+        {
+          "text": "Depuis le 19 novembre 2026.",
+          "at": 1.6,
+          "until": 3.6,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Depuis le 19",
+            "novembre 2026."
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "redlight",
+      "duration_s": 3.6,
+      "start_s": 0.0,
+      "crop": [
+        0.1,
+        0.05,
+        0.9,
+        0.85
+      ],
+      "push_in": 0.03,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "En Wallonie, un corrigé à la fin.",
+          "at": 0.0,
+          "until": 1.8,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "En Wallonie, un",
+            "corrigé à la fin."
+          ]
+        },
+        {
+          "text": "Et tu vas jusqu'au bout.",
+          "at": 1.8,
+          "until": 3.6,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Et tu vas jusqu'au",
+            "bout."
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "redlight",
+      "duration_s": 2.6,
+      "start_s": 0.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "push_in": 0.02,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "Partout : 50 questions, 41 pour réussir.",
+          "at": 0.0,
+          "until": 2.6,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Partout : 50",
+            "questions, 41 pour",
+            "réussir."
+          ]
+        }
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "Angle Mort",
+    "store_line": "Bientôt sur l'App Store. 12,99 €, une seule fois. Pas d'abonnement.",
+    "url_line": "",
+    "duration": 3.0
+  },
+  "site_url": "https://kokolabs-dev.github.io/media/anglemort/am-fr-f-002-15-ou-20-secondes.mp4",
+  "fonts": [
+    "NotoSans-Bold.ttf"
+  ]
+}

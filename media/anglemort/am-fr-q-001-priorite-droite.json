@@ -1,0 +1,277 @@
+{
+  "app": "anglemort",
+  "id": "am-fr-q-001-priorite-droite",
+  "kind": "video",
+  "lang": "fr-BE",
+  "format": "S-c16-quiz photo-quiz video",
+  "storyboard": "content/anglemort/am-fr-q-001-priorite-droite/storyboard3.json",
+  "storyboard_sha256": "63137917d4016da1bc4107d0b898ee4da6c9eab6beb1c19daf3cc198eb9e0a9f",
+  "renderer": "render3.py",
+  "renderer_version": "3.0",
+  "rendered_at_utc": "2026-12-13T06:13:46Z",
+  "rendered_from_branch": "operator/content-render-c16-r1b-2026-12-13",
+  "assets": [
+    {
+      "name": "crossroads",
+      "type": "image",
+      "source": "pexels",
+      "title": "Brick Building by the Street (quiet city intersection, old brick buildings, cloudy day)",
+      "author": "Joaquin Carfagna (https://www.pexels.com/@joaquin-carfagna-3131171/)",
+      "url": "https://images.pexels.com/photos/25037492/pexels-photo-25037492.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "page_url": "https://www.pexels.com/photo/brick-building-by-the-street-25037492/",
+      "licence": "Pexels License",
+      "licence_url": "https://www.pexels.com/license/",
+      "sha256": "a57f64f5cb712315d8c41a9392655b9f0237fe2d57be9baf12ca8525a28558fd",
+      "width": 1600,
+      "height": 2844,
+      "duration_s": null
+    }
+  ],
+  "post_caption": "Pas de panneau, pas de marquage. Une camionnette arrive à ta droite, ta rue est plus large. Tu fais quoi ?\n\nRéponse B : tu la laisses passer. Sans panneau ni marquage, c'est la priorité de droite. La largeur de la rue et qui arrive en premier ne changent rien (Code de la route, art. 12.3.1).\n\nQuestion écrite par nous à partir du Code de la route. Ce n'est pas une question de l'examen.\nAngle Mort arrive bientôt sur l'App Store. 12,99 €, une seule fois. Pas d'abonnement.\n\n#permistheorique #codedelaroute #permisB #belgique #bruxelles #wallonie",
+  "contact_sheet": "anglemort-am-fr-q-001-priorite-droite.contact.png",
+  "_tracking": {
+    "post_id": "am-fr-q-001",
+    "ct": "tiktok-am-fr-q-001",
+    "strategy": "S-c16-quiz",
+    "strategy_tags": {
+      "hook": "situation-question",
+      "format": "photo-quiz-video",
+      "language": "fr-BE",
+      "bank_item": "c16-fr-001",
+      "serious_fault": false
+    },
+    "account": {
+      "tiktok": "tiktok:@anglemort.be (to be created by Karim)",
+      "instagram": "instagram:@anglemort.be (to be created by Karim)"
+    },
+    "slot": "warm-up day 9 (D+8), 17:30 UTC TikTok, 18:00 UTC Instagram Reel (trial reel)",
+    "ai_media": false
+  },
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_s": 22.2,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "size_bytes": 6905922,
+    "crf": 20,
+    "integrated_lufs": -13.9
+  },
+  "sound": {
+    "source": "pixabay",
+    "title": "Vocal Mmms",
+    "author": "andrewfai",
+    "url": "https://cdn.pixabay.com/download/audio/2024/05/31/audio_dfcc64f061.mp3?filename=andrewfai-vocal-mmms-213611.mp3",
+    "page_url": "https://pixabay.com/music/vocal-vocal-mmms-213611/",
+    "licence_url": "https://pixabay.com/service/license-summary/",
+    "start": 20.0,
+    "sha256": "d0c41a9c24365d82d3a544f16cf68b3e55765cf090024885b9ea97600232075a",
+    "source_integrated_lufs": -22.48,
+    "source_true_peak_dbtp": -13.03,
+    "target_lufs": -14.0
+  },
+  "shots": [
+    {
+      "asset": "crossroads",
+      "duration_s": 4.0,
+      "start_s": 0.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "push_in": 0.04,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "Pas de panneau. Camionnette à ta droite.",
+          "at": 0.0,
+          "until": 2.0,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Pas de panneau.",
+            "Camionnette à ta",
+            "droite."
+          ]
+        },
+        {
+          "text": "Ta rue est plus large. Qui passe ?",
+          "at": 2.0,
+          "until": 4.0,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Ta rue est plus",
+            "large. Qui passe ?"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "crossroads",
+      "duration_s": 2.4,
+      "start_s": 0.0,
+      "crop": [
+        0.0,
+        0.1,
+        0.8,
+        0.9
+      ],
+      "push_in": 0.02,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "A. Je passe, ma rue est plus large.",
+          "at": 0.0,
+          "until": 2.4,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "A. Je passe, ma rue",
+            "est plus large."
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "crossroads",
+      "duration_s": 2.4,
+      "start_s": 0.0,
+      "crop": [
+        0.1,
+        0.1,
+        0.9,
+        0.9
+      ],
+      "push_in": 0.02,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "B. Je la laisse passer.",
+          "at": 0.0,
+          "until": 2.4,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "B. Je la laisse",
+            "passer."
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "crossroads",
+      "duration_s": 2.4,
+      "start_s": 0.0,
+      "crop": [
+        0.2,
+        0.1,
+        1.0,
+        0.9
+      ],
+      "push_in": 0.02,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "C. Je passe si j'arrive avant elle.",
+          "at": 0.0,
+          "until": 2.4,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "C. Je passe si",
+            "j'arrive avant elle."
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "crossroads",
+      "duration_s": 2.0,
+      "start_s": 0.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "push_in": 0.0,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "Tu réponds quoi ? 3 secondes.",
+          "at": 0.0,
+          "until": 2.0,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Tu réponds quoi ?",
+            "3 secondes."
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "crossroads",
+      "duration_s": 6.0,
+      "start_s": 0.0,
+      "crop": [
+        0.05,
+        0.15,
+        0.95,
+        0.95
+      ],
+      "push_in": 0.03,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "Réponse B : tu la laisses passer.",
+          "at": 0.0,
+          "until": 2.0,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Réponse B : tu la",
+            "laisses passer."
+          ]
+        },
+        {
+          "text": "Sans panneau ni marquage : priorité de droite.",
+          "at": 2.0,
+          "until": 4.2,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Sans panneau ni",
+            "marquage :",
+            "priorité de droite."
+          ]
+        },
+        {
+          "text": "Code de la route, art. 12.3.1",
+          "at": 4.2,
+          "until": 6.0,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Code de la route,",
+            "art. 12.3.1"
+          ]
+        }
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "Angle Mort",
+    "store_line": "Bientôt sur l'App Store. 12,99 €, une seule fois. Pas d'abonnement.",
+    "url_line": "",
+    "duration": 3.0
+  },
+  "site_url": "https://kokolabs-dev.github.io/media/anglemort/am-fr-q-001-priorite-droite.mp4",
+  "fonts": [
+    "NotoSans-Bold.ttf"
+  ]
+}

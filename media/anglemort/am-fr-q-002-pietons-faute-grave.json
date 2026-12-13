@@ -1,0 +1,316 @@
+{
+  "app": "anglemort",
+  "id": "am-fr-q-002-pietons-faute-grave",
+  "kind": "video",
+  "lang": "fr-BE",
+  "format": "S-c16-quiz photo-quiz video",
+  "storyboard": "content/anglemort/am-fr-q-002-pietons-faute-grave/storyboard3.json",
+  "storyboard_sha256": "0721be42a917d596138e6f9a716d6836ba6d11713caaf2cb7d81b3fa2e8ba990",
+  "renderer": "render3.py",
+  "renderer_version": "3.0",
+  "rendered_at_utc": "2026-12-13T06:14:25Z",
+  "rendered_from_branch": "operator/content-render-c16-r1b-2026-12-13",
+  "assets": [
+    {
+      "name": "crosswalk",
+      "type": "image",
+      "source": "pexels",
+      "title": "Crosswalk with Bold White Lines on Asphalt",
+      "author": "Richard REVEL (https://www.pexels.com/@hermaion)",
+      "url": "https://images.pexels.com/photos/39977206/pexels-photo-39977206.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "page_url": "https://www.pexels.com/photo/crosswalk-with-bold-white-lines-on-asphalt-39977206/",
+      "licence": "Pexels License",
+      "licence_url": "https://www.pexels.com/license/",
+      "sha256": "318cd2f174e6540f43b5da42fd787a66e68d48a168e2bc6b545c91a6fecdea38",
+      "width": 1600,
+      "height": 2400,
+      "duration_s": null
+    }
+  ],
+  "post_caption": "La voiture devant toi ralentit avant un passage pour piétons sans feux. Tu peux la dépasser ?\n\nRéponse A : non. Tu ne dépasses pas un conducteur qui s'approche d'un passage pour piétons ou qui s'arrête devant. Il freine peut-être pour un piéton que tu ne vois pas (Code de la route, art. 17.2, 5°).\nC'est une infraction du 3e degré (AR du 30/09/2005, art. 3, 10°). À l'examen, une erreur sur une infraction grave coûte 5 points, pas 1.\n\nQuestion écrite par nous à partir du Code de la route. Ce n'est pas une question de l'examen.\nAngle Mort arrive bientôt sur l'App Store. 12,99 €, une seule fois. Pas d'abonnement.\n\n#permistheorique #codedelaroute #fautegrave #permisB #belgique #bruxelles",
+  "contact_sheet": "anglemort-am-fr-q-002-pietons-faute-grave.contact.png",
+  "_tracking": {
+    "post_id": "am-fr-q-002",
+    "ct": "tiktok-am-fr-q-002",
+    "strategy": "S-c16-quiz",
+    "strategy_tags": {
+      "hook": "situation-question",
+      "format": "photo-quiz-video",
+      "language": "fr-BE",
+      "bank_item": "c16-fr-021",
+      "serious_fault": true
+    },
+    "account": {
+      "tiktok": "tiktok:@anglemort.be (to be created by Karim)",
+      "instagram": "instagram:@anglemort.be (to be created by Karim)"
+    },
+    "slot": "warm-up day 11 (D+10), 17:30 UTC TikTok, 18:00 UTC Instagram Reel (trial reel)",
+    "ai_media": false
+  },
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_s": 24.9,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "size_bytes": 6686166,
+    "crf": 20,
+    "integrated_lufs": -14.0
+  },
+  "sound": {
+    "source": "pixabay",
+    "title": "Vocal Mmms",
+    "author": "andrewfai",
+    "url": "https://cdn.pixabay.com/download/audio/2024/05/31/audio_dfcc64f061.mp3?filename=andrewfai-vocal-mmms-213611.mp3",
+    "page_url": "https://pixabay.com/music/vocal-vocal-mmms-213611/",
+    "licence_url": "https://pixabay.com/service/license-summary/",
+    "start": 50.0,
+    "sha256": "d0c41a9c24365d82d3a544f16cf68b3e55765cf090024885b9ea97600232075a",
+    "source_integrated_lufs": -22.41,
+    "source_true_peak_dbtp": -12.1,
+    "target_lufs": -14.0
+  },
+  "shots": [
+    {
+      "asset": "crosswalk",
+      "duration_s": 4.5,
+      "start_s": 0.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "push_in": 0.05,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "La voiture devant toi ralentit.",
+          "at": 0.0,
+          "until": 1.5,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "La voiture devant",
+            "toi ralentit."
+          ]
+        },
+        {
+          "text": "Passage pour piétons, sans feux.",
+          "at": 1.5,
+          "until": 3.0,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Passage pour",
+            "piétons, sans feux."
+          ]
+        },
+        {
+          "text": "Tu peux la dépasser ?",
+          "at": 3.0,
+          "until": 4.5,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Tu peux la",
+            "dépasser ?"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "crosswalk",
+      "duration_s": 2.0,
+      "start_s": 0.0,
+      "crop": [
+        0.0,
+        0.1,
+        0.8,
+        0.9
+      ],
+      "push_in": 0.02,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "A. Non.",
+          "at": 0.0,
+          "until": 2.0,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "A. Non."
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "crosswalk",
+      "duration_s": 2.4,
+      "start_s": 0.0,
+      "crop": [
+        0.1,
+        0.1,
+        0.9,
+        0.9
+      ],
+      "push_in": 0.02,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "B. Oui, si aucun piéton n'est visible.",
+          "at": 0.0,
+          "until": 2.4,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "B. Oui, si aucun",
+            "piéton n'est",
+            "visible."
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "crosswalk",
+      "duration_s": 2.4,
+      "start_s": 0.0,
+      "crop": [
+        0.2,
+        0.1,
+        1.0,
+        0.9
+      ],
+      "push_in": 0.02,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "C. Oui, sans franchir de ligne continue.",
+          "at": 0.0,
+          "until": 2.4,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "C. Oui, sans",
+            "franchir de ligne",
+            "continue."
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "crosswalk",
+      "duration_s": 2.0,
+      "start_s": 0.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "push_in": 0.0,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "Tu réponds quoi ? 3 secondes.",
+          "at": 0.0,
+          "until": 2.0,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Tu réponds quoi ?",
+            "3 secondes."
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "crosswalk",
+      "duration_s": 6.0,
+      "start_s": 0.0,
+      "crop": [
+        0.05,
+        0.15,
+        0.95,
+        0.95
+      ],
+      "push_in": 0.03,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "Réponse A : non, tu restes derrière.",
+          "at": 0.0,
+          "until": 2.0,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Réponse A : non,",
+            "tu restes derrière."
+          ]
+        },
+        {
+          "text": "Il freine peut-être pour un piéton caché.",
+          "at": 2.0,
+          "until": 4.2,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Il freine peut-être",
+            "pour un piéton",
+            "caché."
+          ]
+        },
+        {
+          "text": "Code de la route, art. 17.2, 5°",
+          "at": 4.2,
+          "until": 6.0,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Code de la route,",
+            "art. 17.2, 5°"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "crosswalk",
+      "duration_s": 2.6,
+      "start_s": 0.0,
+      "crop": [
+        0.1,
+        0.2,
+        0.9,
+        1.0
+      ],
+      "push_in": 0.03,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "Infraction du 3e degré : −5 à l'examen.",
+          "at": 0.0,
+          "until": 2.6,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Infraction du 3e",
+            "degré : −5 à",
+            "l'examen."
+          ]
+        }
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "Angle Mort",
+    "store_line": "Bientôt sur l'App Store. 12,99 €, une seule fois. Pas d'abonnement.",
+    "url_line": "",
+    "duration": 3.0
+  },
+  "site_url": "https://kokolabs-dev.github.io/media/anglemort/am-fr-q-002-pietons-faute-grave.mp4",
+  "fonts": [
+    "NotoSans-Bold.ttf",
+    "DejaVuSans-Bold.ttf"
+  ]
+}

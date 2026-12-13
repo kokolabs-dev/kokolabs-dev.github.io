@@ -1,0 +1,276 @@
+{
+  "app": "anglemort",
+  "id": "am-fr-m-001-priorite-pas-toujours",
+  "kind": "video",
+  "lang": "fr-BE",
+  "format": "S-c16-mistakes text-over-footage",
+  "storyboard": "content/anglemort/am-fr-m-001-priorite-pas-toujours/storyboard3.json",
+  "storyboard_sha256": "edd0e8be0c332053f9170f5343db2a590e691a5c27bc19b6570251e3a656b88f",
+  "renderer": "render3.py",
+  "renderer_version": "3.0",
+  "rendered_at_utc": "2026-12-13T06:12:28Z",
+  "rendered_from_branch": "operator/content-render-c16-r1b-2026-12-13",
+  "assets": [
+    {
+      "name": "tractor",
+      "type": "image",
+      "source": "pexels",
+      "title": "Tractor on Dirt Road under Trees",
+      "author": "Muhammad Usman Khan (https://www.pexels.com/@muhammad-usman-khan-520127174/)",
+      "url": "https://images.pexels.com/photos/16324140/pexels-photo-16324140.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "page_url": "https://www.pexels.com/photo/tractor-on-dirt-road-under-trees-16324140/",
+      "licence": "Pexels License",
+      "licence_url": "https://www.pexels.com/license/",
+      "sha256": "3ac0dafe36b853d9a71898a2360e4fb6e82967de9dd8227ab7c375a2973a2082",
+      "width": 1600,
+      "height": 2400,
+      "duration_s": null
+    }
+  ],
+  "post_caption": "Il vient de ta droite, alors tu lui cèdes le passage ? Sur les forums de candidats, la question revient. La réponse : pas toujours.\n\nIl sort d'un chemin de terre ou d'un sentier ? La priorité de droite ne joue pas pour lui. C'est lui qui te laisse passer (Code de la route, art. 12.3.1 b).\nTu roules déjà dans un rond-point ? Tu ne cèdes pas à celui qui vient de ta droite pour y entrer (art. 12.3.1).\nSans panneau, sans marquage et sans exception : priorité de droite.\n\nAngle Mort arrive bientôt sur l'App Store. 12,99 €, une seule fois. Pas d'abonnement.\n\n#permistheorique #codedelaroute #prioritededroite #permisB #belgique #wallonie",
+  "contact_sheet": "anglemort-am-fr-m-001-priorite-pas-toujours.contact.png",
+  "_tracking": {
+    "post_id": "am-fr-m-001",
+    "ct": "tiktok-am-fr-m-001",
+    "strategy": "S-c16-mistakes",
+    "strategy_tags": {
+      "hook": "learner-question",
+      "format": "text-over-footage",
+      "language": "fr-BE",
+      "trap": "priorite-de-droite-exceptions",
+      "source": "forum jeuxvideo.com Belgique 2020"
+    },
+    "account": {
+      "tiktok": "tiktok:@anglemort.be (to be created by Karim)",
+      "instagram": "instagram:@anglemort.be (to be created by Karim)"
+    },
+    "slot": "warm-up day 10 (D+9), 17:30 UTC TikTok, 18:00 UTC Instagram Reel (trial reel)",
+    "ai_media": false
+  },
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_s": 21.1,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "size_bytes": 7045652,
+    "crf": 20,
+    "integrated_lufs": -13.9
+  },
+  "sound": {
+    "source": "pixabay",
+    "title": "Vocal Mmms",
+    "author": "andrewfai",
+    "url": "https://cdn.pixabay.com/download/audio/2024/05/31/audio_dfcc64f061.mp3?filename=andrewfai-vocal-mmms-213611.mp3",
+    "page_url": "https://pixabay.com/music/vocal-vocal-mmms-213611/",
+    "licence_url": "https://pixabay.com/service/license-summary/",
+    "start": 150.0,
+    "sha256": "d0c41a9c24365d82d3a544f16cf68b3e55765cf090024885b9ea97600232075a",
+    "source_integrated_lufs": -22.29,
+    "source_true_peak_dbtp": -13.3,
+    "target_lufs": -14.0
+  },
+  "shots": [
+    {
+      "asset": "tractor",
+      "duration_s": 3.5,
+      "start_s": 0.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "push_in": 0.05,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "Il vient de ta droite. Tu cèdes ?",
+          "at": 0.0,
+          "until": 2.0,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Il vient de ta",
+            "droite. Tu cèdes ?"
+          ]
+        },
+        {
+          "text": "Pas toujours.",
+          "at": 2.0,
+          "until": 3.5,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Pas toujours."
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "tractor",
+      "duration_s": 3.6,
+      "start_s": 0.0,
+      "crop": [
+        0.05,
+        0.1,
+        0.95,
+        0.95
+      ],
+      "push_in": 0.03,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "Il sort d'un chemin de terre ?",
+          "at": 0.0,
+          "until": 1.8,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Il sort d'un chemin",
+            "de terre ?"
+          ]
+        },
+        {
+          "text": "C'est lui qui te laisse passer.",
+          "at": 1.8,
+          "until": 3.6,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "C'est lui qui te",
+            "laisse passer."
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "tractor",
+      "duration_s": 2.4,
+      "start_s": 0.0,
+      "crop": [
+        0.1,
+        0.15,
+        0.9,
+        0.95
+      ],
+      "push_in": 0.02,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "Code de la route, art. 12.3.1 b)",
+          "at": 0.0,
+          "until": 2.4,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Code de la route,",
+            "art. 12.3.1 b)"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "tractor",
+      "duration_s": 3.6,
+      "start_s": 0.0,
+      "crop": [
+        0.0,
+        0.0,
+        0.85,
+        0.85
+      ],
+      "push_in": 0.03,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "Tu roules déjà dans le rond-point ?",
+          "at": 0.0,
+          "until": 1.8,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Tu roules déjà",
+            "dans le rond-point",
+            "?"
+          ]
+        },
+        {
+          "text": "Celui qui veut entrer t'attend.",
+          "at": 1.8,
+          "until": 3.6,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Celui qui veut",
+            "entrer t'attend."
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "tractor",
+      "duration_s": 2.4,
+      "start_s": 0.0,
+      "crop": [
+        0.1,
+        0.1,
+        0.95,
+        0.95
+      ],
+      "push_in": 0.02,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "Code de la route, art. 12.3.1",
+          "at": 0.0,
+          "until": 2.4,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Code de la route,",
+            "art. 12.3.1"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "tractor",
+      "duration_s": 2.6,
+      "start_s": 0.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "push_in": 0.02,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "Sans panneau ni exception : priorité de droite.",
+          "at": 0.0,
+          "until": 2.6,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Sans panneau ni",
+            "exception :",
+            "priorité de droite."
+          ]
+        }
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "Angle Mort",
+    "store_line": "Bientôt sur l'App Store. 12,99 €, une seule fois. Pas d'abonnement.",
+    "url_line": "",
+    "duration": 3.0
+  },
+  "site_url": "https://kokolabs-dev.github.io/media/anglemort/am-fr-m-001-priorite-pas-toujours.mp4",
+  "fonts": [
+    "NotoSans-Bold.ttf"
+  ]
+}

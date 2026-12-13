@@ -1,0 +1,42 @@
+{
+  "mp4": "am-fr-q-001-priorite-droite.mp4",
+  "duration_s": 22.2,
+  "xfade_s": 0.0,
+  "grid": "4x2",
+  "cell": "540x960",
+  "cells": [
+    {
+      "label": "hook 0.3s",
+      "t": 0.3
+    },
+    {
+      "label": "shot 1",
+      "t": 2.0
+    },
+    {
+      "label": "shot 2",
+      "t": 5.2
+    },
+    {
+      "label": "shot 3",
+      "t": 7.6
+    },
+    {
+      "label": "shot 4",
+      "t": 10.0
+    },
+    {
+      "label": "shot 5",
+      "t": 12.2
+    },
+    {
+      "label": "shot 6",
+      "t": 16.2
+    },
+    {
+      "label": "end card",
+      "t": 20.7
+    }
+  ],
+  "labels_drawn": true
+}

@@ -1,0 +1,42 @@
+{
+  "mp4": "am-fr-m-002-moins-1-ou-moins-5.mp4",
+  "duration_s": 22.0,
+  "xfade_s": 0.0,
+  "grid": "4x2",
+  "cell": "540x960",
+  "cells": [
+    {
+      "label": "hook 0.3s",
+      "t": 0.3
+    },
+    {
+      "label": "shot 1",
+      "t": 1.9
+    },
+    {
+      "label": "shot 2",
+      "t": 5.2
+    },
+    {
+      "label": "shot 3",
+      "t": 7.9
+    },
+    {
+      "label": "shot 4",
+      "t": 11.0
+    },
+    {
+      "label": "shot 5",
+      "t": 14.6
+    },
+    {
+      "label": "shot 6",
+      "t": 17.7
+    },
+    {
+      "label": "end card",
+      "t": 20.5
+    }
+  ],
+  "labels_drawn": true
+}

@@ -1,9 +1,9 @@
 # render-shorts: `operator/content-cs-en-r3-001-2026-12-12`
 
 - Branch: `operator/content-cs-en-r3-001-2026-12-12`
-- Storyboard commit: `336437f8db3ca95e279a41071850b4c6744d0ddb` (the rendered media are committed on top of it)
-- Run: https://github.com/kokolabs-dev/kokolabs-dev.github.io/actions/runs/49105918444/attempts/1
-- Time (UTC): 2026-12-13T11:52:49Z
+- Storyboard commit: `99c856bef517f2dc4cfcc086dbb24cc0f426fe18` (the rendered media are committed on top of it)
+- Run: https://github.com/kokolabs-dev/kokolabs-dev.github.io/actions/runs/49110592197/attempts/1
+- Time (UTC): 2026-12-13T12:40:39Z
 
 ## render-shorts
 
@@ -34,7 +34,7 @@
 
 ## render3 (full-bleed shorts and photo carousels)
 
-- Storyboards: 28; rendered 4, unchanged 23, held 1, invalid/failed 0
+- Storyboards: 28; rendered 0, unchanged 27, held 1, invalid/failed 0
 - Result: success
 - Review every contact sheet (content/README-renderer3.md, section Review) before anything is posted.
 
@@ -62,9 +62,9 @@
 | unchanged | video | `content/cleanstreak/cs-en-r3-day730-001/storyboard3.json` | 11.6 s, None LUFS | 3.83 MB | [poster](posters/cleanstreak-cs-en-r3-day730-001.jpg) · [contact sheet](posters/cleanstreak-cs-en-r3-day730-001.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-cs-en-r3-001-2026-12-12/media/cleanstreak/cs-en-r3-day730-001.mp4 |
 | unchanged | carousel | `content/cleanstreak/cs-en-r3-money-001/storyboard3.json` | 10 slides | 0.00 MB | [poster](posters/cleanstreak-cs-en-r3-money-001.jpg) · [contact sheet](posters/cleanstreak-cs-en-r3-money-001.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-cs-en-r3-001-2026-12-12/media/cleanstreak/cs-en-r3-money-001/slide-01.jpg |
 | unchanged | video | `content/cleanstreak/cs-en-r3-text-001/storyboard3.json` | 9.8 s, None LUFS | 3.11 MB | [poster](posters/cleanstreak-cs-en-r3-text-001.jpg) · [contact sheet](posters/cleanstreak-cs-en-r3-text-001.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-cs-en-r3-001-2026-12-12/media/cleanstreak/cs-en-r3-text-001.mp4 |
-| rendered | video | `content/cleanstreak/cs-en-r4-f1-party-001/storyboard3.json` | 12.6 s, -13.9 LUFS | 4.96 MB | [poster](posters/cleanstreak-cs-en-r4-f1-party-001.jpg) · [contact sheet](posters/cleanstreak-cs-en-r4-f1-party-001.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-cs-en-r3-001-2026-12-12/media/cleanstreak/cs-en-r4-f1-party-001.mp4 |
-| rendered | carousel | `content/cleanstreak/cs-en-r4-f2-day1dec-001/storyboard3.json` | 2 slides | 0.52 MB | [poster](posters/cleanstreak-cs-en-r4-f2-day1dec-001.jpg) · [contact sheet](posters/cleanstreak-cs-en-r4-f2-day1dec-001.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-cs-en-r3-001-2026-12-12/media/cleanstreak/cs-en-r4-f2-day1dec-001/slide-01.jpg |
-| rendered | carousel | `content/cleanstreak/cs-en-r4-f3-money15-001/storyboard3.json` | 10 slides | 2.16 MB | [poster](posters/cleanstreak-cs-en-r4-f3-money15-001.jpg) · [contact sheet](posters/cleanstreak-cs-en-r4-f3-money15-001.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-cs-en-r3-001-2026-12-12/media/cleanstreak/cs-en-r4-f3-money15-001/slide-01.jpg |
-| rendered | video | `content/cleanstreak/cs-en-r4-f4-challenge-001/storyboard3.json` | 14.4 s, -13.9 LUFS | 5.27 MB | [poster](posters/cleanstreak-cs-en-r4-f4-challenge-001.jpg) · [contact sheet](posters/cleanstreak-cs-en-r4-f4-challenge-001.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-cs-en-r3-001-2026-12-12/media/cleanstreak/cs-en-r4-f4-challenge-001.mp4 |
+| unchanged | video | `content/cleanstreak/cs-en-r4-f1-party-001/storyboard3.json` | 12.6 s, None LUFS | 4.96 MB | [poster](posters/cleanstreak-cs-en-r4-f1-party-001.jpg) · [contact sheet](posters/cleanstreak-cs-en-r4-f1-party-001.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-cs-en-r3-001-2026-12-12/media/cleanstreak/cs-en-r4-f1-party-001.mp4 |
+| unchanged | carousel | `content/cleanstreak/cs-en-r4-f2-day1dec-001/storyboard3.json` | 2 slides | 0.00 MB | [poster](posters/cleanstreak-cs-en-r4-f2-day1dec-001.jpg) · [contact sheet](posters/cleanstreak-cs-en-r4-f2-day1dec-001.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-cs-en-r3-001-2026-12-12/media/cleanstreak/cs-en-r4-f2-day1dec-001/slide-01.jpg |
+| unchanged | carousel | `content/cleanstreak/cs-en-r4-f3-money15-001/storyboard3.json` | 10 slides | 0.00 MB | [poster](posters/cleanstreak-cs-en-r4-f3-money15-001.jpg) · [contact sheet](posters/cleanstreak-cs-en-r4-f3-money15-001.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-cs-en-r3-001-2026-12-12/media/cleanstreak/cs-en-r4-f3-money15-001/slide-01.jpg |
+| unchanged | video | `content/cleanstreak/cs-en-r4-f4-challenge-001/storyboard3.json` | 14.4 s, None LUFS | 5.27 MB | [poster](posters/cleanstreak-cs-en-r4-f4-challenge-001.jpg) · [contact sheet](posters/cleanstreak-cs-en-r4-f4-challenge-001.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-cs-en-r3-001-2026-12-12/media/cleanstreak/cs-en-r4-f4-challenge-001.mp4 |
 | unchanged | carousel | `content/mishmish/mm-fr-r3-f2-30jours-001/storyboard3.json` | 2 slides | 0.00 MB | [poster](posters/mishmish-mm-fr-r3-f2-30jours-001.jpg) · [contact sheet](posters/mishmish-mm-fr-r3-f2-30jours-001.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-cs-en-r3-001-2026-12-12/media/mishmish/mm-fr-r3-f2-30jours-001/slide-01.jpg |
 | unchanged | video | `content/mishmish/mm-fr-r3-f4-asr-001/storyboard3.json` | 14.6 s, None LUFS | 5.30 MB | [poster](posters/mishmish-mm-fr-r3-f4-asr-001.jpg) · [contact sheet](posters/mishmish-mm-fr-r3-f4-asr-001.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-cs-en-r3-001-2026-12-12/media/mishmish/mm-fr-r3-f4-asr-001.mp4 |

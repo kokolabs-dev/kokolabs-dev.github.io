@@ -319,8 +319,7 @@
       "poster": "media/cleanstreak/cs-en-r4-f1-party-001.jpg",
       "size_bytes": 5203782,
       "duration_s": 12.6,
-      "lufs": -13.9,
-      "status": "rendered"
+      "status": "unchanged"
     },
     {
       "app": "cleanstreak",
@@ -333,8 +332,7 @@
         "media/cleanstreak/cs-en-r4-f2-day1dec-001/slide-02.jpg"
       ],
       "poster": "media/cleanstreak/cs-en-r4-f2-day1dec-001/slide-01.jpg",
-      "size_bytes": 548412,
-      "status": "rendered"
+      "status": "unchanged"
     },
     {
       "app": "cleanstreak",
@@ -355,8 +353,7 @@
         "media/cleanstreak/cs-en-r4-f3-money15-001/slide-10.jpg"
       ],
       "poster": "media/cleanstreak/cs-en-r4-f3-money15-001/slide-01.jpg",
-      "size_bytes": 2268222,
-      "status": "rendered"
+      "status": "unchanged"
     },
     {
       "app": "cleanstreak",
@@ -368,8 +365,7 @@
       "poster": "media/cleanstreak/cs-en-r4-f4-challenge-001.jpg",
       "size_bytes": 5529210,
       "duration_s": 14.4,
-      "lufs": -13.9,
-      "status": "rendered"
+      "status": "unchanged"
     },
     {
       "app": "mishmish",

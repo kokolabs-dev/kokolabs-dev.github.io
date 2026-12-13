@@ -350,8 +350,7 @@
       "poster": "media/mishmish/mm-fr-r14-f1-cat-first-002.jpg",
       "size_bytes": 2404978,
       "duration_s": 12.8,
-      "lufs": -14.0,
-      "status": "rendered"
+      "status": "unchanged"
     },
     {
       "app": "mishmish",
@@ -364,8 +363,7 @@
         "media/mishmish/mm-fr-r14-f2-tea-before-after-004/slide-02.jpg"
       ],
       "poster": "media/mishmish/mm-fr-r14-f2-tea-before-after-004/slide-01.jpg",
-      "size_bytes": 544885,
-      "status": "rendered"
+      "status": "unchanged"
     },
     {
       "app": "mishmish",
@@ -377,8 +375,7 @@
       "poster": "media/mishmish/mm-fr-r14-f4-rain-maghrib-001.jpg",
       "size_bytes": 2708173,
       "duration_s": 9.4,
-      "lufs": -13.8,
-      "status": "rendered"
+      "status": "unchanged"
     },
     {
       "app": "mishmish",
@@ -390,8 +387,7 @@
       "poster": "media/mishmish/mm-fr-r14-f4-winter-question-003.jpg",
       "size_bytes": 4255791,
       "duration_s": 13.0,
-      "lufs": -13.8,
-      "status": "rendered"
+      "status": "unchanged"
     },
     {
       "app": "mishmish",

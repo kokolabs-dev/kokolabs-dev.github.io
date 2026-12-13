@@ -5,11 +5,11 @@
   "lang": "ar",
   "format": "F4 text hook + app demo",
   "storyboard": "content/mishmish/mm-ar-r8-f4-fajr-winter-001/storyboard3.json",
-  "storyboard_sha256": "0d1d0ccc16738baf060bea8b93406c812a46e5357939725d0330e58e2dd26b66",
+  "storyboard_sha256": "99958a2576dc4a76a28843d9b7bf73a300d8c6d1cd03f17922c603607efcf411",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-12T00:42:20Z",
-  "rendered_from_branch": "operator/content-render-ar-r9-h00-2026-12-12",
+  "rendered_at_utc": "2026-12-13T05:45:15Z",
+  "rendered_from_branch": "operator/content-render-fr-r12-2026-12-12",
   "assets": [
     {
       "name": "winter_dawn_stream",
@@ -51,7 +51,7 @@
       "page_url": "https://apps.apple.com/sa/app/id6788795610",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "09aee717454effbf3801ee8dd236b24b9bcea0805842b740b4f2275eb27e5937",
+      "sha256": "337822d61961066fe50435146402435d3bc082cde56185f3cad734c83e7ca89c",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -66,13 +66,13 @@
       "page_url": "https://apps.apple.com/sa/app/id6788795610",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "9b243e9b4d33cdde375554147cd55c327cabc67fab497e35b19ef67f7defefec",
+      "sha256": "5ec81865c748e4ec5559225698887752e396aad0a303b5f233e3487767941651",
       "width": 1287,
       "height": 2796,
       "duration_s": null
     }
   ],
-  "post_caption": "برد الشتاء والفراش دافئ، وأذان الفجر يناديك.\nما الذي يساعدكم على القيام لصلاة الفجر في الشتاء؟ اكتبوه في التعليقات، قد يفيد غيركم.\nفي مشمش: مواقيت الصلاة حسب موقعك مع تنبيه عند دخول الوقت، شاشة هادئة وقت الصلاة، سجلّ لصلواتك في التقويم، ومعك قطّ لطيف.\nمشمش على آب ستور وجوجل بلاي، وقد يحتاج الحساب الجديد إلى اشتراك برو يتجدّد تلقائيًا.\n#صلاة_الفجر #الفجر #الصلاة #تذكير #مسلم",
+  "post_caption": "برد الشتاء والفراش دافئ، وأذان الفجر يناديك.\nما الذي يساعدكم على القيام لصلاة الفجر في الشتاء؟ اكتبوه في التعليقات، قد يفيد غيركم.\nفي مشمش: مواقيت الصلاة حسب موقعك مع تنبيه عند دخول الوقت، شاشة هادئة وقت الصلاة، سجلّ لصلواتك في التقويم، ومعك قطّ لطيف.\nمشمش على آب ستور وجوجل بلاي. يتطلّب استخدام مشمش اشتراك برو يتجدّد تلقائيًا.\n#صلاة_الفجر #الفجر #الصلاة #تذكير #مسلم",
   "contact_sheet": "mishmish-mm-ar-r8-f4-fajr-winter-001.contact.png",
   "_tracking": {
     "account": {
@@ -112,7 +112,7 @@
     "duration_s": 13.2,
     "video_codec": "h264",
     "audio_codec": "aac",
-    "size_bytes": 4228719,
+    "size_bytes": 3637281,
     "crf": 20,
     "integrated_lufs": -13.7
   },
@@ -171,10 +171,10 @@
       "duration_s": 3.0,
       "start_s": 0.0,
       "crop": [
-        0.1,
-        0.27,
-        0.9,
-        0.98
+        0.215,
+        0.46,
+        0.795,
+        0.94
       ],
       "push_in": 0.04,
       "caption_style": "band",
@@ -197,10 +197,10 @@
       "duration_s": 2.8,
       "start_s": 0.0,
       "crop": [
-        0.1,
-        0.27,
-        0.9,
-        0.98
+        0.19,
+        0.35,
+        0.807,
+        0.855
       ],
       "push_in": 0.05,
       "caption_style": "band",
@@ -223,10 +223,10 @@
       "duration_s": 2.4,
       "start_s": 0.0,
       "crop": [
-        0.1,
-        0.27,
-        0.9,
-        0.98
+        0.228,
+        0.385,
+        0.772,
+        0.83
       ],
       "push_in": 0.04,
       "caption_style": "band",

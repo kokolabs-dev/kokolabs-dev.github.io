@@ -5,10 +5,10 @@
   "lang": "fr",
   "format": "F2 before/after photo",
   "storyboard": "content/mishmish/mm-fr-r12-f2-before-after-001/storyboard3.json",
-  "storyboard_sha256": "86da4b767aada712ca2bf04bc61ebaa5892dacdb1b78416bb79f9a5b4828d941",
+  "storyboard_sha256": "615d0ec3f693019684452d54ec4623e41d9317dc3757f5b2dce4cd0da0482604",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-12T18:52:06Z",
+  "rendered_at_utc": "2026-12-13T05:45:54Z",
   "rendered_from_branch": "operator/content-render-fr-r12-2026-12-12",
   "assets": [
     {
@@ -42,7 +42,7 @@
       "duration_s": null
     }
   ],
-  "post_caption": "Toi aussi, le soir, tu te demandes : « Attends… j’ai prié Asr aujourd’hui ? » Entre le boulot, les cours et le téléphone, la journée file.\nAvec MishMish, tu notes chaque prière d’un appui sur « J’ai prié » et tu retrouves ton calendrier et ton historique. Tu reçois aussi une alerte à l’heure de chaque adhan.\nEt toi, c’est quelle prière qui te fait douter le soir ?\nMishMish Pro est un abonnement facultatif, sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
+  "post_caption": "Toi aussi, le soir, tu te demandes : « Attends… j’ai prié Asr aujourd’hui ? » Entre le boulot, les cours et le téléphone, la journée file.\nAvec MishMish, tu notes chaque prière d’un appui sur « J’ai prié » et tu retrouves ton calendrier et ton historique. Tu reçois aussi une alerte à l’heure de chaque adhan.\nEt toi, c’est quelle prière qui te fait douter le soir ?\nMishMish est sur l’App Store et Google Play ; il demande l’abonnement MishMish Pro, à renouvellement automatique.\nLien de téléchargement dans la bio",
   "contact_sheet": "mishmish-mm-fr-r12-f2-before-after-001.contact.png",
   "_tracking": {
     "post_id": "mm-fr-r12-ba01",
@@ -106,7 +106,7 @@
       ],
       "caption_style": "band",
       "text": "Après : chaque prière notée",
-      "sub": "Un appui sur « J’ai prié », ton calendrier garde la trace",
+      "sub": "Un appui, et ton calendrier garde la trace",
       "px": 96,
       "lines": [
         "Après : chaque",
@@ -115,8 +115,8 @@
       "sub_layout": {
         "px": 56,
         "lines": [
-          "Un appui sur « J’ai prié », ton",
-          "calendrier garde la trace"
+          "Un appui, et ton calendrier",
+          "garde la trace"
         ]
       }
     }

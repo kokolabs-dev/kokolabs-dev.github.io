@@ -1,0 +1,79 @@
+{
+  "id": "mm-fr-r14-f4-winter-question-003",
+  "post_id": "mm-fr-r14-winter03",
+  "app": "mishmish",
+  "lang": "fr",
+  "market": "FR (+ BE, Maghreb francophone)",
+  "strategy_tag": "S-mm-fr-F4-comment-question-winter",
+  "strategy_tags": {"hook": "open-question-to-comments", "format": "F4-stock-hook+screens", "language": "fr", "mode": "engagement+demo", "angle": "which-prayer-slips-in-winter", "prayer": "none-named", "footage": "stock-hook+app-screens"},
+  "status": "WRITTEN, NOT RENDERED, NOT REVIEWED. Do not post or schedule until render3 has produced the MP4, mm:review-render-fr-r14:2026-12-14 writes PASS for every cell and ChatGPT scores it >= 8/10.",
+  "kind": "video",
+  "video": "media/mishmish/mm-fr-r14-f4-winter-question-003.mp4",
+  "poster": "media/mishmish/mm-fr-r14-f4-winter-question-003.jpg",
+  "duration_s": 13.0,
+  "ai_media": false,
+  "ai_media_basis": "no generated pixel: Pixabay video 31549 (Joe_hackney, real footage, no AI label) + live FR App Store screenshots 02 and 03; sound Pixabay 'Vocal Mmms' (andrewfai)",
+  "caption": "En hiver, les journées raccourcissent et les prières se rapprochent. Laquelle tu rates le plus souvent ? Dis-le en commentaire, sans jugement.\nAvec MishMish, tu reçois une alerte à l’heure de chaque adhan. Tu ouvres un écran calme pour prier, tu appuies sur « J’ai prié » et ta prière s’ajoute à ton calendrier. Et ton chat t’attend dans sa chambre douillette.\nLes horaires sont calculés pour ton lieu et la méthode de ton choix : vérifie toujours l’horaire de ta mosquée.\nMishMish est sur l’App Store et Google Play.\nMishMish Pro est un abonnement à renouvellement automatique.\nLien dans la bio",
+  "hashtags": ["#prière", "#hiver", "#musulman", "#muslimtok", "#rappel"],
+  "hashtags_note": "Separate line after the caption (or first comment), so the caption text ends with « Lien dans la bio ».",
+  "on_screen_text": [
+    "En hiver, quelle prière tu rates le plus ?  (hook, over forest stock)",
+    "Dis-le en commentaire  (over forest stock)",
+    "Journées courtes, prières rapprochées  (over forest stock)",
+    "Une alerte à chaque adhan  (focus crop F, solid band)",
+    "Un écran calme pour prier  (focus crop F, solid band)",
+    "Puis un appui sur « J’ai prié »  (focus crop F, solid band)",
+    "Et ton chat t’attend dans sa chambre  (room crop B, solid band)",
+    "End card: MishMish / MishMish Pro est un abonnement à renouvellement automatique. / Lien dans la bio"
+  ],
+  "hook_variants": [
+    {"id": "H1", "text": "En hiver, quelle prière tu rates le plus ?", "status": "in the storyboard (shot 1)"},
+    {"id": "H2", "text": "L’hiver, quelle prière te file entre les doigts ?", "status": "alternative (softer than «rates»)"},
+    {"id": "H3", "text": "Sois honnête : en hiver, laquelle tu rates ?", "status": "alternative (more direct, 7 words)"}
+  ],
+  "suggested_slot": {
+    "tiktok_utc": "2026-12-18T19:30:00Z",
+    "local": "Fri 18 Dec 2026, 20:30 Paris (French evening slot)",
+    "if_moved": "no date or time: valid all winter"
+  },
+  "posts": [
+    {"platform": "tiktok", "account": "tiktok:@mishmish548", "scheduled_utc": "2026-12-18T19:30:00Z"}
+  ],
+  "not_posted_on": {"instagram": "optional Reel cross-post at 20:00Z, coordinator's choice; not part of this task's slots", "youtube_shorts": "no MishMish channel"},
+  "sound": "Embedded bed: Pixabay 'Vocal Mmms' (andrewfai) from 105.0 s, https://pixabay.com/music/vocal-vocal-mmms-213611/, licence https://pixabay.com/service/license-summary/.",
+  "licences": [
+    {"asset": "winter_dawn_stream", "source": "Pixabay video 31549 (Joe_hackney)", "page_url": "https://pixabay.com/videos/sunrise-winter-forest-river-ice-31549/", "file_url": "https://cdn.pixabay.com/video/2020/01/24/31549-387675144_large.mp4", "licence_url": "https://pixabay.com/service/license-summary/"},
+    {"asset": "app_focus_fr / app_room_fr", "source": "own app, public FR App Store screenshots 02, 03 (demo data)", "page_url": "https://apps.apple.com/fr/app/id6788795610", "licence_url": null},
+    {"asset": "sound", "source": "Pixabay", "page_url": "https://pixabay.com/music/vocal-vocal-mmms-213611/", "licence_url": "https://pixabay.com/service/license-summary/"}
+  ],
+  "crops": {
+    "winter_dawn_stream": "none (16:9 source, centre cover crop), frames 4.0-6.8 s and 9.0-11.2 s, outline captions",
+    "app_focus_fr": "[0.262, 0.46, 0.774, 0.88] crop F, band solid",
+    "app_room_fr": "[0.329, 0.46, 0.671, 0.74] crop B (text-free), band solid"
+  },
+  "times_source": "none: no prayer time and no prayer name on screen or in the caption",
+  "truth_table": [
+    {"claim": "«Journées courtes, prières rapprochées» / «les journées raccourcissent et les prières se rapprochent»", "listing": "not an app claim: in December the Dhuhr-Asr-Maghrib span is shortest (Paris 16 Dec: Asr 14:38, Maghrib 16:54, per the r12 aladhan read)"},
+    {"claim": "«Une alerte à chaque adhan»", "listing": "l.3 «reçois une alerte à l’heure de chaque adhan»"},
+    {"claim": "«Un écran calme pour prier»", "listing": "l.9 + screen 02 under it"},
+    {"claim": "«Puis un appui sur « J’ai prié »» / «ta prière s’ajoute à ton calendrier»", "listing": "screen 02 button visible below the band + l.6"},
+    {"claim": "«Et ton chat t’attend dans sa chambre»", "listing": "l.15 + screen 03 (cat) under it"},
+    {"claim": "horaires / mosquée", "listing": "l.6 + l.23"},
+    {"claim": "«MishMish Pro est un abonnement à renouvellement automatique.»", "listing": "l.25; verbatim neutral line of the 13 Dec sweep"}
+  ],
+  "listing_source": "https://itunes.apple.com/lookup?id=6788795610&country=fr&lang=fr, version 1.0.20; line numbers as quoted in the r12/r13 records; not re-read by this session",
+  "tracking": {
+    "ct": "tiktok-mm-fr-r14-3",
+    "tiktok": {
+      "app_store": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=tiktok-mm-fr-r14-3&mt=8",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dtiktok%26utm_medium%3Dsocial%26utm_campaign%3Dmm-fr-r14-3"
+    },
+    "note": "r9-r13 link convention. MM_PT_PLACEHOLDER = App Store provider token, not in data/. Bio / pinned comment only."
+  },
+  "decision_rule": {
+    "baseline": "MishMish TikTok median ~73 views, ~0 comments",
+    "readout": "TikTok at 48 h (20 Dec 19:30Z): views, comments (count + which prayer is named most), avg watch; 7 days store visits by ct",
+    "expand": ">= 5 comments or >= 300 views: answer the comments with a reply video about the most-named prayer (real customer question format)",
+    "replace": "0-1 comments and < 300 views: drop comment-bait hooks in French"
+  }
+}

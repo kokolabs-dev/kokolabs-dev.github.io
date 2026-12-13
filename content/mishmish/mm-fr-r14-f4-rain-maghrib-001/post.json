@@ -1,0 +1,82 @@
+{
+  "id": "mm-fr-r14-f4-rain-maghrib-001",
+  "post_id": "mm-fr-r14-rain01",
+  "app": "mishmish",
+  "lang": "fr",
+  "market": "FR (+ BE, Maghreb francophone); the only time is in the post caption (Paris), which sends everyone to their mosque",
+  "strategy_tag": "S-mm-fr-F4-rain-night-maghrib-question",
+  "strategy_tags": {"hook": "direct-question+mood-stock", "format": "F4-stock-hook+screens", "language": "fr", "mode": "mood+demo", "angle": "dark-early-winter-evening-maghrib", "prayer": "maghrib-named-on-stock-only", "footage": "stock-hook+app-screens"},
+  "status": "WRITTEN, NOT RENDERED, NOT REVIEWED. Do not post or schedule until render3 has produced the MP4, mm:review-render-fr-r14:2026-12-14 writes PASS for every cell and ChatGPT scores it >= 8/10.",
+  "kind": "video",
+  "video": "media/mishmish/mm-fr-r14-f4-rain-maghrib-001.mp4",
+  "poster": "media/mishmish/mm-fr-r14-f4-rain-maghrib-001.jpg",
+  "duration_s": 9.4,
+  "ai_media": false,
+  "ai_media_basis": "no generated pixel: Pixabay video 11722 (Iconikmg, real footage, no AI label) + live FR App Store screenshots 02 and 03; sound Pixabay 'Vocal Mmms' (andrewfai)",
+  "caption": "Il fait déjà nuit, la pluie tape sur la vitre… et Maghrib, t’as eu le temps de le prier ?\nEn décembre, à Paris, Maghrib tombe avant 17h. Avec MishMish, tu reçois une alerte à l’heure de chaque adhan. Tu ouvres un écran calme pour prier, tu appuies sur « J’ai prié » et ta prière s’ajoute à ton calendrier. Ton chat t’attend dans sa chambre douillette.\nLes horaires sont calculés pour ton lieu et la méthode de ton choix : vérifie toujours l’horaire de ta mosquée.\nEt toi, l’hiver, Maghrib te surprend où ?\nMishMish est sur l’App Store et Google Play.\nMishMish Pro est un abonnement à renouvellement automatique.\nLien dans la bio",
+  "hashtags": ["#prière", "#maghrib", "#hiver", "#musulman", "#muslimtok"],
+  "hashtags_note": "Separate line after the caption (or first comment), so the caption text ends with « Lien dans la bio ».",
+  "on_screen_text": [
+    "Déjà nuit… t’as prié Maghrib ?  (hook, over rain stock)",
+    "Une alerte à l’heure de chaque adhan  (over rain stock)",
+    "Un écran calme pour prier  (focus screen, solid band)",
+    "Puis un appui sur « J’ai prié »  (focus screen, solid band)",
+    "Et ton chat t’attend dans sa chambre  (room screen, solid band)",
+    "End card: MishMish / MishMish Pro est un abonnement à renouvellement automatique. / Lien dans la bio"
+  ],
+  "hook_variants": [
+    {"id": "H1", "text": "Déjà nuit… t’as prié Maghrib ?", "status": "in the storyboard (shot 1)"},
+    {"id": "H2", "text": "Il fait nuit avant 17h. Et Maghrib ?", "status": "alternative (Paris-true, the number names no exact time)"},
+    {"id": "H3", "text": "La pluie, la nuit… et ta prière ?", "status": "alternative (no prayer name)"}
+  ],
+  "suggested_slot": {
+    "tiktok_utc": "2026-12-17T19:30:00Z",
+    "local": "Thu 17 Dec 2026, 20:30 Paris (French evening slot of the r12/r13 videos)",
+    "if_moved": "no date on screen; valid all winter. The post caption's «avant 17h» holds in Paris until about 27 Dec; after that, drop that sentence or refetch api.aladhan.com."
+  },
+  "posts": [
+    {"platform": "tiktok", "account": "tiktok:@mishmish548", "scheduled_utc": "2026-12-17T19:30:00Z"}
+  ],
+  "not_posted_on": {"instagram": "optional cross-post as Reel to @mishmishprayer at 20:00Z per the r12/r13 convention, coordinator's choice; not part of this task's slots", "youtube_shorts": "no MishMish channel"},
+  "sound": "Embedded bed: Pixabay 'Vocal Mmms' (andrewfai) from 40.0 s, https://pixabay.com/music/vocal-vocal-mmms-213611/, licence https://pixabay.com/service/license-summary/. Post with the rendered audio, no platform library music.",
+  "licences": [
+    {"asset": "rain_window", "source": "Pixabay video 11722 (Iconikmg)", "page_url": "https://pixabay.com/videos/rain-raindrop-window-glass-water-11722/", "file_url": "https://cdn.pixabay.com/video/2017/08/30/11722-231759069_large.mp4", "licence_url": "https://pixabay.com/service/license-summary/"},
+    {"asset": "app_focus_fr / app_room_fr", "source": "own app, public FR App Store screenshots 02, 03 (demo data)", "page_url": "https://apps.apple.com/fr/app/id6788795610", "licence_url": null},
+    {"asset": "sound", "source": "Pixabay", "page_url": "https://pixabay.com/music/vocal-vocal-mmms-213611/", "licence_url": "https://pixabay.com/service/license-summary/"}
+  ],
+  "crops": {
+    "app_focus_fr": "[0.262, 0.46, 0.774, 0.88] crop F (9:16), band solid",
+    "app_room_fr": "[0.256, 0.41, 0.744, 0.81] crop A (9:16, text-free), band solid",
+    "rain_window": "none (16:9 source, centre cover crop), outline caption"
+  },
+  "times_source": {
+    "on_screen": "none (no time on screen)",
+    "post_caption": "«En décembre, à Paris, Maghrib tombe avant 17h»: api.aladhan.com timingsByCity Paris method 12 read by the r12 session (16 Dec: Maghrib 16:54) and the r13 session (19 Dec: 16:55); 17 Dec lies between. Maghrib = sunset, method-independent.",
+    "uncertainty": "17 Dec itself not fetched by this session (no command line); Paris sunset stays about 16:53-16:59 from early December to about 27 Dec and passes 17:00 around the end of December (approximate, from general almanac knowledge), so «avant 17h» holds for the 17 Dec post date; refetch before any later repost."
+  },
+  "truth_table": [
+    {"claim": "«Une alerte à l’heure de chaque adhan» / caption «tu reçois une alerte à l’heure de chaque adhan»", "listing": "l.3 «reçois une alerte à l’heure de chaque adhan»"},
+    {"claim": "«Un écran calme pour prier»", "listing": "l.9 «Ouvre un écran de concentration calme pour la prière.» + screen 02 shown under it"},
+    {"claim": "«Puis un appui sur « J’ai prié »» / «ta prière s’ajoute à ton calendrier»", "listing": "screen 02 button «J’ai prié» visible below the band + l.6 «note tes prières et retrouve ton calendrier et ton historique»"},
+    {"claim": "«Et ton chat t’attend dans sa chambre» / «dans sa chambre douillette»", "listing": "l.15 «Salue ton chat dans sa chambre douillette» + screen 03 (cat in its room) under it"},
+    {"claim": "«les horaires sont calculés pour ton lieu et la méthode de ton choix» / «vérifie toujours l’horaire de ta mosquée»", "listing": "l.6 + l.23"},
+    {"claim": "«MishMish Pro est un abonnement à renouvellement automatique.»", "listing": "l.25; verbatim neutral line of prop:mm:content-subscription-neutral-sweep:2026-12-13; no «facultatif», «nécessite», «gratuit»"},
+    {"claim": "«Maghrib» on screen", "listing": "named only over the rain stock shot, no time, no app screen under it (hard rules 4 and 9)"}
+  ],
+  "listing_source": "https://itunes.apple.com/lookup?id=6788795610&country=fr&lang=fr, version 1.0.20; line numbers as quoted in the r12/r13 records (read 12-13 Dec 2026); not re-read by this session",
+  "tracking": {
+    "ct": "tiktok-mm-fr-r14-1",
+    "tiktok": {
+      "app_store": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=tiktok-mm-fr-r14-1&mt=8",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dtiktok%26utm_medium%3Dsocial%26utm_campaign%3Dmm-fr-r14-1"
+    },
+    "note": "r9-r13 link convention. MM_PT_PLACEHOLDER = App Store provider token, not in data/. Bio / pinned comment only; the caption carries no link."
+  },
+  "decision_rule": {
+    "baseline": "MishMish TikTok median ~73 views, avg watch 1.2-2.4 s; best 548 (9 Dec)",
+    "readout": "TikTok at 48 h (19 Dec 19:30Z): views, avg watch, completion; 7 days (24 Dec) store visits by ct",
+    "replace": "under 300 views at 48 h: next French stock-hook slot uses H2 or a different moment",
+    "expand": ">= 300 views or avg watch >= 4 s: mood-stock question hooks work in French; make the Asr / Dhuhr versions",
+    "compare": "against mm-fr-r14-f4-winter-question-003 (comment question) and mm-fr-r14-f1-cat-first-002 (screen-only cat hook)"
+  }
+}

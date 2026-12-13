@@ -1,0 +1,75 @@
+{
+  "id": "mm-fr-r14-f1-cat-first-002",
+  "post_id": "mm-fr-r14-cat02",
+  "app": "mishmish",
+  "lang": "fr",
+  "market": "FR (+ BE, Maghreb francophone)",
+  "strategy_tag": "S-mm-fr-F1-cat-first-curiosity",
+  "strategy_tags": {"hook": "cat-first-curiosity", "format": "F1-screen-only", "language": "fr", "mode": "companion+demo", "angle": "prayer-app-with-a-cat", "prayer": "none-named", "footage": "app-screens-only (text-free hook crop)"},
+  "status": "WRITTEN, NOT RENDERED, NOT REVIEWED. Do not post or schedule until render3 has produced the MP4, mm:review-render-fr-r14:2026-12-14 writes PASS for every cell and ChatGPT scores it >= 8/10.",
+  "kind": "video",
+  "video": "media/mishmish/mm-fr-r14-f1-cat-first-002.mp4",
+  "poster": "media/mishmish/mm-fr-r14-f1-cat-first-002.jpg",
+  "duration_s": 12.8,
+  "ai_media": false,
+  "ai_media_basis": "no stock and no generated pixel: live FR App Store screenshots 02 (focus) and 03 (companion room); sound Pixabay 'Vocal Mmms' (andrewfai)",
+  "caption": "Une appli de prière, avec un petit chat qui vit dans sa chambre douillette.\nDans MishMish, tu reçois une alerte à l’heure de chaque adhan. Tu ouvres un écran calme pour prier, tu appuies sur « J’ai prié » et ta prière s’ajoute à ton calendrier. Ensuite, tu passes saluer ton chat.\nLes horaires sont calculés pour ton lieu et la méthode de ton choix : vérifie toujours l’horaire de ta mosquée.\nUn chat dans une appli de prière : t’en penses quoi ?\nMishMish est sur l’App Store et Google Play.\nMishMish Pro est un abonnement à renouvellement automatique.\nLien dans la bio",
+  "hashtags": ["#prière", "#chat", "#musulman", "#muslimtok", "#appli"],
+  "hashtags_note": "Separate line after the caption (or first comment), so the caption text ends with « Lien dans la bio ».",
+  "on_screen_text": [
+    "Une appli de prière… avec un chat  (hook, room crop B, solid band)",
+    "Il vit dans sa chambre douillette  (room crop A, solid band)",
+    "À l’adhan, une alerte  (focus crop F, solid band)",
+    "Puis un écran calme pour prier  (focus crop F, solid band)",
+    "Tu pries, puis « J’ai prié »  (focus crop F, solid band)",
+    "Et tu passes saluer ton chat  (room crop B, solid band)",
+    "End card: MishMish / MishMish Pro est un abonnement à renouvellement automatique. / Lien dans la bio"
+  ],
+  "hook_variants": [
+    {"id": "H1", "text": "Une appli de prière… avec un chat", "status": "in the storyboard (shot 1)"},
+    {"id": "H2", "text": "Ce chat t’attend après chaque prière", "status": "alternative (the cat as the payoff; true only as «tu passes le saluer», check wording with ChatGPT)"},
+    {"id": "H3", "text": "Ton appli de prière a un chat, elle ?", "status": "alternative (playful question to the viewer; no first person, so nothing reads as a testimonial)"}
+  ],
+  "suggested_slot": {
+    "tiktok_utc": "2026-12-18T12:00:00Z",
+    "local": "Fri 18 Dec 2026, 13:00 Paris (French lunch slot of the r11-r13 carousels)",
+    "if_moved": "no date, time or prayer on screen: valid any day"
+  },
+  "posts": [
+    {"platform": "tiktok", "account": "tiktok:@mishmish548", "scheduled_utc": "2026-12-18T12:00:00Z"}
+  ],
+  "not_posted_on": {"instagram": "optional Reel cross-post, coordinator's choice; not part of this task's slots", "youtube_shorts": "no MishMish channel"},
+  "sound": "Embedded bed: Pixabay 'Vocal Mmms' (andrewfai) from 75.0 s, https://pixabay.com/music/vocal-vocal-mmms-213611/, licence https://pixabay.com/service/license-summary/.",
+  "licences": [
+    {"asset": "app_room_fr / app_focus_fr", "source": "own app, public FR App Store screenshots 03, 02 (demo data)", "page_url": "https://apps.apple.com/fr/app/id6788795610", "licence_url": null},
+    {"asset": "sound", "source": "Pixabay", "page_url": "https://pixabay.com/music/vocal-vocal-mmms-213611/", "licence_url": "https://pixabay.com/service/license-summary/"}
+  ],
+  "crops": {
+    "app_room_fr": "[0.329, 0.46, 0.671, 0.74] crop B (hook + shot 5, text-free) and [0.256, 0.41, 0.744, 0.81] crop A (shot 2, text-free), band solid",
+    "app_focus_fr": "[0.262, 0.46, 0.774, 0.88] crop F (shots 3-4), band solid"
+  },
+  "times_source": "none: no prayer time and no prayer name on screen or in the caption",
+  "truth_table": [
+    {"claim": "«Une appli de prière… avec un chat» / «Il vit dans sa chambre douillette» / «Et tu passes saluer ton chat»", "listing": "l.15 «Salue ton chat dans sa chambre douillette» + screen 03 under it"},
+    {"claim": "«À l’adhan, une alerte» / «tu reçois une alerte à l’heure de chaque adhan»", "listing": "l.3"},
+    {"claim": "«Puis un écran calme pour prier»", "listing": "l.9 + screen 02 under it"},
+    {"claim": "«Tu pries, puis « J’ai prié »» / «ta prière s’ajoute à ton calendrier»", "listing": "screen 02 button «J’ai prié» visible below the band + l.6"},
+    {"claim": "horaires / mosquée", "listing": "l.6 + l.23"},
+    {"claim": "«MishMish Pro est un abonnement à renouvellement automatique.»", "listing": "l.25; verbatim neutral line of the 13 Dec sweep; no «facultatif», «nécessite», «gratuit»"}
+  ],
+  "listing_source": "https://itunes.apple.com/lookup?id=6788795610&country=fr&lang=fr, version 1.0.20; line numbers as quoted in the r12/r13 records; not re-read by this session",
+  "tracking": {
+    "ct": "tiktok-mm-fr-r14-2",
+    "tiktok": {
+      "app_store": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=tiktok-mm-fr-r14-2&mt=8",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dtiktok%26utm_medium%3Dsocial%26utm_campaign%3Dmm-fr-r14-2"
+    },
+    "note": "r9-r13 link convention. MM_PT_PLACEHOLDER = App Store provider token, not in data/. Bio / pinned comment only."
+  },
+  "decision_rule": {
+    "baseline": "MishMish TikTok median ~73 views; mm-ar-cat-001 548 views (9 Dec)",
+    "readout": "TikTok at 48 h (20 Dec 12:00Z); 7 days (25 Dec) store visits by ct",
+    "replace": "under 300 views at 48 h: the cat-first hook does not carry in French; next screen-only slot goes back to the viewer's-moment POV",
+    "expand": ">= 300 views: a cat-first series (Collection, Amis screens) after checking their crops"
+  }
+}

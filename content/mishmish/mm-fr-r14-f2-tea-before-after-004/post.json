@@ -1,0 +1,68 @@
+{
+  "id": "mm-fr-r14-f2-tea-before-after-004",
+  "post_id": "mm-fr-r14-tea04",
+  "app": "mishmish",
+  "lang": "fr",
+  "market": "FR (+ BE, Maghreb francophone)",
+  "strategy_tag": "S-mm-fr-F2-before-after-phone-distraction",
+  "strategy_tags": {"hook": "before-after-relatable-habit", "format": "F2-carousel-2", "language": "fr", "mode": "contrast+demo", "angle": "phone-distraction-vs-focus-screen", "prayer": "none-named", "footage": "stock+app-screen"},
+  "status": "WRITTEN, NOT RENDERED, NOT REVIEWED. Do not post or schedule until render3 has produced the 2 slides, mm:review-render-fr-r14:2026-12-14 writes PASS for both and ChatGPT scores it >= 8/10.",
+  "kind": "carousel",
+  "slides_dir": "media/mishmish/mm-fr-r14-f2-tea-before-after-004/",
+  "ai_media": false,
+  "ai_media_basis": "no generated pixel: Pixabay photo 3434857 (Ahmedsaborty, real photo, tea-glass crop only) + live FR App Store screenshot 02",
+  "caption": "Avant : un thé, le téléphone dans la main, une vidéo, puis une autre… et l’adhan passe sans que tu l’entendes.\nAprès : avec MishMish, tu reçois une alerte à l’heure de chaque adhan et tu ouvres un écran calme pour prier. Sur les appareils compatibles, tu peux choisir des applis à bloquer pendant la session. Puis tu appuies sur « J’ai prié ».\nLes horaires sont calculés pour ton lieu et la méthode de ton choix : vérifie toujours l’horaire de ta mosquée.\nEt toi, c’est quelle appli qui te fait perdre la notion du temps ?\nMishMish est sur l’App Store et Google Play.\nMishMish Pro est un abonnement à renouvellement automatique.\nLien dans la bio",
+  "hashtags": ["#prière", "#concentration", "#musulman", "#muslimtok", "#téléphone"],
+  "hashtags_note": "Separate line after the caption (or first comment), so the caption text ends with « Lien dans la bio ».",
+  "on_screen_text": [
+    "1: Avant : le thé, le téléphone… / Et l’adhan passe sans que tu l’entendes  (tea stock, outline)",
+    "2: Après : un écran calme pour prier / Blocage d’applis sur les appareils compatibles  (focus crop F, solid band)"
+  ],
+  "hook_variants": [
+    {"id": "H1", "text": "Avant : le thé, le téléphone…", "status": "in the storyboard (slide 1)"},
+    {"id": "H2", "text": "Avant : « juste une vidéo »…", "status": "alternative (the inner voice, no quote of a real person)"},
+    {"id": "H3", "text": "Avant : le téléphone gagnait toujours", "status": "alternative"}
+  ],
+  "suggested_slot": {
+    "tiktok_photo_utc": "2026-12-17T12:00:00Z",
+    "local": "Thu 17 Dec 2026, 13:00 Paris (French lunch slot of the r11-r13 carousels)",
+    "if_moved": "no date: valid any day"
+  },
+  "posts": [
+    {"platform": "tiktok_photo", "account": "tiktok:@mishmish548, photo mode", "scheduled_utc": "2026-12-17T12:00:00Z"}
+  ],
+  "not_posted_on": {"instagram": "carousels got 0-7 views there (readouts 11-13 Dec)", "youtube_shorts": "n/a (photo carousel)"},
+  "sound": "TikTok photo mode needs a sound: upload the Pixabay 'Vocal Mmms' bed (andrewfai, https://pixabay.com/music/vocal-vocal-mmms-213611/, licence https://pixabay.com/service/license-summary/) if Zernio accepts a track; otherwise post without library music (owner rule).",
+  "licences": [
+    {"asset": "tea_tray", "source": "Pixabay photo 3434857 (Ahmedsaborty), tea-glass crop only", "page_url": "https://pixabay.com/photos/lantern-ramadan-tea-egypt-3434857/", "file_url": "https://cdn.pixabay.com/photo/2018/05/27/22/55/lantern-3434857_1280.jpg", "licence_url": "https://pixabay.com/service/license-summary/"},
+    {"asset": "app_focus_fr", "source": "own app, public FR App Store screenshot 02 (demo data)", "page_url": "https://apps.apple.com/fr/app/id6788795610", "licence_url": null}
+  ],
+  "crops": {
+    "tea_tray": "[0.55, 0.0, 0.925, 1.0] (tea glass only, lantern excluded), outline",
+    "app_focus_fr": "[0.262, 0.46, 0.774, 0.88] crop F, band solid"
+  },
+  "times_source": "none: no prayer time and no prayer name on screen or in the caption",
+  "truth_table": [
+    {"claim": "slide 1 «Avant : le thé, le téléphone…» / «Et l’adhan passe sans que tu l’entendes»", "listing": "no app claim: the viewer's situation; no testimonial"},
+    {"claim": "«Après : un écran calme pour prier»", "listing": "l.9 «Ouvre un écran de concentration calme pour la prière.» + screen 02 under it"},
+    {"claim": "«Blocage d’applis sur les appareils compatibles» / «tu peux choisir des applis à bloquer pendant la session»", "listing": "l.9 «Sur les appareils compatibles, tu peux aussi choisir des applications à bloquer pendant une session»"},
+    {"claim": "«tu reçois une alerte à l’heure de chaque adhan» / «tu appuies sur « J’ai prié »»", "listing": "l.3 + screen 02 button"},
+    {"claim": "horaires / mosquée", "listing": "l.6 + l.23"},
+    {"claim": "«MishMish Pro est un abonnement à renouvellement automatique.»", "listing": "l.25; verbatim neutral line of the 13 Dec sweep"}
+  ],
+  "listing_source": "https://itunes.apple.com/lookup?id=6788795610&country=fr&lang=fr, version 1.0.20; line numbers as quoted in the r12/r13 records; not re-read by this session",
+  "tracking": {
+    "ct": "tiktok-mm-fr-r14-4",
+    "tiktok": {
+      "app_store": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=tiktok-mm-fr-r14-4&mt=8",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dtiktok%26utm_medium%3Dsocial%26utm_campaign%3Dmm-fr-r14-4"
+    },
+    "note": "r9-r13 link convention. MM_PT_PLACEHOLDER = App Store provider token, not in data/. Bio / pinned comment only."
+  },
+  "decision_rule": {
+    "baseline": "MishMish TikTok photo-mode carousels ~70 views",
+    "readout": "TikTok at 48 h (19 Dec 12:00Z): views, saves, swipe-through; 7 days store visits by ct",
+    "expand": ">= 300 views or saves >= 2 % of views: repeat the distraction angle as a 10-slide story",
+    "replace": "under 300 views: next French carousel slot tries a 10-slide list"
+  }
+}

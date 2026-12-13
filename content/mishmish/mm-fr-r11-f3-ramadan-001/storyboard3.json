@@ -76,7 +76,7 @@
      "sub": "Lundi 8 mars, calcul à 18° ou 12°"},
     {"asset": "tea_tray", "crop": [0.55, 0.0, 0.925, 1.0], "caption_style": "outline",
      "text": "Fin du mois : ftour à 18h45",
-     "sub": "46 minutes plus tard qu’au jour 1"},
+     "sub": "46 minutes plus tard\nqu’au jour 1"},
     {"asset": "app_insights_fr", "crop": [0.215, 0.36, 0.795, 0.84], "caption_style": "band",
      "text": "Note tes prières pendant tout le mois",
      "sub": "Ton calendrier et ton historique dans MishMish", "_band": "solid"},

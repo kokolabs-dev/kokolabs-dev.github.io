@@ -274,8 +274,7 @@
       "poster": "media/cleanstreak/cs-en-r3-day730-001.jpg",
       "size_bytes": 4016069,
       "duration_s": 11.6,
-      "lufs": -13.8,
-      "status": "rendered"
+      "status": "unchanged"
     },
     {
       "app": "cleanstreak",
@@ -309,6 +308,68 @@
       "size_bytes": 3265808,
       "duration_s": 9.8,
       "status": "unchanged"
+    },
+    {
+      "app": "cleanstreak",
+      "id": "cs-en-r4-f1-party-001",
+      "kind": "video",
+      "storyboard": "content/cleanstreak/cs-en-r4-f1-party-001/storyboard3.json",
+      "contact_sheet": "cleanstreak-cs-en-r4-f1-party-001.contact.png",
+      "video": "media/cleanstreak/cs-en-r4-f1-party-001.mp4",
+      "poster": "media/cleanstreak/cs-en-r4-f1-party-001.jpg",
+      "size_bytes": 5203782,
+      "duration_s": 12.6,
+      "lufs": -13.9,
+      "status": "rendered"
+    },
+    {
+      "app": "cleanstreak",
+      "id": "cs-en-r4-f2-day1dec-001",
+      "kind": "carousel",
+      "storyboard": "content/cleanstreak/cs-en-r4-f2-day1dec-001/storyboard3.json",
+      "contact_sheet": "cleanstreak-cs-en-r4-f2-day1dec-001.contact.png",
+      "slides": [
+        "media/cleanstreak/cs-en-r4-f2-day1dec-001/slide-01.jpg",
+        "media/cleanstreak/cs-en-r4-f2-day1dec-001/slide-02.jpg"
+      ],
+      "poster": "media/cleanstreak/cs-en-r4-f2-day1dec-001/slide-01.jpg",
+      "size_bytes": 548412,
+      "status": "rendered"
+    },
+    {
+      "app": "cleanstreak",
+      "id": "cs-en-r4-f3-money15-001",
+      "kind": "carousel",
+      "storyboard": "content/cleanstreak/cs-en-r4-f3-money15-001/storyboard3.json",
+      "contact_sheet": "cleanstreak-cs-en-r4-f3-money15-001.contact.png",
+      "slides": [
+        "media/cleanstreak/cs-en-r4-f3-money15-001/slide-01.jpg",
+        "media/cleanstreak/cs-en-r4-f3-money15-001/slide-02.jpg",
+        "media/cleanstreak/cs-en-r4-f3-money15-001/slide-03.jpg",
+        "media/cleanstreak/cs-en-r4-f3-money15-001/slide-04.jpg",
+        "media/cleanstreak/cs-en-r4-f3-money15-001/slide-05.jpg",
+        "media/cleanstreak/cs-en-r4-f3-money15-001/slide-06.jpg",
+        "media/cleanstreak/cs-en-r4-f3-money15-001/slide-07.jpg",
+        "media/cleanstreak/cs-en-r4-f3-money15-001/slide-08.jpg",
+        "media/cleanstreak/cs-en-r4-f3-money15-001/slide-09.jpg",
+        "media/cleanstreak/cs-en-r4-f3-money15-001/slide-10.jpg"
+      ],
+      "poster": "media/cleanstreak/cs-en-r4-f3-money15-001/slide-01.jpg",
+      "size_bytes": 2268222,
+      "status": "rendered"
+    },
+    {
+      "app": "cleanstreak",
+      "id": "cs-en-r4-f4-challenge-001",
+      "kind": "video",
+      "storyboard": "content/cleanstreak/cs-en-r4-f4-challenge-001/storyboard3.json",
+      "contact_sheet": "cleanstreak-cs-en-r4-f4-challenge-001.contact.png",
+      "video": "media/cleanstreak/cs-en-r4-f4-challenge-001.mp4",
+      "poster": "media/cleanstreak/cs-en-r4-f4-challenge-001.jpg",
+      "size_bytes": 5529210,
+      "duration_s": 14.4,
+      "lufs": -13.9,
+      "status": "rendered"
     },
     {
       "app": "mishmish",

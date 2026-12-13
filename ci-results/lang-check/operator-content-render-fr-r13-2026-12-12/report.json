@@ -1,15 +1,15 @@
 {
   "result": "fail",
   "totals": {
-    "files_found": 47,
-    "files_checked": 47,
+    "files_found": 51,
+    "files_checked": 51,
     "files_skipped": 0,
     "files_error": 0,
-    "strings_checked": 390,
-    "requests": 47,
-    "blocking": 103,
+    "strings_checked": 420,
+    "requests": 51,
+    "blocking": 123,
     "justified": 137,
-    "style": 60
+    "style": 63
   },
   "files": [
     {
@@ -129,6 +129,54 @@
       "requests": 1,
       "status": "ok",
       "matches": 6,
+      "warnings": [],
+      "error": null
+    },
+    {
+      "file": "content/mishmish/mm-ar-r12-f1-isha-dinner-001/storyboard3.json",
+      "kind": "storyboard",
+      "language": "ar",
+      "language_source": "field",
+      "strings": 8,
+      "requests": 1,
+      "status": "ok",
+      "matches": 4,
+      "warnings": [],
+      "error": null
+    },
+    {
+      "file": "content/mishmish/mm-ar-r12-f2-dhuhr-doubt-001/storyboard3.json",
+      "kind": "storyboard",
+      "language": "ar",
+      "language_source": "field",
+      "strings": 3,
+      "requests": 1,
+      "status": "ok",
+      "matches": 4,
+      "warnings": [],
+      "error": null
+    },
+    {
+      "file": "content/mishmish/mm-ar-r12-f3-adhan-iqama-001/storyboard3.json",
+      "kind": "storyboard",
+      "language": "ar",
+      "language_source": "field",
+      "strings": 12,
+      "requests": 1,
+      "status": "ok",
+      "matches": 5,
+      "warnings": [],
+      "error": null
+    },
+    {
+      "file": "content/mishmish/mm-ar-r12-f4-ramadan-7weeks-001/storyboard3.json",
+      "kind": "storyboard",
+      "language": "ar",
+      "language_source": "field",
+      "strings": 7,
+      "requests": 1,
+      "status": "ok",
+      "matches": 10,
       "warnings": [],
       "error": null
     },
@@ -1416,6 +1464,533 @@
       "justification": null
     },
     {
+      "file": "content/mishmish/mm-ar-r12-f1-isha-dinner-001/storyboard3.json",
+      "where": "end_card.store_line",
+      "language": "ar",
+      "text": "مشمش برو اشتراك يتجدد تلقائيًا.\nآب ستور وجوجل بلاي",
+      "match": "برو",
+      "offset": 5,
+      "length": 3,
+      "rule_id": "HUNSPELL_RULE_AR",
+      "rule_description": "خطأ إملائي محتمل",
+      "category_id": "TYPOS",
+      "category_name": "أخطاء إملائية محتملة",
+      "issue_type": "misspelling",
+      "message": "وُجد خطأ إملائي محتمل",
+      "short_message": "خطأ إملائي",
+      "replacements": [
+        "ربو",
+        "بور",
+        "ورب",
+        "يرو",
+        "قرو"
+      ],
+      "severity": "blocking",
+      "justification": null
+    },
+    {
+      "file": "content/mishmish/mm-ar-r12-f1-isha-dinner-001/storyboard3.json",
+      "where": "end_card.store_line",
+      "language": "ar",
+      "text": "مشمش برو اشتراك يتجدد تلقائيًا.\nآب ستور وجوجل بلاي",
+      "match": "وجوجل",
+      "offset": 40,
+      "length": 5,
+      "rule_id": "HUNSPELL_RULE_AR",
+      "rule_description": "خطأ إملائي محتمل",
+      "category_id": "TYPOS",
+      "category_name": "أخطاء إملائية محتملة",
+      "issue_type": "misspelling",
+      "message": "وُجد خطأ إملائي محتمل",
+      "short_message": "خطأ إملائي",
+      "replacements": [
+        "وحوجل",
+        "لجوجو",
+        "وجودل",
+        "وجول",
+        "ووجل"
+      ],
+      "severity": "blocking",
+      "justification": null
+    },
+    {
+      "file": "content/mishmish/mm-ar-r12-f1-isha-dinner-001/storyboard3.json",
+      "where": "end_card.store_line",
+      "language": "ar",
+      "text": "مشمش برو اشتراك يتجدد تلقائيًا.\nآب ستور وجوجل بلاي",
+      "match": "بلاي",
+      "offset": 46,
+      "length": 4,
+      "rule_id": "HUNSPELL_RULE_AR",
+      "rule_description": "خطأ إملائي محتمل",
+      "category_id": "TYPOS",
+      "category_name": "أخطاء إملائية محتملة",
+      "issue_type": "misspelling",
+      "message": "وُجد خطأ إملائي محتمل",
+      "short_message": "خطأ إملائي",
+      "replacements": [
+        "لباي",
+        "بالي",
+        "بليا",
+        "لبيا",
+        "بيال"
+      ],
+      "severity": "blocking",
+      "justification": null
+    },
+    {
+      "file": "content/mishmish/mm-ar-r12-f1-isha-dinner-001/storyboard3.json",
+      "where": "post_caption",
+      "language": "ar",
+      "text": "العشاء على السفرة، والجوال في يدك، وصلاة العشاء تنتظر.\nمشمش يذكّرك عند دخول وقت الصلاة، ويفتح لك شاشة هادئة، ويوقف التطبيقات التي تختارها على الأجهزة المدعومة. وتُسجَّل صلاتك في تقويمك.\nمشمش Pro اشتراك يتجدد تلقائيًا.\nمتى تصلّي العشاء عادةً، قبل الأكل أم بعده؟ أخبرنا في التعليقات.\n#صلاة_العشاء #تذكير_بالصلاة #الصلاة #مشمش",
+      "match": "Pro",
+      "offset": 191,
+      "length": 3,
+      "rule_id": "HUNSPELL_RULE_AR",
+      "rule_description": "خطأ إملائي محتمل",
+      "category_id": "TYPOS",
+      "category_name": "أخطاء إملائية محتملة",
+      "issue_type": "misspelling",
+      "message": "وُجد خطأ إملائي محتمل",
+      "short_message": "خطأ إملائي",
+      "replacements": [],
+      "severity": "blocking",
+      "justification": null
+    },
+    {
+      "file": "content/mishmish/mm-ar-r12-f2-dhuhr-doubt-001/storyboard3.json",
+      "where": "post_caption",
+      "language": "ar",
+      "text": "الساعة تمضي، ثم تسأل نفسك فجأة: صلّيت الظهر أم لا؟\nفي مشمش تضغط «لقد صلّيت» بعد كل صلاة، فتُسجَّل في تقويمك وتعرف أين أنت من يومك. ومعها تذكير عند دخول الوقت وشاشة هادئة للصلاة.\nوأنت، أيّ صلاة تشكّ فيها أكثر؟\nمشمش على آب ستور وجوجل بلاي. مشمش Pro اشتراك يتجدد تلقائيًا.\n#صلاة_الظهر #الصلاة #تذكير_بالصلاة #مشمش",
+      "match": "مشمش على",
+      "offset": 209,
+      "length": 8,
+      "rule_id": "syntax_125_mobtadaa_nakira_1",
+      "rule_description": "مبتدأ نكرة بعده حرف جر",
+      "category_id": "TEST_NEW_FEATURES",
+      "category_name": "grammar",
+      "issue_type": "grammar",
+      "message": "لا يجوز الابتداء بنكرة، فيتقدم الخبر شبه الجملة مثلا \"كتابان عندك\" تصبح \"عندك كتابان\"\n\n: \"على مشمش\"\n\n      ",
+      "short_message": "",
+      "replacements": [
+        "على مشمش"
+      ],
+      "severity": "blocking",
+      "justification": null
+    },
+    {
+      "file": "content/mishmish/mm-ar-r12-f2-dhuhr-doubt-001/storyboard3.json",
+      "where": "post_caption",
+      "language": "ar",
+      "text": "الساعة تمضي، ثم تسأل نفسك فجأة: صلّيت الظهر أم لا؟\nفي مشمش تضغط «لقد صلّيت» بعد كل صلاة، فتُسجَّل في تقويمك وتعرف أين أنت من يومك. ومعها تذكير عند دخول الوقت وشاشة هادئة للصلاة.\nوأنت، أيّ صلاة تشكّ فيها أكثر؟\nمشمش على آب ستور وجوجل بلاي. مشمش Pro اشتراك يتجدد تلقائيًا.\n#صلاة_الظهر #الصلاة #تذكير_بالصلاة #مشمش",
+      "match": "وجوجل",
+      "offset": 226,
+      "length": 5,
+      "rule_id": "HUNSPELL_RULE_AR",
+      "rule_description": "خطأ إملائي محتمل",
+      "category_id": "TYPOS",
+      "category_name": "أخطاء إملائية محتملة",
+      "issue_type": "misspelling",
+      "message": "وُجد خطأ إملائي محتمل",
+      "short_message": "خطأ إملائي",
+      "replacements": [
+        "وحوجل",
+        "لجوجو",
+        "وجودل",
+        "وجول",
+        "ووجل"
+      ],
+      "severity": "blocking",
+      "justification": null
+    },
+    {
+      "file": "content/mishmish/mm-ar-r12-f2-dhuhr-doubt-001/storyboard3.json",
+      "where": "post_caption",
+      "language": "ar",
+      "text": "الساعة تمضي، ثم تسأل نفسك فجأة: صلّيت الظهر أم لا؟\nفي مشمش تضغط «لقد صلّيت» بعد كل صلاة، فتُسجَّل في تقويمك وتعرف أين أنت من يومك. ومعها تذكير عند دخول الوقت وشاشة هادئة للصلاة.\nوأنت، أيّ صلاة تشكّ فيها أكثر؟\nمشمش على آب ستور وجوجل بلاي. مشمش Pro اشتراك يتجدد تلقائيًا.\n#صلاة_الظهر #الصلاة #تذكير_بالصلاة #مشمش",
+      "match": "بلاي",
+      "offset": 232,
+      "length": 4,
+      "rule_id": "HUNSPELL_RULE_AR",
+      "rule_description": "خطأ إملائي محتمل",
+      "category_id": "TYPOS",
+      "category_name": "أخطاء إملائية محتملة",
+      "issue_type": "misspelling",
+      "message": "وُجد خطأ إملائي محتمل",
+      "short_message": "خطأ إملائي",
+      "replacements": [
+        "لباي",
+        "بالي",
+        "بليا",
+        "لبيا",
+        "بيال"
+      ],
+      "severity": "blocking",
+      "justification": null
+    },
+    {
+      "file": "content/mishmish/mm-ar-r12-f2-dhuhr-doubt-001/storyboard3.json",
+      "where": "post_caption",
+      "language": "ar",
+      "text": "الساعة تمضي، ثم تسأل نفسك فجأة: صلّيت الظهر أم لا؟\nفي مشمش تضغط «لقد صلّيت» بعد كل صلاة، فتُسجَّل في تقويمك وتعرف أين أنت من يومك. ومعها تذكير عند دخول الوقت وشاشة هادئة للصلاة.\nوأنت، أيّ صلاة تشكّ فيها أكثر؟\nمشمش على آب ستور وجوجل بلاي. مشمش Pro اشتراك يتجدد تلقائيًا.\n#صلاة_الظهر #الصلاة #تذكير_بالصلاة #مشمش",
+      "match": "Pro",
+      "offset": 243,
+      "length": 3,
+      "rule_id": "HUNSPELL_RULE_AR",
+      "rule_description": "خطأ إملائي محتمل",
+      "category_id": "TYPOS",
+      "category_name": "أخطاء إملائية محتملة",
+      "issue_type": "misspelling",
+      "message": "وُجد خطأ إملائي محتمل",
+      "short_message": "خطأ إملائي",
+      "replacements": [],
+      "severity": "blocking",
+      "justification": null
+    },
+    {
+      "file": "content/mishmish/mm-ar-r12-f3-adhan-iqama-001/storyboard3.json",
+      "where": "slides[9].sub",
+      "language": "ar",
+      "text": "مشمش برو اشتراك يتجدد تلقائيًا.",
+      "match": "برو",
+      "offset": 5,
+      "length": 3,
+      "rule_id": "HUNSPELL_RULE_AR",
+      "rule_description": "خطأ إملائي محتمل",
+      "category_id": "TYPOS",
+      "category_name": "أخطاء إملائية محتملة",
+      "issue_type": "misspelling",
+      "message": "وُجد خطأ إملائي محتمل",
+      "short_message": "خطأ إملائي",
+      "replacements": [
+        "ربو",
+        "بور",
+        "ورب",
+        "يرو",
+        "قرو"
+      ],
+      "severity": "blocking",
+      "justification": null
+    },
+    {
+      "file": "content/mishmish/mm-ar-r12-f3-adhan-iqama-001/storyboard3.json",
+      "where": "post_caption",
+      "language": "ar",
+      "text": "بين الأذان والإقامة دقائق قليلة، وكثيرًا ما تضيع في الجوال.\nسبع عادات صغيرة لهذه الدقائق: ردّد مع المؤذّن، ضع الجوال جانبًا، ادعُ بالدعاء بعد الأذان، توضّأ على مهل، صلِّ ركعتين لمن شاء، ادعُ بين الأذان والإقامة، وسبّح بالعدّاد حتى تُقام الصلاة.\nاحفظ المنشور وارجع إليه.\nفي مشمش: أذكار مع عدّاد، وشاشة هادئة وقت الصلاة، وقطّ يرافقك. مشمش على آب ستور وجوجل بلاي. مشمش Pro اشتراك يتجدد تلقائيًا.\nأيّ عادة منها تبدأ بها اليوم؟\n#الأذان #الإقامة #الصلاة #أذكار #مشمش",
+      "match": "مشمش على",
+      "offset": 332,
+      "length": 8,
+      "rule_id": "syntax_125_mobtadaa_nakira_1",
+      "rule_description": "مبتدأ نكرة بعده حرف جر",
+      "category_id": "TEST_NEW_FEATURES",
+      "category_name": "grammar",
+      "issue_type": "grammar",
+      "message": "لا يجوز الابتداء بنكرة، فيتقدم الخبر شبه الجملة مثلا \"كتابان عندك\" تصبح \"عندك كتابان\"\n\n: \"على مشمش\"\n\n      ",
+      "short_message": "",
+      "replacements": [
+        "على مشمش"
+      ],
+      "severity": "blocking",
+      "justification": null
+    },
+    {
+      "file": "content/mishmish/mm-ar-r12-f3-adhan-iqama-001/storyboard3.json",
+      "where": "post_caption",
+      "language": "ar",
+      "text": "بين الأذان والإقامة دقائق قليلة، وكثيرًا ما تضيع في الجوال.\nسبع عادات صغيرة لهذه الدقائق: ردّد مع المؤذّن، ضع الجوال جانبًا، ادعُ بالدعاء بعد الأذان، توضّأ على مهل، صلِّ ركعتين لمن شاء، ادعُ بين الأذان والإقامة، وسبّح بالعدّاد حتى تُقام الصلاة.\nاحفظ المنشور وارجع إليه.\nفي مشمش: أذكار مع عدّاد، وشاشة هادئة وقت الصلاة، وقطّ يرافقك. مشمش على آب ستور وجوجل بلاي. مشمش Pro اشتراك يتجدد تلقائيًا.\nأيّ عادة منها تبدأ بها اليوم؟\n#الأذان #الإقامة #الصلاة #أذكار #مشمش",
+      "match": "وجوجل",
+      "offset": 349,
+      "length": 5,
+      "rule_id": "HUNSPELL_RULE_AR",
+      "rule_description": "خطأ إملائي محتمل",
+      "category_id": "TYPOS",
+      "category_name": "أخطاء إملائية محتملة",
+      "issue_type": "misspelling",
+      "message": "وُجد خطأ إملائي محتمل",
+      "short_message": "خطأ إملائي",
+      "replacements": [
+        "وحوجل",
+        "لجوجو",
+        "وجودل",
+        "وجول",
+        "ووجل"
+      ],
+      "severity": "blocking",
+      "justification": null
+    },
+    {
+      "file": "content/mishmish/mm-ar-r12-f3-adhan-iqama-001/storyboard3.json",
+      "where": "post_caption",
+      "language": "ar",
+      "text": "بين الأذان والإقامة دقائق قليلة، وكثيرًا ما تضيع في الجوال.\nسبع عادات صغيرة لهذه الدقائق: ردّد مع المؤذّن، ضع الجوال جانبًا، ادعُ بالدعاء بعد الأذان، توضّأ على مهل، صلِّ ركعتين لمن شاء، ادعُ بين الأذان والإقامة، وسبّح بالعدّاد حتى تُقام الصلاة.\nاحفظ المنشور وارجع إليه.\nفي مشمش: أذكار مع عدّاد، وشاشة هادئة وقت الصلاة، وقطّ يرافقك. مشمش على آب ستور وجوجل بلاي. مشمش Pro اشتراك يتجدد تلقائيًا.\nأيّ عادة منها تبدأ بها اليوم؟\n#الأذان #الإقامة #الصلاة #أذكار #مشمش",
+      "match": "بلاي",
+      "offset": 355,
+      "length": 4,
+      "rule_id": "HUNSPELL_RULE_AR",
+      "rule_description": "خطأ إملائي محتمل",
+      "category_id": "TYPOS",
+      "category_name": "أخطاء إملائية محتملة",
+      "issue_type": "misspelling",
+      "message": "وُجد خطأ إملائي محتمل",
+      "short_message": "خطأ إملائي",
+      "replacements": [
+        "لباي",
+        "بالي",
+        "بليا",
+        "لبيا",
+        "بيال"
+      ],
+      "severity": "blocking",
+      "justification": null
+    },
+    {
+      "file": "content/mishmish/mm-ar-r12-f3-adhan-iqama-001/storyboard3.json",
+      "where": "post_caption",
+      "language": "ar",
+      "text": "بين الأذان والإقامة دقائق قليلة، وكثيرًا ما تضيع في الجوال.\nسبع عادات صغيرة لهذه الدقائق: ردّد مع المؤذّن، ضع الجوال جانبًا، ادعُ بالدعاء بعد الأذان، توضّأ على مهل، صلِّ ركعتين لمن شاء، ادعُ بين الأذان والإقامة، وسبّح بالعدّاد حتى تُقام الصلاة.\nاحفظ المنشور وارجع إليه.\nفي مشمش: أذكار مع عدّاد، وشاشة هادئة وقت الصلاة، وقطّ يرافقك. مشمش على آب ستور وجوجل بلاي. مشمش Pro اشتراك يتجدد تلقائيًا.\nأيّ عادة منها تبدأ بها اليوم؟\n#الأذان #الإقامة #الصلاة #أذكار #مشمش",
+      "match": "Pro",
+      "offset": 366,
+      "length": 3,
+      "rule_id": "HUNSPELL_RULE_AR",
+      "rule_description": "خطأ إملائي محتمل",
+      "category_id": "TYPOS",
+      "category_name": "أخطاء إملائية محتملة",
+      "issue_type": "misspelling",
+      "message": "وُجد خطأ إملائي محتمل",
+      "short_message": "خطأ إملائي",
+      "replacements": [],
+      "severity": "blocking",
+      "justification": null
+    },
+    {
+      "file": "content/mishmish/mm-ar-r12-f4-ramadan-7weeks-001/storyboard3.json",
+      "where": "end_card.store_line",
+      "language": "ar",
+      "text": "مشمش برو اشتراك يتجدد تلقائيًا.\nآب ستور وجوجل بلاي",
+      "match": "برو",
+      "offset": 5,
+      "length": 3,
+      "rule_id": "HUNSPELL_RULE_AR",
+      "rule_description": "خطأ إملائي محتمل",
+      "category_id": "TYPOS",
+      "category_name": "أخطاء إملائية محتملة",
+      "issue_type": "misspelling",
+      "message": "وُجد خطأ إملائي محتمل",
+      "short_message": "خطأ إملائي",
+      "replacements": [
+        "ربو",
+        "بور",
+        "ورب",
+        "يرو",
+        "قرو"
+      ],
+      "severity": "blocking",
+      "justification": null
+    },
+    {
+      "file": "content/mishmish/mm-ar-r12-f4-ramadan-7weeks-001/storyboard3.json",
+      "where": "end_card.store_line",
+      "language": "ar",
+      "text": "مشمش برو اشتراك يتجدد تلقائيًا.\nآب ستور وجوجل بلاي",
+      "match": "وجوجل",
+      "offset": 40,
+      "length": 5,
+      "rule_id": "HUNSPELL_RULE_AR",
+      "rule_description": "خطأ إملائي محتمل",
+      "category_id": "TYPOS",
+      "category_name": "أخطاء إملائية محتملة",
+      "issue_type": "misspelling",
+      "message": "وُجد خطأ إملائي محتمل",
+      "short_message": "خطأ إملائي",
+      "replacements": [
+        "وحوجل",
+        "لجوجو",
+        "وجودل",
+        "وجول",
+        "ووجل"
+      ],
+      "severity": "blocking",
+      "justification": null
+    },
+    {
+      "file": "content/mishmish/mm-ar-r12-f4-ramadan-7weeks-001/storyboard3.json",
+      "where": "end_card.store_line",
+      "language": "ar",
+      "text": "مشمش برو اشتراك يتجدد تلقائيًا.\nآب ستور وجوجل بلاي",
+      "match": "بلاي",
+      "offset": 46,
+      "length": 4,
+      "rule_id": "HUNSPELL_RULE_AR",
+      "rule_description": "خطأ إملائي محتمل",
+      "category_id": "TYPOS",
+      "category_name": "أخطاء إملائية محتملة",
+      "issue_type": "misspelling",
+      "message": "وُجد خطأ إملائي محتمل",
+      "short_message": "خطأ إملائي",
+      "replacements": [
+        "لباي",
+        "بالي",
+        "بليا",
+        "لبيا",
+        "بيال"
+      ],
+      "severity": "blocking",
+      "justification": null
+    },
+    {
+      "file": "content/mishmish/mm-ar-r12-f4-ramadan-7weeks-001/storyboard3.json",
+      "where": "post_caption",
+      "language": "ar",
+      "text": "رمضان بعد سبعة أسابيع تقريبًا، والموعد يتأكد برؤية الهلال.\nنبدأ الاستعداد من الآن بخطوات صغيرة: أذكار الصباح والمساء، وصلوات في وقتها نراجعها كل أسبوع.\nفي مشمش: أذكار مع عدّاد، وسجلّ لصلواتك في التقويم، وشاشة هادئة وقت الصلاة مع قفل التطبيقات التي تختارها على الأجهزة المدعومة.\nمشمش على آب ستور وجوجل بلاي. مشمش Pro اشتراك يتجدد تلقائيًا.\nبماذا بدأت استعدادك لرمضان؟\n#رمضان #استعداد_لرمضان #الصلاة #أذكار #مشمش",
+      "match": "سبعة",
+      "offset": 10,
+      "length": 4,
+      "rule_id": "number_under_10_feminin",
+      "rule_description": "الأعداد المفردة المؤنثة",
+      "category_id": "NUMBER_AGREEMENT",
+      "category_name": "الأخطاء المتعلقة بالأعداد",
+      "issue_type": "numbers",
+      "message": "أتقصد \"سبع\"؟\nالأعداد المفردة من ثلاثة إلى تسعة، تكون مذكرة قبل الأسماء المؤنثة.      قل ثلاث طالبات ولا تقل ثلاثة طالبات.\n      ",
+      "short_message": "",
+      "replacements": [
+        "سبع"
+      ],
+      "severity": "style",
+      "justification": null
+    },
+    {
+      "file": "content/mishmish/mm-ar-r12-f4-ramadan-7weeks-001/storyboard3.json",
+      "where": "post_caption",
+      "language": "ar",
+      "text": "رمضان بعد سبعة أسابيع تقريبًا، والموعد يتأكد برؤية الهلال.\nنبدأ الاستعداد من الآن بخطوات صغيرة: أذكار الصباح والمساء، وصلوات في وقتها نراجعها كل أسبوع.\nفي مشمش: أذكار مع عدّاد، وسجلّ لصلواتك في التقويم، وشاشة هادئة وقت الصلاة مع قفل التطبيقات التي تختارها على الأجهزة المدعومة.\nمشمش على آب ستور وجوجل بلاي. مشمش Pro اشتراك يتجدد تلقائيًا.\nبماذا بدأت استعدادك لرمضان؟\n#رمضان #استعداد_لرمضان #الصلاة #أذكار #مشمش",
+      "match": "من الآن",
+      "offset": 74,
+      "length": 7,
+      "rule_id": "AR_DIACRITICS_REPLACE",
+      "rule_description": "كلمات مشكولة للتوضيح",
+      "category_id": "STYLE",
+      "category_name": "الأسلوب",
+      "issue_type": "style",
+      "message": "ف \"الآنَ\" مبني على الظرفية",
+      "short_message": "كلمات يستحسن أن تشكّل لتصحيح نطقها",
+      "replacements": [
+        "من الْآنَ"
+      ],
+      "severity": "style",
+      "justification": null
+    },
+    {
+      "file": "content/mishmish/mm-ar-r12-f4-ramadan-7weeks-001/storyboard3.json",
+      "where": "post_caption",
+      "language": "ar",
+      "text": "رمضان بعد سبعة أسابيع تقريبًا، والموعد يتأكد برؤية الهلال.\nنبدأ الاستعداد من الآن بخطوات صغيرة: أذكار الصباح والمساء، وصلوات في وقتها نراجعها كل أسبوع.\nفي مشمش: أذكار مع عدّاد، وسجلّ لصلواتك في التقويم، وشاشة هادئة وقت الصلاة مع قفل التطبيقات التي تختارها على الأجهزة المدعومة.\nمشمش على آب ستور وجوجل بلاي. مشمش Pro اشتراك يتجدد تلقائيًا.\nبماذا بدأت استعدادك لرمضان؟\n#رمضان #استعداد_لرمضان #الصلاة #أذكار #مشمش",
+      "match": "قفل",
+      "offset": 229,
+      "length": 3,
+      "rule_id": "AR_DIACRITICS_REPLACE",
+      "rule_description": "كلمات مشكولة للتوضيح",
+      "category_id": "STYLE",
+      "category_name": "الأسلوب",
+      "issue_type": "style",
+      "message": "القُفْل بالضم قفل الباب",
+      "short_message": "كلمات يستحسن أن تشكّل لتصحيح نطقها",
+      "replacements": [
+        "قُفْل"
+      ],
+      "severity": "style",
+      "justification": null
+    },
+    {
+      "file": "content/mishmish/mm-ar-r12-f4-ramadan-7weeks-001/storyboard3.json",
+      "where": "post_caption",
+      "language": "ar",
+      "text": "رمضان بعد سبعة أسابيع تقريبًا، والموعد يتأكد برؤية الهلال.\nنبدأ الاستعداد من الآن بخطوات صغيرة: أذكار الصباح والمساء، وصلوات في وقتها نراجعها كل أسبوع.\nفي مشمش: أذكار مع عدّاد، وسجلّ لصلواتك في التقويم، وشاشة هادئة وقت الصلاة مع قفل التطبيقات التي تختارها على الأجهزة المدعومة.\nمشمش على آب ستور وجوجل بلاي. مشمش Pro اشتراك يتجدد تلقائيًا.\nبماذا بدأت استعدادك لرمضان؟\n#رمضان #استعداد_لرمضان #الصلاة #أذكار #مشمش",
+      "match": "مشمش على",
+      "offset": 278,
+      "length": 8,
+      "rule_id": "syntax_125_mobtadaa_nakira_1",
+      "rule_description": "مبتدأ نكرة بعده حرف جر",
+      "category_id": "TEST_NEW_FEATURES",
+      "category_name": "grammar",
+      "issue_type": "grammar",
+      "message": "لا يجوز الابتداء بنكرة، فيتقدم الخبر شبه الجملة مثلا \"كتابان عندك\" تصبح \"عندك كتابان\"\n\n: \"على مشمش\"\n\n      ",
+      "short_message": "",
+      "replacements": [
+        "على مشمش"
+      ],
+      "severity": "blocking",
+      "justification": null
+    },
+    {
+      "file": "content/mishmish/mm-ar-r12-f4-ramadan-7weeks-001/storyboard3.json",
+      "where": "post_caption",
+      "language": "ar",
+      "text": "رمضان بعد سبعة أسابيع تقريبًا، والموعد يتأكد برؤية الهلال.\nنبدأ الاستعداد من الآن بخطوات صغيرة: أذكار الصباح والمساء، وصلوات في وقتها نراجعها كل أسبوع.\nفي مشمش: أذكار مع عدّاد، وسجلّ لصلواتك في التقويم، وشاشة هادئة وقت الصلاة مع قفل التطبيقات التي تختارها على الأجهزة المدعومة.\nمشمش على آب ستور وجوجل بلاي. مشمش Pro اشتراك يتجدد تلقائيًا.\nبماذا بدأت استعدادك لرمضان؟\n#رمضان #استعداد_لرمضان #الصلاة #أذكار #مشمش",
+      "match": "وجوجل",
+      "offset": 295,
+      "length": 5,
+      "rule_id": "HUNSPELL_RULE_AR",
+      "rule_description": "خطأ إملائي محتمل",
+      "category_id": "TYPOS",
+      "category_name": "أخطاء إملائية محتملة",
+      "issue_type": "misspelling",
+      "message": "وُجد خطأ إملائي محتمل",
+      "short_message": "خطأ إملائي",
+      "replacements": [
+        "وحوجل",
+        "لجوجو",
+        "وجودل",
+        "وجول",
+        "ووجل"
+      ],
+      "severity": "blocking",
+      "justification": null
+    },
+    {
+      "file": "content/mishmish/mm-ar-r12-f4-ramadan-7weeks-001/storyboard3.json",
+      "where": "post_caption",
+      "language": "ar",
+      "text": "رمضان بعد سبعة أسابيع تقريبًا، والموعد يتأكد برؤية الهلال.\nنبدأ الاستعداد من الآن بخطوات صغيرة: أذكار الصباح والمساء، وصلوات في وقتها نراجعها كل أسبوع.\nفي مشمش: أذكار مع عدّاد، وسجلّ لصلواتك في التقويم، وشاشة هادئة وقت الصلاة مع قفل التطبيقات التي تختارها على الأجهزة المدعومة.\nمشمش على آب ستور وجوجل بلاي. مشمش Pro اشتراك يتجدد تلقائيًا.\nبماذا بدأت استعدادك لرمضان؟\n#رمضان #استعداد_لرمضان #الصلاة #أذكار #مشمش",
+      "match": "بلاي",
+      "offset": 301,
+      "length": 4,
+      "rule_id": "HUNSPELL_RULE_AR",
+      "rule_description": "خطأ إملائي محتمل",
+      "category_id": "TYPOS",
+      "category_name": "أخطاء إملائية محتملة",
+      "issue_type": "misspelling",
+      "message": "وُجد خطأ إملائي محتمل",
+      "short_message": "خطأ إملائي",
+      "replacements": [
+        "لباي",
+        "بالي",
+        "بليا",
+        "لبيا",
+        "بيال"
+      ],
+      "severity": "blocking",
+      "justification": null
+    },
+    {
+      "file": "content/mishmish/mm-ar-r12-f4-ramadan-7weeks-001/storyboard3.json",
+      "where": "post_caption",
+      "language": "ar",
+      "text": "رمضان بعد سبعة أسابيع تقريبًا، والموعد يتأكد برؤية الهلال.\nنبدأ الاستعداد من الآن بخطوات صغيرة: أذكار الصباح والمساء، وصلوات في وقتها نراجعها كل أسبوع.\nفي مشمش: أذكار مع عدّاد، وسجلّ لصلواتك في التقويم، وشاشة هادئة وقت الصلاة مع قفل التطبيقات التي تختارها على الأجهزة المدعومة.\nمشمش على آب ستور وجوجل بلاي. مشمش Pro اشتراك يتجدد تلقائيًا.\nبماذا بدأت استعدادك لرمضان؟\n#رمضان #استعداد_لرمضان #الصلاة #أذكار #مشمش",
+      "match": "Pro",
+      "offset": 312,
+      "length": 3,
+      "rule_id": "HUNSPELL_RULE_AR",
+      "rule_description": "خطأ إملائي محتمل",
+      "category_id": "TYPOS",
+      "category_name": "أخطاء إملائية محتملة",
+      "issue_type": "misspelling",
+      "message": "وُجد خطأ إملائي محتمل",
+      "short_message": "خطأ إملائي",
+      "replacements": [],
+      "severity": "blocking",
+      "justification": null
+    },
+    {
       "file": "content/mishmish/mm-ar-r3-f2-log-001/storyboard3.json",
       "where": "post_caption",
       "language": "ar",
@@ -2601,7 +3176,11 @@
       "message": "وُجد خطأ إملائي محتمل",
       "short_message": "خطأ إملائي",
       "replacements": [
-        "وضيفتنها"
+        "وضيفتنها",
+        "تضيفنها",
+        "وتضيفنها",
+        "تضيفانها",
+        "تليفونها"
       ],
       "severity": "blocking",
       "justification": null
@@ -2829,10 +3408,7 @@
       "message": "وُجد خطأ إملائي محتمل",
       "short_message": "خطأ إملائي",
       "replacements": [
-        "وتراجعانها",
-        "وتراجعنها",
-        "وتراجعنانها",
-        "وتراجعينها"
+        "وتراجعنها"
       ],
       "severity": "blocking",
       "justification": null
@@ -3585,7 +4161,11 @@
       "message": "وُجد خطأ إملائي محتمل",
       "short_message": "خطأ إملائي",
       "replacements": [
-        "تختارنها"
+        "تختارنها",
+        "تختارانها",
+        "تختارينها",
+        "تخت ارونها",
+        "تختا رونها"
       ],
       "severity": "blocking",
       "justification": null
@@ -3696,7 +4276,9 @@
       "message": "وُجد خطأ إملائي محتمل",
       "short_message": "خطأ إملائي",
       "replacements": [
-        "الباثو"
+        "الباثو",
+        "البانو",
+        "يولبا"
       ],
       "severity": "blocking",
       "justification": null
@@ -3815,9 +4397,7 @@
       "replacements": [
         "تختارنها",
         "تختارانها",
-        "تختارينها",
-        "تخت ارونها",
-        "تختا رونها"
+        "تختارينها"
       ],
       "severity": "blocking",
       "justification": null
@@ -3928,7 +4508,9 @@
       "message": "وُجد خطأ إملائي محتمل",
       "short_message": "خطأ إملائي",
       "replacements": [
-        "الباثو"
+        "الباثو",
+        "البانو",
+        "يولبا"
       ],
       "severity": "blocking",
       "justification": null
@@ -4093,11 +4675,7 @@
       "message": "وُجد خطأ إملائي محتمل",
       "short_message": "خطأ إملائي",
       "replacements": [
-        "تختارنها",
-        "تختارانها",
-        "تختارينها",
-        "تخت ارونها",
-        "تختا رونها"
+        "تختارنها"
       ],
       "severity": "blocking",
       "justification": null
@@ -4209,8 +4787,7 @@
       "short_message": "خطأ إملائي",
       "replacements": [
         "الباثو",
-        "البانو",
-        "يولبا"
+        "البانو"
       ],
       "severity": "blocking",
       "justification": null
@@ -4281,9 +4858,7 @@
       "message": "وُجد خطأ إملائي محتمل",
       "short_message": "خطأ إملائي",
       "replacements": [
-        "تختارنها",
-        "تختارانها",
-        "تختارينها"
+        "تختارنها"
       ],
       "severity": "blocking",
       "justification": null
@@ -4394,7 +4969,9 @@
       "message": "وُجد خطأ إملائي محتمل",
       "short_message": "خطأ إملائي",
       "replacements": [
-        "الباثو"
+        "الباثو",
+        "البانو",
+        "يولبا"
       ],
       "severity": "blocking",
       "justification": null
@@ -7474,8 +8051,8 @@
   "tool": "lang-check",
   "api": "https://api.languagetool.org/v2/check",
   "branch": "operator/content-render-fr-r13-2026-12-12",
-  "commit": "e00bc8b0c9ca1de297195f1f831916f696fa5718",
-  "generated_utc": "2026-12-13T12:42:25Z",
+  "commit": "27a452744e08f3572167336ee25e47aad161a29c",
+  "generated_utc": "2026-12-13T15:06:57Z",
   "language_map": {
     "fr": "fr-BE",
     "nl": "nl-BE",

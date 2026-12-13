@@ -5,10 +5,10 @@
   "lang": "ar",
   "format": "F4 text hook + app demo",
   "storyboard": "content/mishmish/mm-ar-r8-f4-fajr-winter-001/storyboard3.json",
-  "storyboard_sha256": "52ba86265211693bdea71a2330123a390f51dfeac60341e768adbe0a6f541664",
+  "storyboard_sha256": "211b8964da813ae4cb99af6e013b607e010465852cdc3e659cc3611587eddf18",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-13T07:31:27Z",
+  "rendered_at_utc": "2026-12-13T10:23:17Z",
   "rendered_from_branch": "operator/content-render-fr-r13-2026-12-12",
   "assets": [
     {
@@ -36,22 +36,7 @@
       "page_url": "https://apps.apple.com/sa/app/id6788795610",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "a3c26c0c6467d75bd29a9c63e926c6b744e1140e51797b402273f6dfca908daa",
-      "width": 1287,
-      "height": 2796,
-      "duration_s": null
-    },
-    {
-      "name": "app_insights_ar",
-      "type": "image",
-      "source": "app",
-      "title": "",
-      "author": "",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cd/7d/d3/cd7dd33e-6bb8-0aa9-3bc7-f720c69dd86b/MM-baseline-ar-iphone-06-insights.png/1290x2796bb.jpg",
-      "page_url": "https://apps.apple.com/sa/app/id6788795610",
-      "licence": "own app: public store screenshot (demo data)",
-      "licence_url": null,
-      "sha256": "fceee642d2b64f37ed4cd1e84e2e50161847d5aa94f0ba0fb10e30a428581139",
+      "sha256": "cf87cd0e82b53997f666cb4d53da4e818fae9669a7322a27a88e32e062565876",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -66,7 +51,7 @@
       "page_url": "https://apps.apple.com/sa/app/id6788795610",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "bb1c36da17189f49b38fb67878409798bdbabf401993966598d6aee0a4a6cfef",
+      "sha256": "9b243e9b4d33cdde375554147cd55c327cabc67fab497e35b19ef67f7defefec",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -112,7 +97,7 @@
     "duration_s": 13.2,
     "video_codec": "h264",
     "audio_codec": "aac",
-    "size_bytes": 3645426,
+    "size_bytes": 3401836,
     "crf": 20,
     "integrated_lufs": -13.7
   },
@@ -195,28 +180,27 @@
       ]
     },
     {
-      "asset": "app_insights_ar",
+      "asset": "app_focus_ar",
       "duration_s": 2.8,
       "start_s": 0.0,
       "crop": [
-        0.19,
-        0.35,
-        0.807,
-        0.855
+        0.215,
+        0.432,
+        0.795,
+        0.908
       ],
       "push_in": 0.05,
       "caption_style": "band",
       "band": "solid",
       "captions": [
         {
-          "text": "سجّل صلاة الفجر في التقويم",
+          "text": "بعد الفجر، لقد صلّيت",
           "at": 0.2,
           "until": 2.7,
           "pop": "none",
           "px": 92,
           "lines": [
-            "سجّل صلاة الفجر في",
-            "التقويم"
+            "بعد الفجر، لقد صلّيت"
           ]
         }
       ]

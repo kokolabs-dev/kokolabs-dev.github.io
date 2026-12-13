@@ -5,10 +5,10 @@
   "lang": "ar",
   "format": "F4 text hook + app demo",
   "storyboard": "content/mishmish/mm-ar-r6-f4-practice-rain-001/storyboard3.json",
-  "storyboard_sha256": "74e68d1a4a7bf0243e823e6bb25261e2da27dc346a3bc368b22a1d324c7cdb0d",
+  "storyboard_sha256": "c3f0a8449e452d82a69b71234c9b50f9d27b5d627b3ce93dcfbfd7bc4fdc0189",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-13T07:31:10Z",
+  "rendered_at_utc": "2026-12-13T10:22:59Z",
   "rendered_from_branch": "operator/content-render-fr-r13-2026-12-12",
   "assets": [
     {
@@ -27,16 +27,16 @@
       "duration_s": 33.133
     },
     {
-      "name": "app_insights_ar",
+      "name": "app_focus_ar",
       "type": "image",
       "source": "app",
       "title": "",
       "author": "",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cd/7d/d3/cd7dd33e-6bb8-0aa9-3bc7-f720c69dd86b/MM-baseline-ar-iphone-06-insights.png/1290x2796bb.jpg",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/79/fe/70/79fe70a7-4f31-0641-1065-d433c7286db4/MM-baseline-ar-iphone-02-focus.png/1290x2796bb.jpg",
       "page_url": "https://apps.apple.com/sa/app/id6788795610",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "fceee642d2b64f37ed4cd1e84e2e50161847d5aa94f0ba0fb10e30a428581139",
+      "sha256": "cf87cd0e82b53997f666cb4d53da4e818fae9669a7322a27a88e32e062565876",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -51,7 +51,7 @@
       "page_url": "https://apps.apple.com/sa/app/id6788795610",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "bb1c36da17189f49b38fb67878409798bdbabf401993966598d6aee0a4a6cfef",
+      "sha256": "9b243e9b4d33cdde375554147cd55c327cabc67fab497e35b19ef67f7defefec",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -97,7 +97,7 @@
     "duration_s": 10.2,
     "video_codec": "h264",
     "audio_codec": "aac",
-    "size_bytes": 3017236,
+    "size_bytes": 2714890,
     "crf": 20,
     "integrated_lufs": -13.6
   },
@@ -143,28 +143,28 @@
       ]
     },
     {
-      "asset": "app_insights_ar",
+      "asset": "app_focus_ar",
       "duration_s": 3.0,
       "start_s": 0.0,
       "crop": [
-        0.19,
-        0.35,
-        0.807,
-        0.855
+        0.215,
+        0.432,
+        0.795,
+        0.908
       ],
       "push_in": 0.05,
       "caption_style": "band",
       "band": "solid",
       "captions": [
         {
-          "text": "يمكنكم مراجعة صلواتكم في التقويم",
+          "text": "بعد العشاء، لقد صلّيت",
           "at": 0.0,
           "until": 3.0,
           "pop": "none",
           "px": 92,
           "lines": [
-            "يمكنكم مراجعة",
-            "صلواتكم في التقويم"
+            "بعد العشاء، لقد",
+            "صلّيت"
           ]
         }
       ]

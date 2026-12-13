@@ -1,0 +1,318 @@
+{
+  "app": "mishmish",
+  "id": "mm-ar-r9-f3-5adhans-002",
+  "kind": "carousel",
+  "lang": "ar",
+  "format": "F3 POV story carousel, app screens only",
+  "storyboard": "content/mishmish/mm-ar-r9-f3-5adhans-002/storyboard3.json",
+  "storyboard_sha256": "996a69f5ae38b2610dd1e9fee3a72ae0d33badcc971a7190f7c8576e5232b201",
+  "renderer": "render3.py",
+  "renderer_version": "3.0",
+  "rendered_at_utc": "2026-12-13T10:23:40Z",
+  "rendered_from_branch": "operator/content-render-fr-r13-2026-12-12",
+  "assets": [
+    {
+      "name": "app_prayers_ar",
+      "type": "image",
+      "source": "app",
+      "title": "",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/36/87/82/3687829c-573e-473e-b407-1eaafa1f1d59/MM-baseline-ar-iphone-01-prayer-times.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "0ef86b9a59b19108534ba34249ae16d14b65cd7b23aca1c7ff2191acebf46ba0",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "app_focus_ar",
+      "type": "image",
+      "source": "app",
+      "title": "",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/79/fe/70/79fe70a7-4f31-0641-1065-d433c7286db4/MM-baseline-ar-iphone-02-focus.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "cf87cd0e82b53997f666cb4d53da4e818fae9669a7322a27a88e32e062565876",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "app_companion_ar",
+      "type": "image",
+      "source": "app",
+      "title": "",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/99/bf/7d99bfa8-bcd9-f3e7-3704-9fe10598ffb7/MM-baseline-ar-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "9b243e9b4d33cdde375554147cd55c327cabc67fab497e35b19ef67f7defefec",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "app_adhkar_ar",
+      "type": "image",
+      "source": "app",
+      "title": "",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7f/6d/f2/7f6df2ef-597f-4522-a370-9e760ab699f9/MM-baseline-ar-iphone-04-adhkar.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "bc8c7c4325e53b72f1bd565547446f6abfb50f49a3ff17fe4917fc0a94ad86dd",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    }
+  ],
+  "post_caption": "في أي أذان تكونون على الهاتف غالبًا؟ اكتبوه في التعليقات.\nمشمش: شاشة تركيز عند دخول وقت الصلاة، وقفل التطبيقات التي تختارونها على الأجهزة المتوافقة، وأذكار مع عدّاد، وقطّ يرافقكم. مشمش على آب ستور وجوجل بلاي. مشمش Pro اشتراك يتجدد تلقائيًا. رابط التحميل في البايو.",
+  "contact_sheet": "mishmish-mm-ar-r9-f3-5adhans-002.contact.png",
+  "_tracking": {
+    "post_id": "mm-r9-5adhan02",
+    "strategy_id": "S-mm-ar-F3-pov-5adhans-msa-screens",
+    "strategy_tags": {
+      "hook": "pov-own-moment",
+      "format": "F3-carousel-10",
+      "language": "ar-msa",
+      "angle": "story+demo-payoff",
+      "prayer": "all-five",
+      "media": "app-screens-only"
+    },
+    "tiktok_photo": {
+      "account": "@mishmish548",
+      "scheduled_utc": "2026-12-15T10:30:00Z"
+    },
+    "instagram": "not posted (carousels die on Instagram, rule 4)",
+    "youtube_shorts": "n/a (photo carousel)",
+    "appstore_tiktok": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=tiktok-mm-r9-5adhan02&mt=8",
+    "play_tiktok": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dtiktok%26utm_medium%3Dsocial%26utm_campaign%3Dmm-r9-5adhan02",
+    "slot_rule": "If the coordinator unholds mm-ar-r9-f3-5adhans-001 on 14 Dec, this -002 variant moves to the next empty Arabic slot instead of doubling up."
+  },
+  "variant": "story",
+  "slides": [
+    {
+      "slide": "slide-01.jpg",
+      "asset": "app_prayers_ar",
+      "at_s": 0.0,
+      "crop": [
+        0.444,
+        0.487,
+        0.81,
+        0.787
+      ],
+      "caption_style": "band",
+      "text": "خمسة أذانات في يومي",
+      "sub": "",
+      "px": 96,
+      "lines": [
+        "خمسة أذانات في",
+        "يومي"
+      ],
+      "sub_layout": null,
+      "band": "solid"
+    },
+    {
+      "slide": "slide-02.jpg",
+      "asset": "app_companion_ar",
+      "at_s": 0.0,
+      "crop": [
+        0.246,
+        0.398,
+        0.766,
+        0.823
+      ],
+      "caption_style": "band",
+      "text": "الفجر، أطفأت المنبّه وفتحت الإشعارات",
+      "sub": "",
+      "px": 96,
+      "lines": [
+        "الفجر، أطفأت المنبّه",
+        "وفتحت الإشعارات"
+      ],
+      "sub_layout": null,
+      "band": "solid"
+    },
+    {
+      "slide": "slide-03.jpg",
+      "asset": "app_focus_ar",
+      "at_s": 0.0,
+      "crop": [
+        0.39,
+        0.43,
+        0.597,
+        0.6
+      ],
+      "caption_style": "band",
+      "text": "الظهر، سأردّ على رسالة واحدة فقط",
+      "sub": "",
+      "px": 96,
+      "lines": [
+        "الظهر، سأردّ على",
+        "رسالة واحدة فقط"
+      ],
+      "sub_layout": null,
+      "band": "solid"
+    },
+    {
+      "slide": "slide-04.jpg",
+      "asset": "app_adhkar_ar",
+      "at_s": 0.0,
+      "crop": [
+        0.356,
+        0.738,
+        0.6,
+        0.938
+      ],
+      "caption_style": "band",
+      "text": "العصر، مقطع واحد ثم عشرة مقاطع",
+      "sub": "",
+      "px": 96,
+      "lines": [
+        "العصر، مقطع واحد",
+        "ثم عشرة مقاطع"
+      ],
+      "sub_layout": null,
+      "band": "solid"
+    },
+    {
+      "slide": "slide-05.jpg",
+      "asset": "app_focus_ar",
+      "at_s": 0.0,
+      "crop": [
+        0.215,
+        0.432,
+        0.795,
+        0.908
+      ],
+      "caption_style": "band",
+      "text": "المغرب، الأذان في الخلفية وأنا أتصفّح",
+      "sub": "",
+      "px": 96,
+      "lines": [
+        "المغرب، الأذان في",
+        "الخلفية وأنا أتصفّح"
+      ],
+      "sub_layout": null,
+      "band": "solid"
+    },
+    {
+      "slide": "slide-06.jpg",
+      "asset": "app_prayers_ar",
+      "at_s": 0.0,
+      "crop": [
+        0.444,
+        0.487,
+        0.81,
+        0.787
+      ],
+      "caption_style": "band",
+      "text": "العشاء، مقطع أخير",
+      "sub": "",
+      "px": 96,
+      "lines": [
+        "العشاء، مقطع أخير"
+      ],
+      "sub_layout": null,
+      "band": "solid"
+    },
+    {
+      "slide": "slide-07.jpg",
+      "asset": "app_focus_ar",
+      "at_s": 0.0,
+      "crop": [
+        0.39,
+        0.43,
+        0.597,
+        0.6
+      ],
+      "caption_style": "band",
+      "text": "هنا يأتي دور مشمش",
+      "sub": "",
+      "px": 96,
+      "lines": [
+        "هنا يأتي دور",
+        "مشمش"
+      ],
+      "sub_layout": null,
+      "band": "solid"
+    },
+    {
+      "slide": "slide-08.jpg",
+      "asset": "app_focus_ar",
+      "at_s": 0.0,
+      "crop": [
+        0.215,
+        0.432,
+        0.795,
+        0.908
+      ],
+      "caption_style": "band",
+      "text": "شاشة هادئة وقت الصلاة",
+      "sub": "",
+      "px": 96,
+      "lines": [
+        "شاشة هادئة وقت",
+        "الصلاة"
+      ],
+      "sub_layout": null,
+      "band": "solid"
+    },
+    {
+      "slide": "slide-09.jpg",
+      "asset": "app_adhkar_ar",
+      "at_s": 0.0,
+      "crop": [
+        0.356,
+        0.738,
+        0.6,
+        0.938
+      ],
+      "caption_style": "band",
+      "text": "أذكار بعد الصلاة مع عدّاد",
+      "sub": "",
+      "px": 96,
+      "lines": [
+        "أذكار بعد الصلاة مع",
+        "عدّاد"
+      ],
+      "sub_layout": null,
+      "band": "solid"
+    },
+    {
+      "slide": "slide-10.jpg",
+      "asset": "app_companion_ar",
+      "at_s": 0.0,
+      "crop": [
+        0.246,
+        0.398,
+        0.766,
+        0.823
+      ],
+      "caption_style": "band",
+      "text": "ومشمش القط يرافقك",
+      "sub": "مشمش برو اشتراك يتجدد تلقائيًا.",
+      "px": 96,
+      "lines": [
+        "ومشمش القط",
+        "يرافقك"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "مشمش برو اشتراك يتجدد تلقائيًا."
+        ]
+      },
+      "band": "solid"
+    }
+  ],
+  "fonts": [
+    "NotoSansArabic-Bold.ttf"
+  ]
+}

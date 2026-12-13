@@ -1,0 +1,35 @@
+{
+  "id": "cs-ar-r4-f2-count-001",
+  "strategy_tag": "cs-s25",
+  "strategy_tags": {"hook": "before/after contrast (count cigarettes -> count days) + comment prompt", "format": "F2 before-after TikTok photo", "language": "ar-SA (Gulf, plain)", "mode": "demo"},
+  "ai_media": false,
+  "status": "WRITTEN, NOT YET RENDERED (prop:cs:content-ar-r4-posts:2026-12-13). Do not post until the contact sheet passes review and ChatGPT scores >= 8/10.",
+  "slot": {
+    "proposed_by": "prop:cs:content-ar-r4-posts:2026-12-13",
+    "status": "PROPOSAL: no CleanStreak post.json on the base holds 23 Dec. Check Zernio before queuing."
+  },
+  "posts": [
+    {
+      "channel": "tiktok_photo",
+      "account": "@cleanstreak8",
+      "scheduled_for": "2026-12-23T18:00:00Z",
+      "local_time": "Wed 23 Dec 21:00 Riyadh / 19:00 Brussels",
+      "music": "add a calm instrumental bed from the TikTok commercial library at posting (photo mode has no rendered sound)",
+      "tracking_link": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-ar-r4-count&mt=8",
+      "disclosure": "TikTok commercial content on"
+    }
+  ],
+  "instagram": "not posted: carousels got 0-7 views on IG (11 Dec rule)",
+  "youtube_shorts": "skip",
+  "caption": "إعلان\nقبل، تعدّ كم سيجارة باقي في العلبة ومتى تشتري غيرها. وبعدها، تعدّ الأيام.\nCleanStreak يعدّ أيامك من يوم وقفت. الشاشة بيانات تجريبية من صفحة المتجر.\nالتطبيق يتطلب اشتراكًا عبر App Store، وهو مو علاج طبي.\nوأنت، وش كنت تعدّ قبل؟ اكتبها بالتعليقات.",
+  "hashtags": ["#ترك_التدخين", "#الإقلاع_عن_التدخين", "#بدون_دخان", "#السعودية"],
+  "follow_through": "Reply to the first comments within 24 h (short, plain, no medical advice). Never quote a commenter by name in later posts without permission.",
+  "tracking_note": "pt provider token missing: ct is not counted until it is appended.",
+  "readout": "TikTok at 48 h (25 Dec 18:00Z) and 7 days vs ba-015 (82 views, 9.0% completion), stills-027 and stills-025 (other F2s). If completion >= 9% again, F2 stays the CleanStreak photo default; under 5%, the 2-slide format is not the reason ba-015 completed: stop adding F2 variants.",
+  "gates_before_posting": [
+    "render3 renders it (status rendered)",
+    "contact sheet PASS on both slides (slide 1: no sign/logo/face at 8.0 s; slide 2 band same height as stills-027, counter digits visible)",
+    "ChatGPT pre-posting score >= 8/10 (CHATGPT_REQUEST.md Q3)",
+    "caption has no free/مجان (checked 13 Dec)"
+  ]
+}

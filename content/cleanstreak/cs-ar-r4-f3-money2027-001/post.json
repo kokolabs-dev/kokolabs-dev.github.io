@@ -1,0 +1,35 @@
+{
+  "id": "cs-ar-r4-f3-money2027-001",
+  "strategy_tag": "cs-s23",
+  "strategy_tags": {"hook": "concrete money number (SAR), new-year 2027 framing", "format": "F3 10-slide story carousel, TikTok photo mode", "language": "ar-SA (Gulf, plain)", "mode": "story then demo", "series": "money"},
+  "ai_media": false,
+  "status": "WRITTEN, NOT YET RENDERED (prop:cs:content-ar-r4-posts:2026-12-13). Do not post until the contact sheet passes review and ChatGPT scores >= 8/10.",
+  "slot": {
+    "proposed_by": "prop:cs:content-ar-r4-posts:2026-12-13 (r4 order: 21 money carousel, 22 F1 video, 23 F2 photo, 24 comment-question video)",
+    "status": "PROPOSAL: no CleanStreak post.json on the base holds 21 Dec (the old desk_slot of cs-ar-r3-026 for 21 Dec is stale: 026-m2 was scheduled 14 Dec). Check Zernio before queuing."
+  },
+  "posts": [
+    {
+      "channel": "tiktok_photo",
+      "account": "@cleanstreak8",
+      "scheduled_for": "2026-12-21T18:00:00Z",
+      "local_time": "Mon 21 Dec 21:00 Riyadh / 19:00 Brussels",
+      "music": "add a calm instrumental bed from the TikTok commercial library at posting (photo mode has no rendered sound)",
+      "tracking_link": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-ar-r4-money2027&mt=8",
+      "disclosure": "TikTok commercial content on"
+    }
+  ],
+  "instagram": "not posted: carousels got 0-7 views on IG (11 Dec rule; 12 Dec «٢٠ ريال» IG carousel 0 views)",
+  "youtube_shorts": "skip: no CleanStreak channel on record",
+  "caption": "إعلان\nلو تصرف ٢٥ ريال باليوم على الدخان، سنة ٢٠٢٧ كاملة تطلع ٩١٢٥ ريال. رقمك يمكن أقل أو أكثر، اضرب مصروفك اليومي في ٣٦٥.\nCleanStreak يعدّ أيامك من يوم وقفت، ويعطيك تقدير للمبلغ اللي وفّرته حسب المصروف اللي تدخله.\nالشاشة بيانات تجريبية من صفحة المتجر. التطبيق يتطلب اشتراكًا عبر App Store، وهو مو علاج طبي.\nوش بتسوي بالمبلغ؟ اكتبها في التعليقات.",
+  "hashtags": ["#ترك_التدخين", "#بدون_دخان", "#توفير", "#السعودية"],
+  "follow_through": "Reply to the first comments within 24 h in the brand voice (short, plain, no medical advice). Never invent a testimonial.",
+  "tracking_note": "pt provider token missing since 9 Dec: ct is not counted until it is appended.",
+  "readout": "TikTok at 48 h (23 Dec 18:00Z) and 7 days vs cs-ar-r3-stills-017 (66 views, 2.4 s, 2.9%, 1 follow). Win = >= 1 follow per 100 views or more follows than 017. If it wins again, the money hook becomes the weekly CleanStreak anchor; if 0 follows and < 66 views, the money angle is not repeatable and the next money test changes the format (video), not the number.",
+  "gates_before_posting": [
+    "render3 renders it (status rendered, not invalid)",
+    "contact sheet PASS on all 10 slides (slide 10 band like stills-027: counter digits visible, no UI text through or next to the band; no sign/logo/face in city frames)",
+    "ChatGPT pre-posting score >= 8/10 (CHATGPT_REQUEST.md Q1)",
+    "caption has no free/مجان (checked 13 Dec)"
+  ]
+}

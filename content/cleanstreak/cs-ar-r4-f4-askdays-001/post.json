@@ -1,0 +1,44 @@
+{
+  "id": "cs-ar-r4-f4-askdays-001",
+  "publish_variant": "cs-ar-r4-f4-askdays-001-m1",
+  "strategy_tag": "cs-s26",
+  "strategy_tags": {"hook": "comment question as the hook (one-number reply)", "trigger": "community / identity", "format": "F4 video", "language": "ar-SA (Gulf, plain)", "mode": "demo"},
+  "ai_media": false,
+  "status": "WRITTEN, NOT YET RENDERED (prop:cs:content-ar-r4-posts:2026-12-13). Do not post until the contact sheet passes review, the -m1 sound remix exists and ChatGPT scores >= 8/10.",
+  "slot": {
+    "proposed_by": "prop:cs:content-ar-r4-posts:2026-12-13",
+    "status": "PROPOSAL: no CleanStreak post.json on the base holds 24 Dec. Check Zernio before queuing."
+  },
+  "posts": [
+    {
+      "channel": "tiktok",
+      "account": "@cleanstreak8",
+      "scheduled_for": "2026-12-24T18:00:00Z",
+      "local_time": "Thu 24 Dec 21:00 Riyadh / 19:00 Brussels",
+      "tracking_link": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-ar-r4-askdays&mt=8",
+      "disclosure": "TikTok brand_organic (commercial content on)"
+    },
+    {
+      "channel": "instagram_reels",
+      "account": "@cleanstreak.sobriety",
+      "scheduled_for": "2026-12-24T18:30:00Z",
+      "local_time": "Thu 24 Dec 21:30 Riyadh / 19:30 Brussels",
+      "note": "Trial reel if offered",
+      "tracking_link": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=ig-cs-ar-r4-askdays&mt=8"
+    }
+  ],
+  "youtube_shorts": "skip: no CleanStreak channel on record",
+  "caption": "إعلان | كم يوم صار لك بلا دخان؟ اكتب الرقم بالتعليقات، حتى لو كان يوم واحد. نرد على كل رقم. في CleanStreak العدّاد يحسب أيامك من يوم وقفت، ومحطّاتك قدّامك. الشاشات بيانات تجريبية. التطبيق يتطلّب اشتراكًا، وهو ليس علاجًا طبيًا.",
+  "hashtags": ["#ترك_التدخين", "#الإقلاع_عن_التدخين", "#بدون_دخان", "#CleanStreak"],
+  "pinned_comment": "اكتب رقمك، حتى لو كان ١. نرد على كل رقم.",
+  "follow_through": "At 24 h (25 Dec 18:00Z) reply to EVERY number comment on both platforms (promise in the caption): short, warm, no medical advice, no app pitch in replies. Never reuse a commenter's number or words in a later post without permission.",
+  "tracking_note": "pt provider token missing since 9 Dec: ct is not counted until it is appended.",
+  "readout": "TikTok at 48 h (26 Dec 18:00Z) and 7 days, Instagram at 24 h, side by side with cs-ar-r4-f1-decision-001. Primary measure: comments per 100 views (this hook asks for one); secondary: avg watch, IG skip, follows. If comments >= 2 per 100 views, repeat the ask-first hook weekly and use the reply thread for the next post (with permission); if 0 comments, drop the ask-first hook.",
+  "gates_before_posting": [
+    "render3 renders it (status rendered)",
+    "contact sheet PASS on every cell (hook: hands only, no face/logo/Latin chat text; counter 2-line band: ring digits visible; milestones one-line band like 024; end card اشتراك + «ليس علاجًا طبيًا»)",
+    "-m1 sound remix at about -14 LUFS with its Pixabay page + licence URL recorded",
+    "ChatGPT pre-posting score >= 8/10 (CHATGPT_REQUEST.md Q4)",
+    "caption has no free/مجان (checked 13 Dec)"
+  ]
+}

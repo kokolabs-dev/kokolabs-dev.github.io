@@ -1,0 +1,116 @@
+{
+  "app": "mishmish",
+  "id": "mm-ar-r12-f2-dhuhr-doubt-001",
+  "kind": "carousel",
+  "lang": "ar",
+  "format": "F2 before/after, app screens",
+  "storyboard": "content/mishmish/mm-ar-r12-f2-dhuhr-doubt-001/storyboard3.json",
+  "storyboard_sha256": "be6585a00536a7af1d35fc828226aacee5d2afe6c2e7f05a7974d8281c48d8ab",
+  "renderer": "render3.py",
+  "renderer_version": "3.0",
+  "rendered_at_utc": "2026-12-13T15:05:03Z",
+  "rendered_from_branch": "operator/content-render-fr-r13-2026-12-12",
+  "assets": [
+    {
+      "name": "app_prayers_ar",
+      "type": "image",
+      "source": "app",
+      "title": "",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/36/87/82/3687829c-573e-473e-b407-1eaafa1f1d59/MM-baseline-ar-iphone-01-prayer-times.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "0ef86b9a59b19108534ba34249ae16d14b65cd7b23aca1c7ff2191acebf46ba0",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "app_focus_ar",
+      "type": "image",
+      "source": "app",
+      "title": "",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/79/fe/70/79fe70a7-4f31-0641-1065-d433c7286db4/MM-baseline-ar-iphone-02-focus.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "a3c26c0c6467d75bd29a9c63e926c6b744e1140e51797b402273f6dfca908daa",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    }
+  ],
+  "post_caption": "الساعة تمضي، ثم تسأل نفسك فجأة: صلّيت الظهر أم لا؟\nفي مشمش تضغط «لقد صلّيت» بعد كل صلاة، فتُسجَّل في تقويمك وتعرف أين أنت من يومك. ومعها تذكير عند دخول الوقت وشاشة هادئة للصلاة.\nوأنت، أيّ صلاة تشكّ فيها أكثر؟\nمشمش على آب ستور وجوجل بلاي. مشمش Pro اشتراك يتجدد تلقائيًا.\n#صلاة_الظهر #الصلاة #تذكير_بالصلاة #مشمش",
+  "contact_sheet": "mishmish-mm-ar-r12-f2-dhuhr-doubt-001.contact.png",
+  "_tracking": {
+    "post_id": "mm-r12-ba01",
+    "strategy": "S-mm-ar-F2-before-after-did-i-pray",
+    "strategy_tags": {
+      "hook": "customer-question",
+      "format": "F2-before-after-2",
+      "language": "ar-MSA",
+      "mode": "problem+demo",
+      "angle": "did-i-pray-dhuhr",
+      "prayer": "dhuhr",
+      "footage": "app-screens-only"
+    },
+    "account": {
+      "tiktok": "@mishmish548 (photo mode)",
+      "instagram": "none: carousels die on IG (1-7 views)"
+    },
+    "slot_utc": {
+      "tiktok_photo": "2026-12-23T10:30:00Z"
+    },
+    "ai_media": false,
+    "gate": "render + contact-sheet PASS + ChatGPT pre-posting score >= 8/10"
+  },
+  "variant": "before-after",
+  "slides": [
+    {
+      "slide": "slide-01.jpg",
+      "asset": "app_prayers_ar",
+      "at_s": 0.0,
+      "crop": [
+        0.444,
+        0.487,
+        0.81,
+        0.787
+      ],
+      "caption_style": "band",
+      "text": "صلّيت الظهر؟",
+      "sub": "",
+      "px": 96,
+      "lines": [
+        "صلّيت الظهر؟"
+      ],
+      "sub_layout": null,
+      "band": "solid"
+    },
+    {
+      "slide": "slide-02.jpg",
+      "asset": "app_focus_ar",
+      "at_s": 0.0,
+      "crop": [
+        0.39,
+        0.43,
+        0.597,
+        0.6
+      ],
+      "caption_style": "band",
+      "text": "بعدها، كل صلاة تُسجَّل بضغطة",
+      "sub": "",
+      "px": 96,
+      "lines": [
+        "بعدها، كل صلاة",
+        "تُسجَّل بضغطة"
+      ],
+      "sub_layout": null,
+      "band": "solid"
+    }
+  ],
+  "fonts": [
+    "NotoSansArabic-Bold.ttf"
+  ]
+}

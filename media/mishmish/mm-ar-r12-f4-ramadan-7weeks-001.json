@@ -1,0 +1,255 @@
+{
+  "app": "mishmish",
+  "id": "mm-ar-r12-f4-ramadan-7weeks-001",
+  "kind": "video",
+  "lang": "ar",
+  "format": "F4 Ramadan countdown + app demo",
+  "storyboard": "content/mishmish/mm-ar-r12-f4-ramadan-7weeks-001/storyboard3.json",
+  "storyboard_sha256": "cb3d851b1818e0da1e6b2dabb521fe096a087e0baed6171d98cbc72a494fb769",
+  "renderer": "render3.py",
+  "renderer_version": "3.0",
+  "rendered_at_utc": "2026-12-13T15:05:08Z",
+  "rendered_from_branch": "operator/content-render-fr-r13-2026-12-12",
+  "assets": [
+    {
+      "name": "app_companion_ar",
+      "type": "image",
+      "source": "app",
+      "title": "",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/99/bf/7d99bfa8-bcd9-f3e7-3704-9fe10598ffb7/MM-baseline-ar-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "5ec81865c748e4ec5559225698887752e396aad0a303b5f233e3487767941651",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "app_adhkar_ar",
+      "type": "image",
+      "source": "app",
+      "title": "",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7f/6d/f2/7f6df2ef-597f-4522-a370-9e760ab699f9/MM-baseline-ar-iphone-04-adhkar.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "bc8c7c4325e53b72f1bd565547446f6abfb50f49a3ff17fe4917fc0a94ad86dd",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "app_insights_ar",
+      "type": "image",
+      "source": "app",
+      "title": "",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cd/7d/d3/cd7dd33e-6bb8-0aa9-3bc7-f720c69dd86b/MM-baseline-ar-iphone-06-insights.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "337822d61961066fe50435146402435d3bc082cde56185f3cad734c83e7ca89c",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "app_focus_ar",
+      "type": "image",
+      "source": "app",
+      "title": "",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/79/fe/70/79fe70a7-4f31-0641-1065-d433c7286db4/MM-baseline-ar-iphone-02-focus.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "a3c26c0c6467d75bd29a9c63e926c6b744e1140e51797b402273f6dfca908daa",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    }
+  ],
+  "post_caption": "رمضان بعد سبعة أسابيع تقريبًا، والموعد يتأكد برؤية الهلال.\nنبدأ الاستعداد من الآن بخطوات صغيرة: أذكار الصباح والمساء، وصلوات في وقتها نراجعها كل أسبوع.\nفي مشمش: أذكار مع عدّاد، وسجلّ لصلواتك في التقويم، وشاشة هادئة وقت الصلاة مع قفل التطبيقات التي تختارها على الأجهزة المدعومة.\nمشمش على آب ستور وجوجل بلاي. مشمش Pro اشتراك يتجدد تلقائيًا.\nبماذا بدأت استعدادك لرمضان؟\n#رمضان #استعداد_لرمضان #الصلاة #أذكار #مشمش",
+  "contact_sheet": "mishmish-mm-ar-r12-f4-ramadan-7weeks-001.contact.png",
+  "_tracking": {
+    "account": {
+      "tiktok": "@mishmish548",
+      "instagram": "@mishmishprayer",
+      "youtube": "none (no MishMish channel)"
+    },
+    "strategy": "S-mm-ar-F4-ramadan-countdown-video-msa",
+    "strategy_tags": {
+      "hook": "countdown-number",
+      "format": "F4-text-hook+demo",
+      "language": "ar-MSA",
+      "mode": "seasonal+demo",
+      "angle": "ramadan-prep-7-weeks",
+      "prayer": "all-unnamed",
+      "footage": "app-screens-only"
+    },
+    "slot_utc": {
+      "tiktok": "2026-12-22T16:30:00Z",
+      "instagram_reel": "2026-12-22T17:00:00Z",
+      "valid_until": "2026-12-24T23:59:00Z"
+    },
+    "ai_media": false,
+    "gate": "render + contact-sheet PASS + -m1 SFX remix + ChatGPT pre-posting score >= 8/10"
+  },
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_s": 12.4,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "size_bytes": 2385642,
+    "crf": 20,
+    "integrated_lufs": -13.7
+  },
+  "sound": {
+    "source": "pixabay",
+    "title": "Nasheed Islamic Background",
+    "author": "SufiSama99",
+    "url": "https://cdn.pixabay.com/download/audio/2023/01/14/audio_40e0bb0280.mp3?filename=sufisama99-nasheed-islamic-background-133345.mp3",
+    "page_url": "https://pixabay.com/music/ambient-nasheed-islamic-background-133345/",
+    "licence_url": "https://pixabay.com/service/license-summary/",
+    "start": 120.0,
+    "sha256": "c12013c8fc3142d7a6b6a5a7794680667f90b7fdbb96efafd30c58b21c248765",
+    "source_integrated_lufs": -22.81,
+    "source_true_peak_dbtp": -11.76,
+    "target_lufs": -14.0
+  },
+  "shots": [
+    {
+      "asset": "app_companion_ar",
+      "duration_s": 2.6,
+      "start_s": 0.0,
+      "crop": [
+        0.228,
+        0.385,
+        0.772,
+        0.83
+      ],
+      "push_in": 0.04,
+      "caption_style": "band",
+      "band": "solid",
+      "captions": [
+        {
+          "text": "رمضان بعد ٧ أسابيع تقريبًا",
+          "at": 0.0,
+          "until": 1.4,
+          "pop": "words",
+          "px": 92,
+          "lines": [
+            "رمضان بعد ٧ أسابيع",
+            "تقريبًا"
+          ]
+        },
+        {
+          "text": "ابدأ الاستعداد من صلاتك",
+          "at": 1.4,
+          "until": 2.6,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "ابدأ الاستعداد من",
+            "صلاتك"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_adhkar_ar",
+      "duration_s": 2.6,
+      "start_s": 0.0,
+      "crop": [
+        0.356,
+        0.721,
+        0.6,
+        0.921
+      ],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "band": "solid",
+      "captions": [
+        {
+          "text": "أذكار الصباح والمساء بعدّاد",
+          "at": 0.2,
+          "until": 2.5,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "أذكار الصباح والمساء",
+            "بعدّاد"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_insights_ar",
+      "duration_s": 2.4,
+      "start_s": 0.0,
+      "crop": [
+        0.2,
+        0.36,
+        0.79,
+        0.843
+      ],
+      "push_in": 0.05,
+      "caption_style": "band",
+      "band": "solid",
+      "captions": [
+        {
+          "text": "راجع صلوات أسبوعك",
+          "at": 0.2,
+          "until": 2.3,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "راجع صلوات أسبوعك"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_focus_ar",
+      "duration_s": 2.4,
+      "start_s": 0.0,
+      "crop": [
+        0.39,
+        0.43,
+        0.597,
+        0.6
+      ],
+      "push_in": 0.05,
+      "caption_style": "band",
+      "band": "solid",
+      "captions": [
+        {
+          "text": "ومشمش معك حتى رمضان",
+          "at": 0.2,
+          "until": 2.3,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "ومشمش معك حتى",
+            "رمضان"
+          ]
+        }
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "مشمش",
+    "store_line": "مشمش برو اشتراك يتجدد تلقائيًا.\nآب ستور وجوجل بلاي",
+    "url_line": "",
+    "duration": 2.4
+  },
+  "site_url": "https://kokolabs-dev.github.io/media/mishmish/mm-ar-r12-f4-ramadan-7weeks-001.mp4",
+  "fonts": [
+    "NotoSansArabic-Bold.ttf"
+  ]
+}

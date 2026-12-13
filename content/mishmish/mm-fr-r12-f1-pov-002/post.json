@@ -10,9 +10,9 @@
   "kind": "video",
   "video": "media/mishmish/mm-fr-r12-f1-pov-002.mp4",
   "poster": "media/mishmish/mm-fr-r12-f1-pov-002.jpg",
-  "duration_s": 14.4,
+  "duration_s": 12.8,
   "ai_media": false,
-  "ai_media_basis": "no stock and no generated pixel: all shots are live FR App Store screenshots (02-focus lower crop, 03-companion-room, 06-insights); sound is Pixabay 'Vocal Mmms' (andrewfai), Pixabay Content License",
+  "ai_media_basis": "no stock and no generated pixel: all shots are live FR App Store screenshots (02-focus cat crop and lower crop, 03-companion-room; 06-insights removed in wave2 13 Dec); sound is Pixabay 'Vocal Mmms' (andrewfai), Pixabay Content License",
   "caption": "Paris, 16 décembre : Asr tombe à 14h38 et Maghrib à 16h54. Et toi, à cette heure-là, t’es encore en cours ou au boulot…\nAvec MishMish, tu reçois une alerte à l’heure de chaque adhan. À la pause, tu ouvres un écran calme pour prier et, sur les appareils compatibles, tu peux bloquer les applis de ton choix pendant la session. Tu appuies sur « J’ai prié » et ta prière s’ajoute à ton calendrier.\nDans l’appli, les horaires sont calculés pour ton lieu et la méthode de ton choix. Certaines mosquées suivent un autre calcul pour Asr (15h09 à Paris ce jour-là) : vérifie toujours l’horaire de ta mosquée.\nEt toi, en hiver, tu fais Asr où ? Au bureau, à la fac, dans une salle de prière ?\nMishMish est sur l’App Store et Google Play.\nMishMish Pro est un abonnement à renouvellement automatique.\nLien de téléchargement dans la bio",
   "hashtags": ["#prière", "#asr", "#musulman", "#muslimtok", "#hiver"],
   "hashtags_note": "Hashtags go after the caption as a separate line (or the first comment), so the caption text itself ends with « Lien de téléchargement dans la bio ».",
@@ -24,7 +24,6 @@
     "Tu bloques les applis de ton choix",
     "sur les appareils compatibles",
     "Puis un appui sur « J’ai prié »",
-    "Ton Asr s’ajoute à ton calendrier",
     "End card: MishMish / MishMish Pro est un abonnement à renouvellement automatique. / Lien dans la bio"
   ],
   "hook_variants": [

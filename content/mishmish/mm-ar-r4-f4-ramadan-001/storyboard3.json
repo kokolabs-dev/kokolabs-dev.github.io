@@ -6,7 +6,8 @@
   "lang": "ar-SA",
   "format": "F4",
   "arabic_font": "sans",
-  "notes": "13.0 s, full-bleed. 'Ramadan in about 2 months': Ramadan 1448 is expected to begin around 8 Feb 2027 (Umm al-Qura estimate, subject to moon sighting), 58-59 days after the 11-12 Dec posting dates, hence «تقريبًا». r4-chatgpt-fixes (10 Dec): the caption now says «والبداية حسب رؤية الهلال»; #استقبال_رمضان replaces #مسلم (5 hashtags kept); shot 3 «وأذكار مختارة مع عدّاد للتكرار» (listing: a selection, not all daily adhkar); closing question product-focused. Hook, timings, crops and sound unchanged. The clip claims NO Ramadan feature. App screens: live ar App Store screenshots 06-insights, 04-adhkar, 03-companion-room (v1.0.4, public demo data). Reviewer: the insights crop must read as a prayer log/calendar; no store headline, status bar or bezel.",
+  "band": "solid",
+  "notes": "WAVE2 13 Dec (prop:mm:fix-render-r13-line-wave2:2026-12-13), after review FAIL (H: status-bar '9:41' in cells 3, 4, 6; R: bezel, store background, calendar header through the band): shot 2 moved from 06-insights to the 01-prayer-times list crop with caption « سجّل صلواتك », shot 3 to the counter-only crop, shot 4 to the text-free room crop, solid band. Durations unchanged (13.0 s). Hook unchanged. Dated copy: « رمضان بعد شهرين تقريبًا » was written for 11-12 Dec; from 19 Dec it is ~7 weeks to the expected 8 Feb 2027 start, still 'about two months' but a weaker fit (ChatGPT asked). No slot is recorded for this id. ORIGINAL NOTES: 13.0 s, full-bleed. 'Ramadan in about 2 months': Ramadan 1448 is expected to begin around 8 Feb 2027 (Umm al-Qura estimate, subject to moon sighting), 58-59 days after the 11-12 Dec posting dates, hence «تقريبًا». r4-chatgpt-fixes (10 Dec): the caption now says «والبداية حسب رؤية الهلال»; #استقبال_رمضان replaces #مسلم (5 hashtags kept); shot 3 «وأذكار مختارة مع عدّاد للتكرار» (listing: a selection, not all daily adhkar); closing question product-focused. Hook, timings, crops and sound unchanged. The clip claims NO Ramadan feature. App screens: live ar App Store screenshots 06-insights, 04-adhkar, 03-companion-room (v1.0.4, public demo data). Reviewer: the insights crop must read as a prayer log/calendar; no store headline, status bar or bezel.",
   "assets": {
     "minaret_night": {
       "type": "video",
@@ -18,10 +19,10 @@
       "title": "Illuminated mosque minaret, night sky",
       "author": "DesignwithRiyas"
     },
-    "app_insights_ar": {
+    "app_times_ar": {
       "type": "image",
       "source": "app",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cd/7d/d3/cd7dd33e-6bb8-0aa9-3bc7-f720c69dd86b/MM-baseline-ar-iphone-06-insights.png/1290x2796bb.jpg",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/36/87/82/3687829c-573e-473e-b407-1eaafa1f1d59/MM-baseline-ar-iphone-01-prayer-times.png/1290x2796bb.jpg",
       "page_url": "https://apps.apple.com/sa/app/id6788795610"
     },
     "app_adhkar_ar": {
@@ -50,21 +51,23 @@
       ]
     },
     {
-      "asset": "app_insights_ar",
+      "asset": "app_times_ar",
       "duration": 3.0,
-      "crop": [0.10, 0.27, 0.90, 0.98],
-      "push_in": 0.03,
+      "crop": [0.444, 0.487, 0.81, 0.787],
+      "push_in": 0.0,
       "caption_style": "band",
+      "notes": "wave2 13 Dec: was 06-insights [0.10,0.27,0.90,0.98] ('9:41', bezel, store background, calendar header through the band; review cells 3 and 6). Prayer-list crop of the live ar 01-prayer-times screenshot without times, city or date (measurements in mm-ar-r10-f1-dhuhr-lunch-001 shot 4): الفجر / الظهر « صُلّيت · في وقتها », العصر / المغرب « قادمة »; the solid band hides the status line. Caption shortened to one line (« وراجع تقويمك » dropped: no calendar on this screen); push_in 0 on purpose.",
       "captions": [
-        {"text": "سجّل صلواتك وراجع تقويمك", "at": 0.0, "until": 3.0}
+        {"text": "سجّل صلواتك", "at": 0.0, "until": 3.0}
       ]
     },
     {
       "asset": "app_adhkar_ar",
       "duration": 2.8,
-      "crop": [0.10, 0.27, 0.90, 0.98],
-      "push_in": 0.05,
+      "crop": [0.356, 0.738, 0.6, 0.938],
+      "push_in": 0.0,
       "caption_style": "band",
+      "notes": "wave2 13 Dec: was [0.10,0.27,0.90,0.98] ('9:41', bezel, store background). Counter-only crop measured on the live ar 04-adhkar screenshot (see mm-ar-r4-f4-adhkar-count-h2 shot 2). This caption may take 2 lines: band ends at source y ~0.805, the '0' starts at ~0.807, so push_in is 0 (a push-in would move the '0' up into the band).",
       "captions": [
         {"text": "وأذكار مختارة مع عدّاد للتكرار", "at": 0.0, "until": 2.8}
       ]
@@ -72,7 +75,8 @@
     {
       "asset": "app_companion_ar",
       "duration": 2.2,
-      "crop": [0.10, 0.27, 0.90, 0.98],
+      "crop": [0.246, 0.398, 0.766, 0.823],
+      "notes": "wave2 13 Dec: was [0.10,0.27,0.90,0.98] ('9:41' also on the end card). Text-free room crop of the live ar 03 screenshot.",
       "push_in": 0.04,
       "caption_style": "band",
       "captions": [

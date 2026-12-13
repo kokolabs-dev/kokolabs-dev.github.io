@@ -37,7 +37,8 @@
       "duration": 2.2,
       "text": "Ajoute une pratique\npersonnelle",
       "caption_band": "bottom",
-      "crop": [0.20, 0.516, 0.80, 0.653]
+      "crop": [0.178, 0.508, 0.81, 0.648],
+      "notes": "wave2 13 Dec (prop:mm:fix-render-r13-line-wave2): was [0.20,0.516,0.80,0.653], which cut 'Le' of 'Lecture du Coran' (starts x ~0.186) and 'A' of 'Aucune série en cours' (x ~0.198) at the left edge (review cell 5). Measured on the live fr 05 screenshot: x0 0.178 is left of every row start and right of the tilted screen edge (~0.15-0.17 at y 0.51-0.65); x1 0.81 is right of 'Valider' (ends ~0.793); y0 0.508 is below '0 sur 2 faites' (ends ~0.503), y1 0.648 above 'Détail des séries' (starts ~0.658) and below 'Aucune série en cours' (ends ~0.639)."
     },
     {
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/8b/f4/5d8bf444-295d-03be-b09b-9e408a0e3757/MM-baseline-fr-iphone-03-companion-room.png/1290x2796bb.jpg",

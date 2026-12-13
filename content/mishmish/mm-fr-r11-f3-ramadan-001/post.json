@@ -6,12 +6,12 @@
   "market": "FR (Paris times; caption sends other cities to their mosque)",
   "strategy_tag": "S-mm-fr-F3-ramadan-countdown",
   "strategy_tags": {"hook": "countdown-number", "format": "F3-story-10", "language": "fr", "mode": "utility+demo", "angle": "ramadan-2027-shour-ftour-times"},
-  "status": "RENDERED; REVIEWED 13 Dec 2026 on the 10 slide JPGs (r3 review): slides 2-5 and 7-10 PASS, slides 1 and 6 FAILED (title fragment 'shMish' on the hook; soft teapot) and were re-cropped on the review branch, no text changed. Prayer times re-checked against api.aladhan.com methods 3 and 12 (all match). Do not post until the re-rendered slides 1 and 6 are looked at and pass, and ChatGPT scores it >= 8/10.",
+  "status": "RENDERED; REVIEWED 13 Dec 2026 on the 10 slide JPGs (r3 review): slides 2-5 and 7-10 PASS, slides 1 and 6 FAILED (title fragment 'shMish' on the hook; soft teapot) and were re-cropped on the review branch, no text changed. 13 Dec truth fix: slide 10 sub and caption now carry the sweep's neutral subscription line, so slide 10 must be re-rendered and looked at as well. Prayer times re-checked against api.aladhan.com methods 3 and 12 (all match). Do not post until the re-rendered slides 1 and 6 are looked at and pass, and ChatGPT scores it >= 8/10.",
   "kind": "carousel",
   "slides_dir": "media/mishmish/mm-fr-r11-f3-ramadan-001/",
   "ai_media": false,
   "ai_media_basis": "no generated pixel: live FR App Store screenshots (03, 06, 04, 02) + Pixabay photo 3434857 (Nikon D610, 2018) + Pixabay video 31549 (2020), neither labelled AI-generated on its page (read 12 Dec 2026)",
-  "caption": "Ramadan 2027 commence dans environ 8 semaines : début attendu le lundi 8 février, à confirmer avec le croissant.\nÀ Paris, le ftour tombe à 17h59 le premier jour et vers 18h45 à la fin du mois. Pour le shour, tout dépend du calendrier de ta mosquée : le premier jour, Fajr est à 6h24 avec un calcul à 18° et à 7h00 avec le calcul UOIF (12°). Suis toujours l’horaire de ta mosquée.\nEnregistre ce post et dis-nous en commentaire quel calendrier suit ta mosquée.\nDans MishMish : les horaires de prière pour ton lieu et la méthode de ton choix, une alerte à chaque adhan, tes adhkar avec compteur, le suivi de tes prières et un écran calme pour prier (blocage d’applis sur les appareils compatibles).\nMishMish Pro est un abonnement facultatif, sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
+  "caption": "Ramadan 2027 commence dans environ 8 semaines : début attendu le lundi 8 février, à confirmer avec le croissant.\nÀ Paris, le ftour tombe à 17h59 le premier jour et vers 18h45 à la fin du mois. Pour le shour, tout dépend du calendrier de ta mosquée : le premier jour, Fajr est à 6h24 avec un calcul à 18° et à 7h00 avec le calcul UOIF (12°). Suis toujours l’horaire de ta mosquée.\nEnregistre ce post et dis-nous en commentaire quel calendrier suit ta mosquée.\nDans MishMish : les horaires de prière pour ton lieu et la méthode de ton choix, une alerte à chaque adhan, tes adhkar avec compteur, le suivi de tes prières et un écran calme pour prier (blocage d’applis sur les appareils compatibles).\nMishMish Pro est un abonnement à renouvellement automatique.\nDisponible sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
   "hashtags": ["#ramadan2027", "#ramadan", "#shour", "#ftour", "#musulman"],
   "hashtags_note": "Separate line after the caption (or first comment), so the caption text ends with « Lien de téléchargement dans la bio ».",
   "hook_variants": [
@@ -46,7 +46,7 @@
     "lock": "«Et le blocage d’applis sur les appareils compatibles» = l.9a-9b",
     "location_method": "caption «pour ton lieu et la méthode de ton choix» = l.6a «horaires calculés pour le lieu et la méthode de ton choix»",
     "alert": "caption «une alerte à chaque adhan» = l.3b",
-    "pro": "slide 10 «MishMish Pro : abonnement facultatif»; caption = l.25a",
+    "pro": "slide 10 sub and caption «MishMish Pro est un abonnement à renouvellement automatique.», copied verbatim from the 13 Dec subscription-neutral sweep (kokolabs-dev.github.io@d01376f content/mishmish/mm-fr-r12-f1-pov-002/storyboard3.json end_card.store_line and post.json caption); the earlier optional-subscription wording was removed 13 Dec because KNOWN_ISSUES says the subscription is required for new users on live 1.0.20",
     "free": "no «gratuit» / «free» anywhere",
     "testimonials": "none"
   },

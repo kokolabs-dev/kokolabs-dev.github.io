@@ -5,7 +5,7 @@
   "id": "cs-en-r3-day730-001",
   "lang": "en-US",
   "format": "F2-en video (render3, no AI)",
-  "notes": "Piece 4 of 4 for @cleanstreak.app4, slot Sun 20 Dec. Task prop:cs:content-en-app4-r2-posts:2026-12-13. WRITTEN, NOT YET RENDERED. F2 before/after told as a VIDEO with a concrete-number hook ('Day 1 vs day 730'), so the account gets a format comparison with cs-en-r3-ba-001 (F2 as a 2-slide photo carousel, cs-en-s02, 16 Dec): same before/after idea, different number hook and medium. 730 days = the '2 YEARS' shown on the 1-Streak store screenshot (demo data), so the 'after' is a real labelled demo screen and promises no result. Footage: Pexels 8388280 (the account's series clip, car-001 / ba-001), trims 14.0-16.4, 24.0-26.2 and 30.0-32.0 s, all inside the 0:34 clip; the page describes it as 'while driving', so the review rejects any frame showing a moving road, a readable wheel badge or a face, and swaps the trim start (candidates 6.0, 18.0, 27.0 s). Same hard rules as cs-en-r3-coffee-001: captions <= 8 words and <= 2 lines, each line estimated to fit at 92 px; counter crop C1 exactly 9:16 (900 x 1600 px of 1290 x 2796), push_in 0, header / status bar / bezel / Reset Streak out, band on the ring (2-line caption band = source y 0.395-0.484), 'Demo data' on the app caption; no 'band': 'solid' on this render3, so the header is cropped out. Sound: CC0 pad at start 150 s.",
+  "notes": "Piece 4 of 4 for @cleanstreak.app4, slot Sun 20 Dec. Task prop:cs:content-en-app4-r2-posts:2026-12-13. WRITTEN, NOT YET RENDERED. F2 before/after told as a VIDEO with a concrete-number hook ('Day 1 vs 2 years in'; truth fix 13 Dec, task prop:cs:content-en-app4-day730-fix:2026-12-13, after review prop:cs:review-render-en-app4-r2:2026-12-14 found the ring reads 2 y 10 m 23 d), so the account gets a format comparison with cs-en-r3-ba-001 (F2 as a 2-slide photo carousel, cs-en-s02, 16 Dec): same before/after idea, different number hook and medium. '2 years in' = the '2 YEARS' main counter on the 1-Streak store screenshot (demo data; the ring shows a little more, so the wording says 'in', not an exact day), so the 'after' is a real labelled demo screen and promises no result. Footage: Pexels 8388280 (the account's series clip, car-001 / ba-001), trims 14.0-16.4, 24.0-26.2 and 30.0-32.0 s, all inside the 0:34 clip; the page describes it as 'while driving', so the review rejects any frame showing a moving road, a readable wheel badge or a face, and swaps the trim start (candidates 6.0, 18.0, 27.0 s). Same hard rules as cs-en-r3-coffee-001: captions <= 8 words and <= 2 lines, each line estimated to fit at 92 px; counter crop C1 exactly 9:16 (900 x 1600 px of 1290 x 2796), push_in 0, header / status bar / bezel / Reset Streak out, band on the ring (2-line caption band = source y 0.395-0.484), 'Demo data' on the app caption; no 'band': 'solid' on this render3, so the header is cropped out. Sound: CC0 pad at start 150 s.",
   "_lesson_applied": "Number in the first frame (13 Dec follow lesson); before = the viewer's day-1 situation in the parked car, after = real demo counter, never scenery.",
   "_ai_media": false,
   "assets": {
@@ -37,7 +37,7 @@
       "push_in": 0.05,
       "caption_style": "outline",
       "captions": [
-        { "text": "Day 1 vs day 730", "at": 0.0, "until": 2.4, "pop": "words" }
+        { "text": "Day 1 vs\n2 years in", "at": 0.0, "until": 2.4, "pop": "none" }
       ]
     },
     {
@@ -58,7 +58,7 @@
       "notes": "CROP C1, identical to cs-en-r3-coffee-001 shot 3 (measurements there). The '2' lands at output y ~1260, 'YEARS' ~1478.",
       "caption_style": "band",
       "captions": [
-        { "text": "Day 730: 2 years\nDemo data", "at": 0.0, "until": 2.4 }
+        { "text": "2 years in\nDemo data", "at": 0.0, "until": 2.4 }
       ]
     },
     {
@@ -89,10 +89,10 @@
     "notes": "CC0 1.0; 150 s + 11.6 s is inside the 4:04 file."
   },
   "_sound_m1": "Optional coordinator remix over a licensed Pixabay bed, about -14 LUFS, with a soft tick on each word of the hook.",
-  "post_caption": "Day 1 vs day 730.\nOn day 1 you might be counting the hours. On day 730 the counter says 2 years.\n\nWhich day are you on? Drop the number in the comments.\n\nCleanStreak counts the time since you stopped and marks your milestones. The app screen in this video is an example with demo data from the App Store page.\nSubscription required (App Store), renews automatically unless canceled. Not medical treatment.\n\n#quitsmoking #stopsmoking #day1 #quitsmokingjourney",
+  "post_caption": "Day 1 vs 2 years in.\nOn day 1 you might be counting the hours. Two years in, the counter just says 2 years.\n\nWhich day are you on? Drop the number in the comments.\n\nCleanStreak counts the time since you stopped and marks your milestones. The app screen in this video is an example with demo data from the App Store page.\nSubscription required (App Store), renews automatically unless canceled. Not medical treatment.\n\n#quitsmoking #stopsmoking #day1 #quitsmokingjourney",
   "_strategy": {
     "id": "cs-en-s06",
-    "hook": "before-after concrete number (day 1 vs day 730)",
+    "hook": "before-after concrete number (day 1 vs 2 years in)",
     "format": "F2-en-video-render3",
     "lang": "en-US",
     "mode": "story+demo",
@@ -105,8 +105,8 @@
     "ai_media": false
   },
   "_claims": [
-    { "on_screen": "Day 1 vs day 730 / Day 1: counting hours", "description": "relatable framing of the viewer's own day 1, no app claim; post caption hedged ('might')" },
-    { "on_screen": "Day 730: 2 years / Demo data", "description": "1-Streak screenshot from the live US listing shows '2 YEARS without cigarettes' (demo data); 730 days = 2 x 365" },
+    { "on_screen": "Day 1 vs 2 years in", "description": "relatable framing of the viewer's own day 1, no app claim; post caption hedged ('might'). Second shot 'Day 1: counting hours' unchanged." },
+    { "on_screen": "2 years in", "description": "1-Streak demo screenshot shows '2 YEARS' as the main counter (ring: 2 y 10 m 23 d); '2 years in' = at least 2 years, true for the screen" },
     { "on_screen": "post caption: marks your milestones", "description": "US listing: 'celebrate milestones'" },
     { "on_screen": "Subscription required, auto-renews / App Store / Not medical treatment", "description": "US lookup 13 Dec 2026 (v3.0.8), as in cs-en-r3-coffee-001" }
   ]

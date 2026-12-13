@@ -1,8 +1,8 @@
 {
   "id": "cs-en-r3-day730-001",
-  "status": "written 13 Dec 2026 (prop:cs:content-en-app4-r2-posts:2026-12-13), not rendered, not reviewed, no ChatGPT score yet",
+  "status": "written 13 Dec 2026 (prop:cs:content-en-app4-r2-posts:2026-12-13); render 1 reviewed FIX (prop:cs:review-render-en-app4-r2:2026-12-14); truth fix written 13 Dec (prop:cs:content-en-app4-day730-fix:2026-12-13: hook/band/caption now '2 years in'), not yet re-rendered, no ChatGPT score yet",
   "strategy_tag": "cs-en-s06",
-  "strategy_tags": {"hook": "before-after concrete number (day 1 vs day 730)", "format": "F2 before/after as video", "language": "en-US", "mode": "story+demo", "compare_with": "cs-en-s02 (cs-en-r3-ba-001, F2 2-slide photo carousel, 16 Dec)"},
+  "strategy_tags": {"hook": "before-after concrete number (day 1 vs 2 years in)", "format": "F2 before/after as video", "language": "en-US", "mode": "story+demo", "compare_with": "cs-en-s02 (cs-en-r3-ba-001, F2 2-slide photo carousel, 16 Dec)"},
   "ai_media": false,
   "slot": {
     "proposed_by": "prop:cs:content-en-app4-r2-posts:2026-12-13",
@@ -33,7 +33,7 @@
     }
   ],
   "youtube_shorts": "skip: no CleanStreak channel on record",
-  "caption": "Day 1 vs day 730.\nOn day 1 you might be counting the hours. On day 730 the counter says 2 years.\n\nWhich day are you on? Drop the number in the comments.\n\nCleanStreak counts the time since you stopped and marks your milestones. The app screen in this video is an example with demo data from the App Store page.\nSubscription required (App Store), renews automatically unless canceled. Not medical treatment.",
+  "caption": "Day 1 vs 2 years in.\nOn day 1 you might be counting the hours. Two years in, the counter just says 2 years.\n\nWhich day are you on? Drop the number in the comments.\n\nCleanStreak counts the time since you stopped and marks your milestones. The app screen in this video is an example with demo data from the App Store page.\nSubscription required (App Store), renews automatically unless canceled. Not medical treatment.",
   "hashtags": ["#quitsmoking", "#stopsmoking", "#day1", "#quitsmokingjourney"],
   "_tracking": {
     "account": "tiktok:@cleanstreak.app4",
@@ -47,6 +47,7 @@
   "gates_before_posting": [
     "contact sheet PASS: car frames at 14, 24 and 30 s show hands and a parked interior, no face, no readable wheel badge, no moving road",
     "counter shot: no status bar, bezel, 'Cigarettes' header, Reset Streak or store headline; band on the ring only; '2 YEARS' visible below the band",
+    "re-render after the 13 Dec truth fix: hook 0.3 s cell shows the full 'Day 1 vs / 2 years in'; shot 3 band reads '2 years in / Demo data' and no caption names a day count the ring contradicts",
     "every caption laid out in <= 2 lines in the render3 record",
     "end card 'Subscription required, auto-renews / App Store / Not medical treatment'",
     "sound calm, -14 +/- 2 LUFS (or the -m1 remix)",

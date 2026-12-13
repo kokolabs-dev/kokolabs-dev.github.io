@@ -1,0 +1,111 @@
+{
+  "schema": 3,
+  "kind": "video",
+  "app": "mishmish",
+  "id": "mm-ar-r9-f1-asr-scroll-002",
+  "lang": "ar",
+  "format": "F1 POV moment + app payoff, app screens only",
+  "arabic_font": "sans",
+  "band": "solid",
+  "notes": "Created 13 Dec by prop:mm:ar-slots-15-16dec-solid-band-and-r9-screen-recut:2026-12-13 as a screen-only variant of mm-ar-r9-f1-asr-scroll-001 (held: Pixabay 6945 lacks a no-logos attestation). The original is NOT edited or unheld here. Same idea and voice: the Asr 'just one minute' POV moment, then MishMish as the answer, Modern Standard Arabic. ONLY live ar App Store screenshots of 1.0.20 (itunes lookup id 6788795610 country=sa lang=ar, read 13 Dec 2026) with crops proven clean in prop:mm:fix-render-r13-line-wave2:2026-12-13: shot 1 ar 01 prayer list [0.444,0.487,0.81,0.787] (one-line captions only, push_in 0; the Asr row is in frame, the demo times are not), shot 2 ar 02 focus cat [0.39,0.43,0.597,0.60], shot 3 ar 02 lower [0.215,0.432,0.795,0.908], shot 4 ar 03 room [0.246,0.398,0.766,0.823]. No ar 06 insights, no stock footage, no AI media. Every caption <= 8 words and <= 2 lines. App blocking appears only on the end card url_line, with «على الأجهزة المتوافقة». 12.4 s: 10.0 s of shots + 2.4 s end card. Posting gate unchanged from -001: NOT to be posted without the coordinator's -m1 SFX remix (cues in _sfx_cues) and a ChatGPT pre-posting score >= 8/10. REVIEW CHECK: shot 1 opens on the prayer list, not on a hand scrolling (no stock allowed); judge whether the hook still lands.",
+  "assets": {
+    "app_prayers_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/36/87/82/3687829c-573e-473e-b407-1eaafa1f1d59/MM-baseline-ar-iphone-01-prayer-times.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    },
+    "app_focus_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/79/fe/70/79fe70a7-4f31-0641-1065-d433c7286db4/MM-baseline-ar-iphone-02-focus.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    },
+    "app_companion_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/99/bf/7d99bfa8-bcd9-f3e7-3704-9fe10598ffb7/MM-baseline-ar-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    }
+  },
+  "shots": [
+    {
+      "asset": "app_prayers_ar",
+      "crop": [0.444, 0.487, 0.81, 0.787],
+      "duration": 2.4,
+      "push_in": 0,
+      "caption_style": "band",
+      "captions": [
+        {"text": "أذّن العصر", "at": 0.0, "until": 1.0},
+        {"text": "وأنا، دقيقة واحدة فقط", "at": 1.0, "until": 2.4}
+      ]
+    },
+    {
+      "asset": "app_focus_ar",
+      "crop": [0.39, 0.43, 0.597, 0.60],
+      "duration": 2.0,
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        {"text": "وبعد ساعة، ما زلت أتصفّح", "at": 0.0, "until": 2.0}
+      ]
+    },
+    {
+      "asset": "app_focus_ar",
+      "crop": [0.215, 0.432, 0.795, 0.908],
+      "duration": 3.2,
+      "push_in": 0.04,
+      "caption_style": "band",
+      "captions": [
+        {"text": "مشمش يعرض شاشة تركيز وقت الصلاة", "at": 0.0, "until": 3.2}
+      ]
+    },
+    {
+      "asset": "app_companion_ar",
+      "crop": [0.246, 0.398, 0.766, 0.823],
+      "duration": 2.4,
+      "push_in": 0.04,
+      "caption_style": "band",
+      "captions": [
+        {"text": "وقطّ صغير يرافقك كل يوم", "at": 0.0, "until": 2.4}
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "مشمش",
+    "store_line": "مشمش برو اشتراك يتجدد تلقائيًا.\nآب ستور وجوجل بلاي",
+    "url_line": "قفل التطبيقات على الأجهزة المتوافقة",
+    "duration": 2.4
+  },
+  "sound": {
+    "source": "pixabay",
+    "url": "https://cdn.pixabay.com/download/audio/2024/05/31/audio_dfcc64f061.mp3?filename=andrewfai-vocal-mmms-213611.mp3",
+    "page_url": "https://pixabay.com/music/vocal-vocal-mmms-213611/",
+    "licence_url": "https://pixabay.com/service/license-summary/",
+    "title": "Vocal Mmms",
+    "author": "andrewfai",
+    "start": 5.0
+  },
+  "_sfx_cues": [
+    {"t": 0.0, "sfx": "notification ping (adhan alert feel)"},
+    {"t": 1.0, "sfx": "UI tap"},
+    {"t": 2.4, "sfx": "whoosh"},
+    {"t": 4.4, "sfx": "soft chime"},
+    {"t": 7.6, "sfx": "cat meow"},
+    {"t": 10.0, "sfx": "success chime"}
+  ],
+  "post_caption": "«دقيقة واحدة»… وتأخرت صلاة العصر ساعة؟ أي صلاة تتأخر عندكم أكثر؟\nمشمش يعرض شاشة تركيز عند دخول وقت الصلاة، ويمكنه قفل التطبيقات التي تختارونها على الأجهزة المتوافقة. مشمش على آب ستور وجوجل بلاي. مشمش Pro اشتراك يتجدد تلقائيًا. رابط التحميل في البايو.",
+  "_tracking": {
+    "post_id": "mm-r9-asr02",
+    "strategy_id": "S-mm-ar-F1-pov-asr-scroll-msa-screens",
+    "strategy_tags": {"hook": "pov-own-moment", "format": "F1-video", "language": "ar-msa", "angle": "story+demo-payoff", "prayer": "asr", "media": "app-screens-only"},
+    "tiktok": {"account": "@mishmish548", "scheduled_utc": "2026-12-16T16:30:00Z"},
+    "instagram_reels": {"account": "@mishmishprayer", "scheduled_utc": "2026-12-16T17:00:00Z"},
+    "youtube_shorts": "no MishMish channel",
+    "appstore_tiktok": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=tiktok-mm-r9-asr02&mt=8",
+    "appstore_instagram": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=ig-mm-r9-asr02&mt=8",
+    "play_tiktok": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dtiktok%26utm_medium%3Dsocial%26utm_campaign%3Dmm-r9-asr02",
+    "play_instagram": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dmm-r9-asr02",
+    "slot_rule": "If the coordinator unholds mm-ar-r9-f1-asr-scroll-001 on 14 Dec, this -002 variant moves to the next empty Arabic slot instead of doubling up."
+  }
+}

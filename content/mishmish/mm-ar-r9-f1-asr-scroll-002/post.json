@@ -1,0 +1,42 @@
+{
+  "id": "mm-ar-r9-f1-asr-scroll-002",
+  "post_id": "mm-r9-asr02",
+  "variant_of": "mm-ar-r9-f1-asr-scroll-001",
+  "app": "mishmish",
+  "lang": "ar",
+  "market": "SA",
+  "strategy": "S-mm-ar-F1-pov-asr-scroll-msa-screens",
+  "strategy_tags": {"hook": "pov-own-moment", "format": "F1-video", "language": "ar-msa", "angle": "story+demo-payoff", "prayer": "asr", "media": "app-screens-only"},
+  "status": "WRITTEN, NOT YET RENDERED (13 Dec). Do not post or schedule until render3 has produced the MP4, the contact-sheet review writes PASS under content/REVIEW-RULE.md, the coordinator's -m1 SFX remix exists and ChatGPT scores it >= 8/10.",
+  "kind": "video",
+  "video": "media/mishmish/mm-ar-r9-f1-asr-scroll-002.mp4",
+  "poster": "media/mishmish/mm-ar-r9-f1-asr-scroll-002.jpg",
+  "ai_media": false,
+  "ai_media_basis": "every shot is a live App Store screenshot of MishMish 1.0.20 (ar, demo data); no stock footage; sound is Pixabay 'Vocal Mmms' (andrewfai)",
+  "posts": [
+    {"platform": "tiktok", "account": "tiktok:@mishmish548", "scheduled_utc": "2026-12-16T16:30:00Z"},
+    {"platform": "instagram_reels", "account": "instagram:@mishmishprayer", "scheduled_utc": "2026-12-16T17:00:00Z"}
+  ],
+  "fallback_utc": "Thu 17 Dec 2026, same times",
+  "slot_note": "Slots copied from mm-ar-r9-f1-asr-scroll-001. If the coordinator unholds the original on 14 Dec, this -002 variant moves to the next empty Arabic slot instead of doubling up (never both in one slot, never both on the same day). Instagram handle copied as-is from the original (@mishmishprayer); other Arabic pieces use @mishmish.app.team, so the coordinator should confirm the handle before posting.",
+  "caption": "«دقيقة واحدة»… وتأخرت صلاة العصر ساعة؟ أي صلاة تتأخر عندكم أكثر؟\nمشمش يعرض شاشة تركيز عند دخول وقت الصلاة، ويمكنه قفل التطبيقات التي تختارونها على الأجهزة المتوافقة. مشمش على آب ستور وجوجل بلاي. مشمش Pro اشتراك يتجدد تلقائيًا. رابط التحميل في البايو.",
+  "hashtags": ["#صلاة_العصر", "#الصلاة", "#مشمش", "#إدمان_الهاتف", "#تطبيقات_إسلامية", "#salat"],
+  "sound": "Pixabay: Vocal Mmms (andrewfai), from 5.0 s, Pixabay Content License; post with the rendered (-m1 remixed) audio, no platform library music",
+  "tracking": {
+    "tiktok": {
+      "ct": "tiktok-mm-r9-asr02",
+      "app_store": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=tiktok-mm-r9-asr02&mt=8",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dtiktok%26utm_medium%3Dsocial%26utm_campaign%3Dmm-r9-asr02"
+    },
+    "instagram": {
+      "ct": "ig-mm-r9-asr02",
+      "app_store": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=ig-mm-r9-asr02&mt=8",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dmm-r9-asr02"
+    },
+    "note": "MM_PT_PLACEHOLDER = App Store provider token, not in data/; until it is set, Apple does not count ct=."
+  },
+  "decision_rule": {
+    "expand": "TikTok > ~300 views at 48 h with average watch time > 2.5 s: the POV moment works even without stock footage; make Maghrib and Isha screen-only versions",
+    "revise": "at the ~73-view demo floor: the hand-scroll first frame may matter; compare with -001 if it is unheld and posted later"
+  }
+}

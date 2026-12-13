@@ -1,0 +1,36 @@
+{
+  "id": "cs-ar-r5-f2-newyear-001",
+  "strategy_tag": "cs-s28",
+  "strategy_tags": {"hook": "fresh-start date (new year) + pledge comment prompt", "trigger": "new year / fresh start", "format": "F2 before-after TikTok photo", "language": "ar-SA (plain Gulf, MSA-light)", "mode": "demo payoff (counter)"},
+  "ai_media": false,
+  "status": "WRITTEN, NOT YET RENDERED (cs:marketing:2026-12-13-h12; committed by prop:cs:content-r5-commit-render:2026-12-13). Do not post until both slides pass review and ChatGPT scores >= 8/10.",
+  "slot": {
+    "proposed_by": "cs:marketing:2026-12-13-h12",
+    "status": "PROPOSAL: no CleanStreak post.json on the base holds 26 Dec. Check Zernio before queuing. Valid only 26-30 Dec; after 30 Dec the date hook is stale: drop it."
+  },
+  "posts": [
+    {
+      "channel": "tiktok_photo",
+      "account": "@cleanstreak8",
+      "scheduled_for": "2026-12-26T18:00:00Z",
+      "local_time": "Sat 26 Dec 21:00 Riyadh / 19:00 Brussels",
+      "music": "add a calm instrumental bed from the TikTok commercial library at posting (photo mode has no rendered sound)",
+      "tracking_link": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-ar-r5-newyear&mt=8",
+      "disclosure": "TikTok commercial content on"
+    }
+  ],
+  "instagram": "not posted: carousels got 0-7 views on IG (11 Dec rule)",
+  "youtube_shorts": "skip",
+  "caption": "لا تنتظر ليلة رأس السنة. ابدأ العدّ الليلة، وتدخل ٢٠٢٧ وعندك أيام محسوبة.\n\nCleanStreak يحسب لك الأيام من يوم وقفت. الشاشة من صفحة التطبيق ببيانات تجريبية. يتطلّب اشتراكًا على آب ستور، وليس علاجًا طبيًا.\n\nبتبدأ معنا؟ اكتب «معك» بالتعليقات.",
+  "hashtags": ["#ترك_التدخين", "#الإقلاع_عن_التدخين", "#بدون_دخان", "#السعودية", "#رأس_السنة"],
+  "hook_variants": ["B: «٢٠٢٧ بدون دخان؟ / لا تنتظر ليلة رأس السنة»", "C: «باقي أيام على ٢٠٢٧ / ابدأ قبلها»"],
+  "follow_through": "Reply to the first comments within 24 h (short, plain, no medical advice). Never quote a commenter by name in later posts without permission.",
+  "tracking_note": "pt provider token missing: ct is not counted until it is appended.",
+  "readout": "TikTok at 48 h (28 Dec 18:00Z) vs cs-ar-r4-f3-money2027-001 (21 Dec) and cs-ar-r4-f2-count-001 (23 Dec) on views, completion, comments and follows. Keep the pledge prompt if it gets >= 3 «معك» comments or 1 follow; otherwise the comment prompt is not the lever: test the hook type instead.",
+  "gates_before_posting": [
+    "render3 renders it (status rendered)",
+    "contact sheet PASS on both slides (slide 1: no sign/logo/face at 14.0 s, «٢٠٢٧» in Arabic-Indic digits, «» guillemets drawn, no tofu; slide 2 same crop and band height as count-001 slide 2, counter digits visible, 'CleanStreak' alone on its line)",
+    "ChatGPT pre-posting score >= 8/10",
+    "caption has no free/مجان (checked 13 Dec against render3.py FORBIDDEN)"
+  ]
+}

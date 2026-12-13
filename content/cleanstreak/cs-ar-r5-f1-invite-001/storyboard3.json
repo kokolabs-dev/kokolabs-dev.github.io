@@ -1,0 +1,140 @@
+{
+  "schema": 3,
+  "kind": "video",
+  "app": "cleanstreak",
+  "id": "cs-ar-r5-f1-invite-001",
+  "lang": "ar-SA",
+  "format": "F1",
+  "arabic_font": "sans",
+  "notes": "Written 13 Dec 2026 (cs:marketing:2026-12-13-h12). New trigger not used before on @cleanstreak8: an in-person social invite (friends at the istiraha, everyone smokes there). Situation + unresolved decision in second 1 (lesson of 014-m1 and 026-m2), real app screen by 3.0 s, comment question at the end. App crops and band styles copied from cs-ar-r4-f1-decision-001 (counter 2-line band, workbook 2-line band = 024 PASS). city_night (Pixabay 3134) has only been rendered as stills (frames 2/5/8/11/14 s passed); here it runs as video in windows that contain those frames. Sound is a placeholder; the coordinator publishes an -m1 remix. Not rendered, not reviewed.",
+  "_strategy": {
+    "id": "cs-s27",
+    "hook_type": "social trigger in person (istiraha invite) + unresolved decision in second 1, payoff by 3.0 s",
+    "trigger": "friends / gathering",
+    "format": "F1 video",
+    "language": "ar-SA (plain Gulf, MSA-light)",
+    "mode": "demo payoff (counter, workbook) + comment question",
+    "compare_with": [
+      "cs-s21 cs-ar-r3-026-m2 (social trigger by text message, 14 Dec)",
+      "cs-s24 cs-ar-r4-f1-decision-001 (alone at night decision, 22 Dec)",
+      "cs-s09 cs-ar-r3-014-m1 (weekend struggle question, 262 views)"
+    ]
+  },
+  "_review_focus": [
+    "Hook cell (0.3 s): only the hook text over the night city; no readable sign, logo or face in any city_night frame used as video (it was only checked as stills).",
+    "Counter shot: the 2-line band does not cover the ring digits and slices no UI label.",
+    "Workbook shot: band not over the exercise title (as in 024).",
+    "End card names the subscription (اشتراك) and «ليس علاجًا طبيًا»."
+  ],
+  "_sound_m1": {
+    "source": "pixabay",
+    "licence_url": "https://pixabay.com/service/license-summary/",
+    "notes": "Coordinator remix: a calm licensed Pixabay instrumental bed not used on the previous two CleanStreak videos, one soft whoosh into shot 3, target -14 LUFS."
+  },
+  "_tracking": {
+    "tiktok": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-ar-r5-invite&mt=8",
+    "instagram": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=ig-cs-ar-r5-invite&mt=8"
+  },
+  "assets": {
+    "city_night": {
+      "type": "video",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2016/05/12/3134-166335905_large.mp4",
+      "page_url": "https://pixabay.com/videos/city-night-cityscape-skyline-3134/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "title": "Nighttime cityscape with illuminated skyscrapers",
+      "author": "Life-Of-Vids"
+    },
+    "counter": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/ab/95/8dab9504-1169-fe51-2893-7a893eee8051/2026-11-16-ar-SA-01-progress.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "title": "CleanStreak ar-SA App Store screenshot 01 (progress counter, demo data)",
+      "author": "CleanStreak"
+    },
+    "workbook": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/b0/9a/38b09a9b-ad45-e893-c816-a35dfda84a50/2026-11-16-ar-SA-07-daily-workbook.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "title": "CleanStreak ar-SA App Store screenshot 07 (daily exercises, demo data)",
+      "author": "CleanStreak"
+    }
+  },
+  "shots": [
+    {
+      "asset": "city_night",
+      "start": 1.4,
+      "duration": 1.8,
+      "push_in": 0.06,
+      "caption_style": "outline",
+      "captions": [
+        { "text": "الشباب يقولون تعال الاستراحة\nوالكل هناك يدخّن", "at": 0.0, "until": 1.8 }
+      ]
+    },
+    {
+      "asset": "city_night",
+      "start": 7.6,
+      "duration": 1.2,
+      "push_in": 0.04,
+      "caption_style": "outline",
+      "captions": [
+        { "text": "تروح ولا تعتذر؟", "at": 0.0, "until": 1.2, "pop": "words" }
+      ]
+    },
+    {
+      "asset": "counter",
+      "duration": 2.4,
+      "crop": [0.035, 0.131, 0.965, 0.892],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        { "text": "إذا رحت، خذ عدّادك معك\nبيانات تجريبية", "at": 0.0, "until": 2.4 }
+      ]
+    },
+    {
+      "asset": "workbook",
+      "duration": 2.4,
+      "crop": [0.041, 0.0, 1.0, 0.7845],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        { "text": "وإذا ضاقت، افتح تمرين اليوم\nبيانات تجريبية", "at": 0.0, "until": 2.4 }
+      ]
+    },
+    {
+      "asset": "city_night",
+      "start": 10.6,
+      "duration": 1.6,
+      "push_in": 0.04,
+      "caption_style": "outline",
+      "captions": [
+        { "text": "وأنت، وش تسوي؟\nاكتبها بالتعليقات", "at": 0.0, "until": 1.6 }
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "CleanStreak",
+    "store_line": "يتطلّب اشتراكًا على آب ستور",
+    "url_line": "ليس علاجًا طبيًا",
+    "duration": 2.2
+  },
+  "sound": {
+    "source": "wikimedia-cc0",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/John_Bartmann_-_bee-hive-pad-master_%28audio%29.ogg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:John_Bartmann_-_bee-hive-pad-master_(audio).ogg",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "title": "bee-hive-pad-master (100 Ambient Atmospheric Soundtracks, Straylight Drones Collection)",
+    "author": "John Bartmann",
+    "start": 60.0,
+    "notes": "Render placeholder only (60.0-71.6 s of the file). Publish the coordinator's -m1 remix."
+  },
+  "post_caption": "الشباب يقولون تعال الاستراحة، والكل هناك يدخّن.\nتروح ولا تعتذر؟\n\nإذا رحت، خلّ عدّادك قريب منك. CleanStreak يحسب لك الأيام من يوم وقفت، وفيه تمرين يومي لما تضيق عليك.\n\nالشاشات من صفحة التطبيق ببيانات تجريبية. يتطلّب اشتراكًا على آب ستور، وليس علاجًا طبيًا.\n\nوأنت، وش تسوي؟ اكتبها بالتعليقات.\n\n#ترك_التدخين #الإقلاع_عن_التدخين #بدون_دخان #السعودية",
+  "_claims": [
+    { "on_screen": "الشباب يقولون تعال الاستراحة / والكل هناك يدخّن / تروح ولا تعتذر؟", "basis": "A question about the viewer's situation; no app claim, no outcome promised." },
+    { "on_screen": "إذا رحت، خذ عدّادك معك", "basis": "Live 3.0.8 ar-SA description: tracks time since quitting (screenshot 01, demo data)." },
+    { "on_screen": "وإذا ضاقت، افتح تمرين اليوم", "basis": "Live 3.0.8 ar-SA description: daily exercises (screenshot 07); covered by the subscription line." }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schema": 3,
+  "kind": "carousel",
+  "variant": "before-after",
+  "app": "cleanstreak",
+  "id": "cs-ar-r5-f2-newyear-001",
+  "lang": "ar-SA",
+  "format": "F2",
+  "arabic_font": "sans",
+  "notes": "Written 13 Dec 2026 (cs:marketing:2026-12-13-h12). Fresh-start date hook 6 days before 2027: don't wait for New Year's night, start counting tonight. Pledge-style comment prompt (type «معك») aimed at comments and follows (CS has 1 follow in total). TikTok photo only (IG carousels get 0-7 views). Slide 1 uses city_night frame 14.0 s (already passed as a still in stills-017); slide 2 copies cs-ar-r4-f2-count-001 slide 2 (counter crop, band, sub). Third TikTok carousel of the 21-27 Dec week after money2027 (21 Dec) and count-001 (23 Dec). Not rendered, not reviewed.",
+  "_strategy": {
+    "id": "cs-s28",
+    "hook_type": "fresh-start date (new year) + pledge comment prompt",
+    "trigger": "new year / fresh start",
+    "format": "F2 TikTok photo (2 slides)",
+    "language": "ar-SA (plain Gulf, MSA-light)",
+    "mode": "demo payoff (counter)",
+    "compare_with": [
+      "cs-s23 cs-ar-r4-f3-money2027-001 (new-year money angle, 21 Dec)",
+      "cs-s25 cs-ar-r4-f2-count-001 (F2 before/after, 23 Dec)",
+      "cs-s10 cs-ar-r3-ba-015 (F2, best TT completion 9%)"
+    ]
+  },
+  "_review_focus": [
+    "Slide 1: no readable sign, logo or face in frame 14.0 s; the title reads at grid-cover size; «٢٠٢٧» in Arabic-Indic digits.",
+    "Slide 2: same crop and band height as count-001 slide 2; counter digits visible; no missing-glyph boxes."
+  ],
+  "_tracking": {
+    "tiktok": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-ar-r5-newyear&mt=8",
+    "note": "TikTok photo only; no Instagram carousel"
+  },
+  "assets": {
+    "city_night": {
+      "type": "video",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2016/05/12/3134-166335905_large.mp4",
+      "page_url": "https://pixabay.com/videos/city-night-cityscape-skyline-3134/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "title": "Nighttime cityscape with illuminated skyscrapers",
+      "author": "Life-Of-Vids"
+    },
+    "counter": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/ab/95/8dab9504-1169-fe51-2893-7a893eee8051/2026-11-16-ar-SA-01-progress.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "title": "CleanStreak ar-SA App Store screenshot 01 (progress counter, demo data)",
+      "author": "CleanStreak"
+    }
+  },
+  "slides": [
+    {
+      "asset": "city_night",
+      "at": 14.0,
+      "caption_style": "outline",
+      "text": "لا تنتظر ٢٠٢٧\nابدأ العدّ الليلة",
+      "sub": "بتبدأ معنا؟ اكتب «معك» بالتعليقات"
+    },
+    {
+      "asset": "counter",
+      "crop": [0.035, 0.131, 0.965, 0.892],
+      "caption_style": "band",
+      "text": "وتدخل السنة الجديدة وعدّادك شغّال",
+      "sub": "CleanStreak\nبيانات تجريبية، يتطلّب اشتراكًا"
+    }
+  ],
+  "post_caption": "لا تنتظر ليلة رأس السنة. ابدأ العدّ الليلة، وتدخل ٢٠٢٧ وعندك أيام محسوبة.\n\nCleanStreak يحسب لك الأيام من يوم وقفت. الشاشة من صفحة التطبيق ببيانات تجريبية. يتطلّب اشتراكًا على آب ستور، وليس علاجًا طبيًا.\n\nبتبدأ معنا؟ اكتب «معك» بالتعليقات.\n\n#ترك_التدخين #الإقلاع_عن_التدخين #بدون_دخان #السعودية #رأس_السنة",
+  "_claims": [
+    { "on_screen": "لا تنتظر ٢٠٢٧ / ابدأ العدّ الليلة", "basis": "An invitation; no outcome or health claim. Posted 26 Dec, so 2027 is 6 days away." },
+    { "on_screen": "وتدخل السنة الجديدة وعدّادك شغّال", "basis": "Live 3.0.8 ar-SA description: tracks time since quitting (screenshot 01, demo data). No specific day count is promised." }
+  ]
+}

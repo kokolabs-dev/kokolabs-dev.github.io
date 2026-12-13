@@ -1,0 +1,60 @@
+{
+  "schema": 3,
+  "kind": "carousel",
+  "variant": "story",
+  "app": "mishmish",
+  "id": "mm-ar-r12-f3-adhan-iqama-001",
+  "lang": "ar",
+  "format": "F3 story carousel, adhan to iqama",
+  "arabic_font": "sans",
+  "band": "solid",
+  "notes": "prop:mm:content-ar-r12-posts:2026-12-13. TikTok photo mode ONLY (IG carousels got 1-7 views). Save-worthy list: seven small things to do in the minutes between the adhan and the iqama, MSA-light. Slide 1 hook question, slide 2 second hook, slides 3-9 seven habits, slide 10 app + subscription line. Religious lines are general practice: repeating after the muezzin, the dua after the adhan, wudu, two rak'as between the adhan and iqama for whoever wishes (hadith 'between every two adhans is a prayer ... for whoever wishes', al-Bukhari 624 / Muslim 838), dua between adhan and iqama (Abu Dawud 521, at-Tirmidhi 212). Native read requested in CHATGPT_REQUEST.md. App lines map to the live ar 1.0.20 listing (adhkar with counter, focus screen, cat companion). No prayer time printed anywhere. ONLY live ar App Store screenshots of 1.0.20 (itunes lookup id 6788795610 country=sa lang=ar, read 13 Dec 2026), each crop copied unchanged from mm-ar-r9-f3-5adhans-002 (wave2 crops + the 15-16 Dec requeue fixes, pieces the brief names as PASS), with that piece's text rules: ar 01 prayer list [0.444,0.487,0.81,0.787] one-line text, no sub (slide 2 'سبع عادات' is shorter than the rendered one-line 'أذاناتي الخمسة'); ar 02 focus cat [0.39,0.43,0.597,0.60] text only; ar 03 room [0.246,0.398,0.766,0.823] text only, and text + sub only on the last slide exactly like 5adhans-002 slide 10; ar 04 adhkar counter [0.356,0.721,0.6,0.921] at most 2 lines, no sub. The 02 lower crop is NOT used: it shows the in-app 'اكتشف Pro' link (Latin letters; this task forbids Latin on screen). Punctuation: Arabic comma, ؟ and '.' only. No r11 crop exists on this checkout. REVIEW CHECKS: (1) slide 2: one line, band clear of «الفجر»; (2) slides 5 and 9: the heading «أتممت هذا الذكر» under the band, counter visible below; (3) slides 1, 4, 8: cat crop upscaled ~4x, judge softness; the cat visible below the band; (4) slide 2: the 01 crop shows prayer names and status, no clock or prayer-time digits; (5) no Latin letters, status bar, store headline or bezel on any slide. Gate before posting: render + contact-sheet PASS + ChatGPT pre-posting score >= 8/10. ai_media false.",
+  "assets": {
+    "app_prayers_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/36/87/82/3687829c-573e-473e-b407-1eaafa1f1d59/MM-baseline-ar-iphone-01-prayer-times.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    },
+    "app_focus_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/79/fe/70/79fe70a7-4f31-0641-1065-d433c7286db4/MM-baseline-ar-iphone-02-focus.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    },
+    "app_companion_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/99/bf/7d99bfa8-bcd9-f3e7-3704-9fe10598ffb7/MM-baseline-ar-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    },
+    "app_adhkar_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7f/6d/f2/7f6df2ef-597f-4522-a370-9e760ab699f9/MM-baseline-ar-iphone-04-adhkar.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    }
+  },
+  "slides": [
+    {"asset": "app_focus_ar", "crop": [0.39, 0.43, 0.597, 0.60], "text": "ماذا تفعل بين الأذان والإقامة؟"},
+    {"asset": "app_prayers_ar", "crop": [0.444, 0.487, 0.81, 0.787], "text": "سبع عادات", "notes": "ar 01: one-line text only, no sub"},
+    {"asset": "app_companion_ar", "crop": [0.246, 0.398, 0.766, 0.823], "text": "١. ردّد مع المؤذّن"},
+    {"asset": "app_focus_ar", "crop": [0.39, 0.43, 0.597, 0.60], "text": "٢. ضع الجوال جانبًا"},
+    {"asset": "app_adhkar_ar", "crop": [0.356, 0.721, 0.6, 0.921], "text": "٣. الدعاء بعد الأذان", "notes": "ar 04: at most 2 lines, no sub"},
+    {"asset": "app_companion_ar", "crop": [0.246, 0.398, 0.766, 0.823], "text": "٤. توضّأ على مهل"},
+    {"asset": "app_companion_ar", "crop": [0.246, 0.398, 0.766, 0.823], "text": "٥. صلِّ ركعتين لمن شاء"},
+    {"asset": "app_focus_ar", "crop": [0.39, 0.43, 0.597, 0.60], "text": "٦. ادعُ بين الأذان والإقامة"},
+    {"asset": "app_adhkar_ar", "crop": [0.356, 0.721, 0.6, 0.921], "text": "٧. سبّح بالعدّاد حتى الإقامة", "notes": "ar 04: at most 2 lines, no sub"},
+    {"asset": "app_companion_ar", "crop": [0.246, 0.398, 0.766, 0.823], "text": "ومشمش يرافق صلواتك", "sub": "مشمش برو اشتراك يتجدد تلقائيًا."}
+  ],
+  "post_caption": "بين الأذان والإقامة دقائق قليلة، وكثيرًا ما تضيع في الجوال.\nسبع عادات صغيرة لهذه الدقائق: ردّد مع المؤذّن، ضع الجوال جانبًا، ادعُ بالدعاء بعد الأذان، توضّأ على مهل، صلِّ ركعتين لمن شاء، ادعُ بين الأذان والإقامة، وسبّح بالعدّاد حتى تُقام الصلاة.\nاحفظ المنشور وارجع إليه.\nفي مشمش: أذكار مع عدّاد، وشاشة هادئة وقت الصلاة، وقطّ يرافقك. مشمش على آب ستور وجوجل بلاي. مشمش Pro اشتراك يتجدد تلقائيًا.\nأيّ عادة منها تبدأ بها اليوم؟\n#الأذان #الإقامة #الصلاة #أذكار #مشمش",
+  "_tracking": {
+    "post_id": "mm-r12-iqama01",
+    "strategy": "S-mm-ar-F3-adhan-iqama-7habits-msa",
+    "strategy_tags": {"hook": "question+list", "format": "F3-story-10", "language": "ar-MSA", "mode": "utility+demo", "angle": "minutes-between-adhan-and-iqama", "prayer": "all-unnamed", "footage": "app-screens-only"},
+    "account": {"tiktok": "@mishmish548 (photo mode)", "instagram": "none: carousels die on IG (1-7 views)"},
+    "slot_utc": {"tiktok_photo": "2026-12-22T10:30:00Z"},
+    "ai_media": false,
+    "gate": "render + contact-sheet PASS + ChatGPT pre-posting score >= 8/10"
+  }
+}

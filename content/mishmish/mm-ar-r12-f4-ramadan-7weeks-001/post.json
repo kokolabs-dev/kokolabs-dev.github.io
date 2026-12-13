@@ -1,0 +1,50 @@
+{
+  "id": "mm-ar-r12-f4-ramadan-7weeks-001",
+  "post_id": "mm-r12-ramadan7w01",
+  "app": "mishmish",
+  "lang": "ar",
+  "market": "SA",
+  "strategy": "S-mm-ar-F4-ramadan-countdown-video-msa",
+  "strategy_tags": {"hook": "countdown-number", "format": "F4-text-hook+demo", "language": "ar-msa", "mode": "seasonal+demo", "angle": "ramadan-prep-7-weeks", "prayer": "all-unnamed", "footage": "app-screens-only"},
+  "status": "WRITTEN, NOT RENDERED, NOT REVIEWED (13 Dec). Do not post or schedule until render3 has produced the MP4, the contact-sheet review writes PASS under content/REVIEW-RULE.md (checks 1-5 in storyboard notes), the coordinator's -m1 SFX remix exists and ChatGPT scores it >= 8/10. EXPIRES: post only between 21 and 24 Dec 2026; from 25 Dec the 'about seven weeks' hook is no longer true: drop the piece instead of moving it.",
+  "kind": "video",
+  "video": "media/mishmish/mm-ar-r12-f4-ramadan-7weeks-001.mp4",
+  "poster": "media/mishmish/mm-ar-r12-f4-ramadan-7weeks-001.jpg",
+  "duration_s": 12.4,
+  "ai_media": false,
+  "ai_media_basis": "live ar App Store screenshots of 1.0.20 (03, 04, 06, 02) only; sound Pixabay 'Nasheed Islamic Background' (SufiSama99)",
+  "posts": [
+    {"platform": "tiktok", "account": "tiktok:@mishmish548", "scheduled_utc": "2026-12-22T16:30:00Z"},
+    {"platform": "instagram_reels", "account": "instagram:@mishmishprayer", "scheduled_utc": "2026-12-22T17:00:00Z"}
+  ],
+  "not_posted_on": {"youtube_shorts": "no MishMish channel"},
+  "fallback_utc": "only a free Arabic slot on or before Thu 24 Dec 2026; otherwise drop",
+  "valid_until_utc": "2026-12-24T23:59:00Z",
+  "caption": "رمضان بعد سبعة أسابيع تقريبًا، والموعد يتأكد برؤية الهلال.\nنبدأ الاستعداد من الآن بخطوات صغيرة: أذكار الصباح والمساء، وصلوات في وقتها نراجعها كل أسبوع.\nفي مشمش: أذكار مع عدّاد، وسجلّ لصلواتك في التقويم، وشاشة هادئة وقت الصلاة مع قفل التطبيقات التي تختارها على الأجهزة المدعومة.\nمشمش على آب ستور وجوجل بلاي. مشمش Pro اشتراك يتجدد تلقائيًا.\nبماذا بدأت استعدادك لرمضان؟",
+  "hashtags": ["#رمضان", "#استعداد_لرمضان", "#الصلاة", "#أذكار", "#مشمش"],
+  "sound": "Pixabay: Nasheed Islamic Background (SufiSama99), from 120.0 s, page https://pixabay.com/music/ambient-nasheed-islamic-background-133345/, licence https://pixabay.com/service/license-summary/ (start 180.0 already rendered in mm-ar-r4-f2v-log-001, so the track is long enough)",
+  "truth_check": {
+    "date": "22 Dec 2026 -> expected 8 Feb 2027 = 48 days = 6.9 weeks; only 'about seven weeks' and moon sighting are said; no exact date",
+    "features": "only 1.0.20 features (adhkar + counter, prayer log + calendar, focus screen, cat); no Ramadan feature of 1.0.21",
+    "lock": "post caption only, «التطبيقات التي تختارها على الأجهزة المدعومة»",
+    "pro": "end card «مشمش برو اشتراك يتجدد تلقائيًا.», caption «مشمش Pro اشتراك يتجدد تلقائيًا.»; no free / optional / مجان / اختياري",
+    "prayer_times": "none printed or claimed",
+    "testimonials": "none"
+  },
+  "tracking": {
+    "tiktok": {
+      "app_store": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=tiktok-mm-ar-r12-f4-ramadan-7weeks-001&mt=8",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dtiktok%26utm_medium%3Dsocial%26utm_campaign%3Dmm-ar-r12-f4-ramadan-7weeks-001"
+    },
+    "instagram": {
+      "app_store": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=ig-mm-ar-r12-f4-ramadan-7weeks-001&mt=8",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dmm-ar-r12-f4-ramadan-7weeks-001"
+    },
+    "note": "r9/r10 link convention; links in bio / pinned comment"
+  },
+  "decision_rule": {
+    "readout": "TikTok at 7 days (29 Dec), IG at 24 h (23 Dec 17:00Z); compare with mm-ar-r8-f3-ramadan-8weeks-001 (carousel, same countdown hook)",
+    "expand": "video beats the carousel on views or follows: weekly Ramadan countdown video (6 weeks on ~29 Dec, 5 weeks on ~5 Jan) with one new habit each",
+    "stop": "both countdown pieces <= ~70 views: drop the countdown hook, keep Ramadan prep inside POV pieces"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "mm-ar-r12-f1-isha-dinner-001",
+  "post_id": "mm-r12-isha01",
+  "app": "mishmish",
+  "lang": "ar",
+  "market": "SA",
+  "strategy": "S-mm-ar-F1-screenpov-isha-dinner-msa",
+  "strategy_tags": {"hook": "pov-own-moment", "format": "F1-screen-only", "language": "ar-msa", "mode": "story+demo", "angle": "isha-after-dinner", "prayer": "isha", "footage": "app-screens-only"},
+  "status": "WRITTEN, NOT RENDERED, NOT REVIEWED (13 Dec). Do not post or schedule until render3 has produced the MP4, the contact-sheet review writes PASS under content/REVIEW-RULE.md (checks 1-5 in storyboard notes), the coordinator's -m1 SFX remix exists and ChatGPT scores it >= 8/10.",
+  "kind": "video",
+  "video": "media/mishmish/mm-ar-r12-f1-isha-dinner-001.mp4",
+  "poster": "media/mishmish/mm-ar-r12-f1-isha-dinner-001.jpg",
+  "duration_s": 12.0,
+  "ai_media": false,
+  "ai_media_basis": "no stock and no generated pixel: live ar App Store screenshots of 1.0.20 (02-focus, 06-insights, 03-companion-room); sound Pixabay 'Vocal Mmms' (andrewfai)",
+  "posts": [
+    {"platform": "tiktok", "account": "tiktok:@mishmish548", "scheduled_utc": "2026-12-21T16:30:00Z"},
+    {"platform": "instagram_reels", "account": "instagram:@mishmishprayer", "scheduled_utc": "2026-12-21T17:00:00Z"}
+  ],
+  "not_posted_on": {"youtube_shorts": "no MishMish channel"},
+  "fallback_utc": "next free Arabic video slot (16:30Z preferred: the hook is an evening moment); never a 10:30Z slot",
+  "caption": "العشاء على السفرة، والجوال في يدك، وصلاة العشاء تنتظر.\nمشمش يذكّرك عند دخول وقت الصلاة، ويفتح لك شاشة هادئة، ويوقف التطبيقات التي تختارها على الأجهزة المدعومة. وتُسجَّل صلاتك في تقويمك.\nمشمش Pro اشتراك يتجدد تلقائيًا.\nمتى تصلّي العشاء عادةً، قبل الأكل أم بعده؟ أخبرنا في التعليقات.",
+  "hashtags": ["#صلاة_العشاء", "#تذكير_بالصلاة", "#الصلاة", "#مشمش"],
+  "sound": "Pixabay: Vocal Mmms (andrewfai), from 45.0 s, page https://pixabay.com/music/vocal-vocal-mmms-213611/, licence https://pixabay.com/service/license-summary/; post with the rendered (-m1 remixed) audio, no platform library music",
+  "truth_check": {
+    "alert": "«مشمش يذكّرك عند دخول الوقت»: live ar 1.0.20 description lists prayer-time alerts",
+    "focus": "«شاشة هادئة للصلاة»: focus screen in the live description and screenshot 02",
+    "lock": "named only in the post caption, with «التطبيقات التي تختارها على الأجهزة المدعومة» (description: app blocking on supported devices)",
+    "log": "«وتُسجَّل صلاتك في تقويمك» over screenshot 06 (7-day log + calendar, demo data); same wording as mm-ar-r10-f1-dhuhr-lunch-001",
+    "pro": "end card «مشمش برو اشتراك يتجدد تلقائيًا.», caption «مشمش Pro اشتراك يتجدد تلقائيًا.»; no free / optional / مجان / اختياري",
+    "prayer_times": "no time printed or claimed; 19:30 Riyadh is after Isha begins across SA in late December, but the post does not say so",
+    "testimonials": "none"
+  },
+  "tracking": {
+    "tiktok": {
+      "app_store": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=tiktok-mm-ar-r12-f1-isha-dinner-001&mt=8",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dtiktok%26utm_medium%3Dsocial%26utm_campaign%3Dmm-ar-r12-f1-isha-dinner-001"
+    },
+    "instagram": {
+      "app_store": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=ig-mm-ar-r12-f1-isha-dinner-001&mt=8",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dmm-ar-r12-f1-isha-dinner-001"
+    },
+    "note": "r9/r10 link convention; MM_PT_PLACEHOLDER = App Store provider token (coordinator, App Store Connect > Campaigns). Links go in bio / pinned comment."
+  },
+  "decision_rule": {
+    "readout": "TikTok at 7 days (28 Dec), IG at 24 h (22 Dec 17:00Z), against MM medians (TT ~73, IG ~70) and the quality bar (avg watch >= 4 s, completion >= 10 %, 1 follow / 100 views); compare with mm-ar-r10-f1-dhuhr-lunch-001 (same template, other prayer)",
+    "expand": ">= 300 TT views or avg watch >= 4 s: the own-moment screen POV works across prayers; next Asr-in-a-meeting",
+    "stop": "<= ~70 views and avg watch < 2 s on both dhuhr-lunch and this piece: end the screen-only POV arm, keep POV on hand footage"
+  }
+}

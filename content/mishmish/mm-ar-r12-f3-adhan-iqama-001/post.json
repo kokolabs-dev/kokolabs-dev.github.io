@@ -1,0 +1,42 @@
+{
+  "id": "mm-ar-r12-f3-adhan-iqama-001",
+  "post_id": "mm-r12-iqama01",
+  "app": "mishmish",
+  "lang": "ar",
+  "market": "SA",
+  "strategy": "S-mm-ar-F3-adhan-iqama-7habits-msa",
+  "strategy_tags": {"hook": "question+list", "format": "F3-story-10", "language": "ar-msa", "mode": "utility+demo", "angle": "minutes-between-adhan-and-iqama", "prayer": "all-unnamed", "footage": "app-screens-only"},
+  "status": "WRITTEN, NOT RENDERED, NOT REVIEWED (13 Dec). Do not post or schedule until render3 has produced the 10 slides, the contact-sheet review writes PASS under content/REVIEW-RULE.md (checks 1-5 in storyboard notes) and ChatGPT scores it >= 8/10 (incl. the religious wording, CHATGPT_REQUEST.md).",
+  "kind": "carousel",
+  "slides_dir": "media/mishmish/mm-ar-r12-f3-adhan-iqama-001/",
+  "slides": 10,
+  "ai_media": false,
+  "ai_media_basis": "live ar App Store screenshots of 1.0.20 only (01, 02, 03, 04); no stock, no generated pixel",
+  "posts": [
+    {"platform": "tiktok_photo", "account": "tiktok:@mishmish548", "scheduled_utc": "2026-12-22T10:30:00Z"}
+  ],
+  "not_posted_on": {"instagram": "carousels die on IG (1-7 views)", "youtube_shorts": "photo carousel"},
+  "fallback_utc": "next free Arabic slot (any time of day; the content is not tied to one prayer)",
+  "caption": "بين الأذان والإقامة دقائق قليلة، وكثيرًا ما تضيع في الجوال.\nسبع عادات صغيرة لهذه الدقائق: ردّد مع المؤذّن، ضع الجوال جانبًا، ادعُ بالدعاء بعد الأذان، توضّأ على مهل، صلِّ ركعتين لمن شاء، ادعُ بين الأذان والإقامة، وسبّح بالعدّاد حتى تُقام الصلاة.\nاحفظ المنشور وارجع إليه.\nفي مشمش: أذكار مع عدّاد، وشاشة هادئة وقت الصلاة، وقطّ يرافقك. مشمش على آب ستور وجوجل بلاي. مشمش Pro اشتراك يتجدد تلقائيًا.\nأيّ عادة منها تبدأ بها اليوم؟",
+  "hashtags": ["#الأذان", "#الإقامة", "#الصلاة", "#أذكار", "#مشمش"],
+  "sound": "TikTok photo mode: no sound bed from render3; if the coordinator adds audio, Pixabay only with page + licence URL (no platform library music)",
+  "truth_check": {
+    "religious": "habits are general practice with sources in storyboard notes (al-Bukhari 624 / Muslim 838; Abu Dawud 521 / at-Tirmidhi 212); native read requested",
+    "app": "adhkar with counter, focus screen, cat companion: all in the live ar 1.0.20 description and screenshots 02/03/04",
+    "pro": "last slide «مشمش برو اشتراك يتجدد تلقائيًا.», caption «مشمش Pro اشتراك يتجدد تلقائيًا.»; no free / optional / مجان / اختياري",
+    "prayer_times": "none printed or claimed; the 01 crop excludes the demo times",
+    "testimonials": "none"
+  },
+  "tracking": {
+    "tiktok": {
+      "app_store": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=tiktok-mm-ar-r12-f3-adhan-iqama-001&mt=8",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dtiktok%26utm_medium%3Dsocial%26utm_campaign%3Dmm-ar-r12-f3-adhan-iqama-001"
+    },
+    "note": "r9/r10 link convention; links in bio / pinned comment"
+  },
+  "decision_rule": {
+    "readout": "TikTok at 7 days (29 Dec): views, saves, follows; compare with mm-ar-r8-f3-ramadan-8weeks-001 and mm-ar-r6-f3-workday-7ideas-001 (same save-worthy list arm)",
+    "expand": "saves >= 1 % of views or >= 1 follow / 100 views: the utility-list arm earns saves; next list on Jumu'ah habits",
+    "stop": "< 70 views and 0 saves for the third list carousel in a row: stop Arabic list carousels, move the slot to POV video"
+  }
+}

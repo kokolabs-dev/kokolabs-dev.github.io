@@ -1,0 +1,109 @@
+{
+  "app": "cleanstreak",
+  "id": "cs-ar-r4-f2-count-001",
+  "kind": "carousel",
+  "lang": "ar-SA",
+  "format": "F2",
+  "storyboard": "content/cleanstreak/cs-ar-r4-f2-count-001/storyboard3.json",
+  "storyboard_sha256": "fcececb875fa1c166693a6933be521ac353f399c6381d4f8efcc0336458f35c3",
+  "renderer": "render3.py",
+  "renderer_version": "3.0",
+  "rendered_at_utc": "2026-12-13T10:54:04Z",
+  "rendered_from_branch": "operator/content-cs-ar-r4-2026-12-13",
+  "assets": [
+    {
+      "name": "city_night",
+      "type": "video",
+      "source": "pixabay",
+      "title": "Nighttime cityscape with illuminated skyscrapers",
+      "author": "Life-Of-Vids",
+      "url": "https://cdn.pixabay.com/video/2016/05/12/3134-166335905_large.mp4",
+      "page_url": "https://pixabay.com/videos/city-night-cityscape-skyline-3134/",
+      "licence": "Pixabay Content License",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "sha256": "9080c4bc0508c92124c07b0e3ab7e4da18be7325e6555344da8dda0d9332f2f6",
+      "width": 1920,
+      "height": 1080,
+      "duration_s": 54.054
+    },
+    {
+      "name": "counter",
+      "type": "image",
+      "source": "app",
+      "title": "CleanStreak ar-SA App Store screenshot 01 (progress counter, demo data)",
+      "author": "CleanStreak",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/ab/95/8dab9504-1169-fe51-2893-7a893eee8051/2026-11-16-ar-SA-01-progress.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "2df1a08b9bc9f545a2dc4c74ec89b7dc524609e7aa3691867466127028237d52",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    }
+  ],
+  "post_caption": "إعلان\nقبل، تعدّ كم سيجارة باقي في العلبة ومتى تشتري غيرها. وبعدها، تعدّ الأيام.\nCleanStreak يعدّ أيامك من يوم وقفت. الشاشة بيانات تجريبية من صفحة المتجر.\nالتطبيق يتطلب اشتراكًا عبر App Store، وهو مو علاج طبي.\nوأنت، وش كنت تعدّ قبل؟ اكتبها بالتعليقات.\n#ترك_التدخين #الإقلاع_عن_التدخين #بدون_دخان #السعودية",
+  "contact_sheet": "cleanstreak-cs-ar-r4-f2-count-001.contact.png",
+  "_tracking": {
+    "tiktok": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-ar-r4-count&mt=8",
+    "note": "TikTok photo only (IG carousels 0-7 views, 11 Dec rule)."
+  },
+  "variant": "before-after",
+  "slides": [
+    {
+      "slide": "slide-01.jpg",
+      "asset": "city_night",
+      "at_s": 8.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "قبل\nتعدّ كم سيجارة باقي",
+      "sub": "وأنت، وش كنت تعدّ؟ اكتبها بالتعليقات",
+      "px": 96,
+      "lines": [
+        "قبل",
+        "تعدّ كم سيجارة باقي"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "وأنت، وش كنت تعدّ؟ اكتبها",
+          "بالتعليقات"
+        ]
+      }
+    },
+    {
+      "slide": "slide-02.jpg",
+      "asset": "counter",
+      "at_s": 0.0,
+      "crop": [
+        0.035,
+        0.131,
+        0.965,
+        0.892
+      ],
+      "caption_style": "band",
+      "text": "وبعدها تعدّ الأيام",
+      "sub": "CleanStreak\nبيانات تجريبية، يتطلّب اشتراكًا",
+      "px": 96,
+      "lines": [
+        "وبعدها تعدّ الأيام"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "CleanStreak",
+          "بيانات تجريبية، يتطلّب اشتراكًا"
+        ]
+      }
+    }
+  ],
+  "fonts": [
+    "NotoSansArabic-Bold.ttf",
+    "NotoSans-Bold.ttf"
+  ]
+}

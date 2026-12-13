@@ -1,0 +1,208 @@
+{
+  "app": "cleanstreak",
+  "id": "cs-ar-r4-f1-decision-001",
+  "kind": "video",
+  "lang": "ar-SA",
+  "format": "F1",
+  "storyboard": "content/cleanstreak/cs-ar-r4-f1-decision-001/storyboard3.json",
+  "storyboard_sha256": "d94ab46f8b91230a70141631c00ce6cd988493130c5ee24c15bcd8f83c5e0c22",
+  "renderer": "render3.py",
+  "renderer_version": "3.0",
+  "rendered_at_utc": "2026-12-13T10:53:42Z",
+  "rendered_from_branch": "operator/content-cs-ar-r4-2026-12-13",
+  "assets": [
+    {
+      "name": "crescent",
+      "type": "video",
+      "source": "pixabay",
+      "title": "Crescent moon and moving clouds",
+      "author": "motionstock",
+      "url": "https://cdn.pixabay.com/video/2019/09/24/27186-362518474_large.mp4",
+      "page_url": "https://pixabay.com/videos/crescent-moon-cloud-night-sky-27186/",
+      "licence": "Pixabay Content License",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "sha256": "d2ea684c76e937c8b3000cf7e57e932ce0d5b56d1237a2e120c76eb6803d4e40",
+      "width": 3840,
+      "height": 2160,
+      "duration_s": 10.0
+    },
+    {
+      "name": "counter",
+      "type": "image",
+      "source": "app",
+      "title": "CleanStreak ar-SA App Store screenshot 01 (progress counter, demo data)",
+      "author": "CleanStreak",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/ab/95/8dab9504-1169-fe51-2893-7a893eee8051/2026-11-16-ar-SA-01-progress.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "2df1a08b9bc9f545a2dc4c74ec89b7dc524609e7aa3691867466127028237d52",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "workbook",
+      "type": "image",
+      "source": "app",
+      "title": "CleanStreak ar-SA App Store screenshot 07 (daily exercises, demo data)",
+      "author": "CleanStreak",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/b0/9a/38b09a9b-ad45-e893-c816-a35dfda84a50/2026-11-16-ar-SA-07-daily-workbook.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "09cca551a91a759c8bc03773fde81f96c5b9f836931403c0a4b76112701f22c3",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    }
+  ],
+  "post_caption": "إعلان | الساعة ١١ الليل، والمحل قريب، وتقول لنفسك: علبة وحدة بس. قبل ما تطلع، افتح CleanStreak وشوف كم يوم صار لك، وجرّب تمرين اليوم. الشاشات بيانات تجريبية. التطبيق يتطلّب اشتراكًا، وهو ليس علاجًا طبيًا. وأنت، تطلع ولا تكمل؟",
+  "contact_sheet": "cleanstreak-cs-ar-r4-f1-decision-001.contact.png",
+  "_tracking": {
+    "tiktok": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-ar-r4-decision&mt=8",
+    "instagram": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=ig-cs-ar-r4-decision&mt=8"
+  },
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_s": 10.2,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "size_bytes": 2613350,
+    "crf": 20,
+    "integrated_lufs": -13.8
+  },
+  "sound": {
+    "source": "wikimedia-cc0",
+    "title": "bee-hive-pad-master (100 Ambient Atmospheric Soundtracks, Straylight Drones Collection)",
+    "author": "John Bartmann",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/John_Bartmann_-_bee-hive-pad-master_%28audio%29.ogg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:John_Bartmann_-_bee-hive-pad-master_(audio).ogg",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "start": 30.0,
+    "sha256": "d09c38977a5a28873d1adbd5a5fadd6fee37b6abf5cc64ac29ea16d2f7763c2f",
+    "source_integrated_lufs": -10.18,
+    "source_true_peak_dbtp": -0.61,
+    "target_lufs": -14.0
+  },
+  "shots": [
+    {
+      "asset": "crescent",
+      "duration_s": 1.6,
+      "start_s": 3.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "push_in": 0.06,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "الساعة ١١ الليل\nتطلع تشتري علبة؟",
+          "at": 0.0,
+          "until": 1.6,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "الساعة ١١ الليل",
+            "تطلع تشتري علبة؟"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "counter",
+      "duration_s": 2.2,
+      "start_s": 0.0,
+      "crop": [
+        0.035,
+        0.131,
+        0.965,
+        0.892
+      ],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "قبل ما تطلع، شوف عدّادك\nبيانات تجريبية",
+          "at": 0.0,
+          "until": 2.2,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "قبل ما تطلع، شوف",
+            "عدّادك",
+            "بيانات تجريبية"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "workbook",
+      "duration_s": 2.4,
+      "start_s": 0.0,
+      "crop": [
+        0.041,
+        0.0,
+        1.0,
+        0.7845
+      ],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "وجرّب تمرين اليوم بدلها\nبيانات تجريبية",
+          "at": 0.0,
+          "until": 2.4,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "وجرّب تمرين اليوم",
+            "بدلها",
+            "بيانات تجريبية"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "crescent",
+      "duration_s": 1.8,
+      "start_s": 6.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "push_in": 0.04,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "وأنت، تطلع ولا تكمل؟",
+          "at": 0.0,
+          "until": 1.8,
+          "pop": "words",
+          "px": 92,
+          "lines": [
+            "وأنت، تطلع ولا تكمل؟"
+          ]
+        }
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "CleanStreak",
+    "store_line": "يتطلّب اشتراكًا على آب ستور",
+    "url_line": "ليس علاجًا طبيًا",
+    "duration": 2.2
+  },
+  "site_url": "https://kokolabs-dev.github.io/media/cleanstreak/cs-ar-r4-f1-decision-001.mp4",
+  "fonts": [
+    "NotoSansArabic-Bold.ttf",
+    "NotoSans-Bold.ttf"
+  ]
+}

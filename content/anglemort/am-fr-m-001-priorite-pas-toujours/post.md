@@ -23,9 +23,9 @@ Angle Mort arrive bientôt sur l'App Store. 12,99 €, une seule fois. Pas d'abo
 | 1 (hook) | Il vient de ta droite. Tu cèdes ? / Pas toujours. |
 | 2 | Il sort d'un chemin de terre ? / C'est lui qui te laisse passer. |
 | 3 | Code de la route, art. 12.3.1 b) |
-| 4 | Tu roules déjà dans le rond-point ? / Celui qui veut entrer t'attend. |
+| 4 | Déjà dans le rond-point ? / Celui qui veut entrer t'attend. |
 | 5 | Code de la route, art. 12.3.1 |
-| 6 | Sans panneau ni exception : priorité de droite. |
+| 6 | Pas d'exception ? Priorité de droite. |
 | End card | Angle Mort · Bientôt sur l'App Store. 12,99 €, une seule fois. Pas d'abonnement. |
 
 ## Hook variants
@@ -48,7 +48,7 @@ Reddit (r/belgium, r/brussels) could not be read: both reddit.com hosts refuse o
 - **Dirt track:** art. 12.3.1 b): the priority to the right does not apply to a driver « lorsqu'il débouche d'un chemin de terre ou d'un sentier sur une voie publique pourvue d'une chaussée » (bank `c16-fr-006`, author_check cold read 2026-12-09).
 - **Roundabout:** art. 12.3.1 « …sauf s'il circule dans un rond-point » (bank `c16-fr-002`). The bank explanation says « La voiture qui veut entrer attend que tu sois passé. »
 - URL: https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu#o8jnpzpdda
-- **Wording kept safe:** we don't claim there are only two exceptions. Others exist (signs, trams, manoeuvres), so the last shot says « sans panneau ni exception ».
+- **Wording kept safe:** we don't claim there are only two exceptions. Others exist (signs, trams, manoeuvres), so the last shot says « Pas d'exception ? Priorité de droite. » (r1c, 13 Dec; was « sans panneau ni exception », which wrapped to 3 lines).
 
 ## Stock sources
 

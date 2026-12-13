@@ -57,7 +57,7 @@
       "push_in": 0.03,
       "caption_style": "outline",
       "captions": [
-        {"text": "Tu roules déjà dans le rond-point ?", "at": 0.0, "until": 1.8},
+        {"text": "Déjà dans le\nrond-point ?", "at": 0.0, "until": 1.8},
         {"text": "Celui qui veut entrer t'attend.", "at": 1.8}
       ]
     },
@@ -75,7 +75,7 @@
       "crop": [0, 0, 1, 1],
       "push_in": 0.02,
       "caption_style": "outline",
-      "captions": [{"text": "Sans panneau ni exception : priorité de droite.", "at": 0.0}]
+      "captions": [{"text": "Pas d'exception ?\nPriorité de droite.", "at": 0.0}]
     }
   ],
   "end_card": {

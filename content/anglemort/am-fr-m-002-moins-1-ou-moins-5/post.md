@@ -22,8 +22,8 @@ Angle Mort arrive bientôt sur l'App Store. 12,99 €, une seule fois. Pas d'abo
 | Shot | Text |
 |---|---|
 | 1 (hook) | Tu sais jamais si c'est −1 ou −5. / Alors repère celles qui coûtent 5. |
-| 2 | Infraction du 3e ou 4e degré : −5. |
-| 3 | Vitesse maximale dépassée : −5 aussi. |
+| 2 | 3e ou 4e degré : −5. |
+| 3 | Questions sur la vitesse max : −5. |
 | 4 | Feu rouge à 3 h, carrefour vide ? / Tu attends. Art. 61.1, 1° |
 | 5 | Sens interdit, mais le GPS insiste ? / Tu n'entres pas. Art. 68, C1 |
 | 6 | Deux comme ça, et c'est raté. |
@@ -52,7 +52,7 @@ The hook translates rajpnr's sentence into the learner's spoken French. **Uncert
 | Claim | Source |
 |---|---|
 | Serious = 3rd/4th degree, −5 | be.brussels, read 2026-12-13: « Une infraction grave est une infraction au code de la route du 3e ou 4e degré. » « En cas d'erreur relative à une infraction grave, 5 points sont retirés. » https://be.brussels/fr/transport-mobilite/permis-de-conduire-et-immatriculation/obtenir-son-permis/formation-la-conduite-et-examens-pour-le-permis-de-conduire-b |
-| Speeding questions count too | be.brussels: « Se tromper à 2 questions sur des infractions graves ou sur le dépassement de la vitesse maximale autorisée est donc synonyme d'échec. » (Also `exam_config.dart:20-22`: « 3rd/4th-degree offence or maximum-speed question ».) |
+| Exam questions on the maximum speed count −5 too (shot 3; r1c: no longer says that speeding itself costs 5) | be.brussels: « Se tromper à 2 questions sur des infractions graves ou sur le dépassement de la vitesse maximale autorisée est donc synonyme d'échec. » (Also `exam_config.dart:20-22`: « 3rd/4th-degree offence or maximum-speed question ».) |
 | Red light at 3 a.m., empty crossroads: wait | Code de la route art. 61.1, 1°; AR 30/09/2005 art. 3, 36° « Transgresser le feu rouge » (bank `c16-fr-027`). https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu · https://www.codedelaroute.be/fr/reglementation/2005093033~5yjza0ajqn |
 | No-entry C1, GPS says go: don't enter | art. 68 (signal C1); AR 2005 art. 3, 39° (bank `c16-fr-029`) |
 | Two of these = fail | be.brussels (same sentence); Walloon release 07.12.2026; Flanders: 50 − 10 = 40 < 41 |

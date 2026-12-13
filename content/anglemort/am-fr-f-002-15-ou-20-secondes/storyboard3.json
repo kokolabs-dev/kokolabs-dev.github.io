@@ -37,7 +37,7 @@
       "crop": [0.05, 0.05, 0.95, 0.9],
       "push_in": 0.03,
       "caption_style": "outline",
-      "captions": [{"text": "Bruxelles : 15 secondes par question.", "at": 0.0}]
+      "captions": [{"text": "Bruxelles : 15 s\npar question.", "at": 0.0}]
     },
     {
       "asset": "redlight",
@@ -45,7 +45,7 @@
       "crop": [0.1, 0.05, 0.9, 0.85],
       "push_in": 0.03,
       "caption_style": "outline",
-      "captions": [{"text": "Flandre : 15 secondes, après la lecture.", "at": 0.0}]
+      "captions": [{"text": "Flandre : 15 s,\naprès lecture.", "at": 0.0}]
     },
     {
       "asset": "redlight",
@@ -54,8 +54,8 @@
       "push_in": 0.04,
       "caption_style": "outline",
       "captions": [
-        {"text": "Wallonie : 20 secondes.", "at": 0.0, "until": 1.6},
-        {"text": "Depuis le 19 novembre 2026.", "at": 1.6}
+        {"text": "Wallonie :\n20 secondes.", "at": 0.0, "until": 1.6},
+        {"text": "Depuis le\n19/11/2026.", "at": 1.6}
       ]
     },
     {
@@ -75,7 +75,7 @@
       "crop": [0, 0, 1, 1],
       "push_in": 0.02,
       "caption_style": "outline",
-      "captions": [{"text": "Partout : 50 questions, 41 pour réussir.", "at": 0.0}]
+      "captions": [{"text": "Partout : 41/50\npour réussir.", "at": 0.0}]
     }
   ],
   "end_card": {

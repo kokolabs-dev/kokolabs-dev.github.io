@@ -1,0 +1,357 @@
+{
+  "renderer_version": "3.0",
+  "ok": true,
+  "results": [
+    {
+      "app": "cleanstreak",
+      "id": "cs-ar-r3-f3-7tips-001",
+      "kind": "carousel",
+      "storyboard": "content/cleanstreak/cs-ar-r3-f3-7tips-001/storyboard3.json",
+      "contact_sheet": "cleanstreak-cs-ar-r3-f3-7tips-001.contact.png",
+      "slides": [
+        "media/cleanstreak/cs-ar-r3-f3-7tips-001/slide-01.jpg",
+        "media/cleanstreak/cs-ar-r3-f3-7tips-001/slide-02.jpg",
+        "media/cleanstreak/cs-ar-r3-f3-7tips-001/slide-03.jpg",
+        "media/cleanstreak/cs-ar-r3-f3-7tips-001/slide-04.jpg",
+        "media/cleanstreak/cs-ar-r3-f3-7tips-001/slide-05.jpg",
+        "media/cleanstreak/cs-ar-r3-f3-7tips-001/slide-06.jpg",
+        "media/cleanstreak/cs-ar-r3-f3-7tips-001/slide-07.jpg",
+        "media/cleanstreak/cs-ar-r3-f3-7tips-001/slide-08.jpg",
+        "media/cleanstreak/cs-ar-r3-f3-7tips-001/slide-09.jpg",
+        "media/cleanstreak/cs-ar-r3-f3-7tips-001/slide-10.jpg"
+      ],
+      "poster": "media/cleanstreak/cs-ar-r3-f3-7tips-001/slide-01.jpg",
+      "status": "unchanged"
+    },
+    {
+      "app": "cleanstreak",
+      "id": "cs-ar-r3-f4-ramadan-001",
+      "kind": "video",
+      "storyboard": "content/cleanstreak/cs-ar-r3-f4-ramadan-001/storyboard3.json",
+      "contact_sheet": "cleanstreak-cs-ar-r3-f4-ramadan-001.contact.png",
+      "video": "media/cleanstreak/cs-ar-r3-f4-ramadan-001.mp4",
+      "poster": "media/cleanstreak/cs-ar-r3-f4-ramadan-001.jpg",
+      "size_bytes": 4543805,
+      "duration_s": 14.2,
+      "status": "unchanged"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-ar-r10-f1-dhuhr-lunch-001",
+      "kind": "video",
+      "storyboard": "content/mishmish/mm-ar-r10-f1-dhuhr-lunch-001/storyboard3.json",
+      "contact_sheet": "mishmish-mm-ar-r10-f1-dhuhr-lunch-001.contact.png",
+      "video": "media/mishmish/mm-ar-r10-f1-dhuhr-lunch-001.mp4",
+      "poster": "media/mishmish/mm-ar-r10-f1-dhuhr-lunch-001.jpg",
+      "size_bytes": 2388601,
+      "duration_s": 14.0,
+      "lufs": -13.8,
+      "status": "rendered"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-ar-r10-f3-which-cat-001",
+      "kind": "carousel",
+      "storyboard": "content/mishmish/mm-ar-r10-f3-which-cat-001/storyboard3.json",
+      "contact_sheet": "mishmish-mm-ar-r10-f3-which-cat-001.contact.png",
+      "slides": [
+        "media/mishmish/mm-ar-r10-f3-which-cat-001/slide-01.jpg",
+        "media/mishmish/mm-ar-r10-f3-which-cat-001/slide-02.jpg",
+        "media/mishmish/mm-ar-r10-f3-which-cat-001/slide-03.jpg",
+        "media/mishmish/mm-ar-r10-f3-which-cat-001/slide-04.jpg",
+        "media/mishmish/mm-ar-r10-f3-which-cat-001/slide-05.jpg",
+        "media/mishmish/mm-ar-r10-f3-which-cat-001/slide-06.jpg",
+        "media/mishmish/mm-ar-r10-f3-which-cat-001/slide-07.jpg",
+        "media/mishmish/mm-ar-r10-f3-which-cat-001/slide-08.jpg",
+        "media/mishmish/mm-ar-r10-f3-which-cat-001/slide-09.jpg",
+        "media/mishmish/mm-ar-r10-f3-which-cat-001/slide-10.jpg"
+      ],
+      "poster": "media/mishmish/mm-ar-r10-f3-which-cat-001/slide-01.jpg",
+      "status": "unchanged"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-ar-r3-f2-log-001",
+      "kind": "carousel",
+      "storyboard": "content/mishmish/mm-ar-r3-f2-log-001/storyboard3.json",
+      "contact_sheet": "mishmish-mm-ar-r3-f2-log-001.contact.png",
+      "slides": [
+        "media/mishmish/mm-ar-r3-f2-log-001/slide-01.jpg",
+        "media/mishmish/mm-ar-r3-f2-log-001/slide-02.jpg"
+      ],
+      "poster": "media/mishmish/mm-ar-r3-f2-log-001/slide-01.jpg",
+      "status": "unchanged"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-ar-r3-f4-adhkar-count-001",
+      "kind": "video",
+      "storyboard": "content/mishmish/mm-ar-r3-f4-adhkar-count-001/storyboard3.json",
+      "contact_sheet": "mishmish-mm-ar-r3-f4-adhkar-count-001.contact.png",
+      "video": "media/mishmish/mm-ar-r3-f4-adhkar-count-001.mp4",
+      "poster": "media/mishmish/mm-ar-r3-f4-adhkar-count-001.jpg",
+      "size_bytes": 3867090,
+      "duration_s": 12.8,
+      "status": "unchanged"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-ar-r4-f2v-log-001",
+      "kind": "video",
+      "storyboard": "content/mishmish/mm-ar-r4-f2v-log-001/storyboard3.json",
+      "contact_sheet": "mishmish-mm-ar-r4-f2v-log-001.contact.png",
+      "video": "media/mishmish/mm-ar-r4-f2v-log-001.mp4",
+      "poster": "media/mishmish/mm-ar-r4-f2v-log-001.jpg",
+      "size_bytes": 3021280,
+      "duration_s": 11.4,
+      "status": "unchanged"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-ar-r4-f4-adhkar-count-h1",
+      "kind": "video",
+      "storyboard": "content/mishmish/mm-ar-r4-f4-adhkar-count-h1/storyboard3.json",
+      "contact_sheet": "mishmish-mm-ar-r4-f4-adhkar-count-h1.contact.png",
+      "video": "media/mishmish/mm-ar-r4-f4-adhkar-count-h1.mp4",
+      "poster": "media/mishmish/mm-ar-r4-f4-adhkar-count-h1.jpg",
+      "size_bytes": 3802021,
+      "duration_s": 12.8,
+      "status": "unchanged"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-ar-r4-f4-adhkar-count-h2",
+      "kind": "video",
+      "storyboard": "content/mishmish/mm-ar-r4-f4-adhkar-count-h2/storyboard3.json",
+      "contact_sheet": "mishmish-mm-ar-r4-f4-adhkar-count-h2.contact.png",
+      "video": "media/mishmish/mm-ar-r4-f4-adhkar-count-h2.mp4",
+      "poster": "media/mishmish/mm-ar-r4-f4-adhkar-count-h2.jpg",
+      "size_bytes": 2617721,
+      "duration_s": 10.2,
+      "lufs": -13.8,
+      "status": "rendered"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-ar-r4-f4-ramadan-001",
+      "kind": "video",
+      "storyboard": "content/mishmish/mm-ar-r4-f4-ramadan-001/storyboard3.json",
+      "contact_sheet": "mishmish-mm-ar-r4-f4-ramadan-001.contact.png",
+      "video": "media/mishmish/mm-ar-r4-f4-ramadan-001.mp4",
+      "poster": "media/mishmish/mm-ar-r4-f4-ramadan-001.jpg",
+      "size_bytes": 2722757,
+      "duration_s": 13.0,
+      "lufs": -13.7,
+      "status": "rendered"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-ar-r4-f4-scroll-focus-001",
+      "kind": "video",
+      "storyboard": "content/mishmish/mm-ar-r4-f4-scroll-focus-001/storyboard3.json",
+      "contact_sheet": "mishmish-mm-ar-r4-f4-scroll-focus-001.contact.png",
+      "video": "media/mishmish/mm-ar-r4-f4-scroll-focus-001.mp4",
+      "poster": "media/mishmish/mm-ar-r4-f4-scroll-focus-001.jpg",
+      "size_bytes": 4171134,
+      "duration_s": 13.2,
+      "status": "unchanged"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-ar-r6-f3-workday-7ideas-001",
+      "kind": "carousel",
+      "storyboard": "content/mishmish/mm-ar-r6-f3-workday-7ideas-001/storyboard3.json",
+      "contact_sheet": "mishmish-mm-ar-r6-f3-workday-7ideas-001.contact.png",
+      "slides": [
+        "media/mishmish/mm-ar-r6-f3-workday-7ideas-001/slide-01.jpg",
+        "media/mishmish/mm-ar-r6-f3-workday-7ideas-001/slide-02.jpg",
+        "media/mishmish/mm-ar-r6-f3-workday-7ideas-001/slide-03.jpg",
+        "media/mishmish/mm-ar-r6-f3-workday-7ideas-001/slide-04.jpg",
+        "media/mishmish/mm-ar-r6-f3-workday-7ideas-001/slide-05.jpg",
+        "media/mishmish/mm-ar-r6-f3-workday-7ideas-001/slide-06.jpg",
+        "media/mishmish/mm-ar-r6-f3-workday-7ideas-001/slide-07.jpg",
+        "media/mishmish/mm-ar-r6-f3-workday-7ideas-001/slide-08.jpg",
+        "media/mishmish/mm-ar-r6-f3-workday-7ideas-001/slide-09.jpg",
+        "media/mishmish/mm-ar-r6-f3-workday-7ideas-001/slide-10.jpg"
+      ],
+      "poster": "media/mishmish/mm-ar-r6-f3-workday-7ideas-001/slide-01.jpg",
+      "size_bytes": 2797588,
+      "status": "rendered"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-ar-r6-f4-practice-rain-001",
+      "kind": "video",
+      "storyboard": "content/mishmish/mm-ar-r6-f4-practice-rain-001/storyboard3.json",
+      "contact_sheet": "mishmish-mm-ar-r6-f4-practice-rain-001.contact.png",
+      "video": "media/mishmish/mm-ar-r6-f4-practice-rain-001.mp4",
+      "poster": "media/mishmish/mm-ar-r6-f4-practice-rain-001.jpg",
+      "size_bytes": 3017236,
+      "duration_s": 10.2,
+      "status": "unchanged"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-ar-r8-f3-ramadan-8weeks-001",
+      "kind": "carousel",
+      "storyboard": "content/mishmish/mm-ar-r8-f3-ramadan-8weeks-001/storyboard3.json",
+      "contact_sheet": "mishmish-mm-ar-r8-f3-ramadan-8weeks-001.contact.png",
+      "slides": [
+        "media/mishmish/mm-ar-r8-f3-ramadan-8weeks-001/slide-01.jpg",
+        "media/mishmish/mm-ar-r8-f3-ramadan-8weeks-001/slide-02.jpg",
+        "media/mishmish/mm-ar-r8-f3-ramadan-8weeks-001/slide-03.jpg",
+        "media/mishmish/mm-ar-r8-f3-ramadan-8weeks-001/slide-04.jpg",
+        "media/mishmish/mm-ar-r8-f3-ramadan-8weeks-001/slide-05.jpg",
+        "media/mishmish/mm-ar-r8-f3-ramadan-8weeks-001/slide-06.jpg",
+        "media/mishmish/mm-ar-r8-f3-ramadan-8weeks-001/slide-07.jpg",
+        "media/mishmish/mm-ar-r8-f3-ramadan-8weeks-001/slide-08.jpg",
+        "media/mishmish/mm-ar-r8-f3-ramadan-8weeks-001/slide-09.jpg",
+        "media/mishmish/mm-ar-r8-f3-ramadan-8weeks-001/slide-10.jpg"
+      ],
+      "poster": "media/mishmish/mm-ar-r8-f3-ramadan-8weeks-001/slide-01.jpg",
+      "size_bytes": 3840320,
+      "status": "rendered"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-ar-r8-f4-fajr-winter-001",
+      "kind": "video",
+      "storyboard": "content/mishmish/mm-ar-r8-f4-fajr-winter-001/storyboard3.json",
+      "contact_sheet": "mishmish-mm-ar-r8-f4-fajr-winter-001.contact.png",
+      "video": "media/mishmish/mm-ar-r8-f4-fajr-winter-001.mp4",
+      "poster": "media/mishmish/mm-ar-r8-f4-fajr-winter-001.jpg",
+      "size_bytes": 3645426,
+      "duration_s": 13.2,
+      "status": "unchanged"
+    },
+    {
+      "storyboard": "content/mishmish/mm-ar-r9-f1-asr-scroll-001/storyboard3.json",
+      "status": "held",
+      "hold": "commit-render-ar-r8-r9-r3 (12 Dec): assets.hand_scroll.declared lacks \"no-logos\", which render3.py requires. The author left it out on purpose (notes: check for third-party logos on the phone screen). Adding it means looking at Pixabay 6945 at 0.0-2.2 s and 6.0-8.0 s. If no readable logo or face shows, add \"no-logos\" and delete this _hold. Otherwise change start or swap the clip.",
+      "schema_check": "would be invalid: assets.hand_scroll.declared must list ['no-identifiable-faces', 'no-logos', 'not-ai-generated'] (checked by looking at the asset page before use)"
+    },
+    {
+      "storyboard": "content/mishmish/mm-ar-r9-f3-5adhans-001/storyboard3.json",
+      "status": "held",
+      "hold": "commit-render-ar-r8-r9-r3 (12 Dec): assets.bed_scroll.declared and assets.hand_scroll.declared lack \"no-logos\", which render3.py requires. The author left it out on purpose (notes: check for readable third-party logos). Adding it means looking at Pixabay 295383 at 0.5/3.0/8.0 s and 6945 at 2.0/8.0/14.0 s. If no readable logo or face shows, add \"no-logos\" to both and delete this _hold. Otherwise pick other 'at' values.",
+      "schema_check": "would be invalid: assets.bed_scroll.declared must list ['no-identifiable-faces', 'no-logos', 'not-ai-generated'] (checked by looking at the asset page before use)"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-fr-r11-f1-pov-001",
+      "kind": "video",
+      "storyboard": "content/mishmish/mm-fr-r11-f1-pov-001/storyboard3.json",
+      "contact_sheet": "mishmish-mm-fr-r11-f1-pov-001.contact.png",
+      "video": "media/mishmish/mm-fr-r11-f1-pov-001.mp4",
+      "poster": "media/mishmish/mm-fr-r11-f1-pov-001.jpg",
+      "size_bytes": 3461545,
+      "duration_s": 14.6,
+      "status": "unchanged"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-fr-r11-f3-ramadan-001",
+      "kind": "carousel",
+      "storyboard": "content/mishmish/mm-fr-r11-f3-ramadan-001/storyboard3.json",
+      "contact_sheet": "mishmish-mm-fr-r11-f3-ramadan-001.contact.png",
+      "slides": [
+        "media/mishmish/mm-fr-r11-f3-ramadan-001/slide-01.jpg",
+        "media/mishmish/mm-fr-r11-f3-ramadan-001/slide-02.jpg",
+        "media/mishmish/mm-fr-r11-f3-ramadan-001/slide-03.jpg",
+        "media/mishmish/mm-fr-r11-f3-ramadan-001/slide-04.jpg",
+        "media/mishmish/mm-fr-r11-f3-ramadan-001/slide-05.jpg",
+        "media/mishmish/mm-fr-r11-f3-ramadan-001/slide-06.jpg",
+        "media/mishmish/mm-fr-r11-f3-ramadan-001/slide-07.jpg",
+        "media/mishmish/mm-fr-r11-f3-ramadan-001/slide-08.jpg",
+        "media/mishmish/mm-fr-r11-f3-ramadan-001/slide-09.jpg",
+        "media/mishmish/mm-fr-r11-f3-ramadan-001/slide-10.jpg"
+      ],
+      "poster": "media/mishmish/mm-fr-r11-f3-ramadan-001/slide-01.jpg",
+      "status": "unchanged"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-fr-r12-f1-pov-002",
+      "kind": "video",
+      "storyboard": "content/mishmish/mm-fr-r12-f1-pov-002/storyboard3.json",
+      "contact_sheet": "mishmish-mm-fr-r12-f1-pov-002.contact.png",
+      "video": "media/mishmish/mm-fr-r12-f1-pov-002.mp4",
+      "poster": "media/mishmish/mm-fr-r12-f1-pov-002.jpg",
+      "size_bytes": 2329451,
+      "duration_s": 12.8,
+      "lufs": -14.0,
+      "status": "rendered"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-fr-r12-f1-pov-003",
+      "kind": "video",
+      "storyboard": "content/mishmish/mm-fr-r12-f1-pov-003/storyboard3.json",
+      "contact_sheet": "mishmish-mm-fr-r12-f1-pov-003.contact.png",
+      "video": "media/mishmish/mm-fr-r12-f1-pov-003.mp4",
+      "poster": "media/mishmish/mm-fr-r12-f1-pov-003.jpg",
+      "size_bytes": 2270385,
+      "duration_s": 12.6,
+      "lufs": -13.7,
+      "status": "rendered"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-fr-r12-f2-before-after-001",
+      "kind": "carousel",
+      "storyboard": "content/mishmish/mm-fr-r12-f2-before-after-001/storyboard3.json",
+      "contact_sheet": "mishmish-mm-fr-r12-f2-before-after-001.contact.png",
+      "slides": [
+        "media/mishmish/mm-fr-r12-f2-before-after-001/slide-01.jpg",
+        "media/mishmish/mm-fr-r12-f2-before-after-001/slide-02.jpg"
+      ],
+      "poster": "media/mishmish/mm-fr-r12-f2-before-after-001/slide-01.jpg",
+      "size_bytes": 359757,
+      "status": "rendered"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-fr-r13-f1-pov-004",
+      "kind": "video",
+      "storyboard": "content/mishmish/mm-fr-r13-f1-pov-004/storyboard3.json",
+      "contact_sheet": "mishmish-mm-fr-r13-f1-pov-004.contact.png",
+      "video": "media/mishmish/mm-fr-r13-f1-pov-004.mp4",
+      "poster": "media/mishmish/mm-fr-r13-f1-pov-004.jpg",
+      "size_bytes": 1747975,
+      "duration_s": 9.6,
+      "lufs": -14.0,
+      "status": "rendered"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-fr-r13-f1-pov-005",
+      "kind": "video",
+      "storyboard": "content/mishmish/mm-fr-r13-f1-pov-005/storyboard3.json",
+      "contact_sheet": "mishmish-mm-fr-r13-f1-pov-005.contact.png",
+      "video": "media/mishmish/mm-fr-r13-f1-pov-005.mp4",
+      "poster": "media/mishmish/mm-fr-r13-f1-pov-005.jpg",
+      "size_bytes": 1904341,
+      "duration_s": 10.4,
+      "lufs": -13.8,
+      "status": "rendered"
+    },
+    {
+      "storyboard": "content/mishmish/mm-fr-r13-f3-holidays-001/storyboard3.json",
+      "status": "held",
+      "hold": "prop:mm:fix-render-r13-line-wave2:2026-12-13: slide 6 (« 4. Ajoute une petite pratique » on fr 05-personal-practice) cannot pass without new footage or a content rewrite. Measured on the live fr 05 screenshot (1287x2796): the practice rows start at x ~0.180-0.198 ('Mes pratiques' 0.180, 'Lecture du Coran' 0.186, 'Aucune série en cours' 0.198) while the tilted screen's left edge runs from x ~0.14 (y 0.36) to ~0.19 (y 0.85); a 9:16 crop with whole rows (to 'Valider' x ~0.79) is >= 0.64 wide = 0.52 tall, so it either cuts the row starts or shows the phone edge below y ~0.68, and any narrower window cuts 'Modifier' / 'Valider'. Render3 is full-bleed only, so the schema-1 strip crop used in mm-fr-006/007 is not available. Unblock with ONE of: (a) a real screen recording of the practice tab (any streak) as a new app asset, or (b) replace tip 4 with a tip shown by a clean screen and align the post caption's tip list (content rewrite, needs ChatGPT). Slides 5, 7, 8, 9 were fixed in this pass (cat crop, counter crop, prayer-list crop, room crop; solid band), so only slide 6 blocks. Slot 21 Dec 12:00Z kept.",
+      "schema_check": "ok"
+    },
+    {
+      "storyboard": "content/mishmish/mm-fr-r3-f2-30jours-001/storyboard3.json",
+      "status": "held",
+      "hold": "prop:mm:fix-render-r13-line-wave2:2026-12-13: cannot pass without new footage or a content rewrite. (H) Slide 2 « Après 30 jours : ton mois d'un coup d'œil » sits over a screen that says « Tes sept derniers jours » with 15 marked days of a September demo month: the screen contradicts '30 jours'. (R) Its crop [0.12,0.352,0.88,0.96] shows the phone bezel and store background, and no 9:16 crop of the tilted live fr 06-insights screenshot keeps the left-aligned header lines whole (they start at x ~0.169-0.181, the screen edge is at ~0.14-0.20), so the calendar cannot be shown cleanly. The only clean 'logged' screen, the 01-prayer-times list crop, shows one day, not a month. Unblock: a real 30-day calendar capture (CI smoke fixture or device recording), or rewrite the slide to a one-day claim and merge it with mm-fr-r12-f2-before-after-001, which already covers that.",
+      "schema_check": "ok"
+    },
+    {
+      "storyboard": "content/mishmish/mm-fr-r3-f4-asr-001/storyboard3.json",
+      "status": "held",
+      "hold": "prop:mm:fix-render-r13-line-wave2:2026-12-13: cannot pass without new footage and a content rewrite. (H1) The hook and post caption are dated « 10 décembre » (Asr 14h37, Maghrib 16h54), which is past: every number would have to be re-fetched for a new slot. (H2) Shot 4 « Les horaires de prière de ton lieu » follows « 14h37 : Asr » while the only prayer-times screen (live fr 01, demo data) shows Asr 17:00 / Maghrib 20:00 for Bruxelles: the screen contradicts the caption, and a crop without the times (as used in mm-fr-r12-f2-before-after-001) no longer shows 'horaires'. (H?) Shots 1-2 use Pixabay 126788, titled on its own page 'Nebi Mussa mosque at the Judean Desert' (West Bank): a possible political reading; it needs replacing with another vetted clip. (R) Shot 5 is the whole phone on the store background. Unblock: a rewrite task that picks a slot, re-fetches the times, replaces the desert clip and either drops the 'horaires' claim or uses a real in-app capture with the slot's times.",
+      "schema_check": "ok"
+    }
+  ]
+}

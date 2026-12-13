@@ -54,5 +54,5 @@ Reddit (r/belgium, r/brussels) could not be read: both reddit.com hosts refuse o
 
 | Asset | Page | Licence | Author | Check |
 |---|---|---|---|---|
-| Photo: tractor on a dirt road under trees | https://www.pexels.com/photo/tractor-on-dirt-road-under-trees-16324140/ | https://www.pexels.com/license/ | Muhammad Usman Khan (@muhammad-usman-khan-520127174) | Page read 2026-12-13: no AI label. **Risk:** an 85 mm shot may show the driver's face or a brand name. Check at the contact sheet. If either is readable, crop or swap the photo before posting. |
+| Photo (r1d, 13 Dec): unpaved farm track meeting a paved country lane, farm in the background | https://www.pexels.com/photo/rural-dirt-road-intersection-in-countryside-35368202/ | https://www.pexels.com/license/ | Sergej / SK Strannik (@strannik-sk) | Page read 2026-12-13: no AI label. Looked at by eye 2026-12-13 (500 px and 1400 px): no people, vehicles, plates, logos, readable text or traffic signs. Shot from the track, not from the paved road. Replaces Pexels 16324140 (tractor driving away, South-Asian farm track). |
 | Sound: "Vocal Mmms" | https://pixabay.com/music/vocal-vocal-mmms-213611/ | https://pixabay.com/service/license-summary/ | andrewfai | As in the other pieces. |

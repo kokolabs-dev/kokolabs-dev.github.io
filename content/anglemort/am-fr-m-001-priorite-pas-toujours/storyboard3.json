@@ -7,75 +7,90 @@
   "format": "S-c16-mistakes text-over-footage",
   "notes": "Trap in learners' words: jeuxvideo.com forum Belgique, thread « Je passe mon permis théorique dans 3jours » (05-07-2020): « tu te retrouves avec une personne ayant la priorité de droite, dois-tu lui céder le passage ? » (seen in a search excerpt on 2026-12-13; the page answers 403 to our fetcher, so the verbatim quote is unverified and is NOT shown on screen). Rules: art. 12.3.1 b) (vehicle coming out of a dirt track: no priority to the right, bank c16-fr-006) and art. 12.3.1 (driver already in a roundabout does not yield to the right, bank c16-fr-002). Commit as storyboard3.json.",
   "assets": {
-    "tractor": {
+    "trackexit": {
       "type": "image",
       "source": "pexels",
-      "url": "https://images.pexels.com/photos/16324140/pexels-photo-16324140.jpeg?auto=compress&cs=tinysrgb&w=1600",
-      "page_url": "https://www.pexels.com/photo/tractor-on-dirt-road-under-trees-16324140/",
+      "url": "https://images.pexels.com/photos/35368202/pexels-photo-35368202.jpeg?auto=compress&cs=tinysrgb&w=2400",
+      "page_url": "https://www.pexels.com/photo/rural-dirt-road-intersection-in-countryside-35368202/",
       "licence_url": "https://www.pexels.com/license/",
       "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
-      "title": "Tractor on Dirt Road under Trees",
-      "author": "Muhammad Usman Khan (https://www.pexels.com/@muhammad-usman-khan-520127174/)",
-      "notes": "Portrait 4480x6720, Canon EOS R 85 mm, 28 Dec 2022. Page read 2026-12-13: no AI label; page text mentions no driver, plate or logo. RISK: an 85 mm shot may show the tractor driver's face or a brand name on the tractor. Check at the contact sheet; if a face or brand is readable, crop to the dirt track or replace the photo before rendering."
+      "title": "Rural Dirt Road Intersection in Countryside",
+      "author": "Sergej (SK Strannik) (https://www.pexels.com/@strannik-sk/)",
+      "notes": "r1d 2026-12-13, replaces Pexels 16324140 (tractor driving away on a South-Asian farm track). Landscape 6192x4128, Nikon D850 24 mm, taken 21 Dec 2025; page read 2026-12-13: no AI label, no location stated (the same author's neighbouring uploads are Coesfeld, NRW, Germany). LOOKED AT BY EYE 2026-12-13 at 500 px and 1400 px: a muddy unpaved farm track in the foreground runs into a narrow paved lane (wet asphalt, no markings) that crosses left-right and leads to a red-brick farm with a dark roof; bare trees and a hedge; winter light. No people, no vehicles, no plates, no logos, no readable text, no traffic signs. Only objects outside the crop band: a small grey utility box at x 0.07 and a thin leaning pole at x 0.60. LIMIT: the photo is taken from the dirt track, looking at where it meets the paved lane, not from the paved road; no vehicle at the track exit. Best match found after ~30 Pexels/Pixabay candidates looked at (see RESULT.md). Crops: every shot stays inside x 0.17-0.545 (a full-height 9:16 band = 0.375 of the width), centred on the junction and the farm; fetched at w=2400 because the band is upscaled about 1.2x."
     }
   },
   "shots": [
     {
-      "asset": "tractor",
-      "duration": 3.5,
-      "crop": [0, 0, 1, 1],
+      "asset": "trackexit",
+      "duration": 2.0,
+      "crop": [0.17, 0.0, 0.545, 1.0],
       "push_in": 0.05,
       "caption_style": "outline",
-      "captions": [
-        {"text": "Il vient de ta droite. Tu cèdes ?", "at": 0.0, "until": 2.0},
-        {"text": "Pas toujours.", "at": 2.0}
-      ]
+      "captions": [{"text": "Il vient de ta\ndroite. Tu cèdes ?", "at": 0.0}]
     },
     {
-      "asset": "tractor",
-      "duration": 3.6,
-      "crop": [0.05, 0.1, 0.95, 0.95],
+      "asset": "trackexit",
+      "duration": 1.5,
+      "crop": [0.17, 0.0, 0.545, 1.0],
+      "push_in": 0.05,
+      "caption_style": "outline",
+      "captions": [{"text": "Pas toujours.", "at": 0.0}]
+    },
+    {
+      "asset": "trackexit",
+      "duration": 1.8,
+      "crop": [0.18, 0.2, 0.53, 1.0],
       "push_in": 0.03,
       "caption_style": "outline",
-      "captions": [
-        {"text": "Il sort d'un chemin de terre ?", "at": 0.0, "until": 1.8},
-        {"text": "C'est lui qui te laisse passer.", "at": 1.8}
-      ]
+      "captions": [{"text": "Il sort d'un\nchemin de terre ?", "at": 0.0}]
     },
     {
-      "asset": "tractor",
-      "duration": 2.4,
-      "crop": [0.1, 0.15, 0.9, 0.95],
-      "push_in": 0.02,
-      "caption_style": "outline",
-      "captions": [{"text": "Code de la route, art. 12.3.1 b)", "at": 0.0}]
-    },
-    {
-      "asset": "tractor",
-      "duration": 3.6,
-      "crop": [0.0, 0.0, 0.85, 0.85],
+      "asset": "trackexit",
+      "duration": 1.8,
+      "crop": [0.18, 0.2, 0.53, 1.0],
       "push_in": 0.03,
       "caption_style": "outline",
-      "captions": [
-        {"text": "Déjà dans le\nrond-point ?", "at": 0.0, "until": 1.8},
-        {"text": "Celui qui veut entrer t'attend.", "at": 1.8}
-      ]
+      "captions": [{"text": "C'est lui qui te\nlaisse passer.", "at": 0.0}]
     },
     {
-      "asset": "tractor",
+      "asset": "trackexit",
       "duration": 2.4,
-      "crop": [0.1, 0.1, 0.95, 0.95],
+      "crop": [0.2, 0.3, 0.52, 0.95],
       "push_in": 0.02,
       "caption_style": "outline",
-      "captions": [{"text": "Code de la route, art. 12.3.1", "at": 0.0}]
+      "captions": [{"text": "Code de la route,\nart. 12.3.1 b)", "at": 0.0}]
     },
     {
-      "asset": "tractor",
+      "asset": "trackexit",
+      "duration": 1.8,
+      "crop": [0.17, 0.0, 0.545, 1.0],
+      "push_in": 0.03,
+      "caption_style": "outline",
+      "captions": [{"text": "Déjà dans le\nrond-point ?", "at": 0.0}]
+    },
+    {
+      "asset": "trackexit",
+      "duration": 1.8,
+      "crop": [0.17, 0.0, 0.545, 1.0],
+      "push_in": 0.03,
+      "caption_style": "outline",
+      "captions": [{"text": "Celui qui veut\nentrer t'attend.", "at": 0.0}]
+    },
+    {
+      "asset": "trackexit",
+      "duration": 2.4,
+      "crop": [0.2, 0.25, 0.52, 0.95],
+      "push_in": 0.02,
+      "caption_style": "outline",
+      "captions": [{"text": "Code de la route,\nart. 12.3.1", "at": 0.0}]
+    },
+    {
+      "asset": "trackexit",
       "duration": 2.6,
-      "crop": [0, 0, 1, 1],
+      "crop": [0.17, 0.0, 0.545, 1.0],
       "push_in": 0.02,
       "caption_style": "outline",
-      "captions": [{"text": "Pas d'exception ?\nPriorité de droite.", "at": 0.0}]
+      "captions": [{"text": "Pas d'exception ?\nPriorité\nde droite.", "at": 0.0}]
     }
   ],
   "end_card": {

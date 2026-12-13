@@ -45,7 +45,7 @@ Angle Mort arrive bientôt sur l'App Store. 12,99 €, une seule fois. Pas d'abo
 
 | Asset | Page | Licence | Author | Check |
 |---|---|---|---|---|
-| Photo: quiet city intersection with brick buildings | https://www.pexels.com/photo/brick-building-by-the-street-25037492/ | https://www.pexels.com/license/ | Joaquin Carfagna (@joaquin-carfagna-3131171) | Page read 2026-12-13: no AI label. Title and alt mention no people, plates or logos. **Not checked by eye:** at the contact sheet, check that no street sign or plate is readable. |
+| Photo (r1d, 13 Dec; same photo in the carousel am-fr-q-001c): misty rural crossroads, unmarked asphalt, a road branching right along bare trees | https://www.pexels.com/photo/rural-road-intersection-with-bare-winter-trees-35340227/ | https://www.pexels.com/license/ | Sergej / SK Strannik (@strannik-sk) | Page read 2026-12-13: no AI label. Looked at by eye 2026-12-13 (500 px and 1400 px): no road markings, people, vehicles, plates or logos. A street-name post and roadside delineator/chevron posts stand outside the crop band (x 0.45-0.825) used by every shot. Replaces Pexels 25037492 (no-entry sign, double yellow lines). |
 | Sound: "Vocal Mmms" | https://pixabay.com/music/vocal-vocal-mmms-213611/ | https://pixabay.com/service/license-summary/ | andrewfai | Already used in the rendered MishMish r9-r12 clips (no AI label noted there). Not listened to in this session. |
 
 ## Measure

@@ -86,8 +86,8 @@
   "tool": "lang-check",
   "api": "https://api.languagetool.org/v2/check",
   "branch": "operator/content-render-fr-r13w2-2026-12-13",
-  "commit": "5ca41c9a0a7af62d9a250d4e3d95a3ebe582dfa2",
-  "generated_utc": "2026-12-13T11:34:43Z",
+  "commit": "a421654c9a7c0f70a82259820c4a2fa571b242ca",
+  "generated_utc": "2026-12-13T14:37:25Z",
   "language_map": {
     "fr": "fr-BE",
     "nl": "nl-BE",

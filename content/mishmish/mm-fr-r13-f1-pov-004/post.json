@@ -1,0 +1,92 @@
+{
+  "id": "mm-fr-r13-f1-pov-004",
+  "post_id": "mm-fr-r13-pov04",
+  "app": "mishmish",
+  "lang": "fr",
+  "market": "FR (+ BE, Maghreb francophone); Paris time, the caption sends other cities to their mosque",
+  "strategy_tag": "S-mm-fr-F1-pov-maghrib-commute-saturday",
+  "strategy_tags": {"hook": "pov-own-moment+real-time", "format": "F1-screen-only", "language": "fr", "mode": "story+demo", "angle": "maghrib-on-the-way-home-saturday", "prayer": "maghrib", "footage": "app-screens-only"},
+  "status": "WRITTEN, NOT RENDERED, NOT REVIEWED. Do not post or schedule until render3 has produced the MP4, the contact-sheet review writes PASS (checks 1-5 in storyboard notes) and ChatGPT scores it >= 8/10.",
+  "kind": "video",
+  "video": "media/mishmish/mm-fr-r13-f1-pov-004.mp4",
+  "poster": "media/mishmish/mm-fr-r13-f1-pov-004.jpg",
+  "duration_s": 13.8,
+  "ai_media": false,
+  "ai_media_basis": "no stock and no generated pixel: all shots are live FR App Store screenshots (02-focus lower crop, 03-companion-room, 05-personal-practice, 06-insights); sound is Pixabay 'Vocal Mmms' (andrewfai), Pixabay Content License",
+  "caption": "Paris, samedi 19 décembre : Maghrib tombe à 16h55. Et toi, à cette heure-là, t’es encore dans le métro, les bras chargés de courses…\nAvec MishMish, tu reçois une alerte à l’heure de chaque adhan. Sur le trajet, ta petite pratique du jour t’attend dans l’appli. Une fois chez toi, tu ouvres un écran calme pour prier, tu appuies sur « J’ai prié » et ta prière s’ajoute à ton calendrier.\nDans l’appli, les horaires sont calculés pour ton lieu et la méthode de ton choix. Vérifie toujours l’horaire de ta mosquée.\nEt toi, le samedi, Maghrib te trouve où ? Dans le métro, en courses, déjà chez toi ?\nAbonnement MishMish Pro, renouvelé automatiquement, sur l’App Store et Google Play.\nLien dans la bio",
+  "hashtags": ["#prière", "#maghrib", "#musulman", "#muslimtok", "#samedi"],
+  "hashtags_note": "Separate line after the caption (or first comment), so the caption text itself ends with « Lien dans la bio ».",
+  "on_screen_text": [
+    "Paris, samedi 19 décembre : Maghrib à 16h55",
+    "Et toi, encore dans le métro",
+    "Une alerte pile à l’heure de l’adhan",
+    "Dans le métro, ta petite pratique du jour",
+    "Chez toi, un écran calme pour prier",
+    "Tu pries, puis « J’ai prié »",
+    "Samedi : Maghrib noté dans ton calendrier",
+    "End card: MishMish / Abonnement MishMish Pro, renouvelé automatiquement / Lien dans la bio"
+  ],
+  "hook_variants": [
+    {"id": "H1", "text": "Paris, samedi 19 décembre : Maghrib à 16h55", "status": "in the storyboard (shot 1, then « Et toi, encore dans le métro »)"},
+    {"id": "H2", "text": "Maghrib tombe… et toi, encore dans le métro", "status": "alternative, moment-first, the number moves to the caption; swap into shot 1 caption 1 (then caption 2 becomes « Samedi 19 décembre, 16h55 à Paris »)"},
+    {"id": "H3", "text": "16h55, samedi : Maghrib te trouve dans le métro", "status": "alternative, number + place in one line (8 words; give it 0.0-1.5 s, pop fits)"}
+  ],
+  "hook_variants_note": "All three checked on api.languagetool.org fr-BE (13 Dec 2026): blocking hits only Maghrib (allowlisted). No 'POV', 'Isha', 'salat', 'tasbih' or 'scroll' (noun): blocking and not allowlisted.",
+  "suggested_slot": {
+    "tiktok_utc": "2026-12-19T19:30:00Z",
+    "instagram_reel_utc": "2026-12-19T20:00:00Z",
+    "local": "Sat 19 Dec 2026, 20:30 Paris (TikTok), 21:00 Paris (IG Reel), the evening of the day named on screen",
+    "why": "same evening slot as r11/r12 videos; first free day after r12 (15-18 Dec)",
+    "if_moved": "The hook names Saturday 19 December. If this slot is missed, refetch api.aladhan.com for the new date (Paris, method 12) and change shot 1, the caption, the weekday and times_source together, or use H2 (no date) in shot 1 and drop the date from the caption."
+  },
+  "posts": [
+    {"platform": "tiktok", "account": "tiktok:@mishmish548 (French MishMish TikTok once created and connected in Zernio)", "scheduled_utc": "2026-12-19T19:30:00Z"},
+    {"platform": "instagram_reels", "account": "instagram:@mishmishprayer (never @mishmishapp)", "scheduled_utc": "2026-12-19T20:00:00Z"}
+  ],
+  "not_posted_on": {"youtube_shorts": "no MishMish channel"},
+  "sound": "Embedded bed: Pixabay 'Vocal Mmms' (andrewfai) from 150.0 s, https://pixabay.com/music/vocal-vocal-mmms-213611/, licence https://pixabay.com/service/license-summary/. Post with the rendered audio, no platform library music.",
+  "licences": [
+    {"asset": "app_focus_fr / app_room_fr / app_practice_fr / app_insights_fr", "source": "own app, public FR App Store screenshots 02, 03, 05, 06 (demo data)", "page_url": "https://apps.apple.com/fr/app/id6788795610", "licence_url": null},
+    {"asset": "sound", "source": "Pixabay", "page_url": "https://pixabay.com/music/vocal-vocal-mmms-213611/", "licence_url": "https://pixabay.com/service/license-summary/"}
+  ],
+  "times_source": {
+    "api": "https://api.aladhan.com/v1/timingsByCity/19-12-2026?city=Paris&country=France&method=12&school=0, read 13 Dec 2026",
+    "city": "Paris", "date": "2026-12-19", "method": "12 (Union des Organisations Islamiques de France)", "school": "0 STANDARD", "timezone": "Europe/Paris",
+    "maghrib": "16:55", "sunrise": "08:40", "sunset": "16:55",
+    "cross_checks": {"method_3_mwl_school_0": "Maghrib 16:55 (Maghrib = sunset in both)"},
+    "not_shown": "Fajr and Isha differ by method (Fajr 07:22 UOIF vs 06:44 MWL, Isha 18:13 vs 18:45): none is printed",
+    "uncertainty": "the fetch summary showed meta coordinates 8.89/7.78; the times (sunrise 08:40, sunset 16:55) match Paris and the r12 16 Dec values, so they are taken as Paris. Some mosque calendars add a few minutes to Maghrib: the caption says to check the mosque."
+  },
+  "truth_table": [
+    {"claim": "«Une alerte pile à l’heure de l’adhan» / caption «tu reçois une alerte à l’heure de chaque adhan»", "listing": "l.3 «reçois une alerte à l’heure de chaque adhan»"},
+    {"claim": "«Dans le métro, ta petite pratique du jour» / caption «ta petite pratique du jour t’attend dans l’appli»", "listing": "l.18 «une pratique personnelle» + 05-personal-practice screenshot («Mes pratiques», «Lecture du Coran 5 pages par jour», «Tasbih 33 fois par jour», demo data)"},
+    {"claim": "«Chez toi, un écran calme pour prier» / caption «tu ouvres un écran calme pour prier»", "listing": "l.9 «Ouvre un écran de concentration calme pour la prière.»"},
+    {"claim": "«Tu pries, puis « J’ai prié »» / «Samedi : Maghrib noté dans ton calendrier» / caption «ta prière s’ajoute à ton calendrier»", "listing": "02-focus screenshot button «J’ai prié» + l.6 «note tes prières et retrouve ton calendrier et ton historique»"},
+    {"claim": "caption «les horaires sont calculés pour ton lieu et la méthode de ton choix»", "listing": "l.6 «Consulte les horaires calculés pour le lieu et la méthode de ton choix»"},
+    {"claim": "caption «Vérifie toujours l’horaire de ta mosquée»", "listing": "l.23 «vérifie-les auprès de ta mosquée de confiance»"},
+    {"claim": "end card + caption «Abonnement MishMish Pro, renouvelé automatiquement»", "listing": "l.25 «MishMish Pro est un abonnement … à renouvellement automatique»; the listing's «facultatif» is NOT repeated (KNOWN_ISSUES l.45: the subscription is required for new users on live 1.0.20)"},
+    {"claim": "«sur l’App Store et Google Play»", "listing": "MishMish is on both (id6788795610, com.sahar.app), as in the r11/r12 records"},
+    {"claim": "«Maghrib à 16h55»", "listing": "not an app claim: api.aladhan.com, Paris, 19 Dec 2026 (times_source)"},
+    {"claim": "no «gratuit» / «free» / «facultatif», no testimonial", "listing": "«Et toi, encore dans le métro» addresses the viewer; nobody is quoted"}
+  ],
+  "listing_source": "https://itunes.apple.com/lookup?id=6788795610&country=fr&lang=fr, version 1.0.20 (released 2026-12-10), read 13 Dec 2026; line numbers = description split on newlines, blank lines counted (same numbering as the r11/r12 records; line starts re-read 13 Dec)",
+  "tracking": {
+    "ct": "tiktok-mm-fr-r13-1",
+    "tiktok": {
+      "app_store": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=tiktok-mm-fr-r13-1&mt=8",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dtiktok%26utm_medium%3Dsocial%26utm_campaign%3Dmm-fr-r13-1"
+    },
+    "instagram": {
+      "app_store": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=ig-mm-fr-r13-1&mt=8",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dmm-fr-r13-1"
+    },
+    "note": "r9-r12 link convention (Apple counts ct only with pt; Play attributes via referrer=). MM_PT_PLACEHOLDER = App Store provider token, not in data/. Captions carry no links: bio / pinned comment."
+  },
+  "decision_rule": {
+    "baseline": "MishMish TikTok median ~73 views; best = 548 (pov-002 / cat-001, 9 Dec, France 45-48%)",
+    "readout": "TikTok and IG at 48 h (21 Dec 19:30Z), then 7 days (26 Dec) for store visits by ct",
+    "replace": "under 300 TikTok views at 48 h: replace the slot's next French video with a different moment or hook (H2 first) instead of re-posting this one",
+    "expand": ">= 300 views with France top country: repeat the Maghrib-on-the-way-home moment for another city (Lyon, Bruxelles) with its own aladhan time",
+    "stop": "~70 views and France < 30%: stop number-first hooks in French (compare with r12 pov-002 and r13 pov-005, which has no number)"
+  }
+}

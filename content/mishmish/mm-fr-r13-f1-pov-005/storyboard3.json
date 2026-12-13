@@ -1,0 +1,124 @@
+{
+  "schema": 3,
+  "kind": "video",
+  "app": "mishmish",
+  "id": "mm-fr-r13-f1-pov-005",
+  "lang": "fr",
+  "format": "F1 POV screen-only",
+  "arabic_font": "sans",
+  "notes": "ext:mm:content-fr-r13-posts-rq:2026-12-13. Fifth French F1 POV, same template as mm-fr-r12-f1-pov-002/003 (viewer's own moment while scrolling, then the app; the 548-view structure, France 45-48%). NEW MOMENT: the weekend afternoon scroll on the sofa, Sunday 20 Dec. Hook WITHOUT a number on purpose (r12 pov-002 and r13 pov-004 are number-first): this post tests the moment alone. Asr is named but no time is printed, so the Standard/Hanafi difference (Paris 20 Dec, api.aladhan.com/v1/timingsByCity/20-12-2026?city=Paris&country=France&method=12: school 0 Asr 14:39, school 1 Asr 15:11, read 13 Dec 2026) does not matter: after two hours of scrolling from lunch, Asr has come in under either calculation. New angle vs r11/r12: after the prayer, a small personal practice (5 pages of Quran a day) on the NEW screen 05-personal-practice. SCREENS: live FR App Store screenshots of MishMish 1.0.20 (itunes lookup id 6788795610 country=fr, read 13 Dec 2026). 05-personal-practice looked at full size by this session (layout in mm-fr-r13-f1-pov-004 notes): crop [0.215,0.35,0.795,0.825], 9:16, 'Pratique' + cat above the band, 'Lecture du Coran 5 pages par jour / 3 jours de suite / Valider' and 'Tasbih 33 fois par jour' below it. 02-focus ONLY with the lower crop [0.215,0.46,0.795,0.94] (no 'C'est l'heure de Dhuhr' in an Asr video). 03-companion-room full crop for the opener and the r11/r12 second crop [0.215,0.40,0.795,0.88] for the close. 01-prayer-times NOT used. REVIEW CHECKS on the contact sheet: (1) no 'Dhuhr' in shots 2-3; (2) shots 4-5: no dynamic island / status icons / rounded corner at the top right (else y0 0.36); 'Lecture du Coran' and '5 pages par jour' readable below the band in shot 4 since the caption names them; 'Valider' and '3 jours de suite' visible in shot 5; (3) the cat visible below the band in shots 1 and 6; (4) no phone bezel in any cell; (5) shot 1 opens on the cat's room like r12 pov-003: if the reviewer finds the two openers interchangeable, swap shot 1 to the 05 crop with the same captions. Gate before posting: render + contact-sheet PASS + ChatGPT pre-posting score >= 8/10. ai_media false. End card: «Abonnement MishMish Pro, renouvelé automatiquement» (KNOWN_ISSUES l.45; no paywall-truth verdict in data/). lang-check: tested 13 Dec 2026 on api.languagetool.org fr-BE with the exact strings: blocking hits only MishMish (allowlisted); 'scroll' (noun) and 'aprem' are blocking and not allowlisted, so the captions use the verb 'scrolles' / 'scrolle' (accepted).",
+  "assets": {
+    "app_room_fr": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/8b/f4/5d8bf444-295d-03be-b09b-9e408a0e3757/MM-baseline-fr-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/fr/app/id6788795610",
+      "title": "MishMish FR App Store screenshot 03 (companion room)"
+    },
+    "app_focus_fr": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/03/0e/50030e0e-b684-e17d-5de7-4800565d99de/MM-baseline-fr-iphone-02-focus.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/fr/app/id6788795610",
+      "title": "MishMish FR App Store screenshot 02 (focus screen, demo data), lower crop only"
+    },
+    "app_practice_fr": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/ad/f8/65adf8bd-5072-3873-c2a7-d42f2be4765b/MM-baseline-fr-iphone-05-personal-practice.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/fr/app/id6788795610",
+      "title": "MishMish FR App Store screenshot 05 (personal practice, demo data)"
+    }
+  },
+  "shots": [
+    {
+      "asset": "app_room_fr",
+      "duration": 2.6,
+      "crop": [0.215, 0.36, 0.795, 0.84],
+      "push_in": 0.04,
+      "caption_style": "band",
+      "captions": [
+        {"text": "Dimanche, canapé, deux heures que tu scrolles", "at": 0.0, "until": 1.5, "pop": "words"},
+        {"text": "Et Asr est déjà là", "at": 1.5, "until": 2.6}
+      ]
+    },
+    {
+      "asset": "app_focus_fr",
+      "duration": 2.0,
+      "crop": [0.215, 0.46, 0.795, 0.94],
+      "push_in": 0.06,
+      "caption_style": "band",
+      "captions": [
+        {"text": "Pause : prie d’abord, scrolle après", "at": 0.0, "until": 2.0}
+      ]
+    },
+    {
+      "asset": "app_focus_fr",
+      "duration": 2.2,
+      "crop": [0.215, 0.46, 0.795, 0.94],
+      "push_in": 0.09,
+      "caption_style": "band",
+      "captions": [
+        {"text": "Les applis qui t’aspirent, bloquées pendant la session", "at": 0.0, "until": 1.2},
+        {"text": "sur les appareils compatibles", "at": 1.2, "until": 2.2}
+      ]
+    },
+    {
+      "asset": "app_practice_fr",
+      "duration": 2.2,
+      "crop": [0.215, 0.35, 0.795, 0.825],
+      "push_in": 0.04,
+      "caption_style": "band",
+      "captions": [
+        {"text": "Puis 5 pages de Coran, à ton rythme", "at": 0.0, "until": 2.2}
+      ]
+    },
+    {
+      "asset": "app_practice_fr",
+      "duration": 1.8,
+      "crop": [0.215, 0.35, 0.795, 0.825],
+      "push_in": 0.08,
+      "caption_style": "band",
+      "captions": [
+        {"text": "Tu valides, ta série continue", "at": 0.0, "until": 1.8}
+      ]
+    },
+    {
+      "asset": "app_room_fr",
+      "duration": 1.6,
+      "crop": [0.215, 0.40, 0.795, 0.88],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        {"text": "Le chat approuve ce dimanche", "at": 0.0, "until": 1.6}
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "MishMish",
+    "store_line": "Abonnement MishMish Pro,\nrenouvelé automatiquement",
+    "url_line": "Lien dans la bio",
+    "duration": 2.0
+  },
+  "sound": {
+    "source": "pixabay",
+    "url": "https://cdn.pixabay.com/download/audio/2024/05/31/audio_dfcc64f061.mp3?filename=andrewfai-vocal-mmms-213611.mp3",
+    "page_url": "https://pixabay.com/music/vocal-vocal-mmms-213611/",
+    "licence_url": "https://pixabay.com/service/license-summary/",
+    "title": "Vocal Mmms",
+    "author": "andrewfai",
+    "start": 180.0,
+    "notes": "Same file and page as r9-r12 (Pixabay Content License, 3:37 = 217 s, no AI label, page read by the r11 session 12 Dec 2026). start 180.0 s, different from every earlier bed (5, 30, 60, 90, 120, 150). 180 + 14.4 s = 194.4 s, inside 217 s. Not heard by this session: the reviewer listens once."
+  },
+  "post_caption": "Dimanche après-midi, canapé, téléphone en main… deux heures que tu scrolles, et Asr est déjà là.\nAvec MishMish, tu ouvres un écran calme pour prier et, sur les appareils compatibles, tu peux bloquer les applis de ton choix pendant la session. Ensuite, une petite pratique à ton rythme, comme 5 pages de Coran par jour : tu valides, et ta série continue.\nEt toi, c’est quoi ta pratique du dimanche ?\nAbonnement MishMish Pro, renouvelé automatiquement, sur l’App Store et Google Play.\nLien dans la bio",
+  "_tracking": {
+    "post_id": "mm-fr-r13-pov05",
+    "ct": "tiktok-mm-fr-r13-2",
+    "strategy": "S-mm-fr-F1-pov-sunday-sofa-scroll",
+    "strategy_tags": {"hook": "pov-own-moment-no-number", "format": "F1-screen-only", "language": "fr", "mode": "story+demo", "angle": "weekend-afternoon-scroll-then-practice", "prayer": "asr", "footage": "app-screens-only"},
+    "account": {"tiktok": "tiktok:@mishmish548 (French MishMish account once created and connected in Zernio)", "instagram": "instagram:@mishmishprayer (never @mishmishapp)"},
+    "slot_utc": {"tiktok": "2026-12-20T19:30:00Z", "instagram_reel": "2026-12-20T20:00:00Z"},
+    "ai_media": false,
+    "gate": "render + contact-sheet review + ChatGPT pre-posting score >= 8/10"
+  }
+}

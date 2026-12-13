@@ -1,0 +1,79 @@
+{
+  "id": "mm-fr-r13-f3-holidays-001",
+  "post_id": "mm-fr-r13-holidays01",
+  "app": "mishmish",
+  "lang": "fr",
+  "market": "FR (+ BE, Maghreb francophone)",
+  "strategy_tag": "S-mm-fr-F3-holiday-7-tips",
+  "strategy_tags": {"hook": "relatable-question+list", "format": "F3-story-10", "language": "fr", "mode": "utility+demo", "angle": "keep-prayers-during-year-end-holidays", "prayer": "all-unnamed", "footage": "stock+app-screens"},
+  "status": "WRITTEN, NOT RENDERED, NOT REVIEWED. Do not post or schedule until render3 has produced the 10 slides, the contact-sheet review writes PASS (checks 1-6 in storyboard notes) and ChatGPT scores it >= 8/10.",
+  "kind": "carousel",
+  "slides_dir": "media/mishmish/mm-fr-r13-f3-holidays-001/",
+  "ai_media": false,
+  "ai_media_basis": "no generated pixel: Pixabay video 31549 (Joe_hackney) and Pixabay photo 3434857 (Ahmedsaborty, tea-glass crop only), both looked at by earlier sessions; live FR App Store screenshots 02, 03, 04, 05, 06",
+  "caption": "Les vacances de fin d’année sont là : plus de cours, plus de réveil, et les prières glissent sans qu’on s’en rende compte.\nSept astuces pour garder le rythme : active l’alerte de chaque adhan, change de ville dans l’appli quand tu voyages (et vérifie l’horaire de la mosquée du coin), garde un écran calme pour prier, ajoute une petite pratique, lis tes adhkar du matin avec le compteur, note chaque prière et passe saluer ton chat.\nEnregistre ce post avant de partir. Et toi, quelle est ton astuce pour les vacances ?\nAbonnement MishMish Pro, renouvelé automatiquement, sur l’App Store et Google Play.\nLien dans la bio",
+  "hashtags": ["#prière", "#vacances", "#musulman", "#muslimtok", "#astuces"],
+  "hashtags_note": "Separate line after the caption (or first comment), so the caption text ends with « Lien dans la bio ».",
+  "on_screen_text": [
+    "1: Vacances : tes prières partent aussi en vacances ? / 7 astuces pour garder le rythme, à enregistrer",
+    "2: Sans cours ni boulot, les repères sautent / Et les prières glissent, l’une après l’autre",
+    "3: 1. Active l’alerte de chaque adhan / Même quand tes journées n’ont plus d’horaire",
+    "4: 2. En voyage, change de ville dans l’appli / Horaires selon le lieu choisi ; vérifie avec ta mosquée",
+    "5: 3. Maison bruyante ? Un écran calme pour prier / Blocage d’applis sur les appareils compatibles",
+    "6: 4. Ajoute une petite pratique / Tu la valides chaque jour, à ton rythme",
+    "7: 5. Tes adhkar du matin, avec compteur / Une phrase à la fois, à ton rythme",
+    "8: 6. Note chaque prière, même en vacances / Ton calendrier garde la trace de tes journées",
+    "9: 7. Un petit rituel : salue ton chat / Ton compagnon MishMish, dans sa chambre douillette",
+    "10: Tes vacances, avec MishMish / Abonnement MishMish Pro, renouvelé automatiquement"
+  ],
+  "hook_variants": [
+    {"id": "H1", "text": "Vacances : tes prières partent aussi en vacances ?", "status": "in the storyboard (slide 1)"},
+    {"id": "H2", "text": "Vacances : 7 astuces pour garder tes prières", "status": "alternative (list-first, the number up front)"},
+    {"id": "H3", "text": "Plus de réveil… et tes prières, alors ?", "status": "alternative (the moment first)"}
+  ],
+  "hook_variants_note": "Checked on api.languagetool.org fr-BE (13 Dec 2026): no blocking match.",
+  "suggested_slot": {
+    "tiktok_photo_utc": "2026-12-21T12:00:00Z",
+    "local": "Mon 21 Dec 2026, 13:00 Paris (lunch scroll, first weekday of the French school holidays)",
+    "why": "lunch slot like the r11/r12 carousels; the two evening slots of 19-20 Dec carry the videos",
+    "if_moved": "valid until ~2 Jan 2027 (no date on the slides)"
+  },
+  "posts": [
+    {"platform": "tiktok_photo", "account": "tiktok:@mishmish548, photo mode (French MishMish TikTok once created and connected in Zernio)", "scheduled_utc": "2026-12-21T12:00:00Z"}
+  ],
+  "not_posted_on": {"instagram": "carousels got 1-7 views there (readout 11 Dec)", "youtube_shorts": "n/a (photo carousel)"},
+  "sound": "TikTok photo mode needs a sound: upload the Pixabay 'Vocal Mmms' bed (andrewfai, https://pixabay.com/music/vocal-vocal-mmms-213611/, licence https://pixabay.com/service/license-summary/) if Zernio accepts a track; otherwise post without library music (owner rule).",
+  "licences": [
+    {"asset": "winter_dawn_stream", "source": "Pixabay video 31549 (Joe_hackney)", "page_url": "https://pixabay.com/videos/sunrise-winter-forest-river-ice-31549/", "file_url": "https://cdn.pixabay.com/video/2020/01/24/31549-387675144_large.mp4", "licence_url": "https://pixabay.com/service/license-summary/"},
+    {"asset": "tea_tray", "source": "Pixabay photo 3434857 (Ahmedsaborty), tea-glass crop only", "page_url": "https://pixabay.com/photos/lantern-ramadan-tea-egypt-3434857/", "file_url": "https://cdn.pixabay.com/photo/2018/05/27/22/55/lantern-3434857_1280.jpg", "licence_url": "https://pixabay.com/service/license-summary/"},
+    {"asset": "app_focus_fr / app_practice_fr / app_adhkar_fr / app_insights_fr / app_room_fr", "source": "own app, public FR App Store screenshots 02, 05, 04, 06, 03 (demo data)", "page_url": "https://apps.apple.com/fr/app/id6788795610", "licence_url": null}
+  ],
+  "times_source": "none: no prayer time is printed in this asset",
+  "truth_table": [
+    {"claim": "«1. Active l’alerte de chaque adhan» / caption «active l’alerte de chaque adhan»", "listing": "l.3 «reçois une alerte à l’heure de chaque adhan»"},
+    {"claim": "«2. En voyage, change de ville dans l’appli» + «Horaires selon le lieu choisi ; vérifie avec ta mosquée»", "listing": "l.6 «Consulte les horaires calculés pour le lieu et la méthode de ton choix» + l.23 «vérifie-les auprès de ta mosquée de confiance»"},
+    {"claim": "«3. … Un écran calme pour prier» + «Blocage d’applis sur les appareils compatibles»", "listing": "l.9 «Ouvre un écran de concentration calme pour la prière. Sur les appareils compatibles, tu peux aussi choisir des applications à bloquer pendant une session»"},
+    {"claim": "«4. Ajoute une petite pratique» + «Tu la valides chaque jour, à ton rythme»", "listing": "l.18 «une pratique personnelle» + 05-personal-practice screenshot («+ Ajouter une pratique», «Valider», «par jour»)"},
+    {"claim": "«5. Tes adhkar du matin, avec compteur» + «Une phrase à la fois, à ton rythme»", "listing": "l.11 «Les adhkar, une phrase à la fois» + l.12 (texte arabe, références, compteur) + 04-adhkar screenshot («Matin : une sélection d’adhkar», counter «0 sur 3»)"},
+    {"claim": "«6. Note chaque prière, même en vacances» + «Ton calendrier garde la trace de tes journées»", "listing": "l.6 «note tes prières et retrouve ton calendrier et ton historique» + 06-insights screenshot (calendar, demo data)"},
+    {"claim": "«7. Un petit rituel : salue ton chat» + «Ton compagnon MishMish, dans sa chambre douillette»", "listing": "l.15 «Salue ton chat dans sa chambre douillette»"},
+    {"claim": "slide 10 + caption «Abonnement MishMish Pro, renouvelé automatiquement»", "listing": "l.25 «MishMish Pro est un abonnement … à renouvellement automatique»; «facultatif» not repeated (KNOWN_ISSUES l.45)"},
+    {"claim": "«sur l’App Store et Google Play»", "listing": "MishMish is on both (id6788795610, com.sahar.app)"},
+    {"claim": "slides 1-2 (holidays, «les repères sautent»)", "listing": "no app claim: the viewer's situation; no testimonial, no prayer time, no «gratuit» / «free»"}
+  ],
+  "listing_source": "https://itunes.apple.com/lookup?id=6788795610&country=fr&lang=fr, version 1.0.20 (released 2026-12-10), read 13 Dec 2026, same line numbering as the r11/r12 records",
+  "tracking": {
+    "ct": "tiktok-mm-fr-r13-3",
+    "tiktok": {
+      "app_store": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=tiktok-mm-fr-r13-3&mt=8",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dtiktok%26utm_medium%3Dsocial%26utm_campaign%3Dmm-fr-r13-3"
+    },
+    "note": "r9-r12 link convention. MM_PT_PLACEHOLDER = App Store provider token, not in data/. Bio / pinned comment only."
+  },
+  "decision_rule": {
+    "baseline": "MishMish TikTok photo-mode carousels so far: ~70 views (r3 log carousel)",
+    "readout": "TikTok at 48 h (23 Dec 12:00Z): views, saves, completion; 7 days (28 Dec) store visits by ct",
+    "replace": "under 300 views at 48 h: no second holiday carousel; the next French carousel slot gets a different format (F2 before/after or a customer-question carousel)",
+    "expand": ">= 300 views or saves >= 2% of views: list carousels work in French; one save-worthy list per week (next: Ramadan prep, from mid-January)"
+  }
+}

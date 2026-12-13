@@ -1,0 +1,88 @@
+{
+  "id": "mm-fr-r13-f1-pov-005",
+  "post_id": "mm-fr-r13-pov05",
+  "app": "mishmish",
+  "lang": "fr",
+  "market": "FR (+ BE, Maghreb francophone)",
+  "strategy_tag": "S-mm-fr-F1-pov-sunday-sofa-scroll",
+  "strategy_tags": {"hook": "pov-own-moment-no-number", "format": "F1-screen-only", "language": "fr", "mode": "story+demo", "angle": "weekend-afternoon-scroll-then-practice", "prayer": "asr", "footage": "app-screens-only"},
+  "status": "WRITTEN, NOT RENDERED, NOT REVIEWED. Do not post or schedule until render3 has produced the MP4, the contact-sheet review writes PASS (checks 1-5 in storyboard notes) and ChatGPT scores it >= 8/10.",
+  "kind": "video",
+  "video": "media/mishmish/mm-fr-r13-f1-pov-005.mp4",
+  "poster": "media/mishmish/mm-fr-r13-f1-pov-005.jpg",
+  "duration_s": 14.4,
+  "ai_media": false,
+  "ai_media_basis": "no stock and no generated pixel: all shots are live FR App Store screenshots (03-companion-room, 02-focus lower crop, 05-personal-practice); sound is Pixabay 'Vocal Mmms' (andrewfai), Pixabay Content License",
+  "caption": "Dimanche après-midi, canapé, téléphone en main… deux heures que tu scrolles, et Asr est déjà là.\nAvec MishMish, tu ouvres un écran calme pour prier et, sur les appareils compatibles, tu peux bloquer les applis de ton choix pendant la session. Ensuite, une petite pratique à ton rythme, comme 5 pages de Coran par jour : tu valides, et ta série continue.\nEt toi, c’est quoi ta pratique du dimanche ?\nAbonnement MishMish Pro, renouvelé automatiquement, sur l’App Store et Google Play.\nLien dans la bio",
+  "hashtags": ["#prière", "#asr", "#musulman", "#muslimtok", "#dimanche"],
+  "hashtags_note": "Separate line after the caption (or first comment), so the caption text itself ends with « Lien dans la bio ».",
+  "on_screen_text": [
+    "Dimanche, canapé, deux heures que tu scrolles",
+    "Et Asr est déjà là",
+    "Pause : prie d’abord, scrolle après",
+    "Les applis qui t’aspirent, bloquées pendant la session",
+    "sur les appareils compatibles",
+    "Puis 5 pages de Coran, à ton rythme",
+    "Tu valides, ta série continue",
+    "Le chat approuve ce dimanche",
+    "End card: MishMish / Abonnement MishMish Pro, renouvelé automatiquement / Lien dans la bio"
+  ],
+  "hook_variants": [
+    {"id": "H1", "text": "Dimanche, canapé, deux heures que tu scrolles", "status": "in the storyboard (shot 1, then « Et Asr est déjà là »)"},
+    {"id": "H2", "text": "Dimanche aprèm, le pouce n’arrête pas de scroller", "status": "alternative (8 words, body-first image); 'aprèm' with the accent: 'aprem' is a blocking misspelling"},
+    {"id": "H3", "text": "Ton dimanche, c’est canapé ou Asr à l’heure ?", "status": "alternative (question, names the prayer up front)"}
+  ],
+  "hook_variants_note": "Checked on api.languagetool.org fr-BE (13 Dec 2026): no blocking match (Asr allowlisted). No number on screen on purpose: this post is the no-number arm next to r13 pov-004 and r12 pov-002.",
+  "suggested_slot": {
+    "tiktok_utc": "2026-12-20T19:30:00Z",
+    "instagram_reel_utc": "2026-12-20T20:00:00Z",
+    "local": "Sun 20 Dec 2026, 20:30 Paris (TikTok), 21:00 Paris (IG Reel)",
+    "why": "same evening slot; Sunday evening is the end of the moment shown",
+    "if_moved": "the video names Sunday: move only to another Sunday (27 Dec), or change 'Dimanche' to 'Samedi' in shot 1, shot 6 and the caption together"
+  },
+  "posts": [
+    {"platform": "tiktok", "account": "tiktok:@mishmish548 (French MishMish TikTok once created and connected in Zernio)", "scheduled_utc": "2026-12-20T19:30:00Z"},
+    {"platform": "instagram_reels", "account": "instagram:@mishmishprayer (never @mishmishapp)", "scheduled_utc": "2026-12-20T20:00:00Z"}
+  ],
+  "not_posted_on": {"youtube_shorts": "no MishMish channel"},
+  "sound": "Embedded bed: Pixabay 'Vocal Mmms' (andrewfai) from 180.0 s, https://pixabay.com/music/vocal-vocal-mmms-213611/, licence https://pixabay.com/service/license-summary/. Post with the rendered audio, no platform library music.",
+  "licences": [
+    {"asset": "app_room_fr / app_focus_fr / app_practice_fr", "source": "own app, public FR App Store screenshots 03, 02, 05 (demo data)", "page_url": "https://apps.apple.com/fr/app/id6788795610", "licence_url": null},
+    {"asset": "sound", "source": "Pixabay", "page_url": "https://pixabay.com/music/vocal-vocal-mmms-213611/", "licence_url": "https://pixabay.com/service/license-summary/"}
+  ],
+  "times_source": {
+    "printed": "none",
+    "basis_for_wording": "«Asr est déjà là» after two hours of scrolling on a Sunday afternoon: https://api.aladhan.com/v1/timingsByCity/20-12-2026?city=Paris&country=France&method=12 read 13 Dec 2026: Asr 14:39 (school 0) / 15:11 (school 1, Hanafi). True under both from ~15:15 Paris."
+  },
+  "truth_table": [
+    {"claim": "«Pause : prie d’abord, scrolle après» / caption «tu ouvres un écran calme pour prier»", "listing": "l.9 «Ouvre un écran de concentration calme pour la prière.» (the first half is advice, no feature claim)"},
+    {"claim": "«Les applis qui t’aspirent, bloquées pendant la session» + «sur les appareils compatibles» / caption «sur les appareils compatibles, tu peux bloquer les applis de ton choix pendant la session»", "listing": "l.9 «Sur les appareils compatibles, tu peux aussi choisir des applications à bloquer pendant une session» (the viewer picks which apps)"},
+    {"claim": "«Puis 5 pages de Coran, à ton rythme» / caption «une petite pratique à ton rythme, comme 5 pages de Coran par jour»", "listing": "l.18 «une pratique personnelle» + 05-personal-practice screenshot «Lecture du Coran 5 pages par jour» (demo data; 'comme' marks it as an example)"},
+    {"claim": "«Tu valides, ta série continue»", "listing": "05-personal-practice screenshot: «Valider», «3 jours de suite», «Détail des séries»"},
+    {"claim": "«Le chat approuve ce dimanche»", "listing": "no feature claim (humour); cat companion = l.15 «Salue ton chat dans sa chambre douillette»"},
+    {"claim": "end card + caption «Abonnement MishMish Pro, renouvelé automatiquement»", "listing": "l.25 «MishMish Pro est un abonnement … à renouvellement automatique»; «facultatif» not repeated (KNOWN_ISSUES l.45)"},
+    {"claim": "«sur l’App Store et Google Play»", "listing": "MishMish is on both (id6788795610, com.sahar.app)"},
+    {"claim": "«Et Asr est déjà là»", "listing": "not an app claim: times_source"},
+    {"claim": "no prayer time, no «gratuit» / «free» / «facultatif», no testimonial", "listing": "the viewer is addressed; nobody is quoted"}
+  ],
+  "listing_source": "https://itunes.apple.com/lookup?id=6788795610&country=fr&lang=fr, version 1.0.20 (released 2026-12-10), read 13 Dec 2026, same line numbering as the r11/r12 records",
+  "tracking": {
+    "ct": "tiktok-mm-fr-r13-2",
+    "tiktok": {
+      "app_store": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=tiktok-mm-fr-r13-2&mt=8",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dtiktok%26utm_medium%3Dsocial%26utm_campaign%3Dmm-fr-r13-2"
+    },
+    "instagram": {
+      "app_store": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=ig-mm-fr-r13-2&mt=8",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dmm-fr-r13-2"
+    },
+    "note": "r9-r12 link convention. MM_PT_PLACEHOLDER = App Store provider token, not in data/. Captions carry no links: bio / pinned comment."
+  },
+  "decision_rule": {
+    "baseline": "MishMish TikTok median ~73 views; best = 548",
+    "readout": "TikTok and IG at 48 h (22 Dec 19:30Z), then 7 days (27 Dec) for store visits by ct; comments naming a practice",
+    "replace": "under 300 TikTok views at 48 h: replace the next French slot with a different moment or hook instead of re-posting",
+    "expand": ">= 300 views: the no-number moment hook works; make a Saturday-morning lie-in version on the same template",
+    "compare": "against r13 pov-004 (number-first, same week): if only one clears 300, the next 4 French videos use that hook type"
+  }
+}

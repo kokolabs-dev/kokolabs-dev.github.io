@@ -76,7 +76,7 @@ captions, a licensed sound bed, and Photo Mode carousels built from the same ass
 Carousel (`"kind": "carousel"`): no `shots`, `end_card` or `sound`; instead
 
 ```json
-  "variant": "story",                    // "before-after" = exactly 2 slides | "story" = exactly 10
+  "variant": "story",                    // "before-after" = exactly 2 slides | "story" = exactly 10 | "quiz" = 3-4 (below)
   "slides": [
     {"asset": "city_night", "at": 2.0,   // video assets: frame time (s)
      "crop": [0, 0.07, 1, 0.88],         // as for shots
@@ -87,6 +87,32 @@ Carousel (`"kind": "carousel"`): no `shots`, `end_card` or `sound`; instead
 ```
 
 Story carousels follow the research template: slide 1 hook, slide 2 second hook, 3-9 body, 10 = the app.
+
+### Quiz carousels (`"variant": "quiz"`, 3 or 4 slides)
+
+```json
+  "variant": "quiz",
+  "prelaunch": true,                     // optional, quiz only: the app has no real screens yet
+  "slides": [
+    {"asset": "crossroads", "text": "hook, max 8 words", "sub": "optional, max 12 words"},   // 1: stock PHOTO
+    {"asset": "crossroads", "text": "A, B ou C ?", "caption_style": "band",                  // 2: answers
+     "answers": ["A. …", "B. …", "C. …"]},  // 2-3 lines, max 8 words each, instead of sub
+    {"asset": "crossroads", "text": "B : …", "sub": "the reason",                            // 3: answer
+     "cite": "Code de la route, art. 12.3.1"},   // required, max 8 words
+    {"type": "brand", "bg": "#1B1F2A", "text": "Angle Mort",                                 // 4: optional end
+     "sub": "Bientôt sur l'App Store.\n12,99 €, une seule fois.\nPas d'abonnement."}
+  ]
+```
+
+- Slide 1 must be a full-bleed stock photo (Pixabay / Pexels / Wikimedia CC0, type image).
+- `answers` only on slide 2, `cite` only on slide 3; the answers slide may use the safe area down to y=1440.
+- The last slide is a real app screen, as for every carousel. Only on a quiz with `"prelaunch": true`
+  may it be a **brand slide** instead: slide 4 only, a solid `bg` colour (white text needs 4.5:1 contrast),
+  the app name in `text` (max 30 characters) and the store line in `sub` (max 12 words, up to 3 lines).
+  A prelaunch quiz may not use any app asset at all (no mock-ups before real screens exist), so a
+  prelaunch quiz always has 4 slides.
+- The last slide (brand slide or app screen) and the post caption must name the price model word
+  (abonnement / subscription / اشتراك); no free / gratuit.
 
 (Comments are for reading only; the real file is plain JSON. Keys starting with `_` are ignored.)
 
@@ -134,8 +160,8 @@ the store line. It must name the subscription in the storyboard's language (subs
 اشتراك).
 
 **Truth guard.** No "free", "gratuit" or "مجان…" in any caption, slide, end card or post caption. The
-post caption must name the subscription; so must the last slide of a story carousel, and the last
-slide of every carousel must be a real app screen. Every declared asset must be used (the credit list
+post caption must name the subscription; so must the last slide of a story or quiz carousel, and the last
+slide of every carousel must be a real app screen (only exception: the brand slide of a prelaunch quiz). Every declared asset must be used (the credit list
 stays exact).
 
 **Hold.** `"_hold": "<reason>"` keeps a storyboard out of the render set, as in schema 1.

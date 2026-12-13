@@ -5,10 +5,10 @@
   "lang": "fr",
   "format": "F1 POV screen-only",
   "storyboard": "content/mishmish/mm-fr-r11-f1-pov-001/storyboard3.json",
-  "storyboard_sha256": "323570d2d08280865256a9e360cfd6a771442a52e243c558ee0391794d47325f",
+  "storyboard_sha256": "7b891dad01881acbcdbea21f9cc302cf3961271be684f19ad6f9570853e143e2",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-12T13:47:02Z",
+  "rendered_at_utc": "2026-12-13T07:40:37Z",
   "rendered_from_branch": "operator/content-render-fr-r11-2026-12-12",
   "assets": [
     {
@@ -57,7 +57,7 @@
       "duration_s": null
     }
   ],
-  "post_caption": "L’adhan de Dhuhr tombe et toi, tu scrolles « encore deux minutes »…\nAvec MishMish : une alerte à l’heure de chaque adhan, un écran calme pour te concentrer sur ta prière et, sur les appareils compatibles, le blocage des applis de ton choix. Tu notes ta prière et tu la retrouves dans ton calendrier.\nEt toi, c’est quelle prière qui te file entre les doigts ?\nMishMish Pro est un abonnement facultatif, sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
+  "post_caption": "L’adhan de Dhuhr tombe et toi, tu scrolles « encore deux minutes »…\nAvec MishMish : une alerte à l’heure de chaque adhan, un écran calme pour te concentrer sur ta prière et, sur les appareils compatibles, le blocage des applis de ton choix. Tu notes ta prière et tu la retrouves dans ton calendrier.\nEt toi, c’est quelle prière qui te file entre les doigts ?\nMishMish Pro est un abonnement à renouvellement automatique.\nDisponible sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
   "contact_sheet": "mishmish-mm-fr-r11-f1-pov-001.contact.png",
   "_tracking": {
     "post_id": "mm-fr-r11-pov01",
@@ -90,7 +90,7 @@
     "duration_s": 14.6,
     "video_codec": "h264",
     "audio_codec": "aac",
-    "size_bytes": 3457241,
+    "size_bytes": 3461545,
     "crf": 20,
     "integrated_lufs": -14.0
   },
@@ -292,7 +292,7 @@
   ],
   "end_card": {
     "app_name": "MishMish",
-    "store_line": "Abonnement Pro facultatif\nApp Store et Google Play",
+    "store_line": "MishMish Pro est un abonnement à renouvellement automatique.",
     "url_line": "Lien dans la bio",
     "duration": 2.0
   },

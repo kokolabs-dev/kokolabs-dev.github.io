@@ -57,13 +57,12 @@
     {
       "asset": "app_focus_fr",
       "duration": 2.2,
-      "crop": [0.215, 0.36, 0.795, 0.84],
+      "crop": [0.262, 0.46, 0.774, 0.88],
       "push_in": 0.10,
       "caption_style": "band",
       "_band": "solid",
       "captions": [
-        {"text": "Tu peux bloquer les applis de ton choix", "at": 0.0, "until": 1.3},
-        {"text": "sur les appareils compatibles", "at": 1.3, "until": 2.2}
+        {"text": "Bloque tes applis\n(selon l’appareil)", "at": 0.0, "until": 2.2}
       ]
     },
     {

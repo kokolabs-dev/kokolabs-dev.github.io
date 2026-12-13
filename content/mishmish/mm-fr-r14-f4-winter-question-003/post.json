@@ -32,12 +32,13 @@
     {"id": "H3", "text": "Sois honnête : en hiver, laquelle tu rates ?", "status": "alternative (more direct, 7 words)"}
   ],
   "suggested_slot": {
-    "tiktok_utc": "2026-12-18T19:30:00Z",
-    "local": "Fri 18 Dec 2026, 20:30 Paris (French evening slot)",
-    "if_moved": "no date or time: valid all winter"
+    "tiktok_utc": "2026-12-19T12:00:00Z",
+    "local": "Sat 19 Dec 2026, 13:00 Paris (French lunch slot)",
+    "if_moved": "no date or time: valid all winter",
+    "slot_change": "prop:mm:post-pack-fr-r14:2026-12-13 moved this from 2026-12-18T19:30:00Z, which collided on tiktok:@mishmish548 with mm-ar-r10-f3-which-cat-001 (tiktok_photo 2026-12-18T19:30:00Z). 19 Dec 12:00Z was the next empty French slot after 15 Dec 12:00Z (taken by mm-fr-r14-f1-cat-first-002)."
   },
   "posts": [
-    {"platform": "tiktok", "account": "tiktok:@mishmish548", "scheduled_utc": "2026-12-18T19:30:00Z"}
+    {"platform": "tiktok", "account": "tiktok:@mishmish548", "scheduled_utc": "2026-12-19T12:00:00Z"}
   ],
   "not_posted_on": {"instagram": "optional Reel cross-post at 20:00Z, coordinator's choice; not part of this task's slots", "youtube_shorts": "no MishMish channel"},
   "sound": "Embedded bed: Pixabay 'Vocal Mmms' (andrewfai) from 105.0 s, https://pixabay.com/music/vocal-vocal-mmms-213611/, licence https://pixabay.com/service/license-summary/.",
@@ -72,7 +73,7 @@
   },
   "decision_rule": {
     "baseline": "MishMish TikTok median ~73 views, ~0 comments",
-    "readout": "TikTok at 48 h (20 Dec 19:30Z): views, comments (count + which prayer is named most), avg watch; 7 days store visits by ct",
+    "readout": "TikTok at 48 h (21 Dec 12:00Z): views, comments (count + which prayer is named most), avg watch; 7 days store visits by ct",
     "expand": ">= 5 comments or >= 300 views: answer the comments with a reply video about the most-named prayer (real customer question format)",
     "replace": "0-1 comments and < 300 views: drop comment-bait hooks in French"
   }

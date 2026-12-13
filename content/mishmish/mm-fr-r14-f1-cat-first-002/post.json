@@ -31,12 +31,13 @@
     {"id": "H3", "text": "Ton appli de prière a un chat, elle ?", "status": "alternative (playful question to the viewer; no first person, so nothing reads as a testimonial)"}
   ],
   "suggested_slot": {
-    "tiktok_utc": "2026-12-18T12:00:00Z",
-    "local": "Fri 18 Dec 2026, 13:00 Paris (French lunch slot of the r11-r13 carousels)",
-    "if_moved": "no date, time or prayer on screen: valid any day"
+    "tiktok_utc": "2026-12-15T12:00:00Z",
+    "local": "Tue 15 Dec 2026, 13:00 Paris (French lunch slot of the r11-r13 carousels)",
+    "if_moved": "no date, time or prayer on screen: valid any day. If the gates are not closed by 15 Dec 11:00Z, use the next free French slot (21 Dec 19:30Z on 13 Dec).",
+    "slot_change": "prop:mm:post-pack-fr-r14:2026-12-13 moved this from 2026-12-18T12:00:00Z, which collided on tiktok:@mishmish548 with mm-fr-r12-f2-before-after-001 (tiktok_photo 2026-12-18T12:00:00Z). 15 Dec 12:00Z was the first empty French slot from 15 Dec on."
   },
   "posts": [
-    {"platform": "tiktok", "account": "tiktok:@mishmish548", "scheduled_utc": "2026-12-18T12:00:00Z"}
+    {"platform": "tiktok", "account": "tiktok:@mishmish548", "scheduled_utc": "2026-12-15T12:00:00Z"}
   ],
   "not_posted_on": {"instagram": "optional Reel cross-post, coordinator's choice; not part of this task's slots", "youtube_shorts": "no MishMish channel"},
   "sound": "Embedded bed: Pixabay 'Vocal Mmms' (andrewfai) from 75.0 s, https://pixabay.com/music/vocal-vocal-mmms-213611/, licence https://pixabay.com/service/license-summary/.",
@@ -68,7 +69,7 @@
   },
   "decision_rule": {
     "baseline": "MishMish TikTok median ~73 views; mm-ar-cat-001 548 views (9 Dec)",
-    "readout": "TikTok at 48 h (20 Dec 12:00Z); 7 days (25 Dec) store visits by ct",
+    "readout": "TikTok at 48 h (17 Dec 12:00Z); 7 days (22 Dec) store visits by ct",
     "replace": "under 300 views at 48 h: the cat-first hook does not carry in French; next screen-only slot goes back to the viewer's-moment POV",
     "expand": ">= 300 views: a cat-first series (Collection, Amis screens) after checking their crops"
   }

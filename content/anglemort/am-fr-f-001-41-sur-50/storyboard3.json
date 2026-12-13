@@ -1,0 +1,117 @@
+{
+  "schema": 3,
+  "kind": "video",
+  "app": "anglemort",
+  "id": "am-fr-f-001-41-sur-50",
+  "lang": "fr-BE",
+  "format": "S-c16-format text-over-footage",
+  "notes": "Exam scoring, all three Regions. Sources (read 2026-12-13): be.brussels B licence page (50 questions, 41/50, -1, -5 per infraction grave = 3rd/4th degree, 2 errors on infractions graves or speeding questions = fail); Walloon minister's release 07.12.2026 (50 questions, 41/50, two errors on infractions graves = fail); vlaanderen.be (50 questions, 41/50, -5 per serious fault; no explicit two-fault rule, but 50-10 = 40 < 41, so the shot says '40 au mieux'). Examples: red light = art. 61.1, 1° + AR 2005 art. 3, 36°; no-entry sign C1 = art. 68 + AR 2005 art. 3, 39°. No '80 questions' or other rumour. Commit as storyboard3.json.",
+  "assets": {
+    "windshield": {
+      "type": "image",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/5898609/pexels-photo-5898609.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "page_url": "https://www.pexels.com/photo/from-car-view-of-empty-rural-road-in-autumn-forest-5898609/",
+      "licence_url": "https://www.pexels.com/license/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "title": "From car view of empty rural road in autumn forest",
+      "author": "Lisa Fotios (https://www.pexels.com/@fotios-photos/)",
+      "notes": "Portrait 3024x4032, taken 15 Nov 2020. Page read 2026-12-13: no AI label; no people, plates or logos mentioned. Through-windshield view: at review, check that no car-brand logo or dashboard text shows; crops keep to the upper road area."
+    }
+  },
+  "shots": [
+    {
+      "asset": "windshield",
+      "duration": 3.0,
+      "crop": [0, 0, 1, 1],
+      "push_in": 0.05,
+      "caption_style": "outline",
+      "captions": [{"text": "50 questions. Il t'en faut combien ?", "at": 0.0}]
+    },
+    {
+      "asset": "windshield",
+      "duration": 2.5,
+      "crop": [0.05, 0.0, 0.95, 0.85],
+      "push_in": 0.03,
+      "caption_style": "outline",
+      "captions": [{"text": "41 sur 50 pour réussir.", "at": 0.0}]
+    },
+    {
+      "asset": "windshield",
+      "duration": 2.5,
+      "crop": [0.1, 0.0, 0.9, 0.8],
+      "push_in": 0.03,
+      "caption_style": "outline",
+      "captions": [{"text": "Une erreur : −1 point.", "at": 0.0}]
+    },
+    {
+      "asset": "windshield",
+      "duration": 2.5,
+      "crop": [0.15, 0.0, 0.85, 0.75],
+      "push_in": 0.03,
+      "caption_style": "outline",
+      "captions": [{"text": "Une faute grave : −5 points.", "at": 0.0}]
+    },
+    {
+      "asset": "windshield",
+      "duration": 3.5,
+      "crop": [0.1, 0.0, 0.9, 0.8],
+      "push_in": 0.04,
+      "caption_style": "outline",
+      "captions": [
+        {"text": "Deux fautes graves : 40 au mieux.", "at": 0.0, "until": 2.0},
+        {"text": "Donc c'est raté.", "at": 2.0}
+      ]
+    },
+    {
+      "asset": "windshield",
+      "duration": 5.4,
+      "crop": [0.05, 0.0, 0.95, 0.85],
+      "push_in": 0.03,
+      "caption_style": "outline",
+      "captions": [
+        {"text": "Grave = infraction du 3e ou 4e degré.", "at": 0.0, "until": 1.9},
+        {"text": "Ex. : feu rouge, sens interdit.", "at": 1.9, "until": 3.7},
+        {"text": "Et les questions de vitesse maximale.", "at": 3.7}
+      ]
+    },
+    {
+      "asset": "windshield",
+      "duration": 2.5,
+      "crop": [0, 0, 1, 1],
+      "push_in": 0.02,
+      "caption_style": "outline",
+      "captions": [{"text": "Sources : be.brussels, Wallonie, vlaanderen.be", "at": 0.0}]
+    }
+  ],
+  "end_card": {
+    "app_name": "Angle Mort",
+    "store_line": "Bientôt sur l'App Store. 12,99 €, une seule fois. Pas d'abonnement.",
+    "duration": 3.0
+  },
+  "sound": {
+    "source": "pixabay",
+    "url": "https://cdn.pixabay.com/download/audio/2024/05/31/audio_dfcc64f061.mp3?filename=andrewfai-vocal-mmms-213611.mp3",
+    "page_url": "https://pixabay.com/music/vocal-vocal-mmms-213611/",
+    "licence_url": "https://pixabay.com/service/license-summary/",
+    "title": "Vocal Mmms",
+    "author": "andrewfai",
+    "start": 80.0,
+    "notes": "Same vetted file as the MishMish renders. 80 s + 24.9 s inside 3:37. Not listened to in this session."
+  },
+  "post_caption": "Le théorique du permis B, en chiffres.\n\n50 questions. Il faut 41/50 pour réussir, à Bruxelles, en Wallonie et en Flandre.\nUne erreur : −1. Une erreur sur une infraction grave : −5.\nUne infraction grave, c'est une infraction du 3e ou du 4e degré. Par exemple passer au rouge (art. 61.1, 1°) ou entrer dans un sens interdit (art. 68, signal C1). Les questions sur la vitesse maximale comptent aussi.\nDeux fautes graves : tu as 40/50 au mieux. C'est raté.\n\nSources : be.brussels, communiqué du ministre wallon de la Mobilité (07.12.2026), vlaanderen.be.\n\nAngle Mort arrive bientôt sur l'App Store. 12,99 €, une seule fois. Pas d'abonnement.\n\n#permistheorique #examentheorique #permisB #belgique #bruxelles #wallonie",
+  "_tracking": {
+    "post_id": "am-fr-f-001",
+    "ct": "tiktok-am-fr-f-001",
+    "strategy": "S-c16-format",
+    "strategy_tags": {"hook": "number-question", "format": "text-over-footage", "language": "fr-BE", "topic": "scoring"},
+    "account": {"tiktok": "tiktok:@anglemort.be (to be created by Karim)", "instagram": "instagram:@anglemort.be (to be created by Karim)"},
+    "slot": "warm-up day 8 (D+7, first post after the warm-up), 17:30 UTC TikTok, 18:00 UTC Instagram Reel (trial reel)",
+    "ai_media": false
+  },
+  "_hooks": [
+    "H1 (used): 50 questions. Il t'en faut combien ?",
+    "H2: Deux erreurs, et c'est raté. Lesquelles ?",
+    "H3: Une faute grave, et plus que 4 erreurs."
+  ]
+}

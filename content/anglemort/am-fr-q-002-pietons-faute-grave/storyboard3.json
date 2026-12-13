@@ -1,0 +1,127 @@
+{
+  "schema": 3,
+  "kind": "video",
+  "app": "anglemort",
+  "id": "am-fr-q-002-pietons-faute-grave",
+  "lang": "fr-BE",
+  "format": "S-c16-quiz photo-quiz video",
+  "notes": "Bank item c16-fr-021 (serious_degree 3). Rule: Code de la route art. 17.2, 5° (https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu). Degree: AR du 30 septembre 2005 art. 3, 10° (https://www.codedelaroute.be/fr/reglementation/2005093033~5yjza0ajqn). -5 at the exam for a 3rd/4th-degree offence: be.brussels page (« En cas d'erreur relative à une infraction grave, 5 points sont retirés. » / « Une infraction grave est une infraction au code de la route du 3e ou 4e degré. »). Answer order = bank order, correct index 0 = A. B and C shortened to 8 words, meaning kept. Commit as storyboard3.json.",
+  "assets": {
+    "crosswalk": {
+      "type": "image",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/39977206/pexels-photo-39977206.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "page_url": "https://www.pexels.com/photo/crosswalk-with-bold-white-lines-on-asphalt-39977206/",
+      "licence_url": "https://www.pexels.com/license/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "title": "Crosswalk with Bold White Lines on Asphalt",
+      "author": "Richard REVEL (https://www.pexels.com/@hermaion)",
+      "notes": "Portrait 3789x5684. Page read 2026-12-13: no AI label; only a crosswalk on dark asphalt is described. Not looked at by eye in this session."
+    }
+  },
+  "shots": [
+    {
+      "asset": "crosswalk",
+      "duration": 4.5,
+      "crop": [0, 0, 1, 1],
+      "push_in": 0.05,
+      "caption_style": "outline",
+      "captions": [
+        {"text": "La voiture devant toi ralentit.", "at": 0.0, "until": 1.5},
+        {"text": "Passage pour piétons, sans feux.", "at": 1.5, "until": 3.0},
+        {"text": "Tu peux la dépasser ?", "at": 3.0, "until": 4.5}
+      ]
+    },
+    {
+      "asset": "crosswalk",
+      "duration": 2.0,
+      "crop": [0.0, 0.1, 0.8, 0.9],
+      "push_in": 0.02,
+      "caption_style": "outline",
+      "captions": [{"text": "A. Non.", "at": 0.0}]
+    },
+    {
+      "asset": "crosswalk",
+      "duration": 2.4,
+      "crop": [0.1, 0.1, 0.9, 0.9],
+      "push_in": 0.02,
+      "caption_style": "outline",
+      "captions": [{"text": "B. Oui, si aucun piéton n'est visible.", "at": 0.0}]
+    },
+    {
+      "asset": "crosswalk",
+      "duration": 2.4,
+      "crop": [0.2, 0.1, 1.0, 0.9],
+      "push_in": 0.02,
+      "caption_style": "outline",
+      "captions": [{"text": "C. Oui, sans franchir de ligne continue.", "at": 0.0}]
+    },
+    {
+      "asset": "crosswalk",
+      "duration": 2.0,
+      "crop": [0, 0, 1, 1],
+      "push_in": 0.0,
+      "caption_style": "outline",
+      "captions": [{"text": "Tu réponds quoi ? 3 secondes.", "at": 0.0}]
+    },
+    {
+      "asset": "crosswalk",
+      "duration": 6.0,
+      "crop": [0.05, 0.15, 0.95, 0.95],
+      "push_in": 0.03,
+      "caption_style": "outline",
+      "captions": [
+        {"text": "Réponse A : non, tu restes derrière.", "at": 0.0, "until": 2.0},
+        {"text": "Il freine peut-être pour un piéton caché.", "at": 2.0, "until": 4.2},
+        {"text": "Code de la route, art. 17.2, 5°", "at": 4.2, "until": 6.0}
+      ]
+    },
+    {
+      "asset": "crosswalk",
+      "duration": 2.6,
+      "crop": [0.1, 0.2, 0.9, 1.0],
+      "push_in": 0.03,
+      "caption_style": "outline",
+      "captions": [{"text": "Infraction du 3e degré : −5 à l'examen.", "at": 0.0}]
+    }
+  ],
+  "end_card": {
+    "app_name": "Angle Mort",
+    "store_line": "Bientôt sur l'App Store. 12,99 €, une seule fois. Pas d'abonnement.",
+    "duration": 3.0
+  },
+  "sound": {
+    "source": "pixabay",
+    "url": "https://cdn.pixabay.com/download/audio/2024/05/31/audio_dfcc64f061.mp3?filename=andrewfai-vocal-mmms-213611.mp3",
+    "page_url": "https://pixabay.com/music/vocal-vocal-mmms-213611/",
+    "licence_url": "https://pixabay.com/service/license-summary/",
+    "title": "Vocal Mmms",
+    "author": "andrewfai",
+    "start": 50.0,
+    "notes": "Same vetted Pixabay file as the MishMish r9-r12 renders. Start 50 s + 24.9 s stays inside 3:37. Not listened to in this session."
+  },
+  "post_caption": "La voiture devant toi ralentit avant un passage pour piétons sans feux. Tu peux la dépasser ?\n\nRéponse A : non. Tu ne dépasses pas un conducteur qui s'approche d'un passage pour piétons ou qui s'arrête devant. Il freine peut-être pour un piéton que tu ne vois pas (Code de la route, art. 17.2, 5°).\nC'est une infraction du 3e degré (AR du 30/09/2005, art. 3, 10°). À l'examen, une erreur sur une infraction grave coûte 5 points, pas 1.\n\nQuestion écrite par nous à partir du Code de la route. Ce n'est pas une question de l'examen.\nAngle Mort arrive bientôt sur l'App Store. 12,99 €, une seule fois. Pas d'abonnement.\n\n#permistheorique #codedelaroute #fautegrave #permisB #belgique #bruxelles",
+  "_tracking": {
+    "post_id": "am-fr-q-002",
+    "ct": "tiktok-am-fr-q-002",
+    "strategy": "S-c16-quiz",
+    "strategy_tags": {"hook": "situation-question", "format": "photo-quiz-video", "language": "fr-BE", "bank_item": "c16-fr-021", "serious_fault": true},
+    "account": {"tiktok": "tiktok:@anglemort.be (to be created by Karim)", "instagram": "instagram:@anglemort.be (to be created by Karim)"},
+    "slot": "warm-up day 11 (D+10), 17:30 UTC TikTok, 18:00 UTC Instagram Reel (trial reel)",
+    "ai_media": false
+  },
+  "_hooks": [
+    "H1 (used): La voiture devant toi ralentit. / Passage pour piétons, sans feux. / Tu peux la dépasser ?",
+    "H2: Elle freine. Toi, tu dépasses ?",
+    "H3: Ce genre d'erreur coûte 5 points."
+  ],
+  "_carousel_plan": {
+    "why": "Same renderer limit as am-fr-q-001 (2 or 10 slides; last slide must be an app screen).",
+    "slides": [
+      {"text": "Elle ralentit avant le passage. Tu dépasses ?", "sub": "Passage pour piétons sans feux."},
+      {"text": "A, B ou C ?", "sub": "A. Non. B. Oui, si aucun piéton n'est visible. C. Oui, sans franchir de ligne continue."},
+      {"text": "A : non, tu restes derrière.", "sub": "Infraction du 3e degré. Code de la route, art. 17.2, 5°"},
+      {"text": "Angle Mort", "sub": "Bientôt sur l'App Store. 12,99 €, une seule fois. Pas d'abonnement."}
+    ]
+  }
+}

@@ -22,7 +22,9 @@ Rules enforced (fail closed):
 - Captions: white bold, black outline + soft shadow, top third of the safe area, at most 8 words per
   screen, optional word-by-word pops. Arabic is shaped with Pillow + libraqm (fails closed without
   it); every glyph is checked against the font (no tofu), so French accents and Arabic letters
-  either render correctly or the storyboard is refused.
+  either render correctly or the storyboard is refused. Caption style "band" draws an 88 % black band;
+  optional "band": "solid" (top level, or per shot / slide) makes it opaque (13 Dec 2026). Without the
+  key the output is unchanged.
 - Sound bed (video): downloaded from its royalty-free source, licence URL recorded, two-pass loudnorm
   to -14 LUFS integrated / -1.5 dBTP; the final file is measured and refused outside -14 +/- 2 LU.
 - Truth: no free / gratuit / مجان anywhere; the end card, the post caption and the last slide of a
@@ -75,7 +77,8 @@ SUB_SIZES = (56, 50, 44)                 # carousel slide sub line
 MAX_WORDS = 8                            # per caption screen (owner brief, 8 Dec)
 MAX_SUB_WORDS = 12
 POP_STEP = 0.15                          # seconds per word for "pop": "words"
-BAND_ALPHA = 224                         # "band" caption style: full-width black band, 88 %
+BAND_ALPHA = 224                         # "band" caption style: full-width black band, 88 % (default)
+BAND_SOLID_ALPHA = 255                   # optional "band": "solid" (storyboard, shot or slide): opaque band
 LAUNCH_UA = "kokolabs-render3/1 (+https://github.com/kokolabs-dev)"
 
 TARGET_LUFS, TARGET_TP, TARGET_LRA, LUFS_TOL = -14.0, -1.5, 11.0, 2.0
@@ -106,13 +109,13 @@ SUBSCRIPTION_WORDS = {"en": ("subscription",), "fr": ("abonnement",), "ar": ("ا
 FORBIDDEN = (re.compile(r"\bfree\b", re.IGNORECASE), re.compile("gratuit", re.IGNORECASE), re.compile("مجان"))
 
 TOP_VIDEO = {"schema", "kind", "app", "id", "lang", "format", "notes", "arabic_font", "assets", "shots",
-             "end_card", "sound", "post_caption"}
+             "end_card", "sound", "post_caption", "band"}
 TOP_CAROUSEL = {"schema", "kind", "app", "id", "lang", "format", "notes", "arabic_font", "assets", "variant",
-                "slides", "post_caption"}
+                "slides", "post_caption", "band"}
 ASSET_KEYS = {"type", "source", "url", "page_url", "licence_url", "declared", "title", "author", "notes"}
-SHOT_KEYS = {"asset", "duration", "start", "crop", "push_in", "captions", "caption_style", "notes"}
+SHOT_KEYS = {"asset", "duration", "start", "crop", "push_in", "captions", "caption_style", "notes", "band"}
 CAPTION_KEYS = {"text", "at", "until", "pop"}
-SLIDE_KEYS = {"asset", "at", "crop", "text", "sub", "caption_style", "notes"}
+SLIDE_KEYS = {"asset", "at", "crop", "text", "sub", "caption_style", "notes", "band"}
 END_KEYS = {"app_name", "store_line", "url_line", "duration"}
 SOUND_KEYS = {"source", "url", "page_url", "licence_url", "title", "author", "start", "notes"}
 
@@ -235,6 +238,18 @@ def crop_box(v, where: str, required: bool) -> tuple[float, float, float, float]
     return (x0, y0, x1, y1)
 
 
+def band_alpha_of(d: dict, where: str, default: int) -> int:
+    """Alpha of the "band" caption background. The key is optional; when it is absent the default
+    (BAND_ALPHA, or the storyboard-level choice for a shot/slide) applies unchanged. Only "solid" is
+    accepted: an opaque band that hides the UI under the caption (REVIEW-RULE.md rule 3)."""
+    if "band" not in d:
+        return default
+    if d["band"] != "solid":
+        raise StoryboardError(f'{where} must be "solid" (opaque caption band) or left out '
+                              f"(default: {round(BAND_ALPHA / 255 * 100)} % band); got {d['band']!r}")
+    return BAND_SOLID_ALPHA
+
+
 # --------------------------------------------------------------------------- validation
 
 def validate_asset(name: str, a, where: str) -> dict:
@@ -338,6 +353,7 @@ def validate(sb, sb_path: pathlib.Path, repo: pathlib.Path) -> dict:
     arabic_font = sb.get("arabic_font", "sans")
     if arabic_font not in ARABIC_FONTS:
         raise StoryboardError('arabic_font must be "sans" (Noto Sans Arabic) or "naskh" (Noto Naskh Arabic)')
+    band_top = band_alpha_of(sb, "band", BAND_ALPHA)  # optional; absent = BAND_ALPHA, exactly as before
 
     assets_in = sb.get("assets")
     if not (isinstance(assets_in, dict) and 1 <= len(assets_in) <= 16):
@@ -390,7 +406,8 @@ def validate(sb, sb_path: pathlib.Path, repo: pathlib.Path) -> dict:
                 check_forbidden(c["text"], f"{where} caption")
                 all_text.append(c["text"])
             shots.append({"asset": a["name"], "duration": dur, "start": start, "crop": crop, "push_in": push,
-                          "captions": caps, "style": style_of(s.get("caption_style"), a, where)})
+                          "captions": caps, "style": style_of(s.get("caption_style"), a, where),
+                          "band_alpha": band_alpha_of(s, f"{where}.band", band_top)})
         e = sb.get("end_card")
         if not isinstance(e, dict):
             raise StoryboardError("end_card is required (app_name, store_line)")
@@ -457,7 +474,8 @@ def validate(sb, sb_path: pathlib.Path, repo: pathlib.Path) -> dict:
             all_text += [text, sub]
             slides.append({"asset": a["name"], "at": at,
                            "crop": crop_box(s.get("crop"), where, required="mzstatic.com" in host(a["url"])),
-                           "text": text, "sub": sub, "style": style_of(s.get("caption_style"), a, where)})
+                           "text": text, "sub": sub, "style": style_of(s.get("caption_style"), a, where),
+                           "band_alpha": band_alpha_of(s, f"{where}.band", band_top)})
         if assets[slides[-1]["asset"]]["source"] != "app":
             raise StoryboardError("the last slide must show the app (a real app screen)")
         if variant == "story":
@@ -694,9 +712,10 @@ class TextEngine:
 
     def layer(self, blocks: list[tuple[list[str], int]], style: str, what: str,
               reveal: int | None = None, centre_y: int = CAP_CY, top_min: int = CAP_TOP,
-              bottom_max: int = CAP_BOTTOM, scrim: bool = True):
+              bottom_max: int = CAP_BOTTOM, scrim: bool = True, band_alpha: int = BAND_ALPHA):
         """Full-frame RGBA layer: text blocks (lines, size) stacked and centred on centre_y.
-        reveal = number of words of the first block to show (word pops); layout never moves."""
+        reveal = number of words of the first block to show (word pops); layout never moves.
+        band_alpha only matters for style "band" (default BAND_ALPHA; 255 for "band": "solid")."""
         geo = []
         total = 0
         for k, (lines, fs) in enumerate(blocks):
@@ -710,7 +729,7 @@ class TextEngine:
                                   f"y={top_min} and y={bottom_max}; shorten it")
         img = self.Image.new("RGBA", (W, H), (0, 0, 0, 0))
         if style == "band":
-            band = self.Image.new("RGBA", (W, total + 72), (0, 0, 0, BAND_ALPHA))
+            band = self.Image.new("RGBA", (W, total + 72), (0, 0, 0, band_alpha))
             img.alpha_composite(band, (0, top - 36))
         elif scrim:  # light top scrim so white text reads on bright footage
             grad = self.Image.linear_gradient("L").resize((1, 1000)).point(lambda v: int((255 - v) * 0.42))
@@ -764,7 +783,8 @@ def asset_input(asset: dict, path: pathlib.Path, start: float, dur: float) -> li
     return ["-loop", "1", "-framerate", str(FPS), "-t", f"{dur + 1:.3f}", "-i", str(path)]
 
 
-def caption_stages(caps: list[dict], style: str, te: TextEngine, work: pathlib.Path, tag: str) -> list[tuple]:
+def caption_stages(caps: list[dict], style: str, te: TextEngine, work: pathlib.Path, tag: str,
+                   band_alpha: int = BAND_ALPHA) -> list[tuple]:
     """(png, t0, t1) overlays for one shot. Word pops: one PNG per revealed word, same layout."""
     stages = []
     for ci, c in enumerate(caps):
@@ -777,11 +797,11 @@ def caption_stages(caps: list[dict], style: str, te: TextEngine, work: pathlib.P
                 t0 = c["at"] + (k - 1) * POP_STEP
                 t1 = c["at"] + k * POP_STEP if k < n else c["until"]
                 png = work / f"cap-{tag}-{ci}-{k}.png"
-                te.layer([(lines, fs)], style, what, reveal=k).save(png)
+                te.layer([(lines, fs)], style, what, reveal=k, band_alpha=band_alpha).save(png)
                 stages.append((png, t0, t1))
         else:
             png = work / f"cap-{tag}-{ci}.png"
-            te.layer([(lines, fs)], style, what).save(png)
+            te.layer([(lines, fs)], style, what, band_alpha=band_alpha).save(png)
             stages.append((png, c["at"], c["until"]))
     return stages
 
@@ -794,7 +814,7 @@ def render_shot(i: int, shot: dict, asset: dict, path: pathlib.Path, te: TextEng
         if shot["start"] + n / FPS > have - 0.05:
             raise StoryboardError(f"shots[{i}]: start {shot['start']}s + {n / FPS:.2f}s runs past the end of "
                                   f"{asset['name']} ({have}s)")
-    stages = caption_stages(shot["captions"], shot["style"], te, work, str(i))
+    stages = caption_stages(shot["captions"], shot["style"], te, work, str(i), shot["band_alpha"])
     inputs = asset_input(asset, path, shot["start"], shot["duration"])
     parts = [f"[0:v]{base_chain(shot['crop'], shot['push_in'], n)}[b]"]
     cur = "b"
@@ -1062,6 +1082,7 @@ def render_storyboard(sb_path: pathlib.Path, repo: pathlib.Path, work_root: path
                                                               "target_lufs": TARGET_LUFS},
                     shots=[{"asset": s["asset"], "duration_s": s["duration"], "start_s": s["start"],
                             "crop": list(s["crop"]), "push_in": s["push_in"], "caption_style": s["style"],
+                            **({"band": "solid"} if s["band_alpha"] == BAND_SOLID_ALPHA else {}),
                             "captions": [{"text": c["text"], "at": c["at"], "until": c["until"], "pop": c["pop"],
                                           "px": c.get("fs"), "lines": c.get("lines")} for c in s["captions"]]}
                            for s in spec["shots"]],
@@ -1088,11 +1109,12 @@ def render_storyboard(sb_path: pathlib.Path, repo: pathlib.Path, work_root: path
                 sub_rec = {"px": sfs, "lines": slines}
             from PIL import Image
             img = Image.open(base).convert("RGBA")
-            img.alpha_composite(te.layer(blocks, s["style"], what, bottom_max=1000))
+            img.alpha_composite(te.layer(blocks, s["style"], what, bottom_max=1000, band_alpha=s["band_alpha"]))
             img.convert("RGB").save(outputs[k], format="JPEG", quality=92, subsampling=0, optimize=True)
             rec.append({"slide": outputs[k].name, "asset": s["asset"], "at_s": s["at"], "crop": list(s["crop"]),
                         "caption_style": s["style"], "text": s["text"], "sub": s["sub"],
-                        "px": fs, "lines": lines, "sub_layout": sub_rec})
+                        "px": fs, "lines": lines, "sub_layout": sub_rec,
+                        **({"band": "solid"} if s["band_alpha"] == BAND_SOLID_ALPHA else {})})
         write_carousel_sheet(outputs, posters / sheet_name, te)
         meta.update(variant=spec["variant"], slides=rec)
         result["size_bytes"] = sum(p.stat().st_size for p in outputs)

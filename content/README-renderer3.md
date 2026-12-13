@@ -29,6 +29,7 @@ captions, a licensed sound bed, and Photo Mode carousels built from the same ass
   "lang": "fr",                          // fr | ar | en (region suffix allowed: ar-SA)
   "format": "F4",                        // research table id, free text
   "arabic_font": "sans",                 // Arabic captions: "sans" (Noto Sans Arabic Bold, default) | "naskh"
+  "band": "solid",                       // OPTIONAL: opaque caption band (see Captions); leave out for 88 %
   "notes": "sources, decisions, what the review must check",
   "assets": {
     "desert_mosque": {
@@ -55,6 +56,7 @@ captions, a licensed sound bed, and Photo Mode carousels built from the same ass
                                          // the phone screen only, no store headline, no status bar
       "push_in": 0.05,                   // gentle zoom over the shot, 0-0.12 (default 0.04 video, 0.03 image)
       "caption_style": "outline",        // outline (default for stock) | band (default for app screens)
+      "band": "solid",                   // OPTIONAL, this shot only (slides too); only "solid" is accepted
       "captions": [                      // 0-3 caption screens; shot 1 needs one from 0.0 s (the hook)
         {"text": "14h37 : Asr à Paris le 10 décembre", "at": 0.0, "until": 2.6, "pop": "words"}
       ]
@@ -117,6 +119,21 @@ never smaller. **At most 8 words per caption screen** (a word = a token with a l
 - `outline` (stock): over the footage, with a light top scrim so white text reads on bright skies.
 - `band` (app screens): on a full-width 88 % black band, so the caption never sits over readable UI
   (REVIEW-RULE.md rule 3).
+- **Solid band (optional, 13 Dec 2026).** At 88 % the band is still see-through: UI text right under it
+  shows through and fails REVIEW-RULE.md rule 3 when the crop has no text-free strip at the caption
+  height (the 13 Dec fr-r13 review: 13 of 22 ids). Add `"band": "solid"` to make the band opaque
+  (alpha 255), so it hides what is under it:
+  - top level (`"band": "solid"` next to `"kind"`): every shot or slide drawn with `caption_style: band`;
+  - or on a single shot / slide (`{"asset": …, "band": "solid", …}`), which also works when the top
+    level has no `band`.
+  - The only accepted value is `"solid"`. Anything else (including `null`) refuses the storyboard. To
+    keep the default, leave the key out.
+  - It changes nothing for `outline` shots/slides or the end card (they have no band).
+  - Without the key a storyboard renders exactly as before. Adding it changes the file's sha256, so only
+    that storyboard is re-rendered on the next push. `RENDERER3_VERSION` stays `3.0`, so no other id is
+    re-rendered (see **Cache**). The render record marks such shots/slides with `"band": "solid"`.
+  - A solid band hides only the strip it covers (caption block + 36 px above and below). UI text above
+    or below it stays visible, and so does anything cut at the band edge. The contact sheet still decides.
 
 **Text shaping.** All text is drawn with Pillow. Arabic uses Pillow + libraqm (HarfBuzz/FriBiDi),
 checked at start-up by a joining test; without it, Arabic storyboards are refused, never drawn with

@@ -17,6 +17,7 @@ if str(HERE) not in sys.path:  # `python3 -I` does not put the script's folder o
     sys.path.insert(0, str(HERE))
 
 import render  # noqa: E402
+import render3  # noqa: E402  (stdlib-only at import time; Pillow is imported lazily)
 
 REPO = HERE.parents[1]
 
@@ -106,6 +107,75 @@ class ValidateTest(unittest.TestCase):
         sb["_hold"] = "  "
         with self.assertRaisesRegex(render.StoryboardError, "_hold"):
             render.hold_reason(sb)
+
+
+R3_BASE = {
+    "schema": 3,
+    "kind": "carousel",
+    "variant": "before-after",
+    "app": "mishmish",
+    "id": "mm-test-r3-001",
+    "lang": "en",
+    "assets": {"screen": {"type": "image", "source": "app",
+                          "url": "https://is1-ssl.mzstatic.com/image/thumb/x/1290x2796bb.jpg",
+                          "page_url": "https://apps.apple.com/us/app/id6788795610"}},
+    "slides": [{"asset": "screen", "crop": [0.2, 0.4, 0.8, 0.85], "text": "Before"},
+               {"asset": "screen", "crop": [0.2, 0.4, 0.8, 0.85], "text": "After"}],
+    "post_caption": "MishMish Pro is an auto-renewing subscription.",
+}
+
+
+class Render3BandTest(unittest.TestCase):
+    """Optional "band": "solid" (13 Dec 2026). Without it the band alpha stays BAND_ALPHA (224)."""
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.repo = pathlib.Path(self.tmp.name)
+        self.sb_path = self.repo / "content" / "mishmish" / "mm-test-r3-001" / "storyboard3.json"
+        self.sb_path.parent.mkdir(parents=True)
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def alphas(self, sb: dict) -> list[int]:
+        return [s["band_alpha"] for s in render3.validate(sb, self.sb_path, self.repo)["slides"]]
+
+    def test_default_band_is_unchanged(self):
+        self.assertEqual(render3.BAND_ALPHA, 224)
+        self.assertEqual(render3.RENDERER3_VERSION, "3.0")  # a bump would re-render every app's media
+        self.assertEqual(self.alphas(copy.deepcopy(R3_BASE)), [224, 224])
+
+    def test_top_level_solid_band(self):
+        sb = copy.deepcopy(R3_BASE)
+        sb["band"] = "solid"
+        self.assertEqual(self.alphas(sb), [255, 255])
+
+    def test_per_slide_solid_band(self):
+        sb = copy.deepcopy(R3_BASE)
+        sb["slides"][1]["band"] = "solid"
+        self.assertEqual(self.alphas(sb), [224, 255])
+
+    def test_other_band_values_are_refused(self):
+        for value in ("opaque", "SOLID", 255, None, ""):
+            with self.subTest(value=value):
+                sb = copy.deepcopy(R3_BASE)
+                sb["band"] = value
+                with self.assertRaisesRegex(render3.StoryboardError, "band must be \"solid\""):
+                    render3.validate(sb, self.sb_path, self.repo)
+                sb = copy.deepcopy(R3_BASE)
+                sb["slides"][0]["band"] = value
+                with self.assertRaisesRegex(render3.StoryboardError, r"slides\[0\]\.band must be"):
+                    render3.validate(sb, self.sb_path, self.repo)
+
+    def test_repo_storyboards_with_solid_band_validate(self):
+        """Every storyboard3.json in the checkout that uses "band" passes schema-3 validation."""
+        for p in sorted((REPO / "content").rglob("storyboard3.json")):
+            sb = json.loads(p.read_text(encoding="utf-8"))
+            parts = [sb] + list(sb.get("shots") or []) + list(sb.get("slides") or [])
+            if not any(isinstance(d, dict) and "band" in d for d in parts):
+                continue
+            with self.subTest(storyboard=p.relative_to(REPO).as_posix()):
+                render3.validate(sb, p, REPO)
 
 
 class RepoStoryboardsTest(unittest.TestCase):

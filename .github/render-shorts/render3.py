@@ -9,6 +9,9 @@ kind "video" -> media/<app>/<id>.mp4   1080x1920, 30 fps, H.264 High + AAC 44.1 
                 media/<app>/<id>.json  render record: every asset with page + licence URL and sha256,
                                        sound bed credit, measured loudness, captions, post caption
 kind "carousel" -> media/<app>/<id>/slide-01.jpg ... (2 or 10 JPGs, 1080x1920) + media/<app>/<id>.json
+                (optional per slide, 13 Dec 2026, App Store In-App Event media: "canvas": "landscape"
+                 = 1920x1080, "backdrop" + "inset" = the app screen placed on a plain colour, "label" =
+                 a short demo-data label above it; without these keys a slide renders as before)
 Both:            <report>/posters/<app>-<id>.contact.png  contact sheet (video: contact_sheet.py,
                                        hook at 0.3 s + middle of every shot + end card; carousel: all slides)
 
@@ -79,6 +82,12 @@ MAX_SUB_WORDS = 12
 POP_STEP = 0.15                          # seconds per word for "pop": "words"
 BAND_ALPHA = 224                         # "band" caption style: full-width black band, 88 % (default)
 BAND_SOLID_ALPHA = 255                   # optional "band": "solid" (storyboard, shot or slide): opaque band
+# Optional per-slide layout (13 Dec 2026, App Store In-App Event media: card 1920x1080, details 1080x1920).
+CANVAS = {"portrait": (W, H), "landscape": (H, W)}
+HEX_COLOUR = re.compile(r"^#[0-9a-fA-F]{6}$")
+LABEL_SIZE = 44                          # demo-data label, px
+MAX_LABEL_WORDS = 4
+SCREEN_RADIUS = 0.06                     # rounded corners of an inset app screen, fraction of its width
 LAUNCH_UA = "kokolabs-render3/1 (+https://github.com/kokolabs-dev)"
 
 TARGET_LUFS, TARGET_TP, TARGET_LRA, LUFS_TOL = -14.0, -1.5, 11.0, 2.0
@@ -115,7 +124,8 @@ TOP_CAROUSEL = {"schema", "kind", "app", "id", "lang", "format", "notes", "arabi
 ASSET_KEYS = {"type", "source", "url", "page_url", "licence_url", "declared", "title", "author", "notes"}
 SHOT_KEYS = {"asset", "duration", "start", "crop", "push_in", "captions", "caption_style", "notes", "band"}
 CAPTION_KEYS = {"text", "at", "until", "pop"}
-SLIDE_KEYS = {"asset", "at", "crop", "text", "sub", "caption_style", "notes", "band"}
+SLIDE_KEYS = {"asset", "at", "crop", "text", "sub", "caption_style", "notes", "band",
+              "canvas", "backdrop", "inset", "label"}
 END_KEYS = {"app_name", "store_line", "url_line", "duration"}
 SOUND_KEYS = {"source", "url", "page_url", "licence_url", "title", "author", "start", "notes"}
 
@@ -248,6 +258,47 @@ def band_alpha_of(d: dict, where: str, default: int) -> int:
         raise StoryboardError(f'{where} must be "solid" (opaque caption band) or left out '
                               f"(default: {round(BAND_ALPHA / 255 * 100)} % band); got {d['band']!r}")
     return BAND_SOLID_ALPHA
+
+
+def slide_layout(s: dict, where: str) -> dict:
+    """Optional per-slide layout keys (13 Dec 2026, App Store In-App Event media). With none of them
+    the slide is the full-bleed 1080x1920 slide exactly as before.
+    - "canvas": "portrait" (1080x1920, default) | "landscape" (1920x1080; no caption text allowed,
+      because Apple overlays the event name and short description on the card)
+    - "backdrop": "#rrggbb": the cropped app screen is placed whole (contain, rounded corners) on this
+      plain colour instead of filling the canvas
+    - "inset": [x0, y0, x1, y1], fractions of the canvas: the box the screen is fitted and centred in
+      (needs "backdrop"; default with a backdrop: the whole canvas)
+    - "label": one short line (max 4 words), drawn in a small pill centred above the placed screen,
+      e.g. the demo-data label (needs "backdrop")."""
+    canvas = s.get("canvas", "portrait")
+    if canvas not in CANVAS:
+        raise StoryboardError(f'{where}.canvas must be "portrait" (1080x1920, default) or "landscape" (1920x1080)')
+    backdrop = s.get("backdrop")
+    if "backdrop" in s and not (isinstance(backdrop, str) and HEX_COLOUR.match(backdrop)):
+        raise StoryboardError(f'{where}.backdrop must be a plain colour "#rrggbb"')
+    inset = None
+    if "inset" in s:
+        if backdrop is None:
+            raise StoryboardError(f"{where}.inset needs a backdrop colour (the area around the app screen)")
+        v = s["inset"]
+        if not (isinstance(v, list) and len(v) == 4):
+            raise StoryboardError(f"{where}.inset must be [x0, y0, x1, y1], fractions 0..1 of the canvas")
+        x0, y0, x1, y1 = (number(c, f"{where}.inset[{k}]", 0, 1) for k, c in enumerate(v))
+        if x1 - x0 < 0.1 or y1 - y0 < 0.1:
+            raise StoryboardError(f"{where}.inset must have x1 > x0 and y1 > y0 (at least 0.1 apart)")
+        inset = (x0, y0, x1, y1)
+    elif backdrop is not None:
+        inset = (0.0, 0.0, 1.0, 1.0)
+    label = text_field(s.get("label"), f"{where}.label", 40, False)
+    if label:
+        if backdrop is None:
+            raise StoryboardError(f"{where}.label is drawn on the backdrop above the app screen; it needs a backdrop")
+        if "\n" in label:
+            raise StoryboardError(f"{where}.label must be one line")
+        if len(words(label)) > MAX_LABEL_WORDS:
+            raise StoryboardError(f"{where}.label has {len(words(label))} words; at most {MAX_LABEL_WORDS}")
+    return {"canvas": canvas, "size": CANVAS[canvas], "backdrop": backdrop, "inset": inset, "label": label}
 
 
 # --------------------------------------------------------------------------- validation
@@ -464,18 +515,25 @@ def validate(sb, sb_path: pathlib.Path, repo: pathlib.Path) -> dict:
             at = number(s.get("at", 0.0), f"{where}.at", 0, 600)
             if a["type"] == "image" and at:
                 raise StoryboardError(f"{where}.at only applies to video assets (frame time)")
-            text = text_field(s.get("text"), f"{where}.text", 90, True)
+            lay = slide_layout(s, where)
+            # text stays required, except on a slide that carries a label (event media: no caption)
+            text = text_field(s.get("text"), f"{where}.text", 90, not lay["label"])
             sub = text_field(s.get("sub"), f"{where}.sub", 120, False)
             if len(words(text)) > MAX_WORDS:
                 raise StoryboardError(f"{where}.text has {len(words(text))} words; at most {MAX_WORDS}")
             if len(words(sub)) > MAX_SUB_WORDS:
                 raise StoryboardError(f"{where}.sub has {len(words(sub))} words; at most {MAX_SUB_WORDS}")
-            check_forbidden(text + " " + sub, where)
-            all_text += [text, sub]
+            if sub and not text:
+                raise StoryboardError(f"{where}.sub needs a text")
+            if lay["canvas"] == "landscape" and text:
+                raise StoryboardError(f"{where}: a landscape slide carries no caption text (App Store event card: "
+                                      "Apple overlays the event name and short description)")
+            check_forbidden(" ".join(t for t in (text, sub, lay["label"]) if t), where)
+            all_text += [text, sub] + ([lay["label"]] if lay["label"] else [])
             slides.append({"asset": a["name"], "at": at,
                            "crop": crop_box(s.get("crop"), where, required="mzstatic.com" in host(a["url"])),
                            "text": text, "sub": sub, "style": style_of(s.get("caption_style"), a, where),
-                           "band_alpha": band_alpha_of(s, f"{where}.band", band_top)})
+                           "band_alpha": band_alpha_of(s, f"{where}.band", band_top), **lay})
         if assets[slides[-1]["asset"]]["source"] != "app":
             raise StoryboardError("the last slide must show the app (a real app screen)")
         if variant == "story":
@@ -762,6 +820,31 @@ class TextEngine:
         img.alpha_composite(text_l)
         return img
 
+    def label_layer(self, text: str, size: tuple[int, int], screen: tuple[int, int, int, int], what: str):
+        """Canvas-sized RGBA layer: one short line (the demo-data label) in a small outlined pill,
+        centred 20 px above the placed app screen `screen` = (x0, y0, x1, y1)."""
+        cw, chh = size
+        f, d = self.pick(text, LABEL_SIZE, what)
+        probe_d = self.ImageDraw.Draw(self.Image.new("L", (1, 1)))
+        l, t, r, b = probe_d.textbbox((0, 0), text, font=f, anchor="ls", **self.kw(d))
+        pad_x, pad_y = 26, 14
+        pw, ph = (r - l) + 2 * pad_x, (b - t) + 2 * pad_y
+        cx = (screen[0] + screen[2]) // 2
+        bottom = screen[1] - 20
+        top = bottom - ph
+        if top < 16:
+            raise StoryboardError(f"{what}: no room for the label above the app screen (needs {ph + 36}px, "
+                                  f"the screen starts at y={screen[1]}); raise the inset's y0")
+        x0 = cx - pw // 2
+        if x0 < 16 or x0 + pw > cw - 16:
+            raise StoryboardError(f"{what}: the label is {pw}px wide and does not fit; shorten it")
+        img = self.Image.new("RGBA", (cw, chh), (0, 0, 0, 0))
+        dd = self.ImageDraw.Draw(img)
+        dd.rounded_rectangle((x0, top, x0 + pw, bottom), radius=ph // 2, fill=(0, 0, 0, 96),
+                             outline=(255, 255, 255, 170), width=3)
+        dd.text((cx, top + pad_y - t), text, font=f, fill=(255, 255, 255, 255), anchor="ms", **self.kw(d))
+        return img
+
 
 # --------------------------------------------------------------------------- video
 
@@ -950,15 +1033,40 @@ def write_video_sheet(mp4: pathlib.Path, frames: list[int], end_n: int, out: pat
 
 # --------------------------------------------------------------------------- carousel
 
-def slide_base(asset: dict, path: pathlib.Path, at: float, crop, out: pathlib.Path) -> None:
+def slide_base(asset: dict, path: pathlib.Path, at: float, crop, out: pathlib.Path,
+               size: tuple[int, int] = (W, H), backdrop: str | None = None,
+               inset: tuple | None = None) -> tuple[int, int, int, int] | None:
+    """Write the slide's base image to `out`. Default: full-bleed (cover) at `size`, exactly as before.
+    With a backdrop: the cropped asset is fitted whole into the inset box, centred, with rounded
+    corners, on the plain colour; returns the placed screen box (x0, y0, x1, y1) in canvas pixels."""
     x0, y0, x1, y1 = crop
-    vf = (f"crop=w=trunc(iw*{x1 - x0:.5f}/2)*2:h=trunc(ih*{y1 - y0:.5f}/2)*2:x=iw*{x0:.5f}:y=ih*{y0:.5f},"
-          f"scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},setsar=1,format=rgb24")
+    w, h = size
+    cut = f"crop=w=trunc(iw*{x1 - x0:.5f}/2)*2:h=trunc(ih*{y1 - y0:.5f}/2)*2:x=iw*{x0:.5f}:y=ih*{y0:.5f},"
     pre = ["-ss", f"{at:.3f}"] if asset["type"] == "video" else []
     if asset["type"] == "video" and at > asset["fetched"]["duration_s"] - 0.05:
         raise StoryboardError(f"frame time {at}s is past the end of {asset['name']}")
+    if backdrop is None:
+        vf = cut + f"scale={w}:{h}:force_original_aspect_ratio=increase:flags=lanczos,crop={w}:{h},setsar=1,format=rgb24"
+        run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y"] + pre + ["-i", str(path), "-frames:v", "1",
+                                                                            "-vf", vf, "-update", "1", str(out)])
+        return None
+    ix0, iy0, ix1, iy1 = inset or (0.0, 0.0, 1.0, 1.0)
+    bx, by = round(ix0 * w), round(iy0 * h)
+    bw, bh = round(ix1 * w) - bx, round(iy1 * h) - by
+    piece = out.with_name(out.stem + "-screen.png")
+    vf = cut + f"scale={bw}:{bh}:force_original_aspect_ratio=decrease:flags=lanczos,setsar=1,format=rgb24"
     run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y"] + pre + ["-i", str(path), "-frames:v", "1",
-                                                                        "-vf", vf, "-update", "1", str(out)])
+                                                                        "-vf", vf, "-update", "1", str(piece)])
+    from PIL import Image, ImageDraw
+    scr = Image.open(piece).convert("RGB")
+    canvas = Image.new("RGB", (w, h), tuple(int(backdrop[k:k + 2], 16) for k in (1, 3, 5)))
+    px, py = bx + (bw - scr.width) // 2, by + (bh - scr.height) // 2
+    mask = Image.new("L", scr.size, 0)
+    ImageDraw.Draw(mask).rounded_rectangle((0, 0, scr.width - 1, scr.height - 1),
+                                           radius=max(1, round(SCREEN_RADIUS * scr.width)), fill=255)
+    canvas.paste(scr, (px, py), mask)
+    canvas.save(out)
+    return (px, py, px + scr.width, py + scr.height)
 
 
 def write_carousel_sheet(slides: list[pathlib.Path], out: pathlib.Path, te: TextEngine) -> None:
@@ -970,9 +1078,14 @@ def write_carousel_sheet(slides: list[pathlib.Path], out: pathlib.Path, te: Text
     d = ImageDraw.Draw(sheet)
     lab = te.font(te.latin[0], 28)
     for k, p in enumerate(slides):
-        im = Image.open(p).convert("RGB").resize((cw, ch), Image.Resampling.LANCZOS)
+        im = Image.open(p).convert("RGB")
+        if im.width * ch == im.height * cw:  # 9:16 slide: as before
+            im = im.resize((cw, ch), Image.Resampling.LANCZOS)
+        else:  # landscape (event card) slide: fitted whole, centred in the cell
+            f = min(cw / im.width, ch / im.height)
+            im = im.resize((max(1, round(im.width * f)), max(1, round(im.height * f))), Image.Resampling.LANCZOS)
         x, y = pad + (k % cols) * (cw + pad), pad + (k // cols) * (ch + pad)
-        sheet.paste(im, (x, y))
+        sheet.paste(im, (x + (cw - im.width) // 2, y + (ch - im.height) // 2))
         d.rectangle((x, y, x + cw, y + 44), fill=(0, 0, 0))
         d.text((x + 12, y + 8), f"slide {k + 1}", font=lab, fill=(255, 255, 0))
     out.parent.mkdir(parents=True, exist_ok=True)
@@ -1098,23 +1211,33 @@ def render_storyboard(sb_path: pathlib.Path, repo: pathlib.Path, work_root: path
         for k, s in enumerate(spec["slides"]):
             a = spec["assets"][s["asset"]]
             base = work / f"slide-base-{k}.png"
-            slide_base(a, a["fetched"]["path"], s["at"], s["crop"], base)
+            placed = slide_base(a, a["fetched"]["path"], s["at"], s["crop"], base,
+                                s["size"], s["backdrop"], s["inset"])
             what = f"slides[{k}]"
-            fs, lines = te.fit(s["text"], TITLE_SIZES, CAPTION_MAX_LINES, what + ".text")
-            blocks = [(lines, fs)]
-            sub_rec = None
-            if s["sub"]:
-                sfs, slines = te.fit(s["sub"], SUB_SIZES, 2, what + ".sub")
-                blocks.append((slines, sfs))
-                sub_rec = {"px": sfs, "lines": slines}
             from PIL import Image
             img = Image.open(base).convert("RGBA")
-            img.alpha_composite(te.layer(blocks, s["style"], what, bottom_max=1000, band_alpha=s["band_alpha"]))
+            fs, lines, sub_rec = None, [], None
+            if s["text"]:  # always, except on a labelled event-media slide without caption
+                fs, lines = te.fit(s["text"], TITLE_SIZES, CAPTION_MAX_LINES, what + ".text")
+                blocks = [(lines, fs)]
+                if s["sub"]:
+                    sfs, slines = te.fit(s["sub"], SUB_SIZES, 2, what + ".sub")
+                    blocks.append((slines, sfs))
+                    sub_rec = {"px": sfs, "lines": slines}
+                img.alpha_composite(te.layer(blocks, s["style"], what, bottom_max=1000, band_alpha=s["band_alpha"]))
+            if s["label"]:
+                img.alpha_composite(te.label_layer(s["label"], s["size"], placed, what + ".label"))
+            if img.size != s["size"]:
+                raise RuntimeError(f"{what}: rendered {img.size[0]}x{img.size[1]}, expected {s['size'][0]}x{s['size'][1]}")
             img.convert("RGB").save(outputs[k], format="JPEG", quality=92, subsampling=0, optimize=True)
             rec.append({"slide": outputs[k].name, "asset": s["asset"], "at_s": s["at"], "crop": list(s["crop"]),
                         "caption_style": s["style"], "text": s["text"], "sub": s["sub"],
                         "px": fs, "lines": lines, "sub_layout": sub_rec,
-                        **({"band": "solid"} if s["band_alpha"] == BAND_SOLID_ALPHA else {})})
+                        **({"band": "solid"} if s["band_alpha"] == BAND_SOLID_ALPHA else {}),
+                        **({"canvas": s["canvas"], "size": list(s["size"])} if s["canvas"] != "portrait" else {}),
+                        **({"backdrop": s["backdrop"], "inset": list(s["inset"]), "screen_box": list(placed)}
+                           if s["backdrop"] else {}),
+                        **({"label": s["label"]} if s["label"] else {})})
         write_carousel_sheet(outputs, posters / sheet_name, te)
         meta.update(variant=spec["variant"], slides=rec)
         result["size_bytes"] = sum(p.stat().st_size for p in outputs)

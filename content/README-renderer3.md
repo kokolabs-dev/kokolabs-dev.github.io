@@ -155,6 +155,22 @@ post caption must name the subscription; so must the last slide of a story carou
 slide of every carousel must be a real app screen. Every declared asset must be used (the credit list
 stays exact).
 
+**App Store In-App Event media (optional slide keys, 13 Dec 2026).** A `before-after` carousel can
+produce an event card and an event details image: slide 1 `"canvas": "landscape"` (1920x1080),
+slide 2 the default portrait (1080x1920). Extra slide keys, all optional:
+- `"canvas"`: `"portrait"` (default) | `"landscape"`. A landscape slide takes no `text`/`sub` (Apple
+  overlays the event name and short description on the card).
+- `"backdrop": "#rrggbb"`: the cropped app screen is placed whole (rounded corners) on this plain colour
+  instead of filling the canvas. This is the one exception to full-bleed, for App Store event media only.
+- `"inset": [x0, y0, x1, y1]` (fractions of the canvas, needs `backdrop`): the box the screen is fitted
+  and centred in. Keep it clear of the bottom, where Apple draws its overlay.
+- `"label"`: one line, max 4 words (e.g. the demo-data label), in a small pill centred 20 px above the
+  placed screen; needs `backdrop`. A slide with a label may leave `text` empty.
+Without these keys a slide renders exactly as before (same filter, same record). The record adds
+`canvas`/`size`, `backdrop`/`inset`/`screen_box` and `label` only when they are used. Example:
+`content/cleanstreak/cs-ny27-event-en/storyboard3.json`. These storyboards are not social posts
+(`_tracking.post: false`).
+
 **Hold.** `"_hold": "<reason>"` keeps a storyboard out of the render set, as in schema 1.
 
 **Cache.** Unchanged storyboards (same sha256 and renderer version, outputs present) are skipped; their

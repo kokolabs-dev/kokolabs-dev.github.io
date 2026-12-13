@@ -1,0 +1,49 @@
+{
+  "schema": 3,
+  "kind": "carousel",
+  "variant": "before-after",
+  "app": "cleanstreak",
+  "id": "cs-ny27-event-fr",
+  "lang": "fr",
+  "format": "IAE-NY27",
+  "notes": "NOT A SOCIAL POST. App Store In-App Event media for fr-FR 'Nouvel An, nouveau compteur' (event 28 Dec 2026 - 10 Jan 2027, publish start 19 Dec, submit by 17 Dec). slide-01 = EVENT CARD 1920x1080 (canvas landscape), slide-02 = EVENT DETAILS 1080x1920. Apple guidance (developer.apple.com/app-store/in-app-events/, read 13 Dec 2026): avoid text or logos in the media, especially the event or app name; no borders or gradients; card and details visually continuous. So: no caption words; only the mandatory demo-data label ('Données de démo', 3 words) in a small pill above the screen. Background: plain hand-chosen deep green #0f2f2a, no stock, no AI imagery. App screen: live fr-storefront App Store screenshot 1 (itunes lookup id 6759622418 country=fr, read 13 Dec 2026; French UI: '2 ANS sans cigarettes', 'Commencé le 17 mai 2023'), same layout as the us shot, so the same crops (set by looking at the 320x480 thumbnail on 13 Dec): card [0.10,0.275,0.90,0.80], details [0.085,0.245,0.915,0.915]. Apple publishes no pixel safe area; the App Store Connect preview is the final check. WRITTEN, NOT YET RENDERED.",
+  "assets": {
+    "counter": {
+      "type": "image",
+      "source": "app",
+      "title": "CleanStreak App Store screenshot 1 (compteur, données de démo), fr storefront",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5b/5d/47/5b5d472f-55f1-7efa-bc7f-69b5ab30a578/1-Streak.jpg/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/fr/app/id6759622418"
+    }
+  },
+  "slides": [
+    {
+      "asset": "counter",
+      "canvas": "landscape",
+      "crop": [0.10, 0.275, 0.90, 0.80],
+      "backdrop": "#0f2f2a",
+      "inset": [0.25, 0.13, 0.75, 0.74],
+      "label": "Données de démo",
+      "text": "",
+      "notes": "Event card 1920x1080."
+    },
+    {
+      "asset": "counter",
+      "crop": [0.085, 0.245, 0.915, 0.915],
+      "backdrop": "#0f2f2a",
+      "inset": [0.07, 0.10, 0.93, 0.76],
+      "label": "Données de démo",
+      "text": "",
+      "notes": "Event details 1080x1920."
+    }
+  ],
+  "post_caption": "Pas destiné aux réseaux sociaux. Visuels de l'événement CleanStreak sur l'App Store (carte et page de détails). CleanStreak nécessite un abonnement.",
+  "_tracking": {
+    "use": "app-store-in-app-event",
+    "event": "Nouvel An, nouveau compteur",
+    "locales": ["fr-FR"],
+    "post": false,
+    "ai_media": false,
+    "strategy": "In-App Event media (not a social post)"
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "mm-ar-r11-f1-five-later-001",
+  "post_id": "mm-r11-fivelater01",
+  "app": "mishmish",
+  "lang": "ar",
+  "market": "SA + Arabic-speaking audience in FR/BE/NL/Maghreb (TikTok audience read 9 Dec)",
+  "strategy": "S-mm-ar-F1-numberhook-five-later-msa",
+  "strategy_tags": {"hook": "number-hook", "hook_status": "NEW (first MishMish test)", "format": "F1-screen-only", "language": "ar-msa", "mode": "story+demo", "angle": "five-prayers-five-later", "footage": "app-screens-only", "prayer": "all-five"},
+  "test": {"test_id": "T-mm-ar-hook-r11", "arm": "C-number-hook (new)", "pair": "mm-ar-r11-f1-maghrib-road-001", "held_constant": "format F1 screen-only, crops 01/02cat/02lower/03room in that order, sound bed + start, posting time 16:30Z", "hypothesis": "a concrete count in second 1 (the CS «٢٠ ريال باليوم» pattern that got the first CS follow) holds attention longer than a scene hook on screen-only footage"},
+  "status": "WRITTEN, NOT RENDERED, NOT REVIEWED. Do not post or schedule until render3 has produced the MP4, the contact-sheet review writes PASS, the coordinator's -m1 SFX remix exists and ChatGPT scores it >= 8/10.",
+  "kind": "video",
+  "video": "media/mishmish/mm-ar-r11-f1-five-later-001.mp4",
+  "poster": "media/mishmish/mm-ar-r11-f1-five-later-001.jpg",
+  "duration_s": 12.2,
+  "ai_media": false,
+  "ai_media_basis": "no stock and no generated pixel: all shots are live ar App Store screenshots (01-prayer-times, 02-focus, 03-companion-room); sound is Pixabay 'Vocal Mmms' (andrewfai)",
+  "posts": [
+    {"platform": "tiktok", "account": "tiktok:@mishmish548", "scheduled_utc": "2026-12-20T16:30:00Z"},
+    {"platform": "instagram_reels", "account": "instagram:@mishmishprayer", "scheduled_utc": "2026-12-20T17:00:00Z"}
+  ],
+  "not_posted_on": {"youtube_shorts": "no MishMish channel"},
+  "fallback_utc": "Wed 23 Dec 2026, same times (keep the pair 24 h apart if possible: if arm A slips to 22 Dec, this goes 23 Dec)",
+  "caption": "خمس صلوات، وخمس مرات «بعد قليل». من يعرف هذا الشعور؟\nمع مشمش يصلك تنبيه عند دخول وقت الصلاة، وتظهر شاشة هادئة، وبضغطة على «لقد صلّيت» تُسجَّل صلاتك. ويمكنه قفل التطبيقات التي تختارها على الأجهزة المتوافقة.\nمشمش على آب ستور وجوجل بلاي. مشمش Pro اشتراك يتجدد تلقائيًا.\nالشاشات من صور المتجر ببيانات تجريبية.\nكم مرة قلت «بعد قليل» اليوم؟ اكتب الرقم في التعليقات.\n#الصلاة #تذكير_بالصلاة #مسلم #مشمش",
+  "hashtags": ["#الصلاة", "#تذكير_بالصلاة", "#مسلم", "#مشمش"],
+  "sound": "Pixabay: Vocal Mmms (andrewfai), from 40.0 s, Pixabay Content License (https://pixabay.com/service/license-summary/), page https://pixabay.com/music/vocal-vocal-mmms-213611/; post with the rendered (-m1 remixed) audio",
+  "truth_check": {
+    "lock": "only in the post caption, with «على الأجهزة المتوافقة»",
+    "pro": "neutral line only (end card «مشمش برو اشتراك يتجدد تلقائيًا.», caption «مشمش Pro اشتراك يتجدد تلقائيًا.»); no optional / اختياري, no «يتطلّب», no free / مجان",
+    "number": "'five' = the five daily prayers and the one 'لقد صلّيت' tap per prayer; no performance number, no user count",
+    "testimonials": "none; first-person captions are a relatable scene, not a user quote",
+    "prayer_times": "no time digits in captions or crops",
+    "demo_data": "post caption: «الشاشات من صور المتجر ببيانات تجريبية.»"
+  },
+  "tracking": {
+    "tiktok": {
+      "app_store": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=tiktok-mm-ar-r11-f1-five-later-001&mt=8",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dtiktok%26utm_medium%3Dsocial%26utm_campaign%3Dmm-ar-r11-f1-five-later-001"
+    },
+    "instagram": {
+      "app_store": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=ig-mm-ar-r11-f1-five-later-001&mt=8",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dmm-ar-r11-f1-five-later-001"
+    },
+    "note": "r9 link convention. MM_PT_PLACEHOLDER = App Store provider token, not in data/."
+  },
+  "decision_rule": {
+    "readout": "TikTok at 7 days (27 Dec), IG at 24 h, side by side with arm A (maghrib-road-001): views, avg watch, completion, comments with a number (the CTA asks for one), follows",
+    "expand": ">= 1.5x arm A on TT views AND avg watch: number hook becomes the default Arabic hook; next pair = number hook vs number hook + hand POV",
+    "revise": "more comments but not more watch time: keep the number in the post caption CTA, not in the video hook",
+    "stop": "<= arm A on both views and watch: drop the number hook for MishMish Arabic"
+  },
+  "source": "prop:mm:content-ar-r11-posts:2026-12-13"
+}

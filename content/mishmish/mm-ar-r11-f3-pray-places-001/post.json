@@ -1,0 +1,45 @@
+{
+  "id": "mm-ar-r11-f3-pray-places-001",
+  "post_id": "mm-r11-places01",
+  "app": "mishmish",
+  "lang": "ar",
+  "market": "Arabic-speaking audience in FR/BE/NL/Maghreb + SA (TikTok audience read 9 Dec)",
+  "strategy": "S-mm-ar-F3-questionlist-pray-places-msa",
+  "strategy_tags": {"hook": "direct-question-list", "format": "F3-story-carousel", "language": "ar-msa", "mode": "story", "angle": "places-we-pray-outside-home", "footage": "app-screens-only", "cta": "comment-your-place"},
+  "status": "WRITTEN, NOT RENDERED, NOT REVIEWED. Do not post or schedule until render3 has produced the 10 slides, the contact-sheet review writes PASS and ChatGPT scores it >= 8/10.",
+  "kind": "carousel",
+  "slides_dir": "media/mishmish/mm-ar-r11-f3-pray-places-001/",
+  "slides": 10,
+  "ai_media": false,
+  "ai_media_basis": "no stock and no generated pixel: all slides are live ar App Store screenshots (01-prayer-times, 02-focus, 03-companion-room, 04-adhkar); no sound in photo mode beyond what the coordinator picks from royalty-free beds",
+  "posts": [
+    {"platform": "tiktok_photo", "account": "tiktok:@mishmish548", "scheduled_utc": "2026-12-20T10:30:00Z"}
+  ],
+  "not_posted_on": {"instagram": "carousels get 0-7 views on IG (readouts 11-13 Dec)", "youtube_shorts": "photo carousel"},
+  "fallback_utc": "Tue 22 Dec 2026 10:30",
+  "caption": "أين صلّيت خارج البيت؟ في السيارة، في غرفة اجتماعات فارغة، في غرفة القياس، في المطار.\nاكتب أغرب مكان صلّيت فيه في التعليقات.\nأينما كنت، مشمش ينبّهك عند دخول وقت الصلاة حسب موقعك، ويعرض شاشة هادئة وقت الصلاة، وأذكارًا بعد الصلاة مع عدّاد، ومعك قطّ يرافقك. ويمكنه قفل التطبيقات التي تختارها على الأجهزة المتوافقة.\nمشمش على آب ستور وجوجل بلاي. مشمش Pro اشتراك يتجدد تلقائيًا.\nالشاشات من صور المتجر ببيانات تجريبية.\n#الصلاة #مسلم #مسلمين_في_أوروبا #مشمش",
+  "hashtags": ["#الصلاة", "#مسلم", "#مسلمين_في_أوروبا", "#مشمش"],
+  "sound": "photo mode: if a bed is added, use Pixabay 'Vocal Mmms' (andrewfai), https://pixabay.com/music/vocal-vocal-mmms-213611/, Pixabay Content License https://pixabay.com/service/license-summary/; no platform library music",
+  "truth_check": {
+    "lock": "only in the post caption, with «على الأجهزة المتوافقة»",
+    "pro": "slide 10 sub «مشمش برو اشتراك يتجدد تلقائيًا.» and caption «مشمش Pro اشتراك يتجدد تلقائيًا.»: neutral line; no optional / اختياري, no «يتطلّب», no free / مجان",
+    "places": "slides 2-6 are common places Muslims pray outside home; not a user quote or testimonial",
+    "reminder": "«ينبّهك عند دخول وقت الصلاة حسب موقعك» = live ar listing (prayer times by location with an alert)",
+    "adhkar": "«أذكار مع عدّاد» = live ar listing / screenshot 04",
+    "prayer_times": "no time digits on any slide (01 crop excludes the demo times)",
+    "demo_data": "post caption: «الشاشات من صور المتجر ببيانات تجريبية.»"
+  },
+  "tracking": {
+    "tiktok": {
+      "app_store": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=tiktok-mm-ar-r11-f3-pray-places-001&mt=8",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dtiktok%26utm_medium%3Dsocial%26utm_campaign%3Dmm-ar-r11-f3-pray-places-001"
+    },
+    "note": "r9 link convention. MM_PT_PLACEHOLDER = App Store provider token, not in data/."
+  },
+  "decision_rule": {
+    "readout": "TikTok at 7 days (27 Dec): views, swipe-through to slide 10 if shown, comments naming a place, saves, follows; compare with 5adhans-002 and which-cat (the other app-screen carousels)",
+    "expand": ">= 5 comments naming a place OR >= 300 views: make part 2 from the places in the comments (real viewer words, quoted only with their public comment)",
+    "stop": "< 70 views and no comments: the question-list carousel is not the comment engine; stop this arm"
+  },
+  "source": "prop:mm:content-ar-r11-posts:2026-12-13"
+}

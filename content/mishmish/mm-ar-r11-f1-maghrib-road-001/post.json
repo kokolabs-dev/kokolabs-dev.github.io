@@ -1,0 +1,53 @@
+{
+  "id": "mm-ar-r11-f1-maghrib-road-001",
+  "post_id": "mm-r11-maghrib01",
+  "app": "mishmish",
+  "lang": "ar",
+  "market": "SA + Arabic-speaking audience in FR/BE/NL/Maghreb (TikTok audience read 9 Dec)",
+  "strategy": "S-mm-ar-F1-screenpov-maghrib-road-msa",
+  "strategy_tags": {"hook": "pov-own-moment", "format": "F1-screen-only", "language": "ar-msa", "mode": "story+demo", "angle": "maghrib-on-the-way-home", "footage": "app-screens-only", "prayer": "maghrib"},
+  "test": {"test_id": "T-mm-ar-hook-r11", "arm": "A-pov-own-moment (control)", "pair": "mm-ar-r11-f1-five-later-001", "held_constant": "format F1 screen-only, crops 01/02cat/02lower/03room in that order, sound bed + start, posting time 16:30Z"},
+  "status": "WRITTEN, NOT RENDERED, NOT REVIEWED. Do not post or schedule until render3 has produced the MP4, the contact-sheet review writes PASS (review checks in storyboard notes), the coordinator's -m1 SFX remix exists and ChatGPT scores it >= 8/10.",
+  "kind": "video",
+  "video": "media/mishmish/mm-ar-r11-f1-maghrib-road-001.mp4",
+  "poster": "media/mishmish/mm-ar-r11-f1-maghrib-road-001.jpg",
+  "duration_s": 12.2,
+  "ai_media": false,
+  "ai_media_basis": "no stock and no generated pixel: all shots are live ar App Store screenshots (01-prayer-times, 02-focus, 03-companion-room); sound is Pixabay 'Vocal Mmms' (andrewfai)",
+  "posts": [
+    {"platform": "tiktok", "account": "tiktok:@mishmish548", "scheduled_utc": "2026-12-19T16:30:00Z"},
+    {"platform": "instagram_reels", "account": "instagram:@mishmishprayer", "scheduled_utc": "2026-12-19T17:00:00Z"}
+  ],
+  "not_posted_on": {"youtube_shorts": "no MishMish channel"},
+  "fallback_utc": "Tue 22 Dec 2026, same times",
+  "caption": "أذّن المغرب وأنت ما زلت في الطريق؟\nمع مشمش يصلك تنبيه عند دخول وقت الصلاة حسب موقعك، وتظهر شاشة هادئة، وبضغطة على «لقد صلّيت» تُسجَّل صلاتك. ويمكنه قفل التطبيقات التي تختارها على الأجهزة المتوافقة.\nمشمش على آب ستور وجوجل بلاي. مشمش Pro اشتراك يتجدد تلقائيًا.\nالشاشات من صور المتجر ببيانات تجريبية.\nأين تكون غالبًا عند أذان المغرب؟ اكتبه في التعليقات.\n#صلاة_المغرب #تذكير_بالصلاة #مسلم #مشمش",
+  "hashtags": ["#صلاة_المغرب", "#تذكير_بالصلاة", "#مسلم", "#مشمش"],
+  "sound": "Pixabay: Vocal Mmms (andrewfai), from 40.0 s, Pixabay Content License (https://pixabay.com/service/license-summary/), page https://pixabay.com/music/vocal-vocal-mmms-213611/; post with the rendered (-m1 remixed) audio, no platform library music",
+  "truth_check": {
+    "lock": "only in the post caption: «قفل التطبيقات التي تختارها على الأجهزة المتوافقة» (live ar listing: optional app blocking on supported devices)",
+    "pro": "end card «مشمش برو اشتراك يتجدد تلقائيًا.» and caption «مشمش Pro اشتراك يتجدد تلقائيًا.»: the neutral line of prop:mm:content-subscription-neutral-sweep:2026-12-13; no optional / اختياري, no «يتطلّب», no free / مجان",
+    "reminder": "«تنبيه عند دخول وقت الصلاة حسب موقعك» = live ar listing (prayer times by location with an alert), as used in mm-ar-r8-f4-fajr-winter-001",
+    "log": "'لقد صلّيت' is the button on the 02-focus screen; tapping logs the prayer (live listing: prayer log + calendar)",
+    "testimonials": "none; first-person captions are a relatable scene, not a user quote",
+    "prayer_times": "no time digits in captions or crops (01 crop excludes the demo times); Maghrib on the way home is plausible in December for Europe (~16:40-17:00 local) and the Gulf (~17:10 Riyadh); post time 16:30Z = 17:30 Paris / 19:30 Riyadh, just after Maghrib in Europe",
+    "demo_data": "post caption: «الشاشات من صور المتجر ببيانات تجريبية.»"
+  },
+  "tracking": {
+    "tiktok": {
+      "app_store": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=tiktok-mm-ar-r11-f1-maghrib-road-001&mt=8",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dtiktok%26utm_medium%3Dsocial%26utm_campaign%3Dmm-ar-r11-f1-maghrib-road-001"
+    },
+    "instagram": {
+      "app_store": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=ig-mm-ar-r11-f1-maghrib-road-001&mt=8",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dmm-ar-r11-f1-maghrib-road-001"
+    },
+    "note": "r9 link convention (pt + ct for Apple, referrer= for Play). MM_PT_PLACEHOLDER = App Store provider token, not in data/. Captions can't carry links: bio / pinned comment."
+  },
+  "decision_rule": {
+    "readout": "TikTok at 7 days, IG at 24 h, against MM medians (TT ~73, IG ~70) and the quality bar (avg watch >= 4 s, completion >= 10 %, 1 follow / 100 views); compared with arm C (number hook) posted 24 h later at the same time",
+    "expand": "this arm beats arm C by >= 1.5x on TT views AND avg watch: keep pov-own-moment as the default Arabic hook, make Isha-at-work / Fajr-alarm on the same template",
+    "revise": "both arms under ~100 views and avg watch < 2.5 s: the screen-only open is the bottleneck, not the hook; next pair tests a hand-POV open (F5) with the winning hook",
+    "stop": "arm C wins by >= 1.5x on both: number hook becomes the default, this template is retired for Arabic"
+  },
+  "source": "prop:mm:content-ar-r11-posts:2026-12-13"
+}

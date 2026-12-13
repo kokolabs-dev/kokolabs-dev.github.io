@@ -1,0 +1,107 @@
+{
+  "schema": 3,
+  "kind": "video",
+  "app": "mishmish",
+  "id": "mm-ar-r11-f1-five-later-001",
+  "lang": "ar",
+  "format": "F1 number hook, screen-only",
+  "arabic_font": "sans",
+  "band": "solid",
+  "notes": "prop:mm:content-ar-r11-posts:2026-12-13. NEW hook strategy for MishMish Arabic: number-hook (a concrete count in second 1, carried to the payoff). Why: the first CleanStreak follow came from the concrete-number carousel «٢٠ ريال باليوم» (readout 13 Dec), and no MishMish post has tested a number hook yet. Side-by-side arm against the control mm-ar-r11-f1-maghrib-road-001: same format, same four crops in the same order, same sound and start, same posting time 24 h apart; only the hook changes. Still the viewer's own moment in second 1 (five prayers, five times 'in a bit'), payoff on the visible 'لقد صلّيت' button ('five times'). First person, MSA-light; the number is spelled in letters (no digits on screen). One idea: five 'in a bit's become five taps. Crops (all proven, see the control's notes): ar 01 prayer list [0.444,0.487,0.81,0.787] one-line captions, push_in 0; ar 02 focus cat [0.39,0.43,0.597,0.60]; ar 02 lower [0.215,0.432,0.795,0.908] one-line captions; ar 03 room [0.246,0.398,0.766,0.823]. No ar 06, no stock, no AI media. Claims: reminder at prayer time, focus screen, prayer log via 'لقد صلّيت', cat companion (live ar listing); blocking only in the post caption with «على الأجهزة المتوافقة». REVIEW CHECKS: (1) shot 1 both captions on ONE line; (2) shot 3 both captions on one line, 'لقد صلّيت' button whole below the band; (3) no status bar, bezel or store headline. Status: written, not yet rendered.",
+  "assets": {
+    "app_prayers_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/36/87/82/3687829c-573e-473e-b407-1eaafa1f1d59/MM-baseline-ar-iphone-01-prayer-times.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    },
+    "app_focus_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/79/fe/70/79fe70a7-4f31-0641-1065-d433c7286db4/MM-baseline-ar-iphone-02-focus.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    },
+    "app_companion_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/99/bf/7d99bfa8-bcd9-f3e7-3704-9fe10598ffb7/MM-baseline-ar-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    }
+  },
+  "shots": [
+    {
+      "asset": "app_prayers_ar",
+      "crop": [0.444, 0.487, 0.81, 0.787],
+      "duration": 2.4,
+      "push_in": 0,
+      "caption_style": "band",
+      "captions": [
+        {"text": "خمس صلوات في اليوم", "at": 0.0, "until": 1.2, "pop": "words"},
+        {"text": "وخمس مرات: بعد قليل", "at": 1.2, "until": 2.4}
+      ]
+    },
+    {
+      "asset": "app_focus_ar",
+      "crop": [0.39, 0.43, 0.597, 0.60],
+      "duration": 2.2,
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        {"text": "ثم تمرّ ساعة", "at": 0.0, "until": 2.2}
+      ]
+    },
+    {
+      "asset": "app_focus_ar",
+      "crop": [0.215, 0.432, 0.795, 0.908],
+      "duration": 3.0,
+      "push_in": 0.04,
+      "caption_style": "band",
+      "captions": [
+        {"text": "ومع مشمش، شاشة هادئة", "at": 0.0, "until": 1.4},
+        {"text": "خمس مرات: لقد صلّيت", "at": 1.4, "until": 3.0}
+      ]
+    },
+    {
+      "asset": "app_companion_ar",
+      "crop": [0.246, 0.398, 0.766, 0.823],
+      "duration": 2.4,
+      "push_in": 0.04,
+      "caption_style": "band",
+      "captions": [
+        {"text": "وتُسجَّل صلواتي الخمس", "at": 0.0, "until": 2.4}
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "مشمش",
+    "store_line": "مشمش برو اشتراك يتجدد تلقائيًا.\nآب ستور وجوجل بلاي",
+    "url_line": "",
+    "duration": 2.2
+  },
+  "sound": {
+    "source": "pixabay",
+    "url": "https://cdn.pixabay.com/download/audio/2024/05/31/audio_dfcc64f061.mp3?filename=andrewfai-vocal-mmms-213611.mp3",
+    "page_url": "https://pixabay.com/music/vocal-vocal-mmms-213611/",
+    "licence_url": "https://pixabay.com/service/license-summary/",
+    "title": "Vocal Mmms",
+    "author": "andrewfai",
+    "start": 40.0,
+    "notes": "Same bed and start as the control mm-ar-r11-f1-maghrib-road-001."
+  },
+  "post_caption": "خمس صلوات، وخمس مرات «بعد قليل». من يعرف هذا الشعور؟\nمع مشمش يصلك تنبيه عند دخول وقت الصلاة، وتظهر شاشة هادئة، وبضغطة على «لقد صلّيت» تُسجَّل صلاتك. ويمكنه قفل التطبيقات التي تختارها على الأجهزة المتوافقة.\nمشمش على آب ستور وجوجل بلاي. مشمش Pro اشتراك يتجدد تلقائيًا.\nالشاشات من صور المتجر ببيانات تجريبية.\nكم مرة قلت «بعد قليل» اليوم؟ اكتب الرقم في التعليقات.\n#الصلاة #تذكير_بالصلاة #مسلم #مشمش",
+  "_sfx_cues": [
+    {"at": 0.0, "sfx": "soft pop per word (number reveal)"},
+    {"at": 2.4, "sfx": "clock tick, short"},
+    {"at": 6.0, "sfx": "tap"},
+    {"at": 7.6, "sfx": "meow (short, quiet)"},
+    {"at": 10.0, "sfx": "success chime"}
+  ],
+  "_tracking": {
+    "account": {"tiktok": "@mishmish548", "instagram": "@mishmishprayer", "youtube": "none (no MishMish channel)"},
+    "strategy": "S-mm-ar-F1-numberhook-five-later-msa",
+    "strategy_tags": {"hook": "number-hook (NEW)", "format": "F1-screen-only", "language": "ar-msa", "mode": "story+demo", "angle": "five-prayers-five-later", "footage": "app-screens-only", "prayer": "all-five", "test": "T-mm-ar-hook-r11 arm C (new hook)"},
+    "slot_utc": {"tiktok": "2026-12-20T16:30:00Z", "instagram_reel": "2026-12-20T17:00:00Z"},
+    "ai_media": false,
+    "gate": "render + contact-sheet review + -m1 SFX remix + ChatGPT pre-posting score >= 8/10"
+  }
+}

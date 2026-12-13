@@ -1,9 +1,9 @@
 # render-shorts: `operator/content-cs-ar-r3-024-027`
 
 - Branch: `operator/content-cs-ar-r3-024-027`
-- Storyboard commit: `5590654b4bb571788bad92b6c9989ad721e27094` (the rendered media are committed on top of it)
-- Run: https://github.com/kokolabs-dev/kokolabs-dev.github.io/actions/runs/48972209271/attempts/1
-- Time (UTC): 2026-12-12T12:08:49Z
+- Storyboard commit: `e8717daf673cac4eb6f3726f601c53976147047d` (the rendered media are committed on top of it)
+- Run: https://github.com/kokolabs-dev/kokolabs-dev.github.io/actions/runs/49094655685/attempts/1
+- Time (UTC): 2026-12-13T09:49:39Z
 
 ## render-shorts
 
@@ -34,7 +34,7 @@
 
 ## render3 (full-bleed shorts and photo carousels)
 
-- Storyboards: 18; rendered 3, unchanged 14, held 1, invalid/failed 0
+- Storyboards: 18; rendered 1, unchanged 17, held 0, invalid/failed 0
 - Result: success
 - Review every contact sheet (content/README-renderer3.md, section Review) before anything is posted.
 
@@ -45,8 +45,8 @@
 | unchanged | video | `content/cleanstreak/cs-ar-r3-016/storyboard3.json` | 14.2 s, None LUFS | 3.60 MB | [poster](posters/cleanstreak-cs-ar-r3-016.jpg) · [contact sheet](posters/cleanstreak-cs-ar-r3-016.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-cs-ar-r3-024-027/media/cleanstreak/cs-ar-r3-016.mp4 |
 | unchanged | video | `content/cleanstreak/cs-ar-r3-018/storyboard3.json` | 12.0 s, None LUFS | 3.24 MB | [poster](posters/cleanstreak-cs-ar-r3-018.jpg) · [contact sheet](posters/cleanstreak-cs-ar-r3-018.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-cs-ar-r3-024-027/media/cleanstreak/cs-ar-r3-018.mp4 |
 | unchanged | video | `content/cleanstreak/cs-ar-r3-020/storyboard3.json` | 14.2 s, None LUFS | 3.51 MB | [poster](posters/cleanstreak-cs-ar-r3-020.jpg) · [contact sheet](posters/cleanstreak-cs-ar-r3-020.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-cs-ar-r3-024-027/media/cleanstreak/cs-ar-r3-020.mp4 |
-| rendered | video | `content/cleanstreak/cs-ar-r3-024/storyboard3.json` | 14.4 s, -13.9 LUFS | 3.66 MB | [poster](posters/cleanstreak-cs-ar-r3-024.jpg) · [contact sheet](posters/cleanstreak-cs-ar-r3-024.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-cs-ar-r3-024-027/media/cleanstreak/cs-ar-r3-024.mp4 |
-| rendered | video | `content/cleanstreak/cs-ar-r3-026/storyboard3.json` | 13.4 s, -14.0 LUFS | 3.64 MB | [poster](posters/cleanstreak-cs-ar-r3-026.jpg) · [contact sheet](posters/cleanstreak-cs-ar-r3-026.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-cs-ar-r3-024-027/media/cleanstreak/cs-ar-r3-026.mp4 |
+| unchanged | video | `content/cleanstreak/cs-ar-r3-024/storyboard3.json` | 14.4 s, None LUFS | 3.66 MB | [poster](posters/cleanstreak-cs-ar-r3-024.jpg) · [contact sheet](posters/cleanstreak-cs-ar-r3-024.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-cs-ar-r3-024-027/media/cleanstreak/cs-ar-r3-024.mp4 |
+| unchanged | video | `content/cleanstreak/cs-ar-r3-026/storyboard3.json` | 13.4 s, None LUFS | 3.64 MB | [poster](posters/cleanstreak-cs-ar-r3-026.jpg) · [contact sheet](posters/cleanstreak-cs-ar-r3-026.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-cs-ar-r3-024-027/media/cleanstreak/cs-ar-r3-026.mp4 |
 | unchanged | carousel | `content/cleanstreak/cs-ar-r3-ba-015/storyboard3.json` | 2 slides | 0.00 MB | [poster](posters/cleanstreak-cs-ar-r3-ba-015.jpg) · [contact sheet](posters/cleanstreak-cs-ar-r3-ba-015.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-cs-ar-r3-024-027/media/cleanstreak/cs-ar-r3-ba-015/slide-01.jpg |
 | unchanged | carousel | `content/cleanstreak/cs-ar-r3-ba-019/storyboard3.json` | 2 slides | 0.00 MB | [poster](posters/cleanstreak-cs-ar-r3-ba-019.jpg) · [contact sheet](posters/cleanstreak-cs-ar-r3-ba-019.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-cs-ar-r3-024-027/media/cleanstreak/cs-ar-r3-ba-019/slide-01.jpg |
 | unchanged | carousel | `content/cleanstreak/cs-ar-r3-f3-7tips-001/storyboard3.json` | 10 slides | 0.00 MB | [poster](posters/cleanstreak-cs-ar-r3-f3-7tips-001.jpg) · [contact sheet](posters/cleanstreak-cs-ar-r3-f3-7tips-001.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-cs-ar-r3-024-027/media/cleanstreak/cs-ar-r3-f3-7tips-001/slide-01.jpg |
@@ -54,7 +54,7 @@
 | unchanged | carousel | `content/cleanstreak/cs-ar-r3-stills-013/storyboard3.json` | 10 slides | 0.00 MB | [poster](posters/cleanstreak-cs-ar-r3-stills-013.jpg) · [contact sheet](posters/cleanstreak-cs-ar-r3-stills-013.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-cs-ar-r3-024-027/media/cleanstreak/cs-ar-r3-stills-013/slide-01.jpg |
 | unchanged | carousel | `content/cleanstreak/cs-ar-r3-stills-017/storyboard3.json` | 10 slides | 0.00 MB | [poster](posters/cleanstreak-cs-ar-r3-stills-017.jpg) · [contact sheet](posters/cleanstreak-cs-ar-r3-stills-017.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-cs-ar-r3-024-027/media/cleanstreak/cs-ar-r3-stills-017/slide-01.jpg |
 | unchanged | carousel | `content/cleanstreak/cs-ar-r3-stills-021/storyboard3.json` | 10 slides | 0.00 MB | [poster](posters/cleanstreak-cs-ar-r3-stills-021.jpg) · [contact sheet](posters/cleanstreak-cs-ar-r3-stills-021.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-cs-ar-r3-024-027/media/cleanstreak/cs-ar-r3-stills-021/slide-01.jpg |
-| held | | `content/cleanstreak/cs-ar-r3-stills-025/storyboard3.json` | | | Held by prop:cs:content-r3-024-027-commit-render:2026-12-12. (1) traffic_jam declarations not confirmable: the Pixabay page 140078, re-read 12 Dec 2026, is 'Taipei night traffic and historic gate' (MagicTV, Pixabay Content License, no AI label) with Neon Sign / City Gate / Taxi in its terms, so no-l | |
-| rendered | carousel | `content/cleanstreak/cs-ar-r3-stills-027/storyboard3.json` | 2 slides | 0.35 MB | [poster](posters/cleanstreak-cs-ar-r3-stills-027.jpg) · [contact sheet](posters/cleanstreak-cs-ar-r3-stills-027.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-cs-ar-r3-024-027/media/cleanstreak/cs-ar-r3-stills-027/slide-01.jpg |
+| rendered | carousel | `content/cleanstreak/cs-ar-r3-stills-025/storyboard3.json` | 2 slides | 0.55 MB | [poster](posters/cleanstreak-cs-ar-r3-stills-025.jpg) · [contact sheet](posters/cleanstreak-cs-ar-r3-stills-025.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-cs-ar-r3-024-027/media/cleanstreak/cs-ar-r3-stills-025/slide-01.jpg |
+| unchanged | carousel | `content/cleanstreak/cs-ar-r3-stills-027/storyboard3.json` | 2 slides | 0.00 MB | [poster](posters/cleanstreak-cs-ar-r3-stills-027.jpg) · [contact sheet](posters/cleanstreak-cs-ar-r3-stills-027.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-cs-ar-r3-024-027/media/cleanstreak/cs-ar-r3-stills-027/slide-01.jpg |
 | unchanged | carousel | `content/mishmish/mm-fr-r3-f2-30jours-001/storyboard3.json` | 2 slides | 0.00 MB | [poster](posters/mishmish-mm-fr-r3-f2-30jours-001.jpg) · [contact sheet](posters/mishmish-mm-fr-r3-f2-30jours-001.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-cs-ar-r3-024-027/media/mishmish/mm-fr-r3-f2-30jours-001/slide-01.jpg |
 | unchanged | video | `content/mishmish/mm-fr-r3-f4-asr-001/storyboard3.json` | 14.6 s, None LUFS | 5.30 MB | [poster](posters/mishmish-mm-fr-r3-f4-asr-001.jpg) · [contact sheet](posters/mishmish-mm-fr-r3-f4-asr-001.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-cs-ar-r3-024-027/media/mishmish/mm-fr-r3-f4-asr-001.mp4 |

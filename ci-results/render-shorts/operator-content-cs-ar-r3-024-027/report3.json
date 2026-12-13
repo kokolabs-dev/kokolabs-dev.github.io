@@ -72,8 +72,7 @@
       "poster": "media/cleanstreak/cs-ar-r3-024.jpg",
       "size_bytes": 3841574,
       "duration_s": 14.4,
-      "lufs": -13.9,
-      "status": "rendered"
+      "status": "unchanged"
     },
     {
       "app": "cleanstreak",
@@ -85,8 +84,7 @@
       "poster": "media/cleanstreak/cs-ar-r3-026.jpg",
       "size_bytes": 3822033,
       "duration_s": 13.4,
-      "lufs": -14.0,
-      "status": "rendered"
+      "status": "unchanged"
     },
     {
       "app": "cleanstreak",
@@ -211,10 +209,18 @@
       "status": "unchanged"
     },
     {
+      "app": "cleanstreak",
+      "id": "cs-ar-r3-stills-025",
+      "kind": "carousel",
       "storyboard": "content/cleanstreak/cs-ar-r3-stills-025/storyboard3.json",
-      "status": "held",
-      "hold": "Held by prop:cs:content-r3-024-027-commit-render:2026-12-12. (1) traffic_jam declarations not confirmable: the Pixabay page 140078, re-read 12 Dec 2026, is 'Taipei night traffic and historic gate' (MagicTV, Pixabay Content License, no AI label) with Neon Sign / City Gate / Taxi in its terms, so no-logos / no readable signs or plates cannot be declared; pick another clip. (2) Schema: variant 'story' needs exactly 10 slides, this has 6 (render3.py validate). (3) Slide 6 sub has 3 lines (max 2) and a line mixing Arabic with 'App Store' (refused by the font check). Fixes 2-3 change the copy/structure: desk decision, see CHATGPT_REQUEST.md Q3.",
-      "schema_check": "would be invalid: assets.traffic_jam.declared must list ['no-identifiable-faces', 'no-logos', 'not-ai-generated'] (checked by looking at the asset page before use)"
+      "contact_sheet": "cleanstreak-cs-ar-r3-stills-025.contact.png",
+      "slides": [
+        "media/cleanstreak/cs-ar-r3-stills-025/slide-01.jpg",
+        "media/cleanstreak/cs-ar-r3-stills-025/slide-02.jpg"
+      ],
+      "poster": "media/cleanstreak/cs-ar-r3-stills-025/slide-01.jpg",
+      "size_bytes": 578766,
+      "status": "rendered"
     },
     {
       "app": "cleanstreak",
@@ -227,8 +233,7 @@
         "media/cleanstreak/cs-ar-r3-stills-027/slide-02.jpg"
       ],
       "poster": "media/cleanstreak/cs-ar-r3-stills-027/slide-01.jpg",
-      "size_bytes": 366675,
-      "status": "rendered"
+      "status": "unchanged"
     },
     {
       "app": "mishmish",

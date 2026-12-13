@@ -25,12 +25,6 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/79/fe/70/79fe70a7-4f31-0641-1065-d433c7286db4/MM-baseline-ar-iphone-02-focus.png/1290x2796bb.jpg",
       "page_url": "https://apps.apple.com/sa/app/id6788795610"
     },
-    "app_insights_ar": {
-      "type": "image",
-      "source": "app",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cd/7d/d3/cd7dd33e-6bb8-0aa9-3bc7-f720c69dd86b/MM-baseline-ar-iphone-06-insights.png/1290x2796bb.jpg",
-      "page_url": "https://apps.apple.com/sa/app/id6788795610"
-    },
     "app_companion_ar": {
       "type": "image",
       "source": "app",
@@ -62,13 +56,14 @@
       ]
     },
     {
-      "asset": "app_insights_ar",
-      "crop": [0.19, 0.35, 0.807, 0.855],
+      "asset": "app_focus_ar",
+      "crop": [0.215, 0.432, 0.795, 0.908],
+      "notes": "fix 13 Dec (prop:mm:ar-slots-15-16dec-solid-band-and-r9-screen-recut): was app_insights_ar [0.19,0.35,0.807,0.855] with «سجّل صلاة الفجر في التقويم» (2-line band cut «سبتمبر 2026», review of run 49082121232). Measured on the live ar 06 screenshot (1.0.20, itunes lookup 13 Dec): even a one-line band (output y 393-547 -> source 0.453-0.494, 0.461-0.499 at push-in end) has ~0 slack at its top edge against «خلال 7 أيام · 27 في وقتها» (source ~0.435-0.454), ~0.001 at its bottom edge against the streak line (~0.468-0.493) and only ~0.015 above «سبتمبر 2026» (~0.514): below the 0.02 rule, so the insights shot was REPLACED by the proven clean ar 02 lower crop (wave2: circle and cat under the band, timer and «لقد صلّيت» below) with a true one-line caption that points at the visible «لقد صلّيت» button. app_insights_ar removed from assets (render3 refuses unused assets). REVIEW CHECK: this shot follows shot 2 on the same 02 screen with a wider crop; judge whether it reads as a pull-back or a jump cut.",
       "duration": 2.8,
       "push_in": 0.05,
       "caption_style": "band",
       "captions": [
-        {"text": "سجّل صلاة الفجر في التقويم", "at": 0.2, "until": 2.7}
+        {"text": "بعد الفجر، لقد صلّيت", "at": 0.2, "until": 2.7}
       ]
     },
     {

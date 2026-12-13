@@ -20,10 +20,10 @@
       "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
       "notes": "Page re-read 10 Dec 2026: published 30 Aug 2017, 1920x1080 MP4, no AI label; duration not shown on the page."
     },
-    "app_insights_ar": {
+    "app_focus_ar": {
       "type": "image",
       "source": "app",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cd/7d/d3/cd7dd33e-6bb8-0aa9-3bc7-f720c69dd86b/MM-baseline-ar-iphone-06-insights.png/1290x2796bb.jpg",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/79/fe/70/79fe70a7-4f31-0641-1065-d433c7286db4/MM-baseline-ar-iphone-02-focus.png/1290x2796bb.jpg",
       "page_url": "https://apps.apple.com/sa/app/id6788795610"
     },
     "app_companion_ar": {
@@ -38,9 +38,9 @@
      "captions": [
        {"text": "بعد صلاة العشاء، هل تسجّلون صلاتكم؟", "at": 0.0, "until": 2.4}
      ]},
-    {"asset": "app_insights_ar", "duration": 3.0, "crop": [0.19, 0.35, 0.807, 0.855], "push_in": 0.05, "caption_style": "band",
-     "notes": "fix 13 Dec (prop:mm:fix-render-r13-line-mechanical): was [0.10,0.27,0.90,0.98] = full phone, '9:41', bezel, store background (review cells 3-4). Now the screen-only insights crop of mm-ar-r8-f4-fajr-winter-001 shot 3 (below the status bar, exact 9:16), which clears the H items. It does NOT clear the see-through band: see _hold.",
-     "captions": [{"text": "يمكنكم مراجعة صلواتكم في التقويم", "at": 0.0, "until": 3.0}]},
+    {"asset": "app_focus_ar", "duration": 3.0, "crop": [0.215, 0.432, 0.795, 0.908], "push_in": 0.05, "caption_style": "band",
+     "notes": "fix 13 Dec (prop:mm:ar-slots-15-16dec-solid-band-and-r9-screen-recut): was app_insights_ar [0.19,0.35,0.807,0.855] with «يمكنكم مراجعة صلواتكم في التقويم» (2-line band cut «سبتمبر 2026», review of run 49082121232). Same measurement as mm-ar-r8-f4-fajr-winter-001 shot 3: on the live ar 06 screenshot a one-line band leaves ~0 / ~0.001 / ~0.015 clear space (< 0.02), so the insights shot was REPLACED by the proven clean ar 02 lower crop (wave2: circle and cat under the band, timer and «لقد صلّيت» below) with a one-line caption pointing at the visible «لقد صلّيت» button. 02 lower chosen over 03 room because shot 3 already shows the 03 room. app_insights_ar replaced by app_focus_ar in assets.",
+     "captions": [{"text": "بعد العشاء، لقد صلّيت", "at": 0.0, "until": 3.0}]},
     {"asset": "app_companion_ar", "duration": 2.4, "crop": [0.228, 0.385, 0.772, 0.83], "push_in": 0.04, "caption_style": "band",
      "notes": "fix 13 Dec (prop:mm:fix-render-r13-line-mechanical): was [0.10,0.27,0.90,0.98] = full phone, '9:41', bezel, store background (review cells 3-4). Now the companion crop of mm-ar-r8-f4-fajr-winter-001 shot 4, which the same review passed (fajr cell 5 clean): below the status bar and the in-app 'مشمش' title (y ~0.36-0.38), above the زيّن/المجموعة pill (y ~0.833), inside the screen.",
      "captions": [{"text": "ومعكم قطّ لطيف", "at": 0.0, "until": 2.4}]}

@@ -6,7 +6,7 @@
   "market": "SA",
   "strategy": "S-mm-ar-F3-adhan-iqama-7habits-msa",
   "strategy_tags": {"hook": "question+list", "format": "F3-story-10", "language": "ar-msa", "mode": "utility+demo", "angle": "minutes-between-adhan-and-iqama", "prayer": "all-unnamed", "footage": "app-screens-only"},
-  "status": "WRITTEN, NOT RENDERED, NOT REVIEWED (13 Dec). Do not post or schedule until render3 has produced the 10 slides, the contact-sheet review writes PASS under content/REVIEW-RULE.md (checks 1-5 in storyboard notes) and ChatGPT scores it >= 8/10 (incl. the religious wording, CHATGPT_REQUEST.md).",
+  "status": "14 Dec review (prop:mm:review-render-ar-r12): FAIL (not reviewable, contact sheet not prefetched); slide 5 moved from the 04 adhkar crop to the 02 cat crop, RE-RENDER NEEDED. Earlier: WRITTEN, NOT RENDERED, NOT REVIEWED (13 Dec). Do not post or schedule until render3 has produced the 10 slides, the contact-sheet review writes PASS under content/REVIEW-RULE.md (checks 1-5 in storyboard notes) and ChatGPT scores it >= 8/10 (incl. the religious wording, CHATGPT_REQUEST.md).",
   "kind": "carousel",
   "slides_dir": "media/mishmish/mm-ar-r12-f3-adhan-iqama-001/",
   "slides": 10,

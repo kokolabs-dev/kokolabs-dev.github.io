@@ -6,7 +6,7 @@
   "market": "SA",
   "strategy": "S-mm-ar-F4-ramadan-countdown-video-msa",
   "strategy_tags": {"hook": "countdown-number", "format": "F4-text-hook+demo", "language": "ar-msa", "mode": "seasonal+demo", "angle": "ramadan-prep-7-weeks", "prayer": "all-unnamed", "footage": "app-screens-only"},
-  "status": "WRITTEN, NOT RENDERED, NOT REVIEWED (13 Dec). Do not post or schedule until render3 has produced the MP4, the contact-sheet review writes PASS under content/REVIEW-RULE.md (checks 1-5 in storyboard notes), the coordinator's -m1 SFX remix exists and ChatGPT scores it >= 8/10. EXPIRES: post only between 21 and 24 Dec 2026; from 25 Dec the 'about seven weeks' hook is no longer true: drop the piece instead of moving it.",
+  "status": "14 Dec review (prop:mm:review-render-ar-r12): rendered 13 Dec 15:05Z, FAIL (not reviewable): contact sheet not prefetched into the review session; no defect seen in the poster; re-review with the sheet BEFORE 22 Dec 16:30Z (piece expires 24 Dec 23:59Z). Earlier: WRITTEN, NOT RENDERED, NOT REVIEWED (13 Dec). Do not post or schedule until render3 has produced the MP4, the contact-sheet review writes PASS under content/REVIEW-RULE.md (checks 1-5 in storyboard notes), the coordinator's -m1 SFX remix exists and ChatGPT scores it >= 8/10. EXPIRES: post only between 21 and 24 Dec 2026; from 25 Dec the 'about seven weeks' hook is no longer true: drop the piece instead of moving it.",
   "kind": "video",
   "video": "media/mishmish/mm-ar-r12-f4-ramadan-7weeks-001.mp4",
   "poster": "media/mishmish/mm-ar-r12-f4-ramadan-7weeks-001.jpg",

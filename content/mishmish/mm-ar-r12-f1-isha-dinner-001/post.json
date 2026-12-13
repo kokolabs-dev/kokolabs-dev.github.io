@@ -6,7 +6,7 @@
   "market": "SA",
   "strategy": "S-mm-ar-F1-screenpov-isha-dinner-msa",
   "strategy_tags": {"hook": "pov-own-moment", "format": "F1-screen-only", "language": "ar-msa", "mode": "story+demo", "angle": "isha-after-dinner", "prayer": "isha", "footage": "app-screens-only"},
-  "status": "WRITTEN, NOT RENDERED, NOT REVIEWED (13 Dec). Do not post or schedule until render3 has produced the MP4, the contact-sheet review writes PASS under content/REVIEW-RULE.md (checks 1-5 in storyboard notes), the coordinator's -m1 SFX remix exists and ChatGPT scores it >= 8/10.",
+  "status": "14 Dec review (prop:mm:review-render-ar-r12): rendered 13 Dec 15:04Z, FAIL (not reviewable): contact sheet not prefetched into the review session; no defect seen in the poster; re-review with the sheet. Earlier: WRITTEN, NOT RENDERED, NOT REVIEWED (13 Dec). Do not post or schedule until render3 has produced the MP4, the contact-sheet review writes PASS under content/REVIEW-RULE.md (checks 1-5 in storyboard notes), the coordinator's -m1 SFX remix exists and ChatGPT scores it >= 8/10.",
   "kind": "video",
   "video": "media/mishmish/mm-ar-r12-f1-isha-dinner-001.mp4",
   "poster": "media/mishmish/mm-ar-r12-f1-isha-dinner-001.jpg",

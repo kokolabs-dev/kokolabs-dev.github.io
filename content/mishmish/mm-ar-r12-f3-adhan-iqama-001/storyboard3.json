@@ -40,7 +40,7 @@
     {"asset": "app_prayers_ar", "crop": [0.444, 0.487, 0.81, 0.787], "text": "سبع عادات", "notes": "ar 01: one-line text only, no sub"},
     {"asset": "app_companion_ar", "crop": [0.246, 0.398, 0.766, 0.823], "text": "١. ردّد مع المؤذّن"},
     {"asset": "app_focus_ar", "crop": [0.39, 0.43, 0.597, 0.60], "text": "٢. ضع الجوال جانبًا"},
-    {"asset": "app_adhkar_ar", "crop": [0.356, 0.721, 0.6, 0.921], "text": "٣. الدعاء بعد الأذان", "notes": "ar 04: at most 2 lines, no sub"},
+    {"asset": "app_focus_ar", "crop": [0.39, 0.43, 0.597, 0.60], "text": "٣. الدعاء بعد الأذان", "notes": "Fix 14 Dec (prop:mm:review-render-ar-r12:2026-12-14): was ar 04 adhkar [0.356,0.721,0.6,0.921]. With a ONE-line caption the band is thinner than in 5adhans-002 (2-line captions), and the rendered slide-05.jpg of 13 Dec 15:05Z showed the top half of the heading «أتممت هذا الذكر» sticking out above the band (text cut at the band edge, check 2). Moved unchanged to the ar 02 focus cat crop, text only (proven: 5adhans-002 slides 3/7, this piece slides 1/4/8)."},
     {"asset": "app_companion_ar", "crop": [0.246, 0.398, 0.766, 0.823], "text": "٤. توضّأ على مهل"},
     {"asset": "app_companion_ar", "crop": [0.246, 0.398, 0.766, 0.823], "text": "٥. صلِّ ركعتين لمن شاء"},
     {"asset": "app_focus_ar", "crop": [0.39, 0.43, 0.597, 0.60], "text": "٦. ادعُ بين الأذان والإقامة"},

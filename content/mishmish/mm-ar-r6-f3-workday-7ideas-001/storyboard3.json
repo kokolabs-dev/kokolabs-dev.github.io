@@ -54,9 +54,9 @@
     {"asset": "office_meeting_room", "crop": [0.0, 0.0, 0.375, 1.0], "text": "٦. مراجعة وقت المغرب قبل مغادرة العمل", "caption_style": "outline"},
     {"asset": "app_insights_ar", "crop": [0.10, 0.27, 0.90, 0.98], "text": "٧. سجّل صلاتك بعدها", "sub": "وراجع أيامك في التقويم", "caption_style": "band"},
     {"asset": "office_meeting_room", "crop": [0.625, 0.0, 1.0, 1.0], "text": "وأنت، ما الفكرة الثامنة؟", "sub": "احفظ القائمة ليوم الإثنين", "caption_style": "outline"},
-    {"asset": "app_companion_ar", "crop": [0.10, 0.27, 0.90, 0.98], "text": "مشمش للصلاة والأذكار", "sub": "مشمش باشتراك برو على آب ستور وجوجل بلاي", "caption_style": "band"}
+    {"asset": "app_companion_ar", "crop": [0.10, 0.27, 0.90, 0.98], "text": "مشمش للصلاة والأذكار", "sub": "مشمش برو اشتراك يتجدد تلقائيًا.\nآب ستور وجوجل بلاي", "caption_style": "band"}
   ],
-  "post_caption": "الشتاء في أوروبا: الظهر والعصر داخل وقت الدوام، والمغرب يأتي قبل أن ننتبه.\nهذه ٧ أفكار صغيرة لصلاة في وقتها في يوم العمل. احفظوا المنشور ليوم الإثنين.\nوأنتم، ما الفكرة التي تضيفونها للقائمة؟\n\nمشمش على آب ستور وجوجل بلاي. يتطلّب استخدام مشمش اشتراك برو، ويتجدّد الاشتراك تلقائيًا.\n\n#الصلاة #مسلمون_في_أوروبا #مواقيت_الصلاة #الدوام #نصائح",
+  "post_caption": "الشتاء في أوروبا: الظهر والعصر داخل وقت الدوام، والمغرب يأتي قبل أن ننتبه.\nهذه ٧ أفكار صغيرة لصلاة في وقتها في يوم العمل. احفظوا المنشور ليوم الإثنين.\nوأنتم، ما الفكرة التي تضيفونها للقائمة؟\n\nمشمش على آب ستور وجوجل بلاي. مشمش Pro اشتراك يتجدد تلقائيًا.\n\n#الصلاة #مسلمون_في_أوروبا #مواقيت_الصلاة #الدوام #نصائح",
   "_tracking": {
     "account": {"tiktok": "@mishmish548", "instagram": "@mishmish.app.team", "youtube": "none (no MishMish channel)"},
     "strategy": "S-mm-ar-F3-list-workday-msa",
@@ -78,7 +78,7 @@
     {"text": "٥. ضع الهاتف جانبًا", "source": "plain user advice on a stock slide; no app feature is implied (moved off the focus screen, batch H)"},
     {"text": "سجّل صلاتك / راجع أيامك في التقويم", "source": "same description: prayer logging, calendar and history"},
     {"text": "مشمش للصلاة والأذكار", "source": "same description: prayer times and tracking, guided adhkar"},
-    {"text": "مشمش باشتراك برو / يتطلّب استخدام مشمش اشتراك برو، ويتجدّد الاشتراك تلقائيًا", "source": "coordinator decision 11 Dec: the live build still has a required paywall (iOS 1.0.4 shipped with HARD_PAYWALL_ENABLED=true, OPERATOR_LOG 8 Dec); the listing says Pro renews automatically. Never say free."},
+    {"text": "مشمش Pro اشتراك يتجدد تلقائيًا.", "source": "neutral sweep 13 Dec (prop:mm:content-subscription-neutral-sweep:2026-12-13): the listing says Pro renews automatically; whether new users on 1.0.20/1.0.21 can continue without Pro is disputed (code verdict: soft paywall; 11-12 Dec coordinator rule: hard), so no free / optional / mandatory claim until HARD_PAYWALL_ENABLED is read in the Codemagic builds."},
     {"text": "٦. مراجعة وقت المغرب قبل مغادرة العمل / الظهر والعصر في وقت الدوام", "source": "general fact for Western Europe in December (e.g. Brussels Maghrib ~16:40); no exact time is shown"}
   ]
 }

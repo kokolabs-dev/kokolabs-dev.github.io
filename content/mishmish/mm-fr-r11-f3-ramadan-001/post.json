@@ -11,7 +11,7 @@
   "slides_dir": "media/mishmish/mm-fr-r11-f3-ramadan-001/",
   "ai_media": false,
   "ai_media_basis": "no generated pixel: live FR App Store screenshots (03, 06, 04, 02) + Pixabay photo 3434857 (Nikon D610, 2018) + Pixabay video 31549 (2020), neither labelled AI-generated on its page (read 12 Dec 2026)",
-  "caption": "Ramadan 2027 commence dans environ 8 semaines : début attendu le lundi 8 février, à confirmer avec le croissant.\nÀ Paris, le ftour tombe à 17h59 le premier jour et vers 18h45 à la fin du mois. Pour le shour, tout dépend du calendrier de ta mosquée : le premier jour, Fajr est à 6h24 avec un calcul à 18° et à 7h00 avec le calcul UOIF (12°). Suis toujours l’horaire de ta mosquée.\nEnregistre ce post et dis-nous en commentaire quel calendrier suit ta mosquée.\nDans MishMish : les horaires de prière pour ton lieu et la méthode de ton choix, une alerte à chaque adhan, tes adhkar avec compteur, le suivi de tes prières et un écran calme pour prier (blocage d’applis sur les appareils compatibles).\nMishMish Pro est un abonnement facultatif, sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
+  "caption": "Ramadan 2027 commence dans environ 8 semaines : début attendu le lundi 8 février, à confirmer avec le croissant.\nÀ Paris, le ftour tombe à 17h59 le premier jour et vers 18h45 à la fin du mois. Pour le shour, tout dépend du calendrier de ta mosquée : le premier jour, Fajr est à 6h24 avec un calcul à 18° et à 7h00 avec le calcul UOIF (12°). Suis toujours l’horaire de ta mosquée.\nEnregistre ce post et dis-nous en commentaire quel calendrier suit ta mosquée.\nDans MishMish : les horaires de prière pour ton lieu et la méthode de ton choix, une alerte à chaque adhan, tes adhkar avec compteur, le suivi de tes prières et un écran calme pour prier (blocage d’applis sur les appareils compatibles).\nMishMish est sur l’App Store et Google Play.\nMishMish Pro est un abonnement à renouvellement automatique.\nLien de téléchargement dans la bio",
   "hashtags": ["#ramadan2027", "#ramadan", "#shour", "#ftour", "#musulman"],
   "hashtags_note": "Separate line after the caption (or first comment), so the caption text ends with « Lien de téléchargement dans la bio ».",
   "hook_variants": [
@@ -46,7 +46,7 @@
     "lock": "«Et le blocage d’applis sur les appareils compatibles» = l.9a-9b",
     "location_method": "caption «pour ton lieu et la méthode de ton choix» = l.6a «horaires calculés pour le lieu et la méthode de ton choix»",
     "alert": "caption «une alerte à chaque adhan» = l.3b",
-    "pro": "slide 10 «MishMish Pro : abonnement facultatif»; caption = l.25a",
+    "pro": "slide 10 sub and caption «MishMish Pro est un abonnement à renouvellement automatique.» (neutral sweep 13 Dec, prop:mm:content-subscription-neutral-sweep:2026-12-13; renewal per l.25a, the listing's 'facultatif' deliberately not repeated)",
     "free": "no «gratuit» / «free» anywhere",
     "testimonials": "none"
   },

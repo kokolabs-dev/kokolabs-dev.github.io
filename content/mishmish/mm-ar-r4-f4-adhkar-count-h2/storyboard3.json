@@ -6,7 +6,7 @@
   "lang": "ar-SA",
   "format": "F4",
   "arabic_font": "sans",
-  "notes": "12.8 s, full-bleed. HOOK VARIANT H2 of mm-ar-r3-f4-adhkar-count-001. r4-chatgpt-fixes (10 Dec): 'after Fajr' removed (it could imply a morning-adhkar list the listing does not name); new hook «وأنت تقرأ أذكارك» / «تنسى كم عدّيت؟» (second-person, the viewer's moment, no time of day). This is now close to the control's wording: H2 mostly measures the 'وأنت … أذكارك' framing and slot variance; H1 vs H2 stays a clean comparison (same bed, same body). The arm id 'H2-fajr-question' and hook_tag are kept unchanged as identifiers (brief: keep every id); they are historical labels. Shot 2 now «أذكار مختارة بنصّها ومراجعها» (listing says a selection), as in H1. Shots 3-4, crops, timings and the minaret trim unchanged. End card: «فيه اشتراك يتجدّد تلقائيًا».",
+  "notes": "12.8 s, full-bleed. HOOK VARIANT H2 of mm-ar-r3-f4-adhkar-count-001. r4-chatgpt-fixes (10 Dec): 'after Fajr' removed (it could imply a morning-adhkar list the listing does not name); new hook «وأنت تقرأ أذكارك» / «تنسى كم عدّيت؟» (second-person, the viewer's moment, no time of day). This is now close to the control's wording: H2 mostly measures the 'وأنت … أذكارك' framing and slot variance; H1 vs H2 stays a clean comparison (same bed, same body). The arm id 'H2-fajr-question' and hook_tag are kept unchanged as identifiers (brief: keep every id); they are historical labels. Shot 2 now «أذكار مختارة بنصّها ومراجعها» (listing says a selection), as in H1. Shots 3-4, crops, timings and the minaret trim unchanged. End card: «مشمش Pro اشتراك يتجدد تلقائيًا.» (neutral sweep 13 Dec).",
   "assets": {
     "minaret_night": {
       "type": "video",
@@ -76,7 +76,7 @@
   ],
   "end_card": {
     "app_name": "مشمش",
-    "store_line": "فيه اشتراك يتجدّد تلقائيًا\nمتوفّر على آب ستور وجوجل بلاي",
+    "store_line": "مشمش برو اشتراك يتجدد تلقائيًا.\nمتوفّر على آب ستور وجوجل بلاي",
     "url_line": "",
     "duration": 2.4
   },
@@ -90,7 +90,7 @@
     "start": 40.0,
     "notes": "Pixabay Content License (commercial use, no attribution). Page re-read 9 Dec 2026: 6:32 long, no AI label."
   },
-  "post_caption": "وأنت تقرأ أذكارك، تنسى كم عدّيت؟\nفي مشمش تلقى مختارات من الأذكار بالنص العربي والمراجع، ومعها عدّاد للتكرار. ومعك رفيق صغير يؤنسك 🐱\nوش يهمّك في شاشة الأذكار؟\nمشمش على آب ستور وجوجل بلاي، وفيه اشتراك Pro يتجدّد تلقائيًا.\n#أذكار #الأذكار_اليومية #ذكر #مسلم #تطبيقات_إسلامية",
+  "post_caption": "وأنت تقرأ أذكارك، تنسى كم عدّيت؟\nفي مشمش تلقى مختارات من الأذكار بالنص العربي والمراجع، ومعها عدّاد للتكرار. ومعك رفيق صغير يؤنسك 🐱\nوش يهمّك في شاشة الأذكار؟\nمشمش على آب ستور وجوجل بلاي. مشمش Pro اشتراك يتجدد تلقائيًا.\n#أذكار #الأذكار_اليومية #ذكر #مسلم #تطبيقات_إسلامية",
   "_test": {
     "test_id": "T-mm-ar-hook-adhkar-2026-12",
     "arm": "H2-fajr-question",
@@ -111,7 +111,7 @@
     {"text": "أذكار مختارة بنصّها ومراجعها / وعدّاد يساعدك بالعدّ / مختارات من الأذكار بالنص العربي والمراجع، ومعها عدّاد للتكرار", "source": "live ar description v1.0.4: «اقرأ مختارات من الأذكار والأدعية اليومية مع النص العربي والمراجع وعدّاد للتكرار.» (https://itunes.apple.com/lookup?id=6788795610&country=sa&lang=ar, re-read 10 Dec 2026)"},
     {"text": "رفيق صغير يؤنسك", "source": "live ar description: «تابع صلواتك الخمس كل يوم، مع رفيق صغير يؤنسك.»"},
     {"text": "وأنت تقرأ أذكارك", "source": "viewer's situation only; no time of day, no claim of a morning/evening list."},
-    {"text": "فيه اشتراك (Pro) يتجدّد تلقائيًا / آب ستور وجوجل بلاي", "source": "App Store ar: «مشمش Pro اشتراك اختياري يتجدد تلقائيًا.»; Play page live 10 Dec (https://play.google.com/store/apps/details?id=com.sahar.app&hl=ar); Play description (OPERATOR_LOG 5 Dec) says new accounts may require Pro, so no «اختياري» while both stores are named. Never «مجان…»."}
+    {"text": "مشمش Pro اشتراك يتجدد تلقائيًا. / آب ستور وجوجل بلاي", "source": "Neutral sweep 13 Dec (prop:mm:content-subscription-neutral-sweep:2026-12-13): neutral line only, no free / optional / mandatory claim. Earlier basis:App Store ar: «مشمش Pro اشتراك اختياري يتجدد تلقائيًا.»; Play page live 10 Dec (https://play.google.com/store/apps/details?id=com.sahar.app&hl=ar); Play description (OPERATOR_LOG 5 Dec) says new accounts may require Pro, so no «اختياري» while both stores are named. Never «مجان…»."}
   ],
   "_tracking": {
     "tiktok": {

@@ -13,7 +13,7 @@
   "duration_s": 14.4,
   "ai_media": false,
   "ai_media_basis": "no stock and no generated pixel: all shots are live FR App Store screenshots (02-focus lower crop, 03-companion-room, 06-insights); sound is Pixabay 'Vocal Mmms' (andrewfai), Pixabay Content License",
-  "caption": "Paris, 16 décembre : Asr tombe à 14h38 et Maghrib à 16h54. Et toi, à cette heure-là, t’es encore en cours ou au boulot…\nAvec MishMish, tu reçois une alerte à l’heure de chaque adhan. À la pause, tu ouvres un écran calme pour prier et, sur les appareils compatibles, tu peux bloquer les applis de ton choix pendant la session. Tu appuies sur « J’ai prié » et ta prière s’ajoute à ton calendrier.\nDans l’appli, les horaires sont calculés pour ton lieu et la méthode de ton choix. Certaines mosquées suivent un autre calcul pour Asr (15h09 à Paris ce jour-là) : vérifie toujours l’horaire de ta mosquée.\nEt toi, en hiver, tu fais Asr où ? Au bureau, à la fac, dans une salle de prière ?\nMishMish Pro est un abonnement facultatif, sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
+  "caption": "Paris, 16 décembre : Asr tombe à 14h38 et Maghrib à 16h54. Et toi, à cette heure-là, t’es encore en cours ou au boulot…\nAvec MishMish, tu reçois une alerte à l’heure de chaque adhan. À la pause, tu ouvres un écran calme pour prier et, sur les appareils compatibles, tu peux bloquer les applis de ton choix pendant la session. Tu appuies sur « J’ai prié » et ta prière s’ajoute à ton calendrier.\nDans l’appli, les horaires sont calculés pour ton lieu et la méthode de ton choix. Certaines mosquées suivent un autre calcul pour Asr (15h09 à Paris ce jour-là) : vérifie toujours l’horaire de ta mosquée.\nEt toi, en hiver, tu fais Asr où ? Au bureau, à la fac, dans une salle de prière ?\nMishMish est sur l’App Store et Google Play.\nMishMish Pro est un abonnement à renouvellement automatique.\nLien de téléchargement dans la bio",
   "hashtags": ["#prière", "#asr", "#musulman", "#muslimtok", "#hiver"],
   "hashtags_note": "Hashtags go after the caption as a separate line (or the first comment), so the caption text itself ends with « Lien de téléchargement dans la bio ».",
   "on_screen_text": [
@@ -25,7 +25,7 @@
     "sur les appareils compatibles",
     "Puis un appui sur « J’ai prié »",
     "Ton Asr s’ajoute à ton calendrier",
-    "End card: MishMish / Abonnement Pro facultatif / App Store et Google Play / Lien dans la bio"
+    "End card: MishMish / MishMish Pro est un abonnement à renouvellement automatique. / Lien dans la bio"
   ],
   "hook_variants": [
     {"id": "H1", "text": "Paris, 16 décembre : Asr à 14h38", "status": "in the storyboard (shot 1, followed by « Et toi, encore en cours ou au boulot »)"},
@@ -64,8 +64,8 @@
     {"claim": "«Puis un appui sur « J’ai prié »» / «Ton Asr s’ajoute à ton calendrier»", "listing": "02-focus screenshot button «J’ai prié» + l.6 «note tes prières et retrouve ton calendrier et ton historique.»"},
     {"claim": "caption «les horaires sont calculés pour ton lieu et la méthode de ton choix»", "listing": "l.6 «Consulte les horaires calculés pour le lieu et la méthode de ton choix.»"},
     {"claim": "caption «vérifie toujours l’horaire de ta mosquée»", "listing": "l.23 «vérifie-les auprès de ta mosquée de confiance.»"},
-    {"claim": "end card «Abonnement Pro facultatif»; caption «MishMish Pro est un abonnement facultatif»", "listing": "l.25 «MishMish Pro est un abonnement facultatif à renouvellement automatique.»"},
-    {"claim": "«App Store et Google Play»", "listing": "MishMish is on both (id6788795610 on the App Store, com.sahar.app on Google Play), as in the r11 record"},
+    {"claim": "end card and caption «MishMish Pro est un abonnement à renouvellement automatique.»", "listing": "renewal per l.25; the listing's 'facultatif' is deliberately NOT repeated (neutral sweep 13 Dec, prop:mm:content-subscription-neutral-sweep:2026-12-13: soft vs hard paywall for new users unresolved)"},
+    {"claim": "caption «MishMish est sur l’App Store et Google Play» (moved off the end card: render3 allows 2 store_line lines)", "listing": "MishMish is on both (id6788795610 on the App Store, com.sahar.app on Google Play), as in the r11 record"},
     {"claim": "«Asr à 14h38», «Maghrib à 16h54», «15h09»", "listing": "not an app claim: api.aladhan.com, Paris, 16 Dec 2026, method 12, school 0 / school 1 (times_source)"},
     {"claim": "no «gratuit» / «free»", "listing": "deliberate, although the listing says the core is free"},
     {"claim": "no testimonial", "listing": "«Et toi, encore en cours ou au boulot» addresses the viewer; nobody is quoted"}

@@ -19,13 +19,13 @@
   ],
   "not_posted_on": {"youtube_shorts": "no MishMish channel"},
   "fallback_utc": "Sat 19 Dec 2026, same times",
-  "caption": "استراحة الغداء قصيرة، والظهر لا ينتظر.\nمشمش يذكّرك بوقت الصلاة، ويوقف التطبيقات التي تختارها على الأجهزة المدعومة، وتسجّل صلاتك بضغطة.\nبعض الميزات تتطلب اشتراك برو.\nأين تصلّي الظهر في العمل أو الدراسة؟ أخبرنا في التعليقات.",
+  "caption": "استراحة الغداء قصيرة، والظهر لا ينتظر.\nمشمش يذكّرك بوقت الصلاة، ويوقف التطبيقات التي تختارها على الأجهزة المدعومة، وتسجّل صلاتك بضغطة.\nمشمش Pro اشتراك يتجدد تلقائيًا.\nأين تصلّي الظهر في العمل أو الدراسة؟ أخبرنا في التعليقات.",
   "hashtags": ["#صلاة_الظهر", "#تذكير_بالصلاة", "#مسلم", "#muslimtiktok", "#مشمش"],
   "sound": "Pixabay: Vocal Mmms (andrewfai), from 60.0 s, Pixabay Content License; post with the rendered (-m1 remixed) audio, no platform library music",
   "truth_check": {
     "lock": "shot 2 «مشمش يوقف تطبيقاتك وقت الصلاة» is followed by «على الأجهزة المدعومة»; caption says «التطبيقات التي تختارها على الأجهزة المدعومة» (live ar 1.0.20 description: optional app blocking on supported devices)",
-    "pro": "end card «مشمش باشتراك برو على آب ستور وجوجل بلاي»; caption «بعض الميزات تتطلب اشتراك برو»",
-    "paywall": "OPEN: «بعض الميزات» implies part of the app works without Pro. True for the soft-paywall 1.0.20 builds (posting plan 9 Dec: HARD_PAYWALL_OVERRIDE=false), but the 11 Dec coordinator claim on r6 says the live build has a required paywall. The coordinator confirms which build is live on BOTH stores before posting; if either store still has the hard paywall, use «باشتراك برو» wording (as r9) instead.",
+    "pro": "end card and caption carry only the neutral line «مشمش Pro اشتراك يتجدد تلقائيًا.» (neutral sweep 13 Dec)",
+    "paywall": "NEUTRAL 13 Dec (prop:mm:content-subscription-neutral-sweep:2026-12-13): the earlier partial-features wording claimed a soft paywall; the code verdict says soft, the 12 Dec KNOWN_ISSUES rule says hard. Until HARD_PAYWALL_ENABLED is read in the Codemagic builds, the post makes no free / optional / required claim.",
     "free": "no free / مجان anywhere",
     "testimonials": "none; no invented users",
     "prayer_times": "no time digits in captions; Dhuhr during a lunch break is plausible for SA (~12:00) and France/Maghreb (~12:45 Paris) in December; screen digits unverified (review check 4)"

@@ -21,6 +21,8 @@
     {"match": "وجوجل", "lang": "ar", "file": "content/mishmish/mm-ar-r8-*/**", "reason": "\"and Google\" (و + جوجل) in the store line 'آب ستور وجوجل بلاي'; added 13 Dec 2026 for the r8 storyboards."},
     {"match": "بلاي", "lang": "ar", "file": "content/mishmish/mm-ar-r8-*/**", "reason": "\"Play\" transliterated, as in the Arabic store name Google Play (جوجل بلاي); added 13 Dec 2026 for the r8 storyboards."},
     {"match": "اكتبوه", "lang": "ar", "file": "content/mishmish/mm-ar-r8-f4-fajr-winter-001/**", "reason": "'اكتبوه في التعليقات': plural imperative اكتبوا + attached pronoun ه; the alif after the plural waw drops before a pronoun suffix, so this spelling is correct."},
-    {"match": "مشمش على", "lang": "ar", "file": "content/mishmish/mm-ar-r8-*/**", "reason": "'مشمش على آب ستور وجوجل بلاي': brand name مشمش (MishMish) as subject + على; the hit treats the brand name as an ordinary word."}
+    {"match": "مشمش على", "lang": "ar", "file": "content/mishmish/mm-ar-r8-*/**", "reason": "'مشمش على آب ستور وجوجل بلاي': brand name مشمش (MishMish) as subject + على; the hit treats the brand name as an ordinary word."},
+    {"match": "برو", "lang": "ar", "file": "content/mishmish/mm-ar-r[469]-*/**", "reason": "Transliteration of the subscription name Pro in the neutral end-card/slide line «مشمش برو اشتراك يتجدد تلقائيًا.» (render3 refuses Latin letters inside an Arabic line); added 13 Dec 2026 by the subscription neutral sweep."},
+    {"match": "مشمش على", "lang": "ar", "file": "content/mishmish/mm-ar-r9-*/**", "reason": "'مشمش على آب ستور وجوجل بلاي': brand name مشمش (MishMish) as subject + على, added to the r9 captions by the 13 Dec 2026 subscription neutral sweep; same justification as the r8 entry."}
   ]
 }

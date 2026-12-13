@@ -44,7 +44,7 @@
   ],
   "end_card": {
     "app_name": "مشمش",
-    "store_line": "مشمش باشتراك برو على آب ستور وجوجل بلاي",
+    "store_line": "مشمش برو اشتراك يتجدد تلقائيًا.\nآب ستور وجوجل بلاي",
     "url_line": "",
     "duration": 2.4
   },
@@ -64,7 +64,7 @@
     {"t": 5.4, "sfx": "cat meow (short, quiet) or pop", "why": "cut -> companion (cat) screen"},
     {"t": 7.8, "sfx": "success chime", "why": "end card"}
   ],
-  "post_caption": "بعد صلاة العشاء، هل تسجّلون صلاتكم؟\nفي مشمش تسجّلون صلواتكم وتراجعونها في التقويم، ومعكم قطّ لطيف. يتطلّب استخدام مشمش اشتراك برو، ويتجدّد الاشتراك تلقائيًا.\n\nمشمش على آب ستور وجوجل بلاي\n\n#الصلاة #تسجيل_الصلاة #الأذكار #تذكير #الشتاء",
+  "post_caption": "بعد صلاة العشاء، هل تسجّلون صلاتكم؟\nفي مشمش تسجّلون صلواتكم وتراجعونها في التقويم، ومعكم قطّ لطيف. مشمش Pro اشتراك يتجدد تلقائيًا.\n\nمشمش على آب ستور وجوجل بلاي\n\n#الصلاة #تسجيل_الصلاة #الأذكار #تذكير #الشتاء",
   "_tracking": {
     "account": {"tiktok": "@mishmish548", "instagram": "@mishmish.app.team", "youtube": "none (no MishMish channel)"},
     "strategy": "S-mm-ar-F4-scenehook-practice-msa",
@@ -84,6 +84,6 @@
   "_claims": [
     {"text": "هل تسجّلون صلاتكم؟ / يمكنكم مراجعة صلواتكم في التقويم / تسجّلون صلواتكم وتراجعونها في التقويم", "source": "itunes lookup id 6788795610 country=sa lang=ar (live v1.0.4, released 2026-11-04), re-read 10 Dec 2026: prayer logging, calendar and history"},
     {"text": "ومعكم قطّ لطيف", "source": "same description sentence «وبجانبك قط لطيف»"},
-    {"text": "يتطلّب استخدام مشمش اشتراك برو، ويتجدّد الاشتراك تلقائيًا / مشمش باشتراك برو", "source": "coordinator decision 11 Dec: the live build still has a required paywall (iOS 1.0.4 shipped with HARD_PAYWALL_ENABLED=true, OPERATOR_LOG 8 Dec); the listing says Pro renews automatically. Never say free."}
+    {"text": "مشمش Pro اشتراك يتجدد تلقائيًا.", "source": "neutral sweep 13 Dec (prop:mm:content-subscription-neutral-sweep:2026-12-13). NOTE: this piece was already POSTED on 12 Dec (TT 16:30Z, IG 17:00Z) with the older mandatory-Pro sentence; the published posts are unchanged, this file now carries the neutral line so any re-post or re-cut is true whichever paywall is live. Old text: git history at 1acc866."}
   ]
 }

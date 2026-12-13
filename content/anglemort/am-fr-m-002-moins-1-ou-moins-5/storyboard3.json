@@ -22,14 +22,19 @@
   "shots": [
     {
       "asset": "fogred",
-      "duration": 3.8,
+      "duration": 2.0,
       "crop": [0.2, 0.0, 1.0, 0.55],
       "push_in": 0.05,
       "caption_style": "outline",
-      "captions": [
-        {"text": "Tu sais jamais si c'est −1 ou −5.", "at": 0.0, "until": 2.0},
-        {"text": "Alors repère celles qui coûtent 5.", "at": 2.0}
-      ]
+      "captions": [{"text": "Tu sais jamais\nsi c'est −1\nou −5.", "at": 0.0}]
+    },
+    {
+      "asset": "fogred",
+      "duration": 1.8,
+      "crop": [0.2, 0.0, 1.0, 0.55],
+      "push_in": 0.05,
+      "caption_style": "outline",
+      "captions": [{"text": "Repère celles\nqui coûtent 5.", "at": 0.0}]
     },
     {
       "asset": "fogred",
@@ -45,29 +50,39 @@
       "crop": [0.2, 0.0, 1.0, 0.52],
       "push_in": 0.03,
       "caption_style": "outline",
-      "captions": [{"text": "Questions sur la\nvitesse max : −5.", "at": 0.0}]
+      "captions": [{"text": "Vitesse max\ndépassée : −5.", "at": 0.0}]
     },
     {
       "asset": "fogred",
-      "duration": 3.6,
+      "duration": 1.8,
       "crop": [0.3, 0.0, 0.9, 0.48],
       "push_in": 0.04,
       "caption_style": "outline",
-      "captions": [
-        {"text": "Feu rouge à 3 h, carrefour vide ?", "at": 0.0, "until": 1.8},
-        {"text": "Tu attends.\nArt. 61.1, 1°", "at": 1.8}
-      ]
+      "captions": [{"text": "Feu rouge à 3 h,\ncarrefour vide ?", "at": 0.0}]
     },
     {
       "asset": "fogred",
-      "duration": 3.6,
+      "duration": 1.8,
+      "crop": [0.3, 0.0, 0.9, 0.48],
+      "push_in": 0.04,
+      "caption_style": "outline",
+      "captions": [{"text": "Tu attends.\nArt. 61.1, 1°", "at": 0.0}]
+    },
+    {
+      "asset": "fogred",
+      "duration": 1.8,
       "crop": [0.25, 0.0, 0.95, 0.5],
       "push_in": 0.03,
       "caption_style": "outline",
-      "captions": [
-        {"text": "Sens interdit, mais le GPS insiste ?", "at": 0.0, "until": 1.8},
-        {"text": "Tu n'entres pas. Art. 68, C1", "at": 1.8}
-      ]
+      "captions": [{"text": "Sens interdit ?\nLe GPS insiste.", "at": 0.0}]
+    },
+    {
+      "asset": "fogred",
+      "duration": 1.8,
+      "crop": [0.25, 0.0, 0.95, 0.5],
+      "push_in": 0.03,
+      "caption_style": "outline",
+      "captions": [{"text": "Tu n'entres pas.\nArt. 68, C1", "at": 0.0}]
     },
     {
       "asset": "fogred",
@@ -75,7 +90,7 @@
       "crop": [0.2, 0.0, 1.0, 0.55],
       "push_in": 0.02,
       "caption_style": "outline",
-      "captions": [{"text": "Deux comme ça, et c'est raté.", "at": 0.0}]
+      "captions": [{"text": "Deux comme ça,\net c'est raté.", "at": 0.0}]
     }
   ],
   "end_card": {

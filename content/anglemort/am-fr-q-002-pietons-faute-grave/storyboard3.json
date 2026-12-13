@@ -22,15 +22,27 @@
   "shots": [
     {
       "asset": "crosswalk",
-      "duration": 4.5,
+      "duration": 1.5,
       "crop": [0.0, 0.15, 1.0, 1.0],
       "push_in": 0.05,
       "caption_style": "outline",
-      "captions": [
-        {"text": "La voiture devant toi ralentit.", "at": 0.0, "until": 1.5},
-        {"text": "Passage pour piétons, sans feux.", "at": 1.5, "until": 3.0},
-        {"text": "Tu peux la dépasser ?", "at": 3.0, "until": 4.5}
-      ]
+      "captions": [{"text": "La voiture devant\ntoi ralentit.", "at": 0.0}]
+    },
+    {
+      "asset": "crosswalk",
+      "duration": 1.5,
+      "crop": [0.0, 0.15, 1.0, 1.0],
+      "push_in": 0.05,
+      "caption_style": "outline",
+      "captions": [{"text": "Passage pour\npiétons,\nsans feux.", "at": 0.0}]
+    },
+    {
+      "asset": "crosswalk",
+      "duration": 1.5,
+      "crop": [0.0, 0.15, 1.0, 1.0],
+      "push_in": 0.05,
+      "caption_style": "outline",
+      "captions": [{"text": "Tu peux la\ndépasser ?", "at": 0.0}]
     },
     {
       "asset": "crosswalk",
@@ -62,19 +74,31 @@
       "crop": [0.0, 0.15, 1.0, 1.0],
       "push_in": 0.0,
       "caption_style": "outline",
-      "captions": [{"text": "Tu réponds quoi ? 3 secondes.", "at": 0.0}]
+      "captions": [{"text": "Tu réponds quoi ?\n3 secondes.", "at": 0.0}]
     },
     {
       "asset": "crosswalk",
-      "duration": 6.0,
+      "duration": 2.0,
       "crop": [0.05, 0.15, 0.95, 0.95],
       "push_in": 0.03,
       "caption_style": "outline",
-      "captions": [
-        {"text": "Réponse A : non, tu restes derrière.", "at": 0.0, "until": 2.0},
-        {"text": "Un piéton est\npeut-être caché.", "at": 2.0, "until": 4.2},
-        {"text": "Code de la route, art. 17.2, 5°", "at": 4.2, "until": 6.0}
-      ]
+      "captions": [{"text": "Réponse A : non,\ntu restes\nderrière.", "at": 0.0}]
+    },
+    {
+      "asset": "crosswalk",
+      "duration": 2.2,
+      "crop": [0.05, 0.15, 0.95, 0.95],
+      "push_in": 0.03,
+      "caption_style": "outline",
+      "captions": [{"text": "Un piéton est\npeut-être caché.", "at": 0.0}]
+    },
+    {
+      "asset": "crosswalk",
+      "duration": 1.8,
+      "crop": [0.05, 0.15, 0.95, 0.95],
+      "push_in": 0.03,
+      "caption_style": "outline",
+      "captions": [{"text": "Code de la route,\nart. 17.2, 5°", "at": 0.0}]
     },
     {
       "asset": "crosswalk",

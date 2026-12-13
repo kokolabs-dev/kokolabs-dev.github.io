@@ -1,0 +1,38 @@
+{
+  "schema": 1,
+  "id": "cs-ar-num-d-restart",
+  "app": "cleanstreak",
+  "lang": "ar",
+  "market": "SA",
+  "platform": "tiktok",
+  "media_type": "photo_carousel",
+  "account": "tiktok:@cleanstreak8",
+  "status": "draft: do not post or schedule until (1) the contact-sheet review writes PASS for every slide, (2) ChatGPT scores the final carousel >= 8/10, (3) the truth table rows marked TO VERIFY are verified (especially the app's behaviour after a slip). The coordinator posts; sessions never post.",
+  "slot": "2026-12-20T10:30:00Z",
+  "slot_local": "20 Dec 2026 13:30 Riyadh (morning slot; the evening video slots stay as planned)",
+  "strategy_tag": "S-cs-ar-F3-number-carousel",
+  "variant": "d-objection-tried-before",
+  "ai_media": false,
+  "slides": [
+    "media/cleanstreak/stills/cs-ar-num-d-restart/frame-01-carousel916.jpg",
+    "media/cleanstreak/stills/cs-ar-num-d-restart/frame-02-carousel916.jpg",
+    "media/cleanstreak/stills/cs-ar-num-d-restart/frame-03-carousel916.jpg",
+    "media/cleanstreak/stills/cs-ar-num-d-restart/frame-04-carousel916.jpg",
+    "media/cleanstreak/stills/cs-ar-num-d-restart/frame-05-carousel916.jpg",
+    "media/cleanstreak/stills/cs-ar-num-d-restart/frame-06-carousel916.jpg"
+  ],
+  "hook": "جرّبت وما ضبطت؟ يوم ١ من جديد",
+  "caption": "جرّبت قبل وما ضبطت؟ عادي، كثير يبدون أكثر من مرة.\nلو زلّيت، ابدأ العداد من يوم ١ وسجّل وش صار ومتى جات الرغبة، عشان تعرف وقتك الصعب المرة الجاية.\n\nلقطات من التطبيق ببيانات توضيحية.\nCleanStreak على App Store، الرابط في البايو.\nيتطلب اشتراك لإكمال الإعداد للمستخدمين الجدد، مع تجربة 3 أيام للمشتركين الجدد المؤهلين في الخطة السنوية. يتجدد الاشتراك تلقائيًا ما لم يُلغَ.",
+  "_caption_gloss": "Tried before and it didn't work out? That's normal, a lot of people start more than once. If you slip, start the counter from day 1 and note what happened and when the craving came, so you know your hard moment next time. / demo data / link in bio / subscription disclosure.",
+  "_caption_note": "«كثير يبدون أكثر من مرة» is a general, non-numeric reassurance (no statistic, no health claim). If ChatGPT or the review reads it as a factual claim needing a source, drop that clause and keep «عادي».",
+  "hashtags": ["#ترك_التدخين", "#الإقلاع_عن_التدخين", "#بدون_دخان", "#السعودية"],
+  "cta": "الرابط في البايو",
+  "disclosure": "يتطلب اشتراك لإكمال الإعداد للمستخدمين الجدد، مع تجربة 3 أيام للمشتركين الجدد المؤهلين في الخطة السنوية. يتجدد الاشتراك تلقائيًا ما لم يُلغَ.",
+  "tracking": {
+    "ct": "cs-ar-num-d-tt",
+    "src": "cs-ar-num-d-tt",
+    "link": "https://apps.apple.com/sa/app/apple-store/id6759622418?pt={PROVIDER_TOKEN}&ct=cs-ar-num-d-tt&mt=8"
+  },
+  "truth_table": "content/cleanstreak/2026-12-14-carousel-d/truth.md",
+  "readout": "7-day read on 27 Dec 2026 (same day as the final readout); see content-cs-ar-number-carousels.md"
+}

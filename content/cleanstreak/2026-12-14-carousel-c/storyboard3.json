@@ -1,0 +1,88 @@
+{
+  "schema": 3,
+  "format": "carousel",
+  "renderer": "render3-carousel (still mode, size carousel916, 1080x1920 baseline JPEG)",
+  "app": "cleanstreak",
+  "id": "cs-ar-num-c-challenge",
+  "lang": "ar",
+  "platform": "tiktok",
+  "account": "tiktok:@cleanstreak8",
+  "size": "carousel916",
+  "band": "solid",
+  "caption_band": "top",
+  "brand": {"bg": "#1c1917", "accent": "#c2410c", "text": "#ffffff", "muted": "#a8a29e"},
+  "footer": "يلزم اشتراك للمستخدمين الجدد",
+  "ai_media": false,
+  "strategy_tag": "S-cs-ar-F3-number-carousel",
+  "variant": "c-day-1-7-30-challenge",
+  "max_words_per_slide": 8,
+  "slides": [
+    {
+      "n": 1, "kind": "text_only",
+      "text": "تحدّي ٣٠ يوم\nبدون دخان",
+      "words": 5,
+      "_gloss": "30-day challenge, no smoking.",
+      "_number": "30 days",
+      "_hook_variants": "CHATGPT_REQUEST.md Q3"
+    },
+    {
+      "n": 2, "kind": "screen", "source": "fixture",
+      "image": "/content/cleanstreak/screens/number-carousels/fx-c1-counter-day-1.png",
+      "fixture": "FX-C1: progress screen, demo account, counter at day 1. Fallback if no capture: ar-SA-03 milestones store shot cropped to the «اليوم ١ … تم الوصول إليه» row (crop to be set by looking).",
+      "text": "يوم ١:\nشغّل العداد",
+      "words": 3,
+      "_gloss": "Day 1: start the counter.",
+      "_claim": "listing: tracks time since you quit"
+    },
+    {
+      "n": 3, "kind": "screen", "source": "store",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d2/46/68/d24668d0-c098-87ae-b635-5d1ebacea694/2026-11-16-ar-SA-02-daily.png/1290x2796bb.jpg",
+      "crop": [0.0, 0.065, 1.0, 0.88],
+      "text": "تحدّي التعهّد\nلـ ٧ أيام",
+      "words": 4,
+      "_gloss": "The 7-day pledge challenge.",
+      "_claim": "screen ar-SA-02 «تحدّي التعهّد لـ 7 أيام» (passed in cs-ar-003). The screen writes 7 in Latin digits; the caption uses Arabic-Indic digits like every other caption (CHATGPT_REQUEST Q5 asks about it)."
+    },
+    {
+      "n": 4, "kind": "screen", "source": "fixture",
+      "image": "/content/cleanstreak/screens/number-carousels/fx-c2-counter-day-7.png",
+      "fixture": "FX-C2: progress screen, demo account, counter at day 7",
+      "text": "يوم ٧:\nأول أسبوع كامل",
+      "words": 5,
+      "_gloss": "Day 7: first full week."
+    },
+    {
+      "n": 5, "kind": "screen", "source": "store",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/13/2c/65132c84-e694-3dae-fec1-2849ab2b1b06/2026-11-16-ar-SA-04-books.png/1290x2796bb.jpg",
+      "crop": [0.0, 0.065, 1.0, 0.88],
+      "text": "كتاب يرافقك\nأول ٣٠ يوم",
+      "words": 5,
+      "_gloss": "A book that walks with you through the first 30 days.",
+      "_claim": "screen ar-SA-04 (passed in cs-ar-003)"
+    },
+    {
+      "n": 6, "kind": "screen", "source": "store",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/d3/dc/6bd3dcfb-8978-eab8-b1be-5fc243b44ab9/2026-11-16-ar-SA-03-milestones.png/1290x2796bb.jpg",
+      "crop": [0.0, 0.065, 1.0, 0.88],
+      "text": "كل مرحلة توصلها\nتظهر في إنجازاتك",
+      "words": 5,
+      "_gloss": "Every milestone you reach shows in your achievements."
+    },
+    {
+      "n": 7, "kind": "screen", "source": "fixture", "role": "counter_at_same_number",
+      "image": "/content/cleanstreak/screens/number-carousels/fx-b1-counter-30-days.png",
+      "fixture": "FX-B1 (shared with carousel b): counter at 30 days",
+      "text": "يوم ٣٠.\nوش رقمك الحين؟",
+      "words": 4,
+      "_gloss": "Day 30. What's your number now?",
+      "_claim": "the counter shows 30 days (capture); comment prompt, no claim"
+    }
+  ],
+  "_render_gate": "Slides 4 and 7 need FX-C2/FX-B1; slide 2 needs FX-C1 or the ar-SA-03 day-1 fallback. Slide 1 needs text-only frame support in still mode.",
+  "_tracking": {
+    "ct": "cs-ar-num-c-tt",
+    "src": "cs-ar-num-c-tt",
+    "link": "https://apps.apple.com/sa/app/apple-store/id6759622418?pt={PROVIDER_TOKEN}&ct=cs-ar-num-c-tt&mt=8",
+    "account": "tiktok:@cleanstreak8"
+  }
+}

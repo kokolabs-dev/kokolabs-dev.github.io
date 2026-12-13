@@ -3,10 +3,10 @@
   "id": "mm-fr-006",
   "lang": "fr",
   "storyboard": "content/mishmish/mm-fr-006/storyboard.json",
-  "storyboard_sha256": "4632b923721b9497bc80102820e50f24a17518c98ba7e60cf48b6baa4f3284b9",
+  "storyboard_sha256": "29ea564f5635f9d1b547607cef05eb54909a64a957f0bfed603416ed7e721cac",
   "renderer_version": "2",
-  "rendered_at_utc": "2026-12-13T05:30:40Z",
-  "rendered_from_branch": "operator/content-render-fr-r13-2026-12-12",
+  "rendered_at_utc": "2026-12-13T09:48:48Z",
+  "rendered_from_branch": "operator/content-render-fr-r13w2-2026-12-13",
   "font": "NotoSans-Bold.ttf",
   "output": {
     "width": 1080,
@@ -14,9 +14,9 @@
     "fps": 30,
     "duration_s": 14.0,
     "video_codec": "h264",
-    "size_bytes": 827782,
+    "size_bytes": 672137,
     "crf": 21,
-    "poster_bytes": 96668
+    "poster_bytes": 92920
   },
   "transition": "cut",
   "contact_sheet": "mishmish-mm-fr-006.contact.png",
@@ -28,7 +28,7 @@
         "sha256": "1a8ce6a2e0f4c358176df59c6b33c1416690591b4d4829b481ab80f45f132edf"
       },
       "duration_s": 2.0,
-      "text": "Rajab commence.\nRamadan approche.",
+      "text": "Rajab est là.\nRamadan approche.",
       "crop": [
         0.06,
         0.36,
@@ -38,7 +38,7 @@
       "caption_band": "top",
       "caption_px": 80,
       "caption_lines": [
-        "Rajab commence.",
+        "Rajab est là.",
         "Ramadan approche."
       ],
       "hook_visual": "blur"
@@ -51,10 +51,10 @@
       "duration_s": 2.4,
       "text": "Ajoute une pratique\npersonnelle",
       "crop": [
-        0.14,
-        0.36,
-        0.86,
-        0.9
+        0.178,
+        0.508,
+        0.81,
+        0.648
       ],
       "caption_band": "bottom",
       "caption_px": 80,
@@ -72,10 +72,10 @@
       "duration_s": 2.4,
       "text": "Adhkar et compteur\nde répétitions",
       "crop": [
-        0.2,
-        0.4,
-        0.87,
-        0.96
+        0.24,
+        0.75,
+        0.76,
+        0.89
       ],
       "caption_band": "top",
       "caption_px": 80,
@@ -93,10 +93,10 @@
       "duration_s": 2.4,
       "text": "Note tes prières,\nvois ton historique",
       "crop": [
-        0.14,
-        0.503,
-        0.86,
-        0.872
+        0.19,
+        0.505,
+        0.8,
+        0.862
       ],
       "caption_band": "bottom",
       "caption_px": 88,
@@ -114,9 +114,9 @@
       "duration_s": 2.0,
       "text": "Avec un peu\nde compagnie",
       "crop": [
-        0.18,
+        0.215,
         0.55,
-        0.85,
+        0.795,
         0.815
       ],
       "caption_band": "bottom",

@@ -5,11 +5,11 @@
   "lang": "ar-SA",
   "format": "F4",
   "storyboard": "content/mishmish/mm-ar-r4-f4-adhkar-count-h2/storyboard3.json",
-  "storyboard_sha256": "32111f56809918c2ed3355484939450290d324e21ff0f7278b133da57cb6a51a",
+  "storyboard_sha256": "a849295b35ca8f0fb5b42269594778fcdee762bf90817ba1d04b310a4bcf9d85",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-13T05:32:14Z",
-  "rendered_from_branch": "operator/content-render-fr-r13-2026-12-12",
+  "rendered_at_utc": "2026-12-13T09:49:44Z",
+  "rendered_from_branch": "operator/content-render-fr-r13w2-2026-12-13",
   "assets": [
     {
       "name": "minaret_night",
@@ -73,10 +73,10 @@
     "width": 1080,
     "height": 1920,
     "fps": 30,
-    "duration_s": 12.8,
+    "duration_s": 10.2,
     "video_codec": "h264",
     "audio_codec": "aac",
-    "size_bytes": 3862000,
+    "size_bytes": 2617721,
     "crf": 20,
     "integrated_lufs": -13.8
   },
@@ -89,7 +89,7 @@
     "licence_url": "https://pixabay.com/service/license-summary/",
     "start": 40.0,
     "sha256": "c12013c8fc3142d7a6b6a5a7794680667f90b7fdbb96efafd30c58b21c248765",
-    "source_integrated_lufs": -22.66,
+    "source_integrated_lufs": -22.65,
     "source_true_peak_dbtp": -12.26,
     "target_lufs": -14.0
   },
@@ -106,6 +106,7 @@
       ],
       "push_in": 0.06,
       "caption_style": "outline",
+      "band": "solid",
       "captions": [
         {
           "text": "وأنت تقرأ أذكارك",
@@ -134,44 +135,19 @@
       "duration_s": 3.0,
       "start_s": 0.0,
       "crop": [
-        0.1,
-        0.27,
-        0.9,
-        0.98
+        0.356,
+        0.738,
+        0.6,
+        0.938
       ],
-      "push_in": 0.03,
+      "push_in": 0.02,
       "caption_style": "band",
-      "captions": [
-        {
-          "text": "أذكار مختارة بنصّها ومراجعها",
-          "at": 0.0,
-          "until": 3.0,
-          "pop": "none",
-          "px": 92,
-          "lines": [
-            "أذكار مختارة بنصّها",
-            "ومراجعها"
-          ]
-        }
-      ]
-    },
-    {
-      "asset": "app_adhkar_ar",
-      "duration_s": 2.6,
-      "start_s": 0.0,
-      "crop": [
-        0.16,
-        0.62,
-        0.84,
-        0.98
-      ],
-      "push_in": 0.08,
-      "caption_style": "band",
+      "band": "solid",
       "captions": [
         {
           "text": "وعدّاد يساعدك بالعدّ",
           "at": 0.0,
-          "until": 2.6,
+          "until": 3.0,
           "pop": "words",
           "px": 92,
           "lines": [
@@ -185,13 +161,14 @@
       "duration_s": 2.4,
       "start_s": 0.0,
       "crop": [
-        0.1,
-        0.27,
-        0.9,
-        0.98
+        0.246,
+        0.398,
+        0.766,
+        0.823
       ],
       "push_in": 0.04,
       "caption_style": "band",
+      "band": "solid",
       "captions": [
         {
           "text": "ورفيق صغير يؤنسك",

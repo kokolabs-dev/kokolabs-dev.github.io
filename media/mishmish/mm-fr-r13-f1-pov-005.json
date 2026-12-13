@@ -5,11 +5,11 @@
   "lang": "fr",
   "format": "F1 POV screen-only",
   "storyboard": "content/mishmish/mm-fr-r13-f1-pov-005/storyboard3.json",
-  "storyboard_sha256": "7a0f2a1d3ac43fa4d72f378c396b5e90c2f17d94d2ba701a14238733a61162b7",
+  "storyboard_sha256": "d74cbceb72bad5beaff33964bba56ae07ee45da4710809a65c574da528ca29b8",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-13T05:14:02Z",
-  "rendered_from_branch": "operator/content-render-fr-r13-2026-12-12",
+  "rendered_at_utc": "2026-12-13T09:51:53Z",
+  "rendered_from_branch": "operator/content-render-fr-r13w2-2026-12-13",
   "assets": [
     {
       "name": "app_room_fr",
@@ -36,22 +36,7 @@
       "page_url": "https://apps.apple.com/fr/app/id6788795610",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "6b4b1f50c13113fbff05116c6100a68085f230c861754d943707d5b20f5b2b5e",
-      "width": 1287,
-      "height": 2796,
-      "duration_s": null
-    },
-    {
-      "name": "app_practice_fr",
-      "type": "image",
-      "source": "app",
-      "title": "MishMish FR App Store screenshot 05 (personal practice, demo data)",
-      "author": "",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/ad/f8/65adf8bd-5072-3873-c2a7-d42f2be4765b/MM-baseline-fr-iphone-05-personal-practice.png/1290x2796bb.jpg",
-      "page_url": "https://apps.apple.com/fr/app/id6788795610",
-      "licence": "own app: public store screenshot (demo data)",
-      "licence_url": null,
-      "sha256": "bedfdd4807d47aa91fede298766ad4250a570b17874ceb146ddd25385769037b",
+      "sha256": "816f266955f3eefa42dcc116e1c722208ef48cab389b87936640f4206d12c68e",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -87,12 +72,12 @@
     "width": 1080,
     "height": 1920,
     "fps": 30,
-    "duration_s": 14.4,
+    "duration_s": 10.4,
     "video_codec": "h264",
     "audio_codec": "aac",
-    "size_bytes": 3194821,
+    "size_bytes": 1904341,
     "crf": 20,
-    "integrated_lufs": -14.1
+    "integrated_lufs": -13.8
   },
   "sound": {
     "source": "pixabay",
@@ -103,7 +88,7 @@
     "licence_url": "https://pixabay.com/service/license-summary/",
     "start": 180.0,
     "sha256": "d0c41a9c24365d82d3a544f16cf68b3e55765cf090024885b9ea97600232075a",
-    "source_integrated_lufs": -22.51,
+    "source_integrated_lufs": -23.19,
     "source_true_peak_dbtp": -13.06,
     "target_lufs": -14.0
   },
@@ -113,13 +98,14 @@
       "duration_s": 2.6,
       "start_s": 0.0,
       "crop": [
-        0.215,
-        0.36,
-        0.795,
-        0.84
+        0.246,
+        0.398,
+        0.766,
+        0.823
       ],
       "push_in": 0.04,
       "caption_style": "band",
+      "band": "solid",
       "captions": [
         {
           "text": "Dimanche, canapé, deux heures que tu scrolles",
@@ -157,6 +143,7 @@
       ],
       "push_in": 0.06,
       "caption_style": "band",
+      "band": "solid",
       "captions": [
         {
           "text": "Pause : prie d’abord, scrolle après",
@@ -184,6 +171,7 @@
       ],
       "push_in": 0.09,
       "caption_style": "band",
+      "band": "solid",
       "captions": [
         {
           "text": "Les applis qui t’aspirent, bloquées pendant la session",
@@ -211,59 +199,6 @@
       ]
     },
     {
-      "asset": "app_practice_fr",
-      "duration_s": 2.2,
-      "start_s": 0.0,
-      "crop": [
-        0.215,
-        0.35,
-        0.795,
-        0.825
-      ],
-      "push_in": 0.04,
-      "caption_style": "band",
-      "captions": [
-        {
-          "text": "Puis 5 pages de Coran, à ton rythme",
-          "at": 0.0,
-          "until": 2.2,
-          "pop": "none",
-          "px": 92,
-          "lines": [
-            "Puis 5 pages de",
-            "Coran, à ton",
-            "rythme"
-          ]
-        }
-      ]
-    },
-    {
-      "asset": "app_practice_fr",
-      "duration_s": 1.8,
-      "start_s": 0.0,
-      "crop": [
-        0.215,
-        0.35,
-        0.795,
-        0.825
-      ],
-      "push_in": 0.08,
-      "caption_style": "band",
-      "captions": [
-        {
-          "text": "Tu valides, ta série continue",
-          "at": 0.0,
-          "until": 1.8,
-          "pop": "none",
-          "px": 92,
-          "lines": [
-            "Tu valides, ta série",
-            "continue"
-          ]
-        }
-      ]
-    },
-    {
       "asset": "app_room_fr",
       "duration_s": 1.6,
       "start_s": 0.0,
@@ -275,6 +210,7 @@
       ],
       "push_in": 0.03,
       "caption_style": "band",
+      "band": "solid",
       "captions": [
         {
           "text": "Le chat approuve ce dimanche",

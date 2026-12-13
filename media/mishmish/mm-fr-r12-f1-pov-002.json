@@ -5,11 +5,11 @@
   "lang": "fr",
   "format": "F1 POV screen-only",
   "storyboard": "content/mishmish/mm-fr-r12-f1-pov-002/storyboard3.json",
-  "storyboard_sha256": "121f6a0b9685ebf2823f7d36b0801ca93c5072a16f6ac5f3981c8d0958783c2c",
+  "storyboard_sha256": "98ad25600284994bd247ed102ea0461ce90dcd0ddffce9ff538b85f1371ae457",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-13T05:35:18Z",
-  "rendered_from_branch": "operator/content-render-fr-r13-2026-12-12",
+  "rendered_at_utc": "2026-12-13T09:50:47Z",
+  "rendered_from_branch": "operator/content-render-fr-r13w2-2026-12-13",
   "assets": [
     {
       "name": "app_focus_fr",
@@ -37,21 +37,6 @@
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
       "sha256": "a28d965c103a7b6bde1c24b817227c043e1c22bf95c4ae5cea36c4646f21016b",
-      "width": 1287,
-      "height": 2796,
-      "duration_s": null
-    },
-    {
-      "name": "app_insights_fr",
-      "type": "image",
-      "source": "app",
-      "title": "MishMish FR App Store screenshot 06 (insights, demo data)",
-      "author": "",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/c6/53/84c65376-e4e6-03d9-6f6e-128d7969345e/MM-baseline-fr-iphone-06-insights.png/1290x2796bb.jpg",
-      "page_url": "https://apps.apple.com/fr/app/id6788795610",
-      "licence": "own app: public store screenshot (demo data)",
-      "licence_url": null,
-      "sha256": "31a1185fae59c4c3ab79bc7a34ccd056eae1fbbdaf6f92a7162aea8249ab97da",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -87,12 +72,12 @@
     "width": 1080,
     "height": 1920,
     "fps": 30,
-    "duration_s": 14.4,
+    "duration_s": 12.8,
     "video_codec": "h264",
     "audio_codec": "aac",
-    "size_bytes": 2847837,
+    "size_bytes": 2329451,
     "crf": 20,
-    "integrated_lufs": -13.9
+    "integrated_lufs": -14.0
   },
   "sound": {
     "source": "pixabay",
@@ -103,7 +88,7 @@
     "licence_url": "https://pixabay.com/service/license-summary/",
     "start": 90.0,
     "sha256": "d0c41a9c24365d82d3a544f16cf68b3e55765cf090024885b9ea97600232075a",
-    "source_integrated_lufs": -22.52,
+    "source_integrated_lufs": -22.46,
     "source_true_peak_dbtp": -12.52,
     "target_lufs": -14.0
   },
@@ -113,13 +98,14 @@
       "duration_s": 2.6,
       "start_s": 0.0,
       "crop": [
-        0.215,
-        0.46,
-        0.795,
-        0.94
+        0.395,
+        0.445,
+        0.605,
+        0.617
       ],
       "push_in": 0.04,
       "caption_style": "band",
+      "band": "solid",
       "captions": [
         {
           "text": "Paris, 16 décembre : Asr à 14h38",
@@ -151,13 +137,14 @@
       "duration_s": 2.2,
       "start_s": 0.0,
       "crop": [
-        0.215,
-        0.36,
-        0.795,
-        0.84
+        0.246,
+        0.398,
+        0.766,
+        0.823
       ],
       "push_in": 0.05,
       "caption_style": "band",
+      "band": "solid",
       "captions": [
         {
           "text": "MishMish t’envoie une alerte à l’heure de l’adhan",
@@ -185,6 +172,7 @@
       ],
       "push_in": 0.08,
       "caption_style": "band",
+      "band": "solid",
       "captions": [
         {
           "text": "À la pause, un écran calme pour prier",
@@ -212,6 +200,7 @@
       ],
       "push_in": 0.1,
       "caption_style": "band",
+      "band": "solid",
       "captions": [
         {
           "text": "Tu bloques les applis de ton choix",
@@ -249,6 +238,7 @@
       ],
       "push_in": 0.05,
       "caption_style": "band",
+      "band": "solid",
       "captions": [
         {
           "text": "Puis un appui sur « J’ai prié »",
@@ -259,32 +249,6 @@
           "lines": [
             "Puis un appui sur",
             "« J’ai prié »"
-          ]
-        }
-      ]
-    },
-    {
-      "asset": "app_insights_fr",
-      "duration_s": 1.6,
-      "start_s": 0.0,
-      "crop": [
-        0.215,
-        0.36,
-        0.795,
-        0.84
-      ],
-      "push_in": 0.04,
-      "caption_style": "band",
-      "captions": [
-        {
-          "text": "Ton Asr s’ajoute à ton calendrier",
-          "at": 0.0,
-          "until": 1.6,
-          "pop": "none",
-          "px": 92,
-          "lines": [
-            "Ton Asr s’ajoute à",
-            "ton calendrier"
           ]
         }
       ]

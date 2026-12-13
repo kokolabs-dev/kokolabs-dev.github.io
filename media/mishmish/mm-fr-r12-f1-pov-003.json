@@ -5,11 +5,11 @@
   "lang": "fr",
   "format": "F1 POV screen-only",
   "storyboard": "content/mishmish/mm-fr-r12-f1-pov-003/storyboard3.json",
-  "storyboard_sha256": "c73e1f518fc2a5a288773280ee41512f7b16cc7b9df1bce5ee4b7c60abe89b2a",
+  "storyboard_sha256": "b12d32c7f7848289ab8464c68efb2e67efc19bd8573704f024ed6ba217ee3deb",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-13T05:35:49Z",
-  "rendered_from_branch": "operator/content-render-fr-r13-2026-12-12",
+  "rendered_at_utc": "2026-12-13T09:51:11Z",
+  "rendered_from_branch": "operator/content-render-fr-r13w2-2026-12-13",
   "assets": [
     {
       "name": "app_room_fr",
@@ -37,21 +37,6 @@
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
       "sha256": "816f266955f3eefa42dcc116e1c722208ef48cab389b87936640f4206d12c68e",
-      "width": 1287,
-      "height": 2796,
-      "duration_s": null
-    },
-    {
-      "name": "app_insights_fr",
-      "type": "image",
-      "source": "app",
-      "title": "MishMish FR App Store screenshot 06 (insights, demo data)",
-      "author": "",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/c6/53/84c65376-e4e6-03d9-6f6e-128d7969345e/MM-baseline-fr-iphone-06-insights.png/1290x2796bb.jpg",
-      "page_url": "https://apps.apple.com/fr/app/id6788795610",
-      "licence": "own app: public store screenshot (demo data)",
-      "licence_url": null,
-      "sha256": "31a1185fae59c4c3ab79bc7a34ccd056eae1fbbdaf6f92a7162aea8249ab97da",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -88,12 +73,12 @@
     "width": 1080,
     "height": 1920,
     "fps": 30,
-    "duration_s": 14.4,
+    "duration_s": 12.6,
     "video_codec": "h264",
     "audio_codec": "aac",
-    "size_bytes": 2925918,
+    "size_bytes": 2270385,
     "crf": 20,
-    "integrated_lufs": -13.9
+    "integrated_lufs": -13.7
   },
   "sound": {
     "source": "pixabay",
@@ -104,7 +89,7 @@
     "licence_url": "https://pixabay.com/service/license-summary/",
     "start": 120.0,
     "sha256": "d0c41a9c24365d82d3a544f16cf68b3e55765cf090024885b9ea97600232075a",
-    "source_integrated_lufs": -22.25,
+    "source_integrated_lufs": -22.5,
     "source_true_peak_dbtp": -13.53,
     "target_lufs": -14.0
   },
@@ -114,13 +99,14 @@
       "duration_s": 2.6,
       "start_s": 0.0,
       "crop": [
-        0.215,
-        0.36,
-        0.795,
-        0.84
+        0.246,
+        0.398,
+        0.766,
+        0.823
       ],
       "push_in": 0.04,
       "caption_style": "band",
+      "band": "solid",
       "captions": [
         {
           "text": "Au lit, tu scrolles… ta dernière prière attend",
@@ -159,6 +145,7 @@
       ],
       "push_in": 0.06,
       "caption_style": "band",
+      "band": "solid",
       "captions": [
         {
           "text": "Ouvre plutôt l’écran calme de MishMish",
@@ -186,6 +173,7 @@
       ],
       "push_in": 0.09,
       "caption_style": "band",
+      "band": "solid",
       "captions": [
         {
           "text": "Bloque les applis qui te retiennent",
@@ -223,6 +211,7 @@
       ],
       "push_in": 0.05,
       "caption_style": "band",
+      "band": "solid",
       "captions": [
         {
           "text": "Tu pries, tu appuies sur « J’ai prié »",
@@ -239,33 +228,6 @@
       ]
     },
     {
-      "asset": "app_insights_fr",
-      "duration_s": 1.8,
-      "start_s": 0.0,
-      "crop": [
-        0.215,
-        0.36,
-        0.795,
-        0.84
-      ],
-      "push_in": 0.04,
-      "caption_style": "band",
-      "captions": [
-        {
-          "text": "Ta dernière prière, notée dans ton calendrier",
-          "at": 0.0,
-          "until": 1.8,
-          "pop": "none",
-          "px": 92,
-          "lines": [
-            "Ta dernière prière,",
-            "notée dans ton",
-            "calendrier"
-          ]
-        }
-      ]
-    },
-    {
       "asset": "app_room_fr",
       "duration_s": 1.6,
       "start_s": 0.0,
@@ -277,6 +239,7 @@
       ],
       "push_in": 0.03,
       "caption_style": "band",
+      "band": "solid",
       "captions": [
         {
           "text": "Maintenant, tu peux dormir. Le chat aussi.",

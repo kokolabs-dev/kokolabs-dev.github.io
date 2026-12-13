@@ -3,10 +3,10 @@
   "id": "mm-fr-008",
   "lang": "fr",
   "storyboard": "content/mishmish/mm-fr-008/storyboard.json",
-  "storyboard_sha256": "c2536f1bfec80a93696d29028ad9effc9892c1a460aae971c15e20727fe0e02e",
+  "storyboard_sha256": "3a859f77437301a61bf644ddb9c71b6e65c52f007fac0a6dea616620ffbae8ad",
   "renderer_version": "2",
-  "rendered_at_utc": "2026-12-13T05:31:04Z",
-  "rendered_from_branch": "operator/content-render-fr-r13-2026-12-12",
+  "rendered_at_utc": "2026-12-13T09:49:08Z",
+  "rendered_from_branch": "operator/content-render-fr-r13w2-2026-12-13",
   "font": "NotoSans-Bold.ttf",
   "output": {
     "width": 1080,
@@ -14,9 +14,9 @@
     "fps": 30,
     "duration_s": 13.8,
     "video_codec": "h264",
-    "size_bytes": 717772,
+    "size_bytes": 681730,
     "crf": 21,
-    "poster_bytes": 80675
+    "poster_bytes": 80537
   },
   "transition": "cut",
   "contact_sheet": "mishmish-mm-fr-008.contact.png",
@@ -51,10 +51,10 @@
       "duration_s": 2.4,
       "text": "Tes alertes à\nl'heure de la prière",
       "crop": [
-        0.06,
-        0.36,
-        0.94,
-        0.96
+        0.195,
+        0.385,
+        0.797,
+        0.85
       ],
       "caption_band": "bottom",
       "caption_px": 88,
@@ -114,9 +114,9 @@
       "duration_s": 2.0,
       "text": "Avec un petit chat\nà tes côtés",
       "crop": [
-        0.1,
+        0.215,
         0.55,
-        0.9,
+        0.795,
         0.815
       ],
       "caption_band": "bottom",

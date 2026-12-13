@@ -5,11 +5,11 @@
   "lang": "ar",
   "format": "F3 story carousel",
   "storyboard": "content/mishmish/mm-ar-r8-f3-ramadan-8weeks-001/storyboard3.json",
-  "storyboard_sha256": "d06a0ccb0b5368ced0f9e3275e5cf78013235e68c2ce18402c295ac4fde41b05",
+  "storyboard_sha256": "97de6323839a1dd52e32f65725ff3f3f10cc0eae784fbe0ede9d6ecbfc8e4f14",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-13T05:33:56Z",
-  "rendered_from_branch": "operator/content-render-fr-r13-2026-12-12",
+  "rendered_at_utc": "2026-12-13T09:50:35Z",
+  "rendered_from_branch": "operator/content-render-fr-r13w2-2026-12-13",
   "assets": [
     {
       "name": "ramadan_lantern_tea",
@@ -72,16 +72,16 @@
       "duration_s": null
     },
     {
-      "name": "app_insights_ar",
+      "name": "app_times_ar",
       "type": "image",
       "source": "app",
       "title": "",
       "author": "",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cd/7d/d3/cd7dd33e-6bb8-0aa9-3bc7-f720c69dd86b/MM-baseline-ar-iphone-06-insights.png/1290x2796bb.jpg",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/36/87/82/3687829c-573e-473e-b407-1eaafa1f1d59/MM-baseline-ar-iphone-01-prayer-times.png/1290x2796bb.jpg",
       "page_url": "https://apps.apple.com/sa/app/id6788795610",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "337822d61961066fe50435146402435d3bc082cde56185f3cad734c83e7ca89c",
+      "sha256": "0ef86b9a59b19108534ba34249ae16d14b65cd7b23aca1c7ff2191acebf46ba0",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -175,7 +175,8 @@
         "lines": [
           "ابدأ الاستعداد من هذا الأسبوع"
         ]
-      }
+      },
+      "band": "solid"
     },
     {
       "slide": "slide-02.jpg",
@@ -200,7 +201,8 @@
         "lines": [
           "احفظ المنشور وارجع إليه"
         ]
-      }
+      },
+      "band": "solid"
     },
     {
       "slide": "slide-03.jpg",
@@ -225,7 +227,8 @@
         "lines": [
           "ولو مرة إضافية كل أسبوع"
         ]
-      }
+      },
+      "band": "solid"
     },
     {
       "slide": "slide-04.jpg",
@@ -245,52 +248,48 @@
         "٢. صفحة من القرآن",
         "كل يوم"
       ],
-      "sub_layout": null
+      "sub_layout": null,
+      "band": "solid"
     },
     {
       "slide": "slide-05.jpg",
       "asset": "app_adhkar_ar",
       "at_s": 0.0,
       "crop": [
-        0.1,
-        0.27,
-        0.9,
-        0.98
+        0.356,
+        0.738,
+        0.6,
+        0.938
       ],
       "caption_style": "band",
-      "text": "٣. أذكار الصباح والمساء",
-      "sub": "مع عدّاد للتسبيح",
-      "px": 96,
-      "lines": [
-        "٣. أذكار الصباح",
-        "والمساء"
-      ],
-      "sub_layout": {
-        "px": 56,
-        "lines": [
-          "مع عدّاد للتسبيح"
-        ]
-      }
-    },
-    {
-      "slide": "slide-06.jpg",
-      "asset": "app_insights_ar",
-      "at_s": 0.0,
-      "crop": [
-        0.19,
-        0.35,
-        0.807,
-        0.855
-      ],
-      "caption_style": "band",
-      "text": "٤. سجّل صلواتك وراجع أيامك",
+      "text": "٣. أذكار مع عدّاد",
       "sub": "",
       "px": 96,
       "lines": [
-        "٤. سجّل صلواتك",
-        "وراجع أيامك"
+        "٣. أذكار مع عدّاد"
       ],
-      "sub_layout": null
+      "sub_layout": null,
+      "band": "solid"
+    },
+    {
+      "slide": "slide-06.jpg",
+      "asset": "app_times_ar",
+      "at_s": 0.0,
+      "crop": [
+        0.444,
+        0.487,
+        0.81,
+        0.787
+      ],
+      "caption_style": "band",
+      "text": "٤. سجّل صلواتك",
+      "sub": "",
+      "px": 96,
+      "lines": [
+        "٤. سجّل صلواتك"
+      ],
+      "sub_layout": null,
+      "band": "solid"
     },
     {
       "slide": "slide-07.jpg",
@@ -314,7 +313,8 @@
         "lines": [
           "تمرين صغير على السحور"
         ]
-      }
+      },
+      "band": "solid"
     },
     {
       "slide": "slide-08.jpg",
@@ -334,17 +334,18 @@
         "٦. جرّب صيام الإثنين",
         "أو الخميس"
       ],
-      "sub_layout": null
+      "sub_layout": null,
+      "band": "solid"
     },
     {
       "slide": "slide-09.jpg",
       "asset": "app_focus_ar",
       "at_s": 0.0,
       "crop": [
-        0.215,
-        0.46,
-        0.795,
-        0.94
+        0.39,
+        0.43,
+        0.597,
+        0.6
       ],
       "caption_style": "band",
       "text": "٧. أبعد الهاتف وقت الصلاة",
@@ -360,7 +361,8 @@
           "شاشة هادئة وقفل للتطبيقات على",
           "الأجهزة المدعومة"
         ]
-      }
+      },
+      "band": "solid"
     },
     {
       "slide": "slide-10.jpg",
@@ -386,7 +388,8 @@
           "مشمش برو اشتراك يتجدد تلقائيًا.",
           "آب ستور وجوجل بلاي"
         ]
-      }
+      },
+      "band": "solid"
     }
   ],
   "fonts": [

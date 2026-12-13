@@ -5,11 +5,11 @@
   "lang": "ar",
   "format": "F3 10-slide story/list",
   "storyboard": "content/mishmish/mm-ar-r6-f3-workday-7ideas-001/storyboard3.json",
-  "storyboard_sha256": "f9eeb9dabae8c4203ee829f46ca152da5b2c43a8c49053d2d242fa108e5c30f4",
+  "storyboard_sha256": "73742b1e76d2a73470f2e95558cb7316e0873d59bf5d2b7706a0062606aa741b",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-13T05:33:23Z",
-  "rendered_from_branch": "operator/content-render-fr-r13-2026-12-12",
+  "rendered_at_utc": "2026-12-13T09:50:28Z",
+  "rendered_from_branch": "operator/content-render-fr-r13w2-2026-12-13",
   "assets": [
     {
       "name": "office_meeting_room",
@@ -42,16 +42,16 @@
       "duration_s": null
     },
     {
-      "name": "app_insights_ar",
+      "name": "app_times_ar",
       "type": "image",
       "source": "app",
       "title": "",
       "author": "",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cd/7d/d3/cd7dd33e-6bb8-0aa9-3bc7-f720c69dd86b/MM-baseline-ar-iphone-06-insights.png/1290x2796bb.jpg",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/36/87/82/3687829c-573e-473e-b407-1eaafa1f1d59/MM-baseline-ar-iphone-01-prayer-times.png/1290x2796bb.jpg",
       "page_url": "https://apps.apple.com/sa/app/id6788795610",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "337822d61961066fe50435146402435d3bc082cde56185f3cad734c83e7ca89c",
+      "sha256": "0ef86b9a59b19108534ba34249ae16d14b65cd7b23aca1c7ff2191acebf46ba0",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -99,10 +99,11 @@
       "play": "https://play.google.com/store/apps/details?id=com.sahar.app&utm_source=instagram&utm_medium=social&utm_campaign=mm-ar-r6-f3-workday-7ideas-001"
     },
     "slot_utc": {
-      "tiktok_photo": "2026-12-12T10:30:00Z",
-      "instagram_carousel": "2026-12-12T11:00:00Z",
-      "fallback": "2026-12-14 same times",
-      "gate": "only after the re-render and a new pre-posting score >= 8/10"
+      "tiktok_photo": "2026-12-22T10:30:00Z",
+      "instagram_carousel": "2026-12-22T11:00:00Z",
+      "fallback": "2026-12-23 same times",
+      "gate": "only after the re-render and a new pre-posting score >= 8/10",
+      "_slot_note": "wave2 13 Dec: the 12 Dec slot and the 14 Dec fallback are past or unreachable (re-render and re-review after 14 Dec), so moved to Tue 22 Dec, a free 10:30Z slot after the French r12/r13 line (16-21 Dec). Copy is not date-bound ('احفظ القائمة ليوم الإثنين' still works)."
     }
   },
   "variant": "story",
@@ -130,7 +131,8 @@
         "lines": [
           "الظهر والعصر في وقت الدوام"
         ]
-      }
+      },
+      "band": "solid"
     },
     {
       "slide": "slide-02.jpg",
@@ -150,7 +152,8 @@
         "١. راجع مواقيت",
         "الصلاة قبل الدوام"
       ],
-      "sub_layout": null
+      "sub_layout": null,
+      "band": "solid"
     },
     {
       "slide": "slide-03.jpg",
@@ -170,7 +173,8 @@
         "٢. استراحة للصلاة",
         "في جدول العمل"
       ],
-      "sub_layout": null
+      "sub_layout": null,
+      "band": "solid"
     },
     {
       "slide": "slide-04.jpg",
@@ -190,7 +194,8 @@
         "٣. سجادة خفيفة",
         "تُطوى في الحقيبة"
       ],
-      "sub_layout": null
+      "sub_layout": null,
+      "band": "solid"
     },
     {
       "slide": "slide-05.jpg",
@@ -215,7 +220,8 @@
         "lines": [
           "غرفة اجتماعات فارغة تكفي أحيانًا"
         ]
-      }
+      },
+      "band": "solid"
     },
     {
       "slide": "slide-06.jpg",
@@ -234,7 +240,8 @@
       "lines": [
         "٥. ضع الهاتف جانبًا"
       ],
-      "sub_layout": null
+      "sub_layout": null,
+      "band": "solid"
     },
     {
       "slide": "slide-07.jpg",
@@ -255,32 +262,28 @@
         "المغرب قبل مغادرة",
         "العمل"
       ],
-      "sub_layout": null
+      "sub_layout": null,
+      "band": "solid"
     },
     {
       "slide": "slide-08.jpg",
-      "asset": "app_insights_ar",
+      "asset": "app_times_ar",
       "at_s": 0.0,
       "crop": [
-        0.1,
-        0.27,
-        0.9,
-        0.98
+        0.444,
+        0.487,
+        0.81,
+        0.787
       ],
       "caption_style": "band",
-      "text": "٧. سجّل صلاتك بعدها",
-      "sub": "وراجع أيامك في التقويم",
+      "text": "٧. سجّل صلاتك",
+      "sub": "",
       "px": 96,
       "lines": [
-        "٧. سجّل صلاتك",
-        "بعدها"
+        "٧. سجّل صلاتك"
       ],
-      "sub_layout": {
-        "px": 56,
-        "lines": [
-          "وراجع أيامك في التقويم"
-        ]
-      }
+      "sub_layout": null,
+      "band": "solid"
     },
     {
       "slide": "slide-09.jpg",
@@ -305,17 +308,18 @@
         "lines": [
           "احفظ القائمة ليوم الإثنين"
         ]
-      }
+      },
+      "band": "solid"
     },
     {
       "slide": "slide-10.jpg",
       "asset": "app_companion_ar",
       "at_s": 0.0,
       "crop": [
-        0.1,
-        0.27,
-        0.9,
-        0.98
+        0.228,
+        0.385,
+        0.772,
+        0.83
       ],
       "caption_style": "band",
       "text": "مشمش للصلاة والأذكار",
@@ -331,7 +335,8 @@
           "مشمش برو اشتراك يتجدد تلقائيًا.",
           "آب ستور وجوجل بلاي"
         ]
-      }
+      },
+      "band": "solid"
     }
   ],
   "fonts": [

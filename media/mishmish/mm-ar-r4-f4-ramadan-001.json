@@ -5,11 +5,11 @@
   "lang": "ar-SA",
   "format": "F4",
   "storyboard": "content/mishmish/mm-ar-r4-f4-ramadan-001/storyboard3.json",
-  "storyboard_sha256": "e0acf8768339247878a7d79f1de48f4d4f56b2c84f21e16478845dc4b099f50c",
+  "storyboard_sha256": "4aa39d7f5cf8d449123a6f891c7b765c3ba6f7910000e3e9a3ed814ebf1c0aba",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-13T05:32:47Z",
-  "rendered_from_branch": "operator/content-render-fr-r13-2026-12-12",
+  "rendered_at_utc": "2026-12-13T09:50:05Z",
+  "rendered_from_branch": "operator/content-render-fr-r13w2-2026-12-13",
   "assets": [
     {
       "name": "minaret_night",
@@ -27,16 +27,16 @@
       "duration_s": 16.0
     },
     {
-      "name": "app_insights_ar",
+      "name": "app_times_ar",
       "type": "image",
       "source": "app",
       "title": "",
       "author": "",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cd/7d/d3/cd7dd33e-6bb8-0aa9-3bc7-f720c69dd86b/MM-baseline-ar-iphone-06-insights.png/1290x2796bb.jpg",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/36/87/82/3687829c-573e-473e-b407-1eaafa1f1d59/MM-baseline-ar-iphone-01-prayer-times.png/1290x2796bb.jpg",
       "page_url": "https://apps.apple.com/sa/app/id6788795610",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "337822d61961066fe50435146402435d3bc082cde56185f3cad734c83e7ca89c",
+      "sha256": "0ef86b9a59b19108534ba34249ae16d14b65cd7b23aca1c7ff2191acebf46ba0",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -91,7 +91,7 @@
     "duration_s": 13.0,
     "video_codec": "h264",
     "audio_codec": "aac",
-    "size_bytes": 4314853,
+    "size_bytes": 2722757,
     "crf": 20,
     "integrated_lufs": -13.7
   },
@@ -121,6 +121,7 @@
       ],
       "push_in": 0.06,
       "caption_style": "outline",
+      "band": "solid",
       "captions": [
         {
           "text": "رمضان بعد شهرين تقريبًا",
@@ -147,27 +148,27 @@
       ]
     },
     {
-      "asset": "app_insights_ar",
+      "asset": "app_times_ar",
       "duration_s": 3.0,
       "start_s": 0.0,
       "crop": [
-        0.1,
-        0.27,
-        0.9,
-        0.98
+        0.444,
+        0.487,
+        0.81,
+        0.787
       ],
-      "push_in": 0.03,
+      "push_in": 0.0,
       "caption_style": "band",
+      "band": "solid",
       "captions": [
         {
-          "text": "سجّل صلواتك وراجع تقويمك",
+          "text": "سجّل صلواتك",
           "at": 0.0,
           "until": 3.0,
           "pop": "none",
           "px": 92,
           "lines": [
-            "سجّل صلواتك وراجع",
-            "تقويمك"
+            "سجّل صلواتك"
           ]
         }
       ]
@@ -177,13 +178,14 @@
       "duration_s": 2.8,
       "start_s": 0.0,
       "crop": [
-        0.1,
-        0.27,
-        0.9,
-        0.98
+        0.356,
+        0.738,
+        0.6,
+        0.938
       ],
-      "push_in": 0.05,
+      "push_in": 0.0,
       "caption_style": "band",
+      "band": "solid",
       "captions": [
         {
           "text": "وأذكار مختارة مع عدّاد للتكرار",
@@ -203,13 +205,14 @@
       "duration_s": 2.2,
       "start_s": 0.0,
       "crop": [
-        0.1,
-        0.27,
-        0.9,
-        0.98
+        0.246,
+        0.398,
+        0.766,
+        0.823
       ],
       "push_in": 0.04,
       "caption_style": "band",
+      "band": "solid",
       "captions": [
         {
           "text": "ورفيق صغير يؤنسك",

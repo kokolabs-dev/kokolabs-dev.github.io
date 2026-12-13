@@ -3,10 +3,10 @@
   "id": "mm-fr-007",
   "lang": "fr",
   "storyboard": "content/mishmish/mm-fr-007/storyboard.json",
-  "storyboard_sha256": "80ae3a46b8f69b9af82ab924b92c04d405265d35e65fa51d1645fdf71554b20c",
+  "storyboard_sha256": "9a71251f8e8998bc2cc89a48f40171db3b51441b9a8992214e370348803b4270",
   "renderer_version": "2",
-  "rendered_at_utc": "2026-12-13T05:30:52Z",
-  "rendered_from_branch": "operator/content-render-fr-r13-2026-12-12",
+  "rendered_at_utc": "2026-12-13T09:48:58Z",
+  "rendered_from_branch": "operator/content-render-fr-r13w2-2026-12-13",
   "font": "NotoSans-Bold.ttf",
   "output": {
     "width": 1080,
@@ -14,7 +14,7 @@
     "fps": 30,
     "duration_s": 13.8,
     "video_codec": "h264",
-    "size_bytes": 790407,
+    "size_bytes": 786050,
     "crf": 21,
     "poster_bytes": 109379
   },
@@ -93,10 +93,10 @@
       "duration_s": 2.2,
       "text": "Ajoute une pratique\npersonnelle",
       "crop": [
-        0.2,
-        0.516,
-        0.8,
-        0.653
+        0.178,
+        0.508,
+        0.81,
+        0.648
       ],
       "caption_band": "bottom",
       "caption_px": 80,

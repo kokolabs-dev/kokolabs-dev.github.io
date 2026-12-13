@@ -5,25 +5,25 @@
   "id": "am-fr-m-002-moins-1-ou-moins-5",
   "lang": "fr-BE",
   "format": "S-c16-mistakes text-over-footage",
-  "notes": "Trap in learners' words: expat.com Belgium forum, thread 881880 « Preparing for the driving license exams in Belgium », user rajpnr (~2019-2020): « you will never know if the questions is of -5 or -1 during the exam. » and WenDasnois (~Oct 2026): « Watch serious mistakes (−5). » (page read 2026-12-13). The hook renders the first one in French, in the learner's voice, without claiming it is an official rule. Rules: be.brussels (serious = 3rd/4th degree, -5, speeding questions); red light art. 61.1, 1° + AR 2005 art. 3, 36° (bank c16-fr-027); no entry C1 art. 68 + AR 2005 art. 3, 39° (bank c16-fr-029). Commit as storyboard3.json.",
+  "notes": "Trap in learners' words: expat.com Belgium forum, thread 881880 « Preparing for the driving license exams in Belgium », user rajpnr (~2019-2020): « you will never know if the questions is of -5 or -1 during the exam. » and WenDasnois (~Oct 2026): « Watch serious mistakes (−5). » (page read 2026-12-13). The hook renders the first one in French, in the learner's voice, without claiming it is an official rule. Rules: be.brussels (serious = 3rd/4th degree, -5, exam questions on the maximum speed also -5); red light art. 61.1, 1° + AR 2005 art. 3, 36° (bank c16-fr-027); no entry C1 art. 68 + AR 2005 art. 3, 39° (bank c16-fr-029). r1c (2026-12-13): every shot reframed so the red lamp sits below the caption band (see the asset notes). Commit as storyboard3.json.",
   "assets": {
     "fogred": {
       "type": "image",
       "source": "pexels",
-      "url": "https://images.pexels.com/photos/10711773/pexels-photo-10711773.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "url": "https://images.pexels.com/photos/10711773/pexels-photo-10711773.jpeg?auto=compress&cs=tinysrgb&w=2400",
       "page_url": "https://www.pexels.com/photo/photo-of-a-traffic-light-10711773/",
       "licence_url": "https://www.pexels.com/license/",
       "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
       "title": "Photo of a Traffic Light (red light in a foggy night)",
       "author": "Yusuf Eser (https://www.pexels.com/@yusufensareser/)",
-      "notes": "Portrait 3744x5616. Page read 2026-12-13: no AI label; only the red light is described. Not looked at by eye in this session."
+      "notes": "Portrait 3744x5616. Page read 2026-12-13: no AI label. Looked at by eye 2026-12-13 (800 px preview): one traffic light on a pole in fog, red lamp lit, a blank diamond sign below it, street lamps far right, dashed lane lines at the bottom; no people, plates or logos. Red disc at x 0.55-0.65, y 0.24-0.32 of the photo; the light housing runs down to y 0.53. Captions occupy roughly y 0.17-0.32 of the frame, so every shot crops from y 0 to y 0.48-0.55. That puts the red disc at 43-66 % of the frame height, below the captions. Fetched at w=2400 (was 1600) because the tighter crops upscale about 1.7x."
     }
   },
   "shots": [
     {
       "asset": "fogred",
       "duration": 3.8,
-      "crop": [0, 0, 1, 1],
+      "crop": [0.2, 0.0, 1.0, 0.55],
       "push_in": 0.05,
       "caption_style": "outline",
       "captions": [
@@ -34,34 +34,34 @@
     {
       "asset": "fogred",
       "duration": 2.8,
-      "crop": [0.05, 0.05, 0.95, 0.9],
+      "crop": [0.25, 0.0, 0.95, 0.5],
       "push_in": 0.03,
       "caption_style": "outline",
-      "captions": [{"text": "Infraction du 3e ou 4e degré : −5.", "at": 0.0}]
+      "captions": [{"text": "3e ou 4e degré :\n−5.", "at": 0.0}]
     },
     {
       "asset": "fogred",
       "duration": 2.6,
-      "crop": [0.1, 0.05, 0.9, 0.85],
+      "crop": [0.2, 0.0, 1.0, 0.52],
       "push_in": 0.03,
       "caption_style": "outline",
-      "captions": [{"text": "Vitesse maximale dépassée : −5 aussi.", "at": 0.0}]
+      "captions": [{"text": "Questions sur la\nvitesse max : −5.", "at": 0.0}]
     },
     {
       "asset": "fogred",
       "duration": 3.6,
-      "crop": [0.15, 0.1, 0.85, 0.85],
+      "crop": [0.3, 0.0, 0.9, 0.48],
       "push_in": 0.04,
       "caption_style": "outline",
       "captions": [
         {"text": "Feu rouge à 3 h, carrefour vide ?", "at": 0.0, "until": 1.8},
-        {"text": "Tu attends. Art. 61.1, 1°", "at": 1.8}
+        {"text": "Tu attends.\nArt. 61.1, 1°", "at": 1.8}
       ]
     },
     {
       "asset": "fogred",
       "duration": 3.6,
-      "crop": [0.1, 0.05, 0.9, 0.85],
+      "crop": [0.25, 0.0, 0.95, 0.5],
       "push_in": 0.03,
       "caption_style": "outline",
       "captions": [
@@ -72,7 +72,7 @@
     {
       "asset": "fogred",
       "duration": 2.6,
-      "crop": [0, 0, 1, 1],
+      "crop": [0.2, 0.0, 1.0, 0.55],
       "push_in": 0.02,
       "caption_style": "outline",
       "captions": [{"text": "Deux comme ça, et c'est raté.", "at": 0.0}]

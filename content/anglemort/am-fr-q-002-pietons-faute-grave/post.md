@@ -22,11 +22,11 @@ Angle Mort arrive bientôt sur l'App Store. 12,99 €, une seule fois. Pas d'abo
 |---|---|
 | 1 (hook) | La voiture devant toi ralentit. / Passage pour piétons, sans feux. / Tu peux la dépasser ? |
 | 2 | A. Non. |
-| 3 | B. Oui, si aucun piéton n'est visible. |
-| 4 | C. Oui, sans franchir de ligne continue. |
+| 3 | B. Oui, si personne en vue. |
+| 4 | C. Oui, sans ligne continue. |
 | 5 | Tu réponds quoi ? 3 secondes. |
-| 6 | Réponse A : non, tu restes derrière. / Il freine peut-être pour un piéton caché. / Code de la route, art. 17.2, 5° |
-| 7 | Infraction du 3e degré : −5 à l'examen. |
+| 6 | Réponse A : non, tu restes derrière. / Un piéton est peut-être caché. / Code de la route, art. 17.2, 5° |
+| 7 | 3e degré : −5 à l'examen. |
 | End card | Angle Mort · Bientôt sur l'App Store. 12,99 €, une seule fois. Pas d'abonnement. |
 
 ## Hook variants

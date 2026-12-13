@@ -16,14 +16,14 @@
       "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
       "title": "Crosswalk with Bold White Lines on Asphalt",
       "author": "Richard REVEL (https://www.pexels.com/@hermaion)",
-      "notes": "Portrait 3789x5684. Page read 2026-12-13: no AI label; only a crosswalk on dark asphalt is described. Not looked at by eye in this session."
+      "notes": "Portrait 3789x5684. Page read 2026-12-13: no AI label; only a crosswalk on dark asphalt is described. Looked at by eye 2026-12-13 (800 px preview): two parked cars at the top edge (a dark Mini with a readable French plate at about y 0.05, a red car at the top right) end at about y 0.09 of the photo; the rest is crosswalk stripes on asphalt, with no people. r1c: every shot now starts at y >= 0.15, so the cars and the plate are out of frame (push-ins zoom from the centre and only crop further)."
     }
   },
   "shots": [
     {
       "asset": "crosswalk",
       "duration": 4.5,
-      "crop": [0, 0, 1, 1],
+      "crop": [0.0, 0.15, 1.0, 1.0],
       "push_in": 0.05,
       "caption_style": "outline",
       "captions": [
@@ -35,7 +35,7 @@
     {
       "asset": "crosswalk",
       "duration": 2.0,
-      "crop": [0.0, 0.1, 0.8, 0.9],
+      "crop": [0.0, 0.15, 0.8, 0.95],
       "push_in": 0.02,
       "caption_style": "outline",
       "captions": [{"text": "A. Non.", "at": 0.0}]
@@ -43,23 +43,23 @@
     {
       "asset": "crosswalk",
       "duration": 2.4,
-      "crop": [0.1, 0.1, 0.9, 0.9],
+      "crop": [0.1, 0.15, 0.9, 0.95],
       "push_in": 0.02,
       "caption_style": "outline",
-      "captions": [{"text": "B. Oui, si aucun piéton n'est visible.", "at": 0.0}]
+      "captions": [{"text": "B. Oui, si\npersonne en vue.", "at": 0.0}]
     },
     {
       "asset": "crosswalk",
       "duration": 2.4,
-      "crop": [0.2, 0.1, 1.0, 0.9],
+      "crop": [0.2, 0.15, 1.0, 0.95],
       "push_in": 0.02,
       "caption_style": "outline",
-      "captions": [{"text": "C. Oui, sans franchir de ligne continue.", "at": 0.0}]
+      "captions": [{"text": "C. Oui, sans\nligne continue.", "at": 0.0}]
     },
     {
       "asset": "crosswalk",
       "duration": 2.0,
-      "crop": [0, 0, 1, 1],
+      "crop": [0.0, 0.15, 1.0, 1.0],
       "push_in": 0.0,
       "caption_style": "outline",
       "captions": [{"text": "Tu réponds quoi ? 3 secondes.", "at": 0.0}]
@@ -72,7 +72,7 @@
       "caption_style": "outline",
       "captions": [
         {"text": "Réponse A : non, tu restes derrière.", "at": 0.0, "until": 2.0},
-        {"text": "Il freine peut-être pour un piéton caché.", "at": 2.0, "until": 4.2},
+        {"text": "Un piéton est\npeut-être caché.", "at": 2.0, "until": 4.2},
         {"text": "Code de la route, art. 17.2, 5°", "at": 4.2, "until": 6.0}
       ]
     },
@@ -82,7 +82,7 @@
       "crop": [0.1, 0.2, 0.9, 1.0],
       "push_in": 0.03,
       "caption_style": "outline",
-      "captions": [{"text": "Infraction du 3e degré : −5 à l'examen.", "at": 0.0}]
+      "captions": [{"text": "3e degré : −5\nà l'examen.", "at": 0.0}]
     }
   ],
   "end_card": {

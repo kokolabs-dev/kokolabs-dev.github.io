@@ -26,7 +26,7 @@
       "crop": [0, 0, 1, 1],
       "push_in": 0.05,
       "caption_style": "outline",
-      "captions": [{"text": "50 questions. Il t'en faut combien ?", "at": 0.0}]
+      "captions": [{"text": "50 questions.\nLe minimum ?", "at": 0.0}]
     },
     {
       "asset": "windshield",
@@ -42,7 +42,7 @@
       "crop": [0.1, 0.0, 0.9, 0.8],
       "push_in": 0.03,
       "caption_style": "outline",
-      "captions": [{"text": "Une erreur : −1 point.", "at": 0.0}]
+      "captions": [{"text": "Une erreur :\n−1 point.", "at": 0.0}]
     },
     {
       "asset": "windshield",
@@ -59,7 +59,7 @@
       "push_in": 0.04,
       "caption_style": "outline",
       "captions": [
-        {"text": "Deux fautes graves : 40 au mieux.", "at": 0.0, "until": 2.0},
+        {"text": "2 fautes graves :\n40/50 max.", "at": 0.0, "until": 2.0},
         {"text": "Donc c'est raté.", "at": 2.0}
       ]
     },
@@ -81,7 +81,7 @@
       "crop": [0, 0, 1, 1],
       "push_in": 0.02,
       "caption_style": "outline",
-      "captions": [{"text": "Sources : be.brussels, Wallonie, vlaanderen.be", "at": 0.0}]
+      "captions": [{"text": "Sources dans\nla légende.", "at": 0.0}]
     }
   ],
   "end_card": {
@@ -110,7 +110,7 @@
     "ai_media": false
   },
   "_hooks": [
-    "H1 (used): 50 questions. Il t'en faut combien ?",
+    "H1 (used): 50 questions. / Le minimum ? (r1c; was « 50 questions. Il t'en faut combien ? », 3 lines at 92 px)",
     "H2: Deux erreurs, et c'est raté. Lesquelles ?",
     "H3: Une faute grave, et plus que 4 erreurs."
   ]

@@ -22,11 +22,11 @@ Angle Mort arrive bientôt sur l'App Store. Son examen blanc suit le temps de ta
 | Shot | Text |
 |---|---|
 | 1 (hook) | Tu as 15 secondes. Ou 20. / Ça dépend de ta Région. |
-| 2 | Bruxelles : 15 secondes par question. |
-| 3 | Flandre : 15 secondes, après la lecture. |
-| 4 | Wallonie : 20 secondes. / Depuis le 19 novembre 2026. |
+| 2 | Bruxelles : 15 s par question. |
+| 3 | Flandre : 15 s, après lecture. |
+| 4 | Wallonie : 20 secondes. / Depuis le 19/11/2026. |
 | 5 | En Wallonie, un corrigé à la fin. / Et tu vas jusqu'au bout. |
-| 6 | Partout : 50 questions, 41 pour réussir. |
+| 6 | Partout : 41/50 pour réussir. |
 | End card | Angle Mort · Bientôt sur l'App Store. 12,99 €, une seule fois. Pas d'abonnement. |
 
 ## Hook variants

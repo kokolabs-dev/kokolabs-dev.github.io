@@ -23,18 +23,18 @@ Angle Mort arrive bientôt sur l'App Store. 12,99 €, une seule fois. Pas d'abo
 
 | Shot | Text |
 |---|---|
-| 1 (hook) | 50 questions. Il t'en faut combien ? |
+| 1 (hook) | 50 questions. Le minimum ? |
 | 2 | 41 sur 50 pour réussir. |
 | 3 | Une erreur : −1 point. |
 | 4 | Une faute grave : −5 points. |
-| 5 | Deux fautes graves : 40 au mieux. / Donc c'est raté. |
+| 5 | 2 fautes graves : 40/50 max. / Donc c'est raté. |
 | 6 | Grave = infraction du 3e ou 4e degré. / Ex. : feu rouge, sens interdit. / Et les questions de vitesse maximale. |
-| 7 | Sources : be.brussels, Wallonie, vlaanderen.be |
+| 7 | Sources dans la légende. |
 | End card | Angle Mort · Bientôt sur l'App Store. 12,99 €, une seule fois. Pas d'abonnement. |
 
 ## Hook variants
 
-1. **H1 (in the storyboard):** « 50 questions. Il t'en faut combien ? »
+1. **H1 (in the storyboard):** « 50 questions. Le minimum ? » (r1c, 13 Dec: the earlier « 50 questions. Il t'en faut combien ? » wrapped to 3 lines on screen)
 2. **H2:** « Deux erreurs, et c'est raté. Lesquelles ? »
 3. **H3:** « Une faute grave, et plus que 4 erreurs. » (50 − 5 = 45, and 4 more ordinary errors leave 41.)
 

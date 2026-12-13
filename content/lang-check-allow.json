@@ -16,6 +16,11 @@
     {"match": "بلاي", "lang": "ar", "file": "content/mishmish/mm-ar-r10-*/**", "reason": "\"Play\" transliterated, as in the Arabic store name Google Play (جوجل بلاي); added 12 Dec 2026 for the r10 storyboards."},
     {"match": "لا ينتظر", "lang": "ar", "file": "content/mishmish/mm-ar-r10-f1-dhuhr-lunch-001/**", "reason": "'والظهر لا ينتظر': لا النافية + present indicative, a grammatical statement; the flagged rule targets لا الناهية (prohibition, which takes the jussive)."},
     {"match": "واحد منهم", "lang": "ar", "file": "content/mishmish/mm-ar-r10-f3-which-cat-001/**", "reason": "'واحد منهم فقط يشبهك': indefinite subject specified by منهم, grammatical as a nominal-sentence subject."},
-    {"match": "زوزو", "lang": "ar", "file": "content/mishmish/mm-ar-r10-f3-which-cat-001/**", "reason": "Name of a MishMish companion cat, printed under the cat in the app (store screenshot 07-friends)."}
+    {"match": "زوزو", "lang": "ar", "file": "content/mishmish/mm-ar-r10-f3-which-cat-001/**", "reason": "Name of a MishMish companion cat, printed under the cat in the app (store screenshot 07-friends)."},
+    {"match": "برو", "lang": "ar", "file": "content/mishmish/mm-ar-r8-*/**", "reason": "Transliteration of the subscription name Pro (اشتراك برو), as in the MishMish Arabic store listing; added 13 Dec 2026 for the r8 storyboards."},
+    {"match": "وجوجل", "lang": "ar", "file": "content/mishmish/mm-ar-r8-*/**", "reason": "\"and Google\" (و + جوجل) in the store line 'آب ستور وجوجل بلاي'; added 13 Dec 2026 for the r8 storyboards."},
+    {"match": "بلاي", "lang": "ar", "file": "content/mishmish/mm-ar-r8-*/**", "reason": "\"Play\" transliterated, as in the Arabic store name Google Play (جوجل بلاي); added 13 Dec 2026 for the r8 storyboards."},
+    {"match": "اكتبوه", "lang": "ar", "file": "content/mishmish/mm-ar-r8-f4-fajr-winter-001/**", "reason": "'اكتبوه في التعليقات': plural imperative اكتبوا + attached pronoun ه; the alif after the plural waw drops before a pronoun suffix, so this spelling is correct."},
+    {"match": "مشمش على", "lang": "ar", "file": "content/mishmish/mm-ar-r8-*/**", "reason": "'مشمش على آب ستور وجوجل بلاي': brand name مشمش (MishMish) as subject + على; the hit treats the brand name as an ordinary word."}
   ]
 }

@@ -16,15 +16,15 @@
   ],
   "not_posted_on": {"instagram": "carousels got 1-7 views there (readout 11 Dec); if it is ever reused on IG, only on @mishmishprayer, never @mishmishapp", "youtube_shorts": "n/a (photo carousel)"},
   "fallback_utc": "Sun 20 Dec 2026 19:30",
-  "caption": "أيّ قطّ يشبهك؟ أنا أقرب إلى زوزو قبل الفجر.\nاكتب اسم قطّك في التعليقات، والقطّ الأكثر اختيارًا يأخذ الجزء الثاني.\nفي مشمش تختار رفيقًا يرافق صلواتك وعاداتك اليومية. بعض الميزات ضمن اشتراك برو.",
+  "caption": "أيّ قطّ يشبهك؟ أنا أقرب إلى زوزو قبل الفجر.\nاكتب اسم قطّك في التعليقات، والقطّ الأكثر اختيارًا يأخذ الجزء الثاني.\nفي مشمش تختار رفيقًا يرافق صلواتك وعاداتك اليومية. يتطلّب استخدام مشمش اشتراك برو يتجدّد تلقائيًا.",
   "hashtags": ["#مشمش", "#قطط", "#أي_واحد_أنت", "#مسلم", "#muslimtiktok"],
   "sound": "TikTok photo mode needs a sound: use the Pixabay 'Vocal Mmms' bed if Zernio accepts an uploaded track; otherwise no library sound (owner rule)",
   "truth_check": {
     "names": "the 8 names are those printed on store screenshot 07 (author); slide-to-cat match is review check 4",
     "traits": "playful character lines, not features or user results",
     "companion_choice": "real feature (screenshot 07 subtitle «اختر رفيقًا لممارساتك اليومية»)",
-    "pro": "slide 10 sub «بعض الميزات ضمن اشتراك برو»; caption ends with the same line",
-    "paywall": "OPEN: same as mm-ar-r10-f1-dhuhr-lunch-001: «بعض الميزات» is only true if the live build on both stores has the soft paywall (1.0.20, HARD_PAYWALL_OVERRIDE=false); otherwise switch to «باشتراك برو» wording before posting.",
+    "pro": "slide 10 sub «مشمش باشتراك برو على آب ستور وجوجل بلاي»; caption ends «يتطلّب استخدام مشمش اشتراك برو يتجدّد تلقائيًا.» (13 Dec review fix)",
+    "paywall": "CLOSED 13 Dec: KNOWN_ISSUES rule says the subscription is required for new users on live 1.0.20, so the «بعض الميزات» wording was replaced with the required-Pro wording.",
     "brand_voice": "«أنا أقرب إلى زوزو قبل الفجر» is the brand speaking in first person, not a user or testimonial (flagged to ChatGPT)",
     "free": "no free / مجان anywhere"
   },

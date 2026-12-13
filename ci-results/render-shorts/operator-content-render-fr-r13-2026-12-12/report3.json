@@ -66,8 +66,7 @@
         "media/mishmish/mm-ar-r10-f3-which-cat-001/slide-10.jpg"
       ],
       "poster": "media/mishmish/mm-ar-r10-f3-which-cat-001/slide-01.jpg",
-      "size_bytes": 2623319,
-      "status": "rendered"
+      "status": "unchanged"
     },
     {
       "app": "mishmish",
@@ -176,10 +175,17 @@
       "status": "unchanged"
     },
     {
+      "app": "mishmish",
+      "id": "mm-ar-r6-f4-practice-rain-001",
+      "kind": "video",
       "storyboard": "content/mishmish/mm-ar-r6-f4-practice-rain-001/storyboard3.json",
-      "status": "held",
-      "hold": "prop:mm:fix-render-r13-line-mechanical:2026-12-13: shot 2 (06-insights, caption 'يمكنكم مراجعة صلواتكم في التقويم') cannot pass with a crop. Measured on the live ar 06-insights screenshot: no full-width text-free strip exists between the status bar and the tab bar (largest gaps ~45-55 px of 2576, y ~0.452-0.470 and ~0.494-0.514), while the render3 band needs ~12-21 % of the crop height (y 250-800 of 1920), and BAND_ALPHA 224 (88 %) lets the header or calendar text read through it. Every 9:16 crop that starts below the 'أيامك السبعة الأخيرة / 27 صلاة' header cuts calendar cells at the sides (full card width needs a crop 0.52 of the image tall, and only ~0.36 is left between the card top and the 'تفاصيل الصلوات' line). Unblock with either an opaque band in render3 (BAND_ALPHA 255, a renderer task) or a re-cut on renderer 2 (schema 1: solid band beside the image). Shot 3 and the H items (9:41, bezel, store background) are fixed.",
-      "schema_check": "ok"
+      "contact_sheet": "mishmish-mm-ar-r6-f4-practice-rain-001.contact.png",
+      "video": "media/mishmish/mm-ar-r6-f4-practice-rain-001.mp4",
+      "poster": "media/mishmish/mm-ar-r6-f4-practice-rain-001.jpg",
+      "size_bytes": 3017236,
+      "duration_s": 10.2,
+      "lufs": -13.6,
+      "status": "rendered"
     },
     {
       "app": "mishmish",
@@ -203,10 +209,17 @@
       "status": "unchanged"
     },
     {
+      "app": "mishmish",
+      "id": "mm-ar-r8-f4-fajr-winter-001",
+      "kind": "video",
       "storyboard": "content/mishmish/mm-ar-r8-f4-fajr-winter-001/storyboard3.json",
-      "status": "held",
-      "hold": "prop:mm:fix-render-r13-line-mechanical:2026-12-13: shot 3 (06-insights, caption 'سجّل صلاة الفجر في التقويم') cannot pass with a crop. Measured on the live ar 06-insights screenshot: no full-width text-free strip exists between the status bar and the tab bar (largest gaps ~45-55 px of 2576, y ~0.452-0.470 and ~0.494-0.514), while the render3 band needs ~12-21 % of the crop height, and BAND_ALPHA 224 (88 %) lets the header or calendar text read through it. A crop starting below the 'أيامك السبعة الأخيرة / 27 صلاة مسجّلة' header (y ~0.505) must be 0.52 of the image tall to keep the calendar's full width at 9:16, but only ~0.36 is left above 'تفاصيل الصلوات'; any shorter crop cuts calendar cells at the sides. Shot 2 is fixed. Unblock with an opaque band in render3 (BAND_ALPHA 255, a renderer task) or a re-cut on renderer 2 (schema 1, solid band beside the image).",
-      "schema_check": "ok"
+      "contact_sheet": "mishmish-mm-ar-r8-f4-fajr-winter-001.contact.png",
+      "video": "media/mishmish/mm-ar-r8-f4-fajr-winter-001.mp4",
+      "poster": "media/mishmish/mm-ar-r8-f4-fajr-winter-001.jpg",
+      "size_bytes": 3645426,
+      "duration_s": 13.2,
+      "lufs": -13.7,
+      "status": "rendered"
     },
     {
       "storyboard": "content/mishmish/mm-ar-r9-f1-asr-scroll-001/storyboard3.json",

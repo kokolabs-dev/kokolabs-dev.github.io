@@ -5,11 +5,11 @@
   "lang": "fr-BE",
   "format": "S-c16-quiz photo-quiz video",
   "storyboard": "content/anglemort/am-fr-q-002-pietons-faute-grave/storyboard3.json",
-  "storyboard_sha256": "0721be42a917d596138e6f9a716d6836ba6d11713caaf2cb7d81b3fa2e8ba990",
+  "storyboard_sha256": "c09062a6e7ea5ede2fffb33034fef0c7fa36b3b4ce7a4d65e3658098ee6cc69d",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-13T06:14:25Z",
-  "rendered_from_branch": "operator/content-render-c16-r1b-2026-12-13",
+  "rendered_at_utc": "2026-12-13T07:27:20Z",
+  "rendered_from_branch": "operator/content-render-c16-r1c-2026-12-13",
   "assets": [
     {
       "name": "crosswalk",
@@ -54,7 +54,7 @@
     "duration_s": 24.9,
     "video_codec": "h264",
     "audio_codec": "aac",
-    "size_bytes": 6686166,
+    "size_bytes": 6581505,
     "crf": 20,
     "integrated_lufs": -14.0
   },
@@ -78,7 +78,7 @@
       "start_s": 0.0,
       "crop": [
         0.0,
-        0.0,
+        0.15,
         1.0,
         1.0
       ],
@@ -126,9 +126,9 @@
       "start_s": 0.0,
       "crop": [
         0.0,
-        0.1,
+        0.15,
         0.8,
-        0.9
+        0.95
       ],
       "push_in": 0.02,
       "caption_style": "outline",
@@ -151,23 +151,22 @@
       "start_s": 0.0,
       "crop": [
         0.1,
-        0.1,
+        0.15,
         0.9,
-        0.9
+        0.95
       ],
       "push_in": 0.02,
       "caption_style": "outline",
       "captions": [
         {
-          "text": "B. Oui, si aucun piéton n'est visible.",
+          "text": "B. Oui, si\npersonne en vue.",
           "at": 0.0,
           "until": 2.4,
           "pop": "none",
           "px": 92,
           "lines": [
-            "B. Oui, si aucun",
-            "piéton n'est",
-            "visible."
+            "B. Oui, si",
+            "personne en vue."
           ]
         }
       ]
@@ -178,23 +177,22 @@
       "start_s": 0.0,
       "crop": [
         0.2,
-        0.1,
+        0.15,
         1.0,
-        0.9
+        0.95
       ],
       "push_in": 0.02,
       "caption_style": "outline",
       "captions": [
         {
-          "text": "C. Oui, sans franchir de ligne continue.",
+          "text": "C. Oui, sans\nligne continue.",
           "at": 0.0,
           "until": 2.4,
           "pop": "none",
           "px": 92,
           "lines": [
             "C. Oui, sans",
-            "franchir de ligne",
-            "continue."
+            "ligne continue."
           ]
         }
       ]
@@ -205,7 +203,7 @@
       "start_s": 0.0,
       "crop": [
         0.0,
-        0.0,
+        0.15,
         1.0,
         1.0
       ],
@@ -250,15 +248,14 @@
           ]
         },
         {
-          "text": "Il freine peut-être pour un piéton caché.",
+          "text": "Un piéton est\npeut-être caché.",
           "at": 2.0,
           "until": 4.2,
           "pop": "none",
           "px": 92,
           "lines": [
-            "Il freine peut-être",
-            "pour un piéton",
-            "caché."
+            "Un piéton est",
+            "peut-être caché."
           ]
         },
         {
@@ -288,15 +285,14 @@
       "caption_style": "outline",
       "captions": [
         {
-          "text": "Infraction du 3e degré : −5 à l'examen.",
+          "text": "3e degré : −5\nà l'examen.",
           "at": 0.0,
           "until": 2.6,
           "pop": "none",
           "px": 92,
           "lines": [
-            "Infraction du 3e",
-            "degré : −5 à",
-            "l'examen."
+            "3e degré : −5",
+            "à l'examen."
           ]
         }
       ]

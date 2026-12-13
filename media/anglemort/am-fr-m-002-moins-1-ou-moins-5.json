@@ -5,11 +5,11 @@
   "lang": "fr-BE",
   "format": "S-c16-mistakes text-over-footage",
   "storyboard": "content/anglemort/am-fr-m-002-moins-1-ou-moins-5/storyboard3.json",
-  "storyboard_sha256": "bc1b56cbf463e2f5a40ebf89728ad385799428a291926ee6787ca368fbabb26e",
+  "storyboard_sha256": "e072089273b7ad595ae17206177b4a2f52f0b662d464a2ab26dc53dee00f2c06",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-13T06:13:08Z",
-  "rendered_from_branch": "operator/content-render-c16-r1b-2026-12-13",
+  "rendered_at_utc": "2026-12-13T07:26:27Z",
+  "rendered_from_branch": "operator/content-render-c16-r1c-2026-12-13",
   "assets": [
     {
       "name": "fogred",
@@ -17,13 +17,13 @@
       "source": "pexels",
       "title": "Photo of a Traffic Light (red light in a foggy night)",
       "author": "Yusuf Eser (https://www.pexels.com/@yusufensareser/)",
-      "url": "https://images.pexels.com/photos/10711773/pexels-photo-10711773.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "url": "https://images.pexels.com/photos/10711773/pexels-photo-10711773.jpeg?auto=compress&cs=tinysrgb&w=2400",
       "page_url": "https://www.pexels.com/photo/photo-of-a-traffic-light-10711773/",
       "licence": "Pexels License",
       "licence_url": "https://www.pexels.com/license/",
-      "sha256": "1dadf60d027b1c2b50e68a8cb7d0561b69e6d0bf23e5007b3dbe332708038cb4",
-      "width": 1600,
-      "height": 2400,
+      "sha256": "95481a34c33b3108da7ded7e9f846eb2eec02412364216d1e08bfc51fc7b4019",
+      "width": 2400,
+      "height": 3600,
       "duration_s": null
     }
   ],
@@ -54,7 +54,7 @@
     "duration_s": 22.0,
     "video_codec": "h264",
     "audio_codec": "aac",
-    "size_bytes": 6027745,
+    "size_bytes": 6580388,
     "crf": 20,
     "integrated_lufs": -13.8
   },
@@ -77,10 +77,10 @@
       "duration_s": 3.8,
       "start_s": 0.0,
       "crop": [
-        0.0,
+        0.2,
         0.0,
         1.0,
-        1.0
+        0.55
       ],
       "push_in": 0.05,
       "caption_style": "outline",
@@ -114,23 +114,22 @@
       "duration_s": 2.8,
       "start_s": 0.0,
       "crop": [
-        0.05,
-        0.05,
+        0.25,
+        0.0,
         0.95,
-        0.9
+        0.5
       ],
       "push_in": 0.03,
       "caption_style": "outline",
       "captions": [
         {
-          "text": "Infraction du 3e ou 4e degré : −5.",
+          "text": "3e ou 4e degré :\n−5.",
           "at": 0.0,
           "until": 2.8,
           "pop": "none",
           "px": 92,
           "lines": [
-            "Infraction du 3e",
-            "ou 4e degré :",
+            "3e ou 4e degré :",
             "−5."
           ]
         }
@@ -141,24 +140,24 @@
       "duration_s": 2.6,
       "start_s": 0.0,
       "crop": [
-        0.1,
-        0.05,
-        0.9,
-        0.85
+        0.2,
+        0.0,
+        1.0,
+        0.52
       ],
       "push_in": 0.03,
       "caption_style": "outline",
       "captions": [
         {
-          "text": "Vitesse maximale dépassée : −5 aussi.",
+          "text": "Questions sur la\nvitesse max : −5.",
           "at": 0.0,
           "until": 2.6,
           "pop": "none",
           "px": 92,
           "lines": [
-            "Vitesse maximale",
-            "dépassée : −5",
-            "aussi."
+            "Questions sur la",
+            "vitesse max :",
+            "−5."
           ]
         }
       ]
@@ -168,10 +167,10 @@
       "duration_s": 3.6,
       "start_s": 0.0,
       "crop": [
-        0.15,
-        0.1,
-        0.85,
-        0.85
+        0.3,
+        0.0,
+        0.9,
+        0.48
       ],
       "push_in": 0.04,
       "caption_style": "outline",
@@ -188,14 +187,14 @@
           ]
         },
         {
-          "text": "Tu attends. Art. 61.1, 1°",
+          "text": "Tu attends.\nArt. 61.1, 1°",
           "at": 1.8,
           "until": 3.6,
           "pop": "none",
           "px": 92,
           "lines": [
-            "Tu attends. Art.",
-            "61.1, 1°"
+            "Tu attends.",
+            "Art. 61.1, 1°"
           ]
         }
       ]
@@ -205,10 +204,10 @@
       "duration_s": 3.6,
       "start_s": 0.0,
       "crop": [
-        0.1,
-        0.05,
-        0.9,
-        0.85
+        0.25,
+        0.0,
+        0.95,
+        0.5
       ],
       "push_in": 0.03,
       "caption_style": "outline",
@@ -242,10 +241,10 @@
       "duration_s": 2.6,
       "start_s": 0.0,
       "crop": [
-        0.0,
+        0.2,
         0.0,
         1.0,
-        1.0
+        0.55
       ],
       "push_in": 0.02,
       "caption_style": "outline",

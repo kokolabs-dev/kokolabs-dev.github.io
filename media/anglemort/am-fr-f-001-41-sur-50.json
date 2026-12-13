@@ -5,11 +5,11 @@
   "lang": "fr-BE",
   "format": "S-c16-format text-over-footage",
   "storyboard": "content/anglemort/am-fr-f-001-41-sur-50/storyboard3.json",
-  "storyboard_sha256": "b5f204a3ef7cb2c7fad4b9c0a36422d0662650b579bb942a53efa4be5fcfbb48",
+  "storyboard_sha256": "38797a65e57684c867505f5cd67048b11f00cef3bd92996c43994c1de144527d",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-13T06:11:11Z",
-  "rendered_from_branch": "operator/content-render-c16-r1b-2026-12-13",
+  "rendered_at_utc": "2026-12-13T07:24:19Z",
+  "rendered_from_branch": "operator/content-render-c16-r1c-2026-12-13",
   "assets": [
     {
       "name": "windshield",
@@ -53,7 +53,7 @@
     "duration_s": 24.9,
     "video_codec": "h264",
     "audio_codec": "aac",
-    "size_bytes": 6972739,
+    "size_bytes": 6960619,
     "crf": 20,
     "integrated_lufs": -14.0
   },
@@ -85,15 +85,14 @@
       "caption_style": "outline",
       "captions": [
         {
-          "text": "50 questions. Il t'en faut combien ?",
+          "text": "50 questions.\nLe minimum ?",
           "at": 0.0,
           "until": 3.0,
           "pop": "none",
           "px": 92,
           "lines": [
-            "50 questions. Il",
-            "t'en faut combien",
-            "?"
+            "50 questions.",
+            "Le minimum ?"
           ]
         }
       ]
@@ -138,14 +137,14 @@
       "caption_style": "outline",
       "captions": [
         {
-          "text": "Une erreur : −1 point.",
+          "text": "Une erreur :\n−1 point.",
           "at": 0.0,
           "until": 2.5,
           "pop": "none",
           "px": 92,
           "lines": [
-            "Une erreur : −1",
-            "point."
+            "Une erreur :",
+            "−1 point."
           ]
         }
       ]
@@ -190,15 +189,14 @@
       "caption_style": "outline",
       "captions": [
         {
-          "text": "Deux fautes graves : 40 au mieux.",
+          "text": "2 fautes graves :\n40/50 max.",
           "at": 0.0,
           "until": 2.0,
           "pop": "none",
           "px": 92,
           "lines": [
-            "Deux fautes",
-            "graves : 40 au",
-            "mieux."
+            "2 fautes graves :",
+            "40/50 max."
           ]
         },
         {
@@ -275,15 +273,14 @@
       "caption_style": "outline",
       "captions": [
         {
-          "text": "Sources : be.brussels, Wallonie, vlaanderen.be",
+          "text": "Sources dans\nla légende.",
           "at": 0.0,
           "until": 2.5,
           "pop": "none",
-          "px": 76,
+          "px": 92,
           "lines": [
-            "Sources : be.brussels,",
-            "Wallonie,",
-            "vlaanderen.be"
+            "Sources dans",
+            "la légende."
           ]
         }
       ]

@@ -5,11 +5,11 @@
   "lang": "fr-BE",
   "format": "S-c16-mistakes text-over-footage",
   "storyboard": "content/anglemort/am-fr-m-001-priorite-pas-toujours/storyboard3.json",
-  "storyboard_sha256": "edd0e8be0c332053f9170f5343db2a590e691a5c27bc19b6570251e3a656b88f",
+  "storyboard_sha256": "6edca59570acdcd69fe3100a1db36915a8ff730a9bee4c57f49444f7236c2a98",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-13T06:12:28Z",
-  "rendered_from_branch": "operator/content-render-c16-r1b-2026-12-13",
+  "rendered_at_utc": "2026-12-13T07:25:42Z",
+  "rendered_from_branch": "operator/content-render-c16-r1c-2026-12-13",
   "assets": [
     {
       "name": "tractor",
@@ -54,7 +54,7 @@
     "duration_s": 21.1,
     "video_codec": "h264",
     "audio_codec": "aac",
-    "size_bytes": 7045652,
+    "size_bytes": 7047949,
     "crf": 20,
     "integrated_lufs": -13.9
   },
@@ -185,15 +185,14 @@
       "caption_style": "outline",
       "captions": [
         {
-          "text": "Tu roules déjà dans le rond-point ?",
+          "text": "Déjà dans le\nrond-point ?",
           "at": 0.0,
           "until": 1.8,
           "pop": "none",
           "px": 92,
           "lines": [
-            "Tu roules déjà",
-            "dans le rond-point",
-            "?"
+            "Déjà dans le",
+            "rond-point ?"
           ]
         },
         {
@@ -249,15 +248,14 @@
       "caption_style": "outline",
       "captions": [
         {
-          "text": "Sans panneau ni exception : priorité de droite.",
+          "text": "Pas d'exception ?\nPriorité de droite.",
           "at": 0.0,
           "until": 2.6,
           "pop": "none",
           "px": 92,
           "lines": [
-            "Sans panneau ni",
-            "exception :",
-            "priorité de droite."
+            "Pas d'exception ?",
+            "Priorité de droite."
           ]
         }
       ]

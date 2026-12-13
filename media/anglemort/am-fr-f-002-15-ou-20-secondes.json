@@ -5,11 +5,11 @@
   "lang": "fr-BE",
   "format": "S-c16-format text-over-footage",
   "storyboard": "content/anglemort/am-fr-f-002-15-ou-20-secondes/storyboard3.json",
-  "storyboard_sha256": "5e8941436d6d0c3de6853216d0651da94c8880df5925010af831111cdb500369",
+  "storyboard_sha256": "420ad5c43f1d6d7fc77118e42a2a92e798f0f2a4f0b90caa9af455f04b659691",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-13T06:11:56Z",
-  "rendered_from_branch": "operator/content-render-c16-r1b-2026-12-13",
+  "rendered_at_utc": "2026-12-13T07:25:07Z",
+  "rendered_from_branch": "operator/content-render-c16-r1c-2026-12-13",
   "assets": [
     {
       "name": "redlight",
@@ -53,7 +53,7 @@
     "duration_s": 21.6,
     "video_codec": "h264",
     "audio_codec": "aac",
-    "size_bytes": 5045190,
+    "size_bytes": 5019439,
     "crf": 20,
     "integrated_lufs": -14.1
   },
@@ -122,15 +122,14 @@
       "caption_style": "outline",
       "captions": [
         {
-          "text": "Bruxelles : 15 secondes par question.",
+          "text": "Bruxelles : 15 s\npar question.",
           "at": 0.0,
           "until": 2.5,
           "pop": "none",
           "px": 92,
           "lines": [
-            "Bruxelles : 15",
-            "secondes par",
-            "question."
+            "Bruxelles : 15 s",
+            "par question."
           ]
         }
       ]
@@ -149,15 +148,14 @@
       "caption_style": "outline",
       "captions": [
         {
-          "text": "Flandre : 15 secondes, après la lecture.",
+          "text": "Flandre : 15 s,\naprès lecture.",
           "at": 0.0,
           "until": 2.8,
           "pop": "none",
           "px": 92,
           "lines": [
-            "Flandre : 15",
-            "secondes, après la",
-            "lecture."
+            "Flandre : 15 s,",
+            "après lecture."
           ]
         }
       ]
@@ -176,25 +174,25 @@
       "caption_style": "outline",
       "captions": [
         {
-          "text": "Wallonie : 20 secondes.",
+          "text": "Wallonie :\n20 secondes.",
           "at": 0.0,
           "until": 1.6,
           "pop": "none",
           "px": 92,
           "lines": [
-            "Wallonie : 20",
-            "secondes."
+            "Wallonie :",
+            "20 secondes."
           ]
         },
         {
-          "text": "Depuis le 19 novembre 2026.",
+          "text": "Depuis le\n19/11/2026.",
           "at": 1.6,
           "until": 3.6,
           "pop": "none",
           "px": 92,
           "lines": [
-            "Depuis le 19",
-            "novembre 2026."
+            "Depuis le",
+            "19/11/2026."
           ]
         }
       ]
@@ -250,15 +248,14 @@
       "caption_style": "outline",
       "captions": [
         {
-          "text": "Partout : 50 questions, 41 pour réussir.",
+          "text": "Partout : 41/50\npour réussir.",
           "at": 0.0,
           "until": 2.6,
           "pop": "none",
           "px": 92,
           "lines": [
-            "Partout : 50",
-            "questions, 41 pour",
-            "réussir."
+            "Partout : 41/50",
+            "pour réussir."
           ]
         }
       ]

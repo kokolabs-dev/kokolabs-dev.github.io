@@ -5,7 +5,7 @@
   "id": "cs-en-r3-car-001",
   "lang": "en-US",
   "format": "F5-en (render3, no AI)",
-  "notes": "English version of cs-ar-hand-car-001 (F5 phone-in-hand POV, posted 12 Dec on @cleanstreak8, ChatGPT batch O 8.0 POST) for the new TikTok account @cleanstreak.app4 (owner request 12 Dec; no post there yet). Task ext:cs:content-en-app4-first-pieces:2026-12-12. WRITTEN, NOT YET RENDERED. DECISION: render3 refuses AI imagery and cannot composite a hand frame (the Arabic piece was made with operator/content_tools/handpov.py, which is not in this repo), so this version uses a Pexels clip of hands on a steering wheel as the hook instead of the AI hand frame: ai_media FALSE. Same beat order as the Arabic piece: craving in the parked car after work -> streak counter -> box breathing -> remember why you stopped -> end card. English captions written for English speakers, not translated: 'Just parked after work / and craving a smoke?' (second person, situation, no first-person hook). SCREENS: real English CleanStreak App Store screenshots from the live US listing, v3.0.8 released 2026-12-03 (screenshotUrls read from https://itunes.apple.com/lookup?id=6759622418&country=us on 12 Dec 2026). Per KNOWN_ISSUES ('Which screens may appear in videos', coordinator rule) store screenshots are demo data and allowed; the r5 privacy hold on cs-en-002/003 is superseded by that rule. Every app-screen caption carries 'Demo data' as its last line (render3 has no label pill). CROPS: counter (1-Streak) crop [0.105, 0.255, 0.895, 0.888] MEASURED on the cs-en-003 poster (which shows this image with crop [0.06,0.26,0.94,0.96]): the device bezel ends at x ~0.102 / starts at ~0.898, the ring top is at y ~0.273, the Share/Log Urge buttons end at y ~0.883 and Reset Streak starts at ~0.893, so this crop keeps the ring, '2 YEARS / without cigarettes', Log Urge and Share, and leaves out the bezel and Reset Streak; push_in 0 on that shot so the bottom edge is not eaten. workbook (en-GB-07) and reasons (en-GB-06) crops are inherited from cs-en-003/002 and NOT measured: the review must check no status-bar clock, tab bar or clipped card. REVIEW MUST CONFIRM: (1) the en-GB-07 daily workbook frame shows a 'Box breathing' entry (the ar-SA-07 capture of the same set lists «التنفس المربع», per content/cleanstreak/cs-ar-002/post.json); if it does not, change the shot-3 caption to 'Try a breathing exercise / before you drive / Demo data' (promo text: 'try short breathing exercises'). (2) en-GB-06 shows reasons for change (cs-en-002 _hold describes it as 'personal reasons and savings'). (3) Pexels 8388280 frames: car interior, hands on the wheel, no face, no readable steering-wheel badge or logo, nothing that reads as fast driving; if any fails, swap for another Pexels/Pixabay interior clip (candidates in RESULT.md). Clip page read 12 Dec 2026: 0:34, 4096x2160 listed, cottonbro studio, no AI label; the page describes it as 'while driving', so the hook frame must not show a moving road. Sound bed reused from cs-ar-r3-014 (rendered before, start 120 s inside the 4 min 4 s file). FIX r1 (task prop:cs:content-en-app4-fix-r1:2026-12-13, 13 Dec): this session looked at the en-GB-06 and en-GB-07 store images (1290x2796, screenshotUrls from the US lookup, v3.0.8) and re-measured the workbook and reasons crops (see the notes on those shots). Checks (1) and (2) are now confirmed: en-GB-07 shows a 'Box Breathing' card ('Inhale for 4 seconds, hold for 4, exhale for 4, hold for 4'), and en-GB-06 shows 'Why I'm doing this' with two reason cards. Captions, clip, sound and post_caption are unchanged. FIX r2 (task prop:cs:content-en-app4-fix-r2:2026-12-13, 13 Dec): the fix-r1 contact sheet showed cut text, so two values changed, nothing else. (a) shot 2 counter crop [0.105, 0.255, 0.895, 0.888] -> [0.1285, 0.28, 0.8715, 0.888] (push_in stays 0): the header word at the top edge (source y ~0.26-0.27) and the profile icon were cut at the top of the frame (cell 'shot 2', t=3.60 s); the new window starts below them and is 9:16. (b) shot 4 reasons crop [0.053, 0.168, 0.947, 0.9] -> [0.035, 0.168, 0.929, 0.9] and push_in 0.03 -> 0.0: 'Why I'm doing this' and 'Your personal anchor points' were cut at the left edge (cell 'shot 4', t=8.80 s). Same y range and 9:16 shape (w 0.894, h 0.732) as fix r1, shifted left so it trims only the right rounded edge of the cards (no words there); push_in 0 so the zoom cannot eat the new ~0.011 left margin. The x range in the shot-4 fix-r1 note (0.053-0.947) is superseded by this. WRITTEN, NOT YET RENDERED.",
+  "notes": "English version of cs-ar-hand-car-001 (F5 phone-in-hand POV, posted 12 Dec on @cleanstreak8, ChatGPT batch O 8.0 POST) for the new TikTok account @cleanstreak.app4 (owner request 12 Dec; no post there yet). Task ext:cs:content-en-app4-first-pieces:2026-12-12. WRITTEN, NOT YET RENDERED. DECISION: render3 refuses AI imagery and cannot composite a hand frame (the Arabic piece was made with operator/content_tools/handpov.py, which is not in this repo), so this version uses a Pexels clip of hands on a steering wheel as the hook instead of the AI hand frame: ai_media FALSE. Same beat order as the Arabic piece: craving in the parked car after work -> streak counter -> box breathing -> remember why you stopped -> end card. English captions written for English speakers, not translated: 'Just parked after work / and craving a smoke?' (second person, situation, no first-person hook). SCREENS: real English CleanStreak App Store screenshots from the live US listing, v3.0.8 released 2026-12-03 (screenshotUrls read from https://itunes.apple.com/lookup?id=6759622418&country=us on 12 Dec 2026). Per KNOWN_ISSUES ('Which screens may appear in videos', coordinator rule) store screenshots are demo data and allowed; the r5 privacy hold on cs-en-002/003 is superseded by that rule. Every app-screen caption carries 'Demo data' as its last line (render3 has no label pill). CROPS: counter (1-Streak) crop [0.105, 0.255, 0.895, 0.888] MEASURED on the cs-en-003 poster (which shows this image with crop [0.06,0.26,0.94,0.96]): the device bezel ends at x ~0.102 / starts at ~0.898, the ring top is at y ~0.273, the Share/Log Urge buttons end at y ~0.883 and Reset Streak starts at ~0.893, so this crop keeps the ring, '2 YEARS / without cigarettes', Log Urge and Share, and leaves out the bezel and Reset Streak; push_in 0 on that shot so the bottom edge is not eaten. workbook (en-GB-07) and reasons (en-GB-06) crops are inherited from cs-en-003/002 and NOT measured: the review must check no status-bar clock, tab bar or clipped card. REVIEW MUST CONFIRM: (1) the en-GB-07 daily workbook frame shows a 'Box breathing' entry (the ar-SA-07 capture of the same set lists «التنفس المربع», per content/cleanstreak/cs-ar-002/post.json); if it does not, change the shot-3 caption to 'Try a breathing exercise / before you drive / Demo data' (promo text: 'try short breathing exercises'). (2) en-GB-06 shows reasons for change (cs-en-002 _hold describes it as 'personal reasons and savings'). (3) Pexels 8388280 frames: car interior, hands on the wheel, no face, no readable steering-wheel badge or logo, nothing that reads as fast driving; if any fails, swap for another Pexels/Pixabay interior clip (candidates in RESULT.md). Clip page read 12 Dec 2026: 0:34, 4096x2160 listed, cottonbro studio, no AI label; the page describes it as 'while driving', so the hook frame must not show a moving road. Sound bed reused from cs-ar-r3-014 (rendered before, start 120 s inside the 4 min 4 s file). FIX r1 (task prop:cs:content-en-app4-fix-r1:2026-12-13, 13 Dec): this session looked at the en-GB-06 and en-GB-07 store images (1290x2796, screenshotUrls from the US lookup, v3.0.8) and re-measured the workbook and reasons crops (see the notes on those shots). Checks (1) and (2) are now confirmed: en-GB-07 shows a 'Box Breathing' card ('Inhale for 4 seconds, hold for 4, exhale for 4, hold for 4'), and en-GB-06 shows 'Why I'm doing this' with two reason cards. Captions, clip, sound and post_caption are unchanged. FIX r2 (task prop:cs:content-en-app4-fix-r2:2026-12-13, 13 Dec): the fix-r1 contact sheet showed cut text, so two values changed, nothing else. (a) shot 2 counter crop [0.105, 0.255, 0.895, 0.888] -> [0.1285, 0.28, 0.8715, 0.888] (push_in stays 0): the header word at the top edge (source y ~0.26-0.27) and the profile icon were cut at the top of the frame (cell 'shot 2', t=3.60 s); the new window starts below them and is 9:16. (b) shot 4 reasons crop [0.053, 0.168, 0.947, 0.9] -> [0.035, 0.168, 0.929, 0.9] and push_in 0.03 -> 0.0: 'Why I'm doing this' and 'Your personal anchor points' were cut at the left edge (cell 'shot 4', t=8.80 s). Same y range and 9:16 shape (w 0.894, h 0.732) as fix r1, shifted left so it trims only the right rounded edge of the cards (no words there); push_in 0 so the zoom cannot eat the new ~0.011 left margin. The x range in the shot-4 fix-r1 note (0.053-0.947) is superseded by this. FIX r3 (task prop:cs:content-en-app4-fix-r3:2026-12-13, 13 Dec): review fix-r2 (run 49094628368, storyboard da7ac7eaff36) passed the hook, shot 1, shot 2 and the end card, and failed shots 3 and 4: the caption band (frame rows ~14-35 %) sat over dense text on both screenshots, and no crop can avoid that. Shots 3 and 4 now use the car_hands clip (start 4.6 and 7.6, outline captions, push_in 0.04, no 'Demo data' line). The workbook and reasons assets were removed because render3 refuses declared assets that no shot uses. Post caption now says one app screen shows demo data. The workbook/reasons crop measurements above and the 'box breathing, reasons' screens in _lesson_applied are history only. Shots 1, 2 and the end card are unchanged. WRITTEN, NOT YET RENDERED.",
   "_lesson_applied": "Struggle moment in second 1 (the cs-014 / cs-ar-hand-car-001 structure): the viewer's own situation, hands on the wheel in a parked car after work, with the question on screen from 0.0 s; never scenery. App screens prove each step (counter, box breathing, reasons) with a 'Demo data' label.",
   "_ai_media": false,
   "assets": {
@@ -26,22 +26,6 @@
       "title": "CleanStreak US store screenshot 1 Streak (demo data)",
       "author": "CleanStreak",
       "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2a/87/15/2a8715ea-28f3-8d71-7ff3-1222c145bb55/1-Streak.jpg/1290x2796bb.jpg",
-      "page_url": "https://apps.apple.com/us/app/id6759622418"
-    },
-    "workbook": {
-      "type": "image",
-      "source": "app",
-      "title": "CleanStreak en-GB store screenshot 07 daily workbook (demo data)",
-      "author": "CleanStreak",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bf/8e/37/bf8e376c-af93-23c3-3d59-960342c05f8e/2026-11-16-en-GB-07-daily-workbook.png/1290x2796bb.jpg",
-      "page_url": "https://apps.apple.com/us/app/id6759622418"
-    },
-    "reasons": {
-      "type": "image",
-      "source": "app",
-      "title": "CleanStreak en-GB store screenshot 06 savings and reasons (demo data)",
-      "author": "CleanStreak",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/69/e6/83/69e6832b-a9e1-0f39-ab2c-cb8d37f98bd0/2026-11-16-en-GB-06-savings-and-reasons.png/1290x2796bb.jpg",
       "page_url": "https://apps.apple.com/us/app/id6759622418"
     }
   },
@@ -67,25 +51,25 @@
       ]
     },
     {
-      "asset": "workbook",
+      "asset": "car_hands",
+      "start": 4.6,
       "duration": 2.8,
-      "crop": [0.026, 0.0, 0.974, 0.776],
-      "push_in": 0.0,
-      "notes": "fix r1: was [0.0,0.065,1.0,0.8] (sliver of the next cards at 0.792-0.80). Measured on the store image: no status bar (top 0-0.07 blank), Daily pill 0.074-0.109, Workbook title 0.164-0.19, Box Breathing card 0.277-0.436, 4-7-8 0.445-0.603, Belly Breathing 0.612-0.771, next cards from 0.792, tab bar 0.905, cards x 0.046-0.954. Window ends in the gap after Belly Breathing and is 9:16. y0 = 0 keeps the band as high as possible: expected band y 261-679 of 1920 = source 0-0.2747, while the Box Breathing card starts at 0.277 (a margin of about 6 px at 92 px captions, about 26 px at 84 px). push_in 0, as on the counter shot, so the zoom cannot push the card under the band or the Belly card's bottom off the frame.",
-      "caption_style": "band",
+      "push_in": 0.04,
+      "notes": "fix r3: was the workbook (en-GB-07) screenshot with crop [0.026,0.0,0.974,0.776], band caption; the band covered the Daily header and the Workbook title (review fix-r2, cell 'shot 3'). Now clip 8388280 4.6-7.4 s of 0:34 (Pexels page read 13 Dec 2026), after the hook (2.0-4.4). Frames in this range not yet seen: the contact sheet must show no face, logo, readable sign or moving road.",
+      "caption_style": "outline",
       "captions": [
-        { "text": "Try box breathing\nbefore you drive\nDemo data", "at": 0.0, "until": 2.8 }
+        { "text": "Try box breathing\nbefore you drive", "at": 0.0, "until": 2.8 }
       ]
     },
     {
-      "asset": "reasons",
+      "asset": "car_hands",
+      "start": 7.6,
       "duration": 2.4,
-      "crop": [0.035, 0.168, 0.929, 0.9],
-      "push_in": 0.0,
-      "notes": "fix r1: was [0.0,0.065,1.0,0.88], which clipped the '$40 to go' / '5 days to go' progress cards (they end at 0.161) under the Cigarettes header (0.074-0.12). Measured on the store image: What you've reclaimed 0.19-0.21, $360 card 0.226-0.333, 12 cravings card 0.345-0.465, Why I'm doing this 0.518-0.565, health reason 0.583-0.675, family reason 0.692-0.783, Add a reason 0.800-0.859, tab bar from 0.905, cards x 0.046-0.954. The window starts below the progress cards and ends above the tab bar, 9:16 (x narrowed to 0.053-0.947, which trims about 10 px of the cards' rounded side edges). Expected band = source 0.268-0.427: it covers the lower $360 card and most of 12 cravings, and the reasons stay clear (heading at about y 918 of 1920).",
-      "caption_style": "band",
+      "push_in": 0.04,
+      "notes": "fix r3: was the reasons (en-GB-06) screenshot with crop [0.035,0.168,0.929,0.9], band caption; the band cut '$360' and 'SAVED' / '12 cravings survived' showed through it (review fix-r2, cell 'shot 4'). Now clip 8388280 7.6-10.0 s of 0:34, after shot 3 (4.6-7.4). This range contains 8.0 s, the cs-en-r3-ba-001 slide-1 frame that passed review fix-r2; the rest is not yet seen. This shot's last frame is also the blurred end-card background.",
+      "caption_style": "outline",
       "captions": [
-        { "text": "And remember\nwhy you stopped\nDemo data", "at": 0.0, "until": 2.4 }
+        { "text": "And remember\nwhy you stopped", "at": 0.0, "until": 2.4 }
       ]
     }
   ],
@@ -104,7 +88,7 @@
     "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
     "start": 120.0
   },
-  "post_caption": "Just parked after work and the craving hits.\nBefore you light up or drive off, try box breathing: in for 4, hold for 4, out for 4, hold for 4. Then remember why you stopped.\n\nWhen does the craving hit you hardest? Tell us in the comments.\n\nCleanStreak counts your streak, lets you log urges and has short breathing exercises. App screens in this video show demo data.\nSubscription required (App Store), renews automatically unless canceled. Not medical treatment.\n\n#quitsmoking #stopsmoking #cravings #boxbreathing",
+  "post_caption": "Just parked after work and the craving hits.\nBefore you light up or drive off, try box breathing: in for 4, hold for 4, out for 4, hold for 4. Then remember why you stopped.\n\nWhen does the craving hit you hardest? Tell us in the comments.\n\nCleanStreak counts your streak, lets you log urges and has short breathing exercises. The app screen in this video shows demo data.\nSubscription required (App Store), renews automatically unless canceled. Not medical treatment.\n\n#quitsmoking #stopsmoking #cravings #boxbreathing",
   "_strategy": {
     "id": "cs-en-s01",
     "hook": "struggle-moment-question",
@@ -120,7 +104,7 @@
   },
   "_claims": [
     { "on_screen": "Light up? Check your streak first", "description": "US listing: 'Follow your streak, celebrate milestones, and keep your reasons for change close.' Screen 1-Streak (seen on the cs-en-003 poster): 2 YEARS without cigarettes, Log Urge, Share" },
-    { "on_screen": "Try box breathing", "description": "US promo text (9 Dec): 'Log cravings, try short breathing exercises...'; listing: 'work through practical daily exercises'. Box breathing entry on en-GB-07: REVIEW CONFIRMS" },
+    { "on_screen": "Try box breathing", "description": "US promo text (9 Dec): 'Log cravings, try short breathing exercises...'; listing: 'work through practical daily exercises'. Shot 3 is now stock footage (car_hands), so no app screen backs this line on screen; the claim rests on the listing promo text (short breathing exercises). The box breathing steps in the post caption match the app's Box Breathing card (seen on en-GB-07 in fix r1)." },
     { "on_screen": "And remember why you stopped", "description": "US listing: 'keep your reasons for change close'; screen en-GB-06 savings and reasons" },
     { "on_screen": "Subscription required, auto-renews / Not medical treatment", "description": "US listing: 'New users need a subscription to complete setup.' / 'Subscriptions renew automatically at the displayed price unless canceled.' / 'AI suggestions ... are not medical advice.'" },
     { "on_screen": "Just parked after work and craving a smoke?", "description": "question and situation only, no app claim" }

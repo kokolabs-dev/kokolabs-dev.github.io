@@ -1,0 +1,303 @@
+{
+  "app": "mishmish",
+  "id": "mm-fr-r13-f1-pov-005",
+  "kind": "video",
+  "lang": "fr",
+  "format": "F1 POV screen-only",
+  "storyboard": "content/mishmish/mm-fr-r13-f1-pov-005/storyboard3.json",
+  "storyboard_sha256": "7a0f2a1d3ac43fa4d72f378c396b5e90c2f17d94d2ba701a14238733a61162b7",
+  "renderer": "render3.py",
+  "renderer_version": "3.0",
+  "rendered_at_utc": "2026-12-13T05:14:02Z",
+  "rendered_from_branch": "operator/content-render-fr-r13-2026-12-12",
+  "assets": [
+    {
+      "name": "app_room_fr",
+      "type": "image",
+      "source": "app",
+      "title": "MishMish FR App Store screenshot 03 (companion room)",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/8b/f4/5d8bf444-295d-03be-b09b-9e408a0e3757/MM-baseline-fr-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/fr/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "a28d965c103a7b6bde1c24b817227c043e1c22bf95c4ae5cea36c4646f21016b",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "app_focus_fr",
+      "type": "image",
+      "source": "app",
+      "title": "MishMish FR App Store screenshot 02 (focus screen, demo data), lower crop only",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/03/0e/50030e0e-b684-e17d-5de7-4800565d99de/MM-baseline-fr-iphone-02-focus.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/fr/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "6b4b1f50c13113fbff05116c6100a68085f230c861754d943707d5b20f5b2b5e",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "app_practice_fr",
+      "type": "image",
+      "source": "app",
+      "title": "MishMish FR App Store screenshot 05 (personal practice, demo data)",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/ad/f8/65adf8bd-5072-3873-c2a7-d42f2be4765b/MM-baseline-fr-iphone-05-personal-practice.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/fr/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "bedfdd4807d47aa91fede298766ad4250a570b17874ceb146ddd25385769037b",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    }
+  ],
+  "post_caption": "Dimanche après-midi, canapé, téléphone en main… deux heures que tu scrolles, et Asr est déjà là.\nAvec MishMish, tu ouvres un écran calme pour prier et, sur les appareils compatibles, tu peux bloquer les applis de ton choix pendant la session. Ensuite, une petite pratique à ton rythme, comme 5 pages de Coran par jour : tu valides, et ta série continue.\nEt toi, c’est quoi ta pratique du dimanche ?\nAbonnement MishMish Pro, renouvelé automatiquement, sur l’App Store et Google Play.\nLien dans la bio",
+  "contact_sheet": "mishmish-mm-fr-r13-f1-pov-005.contact.png",
+  "_tracking": {
+    "post_id": "mm-fr-r13-pov05",
+    "ct": "tiktok-mm-fr-r13-2",
+    "strategy": "S-mm-fr-F1-pov-sunday-sofa-scroll",
+    "strategy_tags": {
+      "hook": "pov-own-moment-no-number",
+      "format": "F1-screen-only",
+      "language": "fr",
+      "mode": "story+demo",
+      "angle": "weekend-afternoon-scroll-then-practice",
+      "prayer": "asr",
+      "footage": "app-screens-only"
+    },
+    "account": {
+      "tiktok": "tiktok:@mishmish548 (French MishMish account once created and connected in Zernio)",
+      "instagram": "instagram:@mishmishprayer (never @mishmishapp)"
+    },
+    "slot_utc": {
+      "tiktok": "2026-12-20T19:30:00Z",
+      "instagram_reel": "2026-12-20T20:00:00Z"
+    },
+    "ai_media": false,
+    "gate": "render + contact-sheet review + ChatGPT pre-posting score >= 8/10"
+  },
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_s": 14.4,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "size_bytes": 3194821,
+    "crf": 20,
+    "integrated_lufs": -14.1
+  },
+  "sound": {
+    "source": "pixabay",
+    "title": "Vocal Mmms",
+    "author": "andrewfai",
+    "url": "https://cdn.pixabay.com/download/audio/2024/05/31/audio_dfcc64f061.mp3?filename=andrewfai-vocal-mmms-213611.mp3",
+    "page_url": "https://pixabay.com/music/vocal-vocal-mmms-213611/",
+    "licence_url": "https://pixabay.com/service/license-summary/",
+    "start": 180.0,
+    "sha256": "d0c41a9c24365d82d3a544f16cf68b3e55765cf090024885b9ea97600232075a",
+    "source_integrated_lufs": -22.51,
+    "source_true_peak_dbtp": -13.06,
+    "target_lufs": -14.0
+  },
+  "shots": [
+    {
+      "asset": "app_room_fr",
+      "duration_s": 2.6,
+      "start_s": 0.0,
+      "crop": [
+        0.215,
+        0.36,
+        0.795,
+        0.84
+      ],
+      "push_in": 0.04,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "Dimanche, canapé, deux heures que tu scrolles",
+          "at": 0.0,
+          "until": 1.5,
+          "pop": "words",
+          "px": 84,
+          "lines": [
+            "Dimanche, canapé,",
+            "deux heures que tu",
+            "scrolles"
+          ]
+        },
+        {
+          "text": "Et Asr est déjà là",
+          "at": 1.5,
+          "until": 2.6,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Et Asr est déjà là"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_focus_fr",
+      "duration_s": 2.0,
+      "start_s": 0.0,
+      "crop": [
+        0.215,
+        0.46,
+        0.795,
+        0.94
+      ],
+      "push_in": 0.06,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "Pause : prie d’abord, scrolle après",
+          "at": 0.0,
+          "until": 2.0,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Pause : prie",
+            "d’abord, scrolle",
+            "après"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_focus_fr",
+      "duration_s": 2.2,
+      "start_s": 0.0,
+      "crop": [
+        0.215,
+        0.46,
+        0.795,
+        0.94
+      ],
+      "push_in": 0.09,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "Les applis qui t’aspirent, bloquées pendant la session",
+          "at": 0.0,
+          "until": 1.2,
+          "pop": "none",
+          "px": 84,
+          "lines": [
+            "Les applis qui",
+            "t’aspirent, bloquées",
+            "pendant la session"
+          ]
+        },
+        {
+          "text": "sur les appareils compatibles",
+          "at": 1.2,
+          "until": 2.2,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "sur les appareils",
+            "compatibles"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_practice_fr",
+      "duration_s": 2.2,
+      "start_s": 0.0,
+      "crop": [
+        0.215,
+        0.35,
+        0.795,
+        0.825
+      ],
+      "push_in": 0.04,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "Puis 5 pages de Coran, à ton rythme",
+          "at": 0.0,
+          "until": 2.2,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Puis 5 pages de",
+            "Coran, à ton",
+            "rythme"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_practice_fr",
+      "duration_s": 1.8,
+      "start_s": 0.0,
+      "crop": [
+        0.215,
+        0.35,
+        0.795,
+        0.825
+      ],
+      "push_in": 0.08,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "Tu valides, ta série continue",
+          "at": 0.0,
+          "until": 1.8,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Tu valides, ta série",
+            "continue"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_room_fr",
+      "duration_s": 1.6,
+      "start_s": 0.0,
+      "crop": [
+        0.215,
+        0.4,
+        0.795,
+        0.88
+      ],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "Le chat approuve ce dimanche",
+          "at": 0.0,
+          "until": 1.6,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Le chat approuve",
+            "ce dimanche"
+          ]
+        }
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "MishMish",
+    "store_line": "Abonnement MishMish Pro,\nrenouvelé automatiquement",
+    "url_line": "Lien dans la bio",
+    "duration": 2.0
+  },
+  "site_url": "https://kokolabs-dev.github.io/media/mishmish/mm-fr-r13-f1-pov-005.mp4",
+  "fonts": [
+    "NotoSans-Bold.ttf"
+  ]
+}

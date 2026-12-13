@@ -1,0 +1,417 @@
+{
+  "app": "mishmish",
+  "id": "mm-fr-r13-f3-holidays-001",
+  "kind": "carousel",
+  "lang": "fr",
+  "format": "F3 story carousel, holidays",
+  "storyboard": "content/mishmish/mm-fr-r13-f3-holidays-001/storyboard3.json",
+  "storyboard_sha256": "f7069aa1b24f807bb811e63301af9a8bc4040e59d3e0ba1d21722be2c776c611",
+  "renderer": "render3.py",
+  "renderer_version": "3.0",
+  "rendered_at_utc": "2026-12-13T05:14:24Z",
+  "rendered_from_branch": "operator/content-render-fr-r13-2026-12-12",
+  "assets": [
+    {
+      "name": "winter_dawn_stream",
+      "type": "video",
+      "source": "pixabay",
+      "title": "Sunrise, Winter, Forest, River, Ice",
+      "author": "Joe_hackney",
+      "url": "https://cdn.pixabay.com/video/2020/01/24/31549-387675144_large.mp4",
+      "page_url": "https://pixabay.com/videos/sunrise-winter-forest-river-ice-31549/",
+      "licence": "Pixabay Content License",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "sha256": "89b273782773c5722ae9ef91fd3575d9079e003922bc4f970d62e683260c18c8",
+      "width": 1920,
+      "height": 1080,
+      "duration_s": 18.033
+    },
+    {
+      "name": "tea_tray",
+      "type": "image",
+      "source": "pixabay",
+      "title": "Lantern, Ramadan, Tea, Egypt (only the tea-glass crop without the lantern is used)",
+      "author": "Ahmedsaborty",
+      "url": "https://cdn.pixabay.com/photo/2018/05/27/22/55/lantern-3434857_1280.jpg",
+      "page_url": "https://pixabay.com/photos/lantern-ramadan-tea-egypt-3434857/",
+      "licence": "Pixabay Content License",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "sha256": "c3c62cdc7db0600e2174812c7de61c9e761695a714143cadad5dd7ceb5a6c2c6",
+      "width": 1280,
+      "height": 854,
+      "duration_s": null
+    },
+    {
+      "name": "app_focus_fr",
+      "type": "image",
+      "source": "app",
+      "title": "MishMish FR App Store screenshot 02 (focus screen, demo data), lower crop only",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/03/0e/50030e0e-b684-e17d-5de7-4800565d99de/MM-baseline-fr-iphone-02-focus.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/fr/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "6b4b1f50c13113fbff05116c6100a68085f230c861754d943707d5b20f5b2b5e",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "app_practice_fr",
+      "type": "image",
+      "source": "app",
+      "title": "MishMish FR App Store screenshot 05 (personal practice, demo data)",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/ad/f8/65adf8bd-5072-3873-c2a7-d42f2be4765b/MM-baseline-fr-iphone-05-personal-practice.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/fr/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "bedfdd4807d47aa91fede298766ad4250a570b17874ceb146ddd25385769037b",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "app_adhkar_fr",
+      "type": "image",
+      "source": "app",
+      "title": "MishMish FR App Store screenshot 04 (adhkar)",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/64/57/15/6457159f-88b1-5485-fffe-b11c689b5c29/MM-baseline-fr-iphone-04-adhkar.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/fr/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "0e4168faee17c781d0845ec01f7658df2668337b5a3c176f9be4adddc320f09c",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "app_insights_fr",
+      "type": "image",
+      "source": "app",
+      "title": "MishMish FR App Store screenshot 06 (insights, demo data)",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/c6/53/84c65376-e4e6-03d9-6f6e-128d7969345e/MM-baseline-fr-iphone-06-insights.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/fr/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "9abc2977eb94120a5354217e6919c92eb05a8652a51268f6a8e1925260686f16",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "app_room_fr",
+      "type": "image",
+      "source": "app",
+      "title": "MishMish FR App Store screenshot 03 (companion room)",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/8b/f4/5d8bf444-295d-03be-b09b-9e408a0e3757/MM-baseline-fr-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/fr/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "a28d965c103a7b6bde1c24b817227c043e1c22bf95c4ae5cea36c4646f21016b",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    }
+  ],
+  "post_caption": "Les vacances de fin d’année sont là : plus de cours, plus de réveil, et les prières glissent sans qu’on s’en rende compte.\nSept astuces pour garder le rythme : active l’alerte de chaque adhan, change de ville dans l’appli quand tu voyages (et vérifie l’horaire de la mosquée du coin), garde un écran calme pour prier, ajoute une petite pratique, lis tes adhkar du matin avec le compteur, note chaque prière et passe saluer ton chat.\nEnregistre ce post avant de partir. Et toi, quelle est ton astuce pour les vacances ?\nAbonnement MishMish Pro, renouvelé automatiquement, sur l’App Store et Google Play.\nLien dans la bio",
+  "contact_sheet": "mishmish-mm-fr-r13-f3-holidays-001.contact.png",
+  "_tracking": {
+    "post_id": "mm-fr-r13-holidays01",
+    "ct": "tiktok-mm-fr-r13-3",
+    "strategy": "S-mm-fr-F3-holiday-7-tips",
+    "strategy_tags": {
+      "hook": "relatable-question+list",
+      "format": "F3-story-10",
+      "language": "fr",
+      "mode": "utility+demo",
+      "angle": "keep-prayers-during-year-end-holidays",
+      "prayer": "all-unnamed",
+      "footage": "stock+app-screens"
+    },
+    "account": {
+      "tiktok": "tiktok:@mishmish548, photo mode (French MishMish account once created and connected in Zernio)",
+      "instagram": "none: carousels die on IG (1-7 views)"
+    },
+    "slot_utc": {
+      "tiktok_photo": "2026-12-21T12:00:00Z"
+    },
+    "ai_media": false,
+    "gate": "render + contact-sheet review + ChatGPT pre-posting score >= 8/10"
+  },
+  "variant": "story",
+  "slides": [
+    {
+      "slide": "slide-01.jpg",
+      "asset": "winter_dawn_stream",
+      "at_s": 4.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "Vacances : tes prières partent aussi en vacances ?",
+      "sub": "7 astuces pour garder le rythme, à enregistrer",
+      "px": 88,
+      "lines": [
+        "Vacances : tes",
+        "prières partent",
+        "aussi en vacances ?"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "7 astuces pour garder le",
+          "rythme, à enregistrer"
+        ]
+      }
+    },
+    {
+      "slide": "slide-02.jpg",
+      "asset": "tea_tray",
+      "at_s": 0.0,
+      "crop": [
+        0.55,
+        0.0,
+        0.925,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "Sans cours ni boulot, les repères sautent",
+      "sub": "Et les prières glissent, l’une après l’autre",
+      "px": 96,
+      "lines": [
+        "Sans cours ni",
+        "boulot, les",
+        "repères sautent"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "Et les prières glissent, l’une",
+          "après l’autre"
+        ]
+      }
+    },
+    {
+      "slide": "slide-03.jpg",
+      "asset": "winter_dawn_stream",
+      "at_s": 9.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "1. Active l’alerte de chaque adhan",
+      "sub": "Même quand tes journées n’ont plus d’horaire",
+      "px": 96,
+      "lines": [
+        "1. Active l’alerte",
+        "de chaque adhan"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "Même quand tes journées",
+          "n’ont plus d’horaire"
+        ]
+      }
+    },
+    {
+      "slide": "slide-04.jpg",
+      "asset": "winter_dawn_stream",
+      "at_s": 14.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "2. En voyage, change de ville dans l’appli",
+      "sub": "Horaires selon le lieu choisi ; vérifie avec ta mosquée",
+      "px": 96,
+      "lines": [
+        "2. En voyage,",
+        "change de ville",
+        "dans l’appli"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "Horaires selon le lieu choisi ;",
+          "vérifie avec ta mosquée"
+        ]
+      }
+    },
+    {
+      "slide": "slide-05.jpg",
+      "asset": "app_focus_fr",
+      "at_s": 0.0,
+      "crop": [
+        0.215,
+        0.46,
+        0.795,
+        0.94
+      ],
+      "caption_style": "band",
+      "text": "3. Maison bruyante ? Un écran calme pour prier",
+      "sub": "Blocage d’applis sur les appareils compatibles",
+      "px": 88,
+      "lines": [
+        "3. Maison bruyante",
+        "? Un écran calme",
+        "pour prier"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "Blocage d’applis sur les",
+          "appareils compatibles"
+        ]
+      }
+    },
+    {
+      "slide": "slide-06.jpg",
+      "asset": "app_practice_fr",
+      "at_s": 0.0,
+      "crop": [
+        0.215,
+        0.35,
+        0.795,
+        0.825
+      ],
+      "caption_style": "band",
+      "text": "4. Ajoute une petite pratique",
+      "sub": "Tu la valides chaque jour, à ton rythme",
+      "px": 96,
+      "lines": [
+        "4. Ajoute une",
+        "petite pratique"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "Tu la valides chaque jour, à ton",
+          "rythme"
+        ]
+      }
+    },
+    {
+      "slide": "slide-07.jpg",
+      "asset": "app_adhkar_fr",
+      "at_s": 0.0,
+      "crop": [
+        0.215,
+        0.43,
+        0.795,
+        0.93
+      ],
+      "caption_style": "band",
+      "text": "5. Tes adhkar du matin, avec compteur",
+      "sub": "Une phrase à la fois, à ton rythme",
+      "px": 96,
+      "lines": [
+        "5. Tes adhkar du",
+        "matin, avec",
+        "compteur"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "Une phrase à la fois, à ton",
+          "rythme"
+        ]
+      }
+    },
+    {
+      "slide": "slide-08.jpg",
+      "asset": "app_insights_fr",
+      "at_s": 0.0,
+      "crop": [
+        0.215,
+        0.36,
+        0.795,
+        0.84
+      ],
+      "caption_style": "band",
+      "text": "6. Note chaque prière, même en vacances",
+      "sub": "Ton calendrier garde la trace de tes journées",
+      "px": 96,
+      "lines": [
+        "6. Note chaque",
+        "prière, même en",
+        "vacances"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "Ton calendrier garde la trace",
+          "de tes journées"
+        ]
+      }
+    },
+    {
+      "slide": "slide-09.jpg",
+      "asset": "app_room_fr",
+      "at_s": 0.0,
+      "crop": [
+        0.215,
+        0.36,
+        0.795,
+        0.84
+      ],
+      "caption_style": "band",
+      "text": "7. Un petit rituel : salue ton chat",
+      "sub": "Ton compagnon MishMish, dans sa chambre douillette",
+      "px": 96,
+      "lines": [
+        "7. Un petit rituel :",
+        "salue ton chat"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "Ton compagnon MishMish,",
+          "dans sa chambre douillette"
+        ]
+      }
+    },
+    {
+      "slide": "slide-10.jpg",
+      "asset": "app_room_fr",
+      "at_s": 0.0,
+      "crop": [
+        0.215,
+        0.4,
+        0.795,
+        0.88
+      ],
+      "caption_style": "band",
+      "text": "Tes vacances, avec MishMish",
+      "sub": "Abonnement MishMish Pro, renouvelé automatiquement",
+      "px": 96,
+      "lines": [
+        "Tes vacances,",
+        "avec MishMish"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "Abonnement MishMish Pro,",
+          "renouvelé automatiquement"
+        ]
+      }
+    }
+  ],
+  "fonts": [
+    "NotoSans-Bold.ttf"
+  ]
+}

@@ -1,0 +1,292 @@
+{
+  "app": "mishmish",
+  "id": "mm-fr-r13-f1-pov-004",
+  "kind": "video",
+  "lang": "fr",
+  "format": "F1 POV screen-only",
+  "storyboard": "content/mishmish/mm-fr-r13-f1-pov-004/storyboard3.json",
+  "storyboard_sha256": "090b15bef7065989caf1b152ab6cd26b9e760b5fe6465e980c6655ff663e8401",
+  "renderer": "render3.py",
+  "renderer_version": "3.0",
+  "rendered_at_utc": "2026-12-13T05:13:42Z",
+  "rendered_from_branch": "operator/content-render-fr-r13-2026-12-12",
+  "assets": [
+    {
+      "name": "app_focus_fr",
+      "type": "image",
+      "source": "app",
+      "title": "MishMish FR App Store screenshot 02 (focus screen, demo data), lower crop only",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/03/0e/50030e0e-b684-e17d-5de7-4800565d99de/MM-baseline-fr-iphone-02-focus.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/fr/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "6b4b1f50c13113fbff05116c6100a68085f230c861754d943707d5b20f5b2b5e",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "app_room_fr",
+      "type": "image",
+      "source": "app",
+      "title": "MishMish FR App Store screenshot 03 (companion room)",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/8b/f4/5d8bf444-295d-03be-b09b-9e408a0e3757/MM-baseline-fr-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/fr/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "a28d965c103a7b6bde1c24b817227c043e1c22bf95c4ae5cea36c4646f21016b",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "app_practice_fr",
+      "type": "image",
+      "source": "app",
+      "title": "MishMish FR App Store screenshot 05 (personal practice, demo data)",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/ad/f8/65adf8bd-5072-3873-c2a7-d42f2be4765b/MM-baseline-fr-iphone-05-personal-practice.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/fr/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "bedfdd4807d47aa91fede298766ad4250a570b17874ceb146ddd25385769037b",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "app_insights_fr",
+      "type": "image",
+      "source": "app",
+      "title": "MishMish FR App Store screenshot 06 (insights, demo data)",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/c6/53/84c65376-e4e6-03d9-6f6e-128d7969345e/MM-baseline-fr-iphone-06-insights.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/fr/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "9abc2977eb94120a5354217e6919c92eb05a8652a51268f6a8e1925260686f16",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    }
+  ],
+  "post_caption": "Paris, samedi 19 décembre : Maghrib tombe à 16h55. Et toi, à cette heure-là, t’es encore dans le métro, les bras chargés de courses…\nAvec MishMish, tu reçois une alerte à l’heure de chaque adhan. Sur le trajet, ta petite pratique du jour t’attend dans l’appli. Une fois chez toi, tu ouvres un écran calme pour prier, tu appuies sur « J’ai prié » et ta prière s’ajoute à ton calendrier.\nDans l’appli, les horaires sont calculés pour ton lieu et la méthode de ton choix. Vérifie toujours l’horaire de ta mosquée.\nEt toi, le samedi, Maghrib te trouve où ? Dans le métro, en courses, déjà chez toi ?\nAbonnement MishMish Pro, renouvelé automatiquement, sur l’App Store et Google Play.\nLien dans la bio",
+  "contact_sheet": "mishmish-mm-fr-r13-f1-pov-004.contact.png",
+  "_tracking": {
+    "post_id": "mm-fr-r13-pov04",
+    "ct": "tiktok-mm-fr-r13-1",
+    "strategy": "S-mm-fr-F1-pov-maghrib-commute-saturday",
+    "strategy_tags": {
+      "hook": "pov-own-moment+real-time",
+      "format": "F1-screen-only",
+      "language": "fr",
+      "mode": "story+demo",
+      "angle": "maghrib-on-the-way-home-saturday",
+      "prayer": "maghrib",
+      "footage": "app-screens-only"
+    },
+    "account": {
+      "tiktok": "tiktok:@mishmish548 (French MishMish account once created and connected in Zernio)",
+      "instagram": "instagram:@mishmishprayer (never @mishmishapp)"
+    },
+    "slot_utc": {
+      "tiktok": "2026-12-19T19:30:00Z",
+      "instagram_reel": "2026-12-19T20:00:00Z"
+    },
+    "ai_media": false,
+    "gate": "render + contact-sheet review + ChatGPT pre-posting score >= 8/10"
+  },
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_s": 13.8,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "size_bytes": 2929745,
+    "crf": 20,
+    "integrated_lufs": -13.7
+  },
+  "sound": {
+    "source": "pixabay",
+    "title": "Vocal Mmms",
+    "author": "andrewfai",
+    "url": "https://cdn.pixabay.com/download/audio/2024/05/31/audio_dfcc64f061.mp3?filename=andrewfai-vocal-mmms-213611.mp3",
+    "page_url": "https://pixabay.com/music/vocal-vocal-mmms-213611/",
+    "licence_url": "https://pixabay.com/service/license-summary/",
+    "start": 150.0,
+    "sha256": "d0c41a9c24365d82d3a544f16cf68b3e55765cf090024885b9ea97600232075a",
+    "source_integrated_lufs": -22.64,
+    "source_true_peak_dbtp": -13.3,
+    "target_lufs": -14.0
+  },
+  "shots": [
+    {
+      "asset": "app_focus_fr",
+      "duration_s": 2.6,
+      "start_s": 0.0,
+      "crop": [
+        0.215,
+        0.46,
+        0.795,
+        0.94
+      ],
+      "push_in": 0.04,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "Paris, samedi 19 décembre : Maghrib à 16h55",
+          "at": 0.0,
+          "until": 1.4,
+          "pop": "words",
+          "px": 92,
+          "lines": [
+            "Paris, samedi 19",
+            "décembre :",
+            "Maghrib à 16h55"
+          ]
+        },
+        {
+          "text": "Et toi, encore dans le métro",
+          "at": 1.4,
+          "until": 2.6,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Et toi, encore dans",
+            "le métro"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_room_fr",
+      "duration_s": 2.2,
+      "start_s": 0.0,
+      "crop": [
+        0.215,
+        0.36,
+        0.795,
+        0.84
+      ],
+      "push_in": 0.05,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "Une alerte pile à l’heure de l’adhan",
+          "at": 0.0,
+          "until": 2.2,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Une alerte pile à",
+            "l’heure de l’adhan"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_practice_fr",
+      "duration_s": 2.4,
+      "start_s": 0.0,
+      "crop": [
+        0.215,
+        0.35,
+        0.795,
+        0.825
+      ],
+      "push_in": 0.04,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "Dans le métro, ta petite pratique du jour",
+          "at": 0.0,
+          "until": 2.4,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Dans le métro, ta",
+            "petite pratique du",
+            "jour"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_focus_fr",
+      "duration_s": 2.4,
+      "start_s": 0.0,
+      "crop": [
+        0.215,
+        0.46,
+        0.795,
+        0.94
+      ],
+      "push_in": 0.08,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "Chez toi, un écran calme pour prier",
+          "at": 0.0,
+          "until": 1.3,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Chez toi, un écran",
+            "calme pour prier"
+          ]
+        },
+        {
+          "text": "Tu pries, puis « J’ai prié »",
+          "at": 1.3,
+          "until": 2.4,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Tu pries, puis « J’ai",
+            "prié »"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_insights_fr",
+      "duration_s": 2.0,
+      "start_s": 0.0,
+      "crop": [
+        0.215,
+        0.36,
+        0.795,
+        0.84
+      ],
+      "push_in": 0.04,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "Samedi : Maghrib noté dans ton calendrier",
+          "at": 0.0,
+          "until": 2.0,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Samedi : Maghrib",
+            "noté dans ton",
+            "calendrier"
+          ]
+        }
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "MishMish",
+    "store_line": "Abonnement MishMish Pro,\nrenouvelé automatiquement",
+    "url_line": "Lien dans la bio",
+    "duration": 2.2
+  },
+  "site_url": "https://kokolabs-dev.github.io/media/mishmish/mm-fr-r13-f1-pov-004.mp4",
+  "fonts": [
+    "NotoSans-Bold.ttf"
+  ]
+}

@@ -3,9 +3,9 @@
   "id": "mm-fr-007",
   "lang": "fr",
   "storyboard": "content/mishmish/mm-fr-007/storyboard.json",
-  "storyboard_sha256": "3a1a8275de9e8ffabba3bc4ee4a7103354be55af1bc19384e9b1a07d680fdcf7",
+  "storyboard_sha256": "5c15f071fb407e3b7d9720f64b184eb478471ce6f8856418d6b53a92046431ac",
   "renderer_version": "2",
-  "rendered_at_utc": "2026-12-13T11:35:30Z",
+  "rendered_at_utc": "2026-12-13T14:38:16Z",
   "rendered_from_branch": "operator/content-render-fr-r13w2-2026-12-13",
   "font": "NotoSans-Bold.ttf",
   "output": {
@@ -14,9 +14,9 @@
     "fps": 30,
     "duration_s": 13.8,
     "video_codec": "h264",
-    "size_bytes": 770297,
+    "size_bytes": 769808,
     "crf": 21,
-    "poster_bytes": 106734
+    "poster_bytes": 106557
   },
   "transition": "cut",
   "contact_sheet": "mishmish-mm-fr-007.contact.png",
@@ -30,7 +30,7 @@
       "duration_s": 2.0,
       "text": "Tu perds le fil\nde tes adhkar ?",
       "crop": [
-        0.181,
+        0.196,
         0.441,
         0.815,
         0.72
@@ -51,7 +51,7 @@
       "duration_s": 2.4,
       "text": "Le texte arabe\net les références",
       "crop": [
-        0.181,
+        0.196,
         0.441,
         0.815,
         0.72
@@ -67,7 +67,7 @@
     {
       "source": {
         "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/64/57/15/6457159f-88b1-5485-fffe-b11c689b5c29/MM-baseline-fr-iphone-04-adhkar.png/1290x2796bb.jpg",
-        "sha256": "34e51ae51457f200dfb9722ddc924b39f76756223d40707194eb05c28a36b32f"
+        "sha256": "18f742ae99a3f2e01cbc5cbe38003c30a76b4e49811f3d5a19b8aadbbe162920"
       },
       "duration_s": 2.4,
       "text": "Retrouve ta place\npour continuer",
@@ -88,7 +88,7 @@
     {
       "source": {
         "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/ad/f8/65adf8bd-5072-3873-c2a7-d42f2be4765b/MM-baseline-fr-iphone-05-personal-practice.png/1290x2796bb.jpg",
-        "sha256": "e10add191d900468d4a5a7951ab64eae46be4c4ba528981060080642944c06d3"
+        "sha256": "1a8ce6a2e0f4c358176df59c6b33c1416690591b4d4829b481ab80f45f132edf"
       },
       "duration_s": 2.2,
       "text": "Ajoute une pratique\npersonnelle",
@@ -109,7 +109,7 @@
     {
       "source": {
         "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/8b/f4/5d8bf444-295d-03be-b09b-9e408a0e3757/MM-baseline-fr-iphone-03-companion-room.png/1290x2796bb.jpg",
-        "sha256": "ec80f09282bcca2d96135eeb58c2a960ac23086773265917869e4a0222fe2c9e"
+        "sha256": "a28d965c103a7b6bde1c24b817227c043e1c22bf95c4ae5cea36c4646f21016b"
       },
       "duration_s": 2.0,
       "text": "Avec un peu\nde compagnie",

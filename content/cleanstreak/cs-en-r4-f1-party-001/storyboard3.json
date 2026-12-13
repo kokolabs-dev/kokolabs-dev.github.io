@@ -1,0 +1,115 @@
+{
+  "schema": 3,
+  "kind": "video",
+  "app": "cleanstreak",
+  "id": "cs-en-r4-f1-party-001",
+  "lang": "en-US",
+  "format": "F1-en (render3, no AI)",
+  "notes": "Piece 1 of 4 (r4) for @cleanstreak.app4, slot Mon 21 Dec. Task prop:cs:content-en-app4-r4-posts:2026-12-13. WRITTEN, NOT YET RENDERED. F1 struggle moment, seasonal: the holiday party smoke break. Hook = situation question from 0.0 s, then a CONCRETE NUMBER (clock time '8:05') at 1.2 s (13 Dec lesson: the only CS follow came from a number hook). Payoff: sit in the car one minute, check the streak (real counter screen, demo data), walk back in. ASSETS AND TRIMS REUSED EXACTLY from cs-en-r3-car-001 (PASS at 12:28Z, 13 Dec): Pexels 8388280 trims 2.0-4.4 (car-001 shot 1), 4.6-7.4 (shot 3), 7.6-10.0 (shot 4), same push_in values; no new frame range. Counter screen crop C1 [0.15116, 0.2995, 0.84884, 0.87175] = the crop of cs-en-r3-coffee-001 shot 3 / cs-en-r3-text-001 shot 3 (PASS), push_in 0, band caption 'Check your streak / Demo data' is the exact caption of text-001 shot 3 (laid out and passed there). Every caption <= 8 words and 2 lines, every line <= 17 characters (estimated <= 9.4 em at 92 px). Sound: the same CC0 pad as car-001 at start 60 s (60 + 12.6 s inside the 4:04 file).",
+  "_lesson_applied": "Viewer's own moment in second 1 (car-001 / cs-ar-r3-026 structure) + a number on screen by 1.2 s; seasonal trigger (office and family holiday parties, week of 21 Dec).",
+  "_ai_media": false,
+  "assets": {
+    "car_hands": {
+      "type": "video",
+      "source": "pexels",
+      "title": "A Person's Hands on a Steering Wheel",
+      "author": "cottonbro studio",
+      "url": "https://videos.pexels.com/video-files/8388280/8388280-uhd_2732_1440_25fps.mp4",
+      "page_url": "https://www.pexels.com/video/a-person-s-hands-on-a-steering-wheel-8388280/",
+      "licence_url": "https://www.pexels.com/license/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "notes": "same file and the same three trims as cs-en-r3-car-001 (PASS 13 Dec 12:28Z)"
+    },
+    "counter": {
+      "type": "image",
+      "source": "app",
+      "title": "CleanStreak US store screenshot 1 Streak (demo data)",
+      "author": "CleanStreak",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2a/87/15/2a8715ea-28f3-8d71-7ff3-1222c145bb55/1-Streak.jpg/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/us/app/id6759622418"
+    }
+  },
+  "shots": [
+    {
+      "asset": "car_hands",
+      "start": 2.0,
+      "duration": 2.4,
+      "push_in": 0.05,
+      "caption_style": "outline",
+      "captions": [
+        { "text": "Holiday party\ntonight?", "at": 0.0, "until": 1.2 },
+        { "text": "Smoke break\nat 8:05?", "at": 1.2, "until": 2.4, "pop": "words" }
+      ]
+    },
+    {
+      "asset": "car_hands",
+      "start": 4.6,
+      "duration": 2.8,
+      "push_in": 0.04,
+      "caption_style": "outline",
+      "captions": [
+        { "text": "Sit in the car\nfor one minute", "at": 0.0, "until": 2.8 }
+      ]
+    },
+    {
+      "asset": "counter",
+      "duration": 2.4,
+      "crop": [0.15116, 0.2995, 0.84884, 0.87175],
+      "push_in": 0.0,
+      "notes": "CROP C1, identical to cs-en-r3-coffee-001 shot 3 and cs-en-r3-text-001 shot 3 (PASS); measurements written on coffee-001. Same caption text as text-001 shot 3.",
+      "caption_style": "band",
+      "captions": [
+        { "text": "Check your streak\nDemo data", "at": 0.0, "until": 2.4 }
+      ]
+    },
+    {
+      "asset": "car_hands",
+      "start": 7.6,
+      "duration": 2.4,
+      "push_in": 0.04,
+      "caption_style": "outline",
+      "captions": [
+        { "text": "Walk back in.\nStreak intact.", "at": 0.0, "until": 2.4 }
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "CleanStreak",
+    "store_line": "Subscription required, auto-renews\nApp Store",
+    "url_line": "Not medical treatment",
+    "duration": 2.6
+  },
+  "sound": {
+    "source": "wikimedia-cc0",
+    "title": "bee-hive-pad-master",
+    "author": "John Bartmann",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/John_Bartmann_-_bee-hive-pad-master_%28audio%29.ogg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:John_Bartmann_-_bee-hive-pad-master_(audio).ogg",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "start": 60.0,
+    "notes": "CC0 1.0, same file as car-001 (start 120 there); 60 s + 12.6 s is inside the 4:04 file."
+  },
+  "post_caption": "Holiday party at 8, smoke break at 8:05? That's the moment.\nSit in the car for one minute. Check your streak. Then walk back in.\n\nWhat's your plan for party season? Tell us in the comments.\n\nCleanStreak follows your streak and lets you log urges and how strong they were. The app screen in this video shows demo data.\nSubscription required (App Store), renews automatically unless canceled. Not medical treatment.\n\n#quitsmoking #stopsmoking #cravings #holidayparty",
+  "_strategy": {
+    "id": "cs-en-s04",
+    "hook": "struggle moment + concrete number (clock time 8:05), second instance after cs-en-r3-text-001",
+    "format": "F1-en-render3 (stock footage, one app screen)",
+    "lang": "en-US",
+    "mode": "story+demo",
+    "angle": "holiday party smoke break"
+  },
+  "_tracking": {
+    "account": "tiktok:@cleanstreak.app4",
+    "tiktok": "https://apps.apple.com/us/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-en-r4-party&mt=8",
+    "instagram": "https://apps.apple.com/us/app/id6759622418?pt=<PT_TOKEN>&ct=ig-cs-en-r4-party&mt=8",
+    "ai_media": false
+  },
+  "_claims": [
+    { "on_screen": "Holiday party tonight? / Smoke break at 8:05?", "description": "the viewer's situation as a question, no app claim" },
+    { "on_screen": "Sit in the car for one minute", "description": "a suggestion, no medical promise, no app claim" },
+    { "on_screen": "Check your streak / Demo data", "description": "US lookup 13 Dec 2026 (v3.0.8) description: 'Follow your streak, celebrate milestones, and keep your reasons for change close.' 1-Streak screenshot, demo data" },
+    { "on_screen": "Walk back in. Streak intact.", "description": "the viewer's outcome if they do not smoke; no health claim" },
+    { "on_screen": "post caption: log urges and how strong they were", "description": "US lookup: 'Log urges and their intensity so you can reflect on difficult moments and what helped.'" },
+    { "on_screen": "Subscription required, auto-renews / App Store / Not medical treatment", "description": "US lookup: 'New users need a subscription to complete setup.' / 'Subscriptions renew automatically at the displayed price unless canceled.' / 'AI suggestions are generated automatically and are not medical advice.'" }
+  ]
+}

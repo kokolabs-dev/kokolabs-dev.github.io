@@ -1,0 +1,69 @@
+{
+  "schema": 3,
+  "kind": "carousel",
+  "variant": "before-after",
+  "app": "cleanstreak",
+  "id": "cs-ar-r4-f2-count-001",
+  "lang": "ar-SA",
+  "format": "F2",
+  "arabic_font": "sans",
+  "notes": "Written by prop:cs:content-ar-r4-posts:2026-12-13 (13 Dec 2026). F2 2-slide before/after (TikTok photo mode): F2 had the best CleanStreak TikTok completion (cs-ar-r3-ba-015, 9.0%). New contrast, not a repost of ba-015 (day 1 vs day 45), stills-027 (first-week nights) or stills-025 (traffic): BEFORE you counted cigarettes left in the pack, AFTER you count days. Promises no outcome: it changes what you count, not how you will feel. Slide 1 = Pixabay 3134 city_night at 8.0 s, the frame that rendered and posted in cs-ar-r3-stills-017 (no new stock, no new frame). Slide 2 = live ar-SA App Store screenshot 01 (demo data), exact crop [0.035,0.131,0.965,0.892] and exact band layout of cs-ar-r3-stills-027 (PASS: 1 text line + 2 sub lines, app name alone on sub line 1); sub line 2 = «بيانات تجريبية» + subscription; «ليس علاجًا طبيًا» is in the post caption so the band keeps the proven height. No ':', '·', '…', '=' on slides. Not rendered, not reviewed.",
+  "_strategy": {
+    "id": "cs-s25",
+    "hook_type": "before/after contrast (count cigarettes -> count days) + comment prompt",
+    "format": "F2 before-after TikTok photo",
+    "language": "ar-SA (Gulf, plain)",
+    "mode": "demo payoff (counter)",
+    "compare_with": ["cs-s10 ba-015 (82 TT, 9.0% completion)", "cs-s22 stills-027 (F2 nights)", "cs-ar-r3-stills-025 (F2 traffic, 20 Dec)"]
+  },
+  "_review_focus": [
+    "Slide 1: no readable sign, tower name, logo or face in the city frame at 8.0 s; title readable alone as a grid cover.",
+    "Slide 2: compare with stills-027 slide 2: same crop, same band height; counter digits visible; 'CleanStreak' alone on its line; no tofu."
+  ],
+  "_tracking": {
+    "tiktok": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-ar-r4-count&mt=8",
+    "note": "TikTok photo only (IG carousels 0-7 views, 11 Dec rule)."
+  },
+  "assets": {
+    "city_night": {
+      "type": "video",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2016/05/12/3134-166335905_large.mp4",
+      "page_url": "https://pixabay.com/videos/city-night-cityscape-skyline-3134/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "title": "Nighttime cityscape with illuminated skyscrapers",
+      "author": "Life-Of-Vids",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"]
+    },
+    "counter": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/ab/95/8dab9504-1169-fe51-2893-7a893eee8051/2026-11-16-ar-SA-01-progress.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "title": "CleanStreak ar-SA App Store screenshot 01 (progress counter, demo data)",
+      "author": "CleanStreak"
+    }
+  },
+  "slides": [
+    {
+      "asset": "city_night",
+      "at": 8.0,
+      "caption_style": "outline",
+      "text": "قبل\nتعدّ كم سيجارة باقي",
+      "sub": "وأنت، وش كنت تعدّ؟ اكتبها بالتعليقات"
+    },
+    {
+      "asset": "counter",
+      "crop": [0.035, 0.131, 0.965, 0.892],
+      "caption_style": "band",
+      "text": "وبعدها تعدّ الأيام",
+      "sub": "CleanStreak\nبيانات تجريبية، يتطلّب اشتراكًا"
+    }
+  ],
+  "post_caption": "إعلان\nقبل، تعدّ كم سيجارة باقي في العلبة ومتى تشتري غيرها. وبعدها، تعدّ الأيام.\nCleanStreak يعدّ أيامك من يوم وقفت. الشاشة بيانات تجريبية من صفحة المتجر.\nالتطبيق يتطلب اشتراكًا عبر App Store، وهو مو علاج طبي.\nوأنت، وش كنت تعدّ قبل؟ اكتبها بالتعليقات.\n#ترك_التدخين #الإقلاع_عن_التدخين #بدون_دخان #السعودية",
+  "_claims": {
+    "قبل تعدّ كم سيجارة باقي / وبعدها تعدّ الأيام": "relatable contrast about the viewer; no outcome or health claim",
+    "CleanStreak يعدّ أيامك من يوم وقفت": "live description: tracks time since quitting (screenshot 01, demo data)",
+    "يتطلّب اشتراكًا / مو علاج طبي / بيانات تجريبية / إعلان": "as in stills-017 / stills-027"
+  }
+}

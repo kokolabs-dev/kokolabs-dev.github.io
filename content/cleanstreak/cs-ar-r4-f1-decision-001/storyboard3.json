@@ -1,0 +1,126 @@
+{
+  "schema": 3,
+  "kind": "video",
+  "app": "cleanstreak",
+  "id": "cs-ar-r4-f1-decision-001",
+  "lang": "ar-SA",
+  "format": "F1",
+  "arabic_font": "sans",
+  "notes": "Written by prop:cs:content-ar-r4-posts:2026-12-13 (13 Dec 2026). Applies the cs-ar-r3-026-m2 lesson (scored 8.5 by ChatGPT batch R): an UNRESOLVED DECISION in second 1 («الساعة ١١ الليل / تطلع تشتري علبة؟»), payoff on a real app screen from 1.6 s (done by 3.5 s), and the decision handed back to the viewer at the end. New situation (late-night run to buy a pack), not a repost of 026 (2 am text) or 024 (after meal). Stock = Pixabay 27186 crescent moon (passed in cs-ar-r3-stills-027 at 4.0 s and rendered in stills-017 at 1/3/5/7 s; clip measured 10 s); video trims 3.0-4.6 s and 6.0-7.8 s stay inside it. No person, no cigarette shown. App screens = live ar-SA App Store screenshots (demo data) with the exact crops of the PASS pieces: counter [0.035,0.131,0.965,0.892] (cs-ar-r3-026 and 024), workbook [0.041,0.0,1.0,0.7845] (cs-ar-r3-026 and 024). Band captions: workbook 2 lines like 024 (PASS); counter 2 lines, between the PASS 1-line (026) and 3-line (024) bands on the same crop: the review must confirm no UI text cut by or showing next to the band. Every app-screen caption carries «بيانات تجريبية» as its 2nd line. Max 8 words and 2 lines per caption. End card = cs-ar-r3-026 (PASS) wording. Sound: render bed is the CC0 pad used by 024/026 (placeholder); publish the coordinator's -m1 remix (see _sound_m1). Not rendered, not reviewed.",
+  "_strategy": {
+    "id": "cs-s24",
+    "hook_type": "unresolved decision in second 1 (late-night pack run), payoff by 3.5 s",
+    "trigger": "night / boredom",
+    "format": "F1 video",
+    "language": "ar-SA (Gulf, plain)",
+    "mode": "demo payoff (counter, workbook)",
+    "compare_with": ["cs-ar-r3-026-m2 (F1, 8.5 pre-post score, posted 14 Dec)", "cs-s26 cs-ar-r4-f4-askdays-001 (comment-question hook, 24 Dec)"]
+  },
+  "_review_focus": [
+    "Hook cell (0.3 s): only the hook + moon/clouds; nothing else readable.",
+    "Counter shot: 2-line band does not cover the ring digits and no UI label is sliced by the band edge.",
+    "Workbook shot: band not over the exercise title (as in 024/026).",
+    "End card says اشتراك and «ليس علاجًا طبيًا»; «١١» in Arabic-Indic digits."
+  ],
+  "_sound_m1": {
+    "source": "pixabay",
+    "licence_url": "https://pixabay.com/service/license-summary/",
+    "notes": "Coordinator remix as for 024/026-m1: a calm licensed Pixabay instrumental bed (page URL + licence recorded in the handoff), different from the bed of the previous CleanStreak video, plus one soft whoosh into shot 2. Target -14 LUFS. If no new bed is chosen, Vocal Mmms (https://pixabay.com/music/vocal-vocal-mmms-213611/, andrewfai) at start 90.0 s."
+  },
+  "_tracking": {
+    "tiktok": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-ar-r4-decision&mt=8",
+    "instagram": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=ig-cs-ar-r4-decision&mt=8"
+  },
+  "assets": {
+    "crescent": {
+      "type": "video",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2019/09/24/27186-362518474_large.mp4",
+      "page_url": "https://pixabay.com/videos/crescent-moon-cloud-night-sky-27186/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "title": "Crescent moon and moving clouds",
+      "author": "motionstock"
+    },
+    "counter": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/ab/95/8dab9504-1169-fe51-2893-7a893eee8051/2026-11-16-ar-SA-01-progress.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "title": "CleanStreak ar-SA App Store screenshot 01 (progress counter, demo data)",
+      "author": "CleanStreak"
+    },
+    "workbook": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/b0/9a/38b09a9b-ad45-e893-c816-a35dfda84a50/2026-11-16-ar-SA-07-daily-workbook.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "title": "CleanStreak ar-SA App Store screenshot 07 (daily exercises, demo data)",
+      "author": "CleanStreak"
+    }
+  },
+  "shots": [
+    {
+      "asset": "crescent",
+      "start": 3.0,
+      "duration": 1.6,
+      "push_in": 0.06,
+      "caption_style": "outline",
+      "captions": [
+        {"text": "الساعة ١١ الليل\nتطلع تشتري علبة؟", "at": 0.0, "until": 1.6}
+      ]
+    },
+    {
+      "asset": "counter",
+      "duration": 2.2,
+      "crop": [0.035, 0.131, 0.965, 0.892],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        {"text": "قبل ما تطلع، شوف عدّادك\nبيانات تجريبية", "at": 0.0, "until": 2.2}
+      ]
+    },
+    {
+      "asset": "workbook",
+      "duration": 2.4,
+      "crop": [0.041, 0.0, 1.0, 0.7845],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        {"text": "وجرّب تمرين اليوم بدلها\nبيانات تجريبية", "at": 0.0, "until": 2.4}
+      ]
+    },
+    {
+      "asset": "crescent",
+      "start": 6.0,
+      "duration": 1.8,
+      "push_in": 0.04,
+      "caption_style": "outline",
+      "captions": [
+        {"text": "وأنت، تطلع ولا تكمل؟", "at": 0.0, "until": 1.8, "pop": "words"}
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "CleanStreak",
+    "store_line": "يتطلّب اشتراكًا على آب ستور",
+    "url_line": "ليس علاجًا طبيًا",
+    "duration": 2.2
+  },
+  "sound": {
+    "source": "wikimedia-cc0",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/John_Bartmann_-_bee-hive-pad-master_%28audio%29.ogg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:John_Bartmann_-_bee-hive-pad-master_(audio).ogg",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "title": "bee-hive-pad-master (100 Ambient Atmospheric Soundtracks, Straylight Drones Collection)",
+    "author": "John Bartmann",
+    "start": 30.0,
+    "notes": "Render placeholder (024 rendered from 60.0 s for 14.4 s, so 30.0-40.2 s is inside the file). Publish the -m1 remix."
+  },
+  "post_caption": "إعلان | الساعة ١١ الليل، والمحل قريب، وتقول لنفسك: علبة وحدة بس. قبل ما تطلع، افتح CleanStreak وشوف كم يوم صار لك، وجرّب تمرين اليوم. الشاشات بيانات تجريبية. التطبيق يتطلّب اشتراكًا، وهو ليس علاجًا طبيًا. وأنت، تطلع ولا تكمل؟",
+  "_claims": {
+    "شوف عدّادك / كم يوم صار لك": "live description: tracks time since quitting (screenshot 01, demo data)",
+    "جرّب تمرين اليوم": "live description: daily exercises / workbook (screenshot 07); Pro, covered by the subscription line",
+    "الساعة ١١ الليل، تطلع تشتري علبة؟": "question about the viewer's moment; no app claim, no outcome promised"
+  }
+}

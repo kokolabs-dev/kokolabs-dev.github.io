@@ -1,0 +1,128 @@
+{
+  "schema": 3,
+  "kind": "video",
+  "app": "cleanstreak",
+  "id": "cs-ar-r4-f4-askdays-001",
+  "lang": "ar-SA",
+  "format": "F4",
+  "arabic_font": "sans",
+  "notes": "Written by prop:cs:content-ar-r4-posts:2026-12-13 (13 Dec 2026). NEW hook strategy under test: the comment question IS the hook («كم يوم صار لك بلا دخان؟ / اكتبه بالتعليقات», 8 words), asking for a one-number reply in second 1, instead of a struggle moment. Runs side by side with cs-ar-r4-f1-decision-001 (22 Dec, F1 decision hook), same channels and time. Stock = Pixabay 9490 hands typing (cs-ar-r3-026, PASS): trims 1.0-3.2 s and 5.0-6.8 s lie inside the windows that passed in 026 (1.0-3.6, 5.0-6.8): typing matches 'write the number'. App screens = live ar-SA App Store screenshots (demo data), exact crops of the PASS pieces: counter [0.035,0.131,0.965,0.892] (026/024), milestones [0.036,0.128,0.964,0.8875] (026/024). Milestones caption is ONE line, «بيانات تجريبية», same length and band as 024's PASS one-liner «واحتفل بمحطّاتك». Counter caption 2 lines (see review focus). Every app screen carries «بيانات تجريبية». Max 8 words and 2 lines per caption. End card = 026 PASS wording. Render sound = CC0 pad (placeholder); publish the coordinator's -m1 remix. Not rendered, not reviewed.",
+  "_strategy": {
+    "id": "cs-s26",
+    "hook_type": "comment question as the hook (one-number reply: days without smoking)",
+    "trigger": "community / identity",
+    "format": "F4 video: stock opener, then real app screens",
+    "language": "ar-SA (Gulf, plain)",
+    "mode": "demo",
+    "compare_with": ["cs-s24 cs-ar-r4-f1-decision-001 (decision hook, 22 Dec)", "cs-s10 ba-015 caption prompt «كم يوم صار لك؟» (caption only, not the hook)"]
+  },
+  "_review_focus": [
+    "Hook cell (0.3 s): hook + hands only; no face, no phone logo, no readable Latin chat text (as checked on 026).",
+    "Counter shot: 2-line band does not cover the ring digits; no UI label sliced by or showing next to the band.",
+    "Milestones shot: one-line band at the same place as 024's; no milestone row cut by its edges.",
+    "End card: اشتراك + «ليس علاجًا طبيًا»."
+  ],
+  "_sound_m1": {
+    "source": "pixabay",
+    "licence_url": "https://pixabay.com/service/license-summary/",
+    "notes": "Coordinator remix: calm licensed Pixabay bed different from cs-ar-r4-f1-decision-001's, plus soft keyboard taps in shot 1. Target -14 LUFS. Record page + licence URL in the handoff."
+  },
+  "_pinned_comment": "اكتب رقمك، حتى لو كان ١. نرد على كل رقم.",
+  "_tracking": {
+    "tiktok": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-ar-r4-askdays&mt=8",
+    "instagram": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=ig-cs-ar-r4-askdays&mt=8"
+  },
+  "assets": {
+    "hand_typing": {
+      "type": "video",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2017/06/02/9490-220088148_large.mp4",
+      "page_url": "https://pixabay.com/videos/smartphone-mobile-phone-hand-finger-9490/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "title": "Hands typing a message on a smartphone",
+      "author": "chayka1270"
+    },
+    "counter": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/ab/95/8dab9504-1169-fe51-2893-7a893eee8051/2026-11-16-ar-SA-01-progress.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "title": "CleanStreak ar-SA App Store screenshot 01 (progress counter, demo data)",
+      "author": "CleanStreak"
+    },
+    "milestones": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/d3/dc/6bd3dcfb-8978-eab8-b1be-5fc243b44ab9/2026-11-16-ar-SA-03-milestones.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "title": "CleanStreak ar-SA App Store screenshot 03 (milestones, demo data)",
+      "author": "CleanStreak"
+    }
+  },
+  "shots": [
+    {
+      "asset": "hand_typing",
+      "start": 1.0,
+      "duration": 2.2,
+      "push_in": 0.06,
+      "caption_style": "outline",
+      "captions": [
+        {"text": "كم يوم صار لك بلا دخان؟\nاكتبه بالتعليقات", "at": 0.0, "until": 2.2}
+      ]
+    },
+    {
+      "asset": "hand_typing",
+      "start": 5.0,
+      "duration": 1.8,
+      "push_in": 0.04,
+      "caption_style": "outline",
+      "captions": [
+        {"text": "حتى لو كان يوم واحد", "at": 0.0, "until": 1.8, "pop": "words"}
+      ]
+    },
+    {
+      "asset": "counter",
+      "duration": 2.4,
+      "crop": [0.035, 0.131, 0.965, 0.892],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        {"text": "يحسبها لك من يوم وقفت\nبيانات تجريبية", "at": 0.0, "until": 2.4}
+      ]
+    },
+    {
+      "asset": "milestones",
+      "duration": 1.8,
+      "crop": [0.036, 0.128, 0.964, 0.8875],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        {"text": "بيانات تجريبية", "at": 0.0, "until": 1.8}
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "CleanStreak",
+    "store_line": "يتطلّب اشتراكًا على آب ستور",
+    "url_line": "ليس علاجًا طبيًا",
+    "duration": 2.2
+  },
+  "sound": {
+    "source": "wikimedia-cc0",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/John_Bartmann_-_bee-hive-pad-master_%28audio%29.ogg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:John_Bartmann_-_bee-hive-pad-master_(audio).ogg",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "title": "bee-hive-pad-master (100 Ambient Atmospheric Soundtracks, Straylight Drones Collection)",
+    "author": "John Bartmann",
+    "start": 45.0,
+    "notes": "Render placeholder (45.0-55.4 s, inside the 60.0-74.4 s range 024 already rendered from). Publish the -m1 remix."
+  },
+  "post_caption": "إعلان | كم يوم صار لك بلا دخان؟ اكتب الرقم بالتعليقات، حتى لو كان يوم واحد. نرد على كل رقم. في CleanStreak العدّاد يحسب أيامك من يوم وقفت، ومحطّاتك قدّامك. الشاشات بيانات تجريبية. التطبيق يتطلّب اشتراكًا، وهو ليس علاجًا طبيًا.",
+  "_claims": {
+    "كم يوم صار لك؟ اكتب الرقم": "question to the viewer; no claim",
+    "يحسبها لك من يوم وقفت": "live description: tracks time since quitting (screenshot 01, demo data)",
+    "ومحطّاتك قدّامك (caption only)": "live description: milestones (screenshot 03)",
+    "نرد على كل رقم": "a promise the coordinator must keep at the 24 h check (reply to every number comment, brand voice, no medical advice)"
+  }
+}

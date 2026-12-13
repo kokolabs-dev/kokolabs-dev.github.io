@@ -1,0 +1,97 @@
+{
+  "schema": 3,
+  "kind": "carousel",
+  "variant": "story",
+  "app": "cleanstreak",
+  "id": "cs-ar-r4-f3-money2027-001",
+  "lang": "ar-SA",
+  "format": "F3",
+  "arabic_font": "sans",
+  "notes": "Written by prop:cs:content-ar-r4-posts:2026-12-13 (13 Dec 2026). Builds on cs-ar-r3-stills-017 (money carousel «٢٠ ريال باليوم»: TT 66 views, 2.4 s avg watch, the FIRST CleanStreak follow; research content-posted-2026-12-13). New angle, not a repost: a different hypothetical daily spend (٢٥ ريال), framed on the new year 2027 (slot Mon 21 Dec), plus a 5-year number. All amounts are a stated hypothetical (slide 1 sub «مثال حسابي») and arithmetic only: 25x7=175, 25x31=775 (January 2027 has 31 days), 25x90=2250, 25x365=9125, 5 years = 45625 or 45650 with the 2028 leap day, so «أكثر من ٤٥ ألف» is true either way. No claim about cigarette prices or about the app's numbers. Stock = the same two Pixabay clips at the SAME frame times that rendered and posted in cs-ar-r3-stills-017 (city_night 2/5/8/11/14 s, crescent 1/3/5/7 s; crescent 4.0 s also passed in cs-ar-r3-stills-027): no new stock, no new frame. Slide 10 = live ar-SA App Store screenshot 01 (demo data) with the exact crop [0.035,0.131,0.965,0.892] and the exact band layout (1 text line + 2 sub lines, app name alone on sub line 1) of cs-ar-r3-stills-027 (PASS, review prop:cs:review:r3-022-027-contact-sheets-r2, 13 Dec). Sub line 2 carries «بيانات تجريبية» and the subscription; «ليس علاجًا طبيًا» moved to the post caption so the band keeps the proven 3-line height. Glyphs: no ':', '=', '·', '…', '×' or '%' on slides; Arabic-Indic digits only. Max 2 lines per text and per sub. Not rendered, not reviewed.",
+  "_strategy": {
+    "id": "cs-s23",
+    "hook_type": "concrete money number (SAR), new-year framing",
+    "format": "F3 10-slide story carousel (TikTok photo mode)",
+    "language": "ar-SA (Gulf, plain)",
+    "mode": "story then demo",
+    "compare_with": ["cs-s12 cs-ar-r3-stills-017 (٢٠ ريال باليوم: 66 TT, 2.9% completion, 1 follow)"]
+  },
+  "_review_focus": [
+    "Slide 10: band must not cover the counter digits/ring; no UI text cut through or showing next to the band (same crop + same 3-line band as stills-027: compare the two cells side by side).",
+    "Slides 1-9: no readable sign, tower name, logo or face in the city_night frames (same frames as stills-017).",
+    "No tofu boxes on '؟' '،' or the digits."
+  ],
+  "_tracking": {
+    "tiktok": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-ar-r4-money2027&mt=8",
+    "note": "TikTok photo only (IG carousels 0-7 views, 11 Dec rule). ct counted only once pt is appended."
+  },
+  "assets": {
+    "city_night": {
+      "type": "video",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2016/05/12/3134-166335905_large.mp4",
+      "page_url": "https://pixabay.com/videos/city-night-cityscape-skyline-3134/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "title": "Nighttime cityscape with illuminated skyscrapers",
+      "author": "Life-Of-Vids",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"]
+    },
+    "crescent": {
+      "type": "video",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2019/09/24/27186-362518474_large.mp4",
+      "page_url": "https://pixabay.com/videos/crescent-moon-cloud-night-sky-27186/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "title": "Crescent moon and moving clouds",
+      "author": "motionstock",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"]
+    },
+    "counter": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/ab/95/8dab9504-1169-fe51-2893-7a893eee8051/2026-11-16-ar-SA-01-progress.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "title": "CleanStreak ar-SA App Store screenshot 01 (progress counter, demo data)",
+      "author": "CleanStreak"
+    }
+  },
+  "slides": [
+    { "asset": "city_night", "at": 2.0, "caption_style": "outline",
+      "text": "٢٥ ريال باليوم\nكم تصير في ٢٠٢٧؟",
+      "sub": "مثال حسابي، كمّل لآخر صورة" },
+    { "asset": "crescent", "at": 1.0, "caption_style": "outline",
+      "text": "أول أسبوع\n١٧٥ ريال",
+      "sub": "٢٥ ريال في ٧ أيام" },
+    { "asset": "city_night", "at": 5.0, "caption_style": "outline",
+      "text": "يناير كامل\n٧٧٥ ريال",
+      "sub": "٢٥ ريال في ٣١ يوم" },
+    { "asset": "crescent", "at": 3.0, "caption_style": "outline",
+      "text": "٣ شهور\n٢٢٥٠ ريال",
+      "sub": "٢٥ ريال في ٩٠ يوم" },
+    { "asset": "city_night", "at": 8.0, "caption_style": "outline",
+      "text": "سنة ٢٠٢٧ كاملة\n٩١٢٥ ريال",
+      "sub": "٢٥ ريال في ٣٦٥ يوم" },
+    { "asset": "crescent", "at": 5.0, "caption_style": "outline",
+      "text": "٥ سنين\nأكثر من ٤٥ ألف ريال",
+      "sub": "٩١٢٥ ريال كل سنة" },
+    { "asset": "city_night", "at": 11.0, "caption_style": "outline",
+      "text": "وش بتسوي فيها؟",
+      "sub": "اكتبها في التعليقات" },
+    { "asset": "crescent", "at": 7.0, "caption_style": "outline",
+      "text": "مصروفك غير؟",
+      "sub": "اضرب مصروفك اليومي في ٣٦٥" },
+    { "asset": "city_night", "at": 14.0, "caption_style": "outline",
+      "text": "وكل يوم بدون دخان\nينحسب لك",
+      "sub": "من أول يوم توقف" },
+    { "asset": "counter", "crop": [0.035, 0.131, 0.965, 0.892], "caption_style": "band",
+      "text": "عدّاد أيامك من يوم وقفت",
+      "sub": "CleanStreak\nبيانات تجريبية، يتطلّب اشتراكًا" }
+  ],
+  "post_caption": "إعلان\nلو تصرف ٢٥ ريال باليوم على الدخان، سنة ٢٠٢٧ كاملة تطلع ٩١٢٥ ريال. رقمك يمكن أقل أو أكثر، اضرب مصروفك اليومي في ٣٦٥.\nCleanStreak يعدّ أيامك من يوم وقفت، ويعطيك تقدير للمبلغ اللي وفّرته حسب المصروف اللي تدخله.\nالشاشة بيانات تجريبية من صفحة المتجر. التطبيق يتطلب اشتراكًا عبر App Store، وهو مو علاج طبي.\nوش بتسوي بالمبلغ؟ اكتبها في التعليقات.\n#ترك_التدخين #بدون_دخان #توفير #السعودية",
+  "_claims": {
+    "riyal figures": "hypothetical spend stated with «لو» / «مثال حسابي»; arithmetic in notes; no price claim",
+    "عدّاد أيامك من يوم وقفت": "live ar-SA description «تتبّع المدة منذ توقفك» (as cited in cs-ar-r3-stills-017); slide 10 shows the counter",
+    "تقدير للمبلغ اللي وفّرته حسب المصروف اللي تدخله (caption only)": "live ar-SA description «شاهد تقديرًا للمبلغ الذي وفّرته بناءً على الإنفاق الذي تدخله» (cited in stills-017, 10 Dec; not re-read by this session: no live lookup available offline, re-check at review)",
+    "يتطلّب اشتراكًا / مو علاج طبي / بيانات تجريبية / إعلان": "as in cs-ar-r3-stills-017 / stills-027"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "cs-ar-r4-f1-decision-001",
+  "publish_variant": "cs-ar-r4-f1-decision-001-m1",
+  "strategy_tag": "cs-s24",
+  "strategy_tags": {"hook": "unresolved decision in second 1, payoff by 3.5 s", "trigger": "night / boredom (late-night pack run)", "format": "F1 video", "language": "ar-SA (Gulf, plain)", "mode": "demo"},
+  "ai_media": false,
+  "status": "WRITTEN, NOT YET RENDERED (prop:cs:content-ar-r4-posts:2026-12-13). Do not post until the contact sheet passes review, the -m1 sound remix exists and ChatGPT scores >= 8/10.",
+  "slot": {
+    "proposed_by": "prop:cs:content-ar-r4-posts:2026-12-13",
+    "status": "PROPOSAL: no CleanStreak post.json on the base holds 22 Dec (cs-ar-r3-stills-027's old desk_slot 22 Dec 14:00Z is stale: it was scheduled 16 Dec). Check Zernio before queuing."
+  },
+  "posts": [
+    {
+      "channel": "tiktok",
+      "account": "@cleanstreak8",
+      "scheduled_for": "2026-12-22T18:00:00Z",
+      "local_time": "Tue 22 Dec 21:00 Riyadh / 19:00 Brussels",
+      "tracking_link": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-ar-r4-decision&mt=8",
+      "disclosure": "TikTok brand_organic (commercial content on)"
+    },
+    {
+      "channel": "instagram_reels",
+      "account": "@cleanstreak.sobriety",
+      "scheduled_for": "2026-12-22T18:30:00Z",
+      "local_time": "Tue 22 Dec 21:30 Riyadh / 19:30 Brussels",
+      "note": "Trial reel if offered",
+      "tracking_link": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=ig-cs-ar-r4-decision&mt=8"
+    }
+  ],
+  "youtube_shorts": "skip: no CleanStreak channel on record",
+  "caption": "إعلان | الساعة ١١ الليل، والمحل قريب، وتقول لنفسك: علبة وحدة بس. قبل ما تطلع، افتح CleanStreak وشوف كم يوم صار لك، وجرّب تمرين اليوم. الشاشات بيانات تجريبية. التطبيق يتطلّب اشتراكًا، وهو ليس علاجًا طبيًا. وأنت، تطلع ولا تكمل؟",
+  "hashtags": ["#ترك_التدخين", "#الإقلاع_عن_التدخين", "#بدون_دخان", "#CleanStreak"],
+  "tracking_note": "pt provider token missing since 9 Dec: ct is not counted until it is appended.",
+  "readout": "TikTok at 48 h (24 Dec 18:00Z) and 7 days, Instagram at 24 h, against cs-ar-r3-026-m2 (same F1 rule) and cs-ar-r4-f4-askdays-001 (24 Dec, other hook). Quality bar: TT avg watch >= 4 s or completion >= 10%, IG skip < 40%. If avg watch beats 026-m2, keep 'decision in second 1' as the CleanStreak video default; if both are under 2 s avg watch, the hook text is not the problem: test a different first frame (hand POV F5) next.",
+  "gates_before_posting": [
+    "render3 renders it (status rendered)",
+    "contact sheet PASS on every cell (hook cell = hook + moon only; counter band 2 lines: ring digits visible, no UI label sliced; workbook band not over the exercise title; end card اشتراك + «ليس علاجًا طبيًا»)",
+    "-m1 sound remix at about -14 LUFS with its Pixabay page + licence URL recorded",
+    "ChatGPT pre-posting score >= 8/10 (CHATGPT_REQUEST.md Q2)",
+    "caption has no free/مجان (checked 13 Dec)"
+  ]
+}

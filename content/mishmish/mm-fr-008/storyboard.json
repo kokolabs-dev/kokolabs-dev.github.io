@@ -29,20 +29,22 @@
       "notes": "wave2 13 Dec (prop:mm:fix-render-r13-line-wave2): was [0.06,0.36,0.94,0.96] = whole phone on the store background (review cell 3). Screen-only crop that passed review as mm-fr-010 shot 2."
     },
     {
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/c6/53/84c65376-e4e6-03d9-6f6e-128d7969345e/MM-baseline-fr-iphone-06-insights.png/1290x2796bb.jpg",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/03/0e/50030e0e-b684-e17d-5de7-4800565d99de/MM-baseline-fr-iphone-02-focus.png/1290x2796bb.jpg",
       "duration": 2.2,
-      "text": "Note tes\nprières",
+      "text": "Un écran calme\npour la prière",
       "caption_band": "bottom",
-      "crop": [0.214, 0.505, 0.80, 0.85],
-      "notes": "fix-r2 13 Dec: was [0.19,0.505,0.80,0.862]. Not flagged in this id, but it is the same calendar crop that failed in mm-fr-006 shot 4 (background at the card's lower corners); aligned to the mm-fr-006 fix so one review rule applies to both. See mm-fr-006 shot 4 _fix_r2."
+      "crop": [0.247, 0.450, 0.791, 0.8965],
+      "_hold": "calendar capture tilted, crop cannot clear both text and wedge",
+      "_swap_r13w2": "13 Dec (prop:mm:r13w2-post-pack-and-calendar-crop-fix:2026-12-13). Shot-level hold record (render.py ignores '_' keys inside a shot; the video still renders). Held: 06-insights calendar crop [0.214,0.505,0.80,0.85], text « Note tes\\nprières ». Same measurement and reason as mm-fr-006 shot 4 _swap_r13w2 (card tilted ~2.5-3 deg; x0 0.179 exposes up to ~0.043 of background at the bottom left). Swapped to the 02-focus crop that passed in mm-fr-r12-f1-pov-003 / mm-fr-r13-f1-pov-005 (run 49104505619). Caption changed because the screen changed: « Un écran calme / pour la prière » = listing l.9 « Ouvre un écran de concentration calme pour la prière. » (fr lookup, 1.0.20, read 13 Dec 2026). The old caption « Note tes prières » moves to shot 4, which shows « J'ai prié » on the same screen."
     },
     {
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/c6/53/84c65376-e4e6-03d9-6f6e-128d7969345e/MM-baseline-fr-iphone-06-insights.png/1290x2796bb.jpg",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/03/0e/50030e0e-b684-e17d-5de7-4800565d99de/MM-baseline-fr-iphone-02-focus.png/1290x2796bb.jpg",
       "duration": 2.4,
-      "text": "Ton calendrier et\nton historique",
+      "text": "Note tes\nprières",
       "caption_band": "bottom",
-      "crop": [0.214, 0.505, 0.80, 0.85],
-      "notes": "fix-r2 13 Dec: was [0.19,0.505,0.80,0.862]; same as shot 3 (aligned to the mm-fr-006 shot 4 fix)."
+      "crop": [0.247, 0.450, 0.791, 0.8965],
+      "_hold": "calendar capture tilted, crop cannot clear both text and wedge",
+      "_swap_r13w2": "13 Dec: held calendar crop [0.214,0.505,0.80,0.85] with « Ton calendrier et\\nton historique » (no passing crop shows the calendar). Same 02-focus crop as shot 3; caption « Note tes prières » = listing l.6 « note tes prières », backed on screen by the « J'ai prié » button (source y ~0.70-0.73, visible). Two consecutive shots on one crop with different captions, as in mm-fr-r12-f1-pov-003 shots 2-4 (PASS)."
     },
     {
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/8b/f4/5d8bf444-295d-03be-b09b-9e408a0e3757/MM-baseline-fr-iphone-03-companion-room.png/1290x2796bb.jpg",

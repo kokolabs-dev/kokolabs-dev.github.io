@@ -16,15 +16,16 @@
       "text": "Tu perds le fil\nde tes adhkar ?",
       "caption_band": "top",
       "hook_visual": "blur",
-      "crop": [0.181, 0.441, 0.815, 0.720],
-      "notes": "fix-r2 13 Dec (prop:mm:fix-render-r13w2-band-crop-fails-r2): same crop as shot 2 (was [0.21,0.445,0.79,0.712])."
+      "crop": [0.196, 0.441, 0.815, 0.720],
+      "notes": "fix-r2 13 Dec (prop:mm:fix-render-r13w2-band-crop-fails-r2): same crop as shot 2 (was [0.21,0.445,0.79,0.712]). r13w2 post-pack 13 Dec: x0 0.181 -> 0.196 together with shot 2 (the top-left wedge is also on this shot once sharp at 1.5 s, and on the poster media/mishmish/mm-fr-007.jpg, which is this shot); see shot 2."
     },
     {
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/64/57/15/6457159f-88b1-5485-fffe-b11c689b5c29/MM-baseline-fr-iphone-04-adhkar.png/1290x2796bb.jpg",
       "duration": 2.4,
       "text": "Le texte arabe\net les références",
       "caption_band": "top",
-      "crop": [0.181, 0.441, 0.815, 0.720],
+      "crop": [0.196, 0.441, 0.815, 0.720],
+      "_wedge_fix_r13w2": "13 Dec (prop:mm:r13w2-post-pack-and-calendar-crop-fix:2026-12-13): one number, x0 0.181 -> 0.196. Measured on the poster media/mishmish/mm-fr-007.jpg (shot 1 = same crop, sharp, at the 1.06 punch-in; image x 61-939 px = source 0.181-0.815, ~1384 px per unit): the tilted screen edge leaves a dark wedge ~16 px wide at the top left (screen edge at x ~0.193 at the top, ~0.181 at the bottom); leftmost text « Ce nombre relève … » starts at x ~0.2005, right of 0.196 by ~6 video px. Crop stays height-limited in the 880x790 area (aspect 1.02 < 1.11), so the punch-in trims nothing horizontally; x1, y0, y1 unchanged.",
       "notes": "fix-r2 13 Dec (prop:mm:fix-render-r13w2-band-crop-fails-r2): was [0.21,0.445,0.79,0.712]; « قُلْ » of the Arabic first line and « Ce nombre relève … n'est pas » were cut at the crop's own left/right edges (review cell 3.2 s). Measured on the contact sheet: text centred at x ~0.50, widest lines x ~0.196-0.80. Widened to 0.181-0.815 (~0.015 clear on each side) and made slightly taller (aspect 1.05) so the image stays height-limited in the 880x790 area and the 1.06 punch-in trims only top/bottom (visible y ~0.449-0.712; Arabic top ~0.457, « indiqué dans le texte. » ends ~0.697). Review check: during the 0.25 s punch-in y 0.441-0.449 and 0.712-0.720 are briefly visible (header bottom / top of « J'ai terminé ce dhikr » could flash)."
     },
     {

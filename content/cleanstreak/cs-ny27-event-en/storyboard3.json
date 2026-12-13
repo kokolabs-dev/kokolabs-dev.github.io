@@ -20,21 +20,21 @@
     {
       "asset": "counter",
       "canvas": "landscape",
-      "crop": [0.10, 0.275, 0.90, 0.80],
+      "crop": [0.115, 0.285, 0.885, 0.81],
       "backdrop": "#0f2f2a",
       "inset": [0.25, 0.13, 0.75, 0.74],
       "label": "Demo data",
       "text": "",
-      "notes": "Event card 1920x1080."
+      "notes": "Event card 1920x1080. Review 13 Dec (prop:cs:review-ny27-event-media): was [0.10,0.275,0.90,0.80]; on the full-size render the left edge showed a dark bezel strip of the store composite, the top-right showed a sliver of the profile button, and the bottom edge cut through 'Started May 17, 2023'. x 0.115-0.885 sits inside the phone screen (measured ~0.106-0.897), top 0.285 is below the profile button (~0.281) and above the ring (~0.291), bottom 0.81 keeps the start date whole and stays above the buttons (~0.825)."
     },
     {
       "asset": "counter",
-      "crop": [0.085, 0.245, 0.915, 0.915],
+      "crop": [0.115, 0.245, 0.885, 0.815],
       "backdrop": "#0f2f2a",
-      "inset": [0.07, 0.10, 0.93, 0.76],
+      "inset": [0.07, 0.10, 0.93, 0.72],
       "label": "Demo data",
       "text": "",
-      "notes": "Event details 1080x1920."
+      "notes": "Event details 1080x1920. Review 13 Dec (prop:cs:review-ny27-event-media): was crop [0.085,0.245,0.915,0.915] inset bottom 0.76; the render showed black bezel strips on both sides of the screen and the bottom edge cut the 'Reset Streak' button in half. x 0.115-0.885 sits inside the phone screen; bottom 0.815 ends after the start date and before the action buttons (~0.825), so no component is clipped. Inset bottom 0.72 keeps the whole counter and date above the bottom ~26 % that Apple overlays."
     }
   ],
   "post_caption": "Not for social posting. App Store In-App Event media for CleanStreak (event card and event details page). CleanStreak requires a subscription.",

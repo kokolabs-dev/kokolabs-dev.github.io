@@ -5,10 +5,10 @@
   "lang": "en-US",
   "format": "F5-en (render3, no AI)",
   "storyboard": "content/cleanstreak/cs-en-r3-car-001/storyboard3.json",
-  "storyboard_sha256": "6c5a9143f792e47a330cb643275e03a24bba3d8dfe8ba32b3b90f538b0d46867",
+  "storyboard_sha256": "f737b2e1884418642a0e681c6a7729a0158bd38c96cf3c35d698f05e314e8cfa",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-13T06:16:13Z",
+  "rendered_at_utc": "2026-12-13T09:36:14Z",
   "rendered_from_branch": "operator/content-cs-en-r3-001-2026-12-12",
   "assets": [
     {
@@ -36,7 +36,7 @@
       "page_url": "https://apps.apple.com/us/app/id6759622418",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "89d7b89f79c03a24578bf495493237d99da662c6b38cd2c19ad4efb9b6f550eb",
+      "sha256": "0764cb0d629efb970bce50eac1eda7cf4dfb966b54eb55dd1297bbab56e128c0",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -51,7 +51,7 @@
       "page_url": "https://apps.apple.com/us/app/id6759622418",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "1ed7afcbc17f17a17e2ae06627b5c096f96f78cdefbe4b96c57d6d552a8b036b",
+      "sha256": "7e825913f563ad5b823d1a77dd3a74fa907959b557ee9d7b13c9da4c1c2b5263",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -66,7 +66,7 @@
       "page_url": "https://apps.apple.com/us/app/id6759622418",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "e046cd759231ce0fae1d02a26bf52d26853b5057556fbb962d4a63be431feaf9",
+      "sha256": "04d212beae4da2012fb01af64ba90897b6974610a55e10644d7d0535231525cd",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -86,7 +86,7 @@
     "duration_s": 12.6,
     "video_codec": "h264",
     "audio_codec": "aac",
-    "size_bytes": 2932200,
+    "size_bytes": 2604298,
     "crf": 20,
     "integrated_lufs": -13.9
   },
@@ -135,9 +135,9 @@
       "duration_s": 2.4,
       "start_s": 0.0,
       "crop": [
-        0.105,
-        0.255,
-        0.895,
+        0.1285,
+        0.28,
+        0.8715,
         0.888
       ],
       "push_in": 0.0,
@@ -189,12 +189,12 @@
       "duration_s": 2.4,
       "start_s": 0.0,
       "crop": [
-        0.053,
+        0.035,
         0.168,
-        0.947,
+        0.929,
         0.9
       ],
-      "push_in": 0.03,
+      "push_in": 0.0,
       "caption_style": "band",
       "captions": [
         {

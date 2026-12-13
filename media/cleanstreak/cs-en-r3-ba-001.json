@@ -5,10 +5,10 @@
   "lang": "en-US",
   "format": "F2",
   "storyboard": "content/cleanstreak/cs-en-r3-ba-001/storyboard3.json",
-  "storyboard_sha256": "521cb1782bd06c40a01df39930e327e8d62293eedc162366cb4ac8fe130eb27c",
+  "storyboard_sha256": "7ce5b9e12f5d83be692a1dd09f03cf093288b75bf2f8df6dd83fb914c9ad7cf8",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-13T06:16:11Z",
+  "rendered_at_utc": "2026-12-13T09:36:12Z",
   "rendered_from_branch": "operator/content-cs-en-r3-001-2026-12-12",
   "assets": [
     {
@@ -36,7 +36,7 @@
       "page_url": "https://apps.apple.com/us/app/id6759622418",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "89d7b89f79c03a24578bf495493237d99da662c6b38cd2c19ad4efb9b6f550eb",
+      "sha256": "0764cb0d629efb970bce50eac1eda7cf4dfb966b54eb55dd1297bbab56e128c0",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -62,30 +62,24 @@
         1.0
       ],
       "caption_style": "outline",
-      "text": "Day 1\nyou might be counting the hours",
-      "sub": "and every hour can feel like a day",
-      "px": 88,
+      "text": "Day 1\nhours can feel\nlike days",
+      "sub": "",
+      "px": 96,
       "lines": [
         "Day 1",
-        "you might be",
-        "counting the hours"
+        "hours can feel",
+        "like days"
       ],
-      "sub_layout": {
-        "px": 56,
-        "lines": [
-          "and every hour can feel like a",
-          "day"
-        ]
-      }
+      "sub_layout": null
     },
     {
       "slide": "slide-02.jpg",
       "asset": "counter",
       "at_s": 0.0,
       "crop": [
-        0.105,
-        0.255,
-        0.895,
+        0.1285,
+        0.28,
+        0.8715,
         0.888
       ],
       "caption_style": "band",

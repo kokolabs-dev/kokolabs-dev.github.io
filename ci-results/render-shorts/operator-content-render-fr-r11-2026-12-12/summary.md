@@ -1,9 +1,9 @@
 # render-shorts: `operator/content-render-fr-r11-2026-12-12`
 
 - Branch: `operator/content-render-fr-r11-2026-12-12`
-- Storyboard commit: `b3a9f355bb63285d6932539f35486e00a96c400d` (the rendered media are committed on top of it)
-- Run: https://github.com/kokolabs-dev/kokolabs-dev.github.io/actions/runs/48981491303/attempts/1
-- Time (UTC): 2026-12-12T13:47:35Z
+- Storyboard commit: `2ca5a8abef3ce4770838ae9d04b5a88b396352f8` (the rendered media are committed on top of it)
+- Run: https://github.com/kokolabs-dev/kokolabs-dev.github.io/actions/runs/49082911336/attempts/1
+- Time (UTC): 2026-12-13T07:41:23Z
 
 ## render-shorts
 
@@ -58,6 +58,6 @@
 | held | | `content/mishmish/mm-ar-r9-f1-asr-scroll-001/storyboard3.json` | | | commit-render-ar-r8-r9-r3 (12 Dec): assets.hand_scroll.declared lacks "no-logos", which render3.py requires. The author left it out on purpose (notes: check for third-party logos on the phone screen). Adding it means looking at Pixabay 6945 at 0.0-2.2 s and 6.0-8.0 s. If no readable logo or face sho | |
 | held | | `content/mishmish/mm-ar-r9-f3-5adhans-001/storyboard3.json` | | | commit-render-ar-r8-r9-r3 (12 Dec): assets.bed_scroll.declared and assets.hand_scroll.declared lack "no-logos", which render3.py requires. The author left it out on purpose (notes: check for readable third-party logos). Adding it means looking at Pixabay 295383 at 0.5/3.0/8.0 s and 6945 at 2.0/8.0/1 | |
 | rendered | video | `content/mishmish/mm-fr-r11-f1-pov-001/storyboard3.json` | 14.6 s, -14.0 LUFS | 3.30 MB | [poster](posters/mishmish-mm-fr-r11-f1-pov-001.jpg) · [contact sheet](posters/mishmish-mm-fr-r11-f1-pov-001.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-render-fr-r11-2026-12-12/media/mishmish/mm-fr-r11-f1-pov-001.mp4 |
-| rendered | carousel | `content/mishmish/mm-fr-r11-f3-ramadan-001/storyboard3.json` | 10 slides | 3.36 MB | [poster](posters/mishmish-mm-fr-r11-f3-ramadan-001.jpg) · [contact sheet](posters/mishmish-mm-fr-r11-f3-ramadan-001.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-render-fr-r11-2026-12-12/media/mishmish/mm-fr-r11-f3-ramadan-001/slide-01.jpg |
+| rendered | carousel | `content/mishmish/mm-fr-r11-f3-ramadan-001/storyboard3.json` | 10 slides | 3.38 MB | [poster](posters/mishmish-mm-fr-r11-f3-ramadan-001.jpg) · [contact sheet](posters/mishmish-mm-fr-r11-f3-ramadan-001.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-render-fr-r11-2026-12-12/media/mishmish/mm-fr-r11-f3-ramadan-001/slide-01.jpg |
 | unchanged | carousel | `content/mishmish/mm-fr-r3-f2-30jours-001/storyboard3.json` | 2 slides | 0.00 MB | [poster](posters/mishmish-mm-fr-r3-f2-30jours-001.jpg) · [contact sheet](posters/mishmish-mm-fr-r3-f2-30jours-001.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-render-fr-r11-2026-12-12/media/mishmish/mm-fr-r3-f2-30jours-001/slide-01.jpg |
 | unchanged | video | `content/mishmish/mm-fr-r3-f4-asr-001/storyboard3.json` | 14.6 s, None LUFS | 5.32 MB | [poster](posters/mishmish-mm-fr-r3-f4-asr-001.jpg) · [contact sheet](posters/mishmish-mm-fr-r3-f4-asr-001.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-render-fr-r11-2026-12-12/media/mishmish/mm-fr-r3-f4-asr-001.mp4 |

@@ -1,0 +1,57 @@
+{
+  "id": "mm-ar-d1214-f1-onemore-001",
+  "post_id": "mm-ar-d1214-f1-onemore-001",
+  "app": "mishmish",
+  "lang": "ar",
+  "market": "SA",
+  "strategy": "S-mm-ar-F1-selftalk-humour-onemore",
+  "strategy_tags": {"hook": "self-talk-humour-own-excuse-in-quotes", "format": "F1-screen-only", "language": "ar-msa", "mode": "demo-as-payoff", "angle": "phone-delays-prayer", "prayer": "any", "footage": "app-screens-only"},
+  "status": "WRITTEN, NOT RENDERED, NOT REVIEWED (14 Dec). Do not post or schedule until render3 has produced the MP4, the contact-sheet review writes PASS under content/REVIEW-RULE.md (review checks below), the coordinator's -m1 SFX remix exists and ChatGPT scores it >= 8/10.",
+  "kind": "video",
+  "video": "media/mishmish/mm-ar-d1214-f1-onemore-001.mp4",
+  "poster": "media/mishmish/mm-ar-d1214-f1-onemore-001.jpg",
+  "duration_s": 12.0,
+  "ai_media": false,
+  "ai_media_basis": "no stock and no generated pixel: live ar App Store screenshots of 1.0.20 (02-focus, 06-insights, 03-companion-room); sound Pixabay 'Vocal Mmms' (andrewfai)",
+  "posts": [
+    {"platform": "tiktok", "account": "tiktok:@mishmish548", "scheduled_utc": "2026-12-23T16:30:00Z"},
+    {"platform": "instagram_reels", "account": "instagram:@mishmishprayer", "scheduled_utc": "2026-12-23T17:00:00Z", "note": "same original file (no TikTok watermark)"}
+  ],
+  "not_posted_on": {"youtube_shorts": "no MishMish channel"},
+  "fallback_utc": "next free Arabic slot after 24 Dec (10:30Z/16:30Z pattern) if 23 Dec 16:30Z is taken; slot list checked on this branch 14 Dec: 23 Dec 16:30Z was free",
+  "caption": "«فيديو واحد بعد ثم أصلّي»… وكلنا نعرف كيف تنتهي 🙂\nمشمش ينبّهك عند دخول الوقت، وتسجّل صلاتك بضغطة.\nمشمش برو اشتراك يتجدّد تلقائيًا.\nكم مرة قلتها اليوم؟",
+  "hashtags": ["#مشمش", "#الصلاة", "#مواقيت_الصلاة", "#تذكير_بالصلاة", "#مسلم"],
+  "sound": "Pixabay: Vocal Mmms (andrewfai), from 20.0 s, page https://pixabay.com/music/vocal-vocal-mmms-213611/, licence https://pixabay.com/service/license-summary/; post with the rendered (-m1 remixed) audio, no platform library music",
+  "truth_check": {
+    "alert": "«ينبّهك عند دخول الوقت»: entry-time prayer alerts in the live ar 1.0.20 listing (itunes lookup country=sa, read 14 Dec 2026)",
+    "focus": "«شاشة هادئة وقت الصلاة»: focus screen during prayer (listing, screenshot 02)",
+    "log": "«سجّلها بضغطة / وتراها في التقويم»: prayer logging and calendar (listing, screenshot 06, demo data)",
+    "room": "screenshot 03 shown without a claim beyond showing it",
+    "pro": "end card and caption «مشمش برو اشتراك يتجدّد تلقائيًا» (KNOWN_ISSUES neutral line); no free / optional / required / مجان / اختياري / يتطلّب",
+    "not_claimed": "app blocking (needs the supported-devices qualifier), any spiritual or behaviour promise",
+    "testimonials": "none"
+  },
+  "review_checks": [
+    "02 cat crop is ~4x upscaled: judge softness at 1080x1920",
+    "hook cell at 0.3 s: the quoted line readable and on one line; no Latin letters anywhere on screen",
+    "no status bar, store headline or bezel in any cell; no text cut at band edges",
+    "end card line uses «·» and the hook uses «» and «…»: if render3 refuses a line for font coverage, replace the character, not the wording"
+  ],
+  "tracking": {
+    "tiktok": {
+      "app_store": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=tiktok-mm-ar-d1214-f1-onemore-001&mt=8",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dtiktok%26utm_medium%3Dsocial%26utm_campaign%3Dmm-ar-d1214-f1-onemore-001"
+    },
+    "instagram": {
+      "app_store": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=ig-mm-ar-d1214-f1-onemore-001&mt=8",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dmm-ar-d1214-f1-onemore-001"
+    },
+    "note": "r9/r10/r12 link convention (post.md used plain utm_ params on Play and ct=instagram-; normalised to the referrer= form and ct=ig- so readouts match earlier posts). MM_PT_PLACEHOLDER = App Store provider token (coordinator, App Store Connect > Analytics > Campaigns). Links go in bio / pinned comment."
+  },
+  "decision_rule": {
+    "readout": "TikTok at 7 days (30 Dec), IG at 24 h (24 Dec 17:00Z); compare with the French self-talk arm mm-fr-r15-f1-episode-001 (19 Dec) in the 31 Dec readout",
+    "expand": ">= 300 TT views and avg watch >= 3 s: make 2 more self-talk lines («بعد هذه الحلقة»، «أول ما أوصل البيت») on the same footage",
+    "stop": "< 300 views after 48 h (25 Dec 16:30Z): no repost; the slot type gets a different hook (next arm: 'secret app' review-style hook, research/viral-benchmark-2026-12-10.md)",
+    "revise": "IG skip < 50 % with TT < 300: keep the hook for IG, change the first frame for TT"
+  }
+}

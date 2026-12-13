@@ -1,0 +1,49 @@
+{
+  "id": "mm-ar-d1214-f3-vote-001",
+  "post_id": "mm-ar-d1214-f3-vote-001",
+  "app": "mishmish",
+  "lang": "ar",
+  "market": "SA",
+  "strategy": "S-mm-ar-F3-vote-which-prayer",
+  "strategy_tags": {"hook": "vote-pick-a-number", "format": "F3-story-10", "language": "ar-msa", "mode": "story+demo-slide-9", "angle": "five-daily-moments-prayer-slips", "prayer": "all-five", "footage": "app-screens-only"},
+  "status": "WRITTEN, NOT RENDERED, NOT REVIEWED (14 Dec). Do not post or schedule until render3 has produced the 10 slides, the contact-sheet review writes PASS under content/REVIEW-RULE.md (review checks below) and ChatGPT scores it >= 8/10.",
+  "kind": "carousel",
+  "slides_dir": "media/mishmish/mm-ar-d1214-f3-vote-001/",
+  "slides": 10,
+  "ai_media": false,
+  "ai_media_basis": "live ar App Store screenshots of 1.0.20 only (01, 02, 03, 04); no stock, no generated pixel",
+  "posts": [
+    {"platform": "tiktok_photo", "account": "tiktok:@mishmish548", "scheduled_utc": "2026-12-24T10:30:00Z"}
+  ],
+  "not_posted_on": {"instagram": "carousels reach 1-8 people on IG (content-posted-2026-12-11 rule 4)", "youtube_shorts": "photo carousel; no MishMish channel"},
+  "fallback_utc": "next free Arabic slot (10:30Z/16:30Z pattern); slot list checked on this branch 14 Dec: 24 Dec 10:30Z was free",
+  "counts_toward": "weekly >= 3 TikTok photo carousels (r12 supplies 2 in 21-27 Dec; this is the 3rd)",
+  "caption": "كلنا عندنا صلاة تفلت منا أكثر من غيرها.\nأيّ رقم أنت؟ من ١ إلى ٥ في التعليقات.\nمشمش برو اشتراك يتجدّد تلقائيًا.",
+  "hashtags": ["#مشمش", "#الصلاة", "#مواقيت_الصلاة", "#صلاة_الفجر", "#مسلم"],
+  "sound": "TikTok photo mode: no sound bed from render3; if the coordinator adds audio, Pixabay only with page + licence URL (no platform library music)",
+  "truth_check": {
+    "app": "slide 9 «مشمش ينبّهك عند دخول وقت كل صلاة» = entry-time alerts in the live ar 1.0.20 listing (read 14 Dec 2026); nothing else is claimed",
+    "situations": "slides 1-8 describe everyday situations, not product features",
+    "pro": "last slide sub and caption «مشمش برو اشتراك يتجدّد تلقائيًا» (KNOWN_ISSUES neutral line); no free / optional / required / مجان / اختياري / يتطلّب",
+    "prayer_times": "none printed or claimed; reviewer checks no clock time or date is readable in the 01 crop (slide 3)",
+    "testimonials": "none"
+  },
+  "review_checks": [
+    "slide 3 (01 prayer list): one line, no clock or prayer-time digits readable",
+    "slides 6 and 8 (04 adhkar): at most 2 lines, band clear of the counter",
+    "slides 1, 5, 9 (02 cat crop ~4x upscaled): judge softness",
+    "no Latin letters, status bar, store headline or bezel on any slide"
+  ],
+  "tracking": {
+    "tiktok": {
+      "app_store": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=tiktok-mm-ar-d1214-f3-vote-001&mt=8",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dtiktok%26utm_medium%3Dsocial%26utm_campaign%3Dmm-ar-d1214-f3-vote-001"
+    },
+    "note": "r9/r10/r12 link convention (post.md used plain utm_ params on Play; normalised to the referrer= form). Links in bio / pinned reply on the day it runs; MM_PT_PLACEHOLDER = App Store provider token (coordinator)."
+  },
+  "decision_rule": {
+    "readout": "TikTok at 7 days (31 Dec): views, completion, comments; comments were 0 on every MishMish post so far",
+    "expand": ">= 5 comments or completion >= 10 %: repeat the vote mechanic (next: «أيّ ذكر تنساه؟» over the adhkar counter)",
+    "stop": "< 300 views after 48 h (26 Dec 10:30Z) and 0 comments: no repost; next carousel tests a before/after (F2) hook instead"
+  }
+}

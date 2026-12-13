@@ -238,7 +238,7 @@
         "media/cleanstreak/cs-en-r3-ba-001/slide-02.jpg"
       ],
       "poster": "media/cleanstreak/cs-en-r3-ba-001/slide-01.jpg",
-      "size_bytes": 559649,
+      "size_bytes": 536652,
       "status": "rendered"
     },
     {
@@ -249,7 +249,7 @@
       "contact_sheet": "cleanstreak-cs-en-r3-car-001.contact.png",
       "video": "media/cleanstreak/cs-en-r3-car-001.mp4",
       "poster": "media/cleanstreak/cs-en-r3-car-001.jpg",
-      "size_bytes": 2932200,
+      "size_bytes": 2604298,
       "duration_s": 12.6,
       "lufs": -13.9,
       "status": "rendered"

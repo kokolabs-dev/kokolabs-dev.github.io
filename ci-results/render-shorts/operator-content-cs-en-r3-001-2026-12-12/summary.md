@@ -1,9 +1,9 @@
 # render-shorts: `operator/content-cs-en-r3-001-2026-12-12`
 
 - Branch: `operator/content-cs-en-r3-001-2026-12-12`
-- Storyboard commit: `6e05e85bb682709e2dfe42dce12306c8e0b6dca8` (the rendered media are committed on top of it)
-- Run: https://github.com/kokolabs-dev/kokolabs-dev.github.io/actions/runs/49075643288/attempts/1
-- Time (UTC): 2026-12-13T06:16:35Z
+- Storyboard commit: `63befb6127999885b2d19a236a37dc0297123547` (the rendered media are committed on top of it)
+- Run: https://github.com/kokolabs-dev/kokolabs-dev.github.io/actions/runs/49093464803/attempts/1
+- Time (UTC): 2026-12-13T09:36:32Z
 
 ## render-shorts
 
@@ -56,7 +56,7 @@
 | unchanged | carousel | `content/cleanstreak/cs-ar-r3-stills-021/storyboard3.json` | 10 slides | 0.00 MB | [poster](posters/cleanstreak-cs-ar-r3-stills-021.jpg) · [contact sheet](posters/cleanstreak-cs-ar-r3-stills-021.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-cs-en-r3-001-2026-12-12/media/cleanstreak/cs-ar-r3-stills-021/slide-01.jpg |
 | held | | `content/cleanstreak/cs-ar-r3-stills-025/storyboard3.json` | | | Held by prop:cs:content-r3-024-027-commit-render:2026-12-12. (1) traffic_jam declarations not confirmable: the Pixabay page 140078, re-read 12 Dec 2026, is 'Taipei night traffic and historic gate' (MagicTV, Pixabay Content License, no AI label) with Neon Sign / City Gate / Taxi in its terms, so no-l | |
 | unchanged | carousel | `content/cleanstreak/cs-ar-r3-stills-027/storyboard3.json` | 2 slides | 0.00 MB | [poster](posters/cleanstreak-cs-ar-r3-stills-027.jpg) · [contact sheet](posters/cleanstreak-cs-ar-r3-stills-027.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-cs-en-r3-001-2026-12-12/media/cleanstreak/cs-ar-r3-stills-027/slide-01.jpg |
-| rendered | carousel | `content/cleanstreak/cs-en-r3-ba-001/storyboard3.json` | 2 slides | 0.53 MB | [poster](posters/cleanstreak-cs-en-r3-ba-001.jpg) · [contact sheet](posters/cleanstreak-cs-en-r3-ba-001.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-cs-en-r3-001-2026-12-12/media/cleanstreak/cs-en-r3-ba-001/slide-01.jpg |
-| rendered | video | `content/cleanstreak/cs-en-r3-car-001/storyboard3.json` | 12.6 s, -13.9 LUFS | 2.80 MB | [poster](posters/cleanstreak-cs-en-r3-car-001.jpg) · [contact sheet](posters/cleanstreak-cs-en-r3-car-001.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-cs-en-r3-001-2026-12-12/media/cleanstreak/cs-en-r3-car-001.mp4 |
+| rendered | carousel | `content/cleanstreak/cs-en-r3-ba-001/storyboard3.json` | 2 slides | 0.51 MB | [poster](posters/cleanstreak-cs-en-r3-ba-001.jpg) · [contact sheet](posters/cleanstreak-cs-en-r3-ba-001.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-cs-en-r3-001-2026-12-12/media/cleanstreak/cs-en-r3-ba-001/slide-01.jpg |
+| rendered | video | `content/cleanstreak/cs-en-r3-car-001/storyboard3.json` | 12.6 s, -13.9 LUFS | 2.48 MB | [poster](posters/cleanstreak-cs-en-r3-car-001.jpg) · [contact sheet](posters/cleanstreak-cs-en-r3-car-001.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-cs-en-r3-001-2026-12-12/media/cleanstreak/cs-en-r3-car-001.mp4 |
 | unchanged | carousel | `content/mishmish/mm-fr-r3-f2-30jours-001/storyboard3.json` | 2 slides | 0.00 MB | [poster](posters/mishmish-mm-fr-r3-f2-30jours-001.jpg) · [contact sheet](posters/mishmish-mm-fr-r3-f2-30jours-001.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-cs-en-r3-001-2026-12-12/media/mishmish/mm-fr-r3-f2-30jours-001/slide-01.jpg |
 | unchanged | video | `content/mishmish/mm-fr-r3-f4-asr-001/storyboard3.json` | 14.6 s, None LUFS | 5.30 MB | [poster](posters/mishmish-mm-fr-r3-f4-asr-001.jpg) · [contact sheet](posters/mishmish-mm-fr-r3-f4-asr-001.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-cs-en-r3-001-2026-12-12/media/mishmish/mm-fr-r3-f4-asr-001.mp4 |

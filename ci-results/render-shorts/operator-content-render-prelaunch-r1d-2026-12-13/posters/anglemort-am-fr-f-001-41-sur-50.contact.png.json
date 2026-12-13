@@ -1,0 +1,58 @@
+{
+  "mp4": "am-fr-f-001-41-sur-50.mp4",
+  "duration_s": 24.9,
+  "xfade_s": 0.0,
+  "grid": "4x3",
+  "cell": "540x960",
+  "cells": [
+    {
+      "label": "hook 0.3s",
+      "t": 0.3
+    },
+    {
+      "label": "shot 1",
+      "t": 1.5
+    },
+    {
+      "label": "shot 2",
+      "t": 4.25
+    },
+    {
+      "label": "shot 3",
+      "t": 6.75
+    },
+    {
+      "label": "shot 4",
+      "t": 9.25
+    },
+    {
+      "label": "shot 5",
+      "t": 11.5
+    },
+    {
+      "label": "shot 6",
+      "t": 13.25
+    },
+    {
+      "label": "shot 7",
+      "t": 14.95
+    },
+    {
+      "label": "shot 8",
+      "t": 16.8
+    },
+    {
+      "label": "shot 9",
+      "t": 18.55
+    },
+    {
+      "label": "shot 10",
+      "t": 20.65
+    },
+    {
+      "label": "end card",
+      "t": 23.4
+    }
+  ],
+  "labels_drawn": true
+}

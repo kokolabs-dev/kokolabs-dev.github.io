@@ -30,12 +30,13 @@
     {"id": "H3", "text": "La pluie, la nuit… et ta prière ?", "status": "alternative (no prayer name)"}
   ],
   "suggested_slot": {
-    "tiktok_utc": "2026-12-17T19:30:00Z",
-    "local": "Thu 17 Dec 2026, 20:30 Paris (French evening slot of the r12/r13 videos)",
-    "if_moved": "no date on screen; valid all winter. The post caption's «avant 17h» holds in Paris until about 27 Dec; after that, drop that sentence or refetch api.aladhan.com."
+    "tiktok_utc": "2026-12-20T12:00:00Z",
+    "local": "Sun 20 Dec 2026, 13:00 Paris (French lunch slot)",
+    "if_moved": "no date on screen; valid all winter. The post caption's «avant 17h» holds in Paris until about 27 Dec; after that, drop that sentence or refetch api.aladhan.com.",
+    "slot_change": "prop:mm:post-pack-fr-r14:2026-12-13 moved this from 2026-12-17T19:30:00Z, which collided on tiktok:@mishmish548 with mm-fr-r12-f1-pov-003 (tiktok 2026-12-17T19:30:00Z). 20 Dec 12:00Z was the next empty French slot (15 and 19 Dec 12:00Z went to r14-002 and r14-003). The only empty French evening slot before 22 Dec is 21 Dec 19:30Z; swapping to it fits the night-time hook better but leaves 20 Dec 12:00Z empty (coordinator's choice)."
   },
   "posts": [
-    {"platform": "tiktok", "account": "tiktok:@mishmish548", "scheduled_utc": "2026-12-17T19:30:00Z"}
+    {"platform": "tiktok", "account": "tiktok:@mishmish548", "scheduled_utc": "2026-12-20T12:00:00Z"}
   ],
   "not_posted_on": {"instagram": "optional cross-post as Reel to @mishmishprayer at 20:00Z per the r12/r13 convention, coordinator's choice; not part of this task's slots", "youtube_shorts": "no MishMish channel"},
   "sound": "Embedded bed: Pixabay 'Vocal Mmms' (andrewfai) from 40.0 s, https://pixabay.com/music/vocal-vocal-mmms-213611/, licence https://pixabay.com/service/license-summary/. Post with the rendered audio, no platform library music.",
@@ -52,7 +53,8 @@
   "times_source": {
     "on_screen": "none (no time on screen)",
     "post_caption": "«En décembre, à Paris, Maghrib tombe avant 17h»: api.aladhan.com timingsByCity Paris method 12 read by the r12 session (16 Dec: Maghrib 16:54) and the r13 session (19 Dec: 16:55); 17 Dec lies between. Maghrib = sunset, method-independent.",
-    "uncertainty": "17 Dec itself not fetched by this session (no command line); Paris sunset stays about 16:53-16:59 from early December to about 27 Dec and passes 17:00 around the end of December (approximate, from general almanac knowledge), so «avant 17h» holds for the 17 Dec post date; refetch before any later repost."
+    "uncertainty": "17 Dec itself not fetched by this session (no command line); Paris sunset stays about 16:53-16:59 from early December to about 27 Dec and passes 17:00 around the end of December (approximate, from general almanac knowledge), so «avant 17h» holds for the 17 Dec post date; refetch before any later repost.",
+    "post_date_check": "13 Dec 2026, prop:mm:post-pack-fr-r14: https://api.aladhan.com/v1/timingsByCity/20-12-2026?city=Paris&country=France&method=12 returned Maghrib 16:56 (sunset 16:56) for the new post date 20 Dec, so «avant 17h» holds."
   },
   "truth_table": [
     {"claim": "«Une alerte à l’heure de chaque adhan» / caption «tu reçois une alerte à l’heure de chaque adhan»", "listing": "l.3 «reçois une alerte à l’heure de chaque adhan»"},
@@ -74,7 +76,7 @@
   },
   "decision_rule": {
     "baseline": "MishMish TikTok median ~73 views, avg watch 1.2-2.4 s; best 548 (9 Dec)",
-    "readout": "TikTok at 48 h (19 Dec 19:30Z): views, avg watch, completion; 7 days (24 Dec) store visits by ct",
+    "readout": "TikTok at 48 h (22 Dec 12:00Z): views, avg watch, completion; 7 days (27 Dec) store visits by ct",
     "replace": "under 300 views at 48 h: next French stock-hook slot uses H2 or a different moment",
     "expand": ">= 300 views or avg watch >= 4 s: mood-stock question hooks work in French; make the Asr / Dhuhr versions",
     "compare": "against mm-fr-r14-f4-winter-question-003 (comment question) and mm-fr-r14-f1-cat-first-002 (screen-only cat hook)"

@@ -1,0 +1,280 @@
+{
+  "app": "mishmish",
+  "id": "mm-fr-r14-f4-winter-question-003",
+  "kind": "video",
+  "lang": "fr",
+  "format": "F4 comment question over stock",
+  "storyboard": "content/mishmish/mm-fr-r14-f4-winter-question-003/storyboard3.json",
+  "storyboard_sha256": "af66ae60b951bb29ed49e51bee88877200af4d7e28c05387aae729bf45c3720a",
+  "renderer": "render3.py",
+  "renderer_version": "3.0",
+  "rendered_at_utc": "2026-12-13T10:04:01Z",
+  "rendered_from_branch": "operator/content-render-fr-r14-2026-12-13",
+  "assets": [
+    {
+      "name": "winter_dawn_stream",
+      "type": "video",
+      "source": "pixabay",
+      "title": "Winter forest sunrise",
+      "author": "Joe_hackney",
+      "url": "https://cdn.pixabay.com/video/2020/01/24/31549-387675144_large.mp4",
+      "page_url": "https://pixabay.com/videos/sunrise-winter-forest-river-ice-31549/",
+      "licence": "Pixabay Content License",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "sha256": "89b273782773c5722ae9ef91fd3575d9079e003922bc4f970d62e683260c18c8",
+      "width": 1920,
+      "height": 1080,
+      "duration_s": 18.033
+    },
+    {
+      "name": "app_focus_fr",
+      "type": "image",
+      "source": "app",
+      "title": "MishMish FR App Store screenshot 02 (focus screen, demo data), crop F only",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/03/0e/50030e0e-b684-e17d-5de7-4800565d99de/MM-baseline-fr-iphone-02-focus.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/fr/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "816f266955f3eefa42dcc116e1c722208ef48cab389b87936640f4206d12c68e",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "app_room_fr",
+      "type": "image",
+      "source": "app",
+      "title": "MishMish FR App Store screenshot 03 (companion room), text-free crop B",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/8b/f4/5d8bf444-295d-03be-b09b-9e408a0e3757/MM-baseline-fr-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/fr/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "a28d965c103a7b6bde1c24b817227c043e1c22bf95c4ae5cea36c4646f21016b",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    }
+  ],
+  "post_caption": "En hiver, les journées raccourcissent et les prières se rapprochent. Laquelle tu rates le plus souvent ? Dis-le en commentaire, sans jugement.\nAvec MishMish, tu reçois une alerte à l’heure de chaque adhan. Tu ouvres un écran calme pour prier, tu appuies sur « J’ai prié » et ta prière s’ajoute à ton calendrier. Et ton chat t’attend dans sa chambre douillette.\nLes horaires sont calculés pour ton lieu et la méthode de ton choix : vérifie toujours l’horaire de ta mosquée.\nMishMish est sur l’App Store et Google Play.\nMishMish Pro est un abonnement à renouvellement automatique.\nLien dans la bio",
+  "contact_sheet": "mishmish-mm-fr-r14-f4-winter-question-003.contact.png",
+  "_tracking": {
+    "post_id": "mm-fr-r14-winter03",
+    "ct": "tiktok-mm-fr-r14-3",
+    "strategy": "S-mm-fr-F4-comment-question-winter",
+    "strategy_tags": {
+      "hook": "open-question-to-comments",
+      "format": "F4-stock-hook+screens",
+      "language": "fr",
+      "mode": "engagement+demo",
+      "angle": "which-prayer-slips-in-winter",
+      "prayer": "none-named",
+      "footage": "stock-hook+app-screens"
+    },
+    "account": {
+      "tiktok": "tiktok:@mishmish548"
+    },
+    "slot_utc": {
+      "tiktok": "2026-12-18T19:30:00Z"
+    },
+    "ai_media": false,
+    "gate": "render + contact-sheet PASS (mm:review-render-fr-r14:2026-12-14) + ChatGPT pre-posting score >= 8/10"
+  },
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_s": 13.0,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "size_bytes": 4255791,
+    "crf": 20,
+    "integrated_lufs": -13.8
+  },
+  "sound": {
+    "source": "pixabay",
+    "title": "Vocal Mmms",
+    "author": "andrewfai",
+    "url": "https://cdn.pixabay.com/download/audio/2024/05/31/audio_dfcc64f061.mp3?filename=andrewfai-vocal-mmms-213611.mp3",
+    "page_url": "https://pixabay.com/music/vocal-vocal-mmms-213611/",
+    "licence_url": "https://pixabay.com/service/license-summary/",
+    "start": 105.0,
+    "sha256": "d0c41a9c24365d82d3a544f16cf68b3e55765cf090024885b9ea97600232075a",
+    "source_integrated_lufs": -22.88,
+    "source_true_peak_dbtp": -12.48,
+    "target_lufs": -14.0
+  },
+  "shots": [
+    {
+      "asset": "winter_dawn_stream",
+      "duration_s": 2.8,
+      "start_s": 4.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "push_in": 0.04,
+      "caption_style": "outline",
+      "band": "solid",
+      "captions": [
+        {
+          "text": "En hiver, quelle prière tu rates le plus ?",
+          "at": 0.0,
+          "until": 1.8,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "En hiver, quelle",
+            "prière tu rates le",
+            "plus ?"
+          ]
+        },
+        {
+          "text": "Dis-le en commentaire",
+          "at": 1.8,
+          "until": 2.8,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Dis-le en",
+            "commentaire"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "winter_dawn_stream",
+      "duration_s": 2.2,
+      "start_s": 9.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "push_in": 0.05,
+      "caption_style": "outline",
+      "band": "solid",
+      "captions": [
+        {
+          "text": "Journées courtes, prières rapprochées",
+          "at": 0.0,
+          "until": 2.2,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Journées courtes,",
+            "prières",
+            "rapprochées"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_focus_fr",
+      "duration_s": 2.4,
+      "start_s": 0.0,
+      "crop": [
+        0.262,
+        0.46,
+        0.774,
+        0.88
+      ],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "band": "solid",
+      "captions": [
+        {
+          "text": "Une alerte à chaque adhan",
+          "at": 0.0,
+          "until": 1.2,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Une alerte à",
+            "chaque adhan"
+          ]
+        },
+        {
+          "text": "Un écran calme pour prier",
+          "at": 1.2,
+          "until": 2.4,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Un écran calme",
+            "pour prier"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_focus_fr",
+      "duration_s": 1.6,
+      "start_s": 0.0,
+      "crop": [
+        0.262,
+        0.46,
+        0.774,
+        0.88
+      ],
+      "push_in": 0.02,
+      "caption_style": "band",
+      "band": "solid",
+      "captions": [
+        {
+          "text": "Puis un appui sur « J’ai prié »",
+          "at": 0.0,
+          "until": 1.6,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Puis un appui sur",
+            "« J’ai prié »"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_room_fr",
+      "duration_s": 1.8,
+      "start_s": 0.0,
+      "crop": [
+        0.329,
+        0.46,
+        0.671,
+        0.74
+      ],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "band": "solid",
+      "captions": [
+        {
+          "text": "Et ton chat t’attend dans sa chambre",
+          "at": 0.0,
+          "until": 1.8,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Et ton chat",
+            "t’attend dans sa",
+            "chambre"
+          ]
+        }
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "MishMish",
+    "store_line": "MishMish Pro est un abonnement à renouvellement automatique.",
+    "url_line": "Lien dans la bio",
+    "duration": 2.2
+  },
+  "site_url": "https://kokolabs-dev.github.io/media/mishmish/mm-fr-r14-f4-winter-question-003.mp4",
+  "fonts": [
+    "NotoSans-Bold.ttf"
+  ]
+}

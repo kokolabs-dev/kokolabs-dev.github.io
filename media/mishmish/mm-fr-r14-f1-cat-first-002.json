@@ -1,0 +1,253 @@
+{
+  "app": "mishmish",
+  "id": "mm-fr-r14-f1-cat-first-002",
+  "kind": "video",
+  "lang": "fr",
+  "format": "F1 screen-only, cat-first hook",
+  "storyboard": "content/mishmish/mm-fr-r14-f1-cat-first-002/storyboard3.json",
+  "storyboard_sha256": "63ed608e0e74fe4ca9c8f7c1e0257222654b8462da7f723287f26d43b3ec4e8d",
+  "renderer": "render3.py",
+  "renderer_version": "3.0",
+  "rendered_at_utc": "2026-12-13T10:03:18Z",
+  "rendered_from_branch": "operator/content-render-fr-r14-2026-12-13",
+  "assets": [
+    {
+      "name": "app_room_fr",
+      "type": "image",
+      "source": "app",
+      "title": "MishMish FR App Store screenshot 03 (companion room), text-free crops A and B",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/8b/f4/5d8bf444-295d-03be-b09b-9e408a0e3757/MM-baseline-fr-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/fr/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "a28d965c103a7b6bde1c24b817227c043e1c22bf95c4ae5cea36c4646f21016b",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "app_focus_fr",
+      "type": "image",
+      "source": "app",
+      "title": "MishMish FR App Store screenshot 02 (focus screen, demo data), crop F only",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/03/0e/50030e0e-b684-e17d-5de7-4800565d99de/MM-baseline-fr-iphone-02-focus.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/fr/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "816f266955f3eefa42dcc116e1c722208ef48cab389b87936640f4206d12c68e",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    }
+  ],
+  "post_caption": "Une appli de prière, avec un petit chat qui vit dans sa chambre douillette.\nDans MishMish, tu reçois une alerte à l’heure de chaque adhan. Tu ouvres un écran calme pour prier, tu appuies sur « J’ai prié » et ta prière s’ajoute à ton calendrier. Ensuite, tu passes saluer ton chat.\nLes horaires sont calculés pour ton lieu et la méthode de ton choix : vérifie toujours l’horaire de ta mosquée.\nUn chat dans une appli de prière : t’en penses quoi ?\nMishMish est sur l’App Store et Google Play.\nMishMish Pro est un abonnement à renouvellement automatique.\nLien dans la bio",
+  "contact_sheet": "mishmish-mm-fr-r14-f1-cat-first-002.contact.png",
+  "_tracking": {
+    "post_id": "mm-fr-r14-cat02",
+    "ct": "tiktok-mm-fr-r14-2",
+    "strategy": "S-mm-fr-F1-cat-first-curiosity",
+    "strategy_tags": {
+      "hook": "cat-first-curiosity",
+      "format": "F1-screen-only",
+      "language": "fr",
+      "mode": "companion+demo",
+      "angle": "prayer-app-with-a-cat",
+      "prayer": "none-named",
+      "footage": "app-screens-only (text-free hook crop)"
+    },
+    "account": {
+      "tiktok": "tiktok:@mishmish548"
+    },
+    "slot_utc": {
+      "tiktok": "2026-12-18T12:00:00Z"
+    },
+    "ai_media": false,
+    "gate": "render + contact-sheet PASS (mm:review-render-fr-r14:2026-12-14) + ChatGPT pre-posting score >= 8/10"
+  },
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_s": 12.8,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "size_bytes": 2404978,
+    "crf": 20,
+    "integrated_lufs": -14.0
+  },
+  "sound": {
+    "source": "pixabay",
+    "title": "Vocal Mmms",
+    "author": "andrewfai",
+    "url": "https://cdn.pixabay.com/download/audio/2024/05/31/audio_dfcc64f061.mp3?filename=andrewfai-vocal-mmms-213611.mp3",
+    "page_url": "https://pixabay.com/music/vocal-vocal-mmms-213611/",
+    "licence_url": "https://pixabay.com/service/license-summary/",
+    "start": 75.0,
+    "sha256": "d0c41a9c24365d82d3a544f16cf68b3e55765cf090024885b9ea97600232075a",
+    "source_integrated_lufs": -23.26,
+    "source_true_peak_dbtp": -13.71,
+    "target_lufs": -14.0
+  },
+  "shots": [
+    {
+      "asset": "app_room_fr",
+      "duration_s": 2.4,
+      "start_s": 0.0,
+      "crop": [
+        0.329,
+        0.46,
+        0.671,
+        0.74
+      ],
+      "push_in": 0.05,
+      "caption_style": "band",
+      "band": "solid",
+      "captions": [
+        {
+          "text": "Une appli de prière… avec un chat",
+          "at": 0.0,
+          "until": 2.4,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Une appli de",
+            "prière… avec un",
+            "chat"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_room_fr",
+      "duration_s": 2.2,
+      "start_s": 0.0,
+      "crop": [
+        0.256,
+        0.41,
+        0.744,
+        0.81
+      ],
+      "push_in": 0.04,
+      "caption_style": "band",
+      "band": "solid",
+      "captions": [
+        {
+          "text": "Il vit dans sa chambre douillette",
+          "at": 0.0,
+          "until": 2.2,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Il vit dans sa",
+            "chambre",
+            "douillette"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_focus_fr",
+      "duration_s": 2.4,
+      "start_s": 0.0,
+      "crop": [
+        0.262,
+        0.46,
+        0.774,
+        0.88
+      ],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "band": "solid",
+      "captions": [
+        {
+          "text": "À l’adhan, une alerte",
+          "at": 0.0,
+          "until": 1.1,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "À l’adhan, une",
+            "alerte"
+          ]
+        },
+        {
+          "text": "Puis un écran calme pour prier",
+          "at": 1.1,
+          "until": 2.4,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Puis un écran",
+            "calme pour prier"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_focus_fr",
+      "duration_s": 1.8,
+      "start_s": 0.0,
+      "crop": [
+        0.262,
+        0.46,
+        0.774,
+        0.88
+      ],
+      "push_in": 0.02,
+      "caption_style": "band",
+      "band": "solid",
+      "captions": [
+        {
+          "text": "Tu pries, puis « J’ai prié »",
+          "at": 0.0,
+          "until": 1.8,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Tu pries, puis « J’ai",
+            "prié »"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_room_fr",
+      "duration_s": 1.8,
+      "start_s": 0.0,
+      "crop": [
+        0.329,
+        0.46,
+        0.671,
+        0.74
+      ],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "band": "solid",
+      "captions": [
+        {
+          "text": "Et tu passes saluer ton chat",
+          "at": 0.0,
+          "until": 1.8,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Et tu passes saluer",
+            "ton chat"
+          ]
+        }
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "MishMish",
+    "store_line": "MishMish Pro est un abonnement à renouvellement automatique.",
+    "url_line": "Lien dans la bio",
+    "duration": 2.2
+  },
+  "site_url": "https://kokolabs-dev.github.io/media/mishmish/mm-fr-r14-f1-cat-first-002.mp4",
+  "fonts": [
+    "NotoSans-Bold.ttf"
+  ]
+}

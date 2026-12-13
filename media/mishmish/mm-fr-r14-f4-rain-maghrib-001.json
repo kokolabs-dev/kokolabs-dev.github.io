@@ -1,0 +1,225 @@
+{
+  "app": "mishmish",
+  "id": "mm-fr-r14-f4-rain-maghrib-001",
+  "kind": "video",
+  "lang": "fr",
+  "format": "F4 text hook over stock + app",
+  "storyboard": "content/mishmish/mm-fr-r14-f4-rain-maghrib-001/storyboard3.json",
+  "storyboard_sha256": "da74916ddc50934e82bbb9b3e4167704ae68bff63faa299705b86fdfcedab695",
+  "renderer": "render3.py",
+  "renderer_version": "3.0",
+  "rendered_at_utc": "2026-12-13T10:03:42Z",
+  "rendered_from_branch": "operator/content-render-fr-r14-2026-12-13",
+  "assets": [
+    {
+      "name": "rain_window",
+      "type": "video",
+      "source": "pixabay",
+      "title": "Rain and lights behind a window",
+      "author": "Iconikmg",
+      "url": "https://cdn.pixabay.com/video/2017/08/30/11722-231759069_large.mp4",
+      "page_url": "https://pixabay.com/videos/rain-raindrop-window-glass-water-11722/",
+      "licence": "Pixabay Content License",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "sha256": "c6a7f243babb8f21a530fda2176e7fa60c7973dbdbf9b5aa1172900919c4d6a1",
+      "width": 1920,
+      "height": 1080,
+      "duration_s": 33.133
+    },
+    {
+      "name": "app_focus_fr",
+      "type": "image",
+      "source": "app",
+      "title": "MishMish FR App Store screenshot 02 (focus screen, demo data), crop F only",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/03/0e/50030e0e-b684-e17d-5de7-4800565d99de/MM-baseline-fr-iphone-02-focus.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/fr/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "816f266955f3eefa42dcc116e1c722208ef48cab389b87936640f4206d12c68e",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "app_room_fr",
+      "type": "image",
+      "source": "app",
+      "title": "MishMish FR App Store screenshot 03 (companion room), text-free crop A",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/8b/f4/5d8bf444-295d-03be-b09b-9e408a0e3757/MM-baseline-fr-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/fr/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "a28d965c103a7b6bde1c24b817227c043e1c22bf95c4ae5cea36c4646f21016b",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    }
+  ],
+  "post_caption": "Il fait déjà nuit, la pluie tape sur la vitre… et Maghrib, t’as eu le temps de le prier ?\nEn décembre, à Paris, Maghrib tombe avant 17h. Avec MishMish, tu reçois une alerte à l’heure de chaque adhan. Tu ouvres un écran calme pour prier, tu appuies sur « J’ai prié » et ta prière s’ajoute à ton calendrier. Ton chat t’attend dans sa chambre douillette.\nLes horaires sont calculés pour ton lieu et la méthode de ton choix : vérifie toujours l’horaire de ta mosquée.\nEt toi, l’hiver, Maghrib te surprend où ?\nMishMish est sur l’App Store et Google Play.\nMishMish Pro est un abonnement à renouvellement automatique.\nLien dans la bio",
+  "contact_sheet": "mishmish-mm-fr-r14-f4-rain-maghrib-001.contact.png",
+  "_tracking": {
+    "post_id": "mm-fr-r14-rain01",
+    "ct": "tiktok-mm-fr-r14-1",
+    "strategy": "S-mm-fr-F4-rain-night-maghrib-question",
+    "strategy_tags": {
+      "hook": "direct-question+mood-stock",
+      "format": "F4-stock-hook+screens",
+      "language": "fr",
+      "mode": "mood+demo",
+      "angle": "dark-early-winter-evening-maghrib",
+      "prayer": "maghrib-named-on-stock-only",
+      "footage": "stock-hook+app-screens"
+    },
+    "account": {
+      "tiktok": "tiktok:@mishmish548"
+    },
+    "slot_utc": {
+      "tiktok": "2026-12-17T19:30:00Z"
+    },
+    "ai_media": false,
+    "gate": "render + contact-sheet PASS (mm:review-render-fr-r14:2026-12-14) + ChatGPT pre-posting score >= 8/10"
+  },
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_s": 9.4,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "size_bytes": 2708173,
+    "crf": 20,
+    "integrated_lufs": -13.8
+  },
+  "sound": {
+    "source": "pixabay",
+    "title": "Vocal Mmms",
+    "author": "andrewfai",
+    "url": "https://cdn.pixabay.com/download/audio/2024/05/31/audio_dfcc64f061.mp3?filename=andrewfai-vocal-mmms-213611.mp3",
+    "page_url": "https://pixabay.com/music/vocal-vocal-mmms-213611/",
+    "licence_url": "https://pixabay.com/service/license-summary/",
+    "start": 40.0,
+    "sha256": "d0c41a9c24365d82d3a544f16cf68b3e55765cf090024885b9ea97600232075a",
+    "source_integrated_lufs": -22.49,
+    "source_true_peak_dbtp": -13.31,
+    "target_lufs": -14.0
+  },
+  "shots": [
+    {
+      "asset": "rain_window",
+      "duration_s": 2.6,
+      "start_s": 0.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "push_in": 0.05,
+      "caption_style": "outline",
+      "band": "solid",
+      "captions": [
+        {
+          "text": "Déjà nuit… t’as prié Maghrib ?",
+          "at": 0.0,
+          "until": 1.5,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Déjà nuit… t’as",
+            "prié Maghrib ?"
+          ]
+        },
+        {
+          "text": "Une alerte à l’heure de chaque adhan",
+          "at": 1.5,
+          "until": 2.6,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Une alerte à",
+            "l’heure de chaque",
+            "adhan"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_focus_fr",
+      "duration_s": 2.4,
+      "start_s": 0.0,
+      "crop": [
+        0.262,
+        0.46,
+        0.774,
+        0.88
+      ],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "band": "solid",
+      "captions": [
+        {
+          "text": "Un écran calme pour prier",
+          "at": 0.0,
+          "until": 1.2,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Un écran calme",
+            "pour prier"
+          ]
+        },
+        {
+          "text": "Puis un appui sur « J’ai prié »",
+          "at": 1.2,
+          "until": 2.4,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Puis un appui sur",
+            "« J’ai prié »"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_room_fr",
+      "duration_s": 2.2,
+      "start_s": 0.0,
+      "crop": [
+        0.256,
+        0.41,
+        0.744,
+        0.81
+      ],
+      "push_in": 0.04,
+      "caption_style": "band",
+      "band": "solid",
+      "captions": [
+        {
+          "text": "Et ton chat t’attend dans sa chambre",
+          "at": 0.0,
+          "until": 2.2,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Et ton chat",
+            "t’attend dans sa",
+            "chambre"
+          ]
+        }
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "MishMish",
+    "store_line": "MishMish Pro est un abonnement à renouvellement automatique.",
+    "url_line": "Lien dans la bio",
+    "duration": 2.2
+  },
+  "site_url": "https://kokolabs-dev.github.io/media/mishmish/mm-fr-r14-f4-rain-maghrib-001.mp4",
+  "fonts": [
+    "NotoSans-Bold.ttf"
+  ]
+}

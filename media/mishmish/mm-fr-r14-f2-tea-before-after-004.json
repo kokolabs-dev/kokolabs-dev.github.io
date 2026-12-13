@@ -1,0 +1,129 @@
+{
+  "app": "mishmish",
+  "id": "mm-fr-r14-f2-tea-before-after-004",
+  "kind": "carousel",
+  "lang": "fr",
+  "format": "F2 before-after, phone distraction",
+  "storyboard": "content/mishmish/mm-fr-r14-f2-tea-before-after-004/storyboard3.json",
+  "storyboard_sha256": "155009b957f5cd29f4acf05a5791435a1a089d69fe413666c5c4d97615270e5a",
+  "renderer": "render3.py",
+  "renderer_version": "3.0",
+  "rendered_at_utc": "2026-12-13T10:03:40Z",
+  "rendered_from_branch": "operator/content-render-fr-r14-2026-12-13",
+  "assets": [
+    {
+      "name": "tea_tray",
+      "type": "image",
+      "source": "pixabay",
+      "title": "Lantern, Ramadan, Tea, Egypt (only the tea-glass crop without the lantern is used)",
+      "author": "Ahmedsaborty",
+      "url": "https://cdn.pixabay.com/photo/2018/05/27/22/55/lantern-3434857_1280.jpg",
+      "page_url": "https://pixabay.com/photos/lantern-ramadan-tea-egypt-3434857/",
+      "licence": "Pixabay Content License",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "sha256": "c3c62cdc7db0600e2174812c7de61c9e761695a714143cadad5dd7ceb5a6c2c6",
+      "width": 1280,
+      "height": 854,
+      "duration_s": null
+    },
+    {
+      "name": "app_focus_fr",
+      "type": "image",
+      "source": "app",
+      "title": "MishMish FR App Store screenshot 02 (focus screen, demo data), crop F only",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/03/0e/50030e0e-b684-e17d-5de7-4800565d99de/MM-baseline-fr-iphone-02-focus.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/fr/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "816f266955f3eefa42dcc116e1c722208ef48cab389b87936640f4206d12c68e",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    }
+  ],
+  "post_caption": "Avant : un thé, le téléphone dans la main, une vidéo, puis une autre… et l’adhan passe sans que tu l’entendes.\nAprès : avec MishMish, tu reçois une alerte à l’heure de chaque adhan et tu ouvres un écran calme pour prier. Sur les appareils compatibles, tu peux choisir des applis à bloquer pendant la session. Puis tu appuies sur « J’ai prié ».\nLes horaires sont calculés pour ton lieu et la méthode de ton choix : vérifie toujours l’horaire de ta mosquée.\nEt toi, c’est quelle appli qui te fait perdre la notion du temps ?\nMishMish est sur l’App Store et Google Play.\nMishMish Pro est un abonnement à renouvellement automatique.\nLien dans la bio",
+  "contact_sheet": "mishmish-mm-fr-r14-f2-tea-before-after-004.contact.png",
+  "_tracking": {
+    "post_id": "mm-fr-r14-tea04",
+    "ct": "tiktok-mm-fr-r14-4",
+    "strategy": "S-mm-fr-F2-before-after-phone-distraction",
+    "strategy_tags": {
+      "hook": "before-after-relatable-habit",
+      "format": "F2-carousel-2",
+      "language": "fr",
+      "mode": "contrast+demo",
+      "angle": "phone-distraction-vs-focus-screen",
+      "prayer": "none-named",
+      "footage": "stock+app-screen"
+    },
+    "account": {
+      "tiktok": "tiktok:@mishmish548, photo mode"
+    },
+    "slot_utc": {
+      "tiktok_photo": "2026-12-17T12:00:00Z"
+    },
+    "ai_media": false,
+    "gate": "render + contact-sheet PASS (mm:review-render-fr-r14:2026-12-14) + ChatGPT pre-posting score >= 8/10"
+  },
+  "variant": "before-after",
+  "slides": [
+    {
+      "slide": "slide-01.jpg",
+      "asset": "tea_tray",
+      "at_s": 0.0,
+      "crop": [
+        0.55,
+        0.0,
+        0.925,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "Avant : le thé, le téléphone…",
+      "sub": "Et l’adhan passe sans que tu l’entendes",
+      "px": 96,
+      "lines": [
+        "Avant : le thé, le",
+        "téléphone…"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "Et l’adhan passe sans que tu",
+          "l’entendes"
+        ]
+      },
+      "band": "solid"
+    },
+    {
+      "slide": "slide-02.jpg",
+      "asset": "app_focus_fr",
+      "at_s": 0.0,
+      "crop": [
+        0.262,
+        0.46,
+        0.774,
+        0.88
+      ],
+      "caption_style": "band",
+      "text": "Après : un écran calme pour prier",
+      "sub": "Blocage d’applis sur les appareils compatibles",
+      "px": 96,
+      "lines": [
+        "Après : un écran",
+        "calme pour prier"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "Blocage d’applis sur les",
+          "appareils compatibles"
+        ]
+      },
+      "band": "solid"
+    }
+  ],
+  "fonts": [
+    "NotoSans-Bold.ttf"
+  ]
+}

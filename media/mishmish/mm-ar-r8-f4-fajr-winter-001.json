@@ -5,10 +5,10 @@
   "lang": "ar",
   "format": "F4 text hook + app demo",
   "storyboard": "content/mishmish/mm-ar-r8-f4-fajr-winter-001/storyboard3.json",
-  "storyboard_sha256": "924a1f85736d85b05dd2bd10e04220e933fb4a6fb6469fbc8e4c9a75dd6a402b",
+  "storyboard_sha256": "52ba86265211693bdea71a2330123a390f51dfeac60341e768adbe0a6f541664",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-13T05:34:04Z",
+  "rendered_at_utc": "2026-12-13T07:31:27Z",
   "rendered_from_branch": "operator/content-render-fr-r13-2026-12-12",
   "assets": [
     {
@@ -36,7 +36,7 @@
       "page_url": "https://apps.apple.com/sa/app/id6788795610",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "cf87cd0e82b53997f666cb4d53da4e818fae9669a7322a27a88e32e062565876",
+      "sha256": "a3c26c0c6467d75bd29a9c63e926c6b744e1140e51797b402273f6dfca908daa",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -51,7 +51,7 @@
       "page_url": "https://apps.apple.com/sa/app/id6788795610",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "337822d61961066fe50435146402435d3bc082cde56185f3cad734c83e7ca89c",
+      "sha256": "fceee642d2b64f37ed4cd1e84e2e50161847d5aa94f0ba0fb10e30a428581139",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -66,7 +66,7 @@
       "page_url": "https://apps.apple.com/sa/app/id6788795610",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "5ec81865c748e4ec5559225698887752e396aad0a303b5f233e3487767941651",
+      "sha256": "bb1c36da17189f49b38fb67878409798bdbabf401993966598d6aee0a4a6cfef",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -112,7 +112,7 @@
     "duration_s": 13.2,
     "video_codec": "h264",
     "audio_codec": "aac",
-    "size_bytes": 3643469,
+    "size_bytes": 3645426,
     "crf": 20,
     "integrated_lufs": -13.7
   },
@@ -142,6 +142,7 @@
       ],
       "push_in": 0.06,
       "caption_style": "outline",
+      "band": "solid",
       "captions": [
         {
           "text": "برد الشتاء والفراش دافئ",
@@ -171,13 +172,14 @@
       "duration_s": 3.0,
       "start_s": 0.0,
       "crop": [
-        0.215,
-        0.46,
-        0.795,
-        0.94
+        0.253,
+        0.4367,
+        0.7589,
+        0.8509
       ],
       "push_in": 0.04,
       "caption_style": "band",
+      "band": "solid",
       "captions": [
         {
           "text": "شاشة هادئة وقت الصلاة",
@@ -204,6 +206,7 @@
       ],
       "push_in": 0.05,
       "caption_style": "band",
+      "band": "solid",
       "captions": [
         {
           "text": "سجّل صلاة الفجر في التقويم",
@@ -230,6 +233,7 @@
       ],
       "push_in": 0.04,
       "caption_style": "band",
+      "band": "solid",
       "captions": [
         {
           "text": "ومعك قطّ لطيف",

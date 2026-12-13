@@ -5,10 +5,10 @@
   "lang": "ar",
   "format": "F4 text hook + app demo",
   "storyboard": "content/mishmish/mm-ar-r6-f4-practice-rain-001/storyboard3.json",
-  "storyboard_sha256": "34d7c5826ba3eef64b5215d966f835605b40a202aad2b5e4dcb56588684e2335",
+  "storyboard_sha256": "74e68d1a4a7bf0243e823e6bb25261e2da27dc346a3bc368b22a1d324c7cdb0d",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-13T05:33:30Z",
+  "rendered_at_utc": "2026-12-13T07:31:10Z",
   "rendered_from_branch": "operator/content-render-fr-r13-2026-12-12",
   "assets": [
     {
@@ -36,7 +36,7 @@
       "page_url": "https://apps.apple.com/sa/app/id6788795610",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "337822d61961066fe50435146402435d3bc082cde56185f3cad734c83e7ca89c",
+      "sha256": "fceee642d2b64f37ed4cd1e84e2e50161847d5aa94f0ba0fb10e30a428581139",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -51,7 +51,7 @@
       "page_url": "https://apps.apple.com/sa/app/id6788795610",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "5ec81865c748e4ec5559225698887752e396aad0a303b5f233e3487767941651",
+      "sha256": "bb1c36da17189f49b38fb67878409798bdbabf401993966598d6aee0a4a6cfef",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -97,7 +97,7 @@
     "duration_s": 10.2,
     "video_codec": "h264",
     "audio_codec": "aac",
-    "size_bytes": 3408746,
+    "size_bytes": 3017236,
     "crf": 20,
     "integrated_lufs": -13.6
   },
@@ -127,6 +127,7 @@
       ],
       "push_in": 0.06,
       "caption_style": "outline",
+      "band": "solid",
       "captions": [
         {
           "text": "بعد صلاة العشاء، هل تسجّلون صلاتكم؟",
@@ -146,13 +147,14 @@
       "duration_s": 3.0,
       "start_s": 0.0,
       "crop": [
-        0.1,
-        0.27,
-        0.9,
-        0.98
+        0.19,
+        0.35,
+        0.807,
+        0.855
       ],
       "push_in": 0.05,
       "caption_style": "band",
+      "band": "solid",
       "captions": [
         {
           "text": "يمكنكم مراجعة صلواتكم في التقويم",
@@ -172,13 +174,14 @@
       "duration_s": 2.4,
       "start_s": 0.0,
       "crop": [
-        0.1,
-        0.27,
-        0.9,
-        0.98
+        0.228,
+        0.385,
+        0.772,
+        0.83
       ],
       "push_in": 0.04,
       "caption_style": "band",
+      "band": "solid",
       "captions": [
         {
           "text": "ومعكم قطّ لطيف",

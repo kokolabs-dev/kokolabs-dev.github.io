@@ -96,7 +96,7 @@
   ],
   "end_card": {
     "app_name": "MishMish",
-    "store_line": "Abonnement Pro facultatif\nApp Store et Google Play",
+    "store_line": "MishMish Pro est un abonnement à renouvellement automatique.",
     "url_line": "Lien dans la bio",
     "duration": 2.0
   },
@@ -110,7 +110,7 @@
     "start": 30.0,
     "notes": "Page read 12 Dec 2026: 'Free for use under the Pixabay Content License', 3:37, published 3 Jun 2024, mood Relaxing / Hopeful, no AI label, no Content ID note. Same file as r9/r10 (download URL taken from those storyboards); start 30.0 s so the bed differs from r9 (5.0) and r10 (60.0). Not heard by this session: the reviewer listens once."
   },
-  "post_caption": "L’adhan de Dhuhr tombe et toi, tu scrolles « encore deux minutes »…\nAvec MishMish : une alerte à l’heure de chaque adhan, un écran calme pour te concentrer sur ta prière et, sur les appareils compatibles, le blocage des applis de ton choix. Tu notes ta prière et tu la retrouves dans ton calendrier.\nEt toi, c’est quelle prière qui te file entre les doigts ?\nMishMish Pro est un abonnement facultatif, sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
+  "post_caption": "L’adhan de Dhuhr tombe et toi, tu scrolles « encore deux minutes »…\nAvec MishMish : une alerte à l’heure de chaque adhan, un écran calme pour te concentrer sur ta prière et, sur les appareils compatibles, le blocage des applis de ton choix. Tu notes ta prière et tu la retrouves dans ton calendrier.\nEt toi, c’est quelle prière qui te file entre les doigts ?\nMishMish est sur l’App Store et Google Play.\nMishMish Pro est un abonnement à renouvellement automatique.\nLien de téléchargement dans la bio",
   "_tracking": {
     "post_id": "mm-fr-r11-pov01",
     "strategy": "S-mm-fr-F1-pov-adhan-scroll",

@@ -6,7 +6,7 @@
   "lang": "ar",
   "format": "F3 story carousel",
   "arabic_font": "sans",
-  "notes": "mm:marketing:2026-12-11-h12. Ramadan countdown + 7 small habits, MSA, 10 slides (render3 story template: 1 hook, 2 second hook, 3-9 body, 10 app). Posting date 16 Dec 2026: 54 days before the expected start (about 8 Feb 2027, subject to moon sighting), so the slide says 'about 8 weeks'. Advice slides are general practice, not app claims; app slides map to the live ar listing (adhkar with counter, prayer log + calendar, focus screen with optional app blocking on supported devices, cat companion). Stock: lantern photo 3434857 (landscape 5881x3926, Nikon D610, 2018) used 3x with default centre crop and two side crops; stream clip 31549 (0:18) used 3x at frames 4.0/9.0/14.0 s. CHECK on the contact sheet: side crops of the lantern still show the lantern or tray (no shop sign, no faces), and screen 02/04 crops hide the store headline.",
+  "notes": "mm:marketing:2026-12-11-h12. Ramadan countdown + 7 small habits, MSA, 10 slides (render3 story template: 1 hook, 2 second hook, 3-9 body, 10 app). Posting date 16 Dec 2026: 54 days before the expected start (about 8 Feb 2027, subject to moon sighting), so the slide says 'about 8 weeks'. Advice slides are general practice, not app claims; app slides map to the live ar listing (adhkar with counter, prayer log + calendar, focus screen with app blocking on supported devices, cat companion). Stock: lantern photo 3434857 (landscape 5881x3926, Nikon D610, 2018) used 3x with default centre crop and two side crops; stream clip 31549 (0:18) used 3x at frames 4.0/9.0/14.0 s. CHECK on the contact sheet: side crops of the lantern still show the lantern or tray (no shop sign, no faces), and screen 02/04 crops hide the store headline. Review r8 fixes 13 Dec (prop:mm:content-fix-r8-r12-r10-review-r2:2026-12-13): lantern 3434857 showed readable newspaper text (Bill Clinton) on slides 1 and 4, so those two slides now use Pixabay 3563274 'Traditional Arabic lanterns' (petto123, uploaded 27 Jul 2018, Canon EOS 70D, 5472x3648, no AI label on the page, read 13 Dec 2026). This session looked at the 1280 px file: pierced metal lanterns lit in front of red/gold lattice panels, no text, no logo, no person. Slide 1 crop [0.48,0.0,0.855,1.0] = the large right lantern; slide 4 crop [0.02,0.0,0.395,1.0] = the large left lantern (both exact 9:16; upscale ~2.25x, check softness). Slide 8 still uses 3434857 right-side crop [0.55,0.0,0.925,1.0] (not in the review fix list; this session looked at the 1280 px file: that crop, x 704-1184 px, shows the tea glass, saucer, mint, tray and blurred cafe chairs; the newspaper-lined lantern sits at x ~385-650 px, outside the crop, so no readable text on slide 8). App crops chosen after looking at the live ar screenshots: slide 6 insights [0.19,0.35,0.807,0.855], slide 9 focus lower crop [0.215,0.46,0.795,0.94] (no '9:41', no Dhuhr title), slide 10 room [0.228,0.385,0.772,0.83]; all below the status bar. Slide 5 adhkar crop unchanged (not in the fix list) and still starts at y 0.27: REVIEW CHECK for a visible '9:41' status bar there.",
   "variant": "story",
   "assets": {
     "ramadan_lantern_tea": {
@@ -18,6 +18,16 @@
       "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
       "title": "Lantern, Ramadan, Tea, Egypt",
       "author": "Ahmedsaborty"
+    },
+    "arabic_lanterns": {
+      "type": "image",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/photo/2018/07/26/10/37/lamp-3563274_1280.jpg",
+      "page_url": "https://pixabay.com/photos/lamp-arabic-magic-traditional-3563274/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "title": "Lamp, Arabic, Magic, Traditional",
+      "author": "petto123"
     },
     "winter_dawn_stream": {
       "type": "video",
@@ -56,7 +66,8 @@
   },
   "slides": [
     {
-      "asset": "ramadan_lantern_tea",
+      "asset": "arabic_lanterns",
+      "crop": [0.48, 0.0, 0.855, 1.0],
       "text": "رمضان بعد ٨ أسابيع تقريبًا",
       "sub": "ابدأ الاستعداد من هذا الأسبوع",
       "caption_style": "outline"
@@ -76,8 +87,8 @@
       "caption_style": "outline"
     },
     {
-      "asset": "ramadan_lantern_tea",
-      "crop": [0.05, 0.0, 0.425, 1.0],
+      "asset": "arabic_lanterns",
+      "crop": [0.02, 0.0, 0.395, 1.0],
       "text": "٢. صفحة من القرآن كل يوم",
       "caption_style": "outline"
     },
@@ -90,7 +101,7 @@
     },
     {
       "asset": "app_insights_ar",
-      "crop": [0.10, 0.27, 0.90, 0.98],
+      "crop": [0.19, 0.35, 0.807, 0.855],
       "text": "٤. سجّل صلواتك وراجع أيامك",
       "caption_style": "band"
     },
@@ -109,20 +120,20 @@
     },
     {
       "asset": "app_focus_ar",
-      "crop": [0.10, 0.27, 0.90, 0.98],
+      "crop": [0.215, 0.46, 0.795, 0.94],
       "text": "٧. أبعد الهاتف وقت الصلاة",
-      "sub": "شاشة هادئة في مشمش وقفل للتطبيقات على الأجهزة المدعومة",
+      "sub": "شاشة هادئة وقفل للتطبيقات على الأجهزة المدعومة",
       "caption_style": "band"
     },
     {
       "asset": "app_companion_ar",
-      "crop": [0.10, 0.27, 0.90, 0.98],
+      "crop": [0.228, 0.385, 0.772, 0.83],
       "text": "مشمش يرافقك حتى رمضان",
-      "sub": "مشمش باشتراك برو على آب ستور وجوجل بلاي",
+      "sub": "مشمش برو اشتراك يتجدد تلقائيًا.\nآب ستور وجوجل بلاي",
       "caption_style": "band"
     }
   ],
-  "post_caption": "رمضان بعد ثمانية أسابيع تقريبًا، ويُتوقّع أن يبدأ نحو ٨ فبراير ٢٠٢٧ والموعد يتأكد برؤية الهلال.\nسبع عادات صغيرة نبدأ بها من الآن، احفظ المنشور لترجع إليه.\nوأنت، ما العادة التي بدأت بها؟\nفي مشمش: أذكار مع عدّاد، سجلّ لصلواتك في التقويم، وشاشة هادئة وقت الصلاة مع قفل للتطبيقات التي تختارها على الأجهزة المدعومة.\nمشمش على آب ستور وجوجل بلاي، وقد يحتاج الحساب الجديد إلى اشتراك برو يتجدّد تلقائيًا.\n#رمضان #استعداد_لرمضان #الصلاة #أذكار #مسلم",
+  "post_caption": "رمضان بعد ثمانية أسابيع تقريبًا، ويُتوقّع أن يبدأ نحو ٨ فبراير ٢٠٢٧ والموعد يتأكد برؤية الهلال.\nسبع عادات صغيرة نبدأ بها من الآن، احفظ المنشور لترجع إليه.\nوأنت، ما العادة التي بدأت بها؟\nفي مشمش: أذكار مع عدّاد، سجلّ لصلواتك في التقويم، وشاشة هادئة وقت الصلاة مع قفل للتطبيقات التي تختارها على الأجهزة المدعومة.\nمشمش على آب ستور وجوجل بلاي. مشمش Pro اشتراك يتجدد تلقائيًا.\n#رمضان #استعداد_لرمضان #الصلاة #أذكار #مسلم",
   "_tracking": {
     "account": {"tiktok": "@mishmish548 (photo mode)", "instagram": "@mishmish.app.team (carousel)", "youtube": "n/a (carousel; no MishMish channel)"},
     "strategy": "S-mm-ar-F3-ramadan-countdown-msa",

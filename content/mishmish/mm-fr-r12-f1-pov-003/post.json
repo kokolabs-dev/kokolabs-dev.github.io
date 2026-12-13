@@ -13,7 +13,7 @@
   "duration_s": 14.4,
   "ai_media": false,
   "ai_media_basis": "no stock and no generated pixel: all shots are live FR App Store screenshots (03-companion-room, 02-focus lower crop, 06-insights); sound is Pixabay 'Vocal Mmms' (andrewfai), Pixabay Content License",
-  "caption": "Lumière éteinte, téléphone allumé… et ta dernière prière de la journée attend « après cette vidéo ».\nAvec MishMish, tu ouvres un écran calme pour prier et, sur les appareils compatibles, tu peux bloquer les applis de ton choix pendant la session. Tu appuies sur « J’ai prié » et tu retrouves ta journée dans ton calendrier. Et pour les prochains soirs, une alerte à l’heure de chaque adhan.\nDis-nous en commentaire : c’est quelle appli qui te retient le soir ?\nMishMish Pro est un abonnement facultatif, sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
+  "caption": "Lumière éteinte, téléphone allumé… et ta dernière prière de la journée attend « après cette vidéo ».\nAvec MishMish, tu ouvres un écran calme pour prier et, sur les appareils compatibles, tu peux bloquer les applis de ton choix pendant la session. Tu appuies sur « J’ai prié » et tu retrouves ta journée dans ton calendrier. Et pour les prochains soirs, une alerte à l’heure de chaque adhan.\nDis-nous en commentaire : c’est quelle appli qui te retient le soir ?\nMishMish est sur l’App Store et Google Play.\nMishMish Pro est un abonnement à renouvellement automatique.\nLien de téléchargement dans la bio",
   "hashtags": ["#prière", "#musulman", "#muslimtok", "#rappel", "#scroll"],
   "hashtags_note": "Hashtags go after the caption as a separate line (or the first comment), so the caption text itself ends with « Lien de téléchargement dans la bio ».",
   "on_screen_text": [
@@ -25,7 +25,7 @@
     "Tu pries, tu appuies sur « J’ai prié »",
     "Ta dernière prière, notée dans ton calendrier",
     "Maintenant, tu peux dormir. Le chat aussi.",
-    "End card: MishMish / Abonnement Pro facultatif / App Store et Google Play / Lien dans la bio"
+    "End card: MishMish / MishMish Pro est un abonnement à renouvellement automatique. / Lien dans la bio"
   ],
   "hook_variants": [
     {"id": "H1", "text": "Au lit, tu scrolles… ta dernière prière attend", "status": "in the storyboard (shot 1, followed by « Je prie après cette vidéo »)"},
@@ -59,8 +59,8 @@
     {"claim": "«Ta dernière prière, notée dans ton calendrier» / caption «tu retrouves ta journée dans ton calendrier»", "listing": "l.6 «note tes prières et retrouve ton calendrier et ton historique.»"},
     {"claim": "caption «une alerte à l’heure de chaque adhan»", "listing": "l.3 «reçois une alerte à l’heure de chaque adhan»"},
     {"claim": "«Maintenant, tu peux dormir. Le chat aussi.»", "listing": "no feature claim (humour); the cat companion = l.3 «avec un petit chat à tes côtés»"},
-    {"claim": "end card «Abonnement Pro facultatif»; caption «MishMish Pro est un abonnement facultatif»", "listing": "l.25 «MishMish Pro est un abonnement facultatif à renouvellement automatique.»"},
-    {"claim": "«App Store et Google Play»", "listing": "MishMish is on both (id6788795610, com.sahar.app)"},
+    {"claim": "end card and caption «MishMish Pro est un abonnement à renouvellement automatique.»", "listing": "renewal per l.25; the listing's 'facultatif' is deliberately NOT repeated (neutral sweep 13 Dec, prop:mm:content-subscription-neutral-sweep:2026-12-13: soft vs hard paywall for new users unresolved)"},
+    {"claim": "caption «MishMish est sur l’App Store et Google Play» (moved off the end card: render3 allows 2 store_line lines)", "listing": "MishMish is on both (id6788795610, com.sahar.app)"},
     {"claim": "no prayer time, no «gratuit» / «free», no testimonial", "listing": "«Je prie après cette vidéo» is the viewer's own inner voice, not a quote attributed to anyone"}
   ],
   "listing_source": "https://itunes.apple.com/lookup?id=6788795610&country=fr&lang=fr, version 1.0.20, read 12 Dec 2026 (same line numbering as the r11 record)",

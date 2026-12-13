@@ -4,7 +4,7 @@
   "id": "mm-fr-007",
   "lang": "fr",
   "transition": "cut",
-  "notes": "prop:mm:fr-007-video-storyboard:2026-12-08. Angle: guided adhkar, resume where you stopped ('Les adhkar, une phrase à la fois' section of the FR listing). Hooks of mm-fr-001..006 not reused (mm-fr-005 is not in this checkout). Screens: MishMish's own French App Store screenshots only (fr storefront, v1.0.4, https://itunes.apple.com/lookup?id=6788795610&country=fr read 8 Dec 2026), same mzstatic URLs and crops as clips that rendered and passed (mm-fr-001 shot 5 adhkar crop, mm-fr-002 shot 5 personal-practice crop, mm-fr-001 shot 2 floor-and-cat crop). Caption sources (FR description 1.0.4, only shortened): shot 1 is a question, answered by 'Retrouve ta place pour continuer plus tard.'; shot 2 'Lis des sélections d'adhkar et d'invocations avec le texte arabe, les références et un compteur de répétitions.'; shot 3 'Retrouve ta place pour continuer plus tard.'; shot 4 'Ajoute une pratique personnelle à ton quotidien.'; shot 5 'Suis tes cinq prières quotidiennes, avec un peu de compagnie.'; end card 'MishMish Pro est un abonnement facultatif à renouvellement automatique.' plus the r5 guard. No gratuit, no price, no Pro feature named, no Arabic in captions. Every caption line <= 19 characters. Shot 1 hook_visual blur (no contact sheet has proven the crop text-free). REVIEW POINTS: shots 1-3 reuse one adhkar screenshot; the contact sheet must show no readable UI text beside the captions and the store headline cut. Written, not yet rendered. Not for posting until the contact-sheet review (content/REVIEW-RULE.md) passes.",
+  "notes": "prop:mm:fr-007-video-storyboard:2026-12-08. Angle: guided adhkar, resume where you stopped ('Les adhkar, une phrase à la fois' section of the FR listing). Hooks of mm-fr-001..006 not reused (mm-fr-005 is not in this checkout). Screens: MishMish's own French App Store screenshots only (fr storefront, v1.0.4, https://itunes.apple.com/lookup?id=6788795610&country=fr read 8 Dec 2026), same mzstatic URLs and crops as clips that rendered and passed (mm-fr-001 shot 5 adhkar crop, mm-fr-002 shot 5 personal-practice crop, mm-fr-001 shot 2 floor-and-cat crop). Caption sources (FR description 1.0.4, only shortened): shot 1 is a question, answered by 'Retrouve ta place pour continuer plus tard.'; shot 2 'Lis des sélections d'adhkar et d'invocations avec le texte arabe, les références et un compteur de répétitions.'; shot 3 'Retrouve ta place pour continuer plus tard.'; shot 4 'Ajoute une pratique personnelle à ton quotidien.'; shot 5 'Suis tes cinq prières quotidiennes, avec un peu de compagnie.'; end card claim source = the FR listing's Pro sentence (renewal), plus the r5 guard; end card text since 13 Dec = the neutral line 'MishMish Pro est un abonnement à renouvellement automatique.' (prop:mm:content-subscription-neutral-sweep:2026-12-13). No gratuit, no price, no Pro feature named, no Arabic in captions. Every caption line <= 19 characters. Shot 1 hook_visual blur (no contact sheet has proven the crop text-free). REVIEW POINTS: shots 1-3 reuse one adhkar screenshot; the contact sheet must show no readable UI text beside the captions and the store headline cut. Written, not yet rendered. Not for posting until the contact-sheet review (content/REVIEW-RULE.md) passes.",
   "brand": {
     "bg": "#1c1917",
     "accent": "#c2410c"
@@ -49,7 +49,8 @@
   ],
   "end_card": {
     "app_name": "MishMish",
-    "store_line": "Appli avec abonnement\nApp Store et Google Play",
+    "store_line": "MishMish Pro est un abonnement à renouvellement automatique.",
+    "url_line": "App Store et Google Play",
     "duration": 2.8
   },
   "music": null,

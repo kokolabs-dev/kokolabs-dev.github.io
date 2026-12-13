@@ -44,7 +44,7 @@
       "crop": [0.1, 0.55, 0.9, 0.815]
     }
   ],
-  "end_card": {"app_name": "MishMish", "store_line": "Appli avec abonnement\nApp Store et Google Play", "duration": 2.8},
+  "end_card": {"app_name": "MishMish", "store_line": "MishMish Pro est un abonnement à renouvellement automatique.", "url_line": "App Store et Google Play", "duration": 2.8},
   "music": null,
   "_tracking": {
     "ct": "tiktok-mm-fr-010",

@@ -5,7 +5,7 @@
   "lang": "fr",
   "notes": "Ramadan-prep carousel. Frames 01-04 reuse crops that passed the stills-001 r3 look-review; frame 05 uses the unreviewed fr-007 adhkar crop (drop it if it fails).",
   "brand": {"bg": "#1c1917", "accent": "#c2410c"},
-  "footer": "Appli avec abonnement",
+  "footer": "MishMish Pro est un abonnement à renouvellement automatique.",
   "sizes": ["appstore", "carousel916"],
   "_tracking": {
     "ct": "tiktok-mm-fr-stills-004",

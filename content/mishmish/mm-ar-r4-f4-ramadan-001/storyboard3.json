@@ -82,7 +82,7 @@
   ],
   "end_card": {
     "app_name": "مشمش",
-    "store_line": "فيه اشتراك يتجدّد تلقائيًا\nمتوفّر على آب ستور وجوجل بلاي",
+    "store_line": "مشمش برو اشتراك يتجدد تلقائيًا.\nمتوفّر على آب ستور وجوجل بلاي",
     "url_line": "",
     "duration": 2.4
   },
@@ -96,7 +96,7 @@
     "start": 70.0,
     "notes": "Pixabay Content License (commercial use, no attribution). Page re-read 9 Dec 2026: 3:37 long, no AI label, humming only."
   },
-  "post_caption": "رمضان بعد شهرين تقريبًا، والبداية حسب رؤية الهلال.\nفي مشمش تسجّل صلواتك وتراجع تقويمك، وتقرأ أذكار مختارة مع عدّاد للتكرار، ومعك رفيق صغير يؤنسك 🐱\nتبدأ بالسجلّ ولا بالأذكار؟\nمشمش على آب ستور وجوجل بلاي، وفيه اشتراك Pro يتجدّد تلقائيًا.\n#رمضان #استقبال_رمضان #الصلاة #أذكار #تطبيقات_إسلامية",
+  "post_caption": "رمضان بعد شهرين تقريبًا، والبداية حسب رؤية الهلال.\nفي مشمش تسجّل صلواتك وتراجع تقويمك، وتقرأ أذكار مختارة مع عدّاد للتكرار، ومعك رفيق صغير يؤنسك 🐱\nتبدأ بالسجلّ ولا بالأذكار؟\nمشمش على آب ستور وجوجل بلاي. مشمش Pro اشتراك يتجدد تلقائيًا.\n#رمضان #استقبال_رمضان #الصلاة #أذكار #تطبيقات_إسلامية",
   "_test": {
     "test_id": "T-mm-ar-format-2026-12",
     "arm": "F4-seasonal-countdown",
@@ -117,7 +117,7 @@
     {"text": "سجّل صلواتك وراجع تقويمك / تسجّل صلواتك وتراجع تقويمك", "source": "live ar description v1.0.4: «اختر تنبيهات دخول الوقت، وسجّل صلواتك، وراجع تقويمك وسجلّك.» (https://itunes.apple.com/lookup?id=6788795610&country=sa&lang=ar, re-read 10 Dec 2026)"},
     {"text": "أذكار مختارة مع عدّاد للتكرار", "source": "live ar description: «اقرأ مختارات من الأذكار والأدعية اليومية مع النص العربي والمراجع وعدّاد للتكرار.»"},
     {"text": "رفيق صغير يؤنسك", "source": "live ar description: «تابع صلواتك الخمس كل يوم، مع رفيق صغير يؤنسك.»"},
-    {"text": "فيه اشتراك (Pro) يتجدّد تلقائيًا / آب ستور وجوجل بلاي", "source": "App Store ar: «مشمش Pro اشتراك اختياري يتجدد تلقائيًا.»; Play page live 10 Dec (https://play.google.com/store/apps/details?id=com.sahar.app&hl=ar); Play description (OPERATOR_LOG 5 Dec) says new accounts may require Pro, so no «اختياري». Never «مجان…»."}
+    {"text": "مشمش Pro اشتراك يتجدد تلقائيًا. / آب ستور وجوجل بلاي", "source": "Neutral sweep 13 Dec (prop:mm:content-subscription-neutral-sweep:2026-12-13): neutral line only, no free / optional / mandatory claim. Earlier basis:App Store ar: «مشمش Pro اشتراك اختياري يتجدد تلقائيًا.»; Play page live 10 Dec (https://play.google.com/store/apps/details?id=com.sahar.app&hl=ar); Play description (OPERATOR_LOG 5 Dec) says new accounts may require Pro, so no «اختياري». Never «مجان…»."}
   ],
   "_tracking": {
     "tiktok": {

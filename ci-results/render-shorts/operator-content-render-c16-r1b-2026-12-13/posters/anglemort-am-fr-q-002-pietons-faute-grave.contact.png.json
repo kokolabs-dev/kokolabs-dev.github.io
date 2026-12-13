@@ -1,0 +1,46 @@
+{
+  "mp4": "am-fr-q-002-pietons-faute-grave.mp4",
+  "duration_s": 24.9,
+  "xfade_s": 0.0,
+  "grid": "4x3",
+  "cell": "540x960",
+  "cells": [
+    {
+      "label": "hook 0.3s",
+      "t": 0.3
+    },
+    {
+      "label": "shot 1",
+      "t": 2.25
+    },
+    {
+      "label": "shot 2",
+      "t": 5.5
+    },
+    {
+      "label": "shot 3",
+      "t": 7.7
+    },
+    {
+      "label": "shot 4",
+      "t": 10.1
+    },
+    {
+      "label": "shot 5",
+      "t": 12.3
+    },
+    {
+      "label": "shot 6",
+      "t": 16.3
+    },
+    {
+      "label": "shot 7",
+      "t": 20.6
+    },
+    {
+      "label": "end card",
+      "t": 23.4
+    }
+  ],
+  "labels_drawn": true
+}

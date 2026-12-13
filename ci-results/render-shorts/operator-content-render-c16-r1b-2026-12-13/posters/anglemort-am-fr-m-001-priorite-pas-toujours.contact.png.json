@@ -1,0 +1,42 @@
+{
+  "mp4": "am-fr-m-001-priorite-pas-toujours.mp4",
+  "duration_s": 21.1,
+  "xfade_s": 0.0,
+  "grid": "4x2",
+  "cell": "540x960",
+  "cells": [
+    {
+      "label": "hook 0.3s",
+      "t": 0.3
+    },
+    {
+      "label": "shot 1",
+      "t": 1.75
+    },
+    {
+      "label": "shot 2",
+      "t": 5.3
+    },
+    {
+      "label": "shot 3",
+      "t": 8.3
+    },
+    {
+      "label": "shot 4",
+      "t": 11.3
+    },
+    {
+      "label": "shot 5",
+      "t": 14.3
+    },
+    {
+      "label": "shot 6",
+      "t": 16.8
+    },
+    {
+      "label": "end card",
+      "t": 19.6
+    }
+  ],
+  "labels_drawn": true
+}

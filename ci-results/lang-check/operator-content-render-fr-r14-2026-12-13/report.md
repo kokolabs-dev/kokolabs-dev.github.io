@@ -1,8 +1,8 @@
 # lang-check: `operator/content-render-fr-r14-2026-12-13`
 
 - Result: **FAIL (red): spelling/grammar matches to fix or justify**
-- Commit: `44e4dc8a9fe4d9e473bbefb0d792b2ec877a6aec`
-- Time (UTC): 2026-12-13T10:05:07Z
+- Commit: `650b5933bcfb40218dd5dea656fe6bfb1bdfec93`
+- Time (UTC): 2026-12-13T14:32:30Z
 - Checker: LanguageTool public API (https://api.languagetool.org/v2/check), https://languagetool.org
 - Files: 49 found, 49 checked, 0 skipped (no language), 0 error; 400 strings in 49 requests
 - Matches: **96 blocking**, 155 justified, 65 style (never red)
@@ -71,7 +71,7 @@
 | content/mishmish/mm-ar-r6-f3-workday-7ideas-001/storyboard3.json | post_caption | ar | HUNSPELL_RULE_AR | TYPOS/misspelling | Pro | وُجد خطأ إملائي محتمل | - | الشتاء في أوروبا: الظهر والعصر داخل وقت الدوام، والمغرب يأتي قبل أن ننتبه. ⏎ هذه ٧ أفكار صغيرة لصلاة في وقتها في يوم العمل. احفظوا المنشور ليوم الإثنين. ⏎ وأنتم، ما الفكرة التي تضيفونها للقائمة؟ ⏎  ⏎ مشمش على آب ستور وجوجل بلاي. مشمش Pro اشتراك يتجدد تلقائيًا. ⏎  ⏎ #الصلاة #مسلمون_في_أوروبا #مواقيت_الصلاة #الدوام #نصائح |
 | content/mishmish/mm-ar-r6-f4-practice-rain-001/storyboard3.json | end_card.store_line | ar | HUNSPELL_RULE_AR | TYPOS/misspelling | وجوجل | وُجد خطأ إملائي محتمل | وحوجل, لجوجو, وجودل, وجول, ووجل | مشمش برو اشتراك يتجدد تلقائيًا. ⏎ آب ستور وجوجل بلاي |
 | content/mishmish/mm-ar-r6-f4-practice-rain-001/storyboard3.json | end_card.store_line | ar | HUNSPELL_RULE_AR | TYPOS/misspelling | بلاي | وُجد خطأ إملائي محتمل | لباي, بالي, بليا, لبيا, بيال | مشمش برو اشتراك يتجدد تلقائيًا. ⏎ آب ستور وجوجل بلاي |
-| content/mishmish/mm-ar-r6-f4-practice-rain-001/storyboard3.json | post_caption | ar | HUNSPELL_RULE_AR | TYPOS/misspelling | وتراجعونها | وُجد خطأ إملائي محتمل | وتراجعانها, وتراجعنها, وتراجعنانها, وتراجعينها | بعد صلاة العشاء، هل تسجّلون صلاتكم؟ ⏎ في مشمش تسجّلون صلواتكم وتراجعونها في التقويم، ومعكم قطّ لطيف. مشمش Pro اشتراك يتجدد تلقائيًا. ⏎  ⏎ مشمش على آب ستور وجوجل بلاي ⏎  ⏎ #الصلاة #تسجيل_الصلاة #الأذكار #تذكير #الشتاء |
+| content/mishmish/mm-ar-r6-f4-practice-rain-001/storyboard3.json | post_caption | ar | HUNSPELL_RULE_AR | TYPOS/misspelling | وتراجعونها | وُجد خطأ إملائي محتمل | وتراجعنها | بعد صلاة العشاء، هل تسجّلون صلاتكم؟ ⏎ في مشمش تسجّلون صلواتكم وتراجعونها في التقويم، ومعكم قطّ لطيف. مشمش Pro اشتراك يتجدد تلقائيًا. ⏎  ⏎ مشمش على آب ستور وجوجل بلاي ⏎  ⏎ #الصلاة #تسجيل_الصلاة #الأذكار #تذكير #الشتاء |
 | content/mishmish/mm-ar-r6-f4-practice-rain-001/storyboard3.json | post_caption | ar | HUNSPELL_RULE_AR | TYPOS/misspelling | Pro | وُجد خطأ إملائي محتمل | - | بعد صلاة العشاء، هل تسجّلون صلاتكم؟ ⏎ في مشمش تسجّلون صلواتكم وتراجعونها في التقويم، ومعكم قطّ لطيف. مشمش Pro اشتراك يتجدد تلقائيًا. ⏎  ⏎ مشمش على آب ستور وجوجل بلاي ⏎  ⏎ #الصلاة #تسجيل_الصلاة #الأذكار #تذكير #الشتاء |
 | content/mishmish/mm-ar-r6-f4-practice-rain-001/storyboard3.json | post_caption | ar | syntax_125_mobtadaa_nakira_1 | TEST_NEW_FEATURES/grammar | مشمش على | لا يجوز الابتداء بنكرة، فيتقدم الخبر شبه الجملة مثلا "كتابان عندك" تصبح "عندك كتابان" ⏎  ⏎ : "على مشمش" ⏎  ⏎        | على مشمش | بعد صلاة العشاء، هل تسجّلون صلاتكم؟ ⏎ في مشمش تسجّلون صلواتكم وتراجعونها في التقويم، ومعكم قطّ لطيف. مشمش Pro اشتراك يتجدد تلقائيًا. ⏎  ⏎ مشمش على آب ستور وجوجل بلاي ⏎  ⏎ #الصلاة #تسجيل_الصلاة #الأذكار #تذكير #الشتاء |
 | content/mishmish/mm-ar-r6-f4-practice-rain-001/storyboard3.json | post_caption | ar | HUNSPELL_RULE_AR | TYPOS/misspelling | وجوجل | وُجد خطأ إملائي محتمل | وحوجل, لجوجو, وجودل, وجول, ووجل | بعد صلاة العشاء، هل تسجّلون صلاتكم؟ ⏎ في مشمش تسجّلون صلواتكم وتراجعونها في التقويم، ومعكم قطّ لطيف. مشمش Pro اشتراك يتجدد تلقائيًا. ⏎  ⏎ مشمش على آب ستور وجوجل بلاي ⏎  ⏎ #الصلاة #تسجيل_الصلاة #الأذكار #تذكير #الشتاء |

@@ -5,10 +5,10 @@
   "lang": "en-US",
   "format": "F5-en (render3, no AI)",
   "storyboard": "content/cleanstreak/cs-en-r3-car-001/storyboard3.json",
-  "storyboard_sha256": "bec8c009c35598e2ba2ccb89bb67d12f06ddbc0f3c604f2ccc6797b4b9a4fed3",
+  "storyboard_sha256": "6c5a9143f792e47a330cb643275e03a24bba3d8dfe8ba32b3b90f538b0d46867",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-12T17:34:55Z",
+  "rendered_at_utc": "2026-12-13T06:16:13Z",
   "rendered_from_branch": "operator/content-cs-en-r3-001-2026-12-12",
   "assets": [
     {
@@ -86,7 +86,7 @@
     "duration_s": 12.6,
     "video_codec": "h264",
     "audio_codec": "aac",
-    "size_bytes": 3260294,
+    "size_bytes": 2932200,
     "crf": 20,
     "integrated_lufs": -13.9
   },
@@ -162,12 +162,12 @@
       "duration_s": 2.8,
       "start_s": 0.0,
       "crop": [
+        0.026,
         0.0,
-        0.065,
-        1.0,
-        0.8
+        0.974,
+        0.776
       ],
-      "push_in": 0.03,
+      "push_in": 0.0,
       "caption_style": "band",
       "captions": [
         {
@@ -189,10 +189,10 @@
       "duration_s": 2.4,
       "start_s": 0.0,
       "crop": [
-        0.0,
-        0.065,
-        1.0,
-        0.88
+        0.053,
+        0.168,
+        0.947,
+        0.9
       ],
       "push_in": 0.03,
       "caption_style": "band",

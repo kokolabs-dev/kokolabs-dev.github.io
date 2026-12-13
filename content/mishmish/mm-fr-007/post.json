@@ -1,0 +1,61 @@
+{
+  "id": "mm-fr-007",
+  "post_id": "mm-fr-007",
+  "app": "mishmish",
+  "lang": "fr",
+  "market": "FR (+ BE, Maghreb francophone)",
+  "strategy_tag": "S-mm-fr-r2-feature-adhkar-resume",
+  "strategy_tags": {"hook": "question", "format": "renderer2-screen-strip", "language": "fr", "mode": "demo", "angle": "guided-adhkar-resume-where-you-stopped", "footage": "app-screens-only"},
+  "status": "Written 13 Dec 2026 by prop:mm:r13w2-post-pack-and-calendar-crop-fix:2026-12-13 (no post.json existed). Video PASSED review of run 49104505619 except the shot 2 top-left wedge, fixed in the same task (x0 0.181 -> 0.196 on shots 1-2). Do not post until the re-render of shots 1-2 is reviewed, the MP4 answers HTTP 200 on kokolabs-dev.github.io/media, ChatGPT scores the caption >= 8/10 and the App Store pt token replaces MM_PT_PLACEHOLDER.",
+  "kind": "video",
+  "renderer": "render.py (schema 1, renderer 2)",
+  "video": "media/mishmish/mm-fr-007.mp4",
+  "poster": "media/mishmish/mm-fr-007.jpg",
+  "duration_s": 13.8,
+  "ai_media": false,
+  "ai_media_basis": "no stock and no generated pixel: live FR App Store screenshots 04-adhkar, 05-personal-practice, 03-companion-room (demo data); no music (storyboard music null)",
+  "sound_note": "music null: the render has no sound bed. Owner rule (PROTOCOL 8 Dec): embedded royalty-free sound only, no platform library sounds. Open question for the coordinator: post silent, or re-render with a Pixabay bed first.",
+  "caption": "Tu perds le fil de tes adhkar ?\nDans MishMish, tu lis des sélections d’adhkar et d’invocations avec le texte arabe, les références et un compteur de répétitions. Tu retrouves ta place pour continuer plus tard, et tu peux ajouter une pratique personnelle à ton quotidien.\nEt toi, tes adhkar, plutôt le matin ou le soir ?\nMishMish est sur l’App Store et Google Play.\nMishMish Pro est un abonnement à renouvellement automatique.\nLien de téléchargement dans la bio",
+  "hashtags": ["#adhkar", "#dhikr", "#musulman", "#muslimtok", "#rappel"],
+  "hashtags_note": "Separate line after the caption (or first comment).",
+  "suggested_slot": {
+    "tiktok_utc": "2026-12-22T19:30:00Z",
+    "instagram_reel_utc": "2026-12-22T20:00:00Z",
+    "local": "Tue 22 Dec 2026, 20:30 Paris (TikTok), 21:00 Paris (IG Reel)",
+    "why": "French evening video slot; 15-21 Dec evenings are taken (r11 pov-001, r12 pov-002, r14 rain-maghrib, r14 winter-question, r13 pov-004, r13 pov-005, r12 pov-003); only fallbacks at 10:30Z/16:30Z on 22 Dec",
+    "if_moved": "no date or time in the video: valid any day"
+  },
+  "posts": [
+    {"platform": "tiktok", "account": "tiktok:@mishmish548", "scheduled_utc": "2026-12-22T19:30:00Z"},
+    {"platform": "instagram_reels", "account": "instagram:@mishmishprayer (never @mishmishapp)", "scheduled_utc": "2026-12-22T20:00:00Z"}
+  ],
+  "not_posted_on": {"youtube_shorts": "no MishMish channel"},
+  "truth_table": [
+    {"claim": "caption « sélections d’adhkar et d’invocations avec le texte arabe, les références et un compteur de répétitions » / on screen « Le texte arabe et les références »", "listing": "« Lis des sélections d'adhkar et d'invocations avec le texte arabe, les références et un compteur de répétitions. »"},
+    {"claim": "« Retrouve ta place pour continuer » / caption « Tu retrouves ta place pour continuer plus tard »", "listing": "« Retrouve ta place pour continuer plus tard. »"},
+    {"claim": "« Ajoute une pratique personnelle » / caption", "listing": "« Ajoute une pratique personnelle à ton quotidien. »"},
+    {"claim": "« Avec un peu de compagnie »", "listing": "« avec un petit chat à tes côtés »"},
+    {"claim": "end card + caption « MishMish Pro est un abonnement à renouvellement automatique. »", "listing": "« MishMish Pro est un abonnement facultatif à renouvellement automatique. » with « facultatif » deliberately left out (KNOWN_ISSUES 12 Dec)"},
+    {"claim": "« MishMish est sur l’App Store et Google Play »", "listing": "id6788795610 and com.sahar.app"},
+    {"claim": "no gratuit / free / facultatif, no price, no testimonial", "listing": "-"}
+  ],
+  "listing_source": "https://itunes.apple.com/lookup?id=6788795610&country=fr&lang=fr, version 1.0.20 (2026-12-10), read 13 Dec 2026",
+  "tracking": {
+    "ct": "tiktok-mm-fr-007",
+    "tiktok": {
+      "app_store": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=tiktok-mm-fr-007&mt=8",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dtiktok%26utm_medium%3Dsocial%26utm_campaign%3Dmm-fr-007"
+    },
+    "instagram": {
+      "app_store": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=ig-mm-fr-007&mt=8",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dmm-fr-007"
+    },
+    "note": "r9-r13 link convention. Captions carry no links: bio / pinned comment."
+  },
+  "decision_rule": {
+    "baseline": "MishMish TikTok median ~73 views",
+    "readout": "TikTok at 48 h (24 Dec 19:30Z) and 7 days (29 Dec), IG at 24 h (23 Dec)",
+    "replace": "under 300 TikTok views at 48 h: the renderer-2 feature-strip format does not carry; stop this format for French and use the F1 POV template",
+    "expand": ">= 300 views: a feature-question hook works next to the POV moments; make a Qibla or Quran-reading version"
+  }
+}

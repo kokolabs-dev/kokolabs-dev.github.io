@@ -33,16 +33,17 @@
   ],
   "hook_variants_note": "Checked on api.languagetool.org fr-BE (12 Dec 2026): no blocking match except allowlisted words. 'POV' and 'Isha'/'Icha' are blocking and not allowlisted, so none of the variants uses them.",
   "naming_decision": "The prayer is 'ta dernière prière (de la journée)', not 'Isha': lang-check would block 'Isha' and this task may not edit content/lang-check-allow.json. Revisit if ChatGPT says the unnamed prayer reads vague (CHATGPT_REQUEST Q2).",
+  "slot_moved_r13w2": "13 Dec (prop:mm:r13w2-post-pack-and-calendar-crop-fix:2026-12-13): 17 Dec 19:30Z collides on tiktok:@mishmish548 with mm-fr-r14-f4-rain-maghrib-001 (operator/content-render-fr-r14-2026-12-13, scheduled_utc 2026-12-17T19:30:00Z); 18 Dec 19:30Z (the old collision_rule target) is taken by mm-fr-r14-f4-winter-question-003 and mm-ar-r10-f3-which-cat-001. Moved to Mon 21 Dec 2026 19:30Z / 20:00Z (free on both accounts). Video unchanged.",
   "suggested_slot": {
-    "tiktok_utc": "2026-12-17T19:30:00Z",
-    "instagram_reel_utc": "2026-12-17T20:00:00Z",
-    "local": "Thu 17 Dec 2026, 20:30 Paris (TikTok), 21:00 Paris (IG Reel)",
+    "tiktok_utc": "2026-12-21T19:30:00Z",
+    "instagram_reel_utc": "2026-12-21T20:00:00Z",
+    "local": "Mon 21 Dec 2026, 20:30 Paris (TikTok), 21:00 Paris (IG Reel)",
     "why": "same evening slot as pov-002, one video a day per slot",
     "collision_rule": "17 Dec 19:30Z is the r11 pov-001 FALLBACK slot. If r11 pov-001 slips to its fallback, this post moves to Fri 18 Dec 2026 19:30Z (TikTok) / 20:00Z (IG)."
   },
   "posts": [
-    {"platform": "tiktok", "account": "tiktok:@mishmish548 (French MishMish TikTok once Karim has created it and it is connected in Zernio)", "scheduled_utc": "2026-12-17T19:30:00Z"},
-    {"platform": "instagram_reels", "account": "instagram:@mishmishprayer (never @mishmishapp)", "scheduled_utc": "2026-12-17T20:00:00Z"}
+    {"platform": "tiktok", "account": "tiktok:@mishmish548 (French MishMish TikTok once Karim has created it and it is connected in Zernio)", "scheduled_utc": "2026-12-21T19:30:00Z"},
+    {"platform": "instagram_reels", "account": "instagram:@mishmishprayer (never @mishmishapp)", "scheduled_utc": "2026-12-21T20:00:00Z"}
   ],
   "not_posted_on": {"youtube_shorts": "no MishMish channel"},
   "sound": "Embedded bed: Pixabay 'Vocal Mmms' (andrewfai) from 120.0 s, https://pixabay.com/music/vocal-vocal-mmms-213611/, licence https://pixabay.com/service/license-summary/. Post with the rendered audio, no platform library music.",
@@ -77,7 +78,7 @@
   },
   "decision_rule": {
     "baseline": "MishMish TikTok median ~73 views; pov-002 = 548 TT / 143 IG",
-    "readout": "TikTok at 7 days (24 Dec), IG at 24 h (18 Dec), plus audience countries and the apps named in comments",
+    "readout": "TikTok at 7 days (28 Dec), IG at 24 h (22 Dec) [moved with the slot, 13 Dec], plus audience countries and the apps named in comments",
     "expand": ">= 300 TT views with France the top country: the bed-scroll moment works; make a Fajr-alarm version on the same template",
     "revise": "100-300 views: test H2 (self-talk first) or name the prayer (after an allowlist entry for Isha)",
     "stop": "~70 views: screen-only openers do not carry a bed moment; wait for cleared hand-in-bed footage before another night POV"

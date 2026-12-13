@@ -1,6 +1,6 @@
 {
   "renderer_version": "3.0",
-  "ok": false,
+  "ok": true,
   "results": [
     {
       "app": "cleanstreak",
@@ -228,9 +228,18 @@
       "status": "unchanged"
     },
     {
+      "app": "cleanstreak",
+      "id": "cs-en-r3-ba-001",
+      "kind": "carousel",
       "storyboard": "content/cleanstreak/cs-en-r3-ba-001/storyboard3.json",
-      "status": "invalid",
-      "error": "slides[1].text: does not fit in 3 lines of 880px at 72px; shorten it"
+      "contact_sheet": "cleanstreak-cs-en-r3-ba-001.contact.png",
+      "slides": [
+        "media/cleanstreak/cs-en-r3-ba-001/slide-01.jpg",
+        "media/cleanstreak/cs-en-r3-ba-001/slide-02.jpg"
+      ],
+      "poster": "media/cleanstreak/cs-en-r3-ba-001/slide-01.jpg",
+      "size_bytes": 559649,
+      "status": "rendered"
     },
     {
       "app": "cleanstreak",
@@ -240,7 +249,7 @@
       "contact_sheet": "cleanstreak-cs-en-r3-car-001.contact.png",
       "video": "media/cleanstreak/cs-en-r3-car-001.mp4",
       "poster": "media/cleanstreak/cs-en-r3-car-001.jpg",
-      "size_bytes": 3260294,
+      "size_bytes": 2932200,
       "duration_s": 12.6,
       "lufs": -13.9,
       "status": "rendered"

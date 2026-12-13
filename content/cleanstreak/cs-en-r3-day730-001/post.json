@@ -1,6 +1,6 @@
 {
   "id": "cs-en-r3-day730-001",
-  "status": "written 13 Dec 2026 (prop:cs:content-en-app4-r2-posts:2026-12-13); render 1 reviewed FIX (prop:cs:review-render-en-app4-r2:2026-12-14); truth fix written 13 Dec (prop:cs:content-en-app4-day730-fix:2026-12-13: hook/band/caption now '2 years in'), not yet re-rendered, no ChatGPT score yet",
+  "status": "written 13 Dec 2026 (prop:cs:content-en-app4-r2-posts:2026-12-13); render 1 reviewed FIX (prop:cs:review-render-en-app4-r2:2026-12-14); truth fix written 13 Dec (prop:cs:content-en-app4-day730-fix:2026-12-13: hook/band/caption now '2 years in'); re-rendered 2026-12-13T10:53:33Z (storyboard sha256 6a2dfce497f5e8eaeca48394cd324a952f30cb407a56bbd74e2df4a2c037b992, hook and shot 3 at 92 px per media/cleanstreak/cs-en-r3-day730-001.json), picture review PASS (prop:cs:review-render-en-app4-day730:2026-12-13); caption checked 13 Dec (ext:cs:post-pack-en-app4-car-ba-day730-requeue:2026-12-13): no '730' or day count beyond 'day 1', no 'free', no breathing claim; unchanged. No ChatGPT score yet",
   "strategy_tag": "cs-en-s06",
   "strategy_tags": {"hook": "before-after concrete number (day 1 vs 2 years in)", "format": "F2 before/after as video", "language": "en-US", "mode": "story+demo", "compare_with": "cs-en-s02 (cs-en-r3-ba-001, F2 2-slide photo carousel, 16 Dec)"},
   "ai_media": false,

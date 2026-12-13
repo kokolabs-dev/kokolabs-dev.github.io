@@ -6,7 +6,7 @@
   "market": "FR (Paris times; caption sends other cities to their mosque)",
   "strategy_tag": "S-mm-fr-F3-ramadan-countdown",
   "strategy_tags": {"hook": "countdown-number", "format": "F3-story-10", "language": "fr", "mode": "utility+demo", "angle": "ramadan-2027-shour-ftour-times"},
-  "status": "WRITTEN, NOT RENDERED, NOT REVIEWED. Do not post or schedule until render3 has produced the 10 slides, the contact-sheet review writes PASS (checks 1-4 in storyboard notes) and ChatGPT scores it >= 8/10, including the shour wording (CHATGPT_REQUEST.md Q3).",
+  "status": "RENDERED; REVIEWED 13 Dec 2026 on the 10 slide JPGs (r3 review): slides 2-5 and 7-10 PASS, slides 1 and 6 FAILED (title fragment 'shMish' on the hook; soft teapot) and were re-cropped on the review branch, no text changed. Prayer times re-checked against api.aladhan.com methods 3 and 12 (all match). Do not post until the re-rendered slides 1 and 6 are looked at and pass, and ChatGPT scores it >= 8/10.",
   "kind": "carousel",
   "slides_dir": "media/mishmish/mm-fr-r11-f3-ramadan-001/",
   "ai_media": false,

@@ -9,6 +9,10 @@
     {"match": "adhan", "lang": "fr", "reason": "Call to prayer; the term used in the MishMish FR store description."},
     {"match": "adhkar", "lang": "fr", "reason": "Remembrance formulas; the term used in the MishMish app and audience."},
     {"match": "UOIF", "lang": "fr", "reason": "Acronym of the prayer-time calculation method (api.aladhan.com method 12)."},
+    {"match": "shour", "lang": "fr", "reason": "Pre-dawn Ramadan meal (Arabic suhur), the spelling French-speaking Muslims of Maghrebi background use; added 13 Dec 2026 for mm-fr-r11-f3-ramadan-001 (slides 3, 5 and caption)."},
+    {"match": "Shour", "lang": "fr", "reason": "Same word as 'shour' at the start of a caption (slide 2 of mm-fr-r11-f3-ramadan-001); added 13 Dec 2026."},
+    {"match": "ftour", "lang": "fr", "reason": "Breaking of the fast at Maghrib (Arabic iftar), the usual word among French-speaking Muslims of Maghrebi background; added 13 Dec 2026 for mm-fr-r11-f3-ramadan-001."},
+    {"match": "Fajr", "lang": "fr", "reason": "Name of the dawn prayer, as written in the MishMish app and api.aladhan.com; added 13 Dec 2026 for the mm-fr-r11-f3-ramadan-001 caption."},
     {"match": "وجوجل", "lang": "ar", "file": "content/mishmish/mm-ar-r3-*/**", "reason": "\"and Google\" (و + جوجل): the usual Arabic transliteration of Google in the store line 'Google Play'; added 9 Dec 2026 for the MishMish AR renderer-3 storyboards."},
     {"match": "بلاي", "lang": "ar", "file": "content/mishmish/mm-ar-r3-*/**", "reason": "\"Play\" transliterated, as in the Arabic store name Google Play (جوجل بلاي); added 9 Dec 2026 for the MishMish AR renderer-3 storyboards."}
   ]

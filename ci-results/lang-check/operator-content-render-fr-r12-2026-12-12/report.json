@@ -7,9 +7,9 @@
     "files_error": 0,
     "strings_checked": 331,
     "requests": 42,
-    "blocking": 109,
-    "justified": 66,
-    "style": 52
+    "blocking": 94,
+    "justified": 84,
+    "style": 53
   },
   "files": [
     {
@@ -128,7 +128,7 @@
       "strings": 14,
       "requests": 1,
       "status": "ok",
-      "matches": 4,
+      "matches": 6,
       "warnings": [],
       "error": null
     },
@@ -452,7 +452,7 @@
       "strings": 5,
       "requests": 1,
       "status": "ok",
-      "matches": 3,
+      "matches": 5,
       "warnings": [],
       "error": null
     },
@@ -1246,9 +1246,9 @@
       "file": "content/mishmish/mm-ar-r10-f3-which-cat-001/storyboard3.json",
       "where": "slides[9].sub",
       "language": "ar",
-      "text": "بعض الميزات ضمن اشتراك برو",
+      "text": "مشمش باشتراك برو على آب ستور وجوجل بلاي",
       "match": "برو",
-      "offset": 23,
+      "offset": 13,
       "length": 3,
       "rule_id": "HUNSPELL_RULE_AR",
       "rule_description": "خطأ إملائي محتمل",
@@ -1269,9 +1269,59 @@
     },
     {
       "file": "content/mishmish/mm-ar-r10-f3-which-cat-001/storyboard3.json",
+      "where": "slides[9].sub",
+      "language": "ar",
+      "text": "مشمش باشتراك برو على آب ستور وجوجل بلاي",
+      "match": "وجوجل",
+      "offset": 29,
+      "length": 5,
+      "rule_id": "HUNSPELL_RULE_AR",
+      "rule_description": "خطأ إملائي محتمل",
+      "category_id": "TYPOS",
+      "category_name": "أخطاء إملائية محتملة",
+      "issue_type": "misspelling",
+      "message": "وُجد خطأ إملائي محتمل",
+      "short_message": "خطأ إملائي",
+      "replacements": [
+        "وحوجل",
+        "لجوجو",
+        "وجودل",
+        "وجول",
+        "ووجل"
+      ],
+      "severity": "justified",
+      "justification": "\"and Google\" (و + جوجل) in the store line 'آب ستور وجوجل بلاي'; added 12 Dec 2026 for the r10 storyboards."
+    },
+    {
+      "file": "content/mishmish/mm-ar-r10-f3-which-cat-001/storyboard3.json",
+      "where": "slides[9].sub",
+      "language": "ar",
+      "text": "مشمش باشتراك برو على آب ستور وجوجل بلاي",
+      "match": "بلاي",
+      "offset": 35,
+      "length": 4,
+      "rule_id": "HUNSPELL_RULE_AR",
+      "rule_description": "خطأ إملائي محتمل",
+      "category_id": "TYPOS",
+      "category_name": "أخطاء إملائية محتملة",
+      "issue_type": "misspelling",
+      "message": "وُجد خطأ إملائي محتمل",
+      "short_message": "خطأ إملائي",
+      "replacements": [
+        "لباي",
+        "بالي",
+        "بليا",
+        "لبيا",
+        "بيال"
+      ],
+      "severity": "justified",
+      "justification": "\"Play\" transliterated, as in the Arabic store name Google Play (جوجل بلاي); added 12 Dec 2026 for the r10 storyboards."
+    },
+    {
+      "file": "content/mishmish/mm-ar-r10-f3-which-cat-001/storyboard3.json",
       "where": "post_caption",
       "language": "ar",
-      "text": "أيّ قطّ يشبهك؟ أنا أقرب إلى زوزو قبل الفجر.\nاكتب اسم قطّك في التعليقات، والقطّ الأكثر اختيارًا يأخذ الجزء الثاني.\nفي مشمش تختار رفيقًا يرافق صلواتك وعاداتك اليومية. بعض الميزات ضمن اشتراك برو.",
+      "text": "أيّ قطّ يشبهك؟ أنا أقرب إلى زوزو قبل الفجر.\nاكتب اسم قطّك في التعليقات، والقطّ الأكثر اختيارًا يأخذ الجزء الثاني.\nفي مشمش تختار رفيقًا يرافق صلواتك وعاداتك اليومية. يتطلّب استخدام مشمش اشتراك برو يتجدّد تلقائيًا.",
       "match": "زوزو",
       "offset": 28,
       "length": 4,
@@ -1296,9 +1346,9 @@
       "file": "content/mishmish/mm-ar-r10-f3-which-cat-001/storyboard3.json",
       "where": "post_caption",
       "language": "ar",
-      "text": "أيّ قطّ يشبهك؟ أنا أقرب إلى زوزو قبل الفجر.\nاكتب اسم قطّك في التعليقات، والقطّ الأكثر اختيارًا يأخذ الجزء الثاني.\nفي مشمش تختار رفيقًا يرافق صلواتك وعاداتك اليومية. بعض الميزات ضمن اشتراك برو.",
+      "text": "أيّ قطّ يشبهك؟ أنا أقرب إلى زوزو قبل الفجر.\nاكتب اسم قطّك في التعليقات، والقطّ الأكثر اختيارًا يأخذ الجزء الثاني.\nفي مشمش تختار رفيقًا يرافق صلواتك وعاداتك اليومية. يتطلّب استخدام مشمش اشتراك برو يتجدّد تلقائيًا.",
       "match": "برو",
-      "offset": 188,
+      "offset": 192,
       "length": 3,
       "rule_id": "HUNSPELL_RULE_AR",
       "rule_description": "خطأ إملائي محتمل",
@@ -2835,8 +2885,8 @@
         "يرو",
         "قرو"
       ],
-      "severity": "blocking",
-      "justification": null
+      "severity": "justified",
+      "justification": "Transliteration of the subscription name Pro (اشتراك برو), as in the MishMish Arabic store listing; added 13 Dec 2026 for the r8 storyboards."
     },
     {
       "file": "content/mishmish/mm-ar-r8-f3-ramadan-8weeks-001/storyboard3.json",
@@ -2860,8 +2910,8 @@
         "وجول",
         "ووجل"
       ],
-      "severity": "blocking",
-      "justification": null
+      "severity": "justified",
+      "justification": "\"and Google\" (و + جوجل) in the store line 'آب ستور وجوجل بلاي'; added 13 Dec 2026 for the r8 storyboards."
     },
     {
       "file": "content/mishmish/mm-ar-r8-f3-ramadan-8weeks-001/storyboard3.json",
@@ -2885,14 +2935,14 @@
         "لبيا",
         "بيال"
       ],
-      "severity": "blocking",
-      "justification": null
+      "severity": "justified",
+      "justification": "\"Play\" transliterated, as in the Arabic store name Google Play (جوجل بلاي); added 13 Dec 2026 for the r8 storyboards."
     },
     {
       "file": "content/mishmish/mm-ar-r8-f3-ramadan-8weeks-001/storyboard3.json",
       "where": "post_caption",
       "language": "ar",
-      "text": "رمضان بعد ثمانية أسابيع تقريبًا، ويُتوقّع أن يبدأ نحو ٨ فبراير ٢٠٢٧ والموعد يتأكد برؤية الهلال.\nسبع عادات صغيرة نبدأ بها من الآن، احفظ المنشور لترجع إليه.\nوأنت، ما العادة التي بدأت بها؟\nفي مشمش: أذكار مع عدّاد، سجلّ لصلواتك في التقويم، وشاشة هادئة وقت الصلاة مع قفل للتطبيقات التي تختارها على الأجهزة المدعومة.\nمشمش على آب ستور وجوجل بلاي، وقد يحتاج الحساب الجديد إلى اشتراك برو يتجدّد تلقائيًا.\n#رمضان #استعداد_لرمضان #الصلاة #أذكار #مسلم",
+      "text": "رمضان بعد ثمانية أسابيع تقريبًا، ويُتوقّع أن يبدأ نحو ٨ فبراير ٢٠٢٧ والموعد يتأكد برؤية الهلال.\nسبع عادات صغيرة نبدأ بها من الآن، احفظ المنشور لترجع إليه.\nوأنت، ما العادة التي بدأت بها؟\nفي مشمش: أذكار مع عدّاد، سجلّ لصلواتك في التقويم، وشاشة هادئة وقت الصلاة مع قفل للتطبيقات التي تختارها على الأجهزة المدعومة.\nمشمش على آب ستور وجوجل بلاي. يتطلّب استخدام مشمش اشتراك برو يتجدّد تلقائيًا.\n#رمضان #استعداد_لرمضان #الصلاة #أذكار #مسلم",
       "match": "ثمانية",
       "offset": 10,
       "length": 6,
@@ -2913,7 +2963,7 @@
       "file": "content/mishmish/mm-ar-r8-f3-ramadan-8weeks-001/storyboard3.json",
       "where": "post_caption",
       "language": "ar",
-      "text": "رمضان بعد ثمانية أسابيع تقريبًا، ويُتوقّع أن يبدأ نحو ٨ فبراير ٢٠٢٧ والموعد يتأكد برؤية الهلال.\nسبع عادات صغيرة نبدأ بها من الآن، احفظ المنشور لترجع إليه.\nوأنت، ما العادة التي بدأت بها؟\nفي مشمش: أذكار مع عدّاد، سجلّ لصلواتك في التقويم، وشاشة هادئة وقت الصلاة مع قفل للتطبيقات التي تختارها على الأجهزة المدعومة.\nمشمش على آب ستور وجوجل بلاي، وقد يحتاج الحساب الجديد إلى اشتراك برو يتجدّد تلقائيًا.\n#رمضان #استعداد_لرمضان #الصلاة #أذكار #مسلم",
+      "text": "رمضان بعد ثمانية أسابيع تقريبًا، ويُتوقّع أن يبدأ نحو ٨ فبراير ٢٠٢٧ والموعد يتأكد برؤية الهلال.\nسبع عادات صغيرة نبدأ بها من الآن، احفظ المنشور لترجع إليه.\nوأنت، ما العادة التي بدأت بها؟\nفي مشمش: أذكار مع عدّاد، سجلّ لصلواتك في التقويم، وشاشة هادئة وقت الصلاة مع قفل للتطبيقات التي تختارها على الأجهزة المدعومة.\nمشمش على آب ستور وجوجل بلاي. يتطلّب استخدام مشمش اشتراك برو يتجدّد تلقائيًا.\n#رمضان #استعداد_لرمضان #الصلاة #أذكار #مسلم",
       "match": "من الآن",
       "offset": 121,
       "length": 7,
@@ -2934,7 +2984,7 @@
       "file": "content/mishmish/mm-ar-r8-f3-ramadan-8weeks-001/storyboard3.json",
       "where": "post_caption",
       "language": "ar",
-      "text": "رمضان بعد ثمانية أسابيع تقريبًا، ويُتوقّع أن يبدأ نحو ٨ فبراير ٢٠٢٧ والموعد يتأكد برؤية الهلال.\nسبع عادات صغيرة نبدأ بها من الآن، احفظ المنشور لترجع إليه.\nوأنت، ما العادة التي بدأت بها؟\nفي مشمش: أذكار مع عدّاد، سجلّ لصلواتك في التقويم، وشاشة هادئة وقت الصلاة مع قفل للتطبيقات التي تختارها على الأجهزة المدعومة.\nمشمش على آب ستور وجوجل بلاي، وقد يحتاج الحساب الجديد إلى اشتراك برو يتجدّد تلقائيًا.\n#رمضان #استعداد_لرمضان #الصلاة #أذكار #مسلم",
+      "text": "رمضان بعد ثمانية أسابيع تقريبًا، ويُتوقّع أن يبدأ نحو ٨ فبراير ٢٠٢٧ والموعد يتأكد برؤية الهلال.\nسبع عادات صغيرة نبدأ بها من الآن، احفظ المنشور لترجع إليه.\nوأنت، ما العادة التي بدأت بها؟\nفي مشمش: أذكار مع عدّاد، سجلّ لصلواتك في التقويم، وشاشة هادئة وقت الصلاة مع قفل للتطبيقات التي تختارها على الأجهزة المدعومة.\nمشمش على آب ستور وجوجل بلاي. يتطلّب استخدام مشمش اشتراك برو يتجدّد تلقائيًا.\n#رمضان #استعداد_لرمضان #الصلاة #أذكار #مسلم",
       "match": "قفل",
       "offset": 262,
       "length": 3,
@@ -2955,7 +3005,7 @@
       "file": "content/mishmish/mm-ar-r8-f3-ramadan-8weeks-001/storyboard3.json",
       "where": "post_caption",
       "language": "ar",
-      "text": "رمضان بعد ثمانية أسابيع تقريبًا، ويُتوقّع أن يبدأ نحو ٨ فبراير ٢٠٢٧ والموعد يتأكد برؤية الهلال.\nسبع عادات صغيرة نبدأ بها من الآن، احفظ المنشور لترجع إليه.\nوأنت، ما العادة التي بدأت بها؟\nفي مشمش: أذكار مع عدّاد، سجلّ لصلواتك في التقويم، وشاشة هادئة وقت الصلاة مع قفل للتطبيقات التي تختارها على الأجهزة المدعومة.\nمشمش على آب ستور وجوجل بلاي، وقد يحتاج الحساب الجديد إلى اشتراك برو يتجدّد تلقائيًا.\n#رمضان #استعداد_لرمضان #الصلاة #أذكار #مسلم",
+      "text": "رمضان بعد ثمانية أسابيع تقريبًا، ويُتوقّع أن يبدأ نحو ٨ فبراير ٢٠٢٧ والموعد يتأكد برؤية الهلال.\nسبع عادات صغيرة نبدأ بها من الآن، احفظ المنشور لترجع إليه.\nوأنت، ما العادة التي بدأت بها؟\nفي مشمش: أذكار مع عدّاد، سجلّ لصلواتك في التقويم، وشاشة هادئة وقت الصلاة مع قفل للتطبيقات التي تختارها على الأجهزة المدعومة.\nمشمش على آب ستور وجوجل بلاي. يتطلّب استخدام مشمش اشتراك برو يتجدّد تلقائيًا.\n#رمضان #استعداد_لرمضان #الصلاة #أذكار #مسلم",
       "match": "مشمش على",
       "offset": 311,
       "length": 8,
@@ -2969,14 +3019,14 @@
       "replacements": [
         "على مشمش"
       ],
-      "severity": "blocking",
-      "justification": null
+      "severity": "justified",
+      "justification": "'مشمش على آب ستور وجوجل بلاي': brand name مشمش (MishMish) as subject + على; the hit treats the brand name as an ordinary word."
     },
     {
       "file": "content/mishmish/mm-ar-r8-f3-ramadan-8weeks-001/storyboard3.json",
       "where": "post_caption",
       "language": "ar",
-      "text": "رمضان بعد ثمانية أسابيع تقريبًا، ويُتوقّع أن يبدأ نحو ٨ فبراير ٢٠٢٧ والموعد يتأكد برؤية الهلال.\nسبع عادات صغيرة نبدأ بها من الآن، احفظ المنشور لترجع إليه.\nوأنت، ما العادة التي بدأت بها؟\nفي مشمش: أذكار مع عدّاد، سجلّ لصلواتك في التقويم، وشاشة هادئة وقت الصلاة مع قفل للتطبيقات التي تختارها على الأجهزة المدعومة.\nمشمش على آب ستور وجوجل بلاي، وقد يحتاج الحساب الجديد إلى اشتراك برو يتجدّد تلقائيًا.\n#رمضان #استعداد_لرمضان #الصلاة #أذكار #مسلم",
+      "text": "رمضان بعد ثمانية أسابيع تقريبًا، ويُتوقّع أن يبدأ نحو ٨ فبراير ٢٠٢٧ والموعد يتأكد برؤية الهلال.\nسبع عادات صغيرة نبدأ بها من الآن، احفظ المنشور لترجع إليه.\nوأنت، ما العادة التي بدأت بها؟\nفي مشمش: أذكار مع عدّاد، سجلّ لصلواتك في التقويم، وشاشة هادئة وقت الصلاة مع قفل للتطبيقات التي تختارها على الأجهزة المدعومة.\nمشمش على آب ستور وجوجل بلاي. يتطلّب استخدام مشمش اشتراك برو يتجدّد تلقائيًا.\n#رمضان #استعداد_لرمضان #الصلاة #أذكار #مسلم",
       "match": "وجوجل",
       "offset": 328,
       "length": 5,
@@ -2994,14 +3044,14 @@
         "وجول",
         "ووجل"
       ],
-      "severity": "blocking",
-      "justification": null
+      "severity": "justified",
+      "justification": "\"and Google\" (و + جوجل) in the store line 'آب ستور وجوجل بلاي'; added 13 Dec 2026 for the r8 storyboards."
     },
     {
       "file": "content/mishmish/mm-ar-r8-f3-ramadan-8weeks-001/storyboard3.json",
       "where": "post_caption",
       "language": "ar",
-      "text": "رمضان بعد ثمانية أسابيع تقريبًا، ويُتوقّع أن يبدأ نحو ٨ فبراير ٢٠٢٧ والموعد يتأكد برؤية الهلال.\nسبع عادات صغيرة نبدأ بها من الآن، احفظ المنشور لترجع إليه.\nوأنت، ما العادة التي بدأت بها؟\nفي مشمش: أذكار مع عدّاد، سجلّ لصلواتك في التقويم، وشاشة هادئة وقت الصلاة مع قفل للتطبيقات التي تختارها على الأجهزة المدعومة.\nمشمش على آب ستور وجوجل بلاي، وقد يحتاج الحساب الجديد إلى اشتراك برو يتجدّد تلقائيًا.\n#رمضان #استعداد_لرمضان #الصلاة #أذكار #مسلم",
+      "text": "رمضان بعد ثمانية أسابيع تقريبًا، ويُتوقّع أن يبدأ نحو ٨ فبراير ٢٠٢٧ والموعد يتأكد برؤية الهلال.\nسبع عادات صغيرة نبدأ بها من الآن، احفظ المنشور لترجع إليه.\nوأنت، ما العادة التي بدأت بها؟\nفي مشمش: أذكار مع عدّاد، سجلّ لصلواتك في التقويم، وشاشة هادئة وقت الصلاة مع قفل للتطبيقات التي تختارها على الأجهزة المدعومة.\nمشمش على آب ستور وجوجل بلاي. يتطلّب استخدام مشمش اشتراك برو يتجدّد تلقائيًا.\n#رمضان #استعداد_لرمضان #الصلاة #أذكار #مسلم",
       "match": "بلاي",
       "offset": 334,
       "length": 4,
@@ -3019,16 +3069,16 @@
         "لبيا",
         "بيال"
       ],
-      "severity": "blocking",
-      "justification": null
+      "severity": "justified",
+      "justification": "\"Play\" transliterated, as in the Arabic store name Google Play (جوجل بلاي); added 13 Dec 2026 for the r8 storyboards."
     },
     {
       "file": "content/mishmish/mm-ar-r8-f3-ramadan-8weeks-001/storyboard3.json",
       "where": "post_caption",
       "language": "ar",
-      "text": "رمضان بعد ثمانية أسابيع تقريبًا، ويُتوقّع أن يبدأ نحو ٨ فبراير ٢٠٢٧ والموعد يتأكد برؤية الهلال.\nسبع عادات صغيرة نبدأ بها من الآن، احفظ المنشور لترجع إليه.\nوأنت، ما العادة التي بدأت بها؟\nفي مشمش: أذكار مع عدّاد، سجلّ لصلواتك في التقويم، وشاشة هادئة وقت الصلاة مع قفل للتطبيقات التي تختارها على الأجهزة المدعومة.\nمشمش على آب ستور وجوجل بلاي، وقد يحتاج الحساب الجديد إلى اشتراك برو يتجدّد تلقائيًا.\n#رمضان #استعداد_لرمضان #الصلاة #أذكار #مسلم",
+      "text": "رمضان بعد ثمانية أسابيع تقريبًا، ويُتوقّع أن يبدأ نحو ٨ فبراير ٢٠٢٧ والموعد يتأكد برؤية الهلال.\nسبع عادات صغيرة نبدأ بها من الآن، احفظ المنشور لترجع إليه.\nوأنت، ما العادة التي بدأت بها؟\nفي مشمش: أذكار مع عدّاد، سجلّ لصلواتك في التقويم، وشاشة هادئة وقت الصلاة مع قفل للتطبيقات التي تختارها على الأجهزة المدعومة.\nمشمش على آب ستور وجوجل بلاي. يتطلّب استخدام مشمش اشتراك برو يتجدّد تلقائيًا.\n#رمضان #استعداد_لرمضان #الصلاة #أذكار #مسلم",
       "match": "برو",
-      "offset": 375,
+      "offset": 367,
       "length": 3,
       "rule_id": "HUNSPELL_RULE_AR",
       "rule_description": "خطأ إملائي محتمل",
@@ -3044,8 +3094,8 @@
         "يرو",
         "قرو"
       ],
-      "severity": "blocking",
-      "justification": null
+      "severity": "justified",
+      "justification": "Transliteration of the subscription name Pro (اشتراك برو), as in the MishMish Arabic store listing; added 13 Dec 2026 for the r8 storyboards."
     },
     {
       "file": "content/mishmish/mm-ar-r8-f4-fajr-winter-001/storyboard3.json",
@@ -3091,8 +3141,8 @@
         "يرو",
         "قرو"
       ],
-      "severity": "blocking",
-      "justification": null
+      "severity": "justified",
+      "justification": "Transliteration of the subscription name Pro (اشتراك برو), as in the MishMish Arabic store listing; added 13 Dec 2026 for the r8 storyboards."
     },
     {
       "file": "content/mishmish/mm-ar-r8-f4-fajr-winter-001/storyboard3.json",
@@ -3116,8 +3166,8 @@
         "وجول",
         "ووجل"
       ],
-      "severity": "blocking",
-      "justification": null
+      "severity": "justified",
+      "justification": "\"and Google\" (و + جوجل) in the store line 'آب ستور وجوجل بلاي'; added 13 Dec 2026 for the r8 storyboards."
     },
     {
       "file": "content/mishmish/mm-ar-r8-f4-fajr-winter-001/storyboard3.json",
@@ -3141,14 +3191,14 @@
         "لبيا",
         "بيال"
       ],
-      "severity": "blocking",
-      "justification": null
+      "severity": "justified",
+      "justification": "\"Play\" transliterated, as in the Arabic store name Google Play (جوجل بلاي); added 13 Dec 2026 for the r8 storyboards."
     },
     {
       "file": "content/mishmish/mm-ar-r8-f4-fajr-winter-001/storyboard3.json",
       "where": "post_caption",
       "language": "ar",
-      "text": "برد الشتاء والفراش دافئ، وأذان الفجر يناديك.\nما الذي يساعدكم على القيام لصلاة الفجر في الشتاء؟ اكتبوه في التعليقات، قد يفيد غيركم.\nفي مشمش: مواقيت الصلاة حسب موقعك مع تنبيه عند دخول الوقت، شاشة هادئة وقت الصلاة، سجلّ لصلواتك في التقويم، ومعك قطّ لطيف.\nمشمش على آب ستور وجوجل بلاي، وقد يحتاج الحساب الجديد إلى اشتراك برو يتجدّد تلقائيًا.\n#صلاة_الفجر #الفجر #الصلاة #تذكير #مسلم",
+      "text": "برد الشتاء والفراش دافئ، وأذان الفجر يناديك.\nما الذي يساعدكم على القيام لصلاة الفجر في الشتاء؟ اكتبوه في التعليقات، قد يفيد غيركم.\nفي مشمش: مواقيت الصلاة حسب موقعك مع تنبيه عند دخول الوقت، شاشة هادئة وقت الصلاة، سجلّ لصلواتك في التقويم، ومعك قطّ لطيف.\nمشمش على آب ستور وجوجل بلاي. يتطلّب استخدام مشمش اشتراك برو يتجدّد تلقائيًا.\n#صلاة_الفجر #الفجر #الصلاة #تذكير #مسلم",
       "match": "دافئ",
       "offset": 19,
       "length": 4,
@@ -3170,7 +3220,7 @@
       "file": "content/mishmish/mm-ar-r8-f4-fajr-winter-001/storyboard3.json",
       "where": "post_caption",
       "language": "ar",
-      "text": "برد الشتاء والفراش دافئ، وأذان الفجر يناديك.\nما الذي يساعدكم على القيام لصلاة الفجر في الشتاء؟ اكتبوه في التعليقات، قد يفيد غيركم.\nفي مشمش: مواقيت الصلاة حسب موقعك مع تنبيه عند دخول الوقت، شاشة هادئة وقت الصلاة، سجلّ لصلواتك في التقويم، ومعك قطّ لطيف.\nمشمش على آب ستور وجوجل بلاي، وقد يحتاج الحساب الجديد إلى اشتراك برو يتجدّد تلقائيًا.\n#صلاة_الفجر #الفجر #الصلاة #تذكير #مسلم",
+      "text": "برد الشتاء والفراش دافئ، وأذان الفجر يناديك.\nما الذي يساعدكم على القيام لصلاة الفجر في الشتاء؟ اكتبوه في التعليقات، قد يفيد غيركم.\nفي مشمش: مواقيت الصلاة حسب موقعك مع تنبيه عند دخول الوقت، شاشة هادئة وقت الصلاة، سجلّ لصلواتك في التقويم، ومعك قطّ لطيف.\nمشمش على آب ستور وجوجل بلاي. يتطلّب استخدام مشمش اشتراك برو يتجدّد تلقائيًا.\n#صلاة_الفجر #الفجر #الصلاة #تذكير #مسلم",
       "match": "اكتبوه",
       "offset": 95,
       "length": 6,
@@ -3188,14 +3238,14 @@
         "اكتبه",
         "واكتبه"
       ],
-      "severity": "blocking",
-      "justification": null
+      "severity": "justified",
+      "justification": "'اكتبوه في التعليقات': plural imperative اكتبوا + attached pronoun ه; the alif after the plural waw drops before a pronoun suffix, so this spelling is correct."
     },
     {
       "file": "content/mishmish/mm-ar-r8-f4-fajr-winter-001/storyboard3.json",
       "where": "post_caption",
       "language": "ar",
-      "text": "برد الشتاء والفراش دافئ، وأذان الفجر يناديك.\nما الذي يساعدكم على القيام لصلاة الفجر في الشتاء؟ اكتبوه في التعليقات، قد يفيد غيركم.\nفي مشمش: مواقيت الصلاة حسب موقعك مع تنبيه عند دخول الوقت، شاشة هادئة وقت الصلاة، سجلّ لصلواتك في التقويم، ومعك قطّ لطيف.\nمشمش على آب ستور وجوجل بلاي، وقد يحتاج الحساب الجديد إلى اشتراك برو يتجدّد تلقائيًا.\n#صلاة_الفجر #الفجر #الصلاة #تذكير #مسلم",
+      "text": "برد الشتاء والفراش دافئ، وأذان الفجر يناديك.\nما الذي يساعدكم على القيام لصلاة الفجر في الشتاء؟ اكتبوه في التعليقات، قد يفيد غيركم.\nفي مشمش: مواقيت الصلاة حسب موقعك مع تنبيه عند دخول الوقت، شاشة هادئة وقت الصلاة، سجلّ لصلواتك في التقويم، ومعك قطّ لطيف.\nمشمش على آب ستور وجوجل بلاي. يتطلّب استخدام مشمش اشتراك برو يتجدّد تلقائيًا.\n#صلاة_الفجر #الفجر #الصلاة #تذكير #مسلم",
       "match": "مشمش على",
       "offset": 252,
       "length": 8,
@@ -3209,14 +3259,14 @@
       "replacements": [
         "على مشمش"
       ],
-      "severity": "blocking",
-      "justification": null
+      "severity": "justified",
+      "justification": "'مشمش على آب ستور وجوجل بلاي': brand name مشمش (MishMish) as subject + على; the hit treats the brand name as an ordinary word."
     },
     {
       "file": "content/mishmish/mm-ar-r8-f4-fajr-winter-001/storyboard3.json",
       "where": "post_caption",
       "language": "ar",
-      "text": "برد الشتاء والفراش دافئ، وأذان الفجر يناديك.\nما الذي يساعدكم على القيام لصلاة الفجر في الشتاء؟ اكتبوه في التعليقات، قد يفيد غيركم.\nفي مشمش: مواقيت الصلاة حسب موقعك مع تنبيه عند دخول الوقت، شاشة هادئة وقت الصلاة، سجلّ لصلواتك في التقويم، ومعك قطّ لطيف.\nمشمش على آب ستور وجوجل بلاي، وقد يحتاج الحساب الجديد إلى اشتراك برو يتجدّد تلقائيًا.\n#صلاة_الفجر #الفجر #الصلاة #تذكير #مسلم",
+      "text": "برد الشتاء والفراش دافئ، وأذان الفجر يناديك.\nما الذي يساعدكم على القيام لصلاة الفجر في الشتاء؟ اكتبوه في التعليقات، قد يفيد غيركم.\nفي مشمش: مواقيت الصلاة حسب موقعك مع تنبيه عند دخول الوقت، شاشة هادئة وقت الصلاة، سجلّ لصلواتك في التقويم، ومعك قطّ لطيف.\nمشمش على آب ستور وجوجل بلاي. يتطلّب استخدام مشمش اشتراك برو يتجدّد تلقائيًا.\n#صلاة_الفجر #الفجر #الصلاة #تذكير #مسلم",
       "match": "وجوجل",
       "offset": 269,
       "length": 5,
@@ -3234,14 +3284,14 @@
         "وجول",
         "ووجل"
       ],
-      "severity": "blocking",
-      "justification": null
+      "severity": "justified",
+      "justification": "\"and Google\" (و + جوجل) in the store line 'آب ستور وجوجل بلاي'; added 13 Dec 2026 for the r8 storyboards."
     },
     {
       "file": "content/mishmish/mm-ar-r8-f4-fajr-winter-001/storyboard3.json",
       "where": "post_caption",
       "language": "ar",
-      "text": "برد الشتاء والفراش دافئ، وأذان الفجر يناديك.\nما الذي يساعدكم على القيام لصلاة الفجر في الشتاء؟ اكتبوه في التعليقات، قد يفيد غيركم.\nفي مشمش: مواقيت الصلاة حسب موقعك مع تنبيه عند دخول الوقت، شاشة هادئة وقت الصلاة، سجلّ لصلواتك في التقويم، ومعك قطّ لطيف.\nمشمش على آب ستور وجوجل بلاي، وقد يحتاج الحساب الجديد إلى اشتراك برو يتجدّد تلقائيًا.\n#صلاة_الفجر #الفجر #الصلاة #تذكير #مسلم",
+      "text": "برد الشتاء والفراش دافئ، وأذان الفجر يناديك.\nما الذي يساعدكم على القيام لصلاة الفجر في الشتاء؟ اكتبوه في التعليقات، قد يفيد غيركم.\nفي مشمش: مواقيت الصلاة حسب موقعك مع تنبيه عند دخول الوقت، شاشة هادئة وقت الصلاة، سجلّ لصلواتك في التقويم، ومعك قطّ لطيف.\nمشمش على آب ستور وجوجل بلاي. يتطلّب استخدام مشمش اشتراك برو يتجدّد تلقائيًا.\n#صلاة_الفجر #الفجر #الصلاة #تذكير #مسلم",
       "match": "بلاي",
       "offset": 275,
       "length": 4,
@@ -3259,16 +3309,16 @@
         "لبيا",
         "بيال"
       ],
-      "severity": "blocking",
-      "justification": null
+      "severity": "justified",
+      "justification": "\"Play\" transliterated, as in the Arabic store name Google Play (جوجل بلاي); added 13 Dec 2026 for the r8 storyboards."
     },
     {
       "file": "content/mishmish/mm-ar-r8-f4-fajr-winter-001/storyboard3.json",
       "where": "post_caption",
       "language": "ar",
-      "text": "برد الشتاء والفراش دافئ، وأذان الفجر يناديك.\nما الذي يساعدكم على القيام لصلاة الفجر في الشتاء؟ اكتبوه في التعليقات، قد يفيد غيركم.\nفي مشمش: مواقيت الصلاة حسب موقعك مع تنبيه عند دخول الوقت، شاشة هادئة وقت الصلاة، سجلّ لصلواتك في التقويم، ومعك قطّ لطيف.\nمشمش على آب ستور وجوجل بلاي، وقد يحتاج الحساب الجديد إلى اشتراك برو يتجدّد تلقائيًا.\n#صلاة_الفجر #الفجر #الصلاة #تذكير #مسلم",
+      "text": "برد الشتاء والفراش دافئ، وأذان الفجر يناديك.\nما الذي يساعدكم على القيام لصلاة الفجر في الشتاء؟ اكتبوه في التعليقات، قد يفيد غيركم.\nفي مشمش: مواقيت الصلاة حسب موقعك مع تنبيه عند دخول الوقت، شاشة هادئة وقت الصلاة، سجلّ لصلواتك في التقويم، ومعك قطّ لطيف.\nمشمش على آب ستور وجوجل بلاي. يتطلّب استخدام مشمش اشتراك برو يتجدّد تلقائيًا.\n#صلاة_الفجر #الفجر #الصلاة #تذكير #مسلم",
       "match": "برو",
-      "offset": 316,
+      "offset": 308,
       "length": 3,
       "rule_id": "HUNSPELL_RULE_AR",
       "rule_description": "خطأ إملائي محتمل",
@@ -3284,8 +3334,8 @@
         "يرو",
         "قرو"
       ],
-      "severity": "blocking",
-      "justification": null
+      "severity": "justified",
+      "justification": "Transliteration of the subscription name Pro (اشتراك برو), as in the MishMish Arabic store listing; added 13 Dec 2026 for the r8 storyboards."
     },
     {
       "file": "content/mishmish/mm-ar-r9-f1-asr-scroll-001/storyboard3.json",
@@ -3640,8 +3690,7 @@
       "short_message": "خطأ إملائي",
       "replacements": [
         "الباثو",
-        "البانو",
-        "يولبا"
+        "البانو"
       ],
       "severity": "blocking",
       "justification": null
@@ -3687,11 +3736,7 @@
       "message": "وُجد خطأ إملائي محتمل",
       "short_message": "خطأ إملائي",
       "replacements": [
-        "تختارنها",
-        "تختارانها",
-        "تختارينها",
-        "تخت ارونها",
-        "تختا رونها"
+        "تختارنها"
       ],
       "severity": "blocking",
       "justification": null
@@ -3788,8 +3833,7 @@
       "short_message": "خطأ إملائي",
       "replacements": [
         "الباثو",
-        "البانو",
-        "يولبا"
+        "البانو"
       ],
       "severity": "blocking",
       "justification": null
@@ -5257,9 +5301,30 @@
     },
     {
       "file": "content/mishmish/mm-fr-r12-f2-before-after-001/storyboard3.json",
+      "where": "slides[1].sub",
+      "language": "fr-BE",
+      "text": "Un appui, et ton calendrier garde la trace",
+      "match": ", et",
+      "offset": 8,
+      "length": 4,
+      "rule_id": "PAS_DE_VIRGULE",
+      "rule_description": "pas de virgule",
+      "category_id": "PONCTUATION_VIRGULE",
+      "category_name": "Punctuation virgule",
+      "issue_type": "uncategorized",
+      "message": "La virgule doit être omise dans ce contexte.",
+      "short_message": "",
+      "replacements": [
+        " et"
+      ],
+      "severity": "style",
+      "justification": null
+    },
+    {
+      "file": "content/mishmish/mm-fr-r12-f2-before-after-001/storyboard3.json",
       "where": "post_caption",
       "language": "fr-BE",
-      "text": "Toi aussi, le soir, tu te demandes : « Attends… j’ai prié Asr aujourd’hui ? » Entre le boulot, les cours et le téléphone, la journée file.\nAvec MishMish, tu notes chaque prière d’un appui sur « J’ai prié » et tu retrouves ton calendrier et ton historique. Tu reçois aussi une alerte à l’heure de chaque adhan.\nEt toi, c’est quelle prière qui te fait douter le soir ?\nMishMish Pro est un abonnement facultatif, sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
+      "text": "Toi aussi, le soir, tu te demandes : « Attends… j’ai prié Asr aujourd’hui ? » Entre le boulot, les cours et le téléphone, la journée file.\nAvec MishMish, tu notes chaque prière d’un appui sur « J’ai prié » et tu retrouves ton calendrier et ton historique. Tu reçois aussi une alerte à l’heure de chaque adhan.\nEt toi, c’est quelle prière qui te fait douter le soir ?\nMishMish est sur l’App Store et Google Play ; il demande l’abonnement MishMish Pro, à renouvellement automatique.\nLien de téléchargement dans la bio",
       "match": "MishMish",
       "offset": 144,
       "length": 8,
@@ -5284,7 +5349,7 @@
       "file": "content/mishmish/mm-fr-r12-f2-before-after-001/storyboard3.json",
       "where": "post_caption",
       "language": "fr-BE",
-      "text": "Toi aussi, le soir, tu te demandes : « Attends… j’ai prié Asr aujourd’hui ? » Entre le boulot, les cours et le téléphone, la journée file.\nAvec MishMish, tu notes chaque prière d’un appui sur « J’ai prié » et tu retrouves ton calendrier et ton historique. Tu reçois aussi une alerte à l’heure de chaque adhan.\nEt toi, c’est quelle prière qui te fait douter le soir ?\nMishMish Pro est un abonnement facultatif, sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
+      "text": "Toi aussi, le soir, tu te demandes : « Attends… j’ai prié Asr aujourd’hui ? » Entre le boulot, les cours et le téléphone, la journée file.\nAvec MishMish, tu notes chaque prière d’un appui sur « J’ai prié » et tu retrouves ton calendrier et ton historique. Tu reçois aussi une alerte à l’heure de chaque adhan.\nEt toi, c’est quelle prière qui te fait douter le soir ?\nMishMish est sur l’App Store et Google Play ; il demande l’abonnement MishMish Pro, à renouvellement automatique.\nLien de téléchargement dans la bio",
       "match": "adhan",
       "offset": 303,
       "length": 5,
@@ -5306,9 +5371,34 @@
       "file": "content/mishmish/mm-fr-r12-f2-before-after-001/storyboard3.json",
       "where": "post_caption",
       "language": "fr-BE",
-      "text": "Toi aussi, le soir, tu te demandes : « Attends… j’ai prié Asr aujourd’hui ? » Entre le boulot, les cours et le téléphone, la journée file.\nAvec MishMish, tu notes chaque prière d’un appui sur « J’ai prié » et tu retrouves ton calendrier et ton historique. Tu reçois aussi une alerte à l’heure de chaque adhan.\nEt toi, c’est quelle prière qui te fait douter le soir ?\nMishMish Pro est un abonnement facultatif, sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
+      "text": "Toi aussi, le soir, tu te demandes : « Attends… j’ai prié Asr aujourd’hui ? » Entre le boulot, les cours et le téléphone, la journée file.\nAvec MishMish, tu notes chaque prière d’un appui sur « J’ai prié » et tu retrouves ton calendrier et ton historique. Tu reçois aussi une alerte à l’heure de chaque adhan.\nEt toi, c’est quelle prière qui te fait douter le soir ?\nMishMish est sur l’App Store et Google Play ; il demande l’abonnement MishMish Pro, à renouvellement automatique.\nLien de téléchargement dans la bio",
       "match": "MishMish",
       "offset": 367,
+      "length": 8,
+      "rule_id": "FR_SPELLING_RULE",
+      "rule_description": "Faute de frappe possible",
+      "category_id": "TYPOS",
+      "category_name": "Faute de frappe possible",
+      "issue_type": "misspelling",
+      "message": "Faute de frappe possible trouvée.",
+      "short_message": "Faute de frappe",
+      "replacements": [
+        "Minimise",
+        "Minimisé",
+        "Minimisa",
+        "Mimis",
+        "Misais"
+      ],
+      "severity": "justified",
+      "justification": "Brand name (app)."
+    },
+    {
+      "file": "content/mishmish/mm-fr-r12-f2-before-after-001/storyboard3.json",
+      "where": "post_caption",
+      "language": "fr-BE",
+      "text": "Toi aussi, le soir, tu te demandes : « Attends… j’ai prié Asr aujourd’hui ? » Entre le boulot, les cours et le téléphone, la journée file.\nAvec MishMish, tu notes chaque prière d’un appui sur « J’ai prié » et tu retrouves ton calendrier et ton historique. Tu reçois aussi une alerte à l’heure de chaque adhan.\nEt toi, c’est quelle prière qui te fait douter le soir ?\nMishMish est sur l’App Store et Google Play ; il demande l’abonnement MishMish Pro, à renouvellement automatique.\nLien de téléchargement dans la bio",
+      "match": "MishMish",
+      "offset": 437,
       "length": 8,
       "rule_id": "FR_SPELLING_RULE",
       "rule_description": "Faute de frappe possible",
@@ -5749,8 +5839,8 @@
   "tool": "lang-check",
   "api": "https://api.languagetool.org/v2/check",
   "branch": "operator/content-render-fr-r12-2026-12-12",
-  "commit": "0d0ecd942f5430955e61805639b95c908073002f",
-  "generated_utc": "2026-12-12T18:53:54Z",
+  "commit": "3b5c7122ea9130721ad078111a93301752511b96",
+  "generated_utc": "2026-12-13T05:46:35Z",
   "language_map": {
     "fr": "fr-BE",
     "nl": "nl-BE",

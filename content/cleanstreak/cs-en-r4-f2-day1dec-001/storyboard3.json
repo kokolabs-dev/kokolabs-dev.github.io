@@ -1,0 +1,70 @@
+{
+  "schema": 3,
+  "kind": "carousel",
+  "app": "cleanstreak",
+  "id": "cs-en-r4-f2-day1dec-001",
+  "lang": "en-US",
+  "format": "F2",
+  "variant": "before-after",
+  "notes": "Piece 2 of 4 (r4) for @cleanstreak.app4, slot Tue 22 Dec, TikTok Photo Mode only (carousels get 1-7 views on Instagram, content-posted-2026-12-11 rule 4; render3 slides are 9:16). Task prop:cs:content-en-app4-r4-posts:2026-12-13. WRITTEN, NOT YET RENDERED. F2 2-slide before/after (ba-015 format, best CleanStreak completion so far at 9 %), seasonal second instance of cs-en-s02 after cs-en-r3-ba-001 (16 Dec). Hook with a concrete number: 'Day 1 / in December' + sub '3 days before Christmas' (22 Dec is 3 days before 25 Dec). ASSETS AND FRAMES REUSED EXACTLY from cs-en-r3-ba-001 (rendered 94f0c3f, PASS review fix-r2): slide 1 = Pexels 8388280 frame at 8.0 s; slide 2 = 1-Streak counter with crop [0.1285, 0.28, 0.8715, 0.888] (also car-001 shot 2, PASS) and the identical sub 'Subscription required, auto-renews.\\nNot medical treatment.' (laid out at 44 px and passed on ba-001). Slide 2 title shortened to 'Demo data' so title + sub = 8 words (ba-001 had 10). Word counts: slide 1 = 3 + 4 = 7; slide 2 = 2 + 6 = 8. Slide 1 lines 'Day 1' / 'in December' (<= 11 chars, fit at 96 px); sub '3 days before Christmas' (23 chars, ~0.57 em avg x 56 px ~ 740 px + stroke, one line at 56 px).",
+  "_lesson_applied": "Keep F2 photo mode (9 % completion on ba-015); open on the viewer's situation, never scenery; number in the hook; after slide is a real, labelled demo screen so it promises no result.",
+  "_ai_media": false,
+  "assets": {
+    "car_hands": {
+      "type": "video",
+      "source": "pexels",
+      "title": "A Person's Hands on a Steering Wheel",
+      "author": "cottonbro studio",
+      "url": "https://videos.pexels.com/video-files/8388280/8388280-uhd_2732_1440_25fps.mp4",
+      "page_url": "https://www.pexels.com/video/a-person-s-hands-on-a-steering-wheel-8388280/",
+      "licence_url": "https://www.pexels.com/license/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "notes": "frame 8.0 s = the cs-en-r3-ba-001 slide-1 frame that passed review fix-r2"
+    },
+    "counter": {
+      "type": "image",
+      "source": "app",
+      "title": "CleanStreak US store screenshot 1 Streak (demo data)",
+      "author": "CleanStreak",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2a/87/15/2a8715ea-28f3-8d71-7ff3-1222c145bb55/1-Streak.jpg/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/us/app/id6759622418"
+    }
+  },
+  "slides": [
+    {
+      "asset": "car_hands",
+      "at": 8.0,
+      "caption_style": "outline",
+      "text": "Day 1\nin December",
+      "sub": "3 days before Christmas"
+    },
+    {
+      "asset": "counter",
+      "crop": [0.1285, 0.28, 0.8715, 0.888],
+      "caption_style": "band",
+      "text": "Demo data",
+      "sub": "Subscription required, auto-renews.\nNot medical treatment.",
+      "notes": "crop and sub identical to cs-en-r3-ba-001 slide 2 (PASS); the counter itself shows '2 YEARS / without cigarettes' below the band."
+    }
+  ],
+  "post_caption": "Day 1 in December, 3 days before Christmas. Hard timing, and you might be counting the hours.\nWhat day are you on? Drop the number in the comments.\n\nCleanStreak follows your streak and celebrates milestones. The second photo is an example screen with demo data from the App Store page.\nSubscription required (App Store), renews automatically unless canceled. Not medical treatment.\n\n#quitsmoking #stopsmoking #day1 #quitsmokingjourney",
+  "_title": "Day 1 in December",
+  "_strategy": {
+    "id": "cs-en-s02",
+    "hook": "before-after-number (day 1 vs counter), seasonal, second instance after cs-en-r3-ba-001",
+    "format": "F2-carousel-2slide",
+    "lang": "en-US",
+    "mode": "story+demo",
+    "angle": "day 1 before Christmas"
+  },
+  "_tracking": {
+    "account": "tiktok:@cleanstreak.app4",
+    "tiktok": "https://apps.apple.com/us/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-en-r4-day1dec&mt=8",
+    "ai_media": false
+  },
+  "_claims": [
+    { "on_screen": "Day 1 / in December / 3 days before Christmas", "description": "the viewer's situation; 22 Dec + 3 days = 25 Dec; no app claim" },
+    { "on_screen": "Demo data (counter shows 2 YEARS without cigarettes)", "description": "1-Streak screenshot from the live US listing (lookup 13 Dec 2026, v3.0.8); description 'Follow your streak, celebrate milestones'" },
+    { "on_screen": "Subscription required, auto-renews. Not medical treatment.", "description": "US lookup: 'New users need a subscription to complete setup.' / 'Subscriptions renew automatically at the displayed price unless canceled.' / 'are not medical advice'" }
+  ]
+}

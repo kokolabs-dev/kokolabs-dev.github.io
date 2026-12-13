@@ -1,0 +1,96 @@
+{
+  "schema": 3,
+  "kind": "carousel",
+  "app": "cleanstreak",
+  "id": "cs-en-r4-f3-money15-001",
+  "lang": "en-US",
+  "format": "F3",
+  "variant": "story",
+  "notes": "Piece 3 of 4 (r4) for @cleanstreak.app4, slot Wed 23 Dec, TikTok Photo Mode only (Instagram carousels get 1-7 views; 9:16 vs 4:5). Task prop:cs:content-en-app4-r4-posts:2026-12-13. WRITTEN, NOT YET RENDERED. F3 10-slide money story in USD, second instance of cs-en-s05 (money-number hook; the Arabic money carousel stills-017 earned CleanStreak's first follow). The daily amount changes from $10 (cs-en-r3-money-001) to $15, as money-001's readout planned, and the hook changes to 'Do the math' with an explicit 'An example. Use your own.' on slide 2 ('Example amount.' was estimated at ~9.5 em, over the 96 px line, so it was shortened). ARITHMETIC at an EXAMPLE $15/day (exact): 7 x 15 = $105; 30 x 15 = $450; 100 x 15 = $1,500; 365 x 15 = $5,475; 1,000 x 15 = $15,000. ASSETS AND FRAMES REUSED EXACTLY from cs-en-r3-money-001 (PASS): Pexels 8388280 frames 4.0, 10.0, 17.0, 24.0 s; Pixabay 9490 frames 1.5, 4.0, 6.0 s; Pixabay 69435 frames 1.0, 2.5 s, each on the same slide position as money-001; slide 10 counter crop C1 [0.15116, 0.2995, 0.84884, 0.87175] (money-001 slide 10 / coffee-001 / text-001, PASS). Slide 9 text and sub identical to money-001 slide 9. Slide 10: title 'Demo data' + the ba-001 sub 'Subscription required, auto-renews.\\nNot medical treatment.' (laid out at 44 px and passed on ba-001), 8 words, so the last slide names the subscription AND 'Not medical treatment'; the block (1 title line at 96 px + 2 sub lines at 44 px) is smaller than money-001's, so the band stays inside the ring. Word counts per slide (title + sub): 6, 5, 4, 4, 4, 4, 4, 5, 7, 8. Title lines <= 15 characters (fit at 96 px).",
+  "_lesson_applied": "Concrete-number money hook in F3 form with honest 'example' framing on slide 2 (not only in the caption) and a real, labelled demo screen last.",
+  "_ai_media": false,
+  "assets": {
+    "car_hands": {
+      "type": "video",
+      "source": "pexels",
+      "title": "A Person's Hands on a Steering Wheel",
+      "author": "cottonbro studio",
+      "url": "https://videos.pexels.com/video-files/8388280/8388280-uhd_2732_1440_25fps.mp4",
+      "page_url": "https://www.pexels.com/video/a-person-s-hands-on-a-steering-wheel-8388280/",
+      "licence_url": "https://www.pexels.com/license/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "notes": "frames 4, 10, 17, 24 s as in cs-en-r3-money-001 (PASS)"
+    },
+    "hand_typing": {
+      "type": "video",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2017/06/02/9490-220088148_large.mp4",
+      "page_url": "https://pixabay.com/videos/smartphone-mobile-phone-hand-finger-9490/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "title": "Hands typing a message on a smartphone",
+      "author": "chayka1270",
+      "notes": "frames 1.5, 4.0, 6.0 s as in cs-en-r3-money-001 (PASS)"
+    },
+    "cezve_pour": {
+      "type": "video",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2021/03/30/69435-531102111_large.mp4",
+      "page_url": "https://pixabay.com/videos/coffee-turkish-coffee-cezve-69435/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "title": "Pouring Turkish coffee into a cup",
+      "author": "MockupGraphics",
+      "notes": "frames 1.0, 2.5 s as in cs-en-r3-money-001 (PASS)"
+    },
+    "counter": {
+      "type": "image",
+      "source": "app",
+      "title": "CleanStreak US store screenshot 1 Streak (demo data)",
+      "author": "CleanStreak",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2a/87/15/2a8715ea-28f3-8d71-7ff3-1222c145bb55/1-Streak.jpg/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/us/app/id6759622418"
+    }
+  },
+  "slides": [
+    { "asset": "car_hands", "at": 4.0, "caption_style": "outline", "text": "$15 a day.\nDo the math." },
+    { "asset": "hand_typing", "at": 1.5, "caption_style": "outline", "text": "An example.\nUse your own." },
+    { "asset": "cezve_pour", "at": 1.0, "caption_style": "outline", "text": "$105", "sub": "after 7 days" },
+    { "asset": "car_hands", "at": 10.0, "caption_style": "outline", "text": "$450", "sub": "after 30 days" },
+    { "asset": "hand_typing", "at": 4.0, "caption_style": "outline", "text": "$1,500", "sub": "after 100 days" },
+    { "asset": "car_hands", "at": 17.0, "caption_style": "outline", "text": "$5,475", "sub": "after 365 days" },
+    { "asset": "cezve_pour", "at": 2.5, "caption_style": "outline", "text": "$15,000", "sub": "after 1,000 days" },
+    { "asset": "car_hands", "at": 24.0, "caption_style": "outline", "text": "What would you\nspend it on?" },
+    { "asset": "hand_typing", "at": 6.0, "caption_style": "outline", "text": "See what\nyou keep", "sub": "Enter your own spending" },
+    {
+      "asset": "counter",
+      "crop": [0.15116, 0.2995, 0.84884, 0.87175],
+      "caption_style": "band",
+      "text": "Demo data",
+      "sub": "Subscription required, auto-renews.\nNot medical treatment.",
+      "notes": "crop C1 (measurements on cs-en-r3-coffee-001 shot 3); sub identical to cs-en-r3-ba-001 slide 2 (PASS)."
+    }
+  ],
+  "post_caption": "$15 a day on cigarettes is $450 in 30 days, $5,475 in a year and $15,000 in 1,000 days.\n$15 is just an example: your number depends on what you spend.\n\nWhat would you spend yours on? Drop it in the comments.\n\nCleanStreak follows your streak and tracks estimated money saved based on the spending you enter. The last photo is an example screen with demo data from the App Store page.\nSubscription required (App Store), renews automatically unless canceled. Not medical treatment.\n\n#quitsmoking #stopsmoking #savemoney #quitsmokingjourney",
+  "_title": "$15 a day. Do the math.",
+  "_arithmetic": {"per_day_usd": 15, "example": true, "7_days": 105, "30_days": 450, "100_days": 1500, "365_days": 5475, "1000_days": 15000},
+  "_strategy": {
+    "id": "cs-en-s05",
+    "hook": "concrete-number money (example spend $15), second instance after cs-en-r3-money-001 ($10)",
+    "format": "F3-carousel-10slide",
+    "lang": "en-US",
+    "mode": "story+demo",
+    "angle": "money-kept arithmetic"
+  },
+  "_tracking": {
+    "account": "tiktok:@cleanstreak.app4",
+    "tiktok": "https://apps.apple.com/us/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-en-r4-money15&mt=8",
+    "ai_media": false
+  },
+  "_claims": [
+    { "on_screen": "$15 a day. Do the math. / An example. Use your own. / $105 ... $15,000", "description": "arithmetic at an example $15/day, labelled as an example on slide 2 and in the caption; see _arithmetic" },
+    { "on_screen": "See what you keep / Enter your own spending", "description": "US lookup 13 Dec 2026: 'Track estimated money saved based on the spending you enter, and set goals that matter to you.'" },
+    { "on_screen": "Demo data (counter: 2 YEARS without cigarettes)", "description": "1-Streak screenshot from the live US listing, demo data" },
+    { "on_screen": "Subscription required, auto-renews. Not medical treatment.", "description": "US lookup: 'New users need a subscription to complete setup.' / 'Subscriptions renew automatically at the displayed price unless canceled.' / 'are not medical advice'" }
+  ]
+}

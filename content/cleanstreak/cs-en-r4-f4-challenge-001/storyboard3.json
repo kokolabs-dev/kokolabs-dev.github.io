@@ -1,0 +1,147 @@
+{
+  "schema": 3,
+  "kind": "video",
+  "app": "cleanstreak",
+  "id": "cs-en-r4-f4-challenge-001",
+  "lang": "en-US",
+  "format": "F4-en (render3, no AI)",
+  "notes": "Piece 4 of 4 (r4) for @cleanstreak.app4, slot Thu 24 Dec (Christmas Eve). Task prop:cs:content-en-app4-r4-posts:2026-12-13. WRITTEN, NOT YET RENDERED. NEW HOOK TYPE, tagged cs-en-s07 'challenge with a deadline': instead of a question about the viewer's moment, the hook invites the viewer into a short dated challenge ('3-day challenge / starts tonight', then 'Dec 24 to Dec 26') and closes with a comment call ('Comment “in” / to join'), so it measures comments and follows rather than watch time alone. No health or cure claim: the challenge is 'no cigarettes, three days'; the app part is limited to logging an urge and watching the streak (both in the US description). ASSETS AND TRIMS REUSED EXACTLY: Pixabay 9490 trims 1.0-3.8 (push 0.06) and 5.0-6.8 (push 0.04) = cs-en-r3-text-001 shots 1-2 (PASS); Pixabay 69435 trim 0.3-2.9 (push 0.05) = cs-en-r3-coffee-001 shot 1 (PASS); Pixabay 180 trim 0.5-2.7 (push 0.04) = coffee-001 shot 2 (PASS); counter crop C1 [0.15116, 0.2995, 0.84884, 0.87175], push 0 = coffee-001 / text-001 shot 3 (PASS). The last shot (hand_cup) supplies the blurred end-card background. Every caption <= 8 words, 2 lines, each line <= 16 characters (estimated <= 9.4 em at 92 px). Curly quotes (“ ”) and ’ are covered by Noto Sans Bold (text-001 uses them). Sound: CC0 pad at start 180 s (180 + 14.4 s inside the 4:04 file).",
+  "_lesson_applied": "New strategy for comparison: a participation hook with a date (Christmas Eve) and a number ('3-day'); the app appears as the tool for the challenge, with demo data.",
+  "_ai_media": false,
+  "assets": {
+    "hand_typing": {
+      "type": "video",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2017/06/02/9490-220088148_large.mp4",
+      "page_url": "https://pixabay.com/videos/smartphone-mobile-phone-hand-finger-9490/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "title": "Hands typing a message on a smartphone",
+      "author": "chayka1270",
+      "notes": "same trims as cs-en-r3-text-001 (PASS)"
+    },
+    "cezve_pour": {
+      "type": "video",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2021/03/30/69435-531102111_large.mp4",
+      "page_url": "https://pixabay.com/videos/coffee-turkish-coffee-cezve-69435/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "title": "Pouring Turkish coffee into a cup",
+      "author": "MockupGraphics",
+      "notes": "same trim as cs-en-r3-coffee-001 shot 1 (PASS)"
+    },
+    "hand_cup": {
+      "type": "video",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2015/08/09/180-135788610_large.mp4",
+      "page_url": "https://pixabay.com/videos/coffee-cup-ceramic-hand-beverage-180/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "title": "Hand holding a coffee cup",
+      "author": "Republica",
+      "notes": "same trim as cs-en-r3-coffee-001 shot 2 (PASS: no face in the 9:16 centre)"
+    },
+    "counter": {
+      "type": "image",
+      "source": "app",
+      "title": "CleanStreak US store screenshot 1 Streak (demo data)",
+      "author": "CleanStreak",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2a/87/15/2a8715ea-28f3-8d71-7ff3-1222c145bb55/1-Streak.jpg/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/us/app/id6759622418"
+    }
+  },
+  "shots": [
+    {
+      "asset": "hand_typing",
+      "start": 1.0,
+      "duration": 2.8,
+      "push_in": 0.06,
+      "caption_style": "outline",
+      "captions": [
+        { "text": "3-day challenge\nstarts tonight", "at": 0.0, "until": 1.4 },
+        { "text": "Dec 24 to Dec 26", "at": 1.4, "until": 2.8, "pop": "words" }
+      ]
+    },
+    {
+      "asset": "hand_typing",
+      "start": 5.0,
+      "duration": 1.8,
+      "push_in": 0.04,
+      "caption_style": "outline",
+      "captions": [
+        { "text": "No cigarettes.\nThree days.", "at": 0.0, "until": 1.8 }
+      ]
+    },
+    {
+      "asset": "cezve_pour",
+      "start": 0.3,
+      "duration": 2.6,
+      "push_in": 0.05,
+      "caption_style": "outline",
+      "captions": [
+        { "text": "Craving hits?\nLog the urge.", "at": 0.0, "until": 2.6 }
+      ]
+    },
+    {
+      "asset": "counter",
+      "duration": 2.4,
+      "crop": [0.15116, 0.2995, 0.84884, 0.87175],
+      "push_in": 0.0,
+      "notes": "CROP C1, identical to cs-en-r3-coffee-001 shot 3 / text-001 shot 3 (PASS).",
+      "caption_style": "band",
+      "captions": [
+        { "text": "Watch the streak\nDemo data", "at": 0.0, "until": 2.4 }
+      ]
+    },
+    {
+      "asset": "hand_cup",
+      "start": 0.5,
+      "duration": 2.2,
+      "push_in": 0.04,
+      "caption_style": "outline",
+      "captions": [
+        { "text": "Comment “in”\nto join", "at": 0.0, "until": 2.2 }
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "CleanStreak",
+    "store_line": "Subscription required, auto-renews\nApp Store",
+    "url_line": "Not medical treatment",
+    "duration": 2.6
+  },
+  "sound": {
+    "source": "wikimedia-cc0",
+    "title": "bee-hive-pad-master",
+    "author": "John Bartmann",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/John_Bartmann_-_bee-hive-pad-master_%28audio%29.ogg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:John_Bartmann_-_bee-hive-pad-master_(audio).ogg",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "start": 180.0,
+    "notes": "CC0 1.0, same file as the r3 videos; 180 s + 14.4 s is inside the 4:04 file."
+  },
+  "post_caption": "3-day challenge: no cigarettes from Christmas Eve to Dec 26.\nWhen a craving hits, log it and wait it out. Check your streak each night.\n\nJoining? Comment \"in\" and we'll check back on the 27th.\n\nCleanStreak follows your streak and lets you log urges and how strong they were. The app screen in this video shows demo data.\nSubscription required (App Store), renews automatically unless canceled. Not medical treatment.\n\n#quitsmoking #stopsmoking #christmaseve #3daychallenge",
+  "_strategy": {
+    "id": "cs-en-s07",
+    "new_strategy": true,
+    "hook": "challenge with a deadline (3-day, Dec 24-26) + comment call",
+    "format": "F4-en-render3 (text hook over footage, one app screen)",
+    "lang": "en-US",
+    "mode": "challenge+demo",
+    "angle": "Christmas Eve to Dec 26 challenge"
+  },
+  "_tracking": {
+    "account": "tiktok:@cleanstreak.app4",
+    "tiktok": "https://apps.apple.com/us/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-en-r4-challenge&mt=8",
+    "instagram": "https://apps.apple.com/us/app/id6759622418?pt=<PT_TOKEN>&ct=ig-cs-en-r4-challenge&mt=8",
+    "ai_media": false
+  },
+  "_claims": [
+    { "on_screen": "3-day challenge starts tonight / Dec 24 to Dec 26 / No cigarettes. Three days.", "description": "an invitation; dates are the post date (24 Dec) to 26 Dec; no health promise" },
+    { "on_screen": "Craving hits? Log the urge.", "description": "US lookup 13 Dec 2026: 'Log urges and their intensity so you can reflect on difficult moments and what helped.'" },
+    { "on_screen": "Watch the streak / Demo data", "description": "US lookup: 'Follow your streak, celebrate milestones...'; 1-Streak screenshot, demo data" },
+    { "on_screen": "Comment “in” to join", "description": "engagement call; the coordinator replies on 27 Dec as promised in the post caption" },
+    { "on_screen": "Subscription required, auto-renews / App Store / Not medical treatment", "description": "US lookup: 'New users need a subscription to complete setup.' / 'Subscriptions renew automatically at the displayed price unless canceled.' / 'are not medical advice'" }
+  ]
+}

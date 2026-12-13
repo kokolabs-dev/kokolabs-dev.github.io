@@ -1,0 +1,57 @@
+{
+  "id": "cs-en-r4-f1-party-001",
+  "status": "written 13 Dec 2026 (prop:cs:content-en-app4-r4-posts:2026-12-13), not rendered, not reviewed, no ChatGPT score yet",
+  "strategy_tag": "cs-en-s04",
+  "strategy_tags": {"hook": "struggle moment + concrete number (8:05 smoke break)", "trigger": "holiday party", "format": "F1 video", "language": "en-US", "mode": "story+demo", "new_strategy": false, "compare_with": "cs-en-r3-text-001 (same strategy, 18 Dec)"},
+  "ai_media": false,
+  "slot": {
+    "proposed_by": "prop:cs:content-en-app4-r4-posts:2026-12-13 (STEP 0: cs-en-* post.json files hold 17-20 Dec only; 21-24 Dec free)",
+    "date": "2026-12-21",
+    "status": "PROPOSAL: no known collision. Check the scheduler before queuing."
+  },
+  "posts": [
+    {
+      "channel": "tiktok",
+      "account": "@cleanstreak.app4",
+      "scheduled_for": "2026-12-21T18:00:00Z",
+      "local_time": "Mon 21 Dec 19:00 Brussels / 13:00 New York",
+      "media": "https://kokolabs-dev.github.io/media/cleanstreak/cs-en-r4-f1-party-001.mp4",
+      "tracking_link": "https://apps.apple.com/us/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-en-r4-party&mt=8",
+      "disclosure": "TikTok brand_organic (commercial content on)",
+      "ai_label": false,
+      "external_id": "cs-en-r4-f1-party-001-tiktok"
+    },
+    {
+      "channel": "instagram_reels",
+      "account": "@cleanstreak.app4 (Instagram handle as given in the r3 pieces; coordinator confirms the connected account)",
+      "scheduled_for": "2026-12-21T18:30:00Z",
+      "local_time": "Mon 21 Dec 19:30 Brussels",
+      "media": "https://kokolabs-dev.github.io/media/cleanstreak/cs-en-r4-f1-party-001.mp4",
+      "tracking_link": "https://apps.apple.com/us/app/id6759622418?pt=<PT_TOKEN>&ct=ig-cs-en-r4-party&mt=8",
+      "ai_label": false,
+      "external_id": "cs-en-r4-f1-party-001-instagram"
+    }
+  ],
+  "youtube_shorts": "skip: no CleanStreak channel on record",
+  "caption": "Holiday party at 8, smoke break at 8:05? That's the moment.\nSit in the car for one minute. Check your streak. Then walk back in.\n\nWhat's your plan for party season? Tell us in the comments.\n\nCleanStreak follows your streak and lets you log urges and how strong they were. The app screen in this video shows demo data.\nSubscription required (App Store), renews automatically unless canceled. Not medical treatment.",
+  "hashtags": ["#quitsmoking", "#stopsmoking", "#cravings", "#holidayparty"],
+  "_tracking": {
+    "account": "tiktok:@cleanstreak.app4",
+    "tiktok": "https://apps.apple.com/us/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-en-r4-party&mt=8",
+    "instagram": "https://apps.apple.com/us/app/id6759622418?pt=<PT_TOKEN>&ct=ig-cs-en-r4-party&mt=8",
+    "ai_media": false,
+    "note": "ct is only counted once the provider token pt is appended (missing since 9 Dec)."
+  },
+  "success_measure": "TikTok at 48 h and 7 days, Instagram at 24 h: avg watch >= 4 s, completion >= 10 %, IG skip < 40 %, >= 1 follow or profile visit per 100 views, comments naming a party plan. Compared with cs-en-r3-text-001 (same strategy s04).",
+  "readout": "Beats text-001 on avg watch or follows: s04 (moment + clock time) becomes the account's default video hook; next uses the New Year's Eve countdown. Under the floor (~70 TT views, IG skip > 75 %) on both s04 pieces: stop s04 on this account and give its slot to the best of s05/s07.",
+  "follow_up": "2026-12-23 (48 h TikTok readout), 2026-12-28 (7-day readout)",
+  "gates_before_posting": [
+    "contact sheet PASS: car frames identical ranges to car-001 (no face, no badge, no moving road); hook readable at 0.3 s",
+    "counter shot: no status bar, bezel, 'Cigarettes' header, Reset Streak or store headline; band on the ring only; no label cut at an edge",
+    "every caption laid out in <= 2 lines in the render3 record",
+    "end card 'Subscription required, auto-renews / App Store / Not medical treatment'",
+    "sound calm, -14 +/- 2 LUFS",
+    "ChatGPT pre-posting score >= 8/10 (CHATGPT_REQUEST.md Q1)",
+    "caption has no 'free' (checked 13 Dec)"
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "app": "cleanstreak",
+  "id": "cs-en-r3-coffee-001",
+  "kind": "video",
+  "lang": "en-US",
+  "format": "F4-en (render3, no AI)",
+  "storyboard": "content/cleanstreak/cs-en-r3-coffee-001/storyboard3.json",
+  "storyboard_sha256": "14797f0a0c5ce8aa010db6f88809abb07f89221451f076b48023e5f71ccf433e",
+  "renderer": "render3.py",
+  "renderer_version": "3.0",
+  "rendered_at_utc": "2026-12-13T09:49:05Z",
+  "rendered_from_branch": "operator/content-cs-en-r3-001-2026-12-12",
+  "assets": [
+    {
+      "name": "cezve_pour",
+      "type": "video",
+      "source": "pixabay",
+      "title": "Pouring Turkish coffee into a cup",
+      "author": "MockupGraphics",
+      "url": "https://cdn.pixabay.com/video/2021/03/30/69435-531102111_large.mp4",
+      "page_url": "https://pixabay.com/videos/coffee-turkish-coffee-cezve-69435/",
+      "licence": "Pixabay Content License",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "sha256": "2f55576a14418a9063b49db99e1238d3e11250f9389f6bf0887a591cb805f411",
+      "width": 1920,
+      "height": 1080,
+      "duration_s": 9.685
+    },
+    {
+      "name": "hand_cup",
+      "type": "video",
+      "source": "pixabay",
+      "title": "Hand holding a coffee cup",
+      "author": "Republica",
+      "url": "https://cdn.pixabay.com/video/2015/08/09/180-135788610_large.mp4",
+      "page_url": "https://pixabay.com/videos/coffee-cup-ceramic-hand-beverage-180/",
+      "licence": "Pixabay Content License",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "sha256": "027bdca099575541ebfc8ad0caee4c4e93107208a9dbe97605345833b77a48b9",
+      "width": 1920,
+      "height": 1080,
+      "duration_s": 5.76
+    },
+    {
+      "name": "counter",
+      "type": "image",
+      "source": "app",
+      "title": "CleanStreak US store screenshot 1 Streak (demo data)",
+      "author": "CleanStreak",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2a/87/15/2a8715ea-28f3-8d71-7ff3-1222c145bb55/1-Streak.jpg/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/us/app/id6759622418",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "0764cb0d629efb970bce50eac1eda7cf4dfb966b54eb55dd1297bbab56e128c0",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    }
+  ],
+  "post_caption": "First coffee, first craving? Give it 16 seconds.\nBox breathing: in for 4, hold for 4, out for 4, hold for 4. Then drink your coffee.\n\nWhich coffee is the hardest one for you? Tell us in the comments.\n\nCleanStreak counts your streak, lets you log urges and has short breathing exercises. The app screen in this video shows demo data.\nSubscription required (App Store), renews automatically unless canceled. Not medical treatment.\n\n#quitsmoking #stopsmoking #cravings #boxbreathing #morningcoffee",
+  "contact_sheet": "cleanstreak-cs-en-r3-coffee-001.contact.png",
+  "_tracking": {
+    "account": "tiktok:@cleanstreak.app4",
+    "tiktok": "https://apps.apple.com/us/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-en-r3-coffee-001&mt=8",
+    "instagram": "https://apps.apple.com/us/app/id6759622418?pt=<PT_TOKEN>&ct=instagram-cs-en-r3-coffee-001&mt=8",
+    "ai_media": false
+  },
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_s": 9.8,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "size_bytes": 2968128,
+    "crf": 20,
+    "integrated_lufs": -13.7
+  },
+  "sound": {
+    "source": "wikimedia-cc0",
+    "title": "bee-hive-pad-master",
+    "author": "John Bartmann",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/John_Bartmann_-_bee-hive-pad-master_%28audio%29.ogg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:John_Bartmann_-_bee-hive-pad-master_(audio).ogg",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "start": 30.0,
+    "sha256": "d09c38977a5a28873d1adbd5a5fadd6fee37b6abf5cc64ac29ea16d2f7763c2f",
+    "source_integrated_lufs": -10.3,
+    "source_true_peak_dbtp": -0.61,
+    "target_lufs": -14.0
+  },
+  "shots": [
+    {
+      "asset": "cezve_pour",
+      "duration_s": 2.6,
+      "start_s": 0.3,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "push_in": 0.05,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "First coffee.\nFirst craving?",
+          "at": 0.0,
+          "until": 1.2,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "First coffee.",
+            "First craving?"
+          ]
+        },
+        {
+          "text": "Give it\n16 seconds.",
+          "at": 1.2,
+          "until": 2.6,
+          "pop": "words",
+          "px": 92,
+          "lines": [
+            "Give it",
+            "16 seconds."
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "hand_cup",
+      "duration_s": 2.2,
+      "start_s": 0.5,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "push_in": 0.04,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "4 in, 4 hold,\n4 out, 4 hold",
+          "at": 0.0,
+          "until": 2.2,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "4 in, 4 hold,",
+            "4 out, 4 hold"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "counter",
+      "duration_s": 2.4,
+      "start_s": 0.0,
+      "crop": [
+        0.15116,
+        0.2995,
+        0.84884,
+        0.87175
+      ],
+      "push_in": 0.0,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "Streak still going\nDemo data",
+          "at": 0.0,
+          "until": 2.4,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Streak still going",
+            "Demo data"
+          ]
+        }
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "CleanStreak",
+    "store_line": "Subscription required, auto-renews\nApp Store",
+    "url_line": "Not medical treatment",
+    "duration": 2.6
+  },
+  "site_url": "https://kokolabs-dev.github.io/media/cleanstreak/cs-en-r3-coffee-001.mp4",
+  "fonts": [
+    "NotoSans-Bold.ttf"
+  ]
+}

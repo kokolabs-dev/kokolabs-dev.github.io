@@ -1,0 +1,319 @@
+{
+  "app": "cleanstreak",
+  "id": "cs-en-r3-money-001",
+  "kind": "carousel",
+  "lang": "en-US",
+  "format": "F3",
+  "storyboard": "content/cleanstreak/cs-en-r3-money-001/storyboard3.json",
+  "storyboard_sha256": "ac44eb47df1f0a13a24c16bee7ff133e81d2c291cfd08fd0f710966130c305c5",
+  "renderer": "render3.py",
+  "renderer_version": "3.0",
+  "rendered_at_utc": "2026-12-13T09:50:01Z",
+  "rendered_from_branch": "operator/content-cs-en-r3-001-2026-12-12",
+  "assets": [
+    {
+      "name": "car_hands",
+      "type": "video",
+      "source": "pexels",
+      "title": "A Person's Hands on a Steering Wheel",
+      "author": "cottonbro studio",
+      "url": "https://videos.pexels.com/video-files/8388280/8388280-uhd_2732_1440_25fps.mp4",
+      "page_url": "https://www.pexels.com/video/a-person-s-hands-on-a-steering-wheel-8388280/",
+      "licence": "Pexels License",
+      "licence_url": "https://www.pexels.com/license/",
+      "sha256": "4ea8eb3a2d6397b450f86635fbb315d8772ffa95bacb10f819e5e09143d80307",
+      "width": 2732,
+      "height": 1440,
+      "duration_s": 33.6
+    },
+    {
+      "name": "hand_typing",
+      "type": "video",
+      "source": "pixabay",
+      "title": "Hands typing a message on a smartphone",
+      "author": "chayka1270",
+      "url": "https://cdn.pixabay.com/video/2017/06/02/9490-220088148_large.mp4",
+      "page_url": "https://pixabay.com/videos/smartphone-mobile-phone-hand-finger-9490/",
+      "licence": "Pixabay Content License",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "sha256": "a4927255f91a4238c49dde14e0b61e4083044cd0bfd20134effe37db0ad75b3d",
+      "width": 1920,
+      "height": 1080,
+      "duration_s": 9.44
+    },
+    {
+      "name": "cezve_pour",
+      "type": "video",
+      "source": "pixabay",
+      "title": "Pouring Turkish coffee into a cup",
+      "author": "MockupGraphics",
+      "url": "https://cdn.pixabay.com/video/2021/03/30/69435-531102111_large.mp4",
+      "page_url": "https://pixabay.com/videos/coffee-turkish-coffee-cezve-69435/",
+      "licence": "Pixabay Content License",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "sha256": "2f55576a14418a9063b49db99e1238d3e11250f9389f6bf0887a591cb805f411",
+      "width": 1920,
+      "height": 1080,
+      "duration_s": 9.685
+    },
+    {
+      "name": "counter",
+      "type": "image",
+      "source": "app",
+      "title": "CleanStreak US store screenshot 1 Streak (demo data)",
+      "author": "CleanStreak",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2a/87/15/2a8715ea-28f3-8d71-7ff3-1222c145bb55/1-Streak.jpg/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/us/app/id6759622418",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "0764cb0d629efb970bce50eac1eda7cf4dfb966b54eb55dd1297bbab56e128c0",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    }
+  ],
+  "post_caption": "$10 a day on cigarettes adds up to $3,650 a year and $10,000 in 1,000 days.\n$10 is just an example: your number depends on what you spend.\n\nWhat would you do with yours? Drop it in the comments.\n\nCleanStreak counts your streak and tracks estimated money saved based on the spending you enter. The last photo is an example screen with demo data from the App Store page.\nSubscription required (App Store), renews automatically unless canceled. Not medical treatment.\n\n#quitsmoking #stopsmoking #savemoney #quitsmokingjourney",
+  "contact_sheet": "cleanstreak-cs-en-r3-money-001.contact.png",
+  "_tracking": {
+    "account": "tiktok:@cleanstreak.app4",
+    "tiktok": "https://apps.apple.com/us/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-en-r3-money-001&mt=8",
+    "ai_media": false
+  },
+  "variant": "story",
+  "slides": [
+    {
+      "slide": "slide-01.jpg",
+      "asset": "car_hands",
+      "at_s": 4.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "$10 a day\non cigarettes?",
+      "sub": "",
+      "px": 96,
+      "lines": [
+        "$10 a day",
+        "on cigarettes?"
+      ],
+      "sub_layout": null
+    },
+    {
+      "slide": "slide-02.jpg",
+      "asset": "hand_typing",
+      "at_s": 1.5,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "Here’s what\nit adds up to",
+      "sub": "",
+      "px": 96,
+      "lines": [
+        "Here’s what",
+        "it adds up to"
+      ],
+      "sub_layout": null
+    },
+    {
+      "slide": "slide-03.jpg",
+      "asset": "cezve_pour",
+      "at_s": 1.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "$70",
+      "sub": "after 7 days",
+      "px": 96,
+      "lines": [
+        "$70"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "after 7 days"
+        ]
+      }
+    },
+    {
+      "slide": "slide-04.jpg",
+      "asset": "car_hands",
+      "at_s": 10.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "$300",
+      "sub": "after 30 days",
+      "px": 96,
+      "lines": [
+        "$300"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "after 30 days"
+        ]
+      }
+    },
+    {
+      "slide": "slide-05.jpg",
+      "asset": "hand_typing",
+      "at_s": 4.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "$1,000",
+      "sub": "after 100 days",
+      "px": 96,
+      "lines": [
+        "$1,000"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "after 100 days"
+        ]
+      }
+    },
+    {
+      "slide": "slide-06.jpg",
+      "asset": "car_hands",
+      "at_s": 17.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "$3,650",
+      "sub": "after 365 days",
+      "px": 96,
+      "lines": [
+        "$3,650"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "after 365 days"
+        ]
+      }
+    },
+    {
+      "slide": "slide-07.jpg",
+      "asset": "cezve_pour",
+      "at_s": 2.5,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "$10,000",
+      "sub": "after 1,000 days",
+      "px": 96,
+      "lines": [
+        "$10,000"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "after 1,000 days"
+        ]
+      }
+    },
+    {
+      "slide": "slide-08.jpg",
+      "asset": "car_hands",
+      "at_s": 24.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "What would you\ndo with it?",
+      "sub": "",
+      "px": 96,
+      "lines": [
+        "What would you",
+        "do with it?"
+      ],
+      "sub_layout": null
+    },
+    {
+      "slide": "slide-09.jpg",
+      "asset": "hand_typing",
+      "at_s": 6.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "See what\nyou keep",
+      "sub": "Enter your own spending",
+      "px": 96,
+      "lines": [
+        "See what",
+        "you keep"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "Enter your own spending"
+        ]
+      }
+    },
+    {
+      "slide": "slide-10.jpg",
+      "asset": "counter",
+      "at_s": 0.0,
+      "crop": [
+        0.15116,
+        0.2995,
+        0.84884,
+        0.87175
+      ],
+      "caption_style": "band",
+      "text": "CleanStreak\nDemo data",
+      "sub": "Subscription required,\nrenews automatically",
+      "px": 96,
+      "lines": [
+        "CleanStreak",
+        "Demo data"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "Subscription required,",
+          "renews automatically"
+        ]
+      }
+    }
+  ],
+  "fonts": [
+    "NotoSans-Bold.ttf"
+  ]
+}

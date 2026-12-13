@@ -1,0 +1,111 @@
+{
+  "schema": 3,
+  "kind": "video",
+  "app": "anglemort",
+  "id": "am-fr-f-002-15-ou-20-secondes",
+  "lang": "fr-BE",
+  "format": "S-c16-format text-over-footage",
+  "notes": "Time per question by Region. Brussels 15 s: be.brussels « 15 secondes maximum pour répondre à chaque question » (read 2026-12-13). Flanders 15 s after the question is read: vlaanderen.be « Nadat de vraag volledig is voorgelezen, krijgt u 15 seconden » (search excerpt 2026-12-13; also exam_config.dart:34-36). Wallonia 20 s since 19 Nov 2026 + corrigé at the end + finish the exam even past the fail threshold: Walloon Mobility minister's release dated 07.12.2026 (read 2026-12-13). Brussels reading-aloud phase is NOT confirmed officially, so it is not mentioned. Commit as storyboard3.json.",
+  "assets": {
+    "redlight": {
+      "type": "image",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/9367700/pexels-photo-9367700.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "page_url": "https://www.pexels.com/photo/a-traffic-light-9367700/",
+      "licence_url": "https://www.pexels.com/license/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "title": "A Traffic Light (glowing traffic light at night)",
+      "author": "Zeeshaan Shabbir (https://www.pexels.com/@zeeshaanshabbir/)",
+      "notes": "Portrait 2845x4268. Page read 2026-12-13: no AI label, only the traffic light is described. Not looked at by eye in this session."
+    }
+  },
+  "shots": [
+    {
+      "asset": "redlight",
+      "duration": 3.5,
+      "crop": [0, 0, 1, 1],
+      "push_in": 0.05,
+      "caption_style": "outline",
+      "captions": [
+        {"text": "Tu as 15 secondes. Ou 20.", "at": 0.0, "until": 1.8},
+        {"text": "Ça dépend de ta Région.", "at": 1.8}
+      ]
+    },
+    {
+      "asset": "redlight",
+      "duration": 2.5,
+      "crop": [0.05, 0.05, 0.95, 0.9],
+      "push_in": 0.03,
+      "caption_style": "outline",
+      "captions": [{"text": "Bruxelles : 15 secondes par question.", "at": 0.0}]
+    },
+    {
+      "asset": "redlight",
+      "duration": 2.8,
+      "crop": [0.1, 0.05, 0.9, 0.85],
+      "push_in": 0.03,
+      "caption_style": "outline",
+      "captions": [{"text": "Flandre : 15 secondes, après la lecture.", "at": 0.0}]
+    },
+    {
+      "asset": "redlight",
+      "duration": 3.6,
+      "crop": [0.15, 0.1, 0.85, 0.85],
+      "push_in": 0.04,
+      "caption_style": "outline",
+      "captions": [
+        {"text": "Wallonie : 20 secondes.", "at": 0.0, "until": 1.6},
+        {"text": "Depuis le 19 novembre 2026.", "at": 1.6}
+      ]
+    },
+    {
+      "asset": "redlight",
+      "duration": 3.6,
+      "crop": [0.1, 0.05, 0.9, 0.85],
+      "push_in": 0.03,
+      "caption_style": "outline",
+      "captions": [
+        {"text": "En Wallonie, un corrigé à la fin.", "at": 0.0, "until": 1.8},
+        {"text": "Et tu vas jusqu'au bout.", "at": 1.8}
+      ]
+    },
+    {
+      "asset": "redlight",
+      "duration": 2.6,
+      "crop": [0, 0, 1, 1],
+      "push_in": 0.02,
+      "caption_style": "outline",
+      "captions": [{"text": "Partout : 50 questions, 41 pour réussir.", "at": 0.0}]
+    }
+  ],
+  "end_card": {
+    "app_name": "Angle Mort",
+    "store_line": "Bientôt sur l'App Store. 12,99 €, une seule fois. Pas d'abonnement.",
+    "duration": 3.0
+  },
+  "sound": {
+    "source": "pixabay",
+    "url": "https://cdn.pixabay.com/download/audio/2024/05/31/audio_dfcc64f061.mp3?filename=andrewfai-vocal-mmms-213611.mp3",
+    "page_url": "https://pixabay.com/music/vocal-vocal-mmms-213611/",
+    "licence_url": "https://pixabay.com/service/license-summary/",
+    "title": "Vocal Mmms",
+    "author": "andrewfai",
+    "start": 120.0,
+    "notes": "Same vetted file as the MishMish renders. 120 s + 21.6 s inside 3:37. Not listened to in this session."
+  },
+  "post_caption": "15 ou 20 secondes par question ? Ça dépend de la Région où tu passes ton théorique.\n\nBruxelles : 15 secondes maximum par question (be.brussels).\nFlandre : 15 secondes, une fois la question lue en entier (vlaanderen.be).\nWallonie : 20 secondes depuis le 19 novembre 2026. Tu vas aussi jusqu'au bout de l'épreuve, même après le seuil d'échec, et tu peux voir un corrigé à la fin (communiqué du ministre wallon de la Mobilité, 07.12.2026).\nPartout : 50 questions, 41/50 pour réussir.\n\nAngle Mort arrive bientôt sur l'App Store. Son examen blanc suit le temps de ta Région. 12,99 €, une seule fois. Pas d'abonnement.\n\n#permistheorique #examentheorique #wallonie #bruxelles #permisB #belgique",
+  "_tracking": {
+    "post_id": "am-fr-f-002",
+    "ct": "tiktok-am-fr-f-002",
+    "strategy": "S-c16-format",
+    "strategy_tags": {"hook": "news-change", "format": "text-over-footage", "language": "fr-BE", "topic": "time-per-question-by-region"},
+    "account": {"tiktok": "tiktok:@anglemort.be (to be created by Karim)", "instagram": "instagram:@anglemort.be (to be created by Karim)"},
+    "slot": "warm-up day 12 (D+11), 17:30 UTC TikTok, 18:00 UTC Instagram Reel (trial reel)",
+    "ai_media": false
+  },
+  "_hooks": [
+    "H1 (used): Tu as 15 secondes. Ou 20. / Ça dépend de ta Région.",
+    "H2: En Wallonie, ça a changé le 19 novembre.",
+    "H3: Bruxelles : 15 secondes. Wallonie : 20."
+  ]
+}

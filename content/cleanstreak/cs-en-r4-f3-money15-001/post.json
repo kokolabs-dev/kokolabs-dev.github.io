@@ -1,6 +1,6 @@
 {
   "id": "cs-en-r4-f3-money15-001",
-  "status": "written 13 Dec 2026 (prop:cs:content-en-app4-r4-posts:2026-12-13), not rendered, not reviewed, no ChatGPT score yet",
+  "status": "written 13 Dec 2026 (prop:cs:content-en-app4-r4-posts:2026-12-13); render record 2026-12-13T11:52:08Z (storyboard sha256 225bd129e4867e36b50e3f1bde6a5895c36236cfe2612ca48eacab9ae5c54408) but slide-01..10.jpg are NOT in repo media/ at base 99c856be (the media URLs would 404); picture review FAIL (not reviewable) 14 Dec (prop:cs:review-render-en-app4-r4:2026-12-14): no contact sheet and no slide images in the review inputs. Render-record gates PASS: all 10 titles 1-2 lines at 96 px, subs 1-2 lines, max 8 words per slide (slides 9 and 10 at exactly 8), sums correct (15x7=105, x30=450, x100=1,500, x365=5,475, x1000=15,000), slide 10 carries 'Subscription required, auto-renews.' + 'Not medical treatment.'; frames identical to money-001 (4.0/1.5/1.0/10.0/4.0/17.0/2.5/24.0/6.0 s, counter crop C1), but money-001 itself is not yet reviewed. No storyboard change needed. DO NOT POST until slides are published and a contact-sheet review writes PASS. No ChatGPT score yet",
   "strategy_tag": "cs-en-s05",
   "strategy_tags": {"hook": "concrete-number money ($15 a day, example)", "format": "F3 10-slide story carousel (TikTok Photo Mode)", "language": "en-US", "mode": "story+demo", "new_strategy": false, "compare_with": "cs-en-r3-money-001 ($10 a day, 19 Dec)"},
   "ai_media": false,

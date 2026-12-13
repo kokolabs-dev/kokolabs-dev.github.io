@@ -1,6 +1,6 @@
 {
   "id": "cs-en-r4-f1-party-001",
-  "status": "written 13 Dec 2026 (prop:cs:content-en-app4-r4-posts:2026-12-13), not rendered, not reviewed, no ChatGPT score yet",
+  "status": "written 13 Dec 2026 (prop:cs:content-en-app4-r4-posts:2026-12-13); rendered 2026-12-13T11:51:39Z (storyboard sha256 f7b9dea069832c2d995dbacde123231c2051751164abe315d230aa86e09bc6d5, media/cleanstreak/cs-en-r4-f1-party-001.json); picture review FAIL (not reviewable) 14 Dec (prop:cs:review-render-en-app4-r4:2026-12-14): contact sheet cleanstreak-cs-en-r4-f1-party-001.contact.png was not in the review inputs, so stock/counter cells are unjudged (REVIEW-RULE.md). Render-record gates PASS: all captions <= 2 lines at 92 px, <= 8 words; end card subscription line + 'Not medical treatment'; -13.9 LUFS; car trims identical to car-001 (PASS). No storyboard change needed. DO NOT POST until a contact-sheet review writes PASS. No ChatGPT score yet",
   "strategy_tag": "cs-en-s04",
   "strategy_tags": {"hook": "struggle moment + concrete number (8:05 smoke break)", "trigger": "holiday party", "format": "F1 video", "language": "en-US", "mode": "story+demo", "new_strategy": false, "compare_with": "cs-en-r3-text-001 (same strategy, 18 Dec)"},
   "ai_media": false,

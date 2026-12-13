@@ -1,6 +1,6 @@
 {
   "id": "cs-en-r4-f4-challenge-001",
-  "status": "written 13 Dec 2026 (prop:cs:content-en-app4-r4-posts:2026-12-13), not rendered, not reviewed, no ChatGPT score yet",
+  "status": "written 13 Dec 2026 (prop:cs:content-en-app4-r4-posts:2026-12-13); rendered 2026-12-13T11:52:17Z (storyboard sha256 4b73f7b48d9315fee232bfbb7193b12583c327458ab8891b0cd7f5775a5f305e, media/cleanstreak/cs-en-r4-f4-challenge-001.json); picture review FAIL (not reviewable) 14 Dec (prop:cs:review-render-en-app4-r4:2026-12-14): contact sheet cleanstreak-cs-en-r4-f4-challenge-001.contact.png was not in the review inputs, so the Pixabay 9490/69435/180 cells, the counter cell and the curly-quote glyphs are unjudged (REVIEW-RULE.md). Render-record gates PASS: all captions <= 2 lines at 92 px, <= 5 words; curly quotes present in the laid-out text; end card subscription line + 'Not medical treatment'; -13.9 LUFS. Poster frame seen: hands and phone edge only, no face, no screen. No storyboard change needed. DATE-BOUND: review must PASS before 24 Dec 18:00Z or the piece is dropped. No ChatGPT score yet",
   "strategy_tag": "cs-en-s07",
   "strategy_tags": {"hook": "challenge with a deadline (3-day, Dec 24-26) + comment call", "trigger": "Christmas Eve", "format": "F4 video", "language": "en-US", "mode": "challenge+demo", "new_strategy": true, "compare_with": "all cs-en s01-s06 pieces on comments per 100 views and follows per 100 views"},
   "ai_media": false,

@@ -5,10 +5,10 @@
   "lang": "en-US",
   "format": "F5-en (render3, no AI)",
   "storyboard": "content/cleanstreak/cs-en-r3-car-001/storyboard3.json",
-  "storyboard_sha256": "f737b2e1884418642a0e681c6a7729a0158bd38c96cf3c35d698f05e314e8cfa",
+  "storyboard_sha256": "bb2b1ff9b843c51e92e7e29a57d41e0f7246f5171c76ec53d7ca1672970579a3",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-13T09:36:14Z",
+  "rendered_at_utc": "2026-12-13T10:23:11Z",
   "rendered_from_branch": "operator/content-cs-en-r3-001-2026-12-12",
   "assets": [
     {
@@ -36,43 +36,13 @@
       "page_url": "https://apps.apple.com/us/app/id6759622418",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "0764cb0d629efb970bce50eac1eda7cf4dfb966b54eb55dd1297bbab56e128c0",
-      "width": 1287,
-      "height": 2796,
-      "duration_s": null
-    },
-    {
-      "name": "workbook",
-      "type": "image",
-      "source": "app",
-      "title": "CleanStreak en-GB store screenshot 07 daily workbook (demo data)",
-      "author": "CleanStreak",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/bf/8e/37/bf8e376c-af93-23c3-3d59-960342c05f8e/2026-11-16-en-GB-07-daily-workbook.png/1290x2796bb.jpg",
-      "page_url": "https://apps.apple.com/us/app/id6759622418",
-      "licence": "own app: public store screenshot (demo data)",
-      "licence_url": null,
-      "sha256": "7e825913f563ad5b823d1a77dd3a74fa907959b557ee9d7b13c9da4c1c2b5263",
-      "width": 1287,
-      "height": 2796,
-      "duration_s": null
-    },
-    {
-      "name": "reasons",
-      "type": "image",
-      "source": "app",
-      "title": "CleanStreak en-GB store screenshot 06 savings and reasons (demo data)",
-      "author": "CleanStreak",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/69/e6/83/69e6832b-a9e1-0f39-ab2c-cb8d37f98bd0/2026-11-16-en-GB-06-savings-and-reasons.png/1290x2796bb.jpg",
-      "page_url": "https://apps.apple.com/us/app/id6759622418",
-      "licence": "own app: public store screenshot (demo data)",
-      "licence_url": null,
-      "sha256": "04d212beae4da2012fb01af64ba90897b6974610a55e10644d7d0535231525cd",
+      "sha256": "89d7b89f79c03a24578bf495493237d99da662c6b38cd2c19ad4efb9b6f550eb",
       "width": 1287,
       "height": 2796,
       "duration_s": null
     }
   ],
-  "post_caption": "Just parked after work and the craving hits.\nBefore you light up or drive off, try box breathing: in for 4, hold for 4, out for 4, hold for 4. Then remember why you stopped.\n\nWhen does the craving hit you hardest? Tell us in the comments.\n\nCleanStreak counts your streak, lets you log urges and has short breathing exercises. App screens in this video show demo data.\nSubscription required (App Store), renews automatically unless canceled. Not medical treatment.\n\n#quitsmoking #stopsmoking #cravings #boxbreathing",
+  "post_caption": "Just parked after work and the craving hits.\nBefore you light up or drive off, try box breathing: in for 4, hold for 4, out for 4, hold for 4. Then remember why you stopped.\n\nWhen does the craving hit you hardest? Tell us in the comments.\n\nCleanStreak counts your streak, lets you log urges and has short breathing exercises. The app screen in this video shows demo data.\nSubscription required (App Store), renews automatically unless canceled. Not medical treatment.\n\n#quitsmoking #stopsmoking #cravings #boxbreathing",
   "contact_sheet": "cleanstreak-cs-en-r3-car-001.contact.png",
   "_tracking": {
     "account": "tiktok:@cleanstreak.app4",
@@ -86,7 +56,7 @@
     "duration_s": 12.6,
     "video_codec": "h264",
     "audio_codec": "aac",
-    "size_bytes": 2604298,
+    "size_bytes": 5242052,
     "crf": 20,
     "integrated_lufs": -13.9
   },
@@ -158,55 +128,53 @@
       ]
     },
     {
-      "asset": "workbook",
+      "asset": "car_hands",
       "duration_s": 2.8,
-      "start_s": 0.0,
+      "start_s": 4.6,
       "crop": [
-        0.026,
         0.0,
-        0.974,
-        0.776
+        0.0,
+        1.0,
+        1.0
       ],
-      "push_in": 0.0,
-      "caption_style": "band",
+      "push_in": 0.04,
+      "caption_style": "outline",
       "captions": [
         {
-          "text": "Try box breathing\nbefore you drive\nDemo data",
+          "text": "Try box breathing\nbefore you drive",
           "at": 0.0,
           "until": 2.8,
           "pop": "none",
           "px": 92,
           "lines": [
             "Try box breathing",
-            "before you drive",
-            "Demo data"
+            "before you drive"
           ]
         }
       ]
     },
     {
-      "asset": "reasons",
+      "asset": "car_hands",
       "duration_s": 2.4,
-      "start_s": 0.0,
+      "start_s": 7.6,
       "crop": [
-        0.035,
-        0.168,
-        0.929,
-        0.9
+        0.0,
+        0.0,
+        1.0,
+        1.0
       ],
-      "push_in": 0.0,
-      "caption_style": "band",
+      "push_in": 0.04,
+      "caption_style": "outline",
       "captions": [
         {
-          "text": "And remember\nwhy you stopped\nDemo data",
+          "text": "And remember\nwhy you stopped",
           "at": 0.0,
           "until": 2.4,
           "pop": "none",
           "px": 92,
           "lines": [
             "And remember",
-            "why you stopped",
-            "Demo data"
+            "why you stopped"
           ]
         }
       ]

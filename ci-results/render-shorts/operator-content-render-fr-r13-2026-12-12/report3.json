@@ -1,6 +1,6 @@
 {
   "renderer_version": "3.0",
-  "ok": true,
+  "ok": false,
   "results": [
     {
       "app": "cleanstreak",
@@ -182,7 +182,7 @@
       "contact_sheet": "mishmish-mm-ar-r6-f4-practice-rain-001.contact.png",
       "video": "media/mishmish/mm-ar-r6-f4-practice-rain-001.mp4",
       "poster": "media/mishmish/mm-ar-r6-f4-practice-rain-001.jpg",
-      "size_bytes": 3017236,
+      "size_bytes": 2714890,
       "duration_s": 10.2,
       "lufs": -13.6,
       "status": "rendered"
@@ -216,7 +216,7 @@
       "contact_sheet": "mishmish-mm-ar-r8-f4-fajr-winter-001.contact.png",
       "video": "media/mishmish/mm-ar-r8-f4-fajr-winter-001.mp4",
       "poster": "media/mishmish/mm-ar-r8-f4-fajr-winter-001.jpg",
-      "size_bytes": 3645426,
+      "size_bytes": 3401836,
       "duration_s": 13.2,
       "lufs": -13.7,
       "status": "rendered"
@@ -228,10 +228,37 @@
       "schema_check": "would be invalid: assets.hand_scroll.declared must list ['no-identifiable-faces', 'no-logos', 'not-ai-generated'] (checked by looking at the asset page before use)"
     },
     {
+      "storyboard": "content/mishmish/mm-ar-r9-f1-asr-scroll-002/storyboard3.json",
+      "status": "invalid",
+      "error": "format is longer than 40 characters"
+    },
+    {
       "storyboard": "content/mishmish/mm-ar-r9-f3-5adhans-001/storyboard3.json",
       "status": "held",
       "hold": "commit-render-ar-r8-r9-r3 (12 Dec): assets.bed_scroll.declared and assets.hand_scroll.declared lack \"no-logos\", which render3.py requires. The author left it out on purpose (notes: check for readable third-party logos). Adding it means looking at Pixabay 295383 at 0.5/3.0/8.0 s and 6945 at 2.0/8.0/14.0 s. If no readable logo or face shows, add \"no-logos\" to both and delete this _hold. Otherwise pick other 'at' values.",
       "schema_check": "would be invalid: assets.bed_scroll.declared must list ['no-identifiable-faces', 'no-logos', 'not-ai-generated'] (checked by looking at the asset page before use)"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-ar-r9-f3-5adhans-002",
+      "kind": "carousel",
+      "storyboard": "content/mishmish/mm-ar-r9-f3-5adhans-002/storyboard3.json",
+      "contact_sheet": "mishmish-mm-ar-r9-f3-5adhans-002.contact.png",
+      "slides": [
+        "media/mishmish/mm-ar-r9-f3-5adhans-002/slide-01.jpg",
+        "media/mishmish/mm-ar-r9-f3-5adhans-002/slide-02.jpg",
+        "media/mishmish/mm-ar-r9-f3-5adhans-002/slide-03.jpg",
+        "media/mishmish/mm-ar-r9-f3-5adhans-002/slide-04.jpg",
+        "media/mishmish/mm-ar-r9-f3-5adhans-002/slide-05.jpg",
+        "media/mishmish/mm-ar-r9-f3-5adhans-002/slide-06.jpg",
+        "media/mishmish/mm-ar-r9-f3-5adhans-002/slide-07.jpg",
+        "media/mishmish/mm-ar-r9-f3-5adhans-002/slide-08.jpg",
+        "media/mishmish/mm-ar-r9-f3-5adhans-002/slide-09.jpg",
+        "media/mishmish/mm-ar-r9-f3-5adhans-002/slide-10.jpg"
+      ],
+      "poster": "media/mishmish/mm-ar-r9-f3-5adhans-002/slide-01.jpg",
+      "size_bytes": 1580423,
+      "status": "rendered"
     },
     {
       "app": "mishmish",

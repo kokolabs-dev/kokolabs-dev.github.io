@@ -1,0 +1,111 @@
+{
+  "schema": 3,
+  "kind": "video",
+  "app": "anglemort",
+  "id": "am-fr-m-001-priorite-pas-toujours",
+  "lang": "fr-BE",
+  "format": "S-c16-mistakes text-over-footage",
+  "notes": "Trap in learners' words: jeuxvideo.com forum Belgique, thread « Je passe mon permis théorique dans 3jours » (05-07-2020): « tu te retrouves avec une personne ayant la priorité de droite, dois-tu lui céder le passage ? » (seen in a search excerpt on 2026-12-13; the page answers 403 to our fetcher, so the verbatim quote is unverified and is NOT shown on screen). Rules: art. 12.3.1 b) (vehicle coming out of a dirt track: no priority to the right, bank c16-fr-006) and art. 12.3.1 (driver already in a roundabout does not yield to the right, bank c16-fr-002). Commit as storyboard3.json.",
+  "assets": {
+    "tractor": {
+      "type": "image",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/16324140/pexels-photo-16324140.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "page_url": "https://www.pexels.com/photo/tractor-on-dirt-road-under-trees-16324140/",
+      "licence_url": "https://www.pexels.com/license/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "title": "Tractor on Dirt Road under Trees",
+      "author": "Muhammad Usman Khan (https://www.pexels.com/@muhammad-usman-khan-520127174/)",
+      "notes": "Portrait 4480x6720, Canon EOS R 85 mm, 28 Dec 2022. Page read 2026-12-13: no AI label; page text mentions no driver, plate or logo. RISK: an 85 mm shot may show the tractor driver's face or a brand name on the tractor. Check at the contact sheet; if a face or brand is readable, crop to the dirt track or replace the photo before rendering."
+    }
+  },
+  "shots": [
+    {
+      "asset": "tractor",
+      "duration": 3.5,
+      "crop": [0, 0, 1, 1],
+      "push_in": 0.05,
+      "caption_style": "outline",
+      "captions": [
+        {"text": "Il vient de ta droite. Tu cèdes ?", "at": 0.0, "until": 2.0},
+        {"text": "Pas toujours.", "at": 2.0}
+      ]
+    },
+    {
+      "asset": "tractor",
+      "duration": 3.6,
+      "crop": [0.05, 0.1, 0.95, 0.95],
+      "push_in": 0.03,
+      "caption_style": "outline",
+      "captions": [
+        {"text": "Il sort d'un chemin de terre ?", "at": 0.0, "until": 1.8},
+        {"text": "C'est lui qui te laisse passer.", "at": 1.8}
+      ]
+    },
+    {
+      "asset": "tractor",
+      "duration": 2.4,
+      "crop": [0.1, 0.15, 0.9, 0.95],
+      "push_in": 0.02,
+      "caption_style": "outline",
+      "captions": [{"text": "Code de la route, art. 12.3.1 b)", "at": 0.0}]
+    },
+    {
+      "asset": "tractor",
+      "duration": 3.6,
+      "crop": [0.0, 0.0, 0.85, 0.85],
+      "push_in": 0.03,
+      "caption_style": "outline",
+      "captions": [
+        {"text": "Tu roules déjà dans le rond-point ?", "at": 0.0, "until": 1.8},
+        {"text": "Celui qui veut entrer t'attend.", "at": 1.8}
+      ]
+    },
+    {
+      "asset": "tractor",
+      "duration": 2.4,
+      "crop": [0.1, 0.1, 0.95, 0.95],
+      "push_in": 0.02,
+      "caption_style": "outline",
+      "captions": [{"text": "Code de la route, art. 12.3.1", "at": 0.0}]
+    },
+    {
+      "asset": "tractor",
+      "duration": 2.6,
+      "crop": [0, 0, 1, 1],
+      "push_in": 0.02,
+      "caption_style": "outline",
+      "captions": [{"text": "Sans panneau ni exception : priorité de droite.", "at": 0.0}]
+    }
+  ],
+  "end_card": {
+    "app_name": "Angle Mort",
+    "store_line": "Bientôt sur l'App Store. 12,99 €, une seule fois. Pas d'abonnement.",
+    "duration": 3.0
+  },
+  "sound": {
+    "source": "pixabay",
+    "url": "https://cdn.pixabay.com/download/audio/2024/05/31/audio_dfcc64f061.mp3?filename=andrewfai-vocal-mmms-213611.mp3",
+    "page_url": "https://pixabay.com/music/vocal-vocal-mmms-213611/",
+    "licence_url": "https://pixabay.com/service/license-summary/",
+    "title": "Vocal Mmms",
+    "author": "andrewfai",
+    "start": 150.0,
+    "notes": "Same vetted file as the MishMish renders. 150 s + 21.1 s inside 3:37. Not listened to in this session."
+  },
+  "post_caption": "Il vient de ta droite, alors tu lui cèdes le passage ? Sur les forums de candidats, la question revient. La réponse : pas toujours.\n\nIl sort d'un chemin de terre ou d'un sentier ? La priorité de droite ne joue pas pour lui. C'est lui qui te laisse passer (Code de la route, art. 12.3.1 b).\nTu roules déjà dans un rond-point ? Tu ne cèdes pas à celui qui vient de ta droite pour y entrer (art. 12.3.1).\nSans panneau, sans marquage et sans exception : priorité de droite.\n\nAngle Mort arrive bientôt sur l'App Store. 12,99 €, une seule fois. Pas d'abonnement.\n\n#permistheorique #codedelaroute #prioritededroite #permisB #belgique #wallonie",
+  "_tracking": {
+    "post_id": "am-fr-m-001",
+    "ct": "tiktok-am-fr-m-001",
+    "strategy": "S-c16-mistakes",
+    "strategy_tags": {"hook": "learner-question", "format": "text-over-footage", "language": "fr-BE", "trap": "priorite-de-droite-exceptions", "source": "forum jeuxvideo.com Belgique 2020"},
+    "account": {"tiktok": "tiktok:@anglemort.be (to be created by Karim)", "instagram": "instagram:@anglemort.be (to be created by Karim)"},
+    "slot": "warm-up day 10 (D+9), 17:30 UTC TikTok, 18:00 UTC Instagram Reel (trial reel)",
+    "ai_media": false
+  },
+  "_hooks": [
+    "H1 (used): Il vient de ta droite. Tu cèdes ? / Pas toujours.",
+    "H2: Priorité de droite : le piège du tracteur.",
+    "H3: Ce tracteur vient de ta droite. Et alors ?"
+  ]
+}

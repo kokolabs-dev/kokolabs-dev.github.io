@@ -1,0 +1,118 @@
+{
+  "schema": 3,
+  "kind": "video",
+  "app": "anglemort",
+  "id": "am-fr-q-001-priorite-droite",
+  "lang": "fr-BE",
+  "format": "S-c16-quiz photo-quiz video",
+  "notes": "Bank item c16-fr-001 (questions-fr-BE.v1.json, bank c16-fr-BE-v1), legal_ref art. 12.3.1 Code de la route (AR 1975), https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu#o8jnpzpdda. Answer order = bank order, correct index 1 = B. Answer texts shortened to fit 8 words, meaning kept (C: 'Je passe si je suis arrivé au carrefour avant elle.'). One photo, several crops (one visual idea). Commit as content/anglemort/am-fr-q-001-priorite-droite/storyboard3.json (render3.py only reads storyboard3.json). Review: no readable street signs or plates in the Pexels frame; if a sign is readable, tighten the crop.",
+  "assets": {
+    "crossroads": {
+      "type": "image",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/25037492/pexels-photo-25037492.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "page_url": "https://www.pexels.com/photo/brick-building-by-the-street-25037492/",
+      "licence_url": "https://www.pexels.com/license/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "title": "Brick Building by the Street (quiet city intersection, old brick buildings, cloudy day)",
+      "author": "Joaquin Carfagna (https://www.pexels.com/@joaquin-carfagna-3131171/)",
+      "notes": "Portrait 4427x7870. Page read 2026-12-13: no AI label, no people/plates/logos mentioned in title or alt text. Not looked at by eye in this session."
+    }
+  },
+  "shots": [
+    {
+      "asset": "crossroads",
+      "duration": 4.0,
+      "crop": [0, 0, 1, 1],
+      "push_in": 0.04,
+      "caption_style": "outline",
+      "captions": [
+        {"text": "Pas de panneau. Camionnette à ta droite.", "at": 0.0, "until": 2.0},
+        {"text": "Ta rue est plus large. Qui passe ?", "at": 2.0, "until": 4.0}
+      ]
+    },
+    {
+      "asset": "crossroads",
+      "duration": 2.4,
+      "crop": [0.0, 0.1, 0.8, 0.9],
+      "push_in": 0.02,
+      "caption_style": "outline",
+      "captions": [{"text": "A. Je passe, ma rue est plus large.", "at": 0.0}]
+    },
+    {
+      "asset": "crossroads",
+      "duration": 2.4,
+      "crop": [0.1, 0.1, 0.9, 0.9],
+      "push_in": 0.02,
+      "caption_style": "outline",
+      "captions": [{"text": "B. Je la laisse passer.", "at": 0.0}]
+    },
+    {
+      "asset": "crossroads",
+      "duration": 2.4,
+      "crop": [0.2, 0.1, 1.0, 0.9],
+      "push_in": 0.02,
+      "caption_style": "outline",
+      "captions": [{"text": "C. Je passe si j'arrive avant elle.", "at": 0.0}]
+    },
+    {
+      "asset": "crossroads",
+      "duration": 2.0,
+      "crop": [0, 0, 1, 1],
+      "push_in": 0.0,
+      "caption_style": "outline",
+      "captions": [{"text": "Tu réponds quoi ? 3 secondes.", "at": 0.0}]
+    },
+    {
+      "asset": "crossroads",
+      "duration": 6.0,
+      "crop": [0.05, 0.15, 0.95, 0.95],
+      "push_in": 0.03,
+      "caption_style": "outline",
+      "captions": [
+        {"text": "Réponse B : tu la laisses passer.", "at": 0.0, "until": 2.0},
+        {"text": "Sans panneau ni marquage : priorité de droite.", "at": 2.0, "until": 4.2},
+        {"text": "Code de la route, art. 12.3.1", "at": 4.2, "until": 6.0}
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "Angle Mort",
+    "store_line": "Bientôt sur l'App Store. 12,99 €, une seule fois. Pas d'abonnement.",
+    "duration": 3.0
+  },
+  "sound": {
+    "source": "pixabay",
+    "url": "https://cdn.pixabay.com/download/audio/2024/05/31/audio_dfcc64f061.mp3?filename=andrewfai-vocal-mmms-213611.mp3",
+    "page_url": "https://pixabay.com/music/vocal-vocal-mmms-213611/",
+    "licence_url": "https://pixabay.com/service/license-summary/",
+    "title": "Vocal Mmms",
+    "author": "andrewfai",
+    "start": 20.0,
+    "notes": "Same Pixabay file already used and rendered for MishMish r9-r12 (no AI label per those storyboards; track 3:37). Start 20 s + 22.2 s clip stays inside the track. Not listened to in this session; swap for a calmer non-AI Pixabay track if the review finds it off-brand. Pixabay 'Lofi Study Session' (568160) was rejected: page marked 'AI generated'."
+  },
+  "post_caption": "Pas de panneau, pas de marquage. Une camionnette arrive à ta droite, ta rue est plus large. Tu fais quoi ?\n\nRéponse B : tu la laisses passer. Sans panneau ni marquage, c'est la priorité de droite. La largeur de la rue et qui arrive en premier ne changent rien (Code de la route, art. 12.3.1).\n\nQuestion écrite par nous à partir du Code de la route. Ce n'est pas une question de l'examen.\nAngle Mort arrive bientôt sur l'App Store. 12,99 €, une seule fois. Pas d'abonnement.\n\n#permistheorique #codedelaroute #permisB #belgique #bruxelles #wallonie",
+  "_tracking": {
+    "post_id": "am-fr-q-001",
+    "ct": "tiktok-am-fr-q-001",
+    "strategy": "S-c16-quiz",
+    "strategy_tags": {"hook": "situation-question", "format": "photo-quiz-video", "language": "fr-BE", "bank_item": "c16-fr-001", "serious_fault": false},
+    "account": {"tiktok": "tiktok:@anglemort.be (to be created by Karim)", "instagram": "instagram:@anglemort.be (to be created by Karim)"},
+    "slot": "warm-up day 9 (D+8), 17:30 UTC TikTok, 18:00 UTC Instagram Reel (trial reel)",
+    "ai_media": false
+  },
+  "_hooks": [
+    "H1 (used): Pas de panneau. Camionnette à ta droite. / Ta rue est plus large. Qui passe ?",
+    "H2: Ta rue est plus large. Ça change quoi ?",
+    "H3: Carrefour sans panneau. Tu passes ou pas ?"
+  ],
+  "_carousel_plan": {
+    "why": "Brief asks for a 3-slide TikTok photo carousel. render3.py only accepts 2 or 10 slides and needs a real app screen on the last slide, which the brief forbids before real captures exist. This plan is kept for when the renderer has a pre-launch quiz variant (see proposed task ops:render3-quiz-carousel-variant).",
+    "slides": [
+      {"text": "Camionnette à droite. Ta rue est plus large.", "sub": "Pas de panneau, pas de marquage. Qui passe ?"},
+      {"text": "A, B ou C ?", "sub": "A. Je passe, ma rue est plus large. B. Je la laisse passer. C. Je passe si j'arrive avant."},
+      {"text": "B : tu la laisses passer.", "sub": "Sans panneau ni marquage : priorité de droite. Code de la route, art. 12.3.1"},
+      {"text": "Angle Mort", "sub": "Bientôt sur l'App Store. 12,99 €, une seule fois. Pas d'abonnement."}
+    ]
+  }
+}

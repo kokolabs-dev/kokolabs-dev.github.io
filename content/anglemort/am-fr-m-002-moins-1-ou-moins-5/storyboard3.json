@@ -1,0 +1,111 @@
+{
+  "schema": 3,
+  "kind": "video",
+  "app": "anglemort",
+  "id": "am-fr-m-002-moins-1-ou-moins-5",
+  "lang": "fr-BE",
+  "format": "S-c16-mistakes text-over-footage",
+  "notes": "Trap in learners' words: expat.com Belgium forum, thread 881880 « Preparing for the driving license exams in Belgium », user rajpnr (~2019-2020): « you will never know if the questions is of -5 or -1 during the exam. » and WenDasnois (~Oct 2026): « Watch serious mistakes (−5). » (page read 2026-12-13). The hook renders the first one in French, in the learner's voice, without claiming it is an official rule. Rules: be.brussels (serious = 3rd/4th degree, -5, speeding questions); red light art. 61.1, 1° + AR 2005 art. 3, 36° (bank c16-fr-027); no entry C1 art. 68 + AR 2005 art. 3, 39° (bank c16-fr-029). Commit as storyboard3.json.",
+  "assets": {
+    "fogred": {
+      "type": "image",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/10711773/pexels-photo-10711773.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "page_url": "https://www.pexels.com/photo/photo-of-a-traffic-light-10711773/",
+      "licence_url": "https://www.pexels.com/license/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "title": "Photo of a Traffic Light (red light in a foggy night)",
+      "author": "Yusuf Eser (https://www.pexels.com/@yusufensareser/)",
+      "notes": "Portrait 3744x5616. Page read 2026-12-13: no AI label; only the red light is described. Not looked at by eye in this session."
+    }
+  },
+  "shots": [
+    {
+      "asset": "fogred",
+      "duration": 3.8,
+      "crop": [0, 0, 1, 1],
+      "push_in": 0.05,
+      "caption_style": "outline",
+      "captions": [
+        {"text": "Tu sais jamais si c'est −1 ou −5.", "at": 0.0, "until": 2.0},
+        {"text": "Alors repère celles qui coûtent 5.", "at": 2.0}
+      ]
+    },
+    {
+      "asset": "fogred",
+      "duration": 2.8,
+      "crop": [0.05, 0.05, 0.95, 0.9],
+      "push_in": 0.03,
+      "caption_style": "outline",
+      "captions": [{"text": "Infraction du 3e ou 4e degré : −5.", "at": 0.0}]
+    },
+    {
+      "asset": "fogred",
+      "duration": 2.6,
+      "crop": [0.1, 0.05, 0.9, 0.85],
+      "push_in": 0.03,
+      "caption_style": "outline",
+      "captions": [{"text": "Vitesse maximale dépassée : −5 aussi.", "at": 0.0}]
+    },
+    {
+      "asset": "fogred",
+      "duration": 3.6,
+      "crop": [0.15, 0.1, 0.85, 0.85],
+      "push_in": 0.04,
+      "caption_style": "outline",
+      "captions": [
+        {"text": "Feu rouge à 3 h, carrefour vide ?", "at": 0.0, "until": 1.8},
+        {"text": "Tu attends. Art. 61.1, 1°", "at": 1.8}
+      ]
+    },
+    {
+      "asset": "fogred",
+      "duration": 3.6,
+      "crop": [0.1, 0.05, 0.9, 0.85],
+      "push_in": 0.03,
+      "caption_style": "outline",
+      "captions": [
+        {"text": "Sens interdit, mais le GPS insiste ?", "at": 0.0, "until": 1.8},
+        {"text": "Tu n'entres pas. Art. 68, C1", "at": 1.8}
+      ]
+    },
+    {
+      "asset": "fogred",
+      "duration": 2.6,
+      "crop": [0, 0, 1, 1],
+      "push_in": 0.02,
+      "caption_style": "outline",
+      "captions": [{"text": "Deux comme ça, et c'est raté.", "at": 0.0}]
+    }
+  ],
+  "end_card": {
+    "app_name": "Angle Mort",
+    "store_line": "Bientôt sur l'App Store. 12,99 €, une seule fois. Pas d'abonnement.",
+    "duration": 3.0
+  },
+  "sound": {
+    "source": "pixabay",
+    "url": "https://cdn.pixabay.com/download/audio/2024/05/31/audio_dfcc64f061.mp3?filename=andrewfai-vocal-mmms-213611.mp3",
+    "page_url": "https://pixabay.com/music/vocal-vocal-mmms-213611/",
+    "licence_url": "https://pixabay.com/service/license-summary/",
+    "title": "Vocal Mmms",
+    "author": "andrewfai",
+    "start": 30.0,
+    "notes": "Same vetted file as the MishMish renders. 30 s + 22 s inside 3:37. Not listened to in this session."
+  },
+  "post_caption": "« Tu sais jamais si une question vaut −1 ou −5. » C'est ce qu'écrit un candidat sur un forum d'expats en Belgique (traduit de l'anglais). Alors autant savoir lesquelles coûtent 5.\n\nUne infraction grave, c'est une infraction du 3e ou du 4e degré : une erreur dessus coûte 5 points. Les questions sur la vitesse maximale aussi (be.brussels).\nFeu rouge à 3 h du matin, carrefour vide : tu attends le vert (Code de la route, art. 61.1, 1° ; 3e degré, AR du 30/09/2005, art. 3, 36°).\nSens interdit (C1), même si le GPS dit d'y aller : tu n'entres pas (art. 68 ; 3e degré, AR 2005, art. 3, 39°).\nDeux erreurs de ce genre, et c'est raté.\n\nAngle Mort arrive bientôt sur l'App Store. 12,99 €, une seule fois. Pas d'abonnement.\n\n#permistheorique #fautegrave #codedelaroute #permisB #belgique #bruxelles",
+  "_tracking": {
+    "post_id": "am-fr-m-002",
+    "ct": "tiktok-am-fr-m-002",
+    "strategy": "S-c16-mistakes",
+    "strategy_tags": {"hook": "learner-quote", "format": "text-over-footage", "language": "fr-BE", "trap": "serious-faults-hidden-value", "source": "expat.com Belgium forum"},
+    "account": {"tiktok": "tiktok:@anglemort.be (to be created by Karim)", "instagram": "instagram:@anglemort.be (to be created by Karim)"},
+    "slot": "warm-up day 13 (D+12), 17:30 UTC TikTok, 18:00 UTC Instagram Reel (trial reel)",
+    "ai_media": false
+  },
+  "_hooks": [
+    "H1 (used): Tu sais jamais si c'est −1 ou −5. / Alors repère celles qui coûtent 5.",
+    "H2: Feu rouge à 3 h. Personne. Tu passes ?",
+    "H3: Ces erreurs-là coûtent 5 points, pas 1."
+  ]
+}

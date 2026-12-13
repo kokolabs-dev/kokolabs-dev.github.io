@@ -1,0 +1,50 @@
+{
+  "id": "cs-en-r3-ba-001",
+  "status": "written 13 Dec 2026 (ext:cs:post-pack-en-app4-car-ba-day730-requeue:2026-12-13); slides rendered 2026-12-13T10:23:09Z (storyboard sha256 16c404a9208c255cabcadf36abdc138635f03ba036353773055c6bae2de0eea1), picture review PASS (prop:cs:review-render-en-app4-fix-r2:2026-12-13); no ChatGPT score yet. Caption = storyboard post_caption verbatim (hashtags split out).",
+  "strategy_tag": "cs-en-s02",
+  "strategy_tags": {"hook": "before-after number (day 1 vs the counter)", "format": "F2 2-slide photo carousel (TikTok Photo Mode)", "language": "en-US", "mode": "story+demo", "compare_with": "cs-en-s06 (cs-en-r3-day730-001, same before/after idea as video, 20 Dec)"},
+  "ai_media": false,
+  "slot": {
+    "proposed_by": "coordinator (ext:cs:post-pack-en-app4-car-ba-day730-requeue:2026-12-13)",
+    "date": "2026-12-16",
+    "status": "PROPOSAL: no known collision. Check the scheduler before queuing. publish_media takes at most 12 items; 2 slides fit one task."
+  },
+  "posts": [
+    {
+      "channel": "tiktok",
+      "account": "@cleanstreak.app4",
+      "type": "photo carousel (2 slides, no AI media, so no AI label is needed)",
+      "scheduled_for": "2026-12-16T18:00:00Z",
+      "local_time": "Wed 16 Dec 19:00 Brussels / 13:00 New York",
+      "media": [
+        "https://kokolabs-dev.github.io/media/cleanstreak/cs-en-r3-ba-001/slide-01.jpg",
+        "https://kokolabs-dev.github.io/media/cleanstreak/cs-en-r3-ba-001/slide-02.jpg"
+      ],
+      "title": "Day 1 vs the counter",
+      "cover_index": 0,
+      "auto_add_music": false,
+      "tracking_link": "https://apps.apple.com/us/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-en-r3-ba-001&mt=8",
+      "disclosure": "TikTok brand_organic (commercial content on)",
+      "ai_label": false,
+      "external_id": "cs-en-r3-ba-001-tiktok"
+    }
+  ],
+  "instagram": "not posted: carousels get 1-7 views on Instagram (content-posted-2026-12-11 rule 4) and render3 slides are 9:16 while Instagram carousels crop to 4:5 (same rule as cs-en-r3-money-001)",
+  "youtube_shorts": "none: CleanStreak has no YouTube channel",
+  "caption": "Day 1 can mean counting the hours, and every hour can feel like a day.\nWhat day are you on? Drop the number in the comments.\n\nCleanStreak counts the time since you stopped and marks your milestones. The second photo is an example screen with demo data from the App Store page.\nSubscription required (App Store), renews automatically unless canceled. Not medical treatment.",
+  "hashtags": ["#quitsmoking", "#stopsmoking", "#day1", "#quitsmokingjourney"],
+  "_tracking": {
+    "account": "tiktok:@cleanstreak.app4",
+    "tiktok": "https://apps.apple.com/us/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-en-r3-ba-001&mt=8",
+    "ai_media": false,
+    "note": "ct is only counted once the provider token pt is appended (missing since 9 Dec)."
+  },
+  "success_measure": "TikTok at 48 h and 7 days: views vs the CS TikTok median (~70), completion vs ba-015 (9.0 %, the Arabic 2-slide original), follows per 100 views, comments with a day number.",
+  "readout": "Compare with day730 (cs-en-s06, same idea as video, 20 Dec). Photo mode wins on completion or follows: put the next before/after numbers in photo mode. Under the floor (~70 views): do not repost; test the day-1 hook as a video first.",
+  "gates_before_posting": [
+    "contact sheet PASS (both slides, prop:cs:review-render-en-app4-fix-r2:2026-12-13)",
+    "ChatGPT pre-posting score >= 8/10 (CHATGPT_REQUEST.md Q1)",
+    "site URLs return HTTP 200 (404 on 13 Dec: slides not yet on operator/pages)",
+    "caption has no 'free', no trial wording, no breathing-feature claim (checked 13 Dec against the US lookup)"
+  ]
+}

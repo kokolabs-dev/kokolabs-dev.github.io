@@ -1,0 +1,53 @@
+{
+  "id": "cs-en-r3-car-001",
+  "status": "written 13 Dec 2026 (ext:cs:post-pack-en-app4-car-ba-day730-requeue:2026-12-13); render 2026-12-13T10:23:11Z (storyboard sha256 bb2b1ff9b843c51e92e7e29a57d41e0f7246f5171c76ec53d7ca1672970579a3, fix r3) picture review PASS 13 Dec 12:28Z; no ChatGPT score yet. Caption = storyboard post_caption minus one sentence: the live US listing (lookup 13 Dec 2026, v3.0.8) never mentions breathing, so 'and has short breathing exercises' became 'and what helped' (listing: 'Log urges and their intensity so you can reflect on difficult moments and what helped'). The storyboard and media json keep the old post_caption; this file is the posting source.",
+  "strategy_tag": "cs-en-s01",
+  "strategy_tags": {"hook": "struggle-moment question (just parked after work)", "trigger": "after-work car", "format": "F5-en video (render3)", "language": "en-US", "mode": "story+demo"},
+  "ai_media": false,
+  "slot": {
+    "proposed_by": "coordinator (ext:cs:post-pack-en-app4-car-ba-day730-requeue:2026-12-13): first post of @cleanstreak.app4",
+    "date": "2026-12-15",
+    "status": "PROPOSAL: no known collision (ba-001 16 Dec, coffee 17, text 18, money 19, day730 20). Check the scheduler before queuing."
+  },
+  "posts": [
+    {
+      "channel": "tiktok",
+      "account": "@cleanstreak.app4",
+      "scheduled_for": "2026-12-15T18:00:00Z",
+      "local_time": "Tue 15 Dec 19:00 Brussels / 13:00 New York",
+      "media": "https://kokolabs-dev.github.io/media/cleanstreak/cs-en-r3-car-001.mp4",
+      "tracking_link": "https://apps.apple.com/us/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-en-r3-car-001&mt=8",
+      "disclosure": "TikTok brand_organic (commercial content on)",
+      "ai_label": false,
+      "external_id": "cs-en-r3-car-001-tiktok"
+    },
+    {
+      "channel": "instagram_reels",
+      "account": "@cleanstreak.app4 (Instagram handle as given in the task brief; not on record in data/: coordinator confirms the connected account)",
+      "scheduled_for": "2026-12-15T18:30:00Z",
+      "local_time": "Tue 15 Dec 19:30 Brussels",
+      "media": "https://kokolabs-dev.github.io/media/cleanstreak/cs-en-r3-car-001.mp4",
+      "tracking_link": "https://apps.apple.com/us/app/id6759622418?pt=<PT_TOKEN>&ct=instagram-cs-en-r3-car-001&mt=8",
+      "ai_label": false,
+      "external_id": "cs-en-r3-car-001-instagram"
+    }
+  ],
+  "youtube_shorts": "skip: no CleanStreak channel on record",
+  "caption": "Just parked after work and the craving hits.\nBefore you light up or drive off, try box breathing: in for 4, hold for 4, out for 4, hold for 4. Then remember why you stopped.\n\nWhen does the craving hit you hardest? Tell us in the comments.\n\nCleanStreak counts your streak and lets you log urges and what helped. The app screen in this video shows demo data.\nSubscription required (App Store), renews automatically unless canceled. Not medical treatment.",
+  "hashtags": ["#quitsmoking", "#stopsmoking", "#cravings", "#boxbreathing"],
+  "_tracking": {
+    "account": "tiktok:@cleanstreak.app4",
+    "tiktok": "https://apps.apple.com/us/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-en-r3-car-001&mt=8",
+    "instagram": "https://apps.apple.com/us/app/id6759622418?pt=<PT_TOKEN>&ct=instagram-cs-en-r3-car-001&mt=8",
+    "ai_media": false,
+    "note": "ct is only counted once the provider token pt is appended (missing since 9 Dec)."
+  },
+  "success_measure": "TikTok at 48 h and 7 days, Instagram at 24 h, against the CleanStreak TikTok median (~70 views, content-posted-2026-12-11): avg watch >= 4 s, completion >= 10 %, IG skip < 40 %, >= 1 follow or profile visit per 100 views, comments naming a moment.",
+  "readout": "First post on a new account, so the bar is the CS median. Above it: keep the struggle-moment question opener for the next POV piece and compare with day730 (20 Dec). Under the floor (~70 TT views, IG skip > 75 %): do not repost; the next car piece needs more varied frames (shots 1, 3 and 4 show nearly the same thumb on the wheel).",
+  "gates_before_posting": [
+    "contact sheet PASS (all 6 cells, prop:cs:review-render-en-app4-car-001-provenance:2026-12-13)",
+    "ChatGPT pre-posting score >= 8/10 (CHATGPT_REQUEST.md Q1)",
+    "site URL returns HTTP 200 (404 on 13 Dec: media not yet on operator/pages)",
+    "caption has no 'free', no trial wording, no breathing-feature claim (checked 13 Dec against the US lookup)"
+  ]
+}

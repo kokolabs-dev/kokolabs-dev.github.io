@@ -6,7 +6,7 @@
   "lang": "ar-SA",
   "format": "F1",
   "arabic_font": "sans",
-  "notes": "Written 13 Dec 2026 (cs:marketing:2026-12-13-h12). New trigger not used before on @cleanstreak8: an in-person social invite (friends at the istiraha, everyone smokes there). Situation + unresolved decision in second 1 (lesson of 014-m1 and 026-m2), real app screen by 3.0 s, comment question at the end. App crops and band styles copied from cs-ar-r4-f1-decision-001 (counter 2-line band, workbook 2-line band = 024 PASS). city_night (Pixabay 3134) has only been rendered as stills (frames 2/5/8/11/14 s passed); here it runs as video in windows that contain those frames. Sound is a placeholder; the coordinator publishes an -m1 remix. Not rendered, not reviewed.",
+  "notes": "Written 13 Dec 2026 (cs:marketing:2026-12-13-h12). New trigger not used before on @cleanstreak8: an in-person social invite (friends at the istiraha, everyone smokes there). Situation + unresolved decision in second 1 (lesson of 014-m1 and 026-m2), real app screen by 3.0 s, comment question at the end. App crops and band styles copied from cs-ar-r4-f1-decision-001 (counter 2-line band, workbook 2-line band = 024 PASS). city_night (Pixabay 3134) has only been rendered as stills (frames 2/5/8/11/14 s passed); here it runs as video in windows that contain those frames. Sound is a placeholder; the coordinator publishes an -m1 remix. Review 14 Dec (prop:cs:review:content-r5-contact-sheets:2026-12-14) of render 2026-12-13T11:26:40Z: counter and workbook FAIL because both band captions wrapped to 3 lines at 92 px ('إذا رحت، خذ عدّادك / معك / بيانات تجريبية' and 'وإذا ضاقت، افتح / تمرين اليوم / بيانات تجريبية'; gate = 2-line band). With 3 lines the workbook band also sat over the screen heading 'تمارين اليوم', which showed through the 88 % band beside the caption. Fix: line 1 shortened to fit one line (<= 18 glyphs, the length that rendered on one line here): 'إذا رحت، خذ عدّادك' (rendered alone on line 1 before) and 'وإذا ضاقت، تنفّس' (the screen shows breathing exercises). Rewritten, not yet re-rendered.",
   "_strategy": {
     "id": "cs-s27",
     "hook_type": "social trigger in person (istiraha invite) + unresolved decision in second 1, payoff by 3.0 s",
@@ -91,7 +91,7 @@
       "push_in": 0.03,
       "caption_style": "band",
       "captions": [
-        { "text": "إذا رحت، خذ عدّادك معك\nبيانات تجريبية", "at": 0.0, "until": 2.4 }
+        { "text": "إذا رحت، خذ عدّادك\nبيانات تجريبية", "at": 0.0, "until": 2.4 }
       ]
     },
     {
@@ -101,7 +101,7 @@
       "push_in": 0.03,
       "caption_style": "band",
       "captions": [
-        { "text": "وإذا ضاقت، افتح تمرين اليوم\nبيانات تجريبية", "at": 0.0, "until": 2.4 }
+        { "text": "وإذا ضاقت، تنفّس\nبيانات تجريبية", "at": 0.0, "until": 2.4 }
       ]
     },
     {
@@ -134,7 +134,7 @@
   "post_caption": "الشباب يقولون تعال الاستراحة، والكل هناك يدخّن.\nتروح ولا تعتذر؟\n\nإذا رحت، خلّ عدّادك قريب منك. CleanStreak يحسب لك الأيام من يوم وقفت، وفيه تمرين يومي لما تضيق عليك.\n\nالشاشات من صفحة التطبيق ببيانات تجريبية. يتطلّب اشتراكًا على آب ستور، وليس علاجًا طبيًا.\n\nوأنت، وش تسوي؟ اكتبها بالتعليقات.\n\n#ترك_التدخين #الإقلاع_عن_التدخين #بدون_دخان #السعودية",
   "_claims": [
     { "on_screen": "الشباب يقولون تعال الاستراحة / والكل هناك يدخّن / تروح ولا تعتذر؟", "basis": "A question about the viewer's situation; no app claim, no outcome promised." },
-    { "on_screen": "إذا رحت، خذ عدّادك معك", "basis": "Live 3.0.8 ar-SA description: tracks time since quitting (screenshot 01, demo data)." },
-    { "on_screen": "وإذا ضاقت، افتح تمرين اليوم", "basis": "Live 3.0.8 ar-SA description: daily exercises (screenshot 07); covered by the subscription line." }
+    { "on_screen": "إذا رحت، خذ عدّادك", "basis": "Live 3.0.8 ar-SA description: tracks time since quitting (screenshot 01, demo data)." },
+    { "on_screen": "وإذا ضاقت، تنفّس", "basis": "Live 3.0.8 ar-SA description: daily exercises; screenshot 07 shows the breathing exercises (التنفس المربع، تنفس 4-7-8، التنفس البطني) under the caption; covered by the subscription line." }
   ]
 }

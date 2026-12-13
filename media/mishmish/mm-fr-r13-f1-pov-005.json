@@ -5,10 +5,10 @@
   "lang": "fr",
   "format": "F1 POV screen-only",
   "storyboard": "content/mishmish/mm-fr-r13-f1-pov-005/storyboard3.json",
-  "storyboard_sha256": "d74cbceb72bad5beaff33964bba56ae07ee45da4710809a65c574da528ca29b8",
+  "storyboard_sha256": "45644472f83b16599f40e757f282f4b027966a4c0ada362fdacd5fb60831f48f",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-13T09:51:53Z",
+  "rendered_at_utc": "2026-12-13T11:36:44Z",
   "rendered_from_branch": "operator/content-render-fr-r13w2-2026-12-13",
   "assets": [
     {
@@ -21,7 +21,7 @@
       "page_url": "https://apps.apple.com/fr/app/id6788795610",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "a28d965c103a7b6bde1c24b817227c043e1c22bf95c4ae5cea36c4646f21016b",
+      "sha256": "ec80f09282bcca2d96135eeb58c2a960ac23086773265917869e4a0222fe2c9e",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -36,7 +36,7 @@
       "page_url": "https://apps.apple.com/fr/app/id6788795610",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "816f266955f3eefa42dcc116e1c722208ef48cab389b87936640f4206d12c68e",
+      "sha256": "3ed5742a19a47c042976809ee33c61cce3a7dd16682bb5a47b994955cd67a0c6",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -75,7 +75,7 @@
     "duration_s": 10.4,
     "video_codec": "h264",
     "audio_codec": "aac",
-    "size_bytes": 1904341,
+    "size_bytes": 1871468,
     "crf": 20,
     "integrated_lufs": -13.8
   },
@@ -136,12 +136,12 @@
       "duration_s": 2.0,
       "start_s": 0.0,
       "crop": [
-        0.215,
-        0.46,
-        0.795,
-        0.94
+        0.247,
+        0.45,
+        0.791,
+        0.8965
       ],
-      "push_in": 0.06,
+      "push_in": 0.03,
       "caption_style": "band",
       "band": "solid",
       "captions": [
@@ -164,12 +164,12 @@
       "duration_s": 2.2,
       "start_s": 0.0,
       "crop": [
-        0.215,
-        0.46,
-        0.795,
-        0.94
+        0.247,
+        0.45,
+        0.791,
+        0.8965
       ],
-      "push_in": 0.09,
+      "push_in": 0.03,
       "caption_style": "band",
       "band": "solid",
       "captions": [

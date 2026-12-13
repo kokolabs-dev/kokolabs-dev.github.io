@@ -3,9 +3,9 @@
   "id": "mm-fr-006",
   "lang": "fr",
   "storyboard": "content/mishmish/mm-fr-006/storyboard.json",
-  "storyboard_sha256": "29ea564f5635f9d1b547607cef05eb54909a64a957f0bfed603416ed7e721cac",
+  "storyboard_sha256": "8c8f4ea827ec65f8cadb969f6f0491a85f7fa47fa3321bb6679adc1c2f31e0dd",
   "renderer_version": "2",
-  "rendered_at_utc": "2026-12-13T09:48:48Z",
+  "rendered_at_utc": "2026-12-13T11:35:19Z",
   "rendered_from_branch": "operator/content-render-fr-r13w2-2026-12-13",
   "font": "NotoSans-Bold.ttf",
   "output": {
@@ -14,9 +14,9 @@
     "fps": 30,
     "duration_s": 14.0,
     "video_codec": "h264",
-    "size_bytes": 672137,
+    "size_bytes": 638098,
     "crf": 21,
-    "poster_bytes": 92920
+    "poster_bytes": 71714
   },
   "transition": "cut",
   "contact_sheet": "mishmish-mm-fr-006.contact.png",
@@ -30,10 +30,10 @@
       "duration_s": 2.0,
       "text": "Rajab est là.\nRamadan approche.",
       "crop": [
-        0.06,
-        0.36,
-        0.94,
-        0.96
+        0.155,
+        0.508,
+        0.825,
+        0.648
       ],
       "caption_band": "top",
       "caption_px": 80,
@@ -51,9 +51,9 @@
       "duration_s": 2.4,
       "text": "Ajoute une pratique\npersonnelle",
       "crop": [
-        0.178,
+        0.155,
         0.508,
-        0.81,
+        0.825,
         0.648
       ],
       "caption_band": "bottom",
@@ -88,15 +88,15 @@
     {
       "source": {
         "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/c6/53/84c65376-e4e6-03d9-6f6e-128d7969345e/MM-baseline-fr-iphone-06-insights.png/1290x2796bb.jpg",
-        "sha256": "31a1185fae59c4c3ab79bc7a34ccd056eae1fbbdaf6f92a7162aea8249ab97da"
+        "sha256": "6cfb65609a9da763f3fc5174cb40260f494a21a210e29e10377760a3b72b5674"
       },
       "duration_s": 2.4,
       "text": "Note tes prières,\nvois ton historique",
       "crop": [
-        0.19,
+        0.214,
         0.505,
         0.8,
-        0.862
+        0.85
       ],
       "caption_band": "bottom",
       "caption_px": 88,

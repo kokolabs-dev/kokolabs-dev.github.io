@@ -3,9 +3,9 @@
   "id": "mm-fr-008",
   "lang": "fr",
   "storyboard": "content/mishmish/mm-fr-008/storyboard.json",
-  "storyboard_sha256": "3a859f77437301a61bf644ddb9c71b6e65c52f007fac0a6dea616620ffbae8ad",
+  "storyboard_sha256": "0a5b72f1320d7920a36cb21f7323d305ce14cc85666c3afb491fba47b1d375cf",
   "renderer_version": "2",
-  "rendered_at_utc": "2026-12-13T09:49:08Z",
+  "rendered_at_utc": "2026-12-13T11:35:39Z",
   "rendered_from_branch": "operator/content-render-fr-r13w2-2026-12-13",
   "font": "NotoSans-Bold.ttf",
   "output": {
@@ -14,9 +14,9 @@
     "fps": 30,
     "duration_s": 13.8,
     "video_codec": "h264",
-    "size_bytes": 681730,
+    "size_bytes": 667379,
     "crf": 21,
-    "poster_bytes": 80537
+    "poster_bytes": 69889
   },
   "transition": "cut",
   "contact_sheet": "mishmish-mm-fr-008.contact.png",
@@ -30,10 +30,10 @@
       "duration_s": 2.0,
       "text": "Tu rates l'heure\nde la prière ?",
       "crop": [
-        0.06,
-        0.36,
-        0.94,
-        0.96
+        0.175,
+        0.369,
+        0.797,
+        0.867
       ],
       "caption_band": "bottom",
       "caption_px": 96,
@@ -51,10 +51,10 @@
       "duration_s": 2.4,
       "text": "Tes alertes à\nl'heure de la prière",
       "crop": [
-        0.195,
-        0.385,
+        0.175,
+        0.369,
         0.797,
-        0.85
+        0.867
       ],
       "caption_band": "bottom",
       "caption_px": 88,
@@ -72,10 +72,10 @@
       "duration_s": 2.2,
       "text": "Note tes\nprières",
       "crop": [
-        0.19,
+        0.214,
         0.505,
         0.8,
-        0.862
+        0.85
       ],
       "caption_band": "bottom",
       "caption_px": 96,
@@ -88,15 +88,15 @@
     {
       "source": {
         "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/c6/53/84c65376-e4e6-03d9-6f6e-128d7969345e/MM-baseline-fr-iphone-06-insights.png/1290x2796bb.jpg",
-        "sha256": "31a1185fae59c4c3ab79bc7a34ccd056eae1fbbdaf6f92a7162aea8249ab97da"
+        "sha256": "6cfb65609a9da763f3fc5174cb40260f494a21a210e29e10377760a3b72b5674"
       },
       "duration_s": 2.4,
       "text": "Ton calendrier et\nton historique",
       "crop": [
-        0.19,
+        0.214,
         0.505,
         0.8,
-        0.862
+        0.85
       ],
       "caption_band": "bottom",
       "caption_px": 96,
@@ -109,7 +109,7 @@
     {
       "source": {
         "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/8b/f4/5d8bf444-295d-03be-b09b-9e408a0e3757/MM-baseline-fr-iphone-03-companion-room.png/1290x2796bb.jpg",
-        "sha256": "a28d965c103a7b6bde1c24b817227c043e1c22bf95c4ae5cea36c4646f21016b"
+        "sha256": "ec80f09282bcca2d96135eeb58c2a960ac23086773265917869e4a0222fe2c9e"
       },
       "duration_s": 2.0,
       "text": "Avec un petit chat\nà tes côtés",

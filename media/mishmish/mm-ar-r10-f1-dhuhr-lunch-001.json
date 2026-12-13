@@ -5,11 +5,11 @@
   "lang": "ar",
   "format": "F1 POV screen-only",
   "storyboard": "content/mishmish/mm-ar-r10-f1-dhuhr-lunch-001/storyboard3.json",
-  "storyboard_sha256": "a0a36d3a0a708d4e8e316bdfe52e1674b36c3a89e75e7e569a39dcce7460f350",
+  "storyboard_sha256": "96a4a8f1f3448a94ae007040bf28557f6958f1a299c25775a2e16beba180a181",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-12T12:07:12Z",
-  "rendered_from_branch": "operator/content-render-ar-r10-h12-2026-12-12",
+  "rendered_at_utc": "2026-12-13T05:31:31Z",
+  "rendered_from_branch": "operator/content-render-fr-r13-2026-12-12",
   "assets": [
     {
       "name": "app_focus_ar",
@@ -21,7 +21,7 @@
       "page_url": "https://apps.apple.com/sa/app/id6788795610",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "a3c26c0c6467d75bd29a9c63e926c6b744e1140e51797b402273f6dfca908daa",
+      "sha256": "cf87cd0e82b53997f666cb4d53da4e818fae9669a7322a27a88e32e062565876",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -36,7 +36,7 @@
       "page_url": "https://apps.apple.com/sa/app/id6788795610",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "fceee642d2b64f37ed4cd1e84e2e50161847d5aa94f0ba0fb10e30a428581139",
+      "sha256": "337822d61961066fe50435146402435d3bc082cde56185f3cad734c83e7ca89c",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -57,7 +57,7 @@
       "duration_s": null
     }
   ],
-  "post_caption": "استراحة الغداء قصيرة، والظهر لا ينتظر.\nمشمش يذكّرك بوقت الصلاة، ويوقف التطبيقات التي تختارها على الأجهزة المدعومة، وتسجّل صلاتك بضغطة.\nبعض الميزات تتطلب اشتراك برو.\nأين تصلّي الظهر في العمل أو الدراسة؟ أخبرنا في التعليقات.",
+  "post_caption": "استراحة الغداء قصيرة، والظهر لا ينتظر.\nمشمش يذكّرك بوقت الصلاة، ويوقف التطبيقات التي تختارها على الأجهزة المدعومة، وتسجّل صلاتك بضغطة.\nمشمش Pro اشتراك يتجدد تلقائيًا.\nأين تصلّي الظهر في العمل أو الدراسة؟ أخبرنا في التعليقات.",
   "contact_sheet": "mishmish-mm-ar-r10-f1-dhuhr-lunch-001.contact.png",
   "_tracking": {
     "account": {
@@ -100,7 +100,7 @@
     "duration_s": 14.0,
     "video_codec": "h264",
     "audio_codec": "aac",
-    "size_bytes": 3278369,
+    "size_bytes": 3291614,
     "crf": 20,
     "integrated_lufs": -13.8
   },
@@ -273,7 +273,7 @@
   ],
   "end_card": {
     "app_name": "مشمش",
-    "store_line": "مشمش باشتراك برو على آب ستور وجوجل بلاي",
+    "store_line": "مشمش برو اشتراك يتجدد تلقائيًا.\nآب ستور وجوجل بلاي",
     "url_line": "",
     "duration": 2.2
   },

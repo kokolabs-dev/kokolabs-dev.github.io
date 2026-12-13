@@ -5,11 +5,11 @@
   "lang": "fr",
   "format": "F1 POV screen-only",
   "storyboard": "content/mishmish/mm-fr-r12-f1-pov-002/storyboard3.json",
-  "storyboard_sha256": "341a4686287550078525febf993f6d0ccd85315835136da1a44e0d3d897cdc34",
+  "storyboard_sha256": "121f6a0b9685ebf2823f7d36b0801ca93c5072a16f6ac5f3981c8d0958783c2c",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-12T16:52:01Z",
-  "rendered_from_branch": "operator/content-render-fr-r12-2026-12-12",
+  "rendered_at_utc": "2026-12-13T05:35:18Z",
+  "rendered_from_branch": "operator/content-render-fr-r13-2026-12-12",
   "assets": [
     {
       "name": "app_focus_fr",
@@ -57,7 +57,7 @@
       "duration_s": null
     }
   ],
-  "post_caption": "Paris, 16 décembre : Asr tombe à 14h38 et Maghrib à 16h54. Et toi, à cette heure-là, t’es encore en cours ou au boulot…\nAvec MishMish, tu reçois une alerte à l’heure de chaque adhan. À la pause, tu ouvres un écran calme pour prier et, sur les appareils compatibles, tu peux bloquer les applis de ton choix pendant la session. Tu appuies sur « J’ai prié » et ta prière s’ajoute à ton calendrier.\nDans l’appli, les horaires sont calculés pour ton lieu et la méthode de ton choix. Certaines mosquées suivent un autre calcul pour Asr (15h09 à Paris ce jour-là) : vérifie toujours l’horaire de ta mosquée.\nEt toi, en hiver, tu fais Asr où ? Au bureau, à la fac, dans une salle de prière ?\nMishMish Pro est un abonnement facultatif, sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
+  "post_caption": "Paris, 16 décembre : Asr tombe à 14h38 et Maghrib à 16h54. Et toi, à cette heure-là, t’es encore en cours ou au boulot…\nAvec MishMish, tu reçois une alerte à l’heure de chaque adhan. À la pause, tu ouvres un écran calme pour prier et, sur les appareils compatibles, tu peux bloquer les applis de ton choix pendant la session. Tu appuies sur « J’ai prié » et ta prière s’ajoute à ton calendrier.\nDans l’appli, les horaires sont calculés pour ton lieu et la méthode de ton choix. Certaines mosquées suivent un autre calcul pour Asr (15h09 à Paris ce jour-là) : vérifie toujours l’horaire de ta mosquée.\nEt toi, en hiver, tu fais Asr où ? Au bureau, à la fac, dans une salle de prière ?\nMishMish est sur l’App Store et Google Play.\nMishMish Pro est un abonnement à renouvellement automatique.\nLien de téléchargement dans la bio",
   "contact_sheet": "mishmish-mm-fr-r12-f1-pov-002.contact.png",
   "_tracking": {
     "post_id": "mm-fr-r12-pov02",
@@ -90,7 +90,7 @@
     "duration_s": 14.4,
     "video_codec": "h264",
     "audio_codec": "aac",
-    "size_bytes": 2832673,
+    "size_bytes": 2847837,
     "crf": 20,
     "integrated_lufs": -13.9
   },
@@ -292,7 +292,7 @@
   ],
   "end_card": {
     "app_name": "MishMish",
-    "store_line": "Abonnement Pro facultatif\nApp Store et Google Play",
+    "store_line": "MishMish Pro est un abonnement à renouvellement automatique.",
     "url_line": "Lien dans la bio",
     "duration": 2.0
   },

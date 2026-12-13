@@ -5,11 +5,11 @@
   "lang": "fr",
   "format": "F2",
   "storyboard": "content/mishmish/mm-fr-r3-f2-30jours-001/storyboard3.json",
-  "storyboard_sha256": "700db006e195907f360f253bca15674442d9bbbb940646e92cfb77b1aa256f3d",
+  "storyboard_sha256": "8349bd31eb927efa2cc70b9fe2a1c5dd6e7e57873d800397158228d4053ecd23",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-08T20:17:53Z",
-  "rendered_from_branch": "operator/content-render-r8-mm-2026-12-08",
+  "rendered_at_utc": "2026-12-13T05:36:28Z",
+  "rendered_from_branch": "operator/content-render-fr-r13-2026-12-12",
   "assets": [
     {
       "name": "minaret_night",
@@ -36,13 +36,13 @@
       "page_url": "https://apps.apple.com/fr/app/id6788795610",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "6cfb65609a9da763f3fc5174cb40260f494a21a210e29e10377760a3b72b5674",
+      "sha256": "31a1185fae59c4c3ab79bc7a34ccd056eae1fbbdaf6f92a7162aea8249ab97da",
       "width": 1287,
       "height": 2796,
       "duration_s": null
     }
   ],
-  "post_caption": "Avant / après 30 jours de prières notées. Avant, on se demande si on a vraiment prié Asr hier. Après un mois, le calendrier montre chaque jour d’un coup d’œil. Dans MishMish, tu notes tes prières et tu retrouves ton calendrier et ton historique. Tu notes tes prières, toi ? Appli avec abonnement, sur l’App Store et Google Play. #priere #salat #muslim #avantapres",
+  "post_caption": "Avant / après 30 jours de prières notées. Avant, on se demande si on a vraiment prié Asr hier. Après un mois, le calendrier montre chaque jour d’un coup d’œil. Dans MishMish, tu notes tes prières et tu retrouves ton calendrier et ton historique. Tu notes tes prières, toi ? MishMish est sur l’App Store et Google Play. MishMish Pro est un abonnement à renouvellement automatique. #priere #salat #muslim #avantapres",
   "contact_sheet": "mishmish-mm-fr-r3-f2-30jours-001.contact.png",
   "_tracking": {
     "ct": "tiktok-mm-fr-r3-f2-30jours-001",

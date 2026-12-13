@@ -5,11 +5,11 @@
   "lang": "fr",
   "format": "F1 POV screen-only",
   "storyboard": "content/mishmish/mm-fr-r12-f1-pov-003/storyboard3.json",
-  "storyboard_sha256": "e1167726b5a4ca055a2509f78e56b9dc2ccb9e8c073c76b2a549f77a81ac1f8d",
+  "storyboard_sha256": "c73e1f518fc2a5a288773280ee41512f7b16cc7b9df1bce5ee4b7c60abe89b2a",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-12T16:52:31Z",
-  "rendered_from_branch": "operator/content-render-fr-r12-2026-12-12",
+  "rendered_at_utc": "2026-12-13T05:35:49Z",
+  "rendered_from_branch": "operator/content-render-fr-r13-2026-12-12",
   "assets": [
     {
       "name": "app_room_fr",
@@ -57,7 +57,7 @@
       "duration_s": null
     }
   ],
-  "post_caption": "Lumière éteinte, téléphone allumé… et ta dernière prière de la journée attend « après cette vidéo ».\nAvec MishMish, tu ouvres un écran calme pour prier et, sur les appareils compatibles, tu peux bloquer les applis de ton choix pendant la session. Tu appuies sur « J’ai prié » et tu retrouves ta journée dans ton calendrier. Et pour les prochains soirs, une alerte à l’heure de chaque adhan.\nDis-nous en commentaire : c’est quelle appli qui te retient le soir ?\nMishMish Pro est un abonnement facultatif, sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
+  "post_caption": "Lumière éteinte, téléphone allumé… et ta dernière prière de la journée attend « après cette vidéo ».\nAvec MishMish, tu ouvres un écran calme pour prier et, sur les appareils compatibles, tu peux bloquer les applis de ton choix pendant la session. Tu appuies sur « J’ai prié » et tu retrouves ta journée dans ton calendrier. Et pour les prochains soirs, une alerte à l’heure de chaque adhan.\nDis-nous en commentaire : c’est quelle appli qui te retient le soir ?\nMishMish est sur l’App Store et Google Play.\nMishMish Pro est un abonnement à renouvellement automatique.\nLien de téléchargement dans la bio",
   "contact_sheet": "mishmish-mm-fr-r12-f1-pov-003.contact.png",
   "_tracking": {
     "post_id": "mm-fr-r12-pov03",
@@ -91,7 +91,7 @@
     "duration_s": 14.4,
     "video_codec": "h264",
     "audio_codec": "aac",
-    "size_bytes": 2914971,
+    "size_bytes": 2925918,
     "crf": 20,
     "integrated_lufs": -13.9
   },
@@ -295,7 +295,7 @@
   ],
   "end_card": {
     "app_name": "MishMish",
-    "store_line": "Abonnement Pro facultatif\nApp Store et Google Play",
+    "store_line": "MishMish Pro est un abonnement à renouvellement automatique.",
     "url_line": "Lien dans la bio",
     "duration": 2.0
   },

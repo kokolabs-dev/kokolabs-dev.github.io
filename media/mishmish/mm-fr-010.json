@@ -3,10 +3,10 @@
   "id": "mm-fr-010",
   "lang": "fr",
   "storyboard": "content/mishmish/mm-fr-010/storyboard.json",
-  "storyboard_sha256": "bbf7c5d34a9736ec61f0372c3c08d47f4ea3dd194cb360bf29749fd980b9ab46",
+  "storyboard_sha256": "0852bbd6999380ba8a1ffaf9299b9582b7f36001df437c059a95f901675af8c5",
   "renderer_version": "2",
-  "rendered_at_utc": "2026-12-08T17:34:37Z",
-  "rendered_from_branch": "operator/content-render-r8-mm-2026-12-08",
+  "rendered_at_utc": "2026-12-13T05:31:27Z",
+  "rendered_from_branch": "operator/content-render-fr-r13-2026-12-12",
   "font": "NotoSans-Bold.ttf",
   "output": {
     "width": 1080,
@@ -14,7 +14,7 @@
     "fps": 30,
     "duration_s": 13.8,
     "video_codec": "h264",
-    "size_bytes": 671157,
+    "size_bytes": 698435,
     "crf": 21,
     "poster_bytes": 81843
   },
@@ -130,7 +130,7 @@
   ],
   "end_card": {
     "app_name": "MishMish",
-    "store_line": "Appli avec abonnement\nApp Store et Google Play"
+    "store_line": "MishMish Pro est un abonnement à renouvellement automatique."
   },
   "music": null,
   "site_url": "https://kokolabs-dev.github.io/media/mishmish/mm-fr-010.mp4",

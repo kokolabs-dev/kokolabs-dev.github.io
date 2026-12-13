@@ -5,11 +5,11 @@
   "lang": "ar",
   "format": "F3 story carousel",
   "storyboard": "content/mishmish/mm-ar-r8-f3-ramadan-8weeks-001/storyboard3.json",
-  "storyboard_sha256": "d0929061bc2bf6cbc71638e08a3d14868444a2f9af0d8c2a2977af45565e1435",
+  "storyboard_sha256": "d06a0ccb0b5368ced0f9e3275e5cf78013235e68c2ce18402c295ac4fde41b05",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-12T00:42:14Z",
-  "rendered_from_branch": "operator/content-render-ar-r9-h00-2026-12-12",
+  "rendered_at_utc": "2026-12-13T05:33:56Z",
+  "rendered_from_branch": "operator/content-render-fr-r13-2026-12-12",
   "assets": [
     {
       "name": "ramadan_lantern_tea",
@@ -24,6 +24,21 @@
       "sha256": "c3c62cdc7db0600e2174812c7de61c9e761695a714143cadad5dd7ceb5a6c2c6",
       "width": 1280,
       "height": 854,
+      "duration_s": null
+    },
+    {
+      "name": "arabic_lanterns",
+      "type": "image",
+      "source": "pixabay",
+      "title": "Lamp, Arabic, Magic, Traditional",
+      "author": "petto123",
+      "url": "https://cdn.pixabay.com/photo/2018/07/26/10/37/lamp-3563274_1280.jpg",
+      "page_url": "https://pixabay.com/photos/lamp-arabic-magic-traditional-3563274/",
+      "licence": "Pixabay Content License",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "sha256": "3261d41446d8c3b0783f2c29ec9aaac50e8832b3a41c3c2850efdd3f76585e83",
+      "width": 1280,
+      "height": 853,
       "duration_s": null
     },
     {
@@ -66,7 +81,7 @@
       "page_url": "https://apps.apple.com/sa/app/id6788795610",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "09aee717454effbf3801ee8dd236b24b9bcea0805842b740b4f2275eb27e5937",
+      "sha256": "337822d61961066fe50435146402435d3bc082cde56185f3cad734c83e7ca89c",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -96,13 +111,13 @@
       "page_url": "https://apps.apple.com/sa/app/id6788795610",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "9b243e9b4d33cdde375554147cd55c327cabc67fab497e35b19ef67f7defefec",
+      "sha256": "5ec81865c748e4ec5559225698887752e396aad0a303b5f233e3487767941651",
       "width": 1287,
       "height": 2796,
       "duration_s": null
     }
   ],
-  "post_caption": "رمضان بعد ثمانية أسابيع تقريبًا، ويُتوقّع أن يبدأ نحو ٨ فبراير ٢٠٢٧ والموعد يتأكد برؤية الهلال.\nسبع عادات صغيرة نبدأ بها من الآن، احفظ المنشور لترجع إليه.\nوأنت، ما العادة التي بدأت بها؟\nفي مشمش: أذكار مع عدّاد، سجلّ لصلواتك في التقويم، وشاشة هادئة وقت الصلاة مع قفل للتطبيقات التي تختارها على الأجهزة المدعومة.\nمشمش على آب ستور وجوجل بلاي، وقد يحتاج الحساب الجديد إلى اشتراك برو يتجدّد تلقائيًا.\n#رمضان #استعداد_لرمضان #الصلاة #أذكار #مسلم",
+  "post_caption": "رمضان بعد ثمانية أسابيع تقريبًا، ويُتوقّع أن يبدأ نحو ٨ فبراير ٢٠٢٧ والموعد يتأكد برؤية الهلال.\nسبع عادات صغيرة نبدأ بها من الآن، احفظ المنشور لترجع إليه.\nوأنت، ما العادة التي بدأت بها؟\nفي مشمش: أذكار مع عدّاد، سجلّ لصلواتك في التقويم، وشاشة هادئة وقت الصلاة مع قفل للتطبيقات التي تختارها على الأجهزة المدعومة.\nمشمش على آب ستور وجوجل بلاي. مشمش Pro اشتراك يتجدد تلقائيًا.\n#رمضان #استعداد_لرمضان #الصلاة #أذكار #مسلم",
   "contact_sheet": "mishmish-mm-ar-r8-f3-ramadan-8weeks-001.contact.png",
   "_tracking": {
     "account": {
@@ -139,12 +154,12 @@
   "slides": [
     {
       "slide": "slide-01.jpg",
-      "asset": "ramadan_lantern_tea",
+      "asset": "arabic_lanterns",
       "at_s": 0.0,
       "crop": [
+        0.48,
         0.0,
-        0.0,
-        1.0,
+        0.855,
         1.0
       ],
       "caption_style": "outline",
@@ -214,12 +229,12 @@
     },
     {
       "slide": "slide-04.jpg",
-      "asset": "ramadan_lantern_tea",
+      "asset": "arabic_lanterns",
       "at_s": 0.0,
       "crop": [
-        0.05,
+        0.02,
         0.0,
-        0.425,
+        0.395,
         1.0
       ],
       "caption_style": "outline",
@@ -262,10 +277,10 @@
       "asset": "app_insights_ar",
       "at_s": 0.0,
       "crop": [
-        0.1,
-        0.27,
-        0.9,
-        0.98
+        0.19,
+        0.35,
+        0.807,
+        0.855
       ],
       "caption_style": "band",
       "text": "٤. سجّل صلواتك وراجع أيامك",
@@ -326,14 +341,14 @@
       "asset": "app_focus_ar",
       "at_s": 0.0,
       "crop": [
-        0.1,
-        0.27,
-        0.9,
-        0.98
+        0.215,
+        0.46,
+        0.795,
+        0.94
       ],
       "caption_style": "band",
       "text": "٧. أبعد الهاتف وقت الصلاة",
-      "sub": "شاشة هادئة في مشمش وقفل للتطبيقات على الأجهزة المدعومة",
+      "sub": "شاشة هادئة وقفل للتطبيقات على الأجهزة المدعومة",
       "px": 96,
       "lines": [
         "٧. أبعد الهاتف وقت",
@@ -342,8 +357,8 @@
       "sub_layout": {
         "px": 56,
         "lines": [
-          "شاشة هادئة في مشمش وقفل",
-          "للتطبيقات على الأجهزة المدعومة"
+          "شاشة هادئة وقفل للتطبيقات على",
+          "الأجهزة المدعومة"
         ]
       }
     },
@@ -352,14 +367,14 @@
       "asset": "app_companion_ar",
       "at_s": 0.0,
       "crop": [
-        0.1,
-        0.27,
-        0.9,
-        0.98
+        0.228,
+        0.385,
+        0.772,
+        0.83
       ],
       "caption_style": "band",
       "text": "مشمش يرافقك حتى رمضان",
-      "sub": "مشمش باشتراك برو على آب ستور وجوجل بلاي",
+      "sub": "مشمش برو اشتراك يتجدد تلقائيًا.\nآب ستور وجوجل بلاي",
       "px": 96,
       "lines": [
         "مشمش يرافقك",
@@ -368,8 +383,8 @@
       "sub_layout": {
         "px": 56,
         "lines": [
-          "مشمش باشتراك برو على آب ستور",
-          "وجوجل بلاي"
+          "مشمش برو اشتراك يتجدد تلقائيًا.",
+          "آب ستور وجوجل بلاي"
         ]
       }
     }

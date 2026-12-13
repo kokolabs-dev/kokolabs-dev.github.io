@@ -5,11 +5,11 @@
   "lang": "ar-SA",
   "format": "F4",
   "storyboard": "content/mishmish/mm-ar-r4-f4-adhkar-count-h2/storyboard3.json",
-  "storyboard_sha256": "30a5453424f4c6fb18aeaf06ed93b75ff23b2a7b2f07125ff90e7e83cb6ee768",
+  "storyboard_sha256": "32111f56809918c2ed3355484939450290d324e21ff0f7278b133da57cb6a51a",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-09T23:06:13Z",
-  "rendered_from_branch": "operator/content-render-ar-r4-fix-2026-12-10",
+  "rendered_at_utc": "2026-12-13T05:32:14Z",
+  "rendered_from_branch": "operator/content-render-fr-r13-2026-12-12",
   "assets": [
     {
       "name": "minaret_night",
@@ -51,13 +51,13 @@
       "page_url": "https://apps.apple.com/sa/app/id6788795610",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "9b243e9b4d33cdde375554147cd55c327cabc67fab497e35b19ef67f7defefec",
+      "sha256": "5ec81865c748e4ec5559225698887752e396aad0a303b5f233e3487767941651",
       "width": 1287,
       "height": 2796,
       "duration_s": null
     }
   ],
-  "post_caption": "وأنت تقرأ أذكارك، تنسى كم عدّيت؟\nفي مشمش تلقى مختارات من الأذكار بالنص العربي والمراجع، ومعها عدّاد للتكرار. ومعك رفيق صغير يؤنسك 🐱\nوش يهمّك في شاشة الأذكار؟\nمشمش على آب ستور وجوجل بلاي، وفيه اشتراك Pro يتجدّد تلقائيًا.\n#أذكار #الأذكار_اليومية #ذكر #مسلم #تطبيقات_إسلامية",
+  "post_caption": "وأنت تقرأ أذكارك، تنسى كم عدّيت؟\nفي مشمش تلقى مختارات من الأذكار بالنص العربي والمراجع، ومعها عدّاد للتكرار. ومعك رفيق صغير يؤنسك 🐱\nوش يهمّك في شاشة الأذكار؟\nمشمش على آب ستور وجوجل بلاي. مشمش Pro اشتراك يتجدد تلقائيًا.\n#أذكار #الأذكار_اليومية #ذكر #مسلم #تطبيقات_إسلامية",
   "contact_sheet": "mishmish-mm-ar-r4-f4-adhkar-count-h2.contact.png",
   "_tracking": {
     "tiktok": {
@@ -76,7 +76,7 @@
     "duration_s": 12.8,
     "video_codec": "h264",
     "audio_codec": "aac",
-    "size_bytes": 3846240,
+    "size_bytes": 3862000,
     "crf": 20,
     "integrated_lufs": -13.8
   },
@@ -208,7 +208,7 @@
   ],
   "end_card": {
     "app_name": "مشمش",
-    "store_line": "فيه اشتراك يتجدّد تلقائيًا\nمتوفّر على آب ستور وجوجل بلاي",
+    "store_line": "مشمش برو اشتراك يتجدد تلقائيًا.\nمتوفّر على آب ستور وجوجل بلاي",
     "url_line": "",
     "duration": 2.4
   },

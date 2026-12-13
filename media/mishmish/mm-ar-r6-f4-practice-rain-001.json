@@ -5,11 +5,11 @@
   "lang": "ar",
   "format": "F4 text hook + app demo",
   "storyboard": "content/mishmish/mm-ar-r6-f4-practice-rain-001/storyboard3.json",
-  "storyboard_sha256": "0ca79fcfdceba7ffa4d1617abfa3765d8fc20fc944e2ddd5e9eb285bc83838b4",
+  "storyboard_sha256": "34d7c5826ba3eef64b5215d966f835605b40a202aad2b5e4dcb56588684e2335",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-11T07:39:04Z",
-  "rendered_from_branch": "operator/content-render-ar-r6-h12-2026-12-10",
+  "rendered_at_utc": "2026-12-13T05:33:30Z",
+  "rendered_from_branch": "operator/content-render-fr-r13-2026-12-12",
   "assets": [
     {
       "name": "rain_window",
@@ -36,7 +36,7 @@
       "page_url": "https://apps.apple.com/sa/app/id6788795610",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "09aee717454effbf3801ee8dd236b24b9bcea0805842b740b4f2275eb27e5937",
+      "sha256": "337822d61961066fe50435146402435d3bc082cde56185f3cad734c83e7ca89c",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -51,13 +51,13 @@
       "page_url": "https://apps.apple.com/sa/app/id6788795610",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "9b243e9b4d33cdde375554147cd55c327cabc67fab497e35b19ef67f7defefec",
+      "sha256": "5ec81865c748e4ec5559225698887752e396aad0a303b5f233e3487767941651",
       "width": 1287,
       "height": 2796,
       "duration_s": null
     }
   ],
-  "post_caption": "بعد صلاة العشاء، هل تسجّلون صلاتكم؟\nفي مشمش تسجّلون صلواتكم وتراجعونها في التقويم، ومعكم قطّ لطيف. يتطلّب استخدام مشمش اشتراك برو، ويتجدّد الاشتراك تلقائيًا.\n\nمشمش على آب ستور وجوجل بلاي\n\n#الصلاة #تسجيل_الصلاة #الأذكار #تذكير #الشتاء",
+  "post_caption": "بعد صلاة العشاء، هل تسجّلون صلاتكم؟\nفي مشمش تسجّلون صلواتكم وتراجعونها في التقويم، ومعكم قطّ لطيف. مشمش Pro اشتراك يتجدد تلقائيًا.\n\nمشمش على آب ستور وجوجل بلاي\n\n#الصلاة #تسجيل_الصلاة #الأذكار #تذكير #الشتاء",
   "contact_sheet": "mishmish-mm-ar-r6-f4-practice-rain-001.contact.png",
   "_tracking": {
     "account": {
@@ -97,7 +97,7 @@
     "duration_s": 10.2,
     "video_codec": "h264",
     "audio_codec": "aac",
-    "size_bytes": 3392764,
+    "size_bytes": 3408746,
     "crf": 20,
     "integrated_lufs": -13.6
   },
@@ -195,7 +195,7 @@
   ],
   "end_card": {
     "app_name": "مشمش",
-    "store_line": "مشمش باشتراك برو على آب ستور وجوجل بلاي",
+    "store_line": "مشمش برو اشتراك يتجدد تلقائيًا.\nآب ستور وجوجل بلاي",
     "url_line": "",
     "duration": 2.4
   },

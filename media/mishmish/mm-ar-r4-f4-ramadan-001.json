@@ -5,11 +5,11 @@
   "lang": "ar-SA",
   "format": "F4",
   "storyboard": "content/mishmish/mm-ar-r4-f4-ramadan-001/storyboard3.json",
-  "storyboard_sha256": "461bc4a35b3f2623636ab8b9ddaf98ede1dac6909ad3911695f9b3b566d4fde2",
+  "storyboard_sha256": "e0acf8768339247878a7d79f1de48f4d4f56b2c84f21e16478845dc4b099f50c",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-09T23:06:37Z",
-  "rendered_from_branch": "operator/content-render-ar-r4-fix-2026-12-10",
+  "rendered_at_utc": "2026-12-13T05:32:47Z",
+  "rendered_from_branch": "operator/content-render-fr-r13-2026-12-12",
   "assets": [
     {
       "name": "minaret_night",
@@ -36,7 +36,7 @@
       "page_url": "https://apps.apple.com/sa/app/id6788795610",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "09aee717454effbf3801ee8dd236b24b9bcea0805842b740b4f2275eb27e5937",
+      "sha256": "337822d61961066fe50435146402435d3bc082cde56185f3cad734c83e7ca89c",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -66,13 +66,13 @@
       "page_url": "https://apps.apple.com/sa/app/id6788795610",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "9b243e9b4d33cdde375554147cd55c327cabc67fab497e35b19ef67f7defefec",
+      "sha256": "5ec81865c748e4ec5559225698887752e396aad0a303b5f233e3487767941651",
       "width": 1287,
       "height": 2796,
       "duration_s": null
     }
   ],
-  "post_caption": "رمضان بعد شهرين تقريبًا، والبداية حسب رؤية الهلال.\nفي مشمش تسجّل صلواتك وتراجع تقويمك، وتقرأ أذكار مختارة مع عدّاد للتكرار، ومعك رفيق صغير يؤنسك 🐱\nتبدأ بالسجلّ ولا بالأذكار؟\nمشمش على آب ستور وجوجل بلاي، وفيه اشتراك Pro يتجدّد تلقائيًا.\n#رمضان #استقبال_رمضان #الصلاة #أذكار #تطبيقات_إسلامية",
+  "post_caption": "رمضان بعد شهرين تقريبًا، والبداية حسب رؤية الهلال.\nفي مشمش تسجّل صلواتك وتراجع تقويمك، وتقرأ أذكار مختارة مع عدّاد للتكرار، ومعك رفيق صغير يؤنسك 🐱\nتبدأ بالسجلّ ولا بالأذكار؟\nمشمش على آب ستور وجوجل بلاي. مشمش Pro اشتراك يتجدد تلقائيًا.\n#رمضان #استقبال_رمضان #الصلاة #أذكار #تطبيقات_إسلامية",
   "contact_sheet": "mishmish-mm-ar-r4-f4-ramadan-001.contact.png",
   "_tracking": {
     "tiktok": {
@@ -91,7 +91,7 @@
     "duration_s": 13.0,
     "video_codec": "h264",
     "audio_codec": "aac",
-    "size_bytes": 4305833,
+    "size_bytes": 4314853,
     "crf": 20,
     "integrated_lufs": -13.7
   },
@@ -226,7 +226,7 @@
   ],
   "end_card": {
     "app_name": "مشمش",
-    "store_line": "فيه اشتراك يتجدّد تلقائيًا\nمتوفّر على آب ستور وجوجل بلاي",
+    "store_line": "مشمش برو اشتراك يتجدد تلقائيًا.\nمتوفّر على آب ستور وجوجل بلاي",
     "url_line": "",
     "duration": 2.4
   },

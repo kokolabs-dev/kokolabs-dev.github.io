@@ -5,11 +5,11 @@
   "lang": "fr",
   "format": "F3 story carousel, Ramadan countdown",
   "storyboard": "content/mishmish/mm-fr-r11-f3-ramadan-001/storyboard3.json",
-  "storyboard_sha256": "ef02da273493fac301d078d2499ac34e24ee43ab92100fbc048aef9d3612bb92",
+  "storyboard_sha256": "ce0e21a456b27d186e633c0041ed1f46440f0d67b368db307bea9992fb6d1013",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-12T13:47:27Z",
-  "rendered_from_branch": "operator/content-render-fr-r11-2026-12-12",
+  "rendered_at_utc": "2026-12-13T05:35:10Z",
+  "rendered_from_branch": "operator/content-render-fr-r13-2026-12-12",
   "assets": [
     {
       "name": "app_room_fr",
@@ -66,7 +66,7 @@
       "page_url": "https://apps.apple.com/fr/app/id6788795610",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "9abc2977eb94120a5354217e6919c92eb05a8652a51268f6a8e1925260686f16",
+      "sha256": "31a1185fae59c4c3ab79bc7a34ccd056eae1fbbdaf6f92a7162aea8249ab97da",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -81,7 +81,7 @@
       "page_url": "https://apps.apple.com/fr/app/id6788795610",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "0e4168faee17c781d0845ec01f7658df2668337b5a3c176f9be4adddc320f09c",
+      "sha256": "18f742ae99a3f2e01cbc5cbe38003c30a76b4e49811f3d5a19b8aadbbe162920",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -96,13 +96,13 @@
       "page_url": "https://apps.apple.com/fr/app/id6788795610",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "6b4b1f50c13113fbff05116c6100a68085f230c861754d943707d5b20f5b2b5e",
+      "sha256": "816f266955f3eefa42dcc116e1c722208ef48cab389b87936640f4206d12c68e",
       "width": 1287,
       "height": 2796,
       "duration_s": null
     }
   ],
-  "post_caption": "Ramadan 2027 commence dans environ 8 semaines : début attendu le lundi 8 février, à confirmer avec le croissant.\nÀ Paris, le ftour tombe à 17h59 le premier jour et vers 18h45 à la fin du mois. Pour le shour, tout dépend du calendrier de ta mosquée : le premier jour, Fajr est à 6h24 avec un calcul à 18° et à 7h00 avec le calcul UOIF (12°). Suis toujours l’horaire de ta mosquée.\nEnregistre ce post et dis-nous en commentaire quel calendrier suit ta mosquée.\nDans MishMish : les horaires de prière pour ton lieu et la méthode de ton choix, une alerte à chaque adhan, tes adhkar avec compteur, le suivi de tes prières et un écran calme pour prier (blocage d’applis sur les appareils compatibles).\nMishMish Pro est un abonnement facultatif, sur l’App Store et Google Play.\nLien de téléchargement dans la bio",
+  "post_caption": "Ramadan 2027 commence dans environ 8 semaines : début attendu le lundi 8 février, à confirmer avec le croissant.\nÀ Paris, le ftour tombe à 17h59 le premier jour et vers 18h45 à la fin du mois. Pour le shour, tout dépend du calendrier de ta mosquée : le premier jour, Fajr est à 6h24 avec un calcul à 18° et à 7h00 avec le calcul UOIF (12°). Suis toujours l’horaire de ta mosquée.\nEnregistre ce post et dis-nous en commentaire quel calendrier suit ta mosquée.\nDans MishMish : les horaires de prière pour ton lieu et la méthode de ton choix, une alerte à chaque adhan, tes adhkar avec compteur, le suivi de tes prières et un écran calme pour prier (blocage d’applis sur les appareils compatibles).\nMishMish est sur l’App Store et Google Play.\nMishMish Pro est un abonnement à renouvellement automatique.\nLien de téléchargement dans la bio",
   "contact_sheet": "mishmish-mm-fr-r11-f3-ramadan-001.contact.png",
   "_tracking": {
     "post_id": "mm-fr-r11-ramadan01",
@@ -378,7 +378,7 @@
       ],
       "caption_style": "band",
       "text": "Prépare ton Ramadan avec MishMish",
-      "sub": "MishMish Pro : abonnement facultatif",
+      "sub": "MishMish Pro est un abonnement à renouvellement automatique.",
       "px": 96,
       "lines": [
         "Prépare ton",
@@ -386,10 +386,10 @@
         "MishMish"
       ],
       "sub_layout": {
-        "px": 56,
+        "px": 50,
         "lines": [
-          "MishMish Pro : abonnement",
-          "facultatif"
+          "MishMish Pro est un abonnement",
+          "à renouvellement automatique."
         ]
       }
     }

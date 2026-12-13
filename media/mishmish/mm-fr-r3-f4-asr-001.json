@@ -5,11 +5,11 @@
   "lang": "fr",
   "format": "F4",
   "storyboard": "content/mishmish/mm-fr-r3-f4-asr-001/storyboard3.json",
-  "storyboard_sha256": "c50e96d39b4a62857742f0d226438cd4d59ffe52ffc9f85dadfdfd28a1b54abc",
+  "storyboard_sha256": "34d343346403a3c018334d7f1f7997b30af6fd965b595b95b31ef1dfb0190b6a",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-08T20:17:54Z",
-  "rendered_from_branch": "operator/content-render-r8-mm-2026-12-08",
+  "rendered_at_utc": "2026-12-13T05:36:31Z",
+  "rendered_from_branch": "operator/content-render-fr-r13-2026-12-12",
   "assets": [
     {
       "name": "desert_mosque",
@@ -57,7 +57,7 @@
       "duration_s": null
     }
   ],
-  "post_caption": "14h37 : c’est l’heure de Asr à Paris le 10 décembre, et Maghrib tombe à 16h54 (calcul UOIF). En hiver, entre le travail, les cours et la nuit qui arrive tôt, la prière de l’après-midi passe vite. MishMish affiche les horaires de prière de ton lieu et peut t’envoyer une alerte à l’heure de chaque adhan. Et toi, Asr tombe à quelle heure chez toi ? Appli avec abonnement, sur l’App Store et Google Play. #asr #priere #hiver #muslim",
+  "post_caption": "14h37 : c’est l’heure de Asr à Paris le 10 décembre, et Maghrib tombe à 16h54 (calcul UOIF). En hiver, entre le travail, les cours et la nuit qui arrive tôt, la prière de l’après-midi passe vite. MishMish affiche les horaires de prière de ton lieu et peut t’envoyer une alerte à l’heure de chaque adhan. Et toi, Asr tombe à quelle heure chez toi ? MishMish est sur l’App Store et Google Play. MishMish Pro est un abonnement à renouvellement automatique. #asr #priere #hiver #muslim",
   "contact_sheet": "mishmish-mm-fr-r3-f4-asr-001.contact.png",
   "_tracking": {
     "ct": "tiktok-mm-fr-r3-f4-asr-001",
@@ -73,7 +73,7 @@
     "duration_s": 14.6,
     "video_codec": "h264",
     "audio_codec": "aac",
-    "size_bytes": 5574856,
+    "size_bytes": 5587158,
     "crf": 20,
     "integrated_lufs": -13.8
   },
@@ -224,8 +224,8 @@
   ],
   "end_card": {
     "app_name": "MishMish",
-    "store_line": "Appli avec abonnement\nApp Store et Google Play",
-    "url_line": "",
+    "store_line": "MishMish Pro est un abonnement à renouvellement automatique.",
+    "url_line": "App Store et Google Play",
     "duration": 2.2
   },
   "site_url": "https://kokolabs-dev.github.io/media/mishmish/mm-fr-r3-f4-asr-001.mp4",

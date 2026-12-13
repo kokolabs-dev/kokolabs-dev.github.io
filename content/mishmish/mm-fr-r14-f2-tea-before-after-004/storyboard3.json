@@ -1,0 +1,50 @@
+{
+  "schema": 3,
+  "kind": "carousel",
+  "variant": "before-after",
+  "app": "mishmish",
+  "id": "mm-fr-r14-f2-tea-before-after-004",
+  "lang": "fr",
+  "format": "F2 before-after, phone distraction",
+  "arabic_font": "sans",
+  "band": "solid",
+  "notes": "prop:mm:content-fr-r14-posts:2026-12-13. TikTok photo mode, 2 slides (the French weekly carousel quota: >= 3 of 14). Angle (new for French): the phone eats prayer time -> focus screen with app blocking on compatible devices (r12 before-after was «J'ai prié Asr ?» memory; this one is distraction). SLIDE 1 (hook cell): Pixabay photo 3434857, ONLY the tea-glass crop [0.55,0,0.925,1] already rendered on mm-fr-r13-f3-holidays-001 slide 2 and mm-ar-r8 slide 8; this session looked at the r13 render: a tea glass with mint on a brass tray, blurred background, no lantern panel, no newsprint, no face, no logo, nothing readable. The lantern with Arabic newsprint is left of x 0.55 and stays out. Hook text only, outline style. SLIDE 2: live FR App Store screenshot 02 with focus crop F [0.262,0.46,0.774,0.88] (measured on the r12/r13 renders: 'Prends ton temps... souhaites.' ends y ~0.433 above the crop, 'Dhuhr' title out; inside, whole words only: 'Temps de concentration' at output ~737, '00:00', 'J'ai prié', '× Appuie longuement pour quitter' with 0.025 side margins, 'Découvrir Pro'; no status bar, no headline, no bezel). Title (2 lines at 96 px) + sub (1-2 lines) give a solid band of about y 245-700, so 'Temps de concentration' (y ~737) stays whole below it; carousels have no push-in. Last slide is a real app screen (renderer rule). No prayer name, time, date or count on either slide. REVIEW CHECKS: (1) slide 1: no lantern edge / newsprint at the left, nothing readable; (2) slide 2: 'Temps de concentration' fully visible under the band (if the band touches it, shorten the sub to «Sur les appareils compatibles»), 'J'ai prié' visible, no 'Dhuhr' or 'Prends ton temps' fragment at the top edge. ai_media false. Subscription line verbatim (13 Dec neutral sweep) in the post caption; a before-after carousel does not require it on a slide. Not rendered by this session.",
+  "assets": {
+    "tea_tray": {
+      "type": "image",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/photo/2018/05/27/22/55/lantern-3434857_1280.jpg",
+      "page_url": "https://pixabay.com/photos/lantern-ramadan-tea-egypt-3434857/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "title": "Lantern, Ramadan, Tea, Egypt (only the tea-glass crop without the lantern is used)",
+      "author": "Ahmedsaborty"
+    },
+    "app_focus_fr": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/03/0e/50030e0e-b684-e17d-5de7-4800565d99de/MM-baseline-fr-iphone-02-focus.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/fr/app/id6788795610",
+      "title": "MishMish FR App Store screenshot 02 (focus screen, demo data), crop F only"
+    }
+  },
+  "slides": [
+    {"asset": "tea_tray", "crop": [0.55, 0.0, 0.925, 1.0], "caption_style": "outline",
+     "text": "Avant : le thé, le téléphone…",
+     "sub": "Et l’adhan passe sans que tu l’entendes"},
+    {"asset": "app_focus_fr", "crop": [0.262, 0.46, 0.774, 0.88], "caption_style": "band", "band": "solid",
+     "text": "Après : un écran calme pour prier",
+     "sub": "Blocage d’applis sur les appareils compatibles"}
+  ],
+  "post_caption": "Avant : un thé, le téléphone dans la main, une vidéo, puis une autre… et l’adhan passe sans que tu l’entendes.\nAprès : avec MishMish, tu reçois une alerte à l’heure de chaque adhan et tu ouvres un écran calme pour prier. Sur les appareils compatibles, tu peux choisir des applis à bloquer pendant la session. Puis tu appuies sur « J’ai prié ».\nLes horaires sont calculés pour ton lieu et la méthode de ton choix : vérifie toujours l’horaire de ta mosquée.\nEt toi, c’est quelle appli qui te fait perdre la notion du temps ?\nMishMish est sur l’App Store et Google Play.\nMishMish Pro est un abonnement à renouvellement automatique.\nLien dans la bio",
+  "_tracking": {
+    "post_id": "mm-fr-r14-tea04",
+    "ct": "tiktok-mm-fr-r14-4",
+    "strategy": "S-mm-fr-F2-before-after-phone-distraction",
+    "strategy_tags": {"hook": "before-after-relatable-habit", "format": "F2-carousel-2", "language": "fr", "mode": "contrast+demo", "angle": "phone-distraction-vs-focus-screen", "prayer": "none-named", "footage": "stock+app-screen"},
+    "account": {"tiktok": "tiktok:@mishmish548, photo mode"},
+    "slot_utc": {"tiktok_photo": "2026-12-17T12:00:00Z"},
+    "ai_media": false,
+    "gate": "render + contact-sheet PASS (mm:review-render-fr-r14:2026-12-14) + ChatGPT pre-posting score >= 8/10"
+  }
+}

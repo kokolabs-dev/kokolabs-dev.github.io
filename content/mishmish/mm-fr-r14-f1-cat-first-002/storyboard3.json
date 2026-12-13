@@ -1,0 +1,112 @@
+{
+  "schema": 3,
+  "kind": "video",
+  "app": "mishmish",
+  "id": "mm-fr-r14-f1-cat-first-002",
+  "lang": "fr",
+  "format": "F1 screen-only, cat-first hook",
+  "arabic_font": "sans",
+  "band": "solid",
+  "notes": "prop:mm:content-fr-r14-posts:2026-12-13. Screen-only piece whose HOOK CELL is a TEXT-FREE app crop (hard rule 1 option b): the cat in its room, nothing readable, hook caption on a solid band. Why a cat-first hook: one of the two MishMish posts above 300 TikTok views was the cat clip (mm-ar-cat-001, 548 views, 9 Dec, France 45-48 %); the French account has not tested it yet. NO prayer name, NO time, NO date, NO count anywhere on screen. APP SCREENS: live FR App Store screenshots 1.0.20 (same mzstatic files as r12/r13). Crops measured on the r11/r12/r13 renders in media/mishmish/ (source y = crop y0 + output y / 1920 x crop height): ROOM crop B [0.329,0.46,0.671,0.74] (9:16): inside the room scene only (in-app 'MishMish' title ends y ~0.385, pill text from y ~0.85: both far outside), the cat (y 0.597-0.657, x 0.447-0.551) lands at output ~940-1350, under the band (band bottom <= ~665); upscale ~2.45x of a flat illustration. ROOM crop A [0.256,0.41,0.744,0.81]: text-free, margins 0.025 (title) / 0.023 (pill), cat at output ~888-1186. FOCUS crop F [0.262,0.46,0.774,0.88]: see mm-fr-r14-f4-rain-maghrib-001 notes (whole words only: 'Temps de concentration', '00:00', 'J'ai prié', '× Appuie longuement pour quitter', 'Découvrir Pro'; no 'Dhuhr', no status bar, no headline; 'Temps de concentration' at output ~737, below the band). REVIEW CHECKS: (1) hook cell = cat room + hook band only, no 'MishMish' title fragment top-left, no pill at the bottom; (2) shots 3-4: no 'Dhuhr' / 'Prends ton temps' fragment at the top edge, 'J'ai prié' visible below the band, no word cut at the band edge or a frame edge; (3) shots 2 and 5: cat fully visible below the band; (4) crop B sharpness acceptable (if soft, widen to crop A). ai_media false. Subscription line verbatim from the 13 Dec neutral sweep. Not rendered by this session.",
+  "assets": {
+    "app_room_fr": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/8b/f4/5d8bf444-295d-03be-b09b-9e408a0e3757/MM-baseline-fr-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/fr/app/id6788795610",
+      "title": "MishMish FR App Store screenshot 03 (companion room), text-free crops A and B"
+    },
+    "app_focus_fr": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/03/0e/50030e0e-b684-e17d-5de7-4800565d99de/MM-baseline-fr-iphone-02-focus.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/fr/app/id6788795610",
+      "title": "MishMish FR App Store screenshot 02 (focus screen, demo data), crop F only"
+    }
+  },
+  "shots": [
+    {
+      "asset": "app_room_fr",
+      "duration": 2.4,
+      "crop": [0.329, 0.46, 0.671, 0.74],
+      "push_in": 0.05,
+      "caption_style": "band",
+      "band": "solid",
+      "captions": [
+        {"text": "Une appli de prière… avec un chat", "at": 0.0, "until": 2.4}
+      ]
+    },
+    {
+      "asset": "app_room_fr",
+      "duration": 2.2,
+      "crop": [0.256, 0.41, 0.744, 0.81],
+      "push_in": 0.04,
+      "caption_style": "band",
+      "band": "solid",
+      "captions": [
+        {"text": "Il vit dans sa chambre douillette", "at": 0.0, "until": 2.2}
+      ]
+    },
+    {
+      "asset": "app_focus_fr",
+      "duration": 2.4,
+      "crop": [0.262, 0.46, 0.774, 0.88],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "band": "solid",
+      "captions": [
+        {"text": "À l’adhan, une alerte", "at": 0.0, "until": 1.1},
+        {"text": "Puis un écran calme pour prier", "at": 1.1, "until": 2.4}
+      ]
+    },
+    {
+      "asset": "app_focus_fr",
+      "duration": 1.8,
+      "crop": [0.262, 0.46, 0.774, 0.88],
+      "push_in": 0.02,
+      "caption_style": "band",
+      "band": "solid",
+      "captions": [
+        {"text": "Tu pries, puis « J’ai prié »", "at": 0.0, "until": 1.8}
+      ]
+    },
+    {
+      "asset": "app_room_fr",
+      "duration": 1.8,
+      "crop": [0.329, 0.46, 0.671, 0.74],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "band": "solid",
+      "captions": [
+        {"text": "Et tu passes saluer ton chat", "at": 0.0, "until": 1.8}
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "MishMish",
+    "store_line": "MishMish Pro est un abonnement à renouvellement automatique.",
+    "url_line": "Lien dans la bio",
+    "duration": 2.2
+  },
+  "sound": {
+    "source": "pixabay",
+    "url": "https://cdn.pixabay.com/download/audio/2024/05/31/audio_dfcc64f061.mp3?filename=andrewfai-vocal-mmms-213611.mp3",
+    "page_url": "https://pixabay.com/music/vocal-vocal-mmms-213611/",
+    "licence_url": "https://pixabay.com/service/license-summary/",
+    "title": "Vocal Mmms",
+    "author": "andrewfai",
+    "start": 75.0,
+    "notes": "Same bed as r9-r13. start 75.0 differs from all earlier uses and from r14-001 (40) / r14-003 (105). 75 + 12.8 s < 217 s. Not heard by this session."
+  },
+  "post_caption": "Une appli de prière, avec un petit chat qui vit dans sa chambre douillette.\nDans MishMish, tu reçois une alerte à l’heure de chaque adhan. Tu ouvres un écran calme pour prier, tu appuies sur « J’ai prié » et ta prière s’ajoute à ton calendrier. Ensuite, tu passes saluer ton chat.\nLes horaires sont calculés pour ton lieu et la méthode de ton choix : vérifie toujours l’horaire de ta mosquée.\nUn chat dans une appli de prière : t’en penses quoi ?\nMishMish est sur l’App Store et Google Play.\nMishMish Pro est un abonnement à renouvellement automatique.\nLien dans la bio",
+  "_tracking": {
+    "post_id": "mm-fr-r14-cat02",
+    "ct": "tiktok-mm-fr-r14-2",
+    "strategy": "S-mm-fr-F1-cat-first-curiosity",
+    "strategy_tags": {"hook": "cat-first-curiosity", "format": "F1-screen-only", "language": "fr", "mode": "companion+demo", "angle": "prayer-app-with-a-cat", "prayer": "none-named", "footage": "app-screens-only (text-free hook crop)"},
+    "account": {"tiktok": "tiktok:@mishmish548"},
+    "slot_utc": {"tiktok": "2026-12-18T12:00:00Z"},
+    "ai_media": false,
+    "gate": "render + contact-sheet PASS (mm:review-render-fr-r14:2026-12-14) + ChatGPT pre-posting score >= 8/10"
+  }
+}

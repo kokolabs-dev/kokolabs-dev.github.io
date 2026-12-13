@@ -1,0 +1,101 @@
+{
+  "schema": 3,
+  "kind": "video",
+  "app": "mishmish",
+  "id": "mm-fr-r14-f4-rain-maghrib-001",
+  "lang": "fr",
+  "format": "F4 text hook over stock + app",
+  "arabic_font": "sans",
+  "band": "solid",
+  "notes": "prop:mm:content-fr-r14-posts:2026-12-13. Built to pass the 13 Dec fr-r13 review (22/22 FAIL) on the first try. HOOK CELL (0.3 s): Pixabay 11722 rain on a night window, no text, no people, no logo (same clip and start 0.0 as mm-ar-r6-f4-practice-rain-001, whose rendered poster this session looked at: drops + one blurred light, nothing readable); only the hook caption, outline style, no word pops so the whole hook is on screen at 0.3 s. Page re-read 13 Dec 2026 via WebFetch: 'Rain and lights behind a window', Iconikmg, 30 Aug 2017, 1920x1080, Pixabay Content License, no AI label. NO PRAYER TIME ON SCREEN; the only prayer named on screen (Maghrib) is on the stock shot, never over an app screen (hard rules 4 and 9). APP SCREENS: live FR App Store screenshots 1.0.20 (same mzstatic files as r12/r13). Crops measured by this session on the r11/r12/r13 renders in media/mishmish/ (source fraction = crop y0 + output y / 1920 x crop height): FOCUS crop F [0.262,0.46,0.774,0.88] (exact 9:16, no cover trim): above it 'Prends ton temps... souhaites.' ends y ~0.433 (margin 0.027) and 'C'est l'heure de Dhuhr' ~0.368-0.394 is out; inside, whole words only: 'Temps de concentration' (y 0.621-0.636), '00:00', 'J'ai prié' (0.721-0.735), '× Appuie longuement pour quitter' (x 0.288-0.749, margins 0.026 / 0.025), 'Découvrir Pro' (0.805-0.817); bottom 0.88 stays clear of the home bar (~0.95); no status bar, no store headline, no bezel. 'Temps de concentration' lands at output y ~737, below a 1-3 line band (bottom <= ~665), so no word is cut at the band edge. ROOM crop A [0.256,0.41,0.744,0.81] (9:16): text-free; in-app 'MishMish' title ends y ~0.385 (margin 0.025), the Décorer/Collection/Amis pill starts y ~0.833 (margin 0.023); the cat (y 0.597-0.657) lands at output ~888-1186, below the band. push_in 0.03 on the focus shot keeps the edge words inside (2 % zoom margin < 5 % text margin). REVIEW CHECKS: (1) hook cell = rain + hook caption only; (2) shot 2: no 'Dhuhr', no 'Prends ton temps' fragment at the top edge, 'J'ai prié' visible below the band, no word cut at any edge or at the band edge; (3) shot 3: no 'MishMish' title fragment at the top, no pill/tab text at the bottom, cat visible below the band; (4) end card neutral line. ai_media false. Subscription line = verbatim French neutral line of the 13 Dec sweep (prop:mm:content-subscription-neutral-sweep:2026-12-13, as in mm-fr-r12-f1-pov-002). Not rendered by this session (no command line): crops and frame contents must be confirmed on the contact sheet.",
+  "assets": {
+    "rain_window": {
+      "type": "video",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2017/08/30/11722-231759069_large.mp4",
+      "page_url": "https://pixabay.com/videos/rain-raindrop-window-glass-water-11722/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "title": "Rain and lights behind a window",
+      "author": "Iconikmg",
+      "notes": "Page re-read 13 Dec 2026: Pixabay Content License, 1920x1080, uploaded 30 Aug 2017, no AI label. Rendered before in mm-ar-r6-f4-practice-rain-001 (start 0.0): no text, no faces."
+    },
+    "app_focus_fr": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/03/0e/50030e0e-b684-e17d-5de7-4800565d99de/MM-baseline-fr-iphone-02-focus.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/fr/app/id6788795610",
+      "title": "MishMish FR App Store screenshot 02 (focus screen, demo data), crop F only"
+    },
+    "app_room_fr": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/8b/f4/5d8bf444-295d-03be-b09b-9e408a0e3757/MM-baseline-fr-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/fr/app/id6788795610",
+      "title": "MishMish FR App Store screenshot 03 (companion room), text-free crop A"
+    }
+  },
+  "shots": [
+    {
+      "asset": "rain_window",
+      "start": 0.0,
+      "duration": 2.6,
+      "push_in": 0.05,
+      "caption_style": "outline",
+      "captions": [
+        {"text": "Déjà nuit… t’as prié Maghrib ?", "at": 0.0, "until": 1.5},
+        {"text": "Une alerte à l’heure de chaque adhan", "at": 1.5, "until": 2.6}
+      ]
+    },
+    {
+      "asset": "app_focus_fr",
+      "duration": 2.4,
+      "crop": [0.262, 0.46, 0.774, 0.88],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "band": "solid",
+      "captions": [
+        {"text": "Un écran calme pour prier", "at": 0.0, "until": 1.2},
+        {"text": "Puis un appui sur « J’ai prié »", "at": 1.2, "until": 2.4}
+      ]
+    },
+    {
+      "asset": "app_room_fr",
+      "duration": 2.2,
+      "crop": [0.256, 0.41, 0.744, 0.81],
+      "push_in": 0.04,
+      "caption_style": "band",
+      "band": "solid",
+      "captions": [
+        {"text": "Et ton chat t’attend dans sa chambre", "at": 0.0, "until": 2.2}
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "MishMish",
+    "store_line": "MishMish Pro est un abonnement à renouvellement automatique.",
+    "url_line": "Lien dans la bio",
+    "duration": 2.2
+  },
+  "sound": {
+    "source": "pixabay",
+    "url": "https://cdn.pixabay.com/download/audio/2024/05/31/audio_dfcc64f061.mp3?filename=andrewfai-vocal-mmms-213611.mp3",
+    "page_url": "https://pixabay.com/music/vocal-vocal-mmms-213611/",
+    "licence_url": "https://pixabay.com/service/license-summary/",
+    "title": "Vocal Mmms",
+    "author": "andrewfai",
+    "start": 40.0,
+    "notes": "Same bed as r9-r13 (Pixabay Content License, 3:37, no AI label per the r11 read). start 40.0 differs from earlier uses (5, 20, 30, 60, 90, 120, 150, 180). 40 + 9.4 s < 217 s. Not heard by this session."
+  },
+  "post_caption": "Il fait déjà nuit, la pluie tape sur la vitre… et Maghrib, t’as eu le temps de le prier ?\nEn décembre, à Paris, Maghrib tombe avant 17h. Avec MishMish, tu reçois une alerte à l’heure de chaque adhan. Tu ouvres un écran calme pour prier, tu appuies sur « J’ai prié » et ta prière s’ajoute à ton calendrier. Ton chat t’attend dans sa chambre douillette.\nLes horaires sont calculés pour ton lieu et la méthode de ton choix : vérifie toujours l’horaire de ta mosquée.\nEt toi, l’hiver, Maghrib te surprend où ?\nMishMish est sur l’App Store et Google Play.\nMishMish Pro est un abonnement à renouvellement automatique.\nLien dans la bio",
+  "_tracking": {
+    "post_id": "mm-fr-r14-rain01",
+    "ct": "tiktok-mm-fr-r14-1",
+    "strategy": "S-mm-fr-F4-rain-night-maghrib-question",
+    "strategy_tags": {"hook": "direct-question+mood-stock", "format": "F4-stock-hook+screens", "language": "fr", "mode": "mood+demo", "angle": "dark-early-winter-evening-maghrib", "prayer": "maghrib-named-on-stock-only", "footage": "stock-hook+app-screens"},
+    "account": {"tiktok": "tiktok:@mishmish548"},
+    "slot_utc": {"tiktok": "2026-12-17T19:30:00Z"},
+    "ai_media": false,
+    "gate": "render + contact-sheet PASS (mm:review-render-fr-r14:2026-12-14) + ChatGPT pre-posting score >= 8/10"
+  }
+}

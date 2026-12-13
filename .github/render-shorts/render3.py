@@ -8,7 +8,10 @@ kind "video" -> media/<app>/<id>.mp4   1080x1920, 30 fps, H.264 High + AAC 44.1 
                 media/<app>/<id>.jpg   poster (end of the hook shot, caption visible)
                 media/<app>/<id>.json  render record: every asset with page + licence URL and sha256,
                                        sound bed credit, measured loudness, captions, post caption
-kind "carousel" -> media/<app>/<id>/slide-01.jpg ... (2 or 10 JPGs, 1080x1920) + media/<app>/<id>.json
+kind "carousel" -> media/<app>/<id>/slide-01.jpg ... (2, 3-4 or 10 JPGs, 1080x1920) + media/<app>/<id>.json
+                variants: "before-after" (2), "story" (10), "quiz" (3-4: hook over a stock photo,
+                answers, answer + reason + citation, optional end slide; "prelaunch": true allows a
+                plain brand end slide instead of an app screen)
 Both:            <report>/posters/<app>-<id>.contact.png  contact sheet (video: contact_sheet.py,
                                        hook at 0.3 s + middle of every shot + end card; carousel: all slides)
 
@@ -26,7 +29,8 @@ Rules enforced (fail closed):
 - Sound bed (video): downloaded from its royalty-free source, licence URL recorded, two-pass loudnorm
   to -14 LUFS integrated / -1.5 dBTP; the final file is measured and refused outside -14 +/- 2 LU.
 - Truth: no free / gratuit / مجان anywhere; the end card, the post caption and the last slide of a
-  story carousel name the subscription.
+  story or quiz carousel name the subscription. A prelaunch quiz shows no app screens at all (no
+  mock-ups before real screens exist); its last slide is a brand slide.
 
 Needs ffmpeg + ffprobe on PATH, Pillow (with raqm for right-to-left text) and fonts-noto-core.
 Status when written (8 Dec 2026): written, not yet run (the authoring session had no shell).
@@ -74,6 +78,14 @@ TITLE_SIZES = (96, 88, 80, 72)           # carousel slide text
 SUB_SIZES = (56, 50, 44)                 # carousel slide sub line
 MAX_WORDS = 8                            # per caption screen (owner brief, 8 Dec)
 MAX_SUB_WORDS = 12
+ANSWER_SIZES = (60, 56, 50, 44)          # quiz answers slide: one block per answer line
+MAX_ANSWER_WORDS = 8
+CITE_SIZES = (48, 44, 40)                # quiz answer slide: the legal citation
+MAX_CITE_WORDS = 8
+BRAND_NAME_SIZES = (104, 96, 88)         # prelaunch brand end slide
+BRAND_LINE_SIZES = (56, 52, 48, 44)
+HEX_COLOUR = re.compile(r"^#[0-9A-Fa-f]{6}$")
+MIN_BRAND_CONTRAST = 4.5                 # white text on the brand colour (WCAG AA)
 POP_STEP = 0.15                          # seconds per word for "pop": "words"
 BAND_ALPHA = 224                         # "band" caption style: full-width black band, 88 %
 LAUNCH_UA = "kokolabs-render3/1 (+https://github.com/kokolabs-dev)"
@@ -108,11 +120,12 @@ FORBIDDEN = (re.compile(r"\bfree\b", re.IGNORECASE), re.compile("gratuit", re.IG
 TOP_VIDEO = {"schema", "kind", "app", "id", "lang", "format", "notes", "arabic_font", "assets", "shots",
              "end_card", "sound", "post_caption"}
 TOP_CAROUSEL = {"schema", "kind", "app", "id", "lang", "format", "notes", "arabic_font", "assets", "variant",
-                "slides", "post_caption"}
+                "slides", "post_caption", "prelaunch"}
 ASSET_KEYS = {"type", "source", "url", "page_url", "licence_url", "declared", "title", "author", "notes"}
 SHOT_KEYS = {"asset", "duration", "start", "crop", "push_in", "captions", "caption_style", "notes"}
 CAPTION_KEYS = {"text", "at", "until", "pop"}
-SLIDE_KEYS = {"asset", "at", "crop", "text", "sub", "caption_style", "notes"}
+SLIDE_KEYS = {"asset", "at", "crop", "text", "sub", "caption_style", "notes", "type", "bg", "answers", "cite"}
+SLIDE_COUNTS = {"before-after": (2,), "story": (10,), "quiz": (3, 4)}
 END_KEYS = {"app_name", "store_line", "url_line", "duration"}
 SOUND_KEYS = {"source", "url", "page_url", "licence_url", "title", "author", "start", "notes"}
 
@@ -201,6 +214,19 @@ def check_subscription(text: str, lang: str, where: str) -> None:
         raise StoryboardError(f"no subscription word known for lang {primary!r}; add it to SUBSCRIPTION_WORDS")
     if not any(fold(w) in fold(text) for w in ws):
         raise StoryboardError(f"{where} must name the subscription in {primary!r} (one of {list(ws)})")
+
+
+def hex_rgb(colour: str) -> tuple[int, int, int]:
+    return tuple(int(colour[k:k + 2], 16) for k in (1, 3, 5))
+
+
+def white_contrast(colour: str) -> float:
+    """WCAG contrast ratio of white text on this colour."""
+    def lin(c: int) -> float:
+        c = c / 255
+        return c / 12.92 if c <= 0.04045 else ((c + 0.055) / 1.055) ** 2.4
+    r, g, b = (lin(c) for c in hex_rgb(colour))
+    return 1.05 / (0.2126 * r + 0.7152 * g + 0.0722 * b + 0.05)
 
 
 def host(url: str) -> str:
@@ -431,19 +457,67 @@ def validate(sb, sb_path: pathlib.Path, repo: pathlib.Path) -> dict:
         spec.update(shots=shots, end=end, sound=sound, total=total)
     else:
         variant = sb.get("variant")
-        want = {"before-after": 2, "story": 10}.get(variant)
-        if want is None:
-            raise StoryboardError('variant must be "before-after" (2 slides) or "story" (10 slides)')
+        counts = SLIDE_COUNTS.get(variant)
+        if counts is None:
+            raise StoryboardError('variant must be "before-after" (2 slides), "story" (10 slides) or '
+                                  '"quiz" (3 or 4 slides)')
+        quiz = variant == "quiz"
+        prelaunch = sb.get("prelaunch", False)
+        if not isinstance(prelaunch, bool):
+            raise StoryboardError('prelaunch must be true or false')
+        if prelaunch and not quiz:
+            raise StoryboardError('"prelaunch": true is only allowed on a quiz carousel')
         slides_in = sb.get("slides")
-        if not (isinstance(slides_in, list) and len(slides_in) == want):
-            raise StoryboardError(f"a {variant} carousel has exactly {want} slides")
+        if not (isinstance(slides_in, list) and len(slides_in) in counts):
+            if quiz:
+                raise StoryboardError("a quiz carousel has 3 or 4 slides (hook, answers, answer, optional end slide)")
+            raise StoryboardError(f"a {variant} carousel has exactly {counts[0]} slides")
+        n_slides = len(slides_in)
         slides = []
         for i, s in enumerate(slides_in):
             where = f"slides[{i}]"
             if not isinstance(s, dict):
                 raise StoryboardError(f"{where} must be an object")
             check_keys(s, SLIDE_KEYS, where)
+            stype = s.get("type", "media")
+            if stype not in ("media", "brand"):
+                raise StoryboardError(f'{where}.type must be "media" (default) or "brand"')
+
+            if stype == "brand":
+                # Plain brand end slide: solid brand colour, app name, store line. Pre-launch quiz only.
+                if not (quiz and prelaunch and i == n_slides - 1 and i == 3):
+                    raise StoryboardError(f'{where}: a brand slide is only allowed as slide 4, the last slide of a '
+                                          'quiz carousel with "prelaunch": true')
+                for k in ("asset", "at", "crop", "answers", "cite", "caption_style"):
+                    if k in s:
+                        raise StoryboardError(f"{where}.{k} does not apply to a brand slide")
+                bg = s.get("bg")
+                if not (isinstance(bg, str) and HEX_COLOUR.match(bg)):
+                    raise StoryboardError(f'{where}.bg must be the brand colour as "#RRGGBB"')
+                if white_contrast(bg) < MIN_BRAND_CONTRAST:
+                    raise StoryboardError(f"{where}.bg {bg} is too light for white text (contrast "
+                                          f"{white_contrast(bg):.1f}:1, needs {MIN_BRAND_CONTRAST}:1)")
+                text = text_field(s.get("text"), f"{where}.text (app name)", 30, True)
+                sub = text_field(s.get("sub"), f"{where}.sub (store line)", 120, True)
+                if len(words(text)) > MAX_WORDS:
+                    raise StoryboardError(f"{where}.text has {len(words(text))} words; at most {MAX_WORDS}")
+                if len(words(sub)) > MAX_SUB_WORDS:
+                    raise StoryboardError(f"{where}.sub has {len(words(sub))} words; at most {MAX_SUB_WORDS}")
+                check_forbidden(text + " " + sub, where)
+                all_text += [text, sub]
+                slides.append({"type": "brand", "asset": None, "bg": bg, "at": 0.0, "crop": None,
+                               "text": text, "sub": sub, "answers": [], "cite": "", "style": "plain"})
+                continue
+
+            if "bg" in s:
+                raise StoryboardError(f'{where}.bg only applies to a brand slide ("type": "brand")')
             a = asset_of(s.get("asset"), where)
+            if prelaunch and a["source"] == "app":
+                raise StoryboardError(f"{where}: a prelaunch carousel shows no app screens (no real screens yet, "
+                                      "no mock-ups); end on a brand slide instead")
+            if quiz and i == 0 and (a["source"] not in STOCK or a["type"] != "image"):
+                raise StoryboardError(f"{where}: the quiz hook slide must be a full-bleed stock photo "
+                                      f"(source one of {sorted(STOCK)}, type image)")
             at = number(s.get("at", 0.0), f"{where}.at", 0, 600)
             if a["type"] == "image" and at:
                 raise StoryboardError(f"{where}.at only applies to video assets (frame time)")
@@ -453,18 +527,51 @@ def validate(sb, sb_path: pathlib.Path, repo: pathlib.Path) -> dict:
                 raise StoryboardError(f"{where}.text has {len(words(text))} words; at most {MAX_WORDS}")
             if len(words(sub)) > MAX_SUB_WORDS:
                 raise StoryboardError(f"{where}.sub has {len(words(sub))} words; at most {MAX_SUB_WORDS}")
-            check_forbidden(text + " " + sub, where)
-            all_text += [text, sub]
-            slides.append({"asset": a["name"], "at": at,
-                           "crop": crop_box(s.get("crop"), where, required="mzstatic.com" in host(a["url"])),
-                           "text": text, "sub": sub, "style": style_of(s.get("caption_style"), a, where)})
-        if assets[slides[-1]["asset"]]["source"] != "app":
-            raise StoryboardError("the last slide must show the app (a real app screen)")
-        if variant == "story":
-            check_subscription(slides[-1]["text"] + " " + slides[-1]["sub"], lang, "the last slide")
-        spec.update(variant=variant, slides=slides)
 
-    used = ({s["asset"] for s in spec.get("shots", [])} | {s["asset"] for s in spec.get("slides", [])})
+            answers = []
+            if "answers" in s or (quiz and i == 1):
+                if not (quiz and i == 1):
+                    raise StoryboardError(f"{where}.answers is only allowed on slide 2 of a quiz carousel")
+                ans_in = s.get("answers")
+                if not (isinstance(ans_in, list) and 2 <= len(ans_in) <= 3):
+                    raise StoryboardError(f"{where}.answers must be a list of 2 or 3 short answer lines")
+                if sub:
+                    raise StoryboardError(f"{where}: the answers slide uses answers instead of sub")
+                for k, ans in enumerate(ans_in):
+                    ans = text_field(ans, f"{where}.answers[{k}]", 60, True)
+                    if len(words(ans)) > MAX_ANSWER_WORDS:
+                        raise StoryboardError(f"{where}.answers[{k}] has {len(words(ans))} words; "
+                                              f"at most {MAX_ANSWER_WORDS}")
+                    answers.append(ans)
+
+            cite = ""
+            if "cite" in s or (quiz and i == 2):
+                if not (quiz and i == 2):
+                    raise StoryboardError(f"{where}.cite is only allowed on slide 3 of a quiz carousel")
+                cite = text_field(s.get("cite"), f"{where}.cite (article citation)", 80, True)
+                if len(words(cite)) > MAX_CITE_WORDS:
+                    raise StoryboardError(f"{where}.cite has {len(words(cite))} words; at most {MAX_CITE_WORDS}")
+                if not sub:
+                    raise StoryboardError(f"{where}: the answer slide needs the reason in sub")
+
+            check_forbidden(" ".join([text, sub, cite] + answers), where)
+            all_text += [text, sub, cite] + answers
+            slides.append({"type": "media", "asset": a["name"], "at": at,
+                           "crop": crop_box(s.get("crop"), where, required="mzstatic.com" in host(a["url"])),
+                           "text": text, "sub": sub, "answers": answers, "cite": cite,
+                           "style": style_of(s.get("caption_style"), a, where)})
+        last = slides[-1]
+        if last["type"] != "brand" and assets[last["asset"]]["source"] != "app":
+            raise StoryboardError("the last slide must show the app (a real app screen)"
+                                  + ('; a quiz carousel with "prelaunch": true may end on a brand slide instead'
+                                     if quiz else ""))
+        if variant in ("story", "quiz"):
+            check_subscription(" ".join([last["text"], last["sub"], last["cite"]] + last["answers"]), lang,
+                               "the last slide")
+        spec.update(variant=variant, prelaunch=prelaunch, slides=slides)
+
+    used = ({s["asset"] for s in spec.get("shots", [])}
+            | {s["asset"] for s in spec.get("slides", []) if s.get("asset")})
     unused = sorted(set(assets) - used)
     if unused:
         raise StoryboardError(f"assets {unused} are declared but never used (keep the credit list exact)")
@@ -944,7 +1051,7 @@ def slide_base(asset: dict, path: pathlib.Path, at: float, crop, out: pathlib.Pa
 def write_carousel_sheet(slides: list[pathlib.Path], out: pathlib.Path, te: TextEngine) -> None:
     from PIL import Image, ImageDraw
     cw, ch, pad = 540, 960, 16
-    cols = 2 if len(slides) <= 2 else 5
+    cols = min(len(slides), 5)  # 2 -> 2, quiz 3-4 -> one row, 10 -> 5 x 2
     rows = (len(slides) + cols - 1) // cols
     sheet = Image.new("RGB", (pad + cols * (cw + pad), pad + rows * (ch + pad)), (17, 17, 17))
     d = ImageDraw.Draw(sheet)
@@ -1074,11 +1181,23 @@ def render_storyboard(sb_path: pathlib.Path, repo: pathlib.Path, work_root: path
             shutil.rmtree(sdir)
         sdir.mkdir(parents=True)
         rec = []
+        from PIL import Image
         for k, s in enumerate(spec["slides"]):
+            what = f"slides[{k}]"
+            if s["type"] == "brand":  # prelaunch quiz end slide: solid brand colour, no image, no mock-up
+                nfs, nlines = te.fit(s["text"], BRAND_NAME_SIZES, 1, what + ".text")
+                sfs, slines = te.fit(s["sub"], BRAND_LINE_SIZES, 3, what + ".sub")
+                img = Image.new("RGBA", (W, H), hex_rgb(s["bg"]) + (255,))
+                img.alpha_composite(te.layer([(nlines, nfs), (slines, sfs)], "outline", what, centre_y=860,
+                                             top_min=SAFE_T, bottom_max=H - SAFE_B, scrim=False))
+                img.convert("RGB").save(outputs[k], format="JPEG", quality=92, subsampling=0, optimize=True)
+                rec.append({"slide": outputs[k].name, "type": "brand", "bg": s["bg"], "asset": None,
+                            "text": s["text"], "sub": s["sub"], "px": nfs, "lines": nlines,
+                            "sub_layout": {"px": sfs, "lines": slines}})
+                continue
             a = spec["assets"][s["asset"]]
             base = work / f"slide-base-{k}.png"
             slide_base(a, a["fetched"]["path"], s["at"], s["crop"], base)
-            what = f"slides[{k}]"
             fs, lines = te.fit(s["text"], TITLE_SIZES, CAPTION_MAX_LINES, what + ".text")
             blocks = [(lines, fs)]
             sub_rec = None
@@ -1086,15 +1205,33 @@ def render_storyboard(sb_path: pathlib.Path, repo: pathlib.Path, work_root: path
                 sfs, slines = te.fit(s["sub"], SUB_SIZES, 2, what + ".sub")
                 blocks.append((slines, sfs))
                 sub_rec = {"px": sfs, "lines": slines}
-            from PIL import Image
+            ans_rec = []
+            for j, ans in enumerate(s["answers"]):
+                afs, alines = te.fit(ans, ANSWER_SIZES, 2, f"{what}.answers[{j}]")
+                blocks.append((alines, afs))
+                ans_rec.append({"text": ans, "px": afs, "lines": alines})
+            cite_rec = None
+            if s["cite"]:
+                cfs, clines = te.fit(s["cite"], CITE_SIZES, 2, what + ".cite")
+                blocks.append((clines, cfs))
+                cite_rec = {"text": s["cite"], "px": cfs, "lines": clines}
+            # The answers list needs more height than a title + sub; it may use the safe area down to y=1440.
+            bottom = H - SAFE_B if s["answers"] else 1000
             img = Image.open(base).convert("RGBA")
-            img.alpha_composite(te.layer(blocks, s["style"], what, bottom_max=1000))
+            img.alpha_composite(te.layer(blocks, s["style"], what, bottom_max=bottom))
             img.convert("RGB").save(outputs[k], format="JPEG", quality=92, subsampling=0, optimize=True)
-            rec.append({"slide": outputs[k].name, "asset": s["asset"], "at_s": s["at"], "crop": list(s["crop"]),
-                        "caption_style": s["style"], "text": s["text"], "sub": s["sub"],
-                        "px": fs, "lines": lines, "sub_layout": sub_rec})
+            r = {"slide": outputs[k].name, "asset": s["asset"], "at_s": s["at"], "crop": list(s["crop"]),
+                 "caption_style": s["style"], "text": s["text"], "sub": s["sub"],
+                 "px": fs, "lines": lines, "sub_layout": sub_rec}
+            if ans_rec:
+                r["answers"] = ans_rec
+            if cite_rec:
+                r["cite"] = cite_rec
+            rec.append(r)
         write_carousel_sheet(outputs, posters / sheet_name, te)
         meta.update(variant=spec["variant"], slides=rec)
+        if spec.get("prelaunch"):
+            meta["prelaunch"] = True
         result["size_bytes"] = sum(p.stat().st_size for p in outputs)
     meta["fonts"] = te.used
     meta_path.write_text(json.dumps(meta, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")

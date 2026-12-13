@@ -1,0 +1,68 @@
+{
+  "schema": 3,
+  "kind": "carousel",
+  "variant": "quiz",
+  "prelaunch": true,
+  "app": "anglemort",
+  "id": "am-fr-q-001c-priorite-droite",
+  "lang": "fr-BE",
+  "format": "S-c16-quiz photo-quiz carousel",
+  "notes": "Carousel version of am-fr-q-001-priorite-droite (video), built from its _carousel_plan. Bank item c16-fr-001 (questions-fr-BE.v1.json, bank c16-fr-BE-v1), legal_ref art. 12.3.1 Code de la route (AR 1975), https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu#o8jnpzpdda. Correct answer B. Changes from the plan: slide 2 answers are 3 separate lines (answers), C reads 'Je passe si j'arrive avant elle.' as in the video; slide 3 citation moved to cite (the plan's sub had 13 words, over the 12-word limit); slide 4 is a prelaunch brand slide on Ink #1B1F2A (taken from the C16 icon tile in research/c16-critique-v2.md; confirm against BRAND.md). Same Pexels photo as the video, crops near 9:16. Review on the contact sheet: no readable street signs, plates or faces; band on slide 2 legible; brand slide store line on 3 lines.",
+  "assets": {
+    "crossroads": {
+      "type": "image",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/25037492/pexels-photo-25037492.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "page_url": "https://www.pexels.com/photo/brick-building-by-the-street-25037492/",
+      "licence_url": "https://www.pexels.com/license/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "title": "Brick Building by the Street (quiet city intersection, old brick buildings, cloudy day)",
+      "author": "Joaquin Carfagna (https://www.pexels.com/@joaquin-carfagna-3131171/)",
+      "notes": "Portrait 4427x7870. Declarations carried over from the video storyboard (page read 2026-12-13, not looked at by eye). Not re-checked in this session."
+    }
+  },
+  "slides": [
+    {
+      "asset": "crossroads",
+      "crop": [0, 0, 1, 1],
+      "caption_style": "outline",
+      "text": "Camionnette à droite. Ta rue est plus large.",
+      "sub": "Pas de panneau, pas de marquage. Qui passe ?"
+    },
+    {
+      "asset": "crossroads",
+      "crop": [0.1, 0.1, 0.9, 0.9],
+      "caption_style": "band",
+      "text": "A, B ou C ?",
+      "answers": [
+        "A. Je passe, ma rue est plus large.",
+        "B. Je la laisse passer.",
+        "C. Je passe si j'arrive avant elle."
+      ]
+    },
+    {
+      "asset": "crossroads",
+      "crop": [0.05, 0.15, 0.95, 0.95],
+      "caption_style": "outline",
+      "text": "B : tu la laisses passer.",
+      "sub": "Sans panneau ni marquage : priorité de droite.",
+      "cite": "Code de la route, art. 12.3.1"
+    },
+    {
+      "type": "brand",
+      "bg": "#1B1F2A",
+      "text": "Angle Mort",
+      "sub": "Bientôt sur l'App Store.\n12,99 €, une seule fois.\nPas d'abonnement."
+    }
+  ],
+  "post_caption": "Pas de panneau, pas de marquage. Une camionnette arrive à ta droite, ta rue est plus large. Tu fais quoi ?\n\nRéponse B : tu la laisses passer. Sans panneau ni marquage, c'est la priorité de droite. La largeur de la rue et qui arrive en premier ne changent rien (Code de la route, art. 12.3.1).\n\nQuestion écrite par nous à partir du Code de la route. Ce n'est pas une question de l'examen.\nAngle Mort arrive bientôt sur l'App Store. 12,99 €, une seule fois. Pas d'abonnement.\n\n#permistheorique #codedelaroute #permisB #belgique #bruxelles #wallonie",
+  "_tracking": {
+    "post_id": "am-fr-q-001c",
+    "ct": "tiktok-am-fr-q-001c",
+    "strategy": "S-c16-quiz",
+    "strategy_tags": {"hook": "situation-question", "format": "photo-quiz-carousel", "language": "fr-BE", "bank_item": "c16-fr-001", "serious_fault": false, "pair": "am-fr-q-001 (same question as a video: format test)"},
+    "account": {"tiktok": "tiktok:@anglemort.be (to be created by Karim)", "instagram": "instagram:@anglemort.be (to be created by Karim)"},
+    "slot": "unassigned: the coordinator schedules it next to the video version so the two formats can be compared",
+    "ai_media": false
+  }
+}

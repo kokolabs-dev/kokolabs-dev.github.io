@@ -46,8 +46,7 @@
         "media/cleanstreak/cs-ny27-event-ar/slide-02.jpg"
       ],
       "poster": "media/cleanstreak/cs-ny27-event-ar/slide-01.jpg",
-      "size_bytes": 221056,
-      "status": "rendered"
+      "status": "unchanged"
     },
     {
       "app": "cleanstreak",
@@ -60,7 +59,7 @@
         "media/cleanstreak/cs-ny27-event-en/slide-02.jpg"
       ],
       "poster": "media/cleanstreak/cs-ny27-event-en/slide-01.jpg",
-      "size_bytes": 294258,
+      "size_bytes": 288411,
       "status": "rendered"
     },
     {
@@ -74,7 +73,7 @@
         "media/cleanstreak/cs-ny27-event-fr/slide-02.jpg"
       ],
       "poster": "media/cleanstreak/cs-ny27-event-fr/slide-01.jpg",
-      "size_bytes": 299943,
+      "size_bytes": 290650,
       "status": "rendered"
     },
     {
@@ -441,8 +440,7 @@
       "poster": "media/mishmish/mm-fr-r15-f1-episode-001.jpg",
       "size_bytes": 2429520,
       "duration_s": 12.8,
-      "lufs": -13.9,
-      "status": "rendered"
+      "status": "unchanged"
     },
     {
       "app": "mishmish",
@@ -454,8 +452,7 @@
       "poster": "media/mishmish/mm-fr-r15-f1-isha-winter-001.jpg",
       "size_bytes": 2055005,
       "duration_s": 11.0,
-      "lufs": -13.8,
-      "status": "rendered"
+      "status": "unchanged"
     },
     {
       "app": "mishmish",

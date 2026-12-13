@@ -1,0 +1,242 @@
+{
+  "app": "mishmish",
+  "id": "mm-ar-r9-f1-asr-scroll-002",
+  "kind": "video",
+  "lang": "ar",
+  "format": "F1 POV moment + app payoff, screens only",
+  "storyboard": "content/mishmish/mm-ar-r9-f1-asr-scroll-002/storyboard3.json",
+  "storyboard_sha256": "4d93f8d5529c8177dfc5bbfa5001ee67bec912a2651319ebe79430f45486e669",
+  "renderer": "render3.py",
+  "renderer_version": "3.0",
+  "rendered_at_utc": "2026-12-13T12:40:48Z",
+  "rendered_from_branch": "operator/content-render-fr-r13-2026-12-12",
+  "assets": [
+    {
+      "name": "app_prayers_ar",
+      "type": "image",
+      "source": "app",
+      "title": "",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/36/87/82/3687829c-573e-473e-b407-1eaafa1f1d59/MM-baseline-ar-iphone-01-prayer-times.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "0ef86b9a59b19108534ba34249ae16d14b65cd7b23aca1c7ff2191acebf46ba0",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "app_focus_ar",
+      "type": "image",
+      "source": "app",
+      "title": "",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/79/fe/70/79fe70a7-4f31-0641-1065-d433c7286db4/MM-baseline-ar-iphone-02-focus.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "cf87cd0e82b53997f666cb4d53da4e818fae9669a7322a27a88e32e062565876",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "app_companion_ar",
+      "type": "image",
+      "source": "app",
+      "title": "",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/99/bf/7d99bfa8-bcd9-f3e7-3704-9fe10598ffb7/MM-baseline-ar-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "5ec81865c748e4ec5559225698887752e396aad0a303b5f233e3487767941651",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    }
+  ],
+  "post_caption": "«دقيقة واحدة»… وتأخرت صلاة العصر ساعة؟ أي صلاة تتأخر عندكم أكثر؟\nمشمش يعرض شاشة تركيز عند دخول وقت الصلاة، ويمكنه قفل التطبيقات التي تختارونها على الأجهزة المتوافقة. مشمش على آب ستور وجوجل بلاي. مشمش Pro اشتراك يتجدد تلقائيًا. رابط التحميل في البايو.",
+  "contact_sheet": "mishmish-mm-ar-r9-f1-asr-scroll-002.contact.png",
+  "_tracking": {
+    "post_id": "mm-r9-asr02",
+    "strategy_id": "S-mm-ar-F1-pov-asr-scroll-msa-screens",
+    "strategy_tags": {
+      "hook": "pov-own-moment",
+      "format": "F1-video",
+      "language": "ar-msa",
+      "angle": "story+demo-payoff",
+      "prayer": "asr",
+      "media": "app-screens-only"
+    },
+    "tiktok": {
+      "account": "@mishmish548",
+      "scheduled_utc": "2026-12-16T16:30:00Z"
+    },
+    "instagram_reels": {
+      "account": "@mishmishprayer",
+      "scheduled_utc": "2026-12-16T17:00:00Z"
+    },
+    "youtube_shorts": "no MishMish channel",
+    "appstore_tiktok": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=tiktok-mm-r9-asr02&mt=8",
+    "appstore_instagram": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=ig-mm-r9-asr02&mt=8",
+    "play_tiktok": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dtiktok%26utm_medium%3Dsocial%26utm_campaign%3Dmm-r9-asr02",
+    "play_instagram": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dmm-r9-asr02",
+    "slot_rule": "If the coordinator unholds mm-ar-r9-f1-asr-scroll-001 on 14 Dec, this -002 variant moves to the next empty Arabic slot instead of doubling up."
+  },
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_s": 12.4,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "size_bytes": 1860266,
+    "crf": 20,
+    "integrated_lufs": -13.8
+  },
+  "sound": {
+    "source": "pixabay",
+    "title": "Vocal Mmms",
+    "author": "andrewfai",
+    "url": "https://cdn.pixabay.com/download/audio/2024/05/31/audio_dfcc64f061.mp3?filename=andrewfai-vocal-mmms-213611.mp3",
+    "page_url": "https://pixabay.com/music/vocal-vocal-mmms-213611/",
+    "licence_url": "https://pixabay.com/service/license-summary/",
+    "start": 5.0,
+    "sha256": "d0c41a9c24365d82d3a544f16cf68b3e55765cf090024885b9ea97600232075a",
+    "source_integrated_lufs": -23.2,
+    "source_true_peak_dbtp": -11.87,
+    "target_lufs": -14.0
+  },
+  "shots": [
+    {
+      "asset": "app_prayers_ar",
+      "duration_s": 2.4,
+      "start_s": 0.0,
+      "crop": [
+        0.444,
+        0.487,
+        0.81,
+        0.787
+      ],
+      "push_in": 0.0,
+      "caption_style": "band",
+      "band": "solid",
+      "captions": [
+        {
+          "text": "أذّن العصر",
+          "at": 0.0,
+          "until": 1.0,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "أذّن العصر"
+          ]
+        },
+        {
+          "text": "وأنا، دقيقة واحدة فقط",
+          "at": 1.0,
+          "until": 2.4,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "وأنا، دقيقة واحدة فقط"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_focus_ar",
+      "duration_s": 2.0,
+      "start_s": 0.0,
+      "crop": [
+        0.39,
+        0.43,
+        0.597,
+        0.6
+      ],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "band": "solid",
+      "captions": [
+        {
+          "text": "وبعد ساعة، ما زلت أتصفّح",
+          "at": 0.0,
+          "until": 2.0,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "وبعد ساعة، ما زلت",
+            "أتصفّح"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_focus_ar",
+      "duration_s": 3.2,
+      "start_s": 0.0,
+      "crop": [
+        0.215,
+        0.432,
+        0.795,
+        0.908
+      ],
+      "push_in": 0.04,
+      "caption_style": "band",
+      "band": "solid",
+      "captions": [
+        {
+          "text": "مشمش يعرض شاشة تركيز وقت الصلاة",
+          "at": 0.0,
+          "until": 3.2,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "مشمش يعرض",
+            "شاشة تركيز وقت",
+            "الصلاة"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_companion_ar",
+      "duration_s": 2.4,
+      "start_s": 0.0,
+      "crop": [
+        0.246,
+        0.398,
+        0.766,
+        0.823
+      ],
+      "push_in": 0.04,
+      "caption_style": "band",
+      "band": "solid",
+      "captions": [
+        {
+          "text": "وقطّ صغير يرافقك كل يوم",
+          "at": 0.0,
+          "until": 2.4,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "وقطّ صغير يرافقك كل",
+            "يوم"
+          ]
+        }
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "مشمش",
+    "store_line": "مشمش برو اشتراك يتجدد تلقائيًا.\nآب ستور وجوجل بلاي",
+    "url_line": "قفل التطبيقات على الأجهزة المتوافقة",
+    "duration": 2.4
+  },
+  "site_url": "https://kokolabs-dev.github.io/media/mishmish/mm-ar-r9-f1-asr-scroll-002.mp4",
+  "fonts": [
+    "NotoSansArabic-Bold.ttf"
+  ]
+}

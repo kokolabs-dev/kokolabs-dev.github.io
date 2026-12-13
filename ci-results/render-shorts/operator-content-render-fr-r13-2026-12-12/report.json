@@ -88,7 +88,7 @@
       "storyboard": "content/mishmish/mm-fr-006/storyboard.json",
       "video": "media/mishmish/mm-fr-006.mp4",
       "poster": "media/mishmish/mm-fr-006.jpg",
-      "status": "rendered",
+      "status": "unchanged",
       "size_bytes": 827782,
       "duration_s": 14.0,
       "contact_sheet": "mishmish-mm-fr-006.contact.png"
@@ -99,7 +99,7 @@
       "storyboard": "content/mishmish/mm-fr-007/storyboard.json",
       "video": "media/mishmish/mm-fr-007.mp4",
       "poster": "media/mishmish/mm-fr-007.jpg",
-      "status": "rendered",
+      "status": "unchanged",
       "size_bytes": 790407,
       "duration_s": 13.8,
       "contact_sheet": "mishmish-mm-fr-007.contact.png"
@@ -110,7 +110,7 @@
       "storyboard": "content/mishmish/mm-fr-008/storyboard.json",
       "video": "media/mishmish/mm-fr-008.mp4",
       "poster": "media/mishmish/mm-fr-008.jpg",
-      "status": "rendered",
+      "status": "unchanged",
       "size_bytes": 717772,
       "duration_s": 13.8,
       "contact_sheet": "mishmish-mm-fr-008.contact.png"
@@ -122,7 +122,7 @@
       "video": "media/mishmish/mm-fr-009.mp4",
       "poster": "media/mishmish/mm-fr-009.jpg",
       "status": "rendered",
-      "size_bytes": 680229,
+      "size_bytes": 684315,
       "duration_s": 13.8,
       "contact_sheet": "mishmish-mm-fr-009.contact.png"
     },
@@ -133,7 +133,7 @@
       "video": "media/mishmish/mm-fr-010.mp4",
       "poster": "media/mishmish/mm-fr-010.jpg",
       "status": "rendered",
-      "size_bytes": 698435,
+      "size_bytes": 724889,
       "duration_s": 13.8,
       "contact_sheet": "mishmish-mm-fr-010.contact.png"
     },

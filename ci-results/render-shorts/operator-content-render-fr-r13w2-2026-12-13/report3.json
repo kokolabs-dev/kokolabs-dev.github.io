@@ -45,8 +45,7 @@
       "poster": "media/mishmish/mm-ar-r10-f1-dhuhr-lunch-001.jpg",
       "size_bytes": 2349832,
       "duration_s": 14.0,
-      "lufs": -13.8,
-      "status": "rendered"
+      "status": "unchanged"
     },
     {
       "app": "mishmish",
@@ -287,8 +286,7 @@
       "poster": "media/mishmish/mm-fr-r12-f1-pov-003.jpg",
       "size_bytes": 2279235,
       "duration_s": 12.6,
-      "lufs": -13.7,
-      "status": "rendered"
+      "status": "unchanged"
     },
     {
       "app": "mishmish",
@@ -325,8 +323,7 @@
       "poster": "media/mishmish/mm-fr-r13-f1-pov-005.jpg",
       "size_bytes": 1871468,
       "duration_s": 10.4,
-      "lufs": -13.8,
-      "status": "rendered"
+      "status": "unchanged"
     },
     {
       "storyboard": "content/mishmish/mm-fr-r13-f3-holidays-001/storyboard3.json",

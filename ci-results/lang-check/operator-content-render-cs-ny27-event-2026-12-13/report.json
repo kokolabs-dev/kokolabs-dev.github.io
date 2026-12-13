@@ -4046,7 +4046,8 @@
       "short_message": "خطأ إملائي",
       "replacements": [
         "الباثو",
-        "البانو"
+        "البانو",
+        "يولبا"
       ],
       "severity": "blocking",
       "justification": null
@@ -4094,9 +4095,7 @@
       "replacements": [
         "تختارنها",
         "تختارانها",
-        "تختارينها",
-        "تخت ارونها",
-        "تختا رونها"
+        "تختارينها"
       ],
       "severity": "blocking",
       "justification": null
@@ -4208,8 +4207,7 @@
       "short_message": "خطأ إملائي",
       "replacements": [
         "الباثو",
-        "البانو",
-        "يولبا"
+        "البانو"
       ],
       "severity": "blocking",
       "justification": null
@@ -8469,8 +8467,8 @@
   "tool": "lang-check",
   "api": "https://api.languagetool.org/v2/check",
   "branch": "operator/content-render-cs-ny27-event-2026-12-13",
-  "commit": "1ec9f29bb37322febcfcc5789a1cda3f90dec906",
-  "generated_utc": "2026-12-13T15:07:28Z",
+  "commit": "d6b6ca063c538fc8757dadebeb60771c5a3fa90e",
+  "generated_utc": "2026-12-13T23:27:48Z",
   "language_map": {
     "fr": "fr-BE",
     "nl": "nl-BE",

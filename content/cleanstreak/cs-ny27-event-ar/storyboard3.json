@@ -1,0 +1,50 @@
+{
+  "schema": 3,
+  "kind": "carousel",
+  "variant": "before-after",
+  "app": "cleanstreak",
+  "id": "cs-ny27-event-ar",
+  "lang": "ar-SA",
+  "format": "IAE-NY27",
+  "arabic_font": "sans",
+  "notes": "NOT A SOCIAL POST. App Store In-App Event media for ar-SA 'سنة جديدة: ابدأ عدّادك' (event 28 Dec 2026 - 10 Jan 2027, publish start 19 Dec, submit by 17 Dec). slide-01 = EVENT CARD 1920x1080 (canvas landscape), slide-02 = EVENT DETAILS 1080x1920. Apple guidance (developer.apple.com/app-store/in-app-events/, read 13 Dec 2026): avoid text or logos in the media, especially the event or app name; no borders or gradients; card and details visually continuous. So: no caption words; only the mandatory demo-data label ('بيانات تجريبية', 2 words, RTL, shaped with raqm) in a small pill above the screen. Background: plain hand-chosen deep green #0f2f2a, no stock, no AI imagery. App screen: ar-SA App Store screenshot 01 (full-screen in-app capture, RTL UI, '٤٥ يومًا من دون السجائر'); same URL as cs-ar-r3/r4 pieces (rendered 8 Dec), the 320x480 variant fetched live on 13 Dec 2026. Details crop = the proven counter crop [0.035,0.131,0.965,0.892] (cs-ar-r4); card crop [0.035,0.131,0.965,0.755] = same top, cut above the buttons (set by looking at the thumbnail on 13 Dec). Apple publishes no pixel safe area; the App Store Connect preview is the final check. WRITTEN, NOT YET RENDERED.",
+  "assets": {
+    "counter": {
+      "type": "image",
+      "source": "app",
+      "title": "CleanStreak ar-SA App Store screenshot 01 (progress counter, demo data)",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/ab/95/8dab9504-1169-fe51-2893-7a893eee8051/2026-11-16-ar-SA-01-progress.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418"
+    }
+  },
+  "slides": [
+    {
+      "asset": "counter",
+      "canvas": "landscape",
+      "crop": [0.035, 0.131, 0.965, 0.755],
+      "backdrop": "#0f2f2a",
+      "inset": [0.25, 0.13, 0.75, 0.74],
+      "label": "بيانات تجريبية",
+      "text": "",
+      "notes": "Event card 1920x1080."
+    },
+    {
+      "asset": "counter",
+      "crop": [0.035, 0.131, 0.965, 0.892],
+      "backdrop": "#0f2f2a",
+      "inset": [0.07, 0.10, 0.93, 0.76],
+      "label": "بيانات تجريبية",
+      "text": "",
+      "notes": "Event details 1080x1920."
+    }
+  ],
+  "post_caption": "ليس للنشر على وسائل التواصل. صور حدث CleanStreak داخل التطبيق على App Store (بطاقة الحدث وصفحة التفاصيل). يتطلب التطبيق اشتراكًا.",
+  "_tracking": {
+    "use": "app-store-in-app-event",
+    "event": "سنة جديدة: ابدأ عدّادك",
+    "locales": ["ar-SA"],
+    "post": false,
+    "ai_media": false,
+    "strategy": "In-App Event media (not a social post)"
+  }
+}

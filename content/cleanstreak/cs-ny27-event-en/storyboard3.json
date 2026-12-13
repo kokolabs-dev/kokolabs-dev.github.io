@@ -1,0 +1,49 @@
+{
+  "schema": 3,
+  "kind": "carousel",
+  "variant": "before-after",
+  "app": "cleanstreak",
+  "id": "cs-ny27-event-en",
+  "lang": "en",
+  "format": "IAE-NY27",
+  "notes": "NOT A SOCIAL POST. App Store In-App Event media for 'New Year: Start Your Count' (en-US and en-GB share it; event 28 Dec 2026 - 10 Jan 2027, publish start 19 Dec, submit by 17 Dec). slide-01 = EVENT CARD 1920x1080 (canvas landscape), slide-02 = EVENT DETAILS 1080x1920. Apple guidance (developer.apple.com/app-store/in-app-events/, read 13 Dec 2026): avoid text or logos in the media, especially the event or app name; no borders or gradients (Apple applies its own crops and gradients); keep card and details visually continuous. So: no caption words, no event name, no app name; only the mandatory demo-data label ('Demo data', 2 words) in a small pill above the screen. Background: plain hand-chosen deep green #0f2f2a (close to the live store screenshot backdrop), no stock, no AI imagery. App screen: live us-storefront App Store screenshot 1 (itunes lookup id 6759622418 country=us, read 13 Dec 2026), crops set by looking at the 320x480 thumbnail on 13 Dec: card [0.10,0.275,0.90,0.80] = ring + '2 YEARS without cigarettes' + start date, no headline, no status bar, no buttons; details [0.085,0.245,0.915,0.915] = full screen below the status bar, above the tab bar. Key content sits in the upper 74 % (card) / 76 % (details) because Apple overlays badge, name and description at the bottom; Apple publishes no pixel safe area, so the App Store Connect preview is the final check. WRITTEN, NOT YET RENDERED.",
+  "assets": {
+    "counter": {
+      "type": "image",
+      "source": "app",
+      "title": "CleanStreak App Store screenshot 1 (streak counter, demo data), us storefront",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2a/87/15/2a8715ea-28f3-8d71-7ff3-1222c145bb55/1-Streak.jpg/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/us/app/id6759622418"
+    }
+  },
+  "slides": [
+    {
+      "asset": "counter",
+      "canvas": "landscape",
+      "crop": [0.10, 0.275, 0.90, 0.80],
+      "backdrop": "#0f2f2a",
+      "inset": [0.25, 0.13, 0.75, 0.74],
+      "label": "Demo data",
+      "text": "",
+      "notes": "Event card 1920x1080."
+    },
+    {
+      "asset": "counter",
+      "crop": [0.085, 0.245, 0.915, 0.915],
+      "backdrop": "#0f2f2a",
+      "inset": [0.07, 0.10, 0.93, 0.76],
+      "label": "Demo data",
+      "text": "",
+      "notes": "Event details 1080x1920."
+    }
+  ],
+  "post_caption": "Not for social posting. App Store In-App Event media for CleanStreak (event card and event details page). CleanStreak requires a subscription.",
+  "_tracking": {
+    "use": "app-store-in-app-event",
+    "event": "New Year: Start Your Count",
+    "locales": ["en-US", "en-GB"],
+    "post": false,
+    "ai_media": false,
+    "strategy": "In-App Event media (not a social post)"
+  }
+}

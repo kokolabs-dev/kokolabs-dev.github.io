@@ -5,25 +5,25 @@
   "lang": "fr-BE",
   "format": "S-c16-mistakes text-over-footage",
   "storyboard": "content/anglemort/am-fr-m-001-priorite-pas-toujours/storyboard3.json",
-  "storyboard_sha256": "6edca59570acdcd69fe3100a1db36915a8ff730a9bee4c57f49444f7236c2a98",
+  "storyboard_sha256": "31a733da0e2bc793e3d78a9719f2d8fe80dfa71728e7dc643b7b89d26f59afb6",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-13T07:25:42Z",
-  "rendered_from_branch": "operator/content-render-c16-r1c-2026-12-13",
+  "rendered_at_utc": "2026-12-13T10:02:09Z",
+  "rendered_from_branch": "operator/content-render-c16-r1d-2026-12-13",
   "assets": [
     {
-      "name": "tractor",
+      "name": "trackexit",
       "type": "image",
       "source": "pexels",
-      "title": "Tractor on Dirt Road under Trees",
-      "author": "Muhammad Usman Khan (https://www.pexels.com/@muhammad-usman-khan-520127174/)",
-      "url": "https://images.pexels.com/photos/16324140/pexels-photo-16324140.jpeg?auto=compress&cs=tinysrgb&w=1600",
-      "page_url": "https://www.pexels.com/photo/tractor-on-dirt-road-under-trees-16324140/",
+      "title": "Rural Dirt Road Intersection in Countryside",
+      "author": "Sergej (SK Strannik) (https://www.pexels.com/@strannik-sk/)",
+      "url": "https://images.pexels.com/photos/35368202/pexels-photo-35368202.jpeg?auto=compress&cs=tinysrgb&w=2400",
+      "page_url": "https://www.pexels.com/photo/rural-dirt-road-intersection-in-countryside-35368202/",
       "licence": "Pexels License",
       "licence_url": "https://www.pexels.com/license/",
-      "sha256": "3ac0dafe36b853d9a71898a2360e4fb6e82967de9dd8227ab7c375a2973a2082",
-      "width": 1600,
-      "height": 2400,
+      "sha256": "d4de2c65f1db725ee57dedbb2b56bedd84599980300f2e4148bb570c2a608ab0",
+      "width": 2400,
+      "height": 1600,
       "duration_s": null
     }
   ],
@@ -54,7 +54,7 @@
     "duration_s": 21.1,
     "video_codec": "h264",
     "audio_codec": "aac",
-    "size_bytes": 7047949,
+    "size_bytes": 6752936,
     "crf": 20,
     "integrated_lufs": -13.9
   },
@@ -73,20 +73,20 @@
   },
   "shots": [
     {
-      "asset": "tractor",
-      "duration_s": 3.5,
+      "asset": "trackexit",
+      "duration_s": 2.0,
       "start_s": 0.0,
       "crop": [
+        0.17,
         0.0,
-        0.0,
-        1.0,
+        0.545,
         1.0
       ],
       "push_in": 0.05,
       "caption_style": "outline",
       "captions": [
         {
-          "text": "Il vient de ta droite. Tu cèdes ?",
+          "text": "Il vient de ta\ndroite. Tu cèdes ?",
           "at": 0.0,
           "until": 2.0,
           "pop": "none",
@@ -95,11 +95,26 @@
             "Il vient de ta",
             "droite. Tu cèdes ?"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "asset": "trackexit",
+      "duration_s": 1.5,
+      "start_s": 0.0,
+      "crop": [
+        0.17,
+        0.0,
+        0.545,
+        1.0
+      ],
+      "push_in": 0.05,
+      "caption_style": "outline",
+      "captions": [
         {
           "text": "Pas toujours.",
-          "at": 2.0,
-          "until": 3.5,
+          "at": 0.0,
+          "until": 1.5,
           "pop": "none",
           "px": 92,
           "lines": [
@@ -109,33 +124,48 @@
       ]
     },
     {
-      "asset": "tractor",
-      "duration_s": 3.6,
+      "asset": "trackexit",
+      "duration_s": 1.8,
       "start_s": 0.0,
       "crop": [
-        0.05,
-        0.1,
-        0.95,
-        0.95
+        0.18,
+        0.2,
+        0.53,
+        1.0
       ],
       "push_in": 0.03,
       "caption_style": "outline",
       "captions": [
         {
-          "text": "Il sort d'un chemin de terre ?",
+          "text": "Il sort d'un\nchemin de terre ?",
           "at": 0.0,
           "until": 1.8,
           "pop": "none",
           "px": 92,
           "lines": [
-            "Il sort d'un chemin",
-            "de terre ?"
+            "Il sort d'un",
+            "chemin de terre ?"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "asset": "trackexit",
+      "duration_s": 1.8,
+      "start_s": 0.0,
+      "crop": [
+        0.18,
+        0.2,
+        0.53,
+        1.0
+      ],
+      "push_in": 0.03,
+      "caption_style": "outline",
+      "captions": [
         {
-          "text": "C'est lui qui te laisse passer.",
-          "at": 1.8,
-          "until": 3.6,
+          "text": "C'est lui qui te\nlaisse passer.",
+          "at": 0.0,
+          "until": 1.8,
           "pop": "none",
           "px": 92,
           "lines": [
@@ -146,20 +176,20 @@
       ]
     },
     {
-      "asset": "tractor",
+      "asset": "trackexit",
       "duration_s": 2.4,
       "start_s": 0.0,
       "crop": [
-        0.1,
-        0.15,
-        0.9,
+        0.2,
+        0.3,
+        0.52,
         0.95
       ],
       "push_in": 0.02,
       "caption_style": "outline",
       "captions": [
         {
-          "text": "Code de la route, art. 12.3.1 b)",
+          "text": "Code de la route,\nart. 12.3.1 b)",
           "at": 0.0,
           "until": 2.4,
           "pop": "none",
@@ -172,14 +202,14 @@
       ]
     },
     {
-      "asset": "tractor",
-      "duration_s": 3.6,
+      "asset": "trackexit",
+      "duration_s": 1.8,
       "start_s": 0.0,
       "crop": [
+        0.17,
         0.0,
-        0.0,
-        0.85,
-        0.85
+        0.545,
+        1.0
       ],
       "push_in": 0.03,
       "caption_style": "outline",
@@ -194,11 +224,26 @@
             "Déjà dans le",
             "rond-point ?"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "asset": "trackexit",
+      "duration_s": 1.8,
+      "start_s": 0.0,
+      "crop": [
+        0.17,
+        0.0,
+        0.545,
+        1.0
+      ],
+      "push_in": 0.03,
+      "caption_style": "outline",
+      "captions": [
         {
-          "text": "Celui qui veut entrer t'attend.",
-          "at": 1.8,
-          "until": 3.6,
+          "text": "Celui qui veut\nentrer t'attend.",
+          "at": 0.0,
+          "until": 1.8,
           "pop": "none",
           "px": 92,
           "lines": [
@@ -209,20 +254,20 @@
       ]
     },
     {
-      "asset": "tractor",
+      "asset": "trackexit",
       "duration_s": 2.4,
       "start_s": 0.0,
       "crop": [
-        0.1,
-        0.1,
-        0.95,
+        0.2,
+        0.25,
+        0.52,
         0.95
       ],
       "push_in": 0.02,
       "caption_style": "outline",
       "captions": [
         {
-          "text": "Code de la route, art. 12.3.1",
+          "text": "Code de la route,\nart. 12.3.1",
           "at": 0.0,
           "until": 2.4,
           "pop": "none",
@@ -235,27 +280,28 @@
       ]
     },
     {
-      "asset": "tractor",
+      "asset": "trackexit",
       "duration_s": 2.6,
       "start_s": 0.0,
       "crop": [
+        0.17,
         0.0,
-        0.0,
-        1.0,
+        0.545,
         1.0
       ],
       "push_in": 0.02,
       "caption_style": "outline",
       "captions": [
         {
-          "text": "Pas d'exception ?\nPriorité de droite.",
+          "text": "Pas d'exception ?\nPriorité\nde droite.",
           "at": 0.0,
           "until": 2.6,
           "pop": "none",
           "px": 92,
           "lines": [
             "Pas d'exception ?",
-            "Priorité de droite."
+            "Priorité",
+            "de droite."
           ]
         }
       ]

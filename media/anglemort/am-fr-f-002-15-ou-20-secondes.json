@@ -5,11 +5,11 @@
   "lang": "fr-BE",
   "format": "S-c16-format text-over-footage",
   "storyboard": "content/anglemort/am-fr-f-002-15-ou-20-secondes/storyboard3.json",
-  "storyboard_sha256": "420ad5c43f1d6d7fc77118e42a2a92e798f0f2a4f0b90caa9af455f04b659691",
+  "storyboard_sha256": "7eb41a88a27cd6c4333ba25179121cf85b49b7564fa6d413fc59b1c2444a7d56",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-13T07:25:07Z",
-  "rendered_from_branch": "operator/content-render-c16-r1c-2026-12-13",
+  "rendered_at_utc": "2026-12-13T10:01:37Z",
+  "rendered_from_branch": "operator/content-render-c16-r1d-2026-12-13",
   "assets": [
     {
       "name": "redlight",
@@ -53,7 +53,7 @@
     "duration_s": 21.6,
     "video_codec": "h264",
     "audio_codec": "aac",
-    "size_bytes": 5019439,
+    "size_bytes": 5085045,
     "crf": 20,
     "integrated_lufs": -14.1
   },
@@ -73,7 +73,7 @@
   "shots": [
     {
       "asset": "redlight",
-      "duration_s": 3.5,
+      "duration_s": 1.8,
       "start_s": 0.0,
       "crop": [
         0.0,
@@ -85,7 +85,7 @@
       "caption_style": "outline",
       "captions": [
         {
-          "text": "Tu as 15 secondes. Ou 20.",
+          "text": "Tu as 15 secondes.\nOu 20.",
           "at": 0.0,
           "until": 1.8,
           "pop": "none",
@@ -94,16 +94,31 @@
             "Tu as 15 secondes.",
             "Ou 20."
           ]
-        },
+        }
+      ]
+    },
+    {
+      "asset": "redlight",
+      "duration_s": 1.7,
+      "start_s": 0.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "push_in": 0.05,
+      "caption_style": "outline",
+      "captions": [
         {
-          "text": "Ça dépend de ta Région.",
-          "at": 1.8,
-          "until": 3.5,
+          "text": "Ça dépend\nde ta Région.",
+          "at": 0.0,
+          "until": 1.7,
           "pop": "none",
           "px": 92,
           "lines": [
-            "Ça dépend de ta",
-            "Région."
+            "Ça dépend",
+            "de ta Région."
           ]
         }
       ]
@@ -162,7 +177,7 @@
     },
     {
       "asset": "redlight",
-      "duration_s": 3.6,
+      "duration_s": 1.6,
       "start_s": 0.0,
       "crop": [
         0.15,
@@ -183,11 +198,26 @@
             "Wallonie :",
             "20 secondes."
           ]
-        },
+        }
+      ]
+    },
+    {
+      "asset": "redlight",
+      "duration_s": 2.0,
+      "start_s": 0.0,
+      "crop": [
+        0.15,
+        0.1,
+        0.85,
+        0.85
+      ],
+      "push_in": 0.04,
+      "caption_style": "outline",
+      "captions": [
         {
           "text": "Depuis le\n19/11/2026.",
-          "at": 1.6,
-          "until": 3.6,
+          "at": 0.0,
+          "until": 2.0,
           "pop": "none",
           "px": 92,
           "lines": [
@@ -199,7 +229,7 @@
     },
     {
       "asset": "redlight",
-      "duration_s": 3.6,
+      "duration_s": 1.8,
       "start_s": 0.0,
       "crop": [
         0.1,
@@ -211,7 +241,7 @@
       "caption_style": "outline",
       "captions": [
         {
-          "text": "En Wallonie, un corrigé à la fin.",
+          "text": "En Wallonie, un\ncorrigé à la fin.",
           "at": 0.0,
           "until": 1.8,
           "pop": "none",
@@ -220,16 +250,31 @@
             "En Wallonie, un",
             "corrigé à la fin."
           ]
-        },
+        }
+      ]
+    },
+    {
+      "asset": "redlight",
+      "duration_s": 1.8,
+      "start_s": 0.0,
+      "crop": [
+        0.1,
+        0.05,
+        0.9,
+        0.85
+      ],
+      "push_in": 0.03,
+      "caption_style": "outline",
+      "captions": [
         {
-          "text": "Et tu vas jusqu'au bout.",
-          "at": 1.8,
-          "until": 3.6,
+          "text": "Et tu vas\njusqu'au bout.",
+          "at": 0.0,
+          "until": 1.8,
           "pop": "none",
           "px": 92,
           "lines": [
-            "Et tu vas jusqu'au",
-            "bout."
+            "Et tu vas",
+            "jusqu'au bout."
           ]
         }
       ]

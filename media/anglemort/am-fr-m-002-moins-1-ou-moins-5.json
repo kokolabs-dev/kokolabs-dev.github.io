@@ -5,11 +5,11 @@
   "lang": "fr-BE",
   "format": "S-c16-mistakes text-over-footage",
   "storyboard": "content/anglemort/am-fr-m-002-moins-1-ou-moins-5/storyboard3.json",
-  "storyboard_sha256": "e072089273b7ad595ae17206177b4a2f52f0b662d464a2ab26dc53dee00f2c06",
+  "storyboard_sha256": "2a37bb62253b9b3cfcbffd1c012b29aebd5cd76fb551b90f56c955c14abfb8a8",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-13T07:26:27Z",
-  "rendered_from_branch": "operator/content-render-c16-r1c-2026-12-13",
+  "rendered_at_utc": "2026-12-13T10:02:46Z",
+  "rendered_from_branch": "operator/content-render-c16-r1d-2026-12-13",
   "assets": [
     {
       "name": "fogred",
@@ -54,7 +54,7 @@
     "duration_s": 22.0,
     "video_codec": "h264",
     "audio_codec": "aac",
-    "size_bytes": 6580388,
+    "size_bytes": 6500697,
     "crf": 20,
     "integrated_lufs": -13.8
   },
@@ -74,7 +74,7 @@
   "shots": [
     {
       "asset": "fogred",
-      "duration_s": 3.8,
+      "duration_s": 2.0,
       "start_s": 0.0,
       "crop": [
         0.2,
@@ -86,24 +86,40 @@
       "caption_style": "outline",
       "captions": [
         {
-          "text": "Tu sais jamais si c'est −1 ou −5.",
+          "text": "Tu sais jamais\nsi c'est −1\nou −5.",
           "at": 0.0,
           "until": 2.0,
           "pop": "none",
           "px": 92,
           "lines": [
-            "Tu sais jamais si",
-            "c'est −1 ou −5."
+            "Tu sais jamais",
+            "si c'est −1",
+            "ou −5."
           ]
-        },
+        }
+      ]
+    },
+    {
+      "asset": "fogred",
+      "duration_s": 1.8,
+      "start_s": 0.0,
+      "crop": [
+        0.2,
+        0.0,
+        1.0,
+        0.55
+      ],
+      "push_in": 0.05,
+      "caption_style": "outline",
+      "captions": [
         {
-          "text": "Alors repère celles qui coûtent 5.",
-          "at": 2.0,
-          "until": 3.8,
+          "text": "Repère celles\nqui coûtent 5.",
+          "at": 0.0,
+          "until": 1.8,
           "pop": "none",
           "px": 92,
           "lines": [
-            "Alors repère celles",
+            "Repère celles",
             "qui coûtent 5."
           ]
         }
@@ -149,22 +165,21 @@
       "caption_style": "outline",
       "captions": [
         {
-          "text": "Questions sur la\nvitesse max : −5.",
+          "text": "Vitesse max\ndépassée : −5.",
           "at": 0.0,
           "until": 2.6,
           "pop": "none",
           "px": 92,
           "lines": [
-            "Questions sur la",
-            "vitesse max :",
-            "−5."
+            "Vitesse max",
+            "dépassée : −5."
           ]
         }
       ]
     },
     {
       "asset": "fogred",
-      "duration_s": 3.6,
+      "duration_s": 1.8,
       "start_s": 0.0,
       "crop": [
         0.3,
@@ -176,7 +191,7 @@
       "caption_style": "outline",
       "captions": [
         {
-          "text": "Feu rouge à 3 h, carrefour vide ?",
+          "text": "Feu rouge à 3 h,\ncarrefour vide ?",
           "at": 0.0,
           "until": 1.8,
           "pop": "none",
@@ -185,11 +200,26 @@
             "Feu rouge à 3 h,",
             "carrefour vide ?"
           ]
-        },
+        }
+      ]
+    },
+    {
+      "asset": "fogred",
+      "duration_s": 1.8,
+      "start_s": 0.0,
+      "crop": [
+        0.3,
+        0.0,
+        0.9,
+        0.48
+      ],
+      "push_in": 0.04,
+      "caption_style": "outline",
+      "captions": [
         {
           "text": "Tu attends.\nArt. 61.1, 1°",
-          "at": 1.8,
-          "until": 3.6,
+          "at": 0.0,
+          "until": 1.8,
           "pop": "none",
           "px": 92,
           "lines": [
@@ -201,7 +231,7 @@
     },
     {
       "asset": "fogred",
-      "duration_s": 3.6,
+      "duration_s": 1.8,
       "start_s": 0.0,
       "crop": [
         0.25,
@@ -213,20 +243,35 @@
       "caption_style": "outline",
       "captions": [
         {
-          "text": "Sens interdit, mais le GPS insiste ?",
+          "text": "Sens interdit ?\nLe GPS insiste.",
           "at": 0.0,
           "until": 1.8,
           "pop": "none",
           "px": 92,
           "lines": [
-            "Sens interdit, mais",
-            "le GPS insiste ?"
+            "Sens interdit ?",
+            "Le GPS insiste."
           ]
-        },
+        }
+      ]
+    },
+    {
+      "asset": "fogred",
+      "duration_s": 1.8,
+      "start_s": 0.0,
+      "crop": [
+        0.25,
+        0.0,
+        0.95,
+        0.5
+      ],
+      "push_in": 0.03,
+      "caption_style": "outline",
+      "captions": [
         {
-          "text": "Tu n'entres pas. Art. 68, C1",
-          "at": 1.8,
-          "until": 3.6,
+          "text": "Tu n'entres pas.\nArt. 68, C1",
+          "at": 0.0,
+          "until": 1.8,
           "pop": "none",
           "px": 92,
           "lines": [
@@ -250,7 +295,7 @@
       "caption_style": "outline",
       "captions": [
         {
-          "text": "Deux comme ça, et c'est raté.",
+          "text": "Deux comme ça,\net c'est raté.",
           "at": 0.0,
           "until": 2.6,
           "pop": "none",

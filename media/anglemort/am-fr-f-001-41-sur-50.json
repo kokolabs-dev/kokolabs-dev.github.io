@@ -5,11 +5,11 @@
   "lang": "fr-BE",
   "format": "S-c16-format text-over-footage",
   "storyboard": "content/anglemort/am-fr-f-001-41-sur-50/storyboard3.json",
-  "storyboard_sha256": "38797a65e57684c867505f5cd67048b11f00cef3bd92996c43994c1de144527d",
+  "storyboard_sha256": "ff3ecb4009245c47e8fe08f907eb6e35abff99a08bd566bd71ce9e8becdf9b6c",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-13T07:24:19Z",
-  "rendered_from_branch": "operator/content-render-c16-r1c-2026-12-13",
+  "rendered_at_utc": "2026-12-13T10:00:53Z",
+  "rendered_from_branch": "operator/content-render-c16-r1d-2026-12-13",
   "assets": [
     {
       "name": "windshield",
@@ -53,7 +53,7 @@
     "duration_s": 24.9,
     "video_codec": "h264",
     "audio_codec": "aac",
-    "size_bytes": 6960619,
+    "size_bytes": 6903662,
     "crf": 20,
     "integrated_lufs": -14.0
   },
@@ -111,14 +111,14 @@
       "caption_style": "outline",
       "captions": [
         {
-          "text": "41 sur 50 pour réussir.",
+          "text": "41 sur 50\npour réussir.",
           "at": 0.0,
           "until": 2.5,
           "pop": "none",
           "px": 92,
           "lines": [
-            "41 sur 50 pour",
-            "réussir."
+            "41 sur 50",
+            "pour réussir."
           ]
         }
       ]
@@ -163,7 +163,7 @@
       "caption_style": "outline",
       "captions": [
         {
-          "text": "Une faute grave : −5 points.",
+          "text": "Une faute grave :\n−5 points.",
           "at": 0.0,
           "until": 2.5,
           "pop": "none",
@@ -177,7 +177,7 @@
     },
     {
       "asset": "windshield",
-      "duration_s": 3.5,
+      "duration_s": 2.0,
       "start_s": 0.0,
       "crop": [
         0.1,
@@ -198,11 +198,26 @@
             "2 fautes graves :",
             "40/50 max."
           ]
-        },
+        }
+      ]
+    },
+    {
+      "asset": "windshield",
+      "duration_s": 1.5,
+      "start_s": 0.0,
+      "crop": [
+        0.1,
+        0.0,
+        0.9,
+        0.8
+      ],
+      "push_in": 0.04,
+      "caption_style": "outline",
+      "captions": [
         {
           "text": "Donc c'est raté.",
-          "at": 2.0,
-          "until": 3.5,
+          "at": 0.0,
+          "until": 1.5,
           "pop": "none",
           "px": 92,
           "lines": [
@@ -213,7 +228,7 @@
     },
     {
       "asset": "windshield",
-      "duration_s": 5.4,
+      "duration_s": 1.9,
       "start_s": 0.0,
       "crop": [
         0.05,
@@ -225,7 +240,7 @@
       "caption_style": "outline",
       "captions": [
         {
-          "text": "Grave = infraction du 3e ou 4e degré.",
+          "text": "Grave = infraction\ndu 3e ou 4e degré.",
           "at": 0.0,
           "until": 1.9,
           "pop": "none",
@@ -234,27 +249,57 @@
             "Grave = infraction",
             "du 3e ou 4e degré."
           ]
-        },
+        }
+      ]
+    },
+    {
+      "asset": "windshield",
+      "duration_s": 1.8,
+      "start_s": 0.0,
+      "crop": [
+        0.05,
+        0.0,
+        0.95,
+        0.85
+      ],
+      "push_in": 0.03,
+      "caption_style": "outline",
+      "captions": [
         {
-          "text": "Ex. : feu rouge, sens interdit.",
-          "at": 1.9,
-          "until": 3.7,
+          "text": "Ex. : feu rouge,\nsens interdit.",
+          "at": 0.0,
+          "until": 1.8,
           "pop": "none",
           "px": 92,
           "lines": [
             "Ex. : feu rouge,",
             "sens interdit."
           ]
-        },
+        }
+      ]
+    },
+    {
+      "asset": "windshield",
+      "duration_s": 1.7,
+      "start_s": 0.0,
+      "crop": [
+        0.05,
+        0.0,
+        0.95,
+        0.85
+      ],
+      "push_in": 0.03,
+      "caption_style": "outline",
+      "captions": [
         {
-          "text": "Et les questions de vitesse maximale.",
-          "at": 3.7,
-          "until": 5.4,
+          "text": "Et les questions\nde vitesse max.",
+          "at": 0.0,
+          "until": 1.7,
           "pop": "none",
           "px": 92,
           "lines": [
-            "Et les questions de",
-            "vitesse maximale."
+            "Et les questions",
+            "de vitesse max."
           ]
         }
       ]

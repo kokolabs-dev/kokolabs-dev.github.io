@@ -5,11 +5,11 @@
   "lang": "fr-BE",
   "format": "S-c16-quiz photo-quiz video",
   "storyboard": "content/anglemort/am-fr-q-002-pietons-faute-grave/storyboard3.json",
-  "storyboard_sha256": "c09062a6e7ea5ede2fffb33034fef0c7fa36b3b4ce7a4d65e3658098ee6cc69d",
+  "storyboard_sha256": "cdca3aec16e65ea19e4f84d9e5b51058415916076e3c5f4638c8605b8a33a577",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-13T07:27:20Z",
-  "rendered_from_branch": "operator/content-render-c16-r1c-2026-12-13",
+  "rendered_at_utc": "2026-12-13T10:04:08Z",
+  "rendered_from_branch": "operator/content-render-c16-r1d-2026-12-13",
   "assets": [
     {
       "name": "crosswalk",
@@ -54,7 +54,7 @@
     "duration_s": 24.9,
     "video_codec": "h264",
     "audio_codec": "aac",
-    "size_bytes": 6581505,
+    "size_bytes": 6638911,
     "crf": 20,
     "integrated_lufs": -14.0
   },
@@ -74,7 +74,7 @@
   "shots": [
     {
       "asset": "crosswalk",
-      "duration_s": 4.5,
+      "duration_s": 1.5,
       "start_s": 0.0,
       "crop": [
         0.0,
@@ -86,7 +86,7 @@
       "caption_style": "outline",
       "captions": [
         {
-          "text": "La voiture devant toi ralentit.",
+          "text": "La voiture devant\ntoi ralentit.",
           "at": 0.0,
           "until": 1.5,
           "pop": "none",
@@ -95,22 +95,53 @@
             "La voiture devant",
             "toi ralentit."
           ]
-        },
+        }
+      ]
+    },
+    {
+      "asset": "crosswalk",
+      "duration_s": 1.5,
+      "start_s": 0.0,
+      "crop": [
+        0.0,
+        0.15,
+        1.0,
+        1.0
+      ],
+      "push_in": 0.05,
+      "caption_style": "outline",
+      "captions": [
         {
-          "text": "Passage pour piétons, sans feux.",
-          "at": 1.5,
-          "until": 3.0,
+          "text": "Passage pour\npiétons,\nsans feux.",
+          "at": 0.0,
+          "until": 1.5,
           "pop": "none",
           "px": 92,
           "lines": [
             "Passage pour",
-            "piétons, sans feux."
+            "piétons,",
+            "sans feux."
           ]
-        },
+        }
+      ]
+    },
+    {
+      "asset": "crosswalk",
+      "duration_s": 1.5,
+      "start_s": 0.0,
+      "crop": [
+        0.0,
+        0.15,
+        1.0,
+        1.0
+      ],
+      "push_in": 0.05,
+      "caption_style": "outline",
+      "captions": [
         {
-          "text": "Tu peux la dépasser ?",
-          "at": 3.0,
-          "until": 4.5,
+          "text": "Tu peux la\ndépasser ?",
+          "at": 0.0,
+          "until": 1.5,
           "pop": "none",
           "px": 92,
           "lines": [
@@ -211,7 +242,7 @@
       "caption_style": "outline",
       "captions": [
         {
-          "text": "Tu réponds quoi ? 3 secondes.",
+          "text": "Tu réponds quoi ?\n3 secondes.",
           "at": 0.0,
           "until": 2.0,
           "pop": "none",
@@ -225,7 +256,7 @@
     },
     {
       "asset": "crosswalk",
-      "duration_s": 6.0,
+      "duration_s": 2.0,
       "start_s": 0.0,
       "crop": [
         0.05,
@@ -237,31 +268,62 @@
       "caption_style": "outline",
       "captions": [
         {
-          "text": "Réponse A : non, tu restes derrière.",
+          "text": "Réponse A : non,\ntu restes\nderrière.",
           "at": 0.0,
           "until": 2.0,
           "pop": "none",
           "px": 92,
           "lines": [
             "Réponse A : non,",
-            "tu restes derrière."
+            "tu restes",
+            "derrière."
           ]
-        },
+        }
+      ]
+    },
+    {
+      "asset": "crosswalk",
+      "duration_s": 2.2,
+      "start_s": 0.0,
+      "crop": [
+        0.05,
+        0.15,
+        0.95,
+        0.95
+      ],
+      "push_in": 0.03,
+      "caption_style": "outline",
+      "captions": [
         {
           "text": "Un piéton est\npeut-être caché.",
-          "at": 2.0,
-          "until": 4.2,
+          "at": 0.0,
+          "until": 2.2,
           "pop": "none",
           "px": 92,
           "lines": [
             "Un piéton est",
             "peut-être caché."
           ]
-        },
+        }
+      ]
+    },
+    {
+      "asset": "crosswalk",
+      "duration_s": 1.8,
+      "start_s": 0.0,
+      "crop": [
+        0.05,
+        0.15,
+        0.95,
+        0.95
+      ],
+      "push_in": 0.03,
+      "caption_style": "outline",
+      "captions": [
         {
-          "text": "Code de la route, art. 17.2, 5°",
-          "at": 4.2,
-          "until": 6.0,
+          "text": "Code de la route,\nart. 17.2, 5°",
+          "at": 0.0,
+          "until": 1.8,
           "pop": "none",
           "px": 92,
           "lines": [

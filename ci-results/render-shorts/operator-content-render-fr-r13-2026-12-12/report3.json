@@ -1,6 +1,6 @@
 {
   "renderer_version": "3.0",
-  "ok": false,
+  "ok": true,
   "results": [
     {
       "app": "cleanstreak",
@@ -182,7 +182,7 @@
       "contact_sheet": "mishmish-mm-ar-r6-f4-practice-rain-001.contact.png",
       "video": "media/mishmish/mm-ar-r6-f4-practice-rain-001.mp4",
       "poster": "media/mishmish/mm-ar-r6-f4-practice-rain-001.jpg",
-      "size_bytes": 2714890,
+      "size_bytes": 2766062,
       "duration_s": 10.2,
       "lufs": -13.6,
       "status": "rendered"
@@ -218,8 +218,7 @@
       "poster": "media/mishmish/mm-ar-r8-f4-fajr-winter-001.jpg",
       "size_bytes": 3401836,
       "duration_s": 13.2,
-      "lufs": -13.7,
-      "status": "rendered"
+      "status": "unchanged"
     },
     {
       "storyboard": "content/mishmish/mm-ar-r9-f1-asr-scroll-001/storyboard3.json",
@@ -228,9 +227,17 @@
       "schema_check": "would be invalid: assets.hand_scroll.declared must list ['no-identifiable-faces', 'no-logos', 'not-ai-generated'] (checked by looking at the asset page before use)"
     },
     {
+      "app": "mishmish",
+      "id": "mm-ar-r9-f1-asr-scroll-002",
+      "kind": "video",
       "storyboard": "content/mishmish/mm-ar-r9-f1-asr-scroll-002/storyboard3.json",
-      "status": "invalid",
-      "error": "format is longer than 40 characters"
+      "contact_sheet": "mishmish-mm-ar-r9-f1-asr-scroll-002.contact.png",
+      "video": "media/mishmish/mm-ar-r9-f1-asr-scroll-002.mp4",
+      "poster": "media/mishmish/mm-ar-r9-f1-asr-scroll-002.jpg",
+      "size_bytes": 1860266,
+      "duration_s": 12.4,
+      "lufs": -13.8,
+      "status": "rendered"
     },
     {
       "storyboard": "content/mishmish/mm-ar-r9-f3-5adhans-001/storyboard3.json",
@@ -257,7 +264,7 @@
         "media/mishmish/mm-ar-r9-f3-5adhans-002/slide-10.jpg"
       ],
       "poster": "media/mishmish/mm-ar-r9-f3-5adhans-002/slide-01.jpg",
-      "size_bytes": 1580423,
+      "size_bytes": 1594373,
       "status": "rendered"
     },
     {

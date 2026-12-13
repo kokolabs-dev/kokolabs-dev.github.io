@@ -1,0 +1,111 @@
+{
+  "schema": 3,
+  "kind": "carousel",
+  "variant": "story",
+  "app": "mishmish",
+  "id": "mm-fr-r13-f3-holidays-001",
+  "lang": "fr",
+  "format": "F3 story carousel, holidays",
+  "arabic_font": "sans",
+  "notes": "ext:mm:content-fr-r13-posts-rq:2026-12-13. TikTok photo mode only (IG carousels got 1-7 views, readout 11 Dec). 10 slides, story template: 1 hook, 2 second hook, 3-9 seven tips, 10 app + subscription. NEW MOMENT: the year-end school holidays (posting Mon 21 Dec 2026; French Christmas holidays run from Sat 19 Dec, so the wording stays generic: 'vacances de fin d'année', no dates). Save-worthy list format like mm-fr-r11-f3-ramadan-001 and mm-ar-r6-f3-workday-7ideas-001. NO prayer time printed (no Fajr / Isha time anywhere); travel tip sends the viewer to the local mosque (listing l.23). SCREENS: live FR App Store screenshots of MishMish 1.0.20 (itunes lookup id 6788795610 country=fr, read 13 Dec 2026). 04-adhkar looked at full size by this session: title 'Matin : une sélection d'adhkar' at y ~0.41-0.425, so the r11 crop [0.215,0.43,0.795,0.93] (ratio 0.534, renderer trims ~0.013 top and bottom) leaves it out; '0 sur 3' counter at ~0.82-0.88 below the band; the band covers the Arabic text and 'Sens', so the slide names the counter, not the text. 05-personal-practice looked at full size (layout in mm-fr-r13-f1-pov-004 notes), crop [0.215,0.35,0.795,0.825]: with title + sub the band reaches about source y 0.54, so the slide talks about validating (both 'Valider' buttons and the Tasbih row stay visible), not about the Lecture du Coran row. 02-focus ONLY with the lower crop [0.215,0.46,0.795,0.94]. 03-companion-room full crop (slide 9) and second crop [0.215,0.40,0.795,0.88] (slide 10, as r11). 06-insights full crop. 01-prayer-times NOT used. STOCK (both already looked at and rendered by earlier sessions, per mm-fr-r11-f3-ramadan-001 notes): Pixabay video 31549 (snowy forest at sunrise, frames 4/9/14 s seen: no people, no logos, no text) and Pixabay photo 3434857, ONLY the tea-glass crop [0.55,0,0.925,1] (the lantern carries readable Arabic newsprint; x0 0.55 stays right of it, crop already rendered on mm-ar-r8 slide 8). REVIEW CHECKS: (1) slide 2: no lantern panel or newsprint at the left edge; (2) slide 6: no island / status icons / rounded corner at the top right (else y0 0.36), 'Valider' visible below the band; (3) slide 7: 'Matin' title absent or above the band, counter '0 sur 3' visible; (4) slide 5: no 'Dhuhr' text; (5) no status bar, store headline or phone bezel on slides 5-10; (6) slides 1, 3, 4 are the same forest clip as r11 slides 2/3/5: acceptable for a different series, flag it if the reviewer finds r11 and r13 look alike. Gate before posting: render + contact-sheet PASS + ChatGPT pre-posting score >= 8/10. ai_media false. Last slide wording «Abonnement MishMish Pro, renouvelé automatiquement» (KNOWN_ISSUES l.45; no paywall-truth verdict in data/). lang-check: tested 13 Dec 2026 on api.languagetool.org fr-BE with the exact strings: blocking hits only adhan, adhkar, MishMish (allowlisted).",
+  "assets": {
+    "winter_dawn_stream": {
+      "type": "video",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2020/01/24/31549-387675144_large.mp4",
+      "page_url": "https://pixabay.com/videos/sunrise-winter-forest-river-ice-31549/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "title": "Sunrise, Winter, Forest, River, Ice",
+      "author": "Joe_hackney"
+    },
+    "tea_tray": {
+      "type": "image",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/photo/2018/05/27/22/55/lantern-3434857_1280.jpg",
+      "page_url": "https://pixabay.com/photos/lantern-ramadan-tea-egypt-3434857/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "title": "Lantern, Ramadan, Tea, Egypt (only the tea-glass crop without the lantern is used)",
+      "author": "Ahmedsaborty"
+    },
+    "app_focus_fr": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/03/0e/50030e0e-b684-e17d-5de7-4800565d99de/MM-baseline-fr-iphone-02-focus.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/fr/app/id6788795610",
+      "title": "MishMish FR App Store screenshot 02 (focus screen, demo data), lower crop only"
+    },
+    "app_practice_fr": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/ad/f8/65adf8bd-5072-3873-c2a7-d42f2be4765b/MM-baseline-fr-iphone-05-personal-practice.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/fr/app/id6788795610",
+      "title": "MishMish FR App Store screenshot 05 (personal practice, demo data)"
+    },
+    "app_adhkar_fr": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/64/57/15/6457159f-88b1-5485-fffe-b11c689b5c29/MM-baseline-fr-iphone-04-adhkar.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/fr/app/id6788795610",
+      "title": "MishMish FR App Store screenshot 04 (adhkar)"
+    },
+    "app_insights_fr": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/c6/53/84c65376-e4e6-03d9-6f6e-128d7969345e/MM-baseline-fr-iphone-06-insights.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/fr/app/id6788795610",
+      "title": "MishMish FR App Store screenshot 06 (insights, demo data)"
+    },
+    "app_room_fr": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/8b/f4/5d8bf444-295d-03be-b09b-9e408a0e3757/MM-baseline-fr-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/fr/app/id6788795610",
+      "title": "MishMish FR App Store screenshot 03 (companion room)"
+    }
+  },
+  "slides": [
+    {"asset": "winter_dawn_stream", "at": 4.0, "caption_style": "outline",
+     "text": "Vacances : tes prières partent aussi en vacances ?",
+     "sub": "7 astuces pour garder le rythme, à enregistrer"},
+    {"asset": "tea_tray", "crop": [0.55, 0.0, 0.925, 1.0], "caption_style": "outline",
+     "text": "Sans cours ni boulot, les repères sautent",
+     "sub": "Et les prières glissent, l’une après l’autre"},
+    {"asset": "winter_dawn_stream", "at": 9.0, "caption_style": "outline",
+     "text": "1. Active l’alerte de chaque adhan",
+     "sub": "Même quand tes journées n’ont plus d’horaire"},
+    {"asset": "winter_dawn_stream", "at": 14.0, "caption_style": "outline",
+     "text": "2. En voyage, change de ville dans l’appli",
+     "sub": "Horaires selon le lieu choisi ; vérifie avec ta mosquée"},
+    {"asset": "app_focus_fr", "crop": [0.215, 0.46, 0.795, 0.94], "caption_style": "band",
+     "text": "3. Maison bruyante ? Un écran calme pour prier",
+     "sub": "Blocage d’applis sur les appareils compatibles"},
+    {"asset": "app_practice_fr", "crop": [0.215, 0.35, 0.795, 0.825], "caption_style": "band",
+     "text": "4. Ajoute une petite pratique",
+     "sub": "Tu la valides chaque jour, à ton rythme"},
+    {"asset": "app_adhkar_fr", "crop": [0.215, 0.43, 0.795, 0.93], "caption_style": "band",
+     "text": "5. Tes adhkar du matin, avec compteur",
+     "sub": "Une phrase à la fois, à ton rythme"},
+    {"asset": "app_insights_fr", "crop": [0.215, 0.36, 0.795, 0.84], "caption_style": "band",
+     "text": "6. Note chaque prière, même en vacances",
+     "sub": "Ton calendrier garde la trace de tes journées"},
+    {"asset": "app_room_fr", "crop": [0.215, 0.36, 0.795, 0.84], "caption_style": "band",
+     "text": "7. Un petit rituel : salue ton chat",
+     "sub": "Ton compagnon MishMish, dans sa chambre douillette"},
+    {"asset": "app_room_fr", "crop": [0.215, 0.40, 0.795, 0.88], "caption_style": "band",
+     "text": "Tes vacances, avec MishMish",
+     "sub": "Abonnement MishMish Pro, renouvelé automatiquement"}
+  ],
+  "post_caption": "Les vacances de fin d’année sont là : plus de cours, plus de réveil, et les prières glissent sans qu’on s’en rende compte.\nSept astuces pour garder le rythme : active l’alerte de chaque adhan, change de ville dans l’appli quand tu voyages (et vérifie l’horaire de la mosquée du coin), garde un écran calme pour prier, ajoute une petite pratique, lis tes adhkar du matin avec le compteur, note chaque prière et passe saluer ton chat.\nEnregistre ce post avant de partir. Et toi, quelle est ton astuce pour les vacances ?\nAbonnement MishMish Pro, renouvelé automatiquement, sur l’App Store et Google Play.\nLien dans la bio",
+  "_tracking": {
+    "post_id": "mm-fr-r13-holidays01",
+    "ct": "tiktok-mm-fr-r13-3",
+    "strategy": "S-mm-fr-F3-holiday-7-tips",
+    "strategy_tags": {"hook": "relatable-question+list", "format": "F3-story-10", "language": "fr", "mode": "utility+demo", "angle": "keep-prayers-during-year-end-holidays", "prayer": "all-unnamed", "footage": "stock+app-screens"},
+    "account": {"tiktok": "tiktok:@mishmish548, photo mode (French MishMish account once created and connected in Zernio)", "instagram": "none: carousels die on IG (1-7 views)"},
+    "slot_utc": {"tiktok_photo": "2026-12-21T12:00:00Z"},
+    "ai_media": false,
+    "gate": "render + contact-sheet review + ChatGPT pre-posting score >= 8/10"
+  }
+}

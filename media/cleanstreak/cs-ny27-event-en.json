@@ -1,0 +1,116 @@
+{
+  "app": "cleanstreak",
+  "id": "cs-ny27-event-en",
+  "kind": "carousel",
+  "lang": "en",
+  "format": "IAE-NY27",
+  "storyboard": "content/cleanstreak/cs-ny27-event-en/storyboard3.json",
+  "storyboard_sha256": "c974d0d721f673f4333bf47c0698d12ac510978eeb54d3dc60b34519f8e61034",
+  "renderer": "render3.py",
+  "renderer_version": "3.0",
+  "rendered_at_utc": "2026-12-13T15:04:58Z",
+  "rendered_from_branch": "operator/content-render-cs-ny27-event-2026-12-13",
+  "assets": [
+    {
+      "name": "counter",
+      "type": "image",
+      "source": "app",
+      "title": "CleanStreak App Store screenshot 1 (streak counter, demo data), us storefront",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2a/87/15/2a8715ea-28f3-8d71-7ff3-1222c145bb55/1-Streak.jpg/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/us/app/id6759622418",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "bf41b2f0923a99331c0e0f82ecd1cd939a55bd9f6fea747463f4ef5c6fc932ac",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    }
+  ],
+  "post_caption": "Not for social posting. App Store In-App Event media for CleanStreak (event card and event details page). CleanStreak requires a subscription.",
+  "contact_sheet": "cleanstreak-cs-ny27-event-en.contact.png",
+  "_tracking": {
+    "use": "app-store-in-app-event",
+    "event": "New Year: Start Your Count",
+    "locales": [
+      "en-US",
+      "en-GB"
+    ],
+    "post": false,
+    "ai_media": false,
+    "strategy": "In-App Event media (not a social post)"
+  },
+  "variant": "before-after",
+  "slides": [
+    {
+      "slide": "slide-01.jpg",
+      "asset": "counter",
+      "at_s": 0.0,
+      "crop": [
+        0.1,
+        0.275,
+        0.9,
+        0.8
+      ],
+      "caption_style": "band",
+      "text": "",
+      "sub": "",
+      "px": null,
+      "lines": [],
+      "sub_layout": null,
+      "canvas": "landscape",
+      "size": [
+        1920,
+        1080
+      ],
+      "backdrop": "#0f2f2a",
+      "inset": [
+        0.25,
+        0.13,
+        0.75,
+        0.74
+      ],
+      "screen_box": [
+        729,
+        140,
+        1191,
+        799
+      ],
+      "label": "Demo data"
+    },
+    {
+      "slide": "slide-02.jpg",
+      "asset": "counter",
+      "at_s": 0.0,
+      "crop": [
+        0.085,
+        0.245,
+        0.915,
+        0.915
+      ],
+      "caption_style": "band",
+      "text": "",
+      "sub": "",
+      "px": null,
+      "lines": [],
+      "sub_layout": null,
+      "backdrop": "#0f2f2a",
+      "inset": [
+        0.07,
+        0.1,
+        0.93,
+        0.76
+      ],
+      "screen_box": [
+        178,
+        192,
+        901,
+        1459
+      ],
+      "label": "Demo data"
+    }
+  ],
+  "fonts": [
+    "NotoSans-Bold.ttf"
+  ]
+}

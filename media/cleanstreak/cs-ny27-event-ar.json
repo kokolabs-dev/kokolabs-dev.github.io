@@ -1,0 +1,115 @@
+{
+  "app": "cleanstreak",
+  "id": "cs-ny27-event-ar",
+  "kind": "carousel",
+  "lang": "ar-SA",
+  "format": "IAE-NY27",
+  "storyboard": "content/cleanstreak/cs-ny27-event-ar/storyboard3.json",
+  "storyboard_sha256": "5e95013fd16937c3764e211faaa1adc12a57c120fbeeab5182a2e7bc8c340d82",
+  "renderer": "render3.py",
+  "renderer_version": "3.0",
+  "rendered_at_utc": "2026-12-13T15:04:57Z",
+  "rendered_from_branch": "operator/content-render-cs-ny27-event-2026-12-13",
+  "assets": [
+    {
+      "name": "counter",
+      "type": "image",
+      "source": "app",
+      "title": "CleanStreak ar-SA App Store screenshot 01 (progress counter, demo data)",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/ab/95/8dab9504-1169-fe51-2893-7a893eee8051/2026-11-16-ar-SA-01-progress.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "53c1eb318952b7fcd9730ac9f80367ab98f3d23efee9b5f318a3e427ec0f4c59",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    }
+  ],
+  "post_caption": "ليس للنشر على وسائل التواصل. صور حدث CleanStreak داخل التطبيق على App Store (بطاقة الحدث وصفحة التفاصيل). يتطلب التطبيق اشتراكًا.",
+  "contact_sheet": "cleanstreak-cs-ny27-event-ar.contact.png",
+  "_tracking": {
+    "use": "app-store-in-app-event",
+    "event": "سنة جديدة: ابدأ عدّادك",
+    "locales": [
+      "ar-SA"
+    ],
+    "post": false,
+    "ai_media": false,
+    "strategy": "In-App Event media (not a social post)"
+  },
+  "variant": "before-after",
+  "slides": [
+    {
+      "slide": "slide-01.jpg",
+      "asset": "counter",
+      "at_s": 0.0,
+      "crop": [
+        0.035,
+        0.131,
+        0.965,
+        0.755
+      ],
+      "caption_style": "band",
+      "text": "",
+      "sub": "",
+      "px": null,
+      "lines": [],
+      "sub_layout": null,
+      "canvas": "landscape",
+      "size": [
+        1920,
+        1080
+      ],
+      "backdrop": "#0f2f2a",
+      "inset": [
+        0.25,
+        0.13,
+        0.75,
+        0.74
+      ],
+      "screen_box": [
+        734,
+        140,
+        1186,
+        799
+      ],
+      "label": "بيانات تجريبية"
+    },
+    {
+      "slide": "slide-02.jpg",
+      "asset": "counter",
+      "at_s": 0.0,
+      "crop": [
+        0.035,
+        0.131,
+        0.965,
+        0.892
+      ],
+      "caption_style": "band",
+      "text": "",
+      "sub": "",
+      "px": null,
+      "lines": [],
+      "sub_layout": null,
+      "backdrop": "#0f2f2a",
+      "inset": [
+        0.07,
+        0.1,
+        0.93,
+        0.76
+      ],
+      "screen_box": [
+        183,
+        192,
+        896,
+        1459
+      ],
+      "label": "بيانات تجريبية"
+    }
+  ],
+  "fonts": [
+    "NotoSansArabic-Bold.ttf"
+  ]
+}

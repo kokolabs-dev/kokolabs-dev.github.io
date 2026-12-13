@@ -7,7 +7,7 @@
   "format": "F4 countdown goal + app demo",
   "arabic_font": "sans",
   "band": "solid",
-  "notes": "prop:mm:content-ar-r11-posts:2026-12-13. Ramadan audience build (Ramadan expected ~8 Feb 2027; on 21 Dec that is 49 days = seven weeks, hence «تقريبًا»). One idea: start the on-time prayer habit now, not on the first night of Ramadan. Hook = countdown + the viewer's own goal in first person («وأريد أن أدخله وصلاتي منتظمة»), the countdown family of mm-ar-r8-f3-ramadan-8weeks-001 but as a video with a goal line, so it is tagged countdown-goal. Payoff on the visible 'لقد صلّيت' button, then adhkar with counter. Crops (all proven): ar 02 focus cat [0.39,0.43,0.597,0.60] (hook, 2-line captions); ar 01 prayer list [0.444,0.487,0.81,0.787] one-line captions, push_in 0; ar 02 lower [0.215,0.432,0.795,0.908] one-line captions; ar 04 adhkar counter [0.356,0.738,0.6,0.938] at most 2 lines, push_in 0 (only shown static so far). No ar 06, no stock, no AI media. VALID POSTING WINDOW 19-25 Dec 2026 (seven weeks ± 3 days); after 25 Dec change the hook and caption to «ستة أسابيع». Claims map to the live ar listing (alert at prayer time, focus screen, log, adhkar with counter); blocking only in the post caption with «على الأجهزة المتوافقة». REVIEW CHECKS: (1) shot 1 captions at most 2 lines, cat circle readable below; (2) shots 2 and 3 captions on ONE line; (3) shot 4 at most 2 lines, counter not cut at the band edges; (4) no status bar, bezel or store headline. Status: written, not yet rendered.",
+  "notes": "prop:mm:content-ar-r11-posts:2026-12-13. Ramadan audience build (Ramadan expected ~8 Feb 2027; on 21 Dec that is 49 days = seven weeks, hence «تقريبًا»). One idea: start the on-time prayer habit now, not on the first night of Ramadan. Hook = countdown + the viewer's own goal in first person («وأريد أن أدخله وصلاتي منتظمة»), the countdown family of mm-ar-r8-f3-ramadan-8weeks-001 but as a video with a goal line, so it is tagged countdown-goal. Payoff on the visible 'لقد صلّيت' button, then adhkar with counter. Crops (all proven): ar 02 focus cat [0.39,0.43,0.597,0.60] (hook, 2-line captions); ar 01 prayer list [0.444,0.487,0.81,0.787] one-line captions, push_in 0; ar 02 lower [0.215,0.432,0.795,0.908] one-line captions; ar 04 adhkar counter [0.356,0.738,0.6,0.938] at most 2 lines, push_in 0 (only shown static so far). No ar 06, no stock, no AI media. VALID POSTING WINDOW 19-25 Dec 2026 (seven weeks ± 3 days); after 25 Dec change the hook and caption to «ستة أسابيع». Claims map to the live ar listing (alert at prayer time, focus screen, log, adhkar with counter); blocking only in the post caption with «على الأجهزة المتوافقة». REVIEW CHECKS: (1) shot 1 captions at most 2 lines, cat circle readable below; (2) shots 2 and 3 captions on ONE line; (3) shot 4 at most 2 lines, counter not cut at the band edges; (4) no status bar, bezel or store headline. Status: written, not yet rendered. REVIEW 2026-12-14 (prop:mm:review-render-ar-r11): FIX shot 3 caption 1 ('شاشة هادئة وقت الصلاة' laid out on 2 lines on the one-line 02-lower crop, render record) -> 'شاشة هادئة'; FIX shot 4 (same adhkar crop as pray-places slide 9, where the UI line 'أتممت هذا الذكر' sits right above the band) -> crop [0.356,0.72,0.6,0.92] so it hides under the 2-line band. Re-render, then check on the contact sheet: (5) shot 3 both captions on one line; (6) shot 4 top ~170 px free of readable text, 'أتممت هذا الذكر' hidden, counter circle whole below the band, 'التالي' not cut at the bottom edge.",
   "assets": {
     "app_prayers_ar": {
       "type": "image",
@@ -58,13 +58,13 @@
       "push_in": 0.04,
       "caption_style": "band",
       "captions": [
-        {"text": "شاشة هادئة وقت الصلاة", "at": 0.0, "until": 1.5},
+        {"text": "شاشة هادئة", "at": 0.0, "until": 1.5},
         {"text": "ثم: لقد صلّيت", "at": 1.5, "until": 3.0}
       ]
     },
     {
       "asset": "app_adhkar_ar",
-      "crop": [0.356, 0.738, 0.6, 0.938],
+      "crop": [0.356, 0.72, 0.6, 0.92],
       "duration": 2.4,
       "push_in": 0,
       "caption_style": "band",

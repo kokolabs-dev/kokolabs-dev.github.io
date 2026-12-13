@@ -7,7 +7,7 @@
   "format": "F1 number hook, screen-only",
   "arabic_font": "sans",
   "band": "solid",
-  "notes": "prop:mm:content-ar-r11-posts:2026-12-13. NEW hook strategy for MishMish Arabic: number-hook (a concrete count in second 1, carried to the payoff). Why: the first CleanStreak follow came from the concrete-number carousel «٢٠ ريال باليوم» (readout 13 Dec), and no MishMish post has tested a number hook yet. Side-by-side arm against the control mm-ar-r11-f1-maghrib-road-001: same format, same four crops in the same order, same sound and start, same posting time 24 h apart; only the hook changes. Still the viewer's own moment in second 1 (five prayers, five times 'in a bit'), payoff on the visible 'لقد صلّيت' button ('five times'). First person, MSA-light; the number is spelled in letters (no digits on screen). One idea: five 'in a bit's become five taps. Crops (all proven, see the control's notes): ar 01 prayer list [0.444,0.487,0.81,0.787] one-line captions, push_in 0; ar 02 focus cat [0.39,0.43,0.597,0.60]; ar 02 lower [0.215,0.432,0.795,0.908] one-line captions; ar 03 room [0.246,0.398,0.766,0.823]. No ar 06, no stock, no AI media. Claims: reminder at prayer time, focus screen, prayer log via 'لقد صلّيت', cat companion (live ar listing); blocking only in the post caption with «على الأجهزة المتوافقة». REVIEW CHECKS: (1) shot 1 both captions on ONE line; (2) shot 3 both captions on one line, 'لقد صلّيت' button whole below the band; (3) no status bar, bezel or store headline. Status: written, not yet rendered.",
+  "notes": "prop:mm:content-ar-r11-posts:2026-12-13. NEW hook strategy for MishMish Arabic: number-hook (a concrete count in second 1, carried to the payoff). Why: the first CleanStreak follow came from the concrete-number carousel «٢٠ ريال باليوم» (readout 13 Dec), and no MishMish post has tested a number hook yet. Side-by-side arm against the control mm-ar-r11-f1-maghrib-road-001: same format, same four crops in the same order, same sound and start, same posting time 24 h apart; only the hook changes. Still the viewer's own moment in second 1 (five prayers, five times 'in a bit'), payoff on the visible 'لقد صلّيت' button ('five times'). First person, MSA-light; the number is spelled in letters (no digits on screen). One idea: five 'in a bit's become five taps. Crops (all proven, see the control's notes): ar 01 prayer list [0.444,0.487,0.81,0.787] one-line captions, push_in 0; ar 02 focus cat [0.39,0.43,0.597,0.60]; ar 02 lower [0.215,0.432,0.795,0.908] one-line captions; ar 03 room [0.246,0.398,0.766,0.823]. No ar 06, no stock, no AI media. Claims: reminder at prayer time, focus screen, prayer log via 'لقد صلّيت', cat companion (live ar listing); blocking only in the post caption with «على الأجهزة المتوافقة». REVIEW CHECKS: (1) shot 1 both captions on ONE line; (2) shot 3 both captions on one line, 'لقد صلّيت' button whole below the band; (3) no status bar, bezel or store headline. Status: written, not yet rendered. REVIEW 2026-12-14 (prop:mm:review-render-ar-r11): FIX shot 1 (both captions on 2 lines on the one-line 01 crop; poster shows 'وخمس مرات: بعد / قليل' with the band ending ~40 px above 'الفجر') -> 'خمس صلوات يوميًا' / 'وأقول: بعد قليل'; FIX shot 3 (both captions on 2 lines on the one-line 02-lower crop, render record) -> 'ومع مشمش' / 'أضغط: لقد صلّيت' (fits like the control's 'ثم أضغط: لقد صلّيت'). The number now lives in the hook and the payoff 'وتُسجَّل صلواتي الخمس' (shot 4, unchanged). Re-render, then check: (4) every caption on shots 1 and 3 on ONE line, in particular 'خمس صلوات يوميًا' (16 chars, never rendered before).",
   "assets": {
     "app_prayers_ar": {
       "type": "image",
@@ -36,8 +36,8 @@
       "push_in": 0,
       "caption_style": "band",
       "captions": [
-        {"text": "خمس صلوات في اليوم", "at": 0.0, "until": 1.2, "pop": "words"},
-        {"text": "وخمس مرات: بعد قليل", "at": 1.2, "until": 2.4}
+        {"text": "خمس صلوات يوميًا", "at": 0.0, "until": 1.2, "pop": "words"},
+        {"text": "وأقول: بعد قليل", "at": 1.2, "until": 2.4}
       ]
     },
     {
@@ -57,8 +57,8 @@
       "push_in": 0.04,
       "caption_style": "band",
       "captions": [
-        {"text": "ومع مشمش، شاشة هادئة", "at": 0.0, "until": 1.4},
-        {"text": "خمس مرات: لقد صلّيت", "at": 1.4, "until": 3.0}
+        {"text": "ومع مشمش", "at": 0.0, "until": 1.4},
+        {"text": "أضغط: لقد صلّيت", "at": 1.4, "until": 3.0}
       ]
     },
     {

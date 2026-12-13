@@ -1,0 +1,116 @@
+{
+  "schema": 3,
+  "kind": "video",
+  "app": "cleanstreak",
+  "id": "cs-en-r3-coffee-001",
+  "lang": "en-US",
+  "format": "F4-en (render3, no AI)",
+  "notes": "Piece 1 of 4 for @cleanstreak.app4, slot Thu 17 Dec. Task prop:cs:content-en-app4-r2-posts:2026-12-13. WRITTEN, NOT YET RENDERED. F4 text-hook over full-bleed footage, then one real app screen. Hook = trigger moment + CONCRETE NUMBER (13 Dec lesson: the only CleanStreak follow came from the '20 riyals a day' number carousel): 'First coffee. First craving?' then 'Give it 16 seconds.' 16 s = one box-breathing cycle exactly as printed on the en-GB-07 store screenshot ('Inhale for 4 seconds, hold for 4, exhale for 4, hold for 4', read by fix r1 of car-001). The breathing steps are shown as outline captions over stock footage, NOT over the workbook screen: the workbook screen cannot be cropped to 9:16 with full card width, no header and no tab bar (header 0.074-0.19, Box Breathing card from 0.277, tab bar 0.905), so this piece does not use it. HARD RULES FROM THE 13 DEC car-001/ba-001 REVIEWS, applied here: every caption <= 8 words and <= 2 lines, every line estimated to fit at 92 px (Noto Sans Bold advance widths, <= 9.4 em incl. outline) so the renderer never wraps a third line or leaves an orphan; app screen cropped EXACTLY 9:16 in source pixels (900 x 1600 of 1290 x 2796) with push_in 0; header, status bar, bezel, Reset Streak and store headline all outside the crop; band on a text-free area (the ring); 'Demo data' on the app-screen caption; render3 on this base has no 'band': 'solid' (validate() accepts only outline|band, render3.py style_of), so the header is cropped out instead. Stock: Pixabay 69435 and 180 are the clips of cs-ar-r3-018 with the same trim ranges (cezve 0.5-2.9 s there, 0.3-2.9 s here; hand_cup 0.5-2.7 s there and here); whether 018 was rendered is not on record in data/, and neither page states the clip length, so if a trim runs past the end render3 fails loudly (fix: move start to 0.0). Pixabay 69435 page re-read 13 Dec 2026: 'Pouring Turkish coffee into a cup', MockupGraphics, 31 Mar 2021, 1920x1080, 'Free for use under the Pixabay Content License', no AI label, tags top view / white cup, no person tags. Pixabay 180 page read by cs-ar-r3-018 on 10 Dec 2026 (tags include Person / Pink shirt): the contact sheet must confirm no face in the 9:16 centre; if one shows, replace shot 2's asset by cezve_pour start 1.0 (same caption). Stock has no crop: render3 scales to cover and takes the centre 9:16 window (x 0.342-0.658 of a 1920x1080 frame). Sound bed: the CC0 pad used by car-001 at a different start (30 s); coordinator -m1 remix optional (see _sound_m1).",
+  "_lesson_applied": "Number in the first two seconds (13 Dec: only CS follow came from a concrete-number hook) + the viewer's own trigger moment (morning coffee), never scenery (11 Dec rule 2).",
+  "_ai_media": false,
+  "assets": {
+    "cezve_pour": {
+      "type": "video",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2021/03/30/69435-531102111_large.mp4",
+      "page_url": "https://pixabay.com/videos/coffee-turkish-coffee-cezve-69435/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "title": "Pouring Turkish coffee into a cup",
+      "author": "MockupGraphics",
+      "notes": "page re-read 13 Dec 2026 (see notes); same file and trim range as cs-ar-r3-018 shot 1"
+    },
+    "hand_cup": {
+      "type": "video",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2015/08/09/180-135788610_large.mp4",
+      "page_url": "https://pixabay.com/videos/coffee-cup-ceramic-hand-beverage-180/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "title": "Hand holding a coffee cup",
+      "author": "Republica",
+      "notes": "same file and trim as cs-ar-r3-018 shot 2; contact sheet confirms no face"
+    },
+    "counter": {
+      "type": "image",
+      "source": "app",
+      "title": "CleanStreak US store screenshot 1 Streak (demo data)",
+      "author": "CleanStreak",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2a/87/15/2a8715ea-28f3-8d71-7ff3-1222c145bb55/1-Streak.jpg/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/us/app/id6759622418"
+    }
+  },
+  "shots": [
+    {
+      "asset": "cezve_pour",
+      "start": 0.3,
+      "duration": 2.6,
+      "push_in": 0.05,
+      "caption_style": "outline",
+      "captions": [
+        { "text": "First coffee.\nFirst craving?", "at": 0.0, "until": 1.2 },
+        { "text": "Give it\n16 seconds.", "at": 1.2, "until": 2.6, "pop": "words" }
+      ]
+    },
+    {
+      "asset": "hand_cup",
+      "start": 0.5,
+      "duration": 2.2,
+      "push_in": 0.04,
+      "caption_style": "outline",
+      "captions": [
+        { "text": "4 in, 4 hold,\n4 out, 4 hold", "at": 0.0, "until": 2.2 }
+      ]
+    },
+    {
+      "asset": "counter",
+      "duration": 2.4,
+      "crop": [0.15116, 0.2995, 0.84884, 0.87175],
+      "push_in": 0.0,
+      "notes": "CROP C1, exactly 9:16 on the real 1290x2796 asset: width 0.69768 x 1290 = 900 px, height 0.57225 x 2796 = 1600 px (ffmpeg trunc to even: 900 x 1600; 900/1600 = 0.5625), so the cover scale is 1.2x with no side cut. Measured landmarks (fix r1 of ba-001 on this image): phone screen x 0.105-0.895 (bezel to 0.102 / from 0.898) -> 59 px margin each side; status-bar clock ~0.21 and the 'Cigarettes' header above the ring -> out (y0 0.2995); ring 0.292-0.617 (top 21 px of the ring arc cut, graphic only, under the TikTok top bar); '2' 0.675-0.716 -> output y ~1260; 'YEARS' ~0.74; 'without cigarettes' 0.757-0.780 -> output y ~1535-1613 (inside the frame, in TikTok's lower UI zone); Log Urge / Share 0.823-0.868 -> kept, bottom margin 10 px; Reset Streak button from 0.875 -> out (9 px). Band for a 2-line 92 px caption = output y ~321-620 = source y 0.395-0.484: inside the ring, 0.19 of image height above the number. NOT MEASURED: the ring's and the buttons' x extent (ring ~0.148-0.852 if circular: about 4 px of its sides may be cut; button labels are centred). Review must confirm no label is cut at the left/right edge.",
+      "caption_style": "band",
+      "captions": [
+        { "text": "Streak still going\nDemo data", "at": 0.0, "until": 2.4 }
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "CleanStreak",
+    "store_line": "Subscription required, auto-renews\nApp Store",
+    "url_line": "Not medical treatment",
+    "duration": 2.6
+  },
+  "sound": {
+    "source": "wikimedia-cc0",
+    "title": "bee-hive-pad-master",
+    "author": "John Bartmann",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/John_Bartmann_-_bee-hive-pad-master_%28audio%29.ogg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:John_Bartmann_-_bee-hive-pad-master_(audio).ogg",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "start": 30.0,
+    "notes": "CC0 1.0, same file as cs-en-r3-car-001 (start 120 there). 4:04 file: 30 s + 9.8 s is inside it."
+  },
+  "_sound_m1": "Optional coordinator remix as for cs-ar-r3-014-m1: Pixabay 'Vocal Mmms' (https://pixabay.com/music/vocal-vocal-mmms-213611/, Pixabay Content License) + a soft pour/whoosh, about -14 LUFS. A pad alone was judged flat on 014 (LRA 0.7 LU).",
+  "post_caption": "First coffee, first craving? Give it 16 seconds.\nBox breathing: in for 4, hold for 4, out for 4, hold for 4. Then drink your coffee.\n\nWhich coffee is the hardest one for you? Tell us in the comments.\n\nCleanStreak counts your streak, lets you log urges and has short breathing exercises. The app screen in this video shows demo data.\nSubscription required (App Store), renews automatically unless canceled. Not medical treatment.\n\n#quitsmoking #stopsmoking #cravings #boxbreathing #morningcoffee",
+  "_strategy": {
+    "id": "cs-en-s03",
+    "hook": "trigger-moment + concrete number ('16 seconds')",
+    "format": "F4-en-render3 (text hook over footage, one app screen)",
+    "lang": "en-US",
+    "mode": "tip+demo",
+    "angle": "morning-coffee craving, box breathing"
+  },
+  "_tracking": {
+    "account": "tiktok:@cleanstreak.app4",
+    "tiktok": "https://apps.apple.com/us/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-en-r3-coffee-001&mt=8",
+    "instagram": "https://apps.apple.com/us/app/id6759622418?pt=<PT_TOKEN>&ct=instagram-cs-en-r3-coffee-001&mt=8",
+    "ai_media": false
+  },
+  "_claims": [
+    { "on_screen": "First coffee. First craving?", "description": "question about the viewer's moment, no app claim" },
+    { "on_screen": "Give it 16 seconds. / 4 in, 4 hold, 4 out, 4 hold", "description": "one box-breathing cycle = 4+4+4+4 s, as printed on the en-GB-07 store screenshot Box Breathing card (seen by car-001 fix r1, 13 Dec). A suggestion, no promise that the craving goes away" },
+    { "on_screen": "Streak still going / Demo data", "description": "US listing: 'Follow your streak, celebrate milestones'; 1-Streak screenshot shows '2 YEARS without cigarettes' (demo data)" },
+    { "on_screen": "Subscription required, auto-renews / App Store / Not medical treatment", "description": "US lookup 13 Dec 2026 (v3.0.8): 'New users need a subscription to complete setup.' / 'Subscriptions renew automatically at the displayed price unless canceled.' / 'not medical advice'" },
+    { "on_screen": "post caption: has short breathing exercises / log urges", "description": "US promo text (9 Dec): 'Log cravings, try short breathing exercises'; Log Urge button on 1-Streak" }
+  ]
+}

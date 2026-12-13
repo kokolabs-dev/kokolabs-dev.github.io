@@ -1,0 +1,113 @@
+{
+  "schema": 3,
+  "kind": "video",
+  "app": "cleanstreak",
+  "id": "cs-en-r3-day730-001",
+  "lang": "en-US",
+  "format": "F2-en video (render3, no AI)",
+  "notes": "Piece 4 of 4 for @cleanstreak.app4, slot Sun 20 Dec. Task prop:cs:content-en-app4-r2-posts:2026-12-13. WRITTEN, NOT YET RENDERED. F2 before/after told as a VIDEO with a concrete-number hook ('Day 1 vs day 730'), so the account gets a format comparison with cs-en-r3-ba-001 (F2 as a 2-slide photo carousel, cs-en-s02, 16 Dec): same before/after idea, different number hook and medium. 730 days = the '2 YEARS' shown on the 1-Streak store screenshot (demo data), so the 'after' is a real labelled demo screen and promises no result. Footage: Pexels 8388280 (the account's series clip, car-001 / ba-001), trims 14.0-16.4, 24.0-26.2 and 30.0-32.0 s, all inside the 0:34 clip; the page describes it as 'while driving', so the review rejects any frame showing a moving road, a readable wheel badge or a face, and swaps the trim start (candidates 6.0, 18.0, 27.0 s). Same hard rules as cs-en-r3-coffee-001: captions <= 8 words and <= 2 lines, each line estimated to fit at 92 px; counter crop C1 exactly 9:16 (900 x 1600 px of 1290 x 2796), push_in 0, header / status bar / bezel / Reset Streak out, band on the ring (2-line caption band = source y 0.395-0.484), 'Demo data' on the app caption; no 'band': 'solid' on this render3, so the header is cropped out. Sound: CC0 pad at start 150 s.",
+  "_lesson_applied": "Number in the first frame (13 Dec follow lesson); before = the viewer's day-1 situation in the parked car, after = real demo counter, never scenery.",
+  "_ai_media": false,
+  "assets": {
+    "car_hands": {
+      "type": "video",
+      "source": "pexels",
+      "title": "A Person's Hands on a Steering Wheel",
+      "author": "cottonbro studio",
+      "url": "https://videos.pexels.com/video-files/8388280/8388280-uhd_2732_1440_25fps.mp4",
+      "page_url": "https://www.pexels.com/video/a-person-s-hands-on-a-steering-wheel-8388280/",
+      "licence_url": "https://www.pexels.com/license/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "notes": "same file as cs-en-r3-car-001 / ba-001 (page read 12 Dec 2026: 0:34, no AI label); frames at these trims not yet seen: the contact sheet decides"
+    },
+    "counter": {
+      "type": "image",
+      "source": "app",
+      "title": "CleanStreak US store screenshot 1 Streak (demo data)",
+      "author": "CleanStreak",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2a/87/15/2a8715ea-28f3-8d71-7ff3-1222c145bb55/1-Streak.jpg/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/us/app/id6759622418"
+    }
+  },
+  "shots": [
+    {
+      "asset": "car_hands",
+      "start": 14.0,
+      "duration": 2.4,
+      "push_in": 0.05,
+      "caption_style": "outline",
+      "captions": [
+        { "text": "Day 1 vs day 730", "at": 0.0, "until": 2.4, "pop": "words" }
+      ]
+    },
+    {
+      "asset": "car_hands",
+      "start": 24.0,
+      "duration": 2.2,
+      "push_in": 0.04,
+      "caption_style": "outline",
+      "captions": [
+        { "text": "Day 1:\ncounting hours", "at": 0.0, "until": 2.2 }
+      ]
+    },
+    {
+      "asset": "counter",
+      "duration": 2.4,
+      "crop": [0.15116, 0.2995, 0.84884, 0.87175],
+      "push_in": 0.0,
+      "notes": "CROP C1, identical to cs-en-r3-coffee-001 shot 3 (measurements there). The '2' lands at output y ~1260, 'YEARS' ~1478.",
+      "caption_style": "band",
+      "captions": [
+        { "text": "Day 730: 2 years\nDemo data", "at": 0.0, "until": 2.4 }
+      ]
+    },
+    {
+      "asset": "car_hands",
+      "start": 30.0,
+      "duration": 2.0,
+      "push_in": 0.04,
+      "caption_style": "outline",
+      "captions": [
+        { "text": "Which day\nare you on?", "at": 0.0, "until": 2.0 }
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "CleanStreak",
+    "store_line": "Subscription required, auto-renews\nApp Store",
+    "url_line": "Not medical treatment",
+    "duration": 2.6
+  },
+  "sound": {
+    "source": "wikimedia-cc0",
+    "title": "bee-hive-pad-master",
+    "author": "John Bartmann",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/John_Bartmann_-_bee-hive-pad-master_%28audio%29.ogg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:John_Bartmann_-_bee-hive-pad-master_(audio).ogg",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "start": 150.0,
+    "notes": "CC0 1.0; 150 s + 11.6 s is inside the 4:04 file."
+  },
+  "_sound_m1": "Optional coordinator remix over a licensed Pixabay bed, about -14 LUFS, with a soft tick on each word of the hook.",
+  "post_caption": "Day 1 vs day 730.\nOn day 1 you might be counting the hours. On day 730 the counter says 2 years.\n\nWhich day are you on? Drop the number in the comments.\n\nCleanStreak counts the time since you stopped and marks your milestones. The app screen in this video is an example with demo data from the App Store page.\nSubscription required (App Store), renews automatically unless canceled. Not medical treatment.\n\n#quitsmoking #stopsmoking #day1 #quitsmokingjourney",
+  "_strategy": {
+    "id": "cs-en-s06",
+    "hook": "before-after concrete number (day 1 vs day 730)",
+    "format": "F2-en-video-render3",
+    "lang": "en-US",
+    "mode": "story+demo",
+    "angle": "progress-counter, video vs cs-en-s02 photo carousel"
+  },
+  "_tracking": {
+    "account": "tiktok:@cleanstreak.app4",
+    "tiktok": "https://apps.apple.com/us/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-en-r3-day730-001&mt=8",
+    "instagram": "https://apps.apple.com/us/app/id6759622418?pt=<PT_TOKEN>&ct=instagram-cs-en-r3-day730-001&mt=8",
+    "ai_media": false
+  },
+  "_claims": [
+    { "on_screen": "Day 1 vs day 730 / Day 1: counting hours", "description": "relatable framing of the viewer's own day 1, no app claim; post caption hedged ('might')" },
+    { "on_screen": "Day 730: 2 years / Demo data", "description": "1-Streak screenshot from the live US listing shows '2 YEARS without cigarettes' (demo data); 730 days = 2 x 365" },
+    { "on_screen": "post caption: marks your milestones", "description": "US listing: 'celebrate milestones'" },
+    { "on_screen": "Subscription required, auto-renews / App Store / Not medical treatment", "description": "US lookup 13 Dec 2026 (v3.0.8), as in cs-en-r3-coffee-001" }
+  ]
+}

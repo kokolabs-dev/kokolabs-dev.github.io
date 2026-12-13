@@ -1,0 +1,56 @@
+{
+  "id": "cs-en-r3-day730-001",
+  "status": "written 13 Dec 2026 (prop:cs:content-en-app4-r2-posts:2026-12-13), not rendered, not reviewed, no ChatGPT score yet",
+  "strategy_tag": "cs-en-s06",
+  "strategy_tags": {"hook": "before-after concrete number (day 1 vs day 730)", "format": "F2 before/after as video", "language": "en-US", "mode": "story+demo", "compare_with": "cs-en-s02 (cs-en-r3-ba-001, F2 2-slide photo carousel, 16 Dec)"},
+  "ai_media": false,
+  "slot": {
+    "proposed_by": "prop:cs:content-en-app4-r2-posts:2026-12-13",
+    "date": "2026-12-20",
+    "status": "PROPOSAL: no known collision. Check the scheduler before queuing."
+  },
+  "posts": [
+    {
+      "channel": "tiktok",
+      "account": "@cleanstreak.app4",
+      "scheduled_for": "2026-12-20T18:00:00Z",
+      "local_time": "Sun 20 Dec 19:00 Brussels / 13:00 New York",
+      "media": "https://kokolabs-dev.github.io/media/cleanstreak/cs-en-r3-day730-001.mp4",
+      "tracking_link": "https://apps.apple.com/us/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-en-r3-day730-001&mt=8",
+      "disclosure": "TikTok brand_organic (commercial content on)",
+      "ai_label": false,
+      "external_id": "cs-en-r3-day730-001-tiktok"
+    },
+    {
+      "channel": "instagram_reels",
+      "account": "@cleanstreak.app4 (Instagram handle as given in the task brief; not on record in data/: coordinator confirms the connected account)",
+      "scheduled_for": "2026-12-20T18:30:00Z",
+      "local_time": "Sun 20 Dec 19:30 Brussels",
+      "media": "https://kokolabs-dev.github.io/media/cleanstreak/cs-en-r3-day730-001.mp4",
+      "tracking_link": "https://apps.apple.com/us/app/id6759622418?pt=<PT_TOKEN>&ct=instagram-cs-en-r3-day730-001&mt=8",
+      "ai_label": false,
+      "external_id": "cs-en-r3-day730-001-instagram"
+    }
+  ],
+  "youtube_shorts": "skip: no CleanStreak channel on record",
+  "caption": "Day 1 vs day 730.\nOn day 1 you might be counting the hours. On day 730 the counter says 2 years.\n\nWhich day are you on? Drop the number in the comments.\n\nCleanStreak counts the time since you stopped and marks your milestones. The app screen in this video is an example with demo data from the App Store page.\nSubscription required (App Store), renews automatically unless canceled. Not medical treatment.",
+  "hashtags": ["#quitsmoking", "#stopsmoking", "#day1", "#quitsmokingjourney"],
+  "_tracking": {
+    "account": "tiktok:@cleanstreak.app4",
+    "tiktok": "https://apps.apple.com/us/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-en-r3-day730-001&mt=8",
+    "instagram": "https://apps.apple.com/us/app/id6759622418?pt=<PT_TOKEN>&ct=instagram-cs-en-r3-day730-001&mt=8",
+    "ai_media": false,
+    "note": "ct is only counted once the provider token pt is appended (missing since 9 Dec)."
+  },
+  "success_measure": "TikTok at 48 h and 7 days, Instagram at 24 h: avg watch, completion, follows per 100 views and comments with a day count, compared with cs-en-r3-ba-001 (same before/after idea as photo mode).",
+  "readout": "Video beats photo mode on completion or follows: keep before/after as video for this account. Photo mode wins: put the next before/after numbers in photo mode and keep video for POV pieces.",
+  "gates_before_posting": [
+    "contact sheet PASS: car frames at 14, 24 and 30 s show hands and a parked interior, no face, no readable wheel badge, no moving road",
+    "counter shot: no status bar, bezel, 'Cigarettes' header, Reset Streak or store headline; band on the ring only; '2 YEARS' visible below the band",
+    "every caption laid out in <= 2 lines in the render3 record",
+    "end card 'Subscription required, auto-renews / App Store / Not medical treatment'",
+    "sound calm, -14 +/- 2 LUFS (or the -m1 remix)",
+    "ChatGPT pre-posting score >= 8/10 (CHATGPT_REQUEST.md Q1)",
+    "caption has no 'free' (checked 13 Dec)"
+  ]
+}

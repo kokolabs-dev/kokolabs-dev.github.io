@@ -1,0 +1,59 @@
+{
+  "id": "cs-en-r3-money-001",
+  "status": "written 13 Dec 2026 (prop:cs:content-en-app4-r2-posts:2026-12-13), not rendered, not reviewed, no ChatGPT score yet",
+  "strategy_tag": "cs-en-s05",
+  "strategy_tags": {"hook": "concrete-number money ($10 a day, example)", "format": "F3 10-slide story carousel (TikTok Photo Mode)", "language": "en-US", "mode": "story+demo"},
+  "ai_media": false,
+  "slot": {
+    "proposed_by": "prop:cs:content-en-app4-r2-posts:2026-12-13",
+    "date": "2026-12-19",
+    "status": "PROPOSAL: no known collision. Check the scheduler before queuing. Carousel path: as for cs-en-r3-ba-001 (image_urls); publish_media takes at most 12 items, so these 10 slides fit one task."
+  },
+  "posts": [
+    {
+      "channel": "tiktok",
+      "account": "@cleanstreak.app4",
+      "type": "photo carousel (10 slides, no AI media, so no AI label is needed)",
+      "scheduled_for": "2026-12-19T18:00:00Z",
+      "local_time": "Sat 19 Dec 19:00 Brussels / 13:00 New York",
+      "media": [
+        "https://kokolabs-dev.github.io/media/cleanstreak/cs-en-r3-money-001/slide-01.jpg",
+        "https://kokolabs-dev.github.io/media/cleanstreak/cs-en-r3-money-001/slide-02.jpg",
+        "https://kokolabs-dev.github.io/media/cleanstreak/cs-en-r3-money-001/slide-03.jpg",
+        "https://kokolabs-dev.github.io/media/cleanstreak/cs-en-r3-money-001/slide-04.jpg",
+        "https://kokolabs-dev.github.io/media/cleanstreak/cs-en-r3-money-001/slide-05.jpg",
+        "https://kokolabs-dev.github.io/media/cleanstreak/cs-en-r3-money-001/slide-06.jpg",
+        "https://kokolabs-dev.github.io/media/cleanstreak/cs-en-r3-money-001/slide-07.jpg",
+        "https://kokolabs-dev.github.io/media/cleanstreak/cs-en-r3-money-001/slide-08.jpg",
+        "https://kokolabs-dev.github.io/media/cleanstreak/cs-en-r3-money-001/slide-09.jpg",
+        "https://kokolabs-dev.github.io/media/cleanstreak/cs-en-r3-money-001/slide-10.jpg"
+      ],
+      "title": "$10 a day adds up",
+      "cover_index": 0,
+      "auto_add_music": false,
+      "tracking_link": "https://apps.apple.com/us/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-en-r3-money-001&mt=8",
+      "disclosure": "TikTok brand_organic (commercial content on)",
+      "ai_label": false,
+      "external_id": "cs-en-r3-money-001-tiktok"
+    }
+  ],
+  "instagram": "not posted: carousels get 1-7 views on Instagram (content-posted-2026-12-11 rule 4) and render3 slides are 9:16 while Instagram carousels crop to 4:5",
+  "youtube_shorts": "none: CleanStreak has no YouTube channel",
+  "caption": "$10 a day on cigarettes adds up to $3,650 a year and $10,000 in 1,000 days.\n$10 is just an example: your number depends on what you spend.\n\nWhat would you do with yours? Drop it in the comments.\n\nCleanStreak counts your streak and tracks estimated money saved based on the spending you enter. The last photo is an example screen with demo data from the App Store page.\nSubscription required (App Store), renews automatically unless canceled. Not medical treatment.",
+  "hashtags": ["#quitsmoking", "#stopsmoking", "#savemoney", "#quitsmokingjourney"],
+  "_tracking": {
+    "account": "tiktok:@cleanstreak.app4",
+    "tiktok": "https://apps.apple.com/us/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-en-r3-money-001&mt=8",
+    "ai_media": false,
+    "note": "ct is only counted once the provider token pt is appended (missing since 9 Dec)."
+  },
+  "success_measure": "TikTok at 48 h and 7 days: views vs the account median, completion (ba-015 2-slide reached 9 %), follows per 100 views (the Arabic money carousel gave the first CS follow), comments with an amount.",
+  "readout": "If it gets a follow or beats the account median: repeat the money template with a different daily amount ($15 a day) and a 2-slide version to compare with cs-en-s02. Under the floor: test the hook as a video (F4) before dropping the money angle.",
+  "gates_before_posting": [
+    "contact sheet PASS: all 10 slides; no face, readable badge, plate or moving road in the car frames; no readable name or brand UI on the phone frames; slide 1 readable alone as the grid cover",
+    "every title <= 2 lines and at 96 px in the render3 record; subs <= 2 lines; no slide over 8 words in total",
+    "slide 10: no status bar, bezel, 'Cigarettes' header, Reset Streak or store headline; band on the ring only; 'Demo data' and 'Subscription required' readable",
+    "ChatGPT pre-posting score >= 8/10 (CHATGPT_REQUEST.md Q1)",
+    "caption has no 'free' (checked 13 Dec)"
+  ]
+}

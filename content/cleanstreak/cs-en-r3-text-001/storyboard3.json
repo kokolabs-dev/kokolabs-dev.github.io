@@ -1,0 +1,105 @@
+{
+  "schema": 3,
+  "kind": "video",
+  "app": "cleanstreak",
+  "id": "cs-en-r3-text-001",
+  "lang": "en-US",
+  "format": "F1-en (render3, no AI)",
+  "notes": "Piece 2 of 4 for @cleanstreak.app4, slot Fri 18 Dec. Task prop:cs:content-en-app4-r2-posts:2026-12-13. WRITTEN, NOT YET RENDERED. F1 POV struggle moment, English-native version of the structure of cs-ar-r3-026 (2 am text 'got a smoke?', ChatGPT 7 -> 8.5 after the sandbox re-cut, scheduled 14 Dec on @cleanstreak8), written for English speakers, not translated. Hook = POV + CONCRETE NUMBER (a clock time, 13 Dec number lesson): 'POV: it's 11:47 pm' then 'and you type \"got a smoke?\"'. Payoff by 4.6 s: 'Don't send it. Breathe first.' then the real counter screen. Same hard rules as cs-en-r3-coffee-001: captions <= 8 words and <= 2 lines, each line estimated to fit at 92 px; counter crop C1 exactly 9:16 (900 x 1600 px of 1290 x 2796), push_in 0, header / status bar / bezel / Reset Streak out, band on the ring, 'Demo data' on the app caption; no 'band': 'solid' on this render3, so the header is cropped out. Stock: Pixabay 9490 (chayka1270, 3 Jun 2017, 1920x1080, Pixabay Content License, no AI label; page re-read 13 Dec 2026; tags Person / Blue Shirt, hands only described), the clip of cs-ar-r3-026 (rendered; its sandbox re-cut -m2 was scheduled 14 Dec by the 13 Dec morning run, OPERATOR_LOG); its trims there end by 6.8 s and both trims here end by 6.8 s. The phone's own screen shows a messaging UI: the review must confirm no readable name, number, logo or brand UI in the 9:16 centre (as for 026). Curly quotes and apostrophes are covered by Noto Sans Bold (README-renderer3: ’ covered).",
+  "_lesson_applied": "Viewer's own unresolved decision in second 1 (cs-ar-r3-026 structure, best CS re-cut score 8.5) + a concrete number on screen from 0.0 s (13 Dec follow lesson).",
+  "_ai_media": false,
+  "assets": {
+    "hand_typing": {
+      "type": "video",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2017/06/02/9490-220088148_large.mp4",
+      "page_url": "https://pixabay.com/videos/smartphone-mobile-phone-hand-finger-9490/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "title": "Hands typing a message on a smartphone",
+      "author": "chayka1270",
+      "notes": "same file as cs-ar-r3-026 (rendered, re-cut scheduled 14 Dec); trims 1.0-3.8 and 5.0-6.8 s"
+    },
+    "counter": {
+      "type": "image",
+      "source": "app",
+      "title": "CleanStreak US store screenshot 1 Streak (demo data)",
+      "author": "CleanStreak",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2a/87/15/2a8715ea-28f3-8d71-7ff3-1222c145bb55/1-Streak.jpg/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/us/app/id6759622418"
+    }
+  },
+  "shots": [
+    {
+      "asset": "hand_typing",
+      "start": 1.0,
+      "duration": 2.8,
+      "push_in": 0.06,
+      "caption_style": "outline",
+      "captions": [
+        { "text": "POV: it’s 11:47 pm", "at": 0.0, "until": 1.3 },
+        { "text": "and you type\n“got a smoke?”", "at": 1.3, "until": 2.8, "pop": "words" }
+      ]
+    },
+    {
+      "asset": "hand_typing",
+      "start": 5.0,
+      "duration": 1.8,
+      "push_in": 0.04,
+      "caption_style": "outline",
+      "captions": [
+        { "text": "Don’t send it.\nBreathe first.", "at": 0.0, "until": 1.8, "pop": "words" }
+      ]
+    },
+    {
+      "asset": "counter",
+      "duration": 2.6,
+      "crop": [0.15116, 0.2995, 0.84884, 0.87175],
+      "push_in": 0.0,
+      "notes": "CROP C1, identical to cs-en-r3-coffee-001 shot 3 (measurements and the unmeasured ring/button x extent are written there). Exactly 9:16: 900 x 1600 px of 1290 x 2796.",
+      "caption_style": "band",
+      "captions": [
+        { "text": "Check your streak\nDemo data", "at": 0.0, "until": 2.6 }
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "CleanStreak",
+    "store_line": "Subscription required, auto-renews\nApp Store",
+    "url_line": "Not medical treatment",
+    "duration": 2.6
+  },
+  "sound": {
+    "source": "wikimedia-cc0",
+    "title": "bee-hive-pad-master",
+    "author": "John Bartmann",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/John_Bartmann_-_bee-hive-pad-master_%28audio%29.ogg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:John_Bartmann_-_bee-hive-pad-master_(audio).ogg",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "start": 90.0,
+    "notes": "CC0 1.0; 90 s + 9.8 s is inside the 4:04 file."
+  },
+  "_sound_m1": "Optional coordinator remix: real UI taps on shot 1 (typing) and a soft whoosh into shot 3 over a licensed Pixabay bed, about -14 LUFS, as asked for cs-ar-r3-026.",
+  "post_caption": "11:47 pm, and the message is already typed. If you've been there, you know this moment.\nBefore you send it, put the phone down and breathe for a minute. Then check how far you've come.\n\nWhat do you do instead of sending it? Tell us in the comments.\n\nCleanStreak counts your streak and lets you log urges when they hit. The app screen in this video shows demo data.\nSubscription required (App Store), renews automatically unless canceled. Not medical treatment.\n\n#quitsmoking #stopsmoking #cravings #latenight",
+  "_strategy": {
+    "id": "cs-en-s04",
+    "hook": "POV struggle moment + concrete number (clock time)",
+    "format": "F1-en-render3 (POV phone footage, one app screen)",
+    "lang": "en-US",
+    "mode": "story+demo",
+    "angle": "late-night text for a cigarette"
+  },
+  "_tracking": {
+    "account": "tiktok:@cleanstreak.app4",
+    "tiktok": "https://apps.apple.com/us/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-en-r3-text-001&mt=8",
+    "instagram": "https://apps.apple.com/us/app/id6759622418?pt=<PT_TOKEN>&ct=instagram-cs-en-r3-text-001&mt=8",
+    "ai_media": false
+  },
+  "_claims": [
+    { "on_screen": "POV: it's 11:47 pm / and you type \"got a smoke?\"", "description": "the viewer's situation, second person, no app claim, no invented user" },
+    { "on_screen": "Don't send it. Breathe first.", "description": "a suggestion, no medical promise" },
+    { "on_screen": "Check your streak / Demo data", "description": "US listing: 'Follow your streak'; 1-Streak screenshot (demo data)" },
+    { "on_screen": "post caption: log urges when they hit", "description": "Log Urge button on 1-Streak; US promo text 'Log cravings'" },
+    { "on_screen": "Subscription required, auto-renews / App Store / Not medical treatment", "description": "US lookup 13 Dec 2026 (v3.0.8), as in cs-en-r3-coffee-001" }
+  ]
+}

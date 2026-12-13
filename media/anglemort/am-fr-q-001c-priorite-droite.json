@@ -1,0 +1,182 @@
+{
+  "app": "anglemort",
+  "id": "am-fr-q-001c-priorite-droite",
+  "kind": "carousel",
+  "lang": "fr-BE",
+  "format": "S-c16-quiz photo-quiz carousel",
+  "storyboard": "content/anglemort/am-fr-q-001c-priorite-droite/storyboard3.json",
+  "storyboard_sha256": "117b65e67ddd9315a715e7b9f9d02718f4e77df8c896c6ac0e76ef6d5a38bcc7",
+  "renderer": "render3.py",
+  "renderer_version": "3.0",
+  "rendered_at_utc": "2026-12-13T06:03:52Z",
+  "rendered_from_branch": "operator/content-render-c16-quiz-2026-12-13",
+  "assets": [
+    {
+      "name": "crossroads",
+      "type": "image",
+      "source": "pexels",
+      "title": "Brick Building by the Street (quiet city intersection, old brick buildings, cloudy day)",
+      "author": "Joaquin Carfagna (https://www.pexels.com/@joaquin-carfagna-3131171/)",
+      "url": "https://images.pexels.com/photos/25037492/pexels-photo-25037492.jpeg?auto=compress&cs=tinysrgb&w=1600",
+      "page_url": "https://www.pexels.com/photo/brick-building-by-the-street-25037492/",
+      "licence": "Pexels License",
+      "licence_url": "https://www.pexels.com/license/",
+      "sha256": "a57f64f5cb712315d8c41a9392655b9f0237fe2d57be9baf12ca8525a28558fd",
+      "width": 1600,
+      "height": 2844,
+      "duration_s": null
+    }
+  ],
+  "post_caption": "Pas de panneau, pas de marquage. Une camionnette arrive à ta droite, ta rue est plus large. Tu fais quoi ?\n\nRéponse B : tu la laisses passer. Sans panneau ni marquage, c'est la priorité de droite. La largeur de la rue et qui arrive en premier ne changent rien (Code de la route, art. 12.3.1).\n\nQuestion écrite par nous à partir du Code de la route. Ce n'est pas une question de l'examen.\nAngle Mort arrive bientôt sur l'App Store. 12,99 €, une seule fois. Pas d'abonnement.\n\n#permistheorique #codedelaroute #permisB #belgique #bruxelles #wallonie",
+  "contact_sheet": "anglemort-am-fr-q-001c-priorite-droite.contact.png",
+  "_tracking": {
+    "post_id": "am-fr-q-001c",
+    "ct": "tiktok-am-fr-q-001c",
+    "strategy": "S-c16-quiz",
+    "strategy_tags": {
+      "hook": "situation-question",
+      "format": "photo-quiz-carousel",
+      "language": "fr-BE",
+      "bank_item": "c16-fr-001",
+      "serious_fault": false,
+      "pair": "am-fr-q-001 (same question as a video: format test)"
+    },
+    "account": {
+      "tiktok": "tiktok:@anglemort.be (to be created by Karim)",
+      "instagram": "instagram:@anglemort.be (to be created by Karim)"
+    },
+    "slot": "unassigned: the coordinator schedules it next to the video version so the two formats can be compared",
+    "ai_media": false
+  },
+  "variant": "quiz",
+  "slides": [
+    {
+      "slide": "slide-01.jpg",
+      "asset": "crossroads",
+      "at_s": 0.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "caption_style": "outline",
+      "text": "Camionnette à droite. Ta rue est plus large.",
+      "sub": "Pas de panneau, pas de marquage. Qui passe ?",
+      "px": 96,
+      "lines": [
+        "Camionnette à",
+        "droite. Ta rue est",
+        "plus large."
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "Pas de panneau, pas de",
+          "marquage. Qui passe ?"
+        ]
+      }
+    },
+    {
+      "slide": "slide-02.jpg",
+      "asset": "crossroads",
+      "at_s": 0.0,
+      "crop": [
+        0.1,
+        0.1,
+        0.9,
+        0.9
+      ],
+      "caption_style": "band",
+      "text": "A, B ou C ?",
+      "sub": "",
+      "px": 96,
+      "lines": [
+        "A, B ou C ?"
+      ],
+      "sub_layout": null,
+      "answers": [
+        {
+          "text": "A. Je passe, ma rue est plus large.",
+          "px": 60,
+          "lines": [
+            "A. Je passe, ma rue est plus",
+            "large."
+          ]
+        },
+        {
+          "text": "B. Je la laisse passer.",
+          "px": 60,
+          "lines": [
+            "B. Je la laisse passer."
+          ]
+        },
+        {
+          "text": "C. Je passe si j'arrive avant elle.",
+          "px": 60,
+          "lines": [
+            "C. Je passe si j'arrive avant",
+            "elle."
+          ]
+        }
+      ]
+    },
+    {
+      "slide": "slide-03.jpg",
+      "asset": "crossroads",
+      "at_s": 0.0,
+      "crop": [
+        0.05,
+        0.15,
+        0.95,
+        0.95
+      ],
+      "caption_style": "outline",
+      "text": "B : tu la laisses passer.",
+      "sub": "Sans panneau ni marquage : priorité de droite.",
+      "px": 96,
+      "lines": [
+        "B : tu la laisses",
+        "passer."
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "Sans panneau ni marquage :",
+          "priorité de droite."
+        ]
+      },
+      "cite": {
+        "text": "Code de la route, art. 12.3.1",
+        "px": 48,
+        "lines": [
+          "Code de la route, art. 12.3.1"
+        ]
+      }
+    },
+    {
+      "slide": "slide-04.jpg",
+      "type": "brand",
+      "bg": "#1B1F2A",
+      "asset": null,
+      "text": "Angle Mort",
+      "sub": "Bientôt sur l'App Store.\n12,99 €, une seule fois.\nPas d'abonnement.",
+      "px": 104,
+      "lines": [
+        "Angle Mort"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "Bientôt sur l'App Store.",
+          "12,99 €, une seule fois.",
+          "Pas d'abonnement."
+        ]
+      }
+    }
+  ],
+  "prelaunch": true,
+  "fonts": [
+    "NotoSans-Bold.ttf"
+  ]
+}

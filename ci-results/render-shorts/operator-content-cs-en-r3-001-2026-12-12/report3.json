@@ -238,7 +238,8 @@
         "media/cleanstreak/cs-en-r3-ba-001/slide-02.jpg"
       ],
       "poster": "media/cleanstreak/cs-en-r3-ba-001/slide-01.jpg",
-      "status": "unchanged"
+      "size_bytes": 536652,
+      "status": "rendered"
     },
     {
       "app": "cleanstreak",
@@ -248,9 +249,10 @@
       "contact_sheet": "cleanstreak-cs-en-r3-car-001.contact.png",
       "video": "media/cleanstreak/cs-en-r3-car-001.mp4",
       "poster": "media/cleanstreak/cs-en-r3-car-001.jpg",
-      "size_bytes": 2604298,
+      "size_bytes": 5242052,
       "duration_s": 12.6,
-      "status": "unchanged"
+      "lufs": -13.9,
+      "status": "rendered"
     },
     {
       "app": "cleanstreak",
@@ -262,8 +264,7 @@
       "poster": "media/cleanstreak/cs-en-r3-coffee-001.jpg",
       "size_bytes": 2968128,
       "duration_s": 9.8,
-      "lufs": -13.7,
-      "status": "rendered"
+      "status": "unchanged"
     },
     {
       "app": "cleanstreak",
@@ -275,8 +276,7 @@
       "poster": "media/cleanstreak/cs-en-r3-day730-001.jpg",
       "size_bytes": 4011134,
       "duration_s": 11.6,
-      "lufs": -13.8,
-      "status": "rendered"
+      "status": "unchanged"
     },
     {
       "app": "cleanstreak",
@@ -297,8 +297,7 @@
         "media/cleanstreak/cs-en-r3-money-001/slide-10.jpg"
       ],
       "poster": "media/cleanstreak/cs-en-r3-money-001/slide-01.jpg",
-      "size_bytes": 2259276,
-      "status": "rendered"
+      "status": "unchanged"
     },
     {
       "app": "cleanstreak",
@@ -310,8 +309,7 @@
       "poster": "media/cleanstreak/cs-en-r3-text-001.jpg",
       "size_bytes": 3265808,
       "duration_s": 9.8,
-      "lufs": -13.8,
-      "status": "rendered"
+      "status": "unchanged"
     },
     {
       "app": "mishmish",

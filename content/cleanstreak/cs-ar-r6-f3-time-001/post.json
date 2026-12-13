@@ -1,0 +1,42 @@
+{
+  "id": "cs-ar-r6-f3-time-001",
+  "strategy_tag": "cs-s30",
+  "strategy_tags": {"hook": "concrete-number hook, TIME instead of money (hypothetical arithmetic) + comment prompt", "trigger": "hidden daily cost", "format": "F3 10-slide story carousel, TikTok photo mode", "language": "ar-SA (plain Gulf, MSA-light)", "mode": "story + demo payoff", "series": "concrete number (unit test vs money)"},
+  "ai_media": false,
+  "status": "WRITTEN, NOT YET RENDERED (cs:marketing:2026-12-14-h00; committed by prop:cs:content-r6-commit-render:2026-12-14). Do not post until the contact sheet passes review on all 10 slides and ChatGPT scores >= 8/10.",
+  "slot": {
+    "proposed_by": "cs:marketing:2026-12-14-h00",
+    "status": "PROPOSAL: no CleanStreak post.json on the base holds 28 Dec. Check Zernio before queuing.",
+    "backup_use": "May take any free CleanStreak carousel slot from 15 Dec if a scheduled carousel fails review."
+  },
+  "posts": [
+    {
+      "channel": "tiktok_photo",
+      "account": "@cleanstreak8",
+      "scheduled_for": "2026-12-28T18:00:00Z",
+      "local_time": "Mon 28 Dec 21:00 Riyadh / 19:00 Brussels",
+      "music": "same handling as stills-017 / money2027: add a calm instrumental bed from the TikTok commercial library at posting (photo mode has no rendered sound)",
+      "tracking_link": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-ar-r6-time&mt=8",
+      "disclosure": "TikTok commercial content on"
+    }
+  ],
+  "instagram": "not posted: IG carousels reach 0-8 people (11 Dec rule)",
+  "youtube_shorts": "skip: no CleanStreak channel on record",
+  "caption": "لو تدخّن ١٠ سجاير باليوم وكل وحدة تاخذ ٥ دقايق، هذي قرابة ساعة كل يوم. بالسنة أكثر من ١٢ يوم كامل.\nالحساب تقريبي، والأرقام تختلف من شخص لشخص.\n\nCleanStreak يعدّ أيامك بدون دخان وفيه تمرين يومي. يتطلّب اشتراك، ومو علاج طبي.\n\nكم سيجارة كانت عندك باليوم؟ احسبها واكتبها تحت.",
+  "hashtags": ["#ترك_التدخين", "#الإقلاع_عن_التدخين", "#بدون_دخان", "#السعودية"],
+  "arithmetic": "10 x 5 = 50 min a day; 50 x 7 = 350 min (5.8 h) a week; 50 x 365 = 18,250 min = 304 h = 12.7 days a year. '5 minutes a cigarette' is an assumption (لو / تقريبًا), not a fact.",
+  "follow_through": "Reply to the first comments within 24 h in the brand voice (short, plain, no medical advice). Never invent a testimonial.",
+  "tracking_note": "pt provider token missing since 9 Dec: ct is not counted until it is appended.",
+  "readout": "TikTok at 48 h (30 Dec 18:00Z) and 7 days, directly against stills-017 «٢٠ ريال باليوم» (69 views, 2.4 s, 2.7% completion, 1 follow) and money2027 (21 Dec).",
+  "decision_rules": [
+    "If time >= money on views and follows: the concrete-number family works regardless of unit -> next pair tests a number hook in a video.",
+    "If money clearly beats time (>= 1.5x views or follows): keep money as the CleanStreak number angle and drop time.",
+    "If both stay at the ~70 floor with 0-1 follow: the carousel family is not the lever; move carousel slots to the best video family."
+  ],
+  "gates_before_posting": [
+    "render3 renders it (status rendered, not invalid)",
+    "contact sheet PASS on all 10 slides (no sign/logo/face in city or hand frames; slide 7 workbook band, slide 8 milestones band; slide 10 counter band is 2 + 2 lines like stills-017: counter digits visible, no UI text through or next to the band)",
+    "ChatGPT pre-posting score >= 8/10",
+    "caption has no free/مجان (checked 14 Dec against render3.py FORBIDDEN)"
+  ]
+}

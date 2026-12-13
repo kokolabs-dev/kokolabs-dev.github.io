@@ -1,0 +1,51 @@
+{
+  "id": "cs-ar-r6-f1-day3-001",
+  "publish_variant": "cs-ar-r6-f1-day3-001-m1",
+  "strategy_tag": "cs-s29",
+  "strategy_tags": {"hook": "timeline struggle question (day 3) + advice-for-others comment prompt", "trigger": "early-quit timeline, not a place or situation", "format": "F1 video", "language": "ar-SA (plain Gulf, MSA-light)", "mode": "demo payoff (counter, workbook, milestones)"},
+  "ai_media": false,
+  "status": "WRITTEN, NOT YET RENDERED (cs:marketing:2026-12-14-h00; committed by prop:cs:content-r6-commit-render:2026-12-14). Do not post until the contact sheet passes review, the -m1 sound remix exists and ChatGPT scores >= 8/10.",
+  "slot": {
+    "proposed_by": "cs:marketing:2026-12-14-h00",
+    "status": "PROPOSAL: no CleanStreak post.json on the base holds 27 Dec. Check Zernio before queuing.",
+    "backup_use": "If any CleanStreak Arabic slot from 15 to 26 Dec loses its piece at review, this piece may take that slot instead (same 18:00Z / 18:30Z times)."
+  },
+  "posts": [
+    {
+      "channel": "tiktok",
+      "account": "@cleanstreak8",
+      "scheduled_for": "2026-12-27T18:00:00Z",
+      "local_time": "Sun 27 Dec 21:00 Riyadh / 19:00 Brussels",
+      "tracking_link": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-ar-r6-day3&mt=8",
+      "disclosure": "TikTok brand_organic (commercial content on)"
+    },
+    {
+      "channel": "instagram_reels",
+      "account": "@cleanstreak.sobriety",
+      "scheduled_for": "2026-12-27T18:30:00Z",
+      "local_time": "Sun 27 Dec 21:30 Riyadh / 19:30 Brussels",
+      "note": "Same original MP4 (-m1 remix, no TikTok watermark), via Zernio; trial reel if offered",
+      "tracking_link": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=ig-cs-ar-r6-day3&mt=8"
+    }
+  ],
+  "youtube_shorts": "skip: no CleanStreak channel on record",
+  "google_play": "none: CleanStreak is not live on Google Play (rejected 25 Oct)",
+  "caption": "ثالث يوم بدون دخان وتحس إنه أصعب من أول يوم؟\nلا تفكّر بالأسبوع كله، خلّك في اليوم.\n\nCleanStreak يعدّ وقتك من يوم وقفت، وفيه تمرين يومي لوقت الرغبة. يتطلّب اشتراك، ومو علاج طبي.\n\nوش ساعدك تعدّي أول ٣ أيام؟ اكتبها، يمكن تفيد أحد.",
+  "hashtags": ["#ترك_التدخين", "#الإقلاع_عن_التدخين", "#بدون_دخان", "#السعودية"],
+  "follow_through": "Reply to the first comments within 24 h in the brand voice (short, plain, no medical advice). Never invent a testimonial.",
+  "tracking_note": "pt provider token missing: ct is not counted until it is appended. TikTok has no clickable link on @cleanstreak8; the link only counts in the bio link, IG link sticker or bio.",
+  "readout": "Instagram at 24 h, TikTok at 48 h (29 Dec 18:00Z) and 7 days (3 Jan), against cs-s09 (014-m1, 262 TT views) and the account floor (~70 views, ~2 s avg watch).",
+  "decision_rules": [
+    "Expand: >= 150 TT views AND avg watch >= 3 s, or >= 3 comments with an answer -> make 2 more timeline hooks (day 1 night, first week-end) on the same structure.",
+    "Revise: views at floor but avg watch >= 3 s -> keep the structure, test a stronger first frame.",
+    "Stop the timeline family: < 100 views and avg watch < 2.5 s.",
+    "Under 300 views at 48 h: no repost; the next piece gets a different hook."
+  ],
+  "gates_before_posting": [
+    "render3 renders it (status rendered)",
+    "contact sheet PASS on every cell (hook frames hand_typing 1.0-3.2 s and 5.0-6.6 s: no readable screen text, logo or face; counter band 3 lines: ring digits and labels not sliced; workbook band: first exercise title whole; milestones 1-line band; end card اشتراك + «ليس علاجًا طبيًا»)",
+    "-m1 sound remix at about -14 LUFS with its Pixabay page + licence URL recorded",
+    "ChatGPT pre-posting score >= 8/10",
+    "caption has no free/مجان (checked 14 Dec against render3.py FORBIDDEN)"
+  ]
+}

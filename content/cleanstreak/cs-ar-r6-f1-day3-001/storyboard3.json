@@ -1,0 +1,172 @@
+{
+  "schema": 3,
+  "kind": "video",
+  "app": "cleanstreak",
+  "id": "cs-ar-r6-f1-day3-001",
+  "lang": "ar-SA",
+  "format": "F1",
+  "arabic_font": "sans",
+  "notes": "Written 14 Dec 2026 by cs:marketing:2026-12-14-h00. NOT rendered, NOT reviewed. Schema copied from cs-ar-r5-f1-invite-001 and cs-ar-r4-f4-askdays-001 (read from raw.githubusercontent on 14 Dec). Only crops and stock windows already rendered in PASS pieces are used. Total 14.4 s.",
+  "_strategy": {
+    "id": "cs-s29",
+    "hook_type": "timeline struggle question (day 3) + advice-for-others comment prompt",
+    "trigger": "early-quit timeline, not a place or situation",
+    "format": "F1 video",
+    "language": "ar-SA (plain Gulf, MSA-light)",
+    "mode": "demo payoff (counter, workbook, milestones)",
+    "compare_with": [
+      "cs-s09 (014-m1 weekend struggle question, 262 TT views, best CS post)",
+      "cs-s21 (026-m2 2 am message, 14 Dec)",
+      "cs-s26 (askdays, comment question as hook, 24 Dec)"
+    ]
+  },
+  "_review_focus": [
+    "Hook frames (hand_typing 1.0-3.2 s and 5.0-6.6 s) must show no readable screen text, logo or face, as in 026/askdays PASS.",
+    "Counter 3-line band: same crop and line count as 024 PASS; ring digits and labels must not be sliced by the band edge.",
+    "Workbook 2-line band: same as 024 PASS; the first exercise title must stay whole.",
+    "Milestones 1-line band, two short captions in sequence; same crop as askdays.",
+    "End card names the subscription and the not-medical line."
+  ],
+  "_sound_m1": {
+    "source": "pixabay",
+    "licence_url": "https://pixabay.com/service/license-summary/",
+    "note": "Coordinator's usual -m1 remix (Pixabay bed + taps/pops), target about -14 LUFS. The wikimedia track below is a render placeholder only."
+  },
+  "_tracking": {
+    "tiktok": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-ar-r6-day3&mt=8",
+    "instagram": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=ig-cs-ar-r6-day3&mt=8"
+  },
+  "assets": {
+    "hand_typing": {
+      "type": "video",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2017/06/02/9490-220088148_large.mp4",
+      "page_url": "https://pixabay.com/videos/smartphone-mobile-phone-hand-finger-9490/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "title": "Hands typing a message on a smartphone",
+      "author": "chayka1270"
+    },
+    "city_night": {
+      "type": "video",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2016/05/12/3134-166335905_large.mp4",
+      "page_url": "https://pixabay.com/videos/city-night-cityscape-skyline-3134/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "title": "Nighttime cityscape with illuminated skyscrapers",
+      "author": "Life-Of-Vids"
+    },
+    "counter": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/ab/95/8dab9504-1169-fe51-2893-7a893eee8051/2026-11-16-ar-SA-01-progress.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "title": "CleanStreak ar-SA App Store screenshot 01 (progress counter, demo data)",
+      "author": "CleanStreak"
+    },
+    "workbook": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/b0/9a/38b09a9b-ad45-e893-c816-a35dfda84a50/2026-11-16-ar-SA-07-daily-workbook.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "title": "CleanStreak ar-SA App Store screenshot 07 (daily exercises, demo data)",
+      "author": "CleanStreak"
+    },
+    "milestones": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/d3/dc/6bd3dcfb-8978-eab8-b1be-5fc243b44ab9/2026-11-16-ar-SA-03-milestones.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "title": "CleanStreak ar-SA App Store screenshot 03 (milestones, demo data)",
+      "author": "CleanStreak"
+    }
+  },
+  "shots": [
+    {
+      "asset": "hand_typing",
+      "start": 1.0,
+      "duration": 2.2,
+      "push_in": 0.06,
+      "caption_style": "outline",
+      "captions": [
+        { "text": "ثالث يوم بدون دخان\nأصعب من الأول؟", "at": 0.0, "until": 2.2 }
+      ]
+    },
+    {
+      "asset": "hand_typing",
+      "start": 5.0,
+      "duration": 1.6,
+      "push_in": 0.04,
+      "caption_style": "outline",
+      "captions": [
+        { "text": "لا تحسب الأسبوع، احسب اليوم", "at": 0.0, "until": 1.6, "pop": "words" }
+      ]
+    },
+    {
+      "asset": "counter",
+      "duration": 2.4,
+      "crop": [0.035, 0.131, 0.965, 0.892],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        { "text": "وعدّادك يحسب معك\nكل ساعة\nبيانات تجريبية", "at": 0.0, "until": 2.4 }
+      ]
+    },
+    {
+      "asset": "workbook",
+      "duration": 2.4,
+      "crop": [0.041, 0.0, 1.0, 0.7845],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        { "text": "وتمرين اليوم يشغلك وقت الرغبة\nبيانات تجريبية", "at": 0.0, "until": 2.4 }
+      ]
+    },
+    {
+      "asset": "milestones",
+      "duration": 1.8,
+      "crop": [0.036, 0.128, 0.964, 0.8875],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        { "text": "محطّة ورا محطّة", "at": 0.0, "until": 0.9 },
+        { "text": "بيانات تجريبية", "at": 0.9, "until": 1.8 }
+      ]
+    },
+    {
+      "asset": "city_night",
+      "start": 10.6,
+      "duration": 1.8,
+      "push_in": 0.04,
+      "caption_style": "outline",
+      "captions": [
+        { "text": "وش ساعدك تعدّي أول ٣ أيام؟\nاكتبها بالتعليقات", "at": 0.0, "until": 1.8 }
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "CleanStreak",
+    "store_line": "يتطلّب اشتراكًا على آب ستور",
+    "url_line": "ليس علاجًا طبيًا",
+    "duration": 2.2
+  },
+  "sound": {
+    "source": "wikimedia-cc0",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/John_Bartmann_-_bee-hive-pad-master_%28audio%29.ogg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:John_Bartmann_-_bee-hive-pad-master_(audio).ogg",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "title": "bee-hive-pad-master (100 Ambient Atmospheric Soundtracks, Straylight Drones Collection)",
+    "author": "John Bartmann",
+    "start": 60.0,
+    "notes": "render placeholder only (60.0-74.4 s, the window 024 already rendered); publish the coordinator's -m1 remix"
+  },
+  "post_caption": "ثالث يوم بدون دخان وتحس إنه أصعب من أول يوم؟\nلا تفكّر بالأسبوع كله، خلّك في اليوم.\n\nCleanStreak يعدّ وقتك من يوم وقفت، وفيه تمرين يومي لوقت الرغبة. يتطلّب اشتراك، ومو علاج طبي.\n\nوش ساعدك تعدّي أول ٣ أيام؟ اكتبها، يمكن تفيد أحد.\n\n#ترك_التدخين #الإقلاع_عن_التدخين #بدون_دخان #السعودية",
+  "_claims": [
+    { "on_screen": "ثالث يوم بدون دخان / أصعب من الأول؟", "basis": "A question, not a statement. No claim that day 3 is medically the hardest." },
+    { "on_screen": "وعدّادك يحسب معك كل ساعة", "basis": "Live ar-SA 3.0.8 description and screenshot 01: time since quitting is tracked (itunes lookup 14 Dec 2026)." },
+    { "on_screen": "وتمرين اليوم يشغلك وقت الرغبة", "basis": "Screenshot 07 daily workbook (daily exercises); the description lists daily exercises and craving logging. 'Keeps you busy' is a use suggestion, not an outcome promise." },
+    { "on_screen": "محطّة ورا محطّة", "basis": "Screenshot 03 milestones." },
+    { "on_screen": "يتطلّب اشتراكًا على آب ستور / ليس علاجًا طبيًا", "basis": "Live description: a subscription is required to finish setup; CleanStreak is not treatment (PROTOCOL truth rule)." }
+  ]
+}

@@ -46,9 +46,10 @@
     {
       "asset": "app_focus_ar",
       "duration": 2.6,
-      "crop": [0.215, 0.432, 0.795, 0.908],
+      "crop": [0.239, 0.434, 0.771, 0.8704],
+      "_fix_r2": "13 Dec (prop:mm:fix-render-r13w2-band-crop-fails-r2): was [0.215,0.432,0.795,0.908] push 0.10; the 3-line band (ends frame y ~685) sat on « الوقت المنقضي في التركيز » (source y ~0.600-0.616) and clipped its ascenders (review cell 3.7 s). Shot 3 is clear only because its band is 2 lines. To give the same clear gap under a 3-line band: exact 9:16, ~4400 px per source unit, push 0.03, so the label top stays at frame y >= ~720 for the whole shot, the frame top (source 0.434) stays below the subtitle (ends ~0.425), « لقد صلّيت » is at frame y ~1100-1310, and x0 0.239 is right of the screen edge (~0.19-0.20).",
       "notes": "wave2 13 Dec: lower crop of the live ar 02-focus screenshot, below the Dhuhr title and subtitle (end y ~0.425): circle and cat under the band, label, 00:00, « لقد صلّيت » (y ~0.685-0.732), « اضغط مطوّلًا للخروج » and « اكتشف Pro » (ends y ~0.796) below it; empty screen to y 0.908; left screen edge x ~0.19-0.20 at the bottom.",
-      "push_in": 0.10,
+      "push_in": 0.03,
       "caption_style": "band",
       "captions": [
         {"text": "مشمش يوقف تطبيقاتك وقت الصلاة", "at": 0.1, "until": 1.5},

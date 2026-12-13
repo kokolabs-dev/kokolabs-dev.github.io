@@ -16,14 +16,16 @@
       "text": "Tu perds le fil\nde tes adhkar ?",
       "caption_band": "top",
       "hook_visual": "blur",
-      "crop": [0.21, 0.445, 0.79, 0.712]
+      "crop": [0.181, 0.441, 0.815, 0.720],
+      "notes": "fix-r2 13 Dec (prop:mm:fix-render-r13w2-band-crop-fails-r2): same crop as shot 2 (was [0.21,0.445,0.79,0.712])."
     },
     {
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/64/57/15/6457159f-88b1-5485-fffe-b11c689b5c29/MM-baseline-fr-iphone-04-adhkar.png/1290x2796bb.jpg",
       "duration": 2.4,
       "text": "Le texte arabe\net les références",
       "caption_band": "top",
-      "crop": [0.21, 0.445, 0.79, 0.712]
+      "crop": [0.181, 0.441, 0.815, 0.720],
+      "notes": "fix-r2 13 Dec (prop:mm:fix-render-r13w2-band-crop-fails-r2): was [0.21,0.445,0.79,0.712]; « قُلْ » of the Arabic first line and « Ce nombre relève … n'est pas » were cut at the crop's own left/right edges (review cell 3.2 s). Measured on the contact sheet: text centred at x ~0.50, widest lines x ~0.196-0.80. Widened to 0.181-0.815 (~0.015 clear on each side) and made slightly taller (aspect 1.05) so the image stays height-limited in the 880x790 area and the 1.06 punch-in trims only top/bottom (visible y ~0.449-0.712; Arabic top ~0.457, « indiqué dans le texte. » ends ~0.697). Review check: during the 0.25 s punch-in y 0.441-0.449 and 0.712-0.720 are briefly visible (header bottom / top of « J'ai terminé ce dhikr » could flash)."
     },
     {
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/64/57/15/6457159f-88b1-5485-fffe-b11c689b5c29/MM-baseline-fr-iphone-04-adhkar.png/1290x2796bb.jpg",
@@ -37,7 +39,8 @@
       "duration": 2.2,
       "text": "Ajoute une pratique\npersonnelle",
       "caption_band": "bottom",
-      "crop": [0.178, 0.508, 0.81, 0.648],
+      "crop": [0.155, 0.508, 0.825, 0.648],
+      "_fix_r2": "13 Dec (prop:mm:fix-render-r13w2-band-crop-fails-r2): was [0.178,0.508,0.81,0.648]; same cuts as mm-fr-006 shot 2 (review cell 7.9 s): the 1.06 punch-in trims 3 % of a width-limited strip on each side. Same new crop as mm-fr-006 shot 2; see its _fix_r2 note.",
       "notes": "wave2 13 Dec (prop:mm:fix-render-r13-line-wave2): was [0.20,0.516,0.80,0.653], which cut 'Le' of 'Lecture du Coran' (starts x ~0.186) and 'A' of 'Aucune série en cours' (x ~0.198) at the left edge (review cell 5). Measured on the live fr 05 screenshot: x0 0.178 is left of every row start and right of the tilted screen edge (~0.15-0.17 at y 0.51-0.65); x1 0.81 is right of 'Valider' (ends ~0.793); y0 0.508 is below '0 sur 2 faites' (ends ~0.503), y1 0.648 above 'Détail des séries' (starts ~0.658) and below 'Aucune série en cours' (ends ~0.639)."
     },
     {

@@ -16,14 +16,16 @@
       "text": "Tu rates l'heure\nde la prière ?",
       "caption_band": "bottom",
       "hook_visual": "blur",
-      "crop": [0.06, 0.36, 0.94, 0.96]
+      "crop": [0.175, 0.369, 0.797, 0.867],
+      "notes": "fix-r2 13 Dec (prop:mm:fix-render-r13w2-band-crop-fails-r2): was [0.06,0.36,0.94,0.96] (whole phone: pink side bars in the blurred hook, review cells 1-2). Same screen-only crop as shot 2."
     },
     {
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2d/e0/bb/2de0bb75-2504-65da-59a8-37a80f8f72fc/MM-baseline-fr-iphone-01-prayer-times.png/1290x2796bb.jpg",
       "duration": 2.4,
       "text": "Tes alertes à\nl'heure de la prière",
       "caption_band": "bottom",
-      "crop": [0.195, 0.385, 0.797, 0.85],
+      "crop": [0.175, 0.369, 0.797, 0.867],
+      "_fix_r2": "13 Dec (prop:mm:fix-render-r13w2-band-crop-fails-r2): was [0.195,0.385,0.797,0.85]. The crop is height-limited in the 880x750 area, so the 1.06 punch-in trims 3 % of its height top and bottom (visible y was ~0.399-0.836): « Prochaine prière » (y ~0.394-0.407) lost its top and Isha « À venir » (to y ~0.842) its bottom. New: visible y after the punch-in ~0.384-0.852 (h 0.498); x0 0.175 gives « 2 prières sur 5 » (starts x ~0.19) ~15 px of margin; horizontally nothing is trimmed (the image is 458 px wide in 880). Review checks: nothing readable cut above « Prochaine prière » (y 0.369-0.384 was never seen on a contact sheet) and no screen edge at the left.",
       "notes": "wave2 13 Dec (prop:mm:fix-render-r13-line-wave2): was [0.06,0.36,0.94,0.96] = whole phone on the store background (review cell 3). Screen-only crop that passed review as mm-fr-010 shot 2."
     },
     {
@@ -31,14 +33,16 @@
       "duration": 2.2,
       "text": "Note tes\nprières",
       "caption_band": "bottom",
-      "crop": [0.19, 0.505, 0.80, 0.862]
+      "crop": [0.214, 0.505, 0.80, 0.85],
+      "notes": "fix-r2 13 Dec: was [0.19,0.505,0.80,0.862]. Not flagged in this id, but it is the same calendar crop that failed in mm-fr-006 shot 4 (background at the card's lower corners); aligned to the mm-fr-006 fix so one review rule applies to both. See mm-fr-006 shot 4 _fix_r2."
     },
     {
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/c6/53/84c65376-e4e6-03d9-6f6e-128d7969345e/MM-baseline-fr-iphone-06-insights.png/1290x2796bb.jpg",
       "duration": 2.4,
       "text": "Ton calendrier et\nton historique",
       "caption_band": "bottom",
-      "crop": [0.19, 0.505, 0.80, 0.862]
+      "crop": [0.214, 0.505, 0.80, 0.85],
+      "notes": "fix-r2 13 Dec: was [0.19,0.505,0.80,0.862]; same as shot 3 (aligned to the mm-fr-006 shot 4 fix)."
     },
     {
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/8b/f4/5d8bf444-295d-03be-b09b-9e408a0e3757/MM-baseline-fr-iphone-03-companion-room.png/1290x2796bb.jpg",

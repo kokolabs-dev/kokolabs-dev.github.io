@@ -40,8 +40,9 @@
     {
       "asset": "app_focus_fr",
       "duration": 2.0,
-      "crop": [0.215, 0.46, 0.795, 0.94],
-      "push_in": 0.06,
+      "crop": [0.247, 0.450, 0.791, 0.8965],
+      "notes": "fix-r2 13 Dec (prop:mm:fix-render-r13w2-band-crop-fails-r2): was [0.215,0.46,0.795,0.94] push 0.06; the 3-line caption band (frame y ~260-682) cut « Temps de concentration » (source y ~0.620-0.636, review cell 3.6 s). The pov-004/r12-pov-002 PASS crop only clears it under 2-line bands, so it cannot be reused here. Exact 9:16, ~4300 px per source unit, push 0.03: label top at frame y >= ~720 for the whole shot (band ends ~682), frame top = source 0.450, below the subtitle (ends ~0.441) and the Dhuhr title. « Appuie longuement pour quitter » keeps ~80 px side margins.",
+      "push_in": 0.03,
       "caption_style": "band",
       "captions": [
         {"text": "Pause : prie d’abord, scrolle après", "at": 0.0, "until": 2.0}
@@ -50,8 +51,9 @@
     {
       "asset": "app_focus_fr",
       "duration": 2.2,
-      "crop": [0.215, 0.46, 0.795, 0.94],
-      "push_in": 0.09,
+      "crop": [0.247, 0.450, 0.791, 0.8965],
+      "notes": "fix-r2 13 Dec: was [0.215,0.46,0.795,0.94] push 0.09 (label cut by the 3-line band, review cell 5.7 s). Same crop as shot 2 (see its note), push 0.03.",
+      "push_in": 0.03,
       "caption_style": "band",
       "captions": [
         {"text": "Les applis qui t’aspirent, bloquées pendant la session", "at": 0.0, "until": 1.2},

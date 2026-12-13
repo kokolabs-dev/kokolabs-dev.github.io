@@ -40,8 +40,9 @@
     {
       "asset": "app_focus_fr",
       "duration": 2.2,
-      "crop": [0.215, 0.46, 0.795, 0.94],
-      "push_in": 0.06,
+      "crop": [0.247, 0.450, 0.791, 0.8965],
+      "notes": "fix-r2 13 Dec (prop:mm:fix-render-r13w2-band-crop-fails-r2): was [0.215,0.46,0.795,0.94] push 0.06; the 3-line caption band cut « Temps de concentration » (review cell 3.7 s). The shared PASS crop clears the label only under 2-line bands (shot 3 here, pov-002, pov-004). Exact 9:16, ~4300 px per source unit, push 0.03: label top at frame y >= ~720 (band ends ~682), frame top = source 0.450, below the subtitle and the Dhuhr title.",
+      "push_in": 0.03,
       "caption_style": "band",
       "captions": [
         {"text": "Ouvre plutôt l’écran calme de MishMish", "at": 0.0, "until": 2.2}
@@ -61,8 +62,9 @@
     {
       "asset": "app_focus_fr",
       "duration": 2.0,
-      "crop": [0.215, 0.46, 0.795, 0.94],
-      "push_in": 0.05,
+      "crop": [0.247, 0.450, 0.791, 0.8965],
+      "notes": "fix-r2 13 Dec: was [0.215,0.46,0.795,0.94] push 0.05 (label cut by the 3-line band, review cell 8.0 s). Same crop as shot 2, push 0.03; « J'ai prié » (source y ~0.70-0.73) stays visible at frame y ~1075-1210.",
+      "push_in": 0.03,
       "caption_style": "band",
       "captions": [
         {"text": "Tu pries, tu appuies sur « J’ai prié »", "at": 0.0, "until": 2.0}

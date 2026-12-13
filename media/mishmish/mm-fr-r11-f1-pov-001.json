@@ -5,10 +5,10 @@
   "lang": "fr",
   "format": "F1 POV screen-only",
   "storyboard": "content/mishmish/mm-fr-r11-f1-pov-001/storyboard3.json",
-  "storyboard_sha256": "7b891dad01881acbcdbea21f9cc302cf3961271be684f19ad6f9570853e143e2",
+  "storyboard_sha256": "e81fc198a48415d07f4170278c1f71d0ab07fd9f9c85e9d135c7266022d49b19",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-13T07:40:37Z",
+  "rendered_at_utc": "2026-12-13T10:19:28Z",
   "rendered_from_branch": "operator/content-render-fr-r11-2026-12-12",
   "assets": [
     {
@@ -21,7 +21,7 @@
       "page_url": "https://apps.apple.com/fr/app/id6788795610",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "6b4b1f50c13113fbff05116c6100a68085f230c861754d943707d5b20f5b2b5e",
+      "sha256": "816f266955f3eefa42dcc116e1c722208ef48cab389b87936640f4206d12c68e",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -36,7 +36,7 @@
       "page_url": "https://apps.apple.com/fr/app/id6788795610",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "9abc2977eb94120a5354217e6919c92eb05a8652a51268f6a8e1925260686f16",
+      "sha256": "31a1185fae59c4c3ab79bc7a34ccd056eae1fbbdaf6f92a7162aea8249ab97da",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -90,7 +90,7 @@
     "duration_s": 14.6,
     "video_codec": "h264",
     "audio_codec": "aac",
-    "size_bytes": 3461545,
+    "size_bytes": 3240573,
     "crf": 20,
     "integrated_lufs": -14.0
   },
@@ -177,35 +177,23 @@
       "duration_s": 2.2,
       "start_s": 0.0,
       "crop": [
-        0.215,
-        0.36,
-        0.795,
-        0.84
+        0.262,
+        0.46,
+        0.774,
+        0.88
       ],
       "push_in": 0.1,
       "caption_style": "band",
       "captions": [
         {
-          "text": "Tu peux bloquer les applis de ton choix",
+          "text": "Bloque tes applis\n(selon l’appareil)",
           "at": 0.0,
-          "until": 1.3,
-          "pop": "none",
-          "px": 92,
-          "lines": [
-            "Tu peux bloquer",
-            "les applis de ton",
-            "choix"
-          ]
-        },
-        {
-          "text": "sur les appareils compatibles",
-          "at": 1.3,
           "until": 2.2,
           "pop": "none",
           "px": 92,
           "lines": [
-            "sur les appareils",
-            "compatibles"
+            "Bloque tes applis",
+            "(selon l’appareil)"
           ]
         }
       ]

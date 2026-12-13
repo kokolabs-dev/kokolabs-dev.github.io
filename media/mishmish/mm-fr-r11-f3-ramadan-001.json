@@ -5,10 +5,10 @@
   "lang": "fr",
   "format": "F3 story carousel, Ramadan countdown",
   "storyboard": "content/mishmish/mm-fr-r11-f3-ramadan-001/storyboard3.json",
-  "storyboard_sha256": "7a14f9dab9ca1d0136f2a772e035ac39dd431be3ff2d0dfef380a76f54440d5d",
+  "storyboard_sha256": "286f78593296484cbc28cc8fc99149d1daf29e8d66aa17ae6e66aa00cfb6fcea",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-13T07:41:12Z",
+  "rendered_at_utc": "2026-12-13T10:19:52Z",
   "rendered_from_branch": "operator/content-render-fr-r11-2026-12-12",
   "assets": [
     {
@@ -66,7 +66,7 @@
       "page_url": "https://apps.apple.com/fr/app/id6788795610",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "9abc2977eb94120a5354217e6919c92eb05a8652a51268f6a8e1925260686f16",
+      "sha256": "31a1185fae59c4c3ab79bc7a34ccd056eae1fbbdaf6f92a7162aea8249ab97da",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -81,7 +81,7 @@
       "page_url": "https://apps.apple.com/fr/app/id6788795610",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "0e4168faee17c781d0845ec01f7658df2668337b5a3c176f9be4adddc320f09c",
+      "sha256": "18f742ae99a3f2e01cbc5cbe38003c30a76b4e49811f3d5a19b8aadbbe162920",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -96,7 +96,7 @@
       "page_url": "https://apps.apple.com/fr/app/id6788795610",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "6b4b1f50c13113fbff05116c6100a68085f230c861754d943707d5b20f5b2b5e",
+      "sha256": "816f266955f3eefa42dcc116e1c722208ef48cab389b87936640f4206d12c68e",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -273,7 +273,7 @@
       ],
       "caption_style": "outline",
       "text": "Fin du mois : ftour à 18h45",
-      "sub": "46 minutes plus tard qu’au jour 1",
+      "sub": "46 minutes plus tard\nqu’au jour 1",
       "px": 96,
       "lines": [
         "Fin du mois :",
@@ -282,8 +282,8 @@
       "sub_layout": {
         "px": 56,
         "lines": [
-          "46 minutes plus tard qu’au jour",
-          "1"
+          "46 minutes plus tard",
+          "qu’au jour 1"
         ]
       }
     },

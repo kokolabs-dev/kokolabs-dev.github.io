@@ -36,15 +36,15 @@
     }
   },
   "slides": [
-    {"asset": "app_prayers_ar", "crop": [0.444, 0.487, 0.81, 0.787], "text": "خمسة أذانات في يومي", "notes": "ar 01 prayer list: one-line text only, no sub"},
+    {"asset": "app_prayers_ar", "crop": [0.444, 0.487, 0.81, 0.787], "text": "أذاناتي الخمسة", "notes": "ar 01 prayer list: one-line text only, no sub. Fix 13 Dec (ext:mm:fix-render-ar-15-16dec-slots-requeue): was «خمسة أذانات في يومي», which render3 laid out on 2 lines at 96 px («خمسة أذانات في / يومي»), so the band reached «الفجر» (clearance 0.00, review of run 49097760378). New text is narrower than «خمسة أذانات في», which rendered on one line at 96 px, so it should fit one line; one-line band ~0.19-0.30 leaves ~0.045 above «الفجر». Crop unchanged (moving content down would cut «المغرب / قادمة» at the frame edge)."},
     {"asset": "app_companion_ar", "crop": [0.246, 0.398, 0.766, 0.823], "text": "الفجر، أطفأت المنبّه وفتحت الإشعارات"},
     {"asset": "app_focus_ar", "crop": [0.39, 0.43, 0.597, 0.60], "text": "الظهر، سأردّ على رسالة واحدة فقط"},
-    {"asset": "app_adhkar_ar", "crop": [0.356, 0.738, 0.6, 0.938], "text": "العصر، مقطع واحد ثم عشرة مقاطع", "notes": "ar 04 adhkar counter: at most 2 lines"},
-    {"asset": "app_focus_ar", "crop": [0.215, 0.432, 0.795, 0.908], "text": "المغرب، الأذان في الخلفية وأنا أتصفّح"},
+    {"asset": "app_adhkar_ar", "crop": [0.356, 0.721, 0.6, 0.921], "text": "العصر، مقطع واحد ثم عشرة مقاطع", "notes": "ar 04 adhkar counter: at most 2 lines. Fix 13 Dec (ext:mm:fix-render-ar-15-16dec-slots-requeue): crop was [0.356,0.738,0.6,0.938]; content moved down 0.085 of the frame (y0, y1 -= 0.085 x 0.200 = 0.017) so the heading «أتممت هذا الذكر» (was 0.085-0.146, 0.008 from the band) sits at ~0.170-0.231 under the solid band (0.154-0.337); «التالي» ends ~0.027 above the bottom edge."},
+    {"asset": "app_focus_ar", "crop": [0.215, 0.41772, 0.795, 0.89372], "text": "المغرب، الأذان في الخلفية وأنا أتصفّح", "notes": "Fix 13 Dec (ext:mm:fix-render-ar-15-16dec-slots-requeue): crop was [0.215,0.432,0.795,0.908]; content moved down 0.03 of the frame (y0, y1 -= 0.03 x 0.476 = 0.01428) so «الوقت المنقضي في التركيز» (was 0.009 below the band 0.140-0.352) is ~0.039 below it; «اكتشف Pro» ends ~0.79."},
     {"asset": "app_prayers_ar", "crop": [0.444, 0.487, 0.81, 0.787], "text": "العشاء، مقطع أخير", "notes": "ar 01 prayer list: one-line text only, no sub"},
     {"asset": "app_focus_ar", "crop": [0.39, 0.43, 0.597, 0.60], "text": "هنا يأتي دور مشمش"},
     {"asset": "app_focus_ar", "crop": [0.215, 0.432, 0.795, 0.908], "text": "شاشة هادئة وقت الصلاة"},
-    {"asset": "app_adhkar_ar", "crop": [0.356, 0.738, 0.6, 0.938], "text": "أذكار بعد الصلاة مع عدّاد", "notes": "ar 04 adhkar counter: at most 2 lines"},
+    {"asset": "app_adhkar_ar", "crop": [0.356, 0.721, 0.6, 0.921], "text": "أذكار بعد الصلاة مع عدّاد", "notes": "ar 04 adhkar counter: at most 2 lines. Fix 13 Dec (ext:mm:fix-render-ar-15-16dec-slots-requeue): same as slide 4, crop was [0.356,0.738,0.6,0.938]; content moved down 0.085 (y -= 0.017) so the heading «أتممت هذا الذكر» (was 0.085-0.142, 0.007 from the band 0.149-0.345) sits at ~0.170-0.227 under the solid band."},
     {"asset": "app_companion_ar", "crop": [0.246, 0.398, 0.766, 0.823], "text": "ومشمش القط يرافقك", "sub": "مشمش برو اشتراك يتجدد تلقائيًا."}
   ],
   "post_caption": "في أي أذان تكونون على الهاتف غالبًا؟ اكتبوه في التعليقات.\nمشمش: شاشة تركيز عند دخول وقت الصلاة، وقفل التطبيقات التي تختارونها على الأجهزة المتوافقة، وأذكار مع عدّاد، وقطّ يرافقكم. مشمش على آب ستور وجوجل بلاي. مشمش Pro اشتراك يتجدد تلقائيًا. رابط التحميل في البايو.",

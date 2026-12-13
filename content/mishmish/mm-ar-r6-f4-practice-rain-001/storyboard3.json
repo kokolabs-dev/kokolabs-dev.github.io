@@ -40,10 +40,12 @@
      ]},
     {"asset": "app_focus_ar", "duration": 3.0, "crop": [0.215, 0.432, 0.795, 0.908], "push_in": 0.05, "caption_style": "band",
      "notes": "fix 13 Dec (prop:mm:ar-slots-15-16dec-solid-band-and-r9-screen-recut): was app_insights_ar [0.19,0.35,0.807,0.855] with «يمكنكم مراجعة صلواتكم في التقويم» (2-line band cut «سبتمبر 2026», review of run 49082121232). Same measurement as mm-ar-r8-f4-fajr-winter-001 shot 3: on the live ar 06 screenshot a one-line band leaves ~0 / ~0.001 / ~0.015 clear space (< 0.02), so the insights shot was REPLACED by the proven clean ar 02 lower crop (wave2: circle and cat under the band, timer and «لقد صلّيت» below) with a one-line caption pointing at the visible «لقد صلّيت» button. 02 lower chosen over 03 room because shot 3 already shows the 03 room. app_insights_ar replaced by app_focus_ar in assets.",
-     "captions": [{"text": "بعد العشاء، لقد صلّيت", "at": 0.0, "until": 3.0}]},
+     "_fix_13dec": "ext:mm:fix-render-ar-15-16dec-slots-requeue:2026-12-13: caption was «بعد العشاء، لقد صلّيت», which render3 wrapped to 2 lines («بعد العشاء، لقد / صلّيت»), band 0.169-0.354, «الوقت المنقضي في التركيز» only 0.017-0.019 below it (review of run 49097760378). New «لقد صلّيت العشاء» is shorter than «بعد الفجر، لقد صلّيت», which renders on one line on the same crop in mm-ar-r8-f4-fajr-winter-001 shot 3; one-line band 0.189-0.298 gives ~0.058 clearance. Crop unchanged.",
+     "captions": [{"text": "لقد صلّيت العشاء", "at": 0.0, "until": 3.0}]},
     {"asset": "app_companion_ar", "duration": 2.4, "crop": [0.228, 0.385, 0.772, 0.83], "push_in": 0.04, "caption_style": "band",
      "notes": "fix 13 Dec (prop:mm:fix-render-r13-line-mechanical): was [0.10,0.27,0.90,0.98] = full phone, '9:41', bezel, store background (review cells 3-4). Now the companion crop of mm-ar-r8-f4-fajr-winter-001 shot 4, which the same review passed (fajr cell 5 clean): below the status bar and the in-app 'مشمش' title (y ~0.36-0.38), above the زيّن/المجموعة pill (y ~0.833), inside the screen.",
-     "captions": [{"text": "ومعكم قطّ لطيف", "at": 0.0, "until": 2.4}]}
+     "_fix_13dec": "ext:mm:fix-render-ar-15-16dec-slots-requeue:2026-12-13: caption until was 2.4 (the whole shot), so the end card, which render3 builds from this shot's frame 0.1 s before its end (render_end_card: ffmpeg -sseof -0.1), showed the blurred band and «ومعكم قطّ لطيف» at 0.20-0.31 of the frame. until 2.3 is the same setting as mm-ar-r8-f4-fajr-winter-001 shot 4 (2.4 s shot, until 2.3), whose end-card backdrop the same review found clean. render3 has no other end-card backdrop option.",
+     "captions": [{"text": "ومعكم قطّ لطيف", "at": 0.0, "until": 2.3}]}
   ],
   "end_card": {
     "app_name": "مشمش",

@@ -1,0 +1,72 @@
+{
+  "id": "mm-fr-r16-f1-calme-priere-001",
+  "post_id": "mm-fr-r16-calme01",
+  "port_of": "mm-fr-009",
+  "app": "mishmish",
+  "lang": "fr",
+  "market": "FR (+ BE, Maghreb francophone)",
+  "strategy_tag": "S-mm-fr-F1-calm-before-prayer",
+  "strategy_tags": {"hook": "question-own-need", "format": "F1-screen-only", "language": "fr", "mode": "story+demo", "angle": "calm-before-prayer", "prayer": "none-named", "footage": "app-screens-only"},
+  "status": "WRITTEN, NOT YET RENDERED (14 Dec 2026). Do not post or schedule until render3 has produced the MP4, the contact-sheet review writes PASS under content/REVIEW-RULE.md (checks 1-6 in storyboard notes) and ChatGPT scores it >= 8/10.",
+  "kind": "video",
+  "video": "media/mishmish/mm-fr-r16-f1-calme-priere-001.mp4",
+  "poster": "media/mishmish/mm-fr-r16-f1-calme-priere-001.jpg",
+  "duration_s": 13.4,
+  "ai_media": false,
+  "ai_media_basis": "no stock and no generated pixel: every shot is a live FR App Store screenshot of MishMish 1.0.20 (03-companion-room, 02-focus, 06-insights; demo data); sound is Pixabay 'Vocal Mmms' (andrewfai), Pixabay Content License",
+  "caption": "Besoin de calme pour prier, mais le téléphone ne te lâche pas ?\nAvec MishMish, tu reçois une alerte à l’heure de chaque adhan, puis tu ouvres un écran calme pour ta prière. Tu appuies sur « J’ai prié », tu notes tes prières et tu retrouves ton calendrier. Et un petit chat reste à tes côtés.\nEt toi, qu’est-ce qui te déconcentre le plus juste avant de prier ?\nMishMish est sur l’App Store et Google Play. MishMish Pro est un abonnement à renouvellement automatique.\nLien dans la bio",
+  "hashtags": ["#prière", "#salat", "#musulman", "#muslimtok", "#concentration"],
+  "hashtags_note": "Separate line after the caption (or first comment), so the caption text ends with « Lien dans la bio ».",
+  "on_screen_text": [
+    "Besoin de calme / pour prier ?  (hook, 0.0 s)",
+    "Le téléphone / ne te lâche pas",
+    "Une alerte / à l’heure",
+    "de chaque / adhan",
+    "Un écran calme / pour ta prière",
+    "Tu pries, puis / « J’ai prié »",
+    "Note tes / prières",
+    "Retrouve ton / calendrier",
+    "Avec un petit / chat à tes côtés",
+    "End card: MishMish / Pro est un abonnement à renouvellement automatique / App Store et Google Play"
+  ],
+  "posts": [
+    {"platform": "tiktok", "account": "tiktok:@mishmish548", "scheduled_utc": "2026-12-17T12:00:00Z"},
+    {"platform": "instagram_reels", "account": "instagram:@mishmishprayer (never @mishmishapp)", "scheduled_utc": "2026-12-17T12:30:00Z"}
+  ],
+  "slot_note": "Thu 17 Dec 2026 13:00 Paris (TikTok), 13:30 Paris (IG Reel, +30 min). First empty French TikTok slot on @mishmish548 in 17-21 Dec: French slots are 12:00Z and 19:30Z; 17 Dec 19:30Z = mm-fr-r12-f1-pov-003, 18 Dec 12:00Z = mm-fr-r12-f2-before-after-001, 18 Dec 19:30Z = Arabic mm-ar-r10-f3-which-cat-001, 19 Dec 19:30Z = mm-fr-r13-f1-pov-004, 20 Dec 19:30Z = mm-fr-r13-f1-pov-005 (held), 21 Dec 12:00Z = mm-fr-r13-f3-holidays-001. No date on screen, so any later free French slot works if review is late.",
+  "not_posted_on": {"youtube_shorts": "no MishMish channel"},
+  "sound": "Embedded bed: Pixabay 'Vocal Mmms' (andrewfai) from 45.0 s, https://pixabay.com/music/vocal-vocal-mmms-213611/, licence https://pixabay.com/service/license-summary/. Post with the rendered audio, no platform library music.",
+  "licences": [
+    {"asset": "app_room_fr / app_focus_fr / app_insights_fr", "source": "own app, public FR App Store screenshots 03, 02, 06 of 1.0.20 (demo data)", "page_url": "https://apps.apple.com/fr/app/id6788795610", "licence_url": null},
+    {"asset": "sound", "source": "Pixabay", "page_url": "https://pixabay.com/music/vocal-vocal-mmms-213611/", "licence_url": "https://pixabay.com/service/license-summary/"}
+  ],
+  "truth_table": [
+    {"claim": "«Besoin de calme pour prier ?» / «Le téléphone ne te lâche pas»", "support": "question and viewer's moment, no app claim; no time or prayer name on screen"},
+    {"claim": "«Une alerte à l’heure» + «de chaque adhan»", "support": "FR description: «reçois une alerte à l’heure de chaque adhan» (verbatim, split over two screens)"},
+    {"claim": "«Un écran calme pour ta prière»", "support": "FR description: «Ouvre un écran de concentration calme pour la prière.» + 02-focus screenshot"},
+    {"claim": "«Tu pries, puis « J’ai prié »»", "support": "02-focus screenshot: button «J’ai prié» (visible in the lower crop)"},
+    {"claim": "«Note tes prières» + «Retrouve ton calendrier»", "support": "FR description: «note tes prières et retrouve ton calendrier» + 06-insights screenshot (calendar, demo data)"},
+    {"claim": "«Avec un petit chat à tes côtés»", "support": "FR description: «avec un petit chat à tes côtés» + 03-companion-room screenshot"},
+    {"claim": "end card «Pro est un abonnement à renouvellement automatique»", "support": "FR description: «un abonnement facultatif à renouvellement automatique»; «facultatif» deliberately not repeated (KNOWN_ISSUES 13 Dec l.45)"},
+    {"claim": "«App Store et Google Play»", "support": "MishMish is on both (id6788795610, com.sahar.app)"}
+  ],
+  "listing_source": "https://itunes.apple.com/lookup?id=6788795610&country=fr&lang=fr, version 1.0.20 (released 2026-12-10T00:11:02Z), read 14 Dec 2026",
+  "tracking": {
+    "ct": "tiktok-mm-fr-r16-1",
+    "tiktok": {
+      "app_store": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=tiktok-mm-fr-r16-1&mt=8",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dtiktok%26utm_medium%3Dsocial%26utm_campaign%3Dmm-fr-r16-1"
+    },
+    "instagram": {
+      "app_store": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=ig-mm-fr-r16-1&mt=8",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dmm-fr-r16-1"
+    },
+    "note": "r9-r13 link convention. MM_PT_PLACEHOLDER = App Store provider token, not in data/. Captions carry no links: bio / pinned comment."
+  },
+  "decision_rule": {
+    "baseline": "MishMish TikTok median ~73 views, avg watch 1.2-2.4 s; best = 548 (research__content-posted-2026-12-13.md)",
+    "readout": "TikTok and IG at 48 h (19 Dec 12:00Z), then 7 days (24 Dec) for store visits by ct",
+    "replace": "under 300 TikTok views or avg watch < 2.5 s at 48 h: the question hook without a moment is weaker than POV; next French slot uses a POV moment instead",
+    "expand": ">= 300 views or avg watch >= 4 s: make a second need-first question hook (e.g. focus at work) on the same template"
+  }
+}

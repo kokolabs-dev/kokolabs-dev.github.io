@@ -20,15 +20,15 @@
 <main>
   <h1>Privacy in Angle Mort</h1>
   <p class="lead">Angle Mort is een iPhone-app om je voor te bereiden op het theorie-examen voor rijbewijs B in België. Hier lees je welke gegevens je iPhone verlaten, wanneer, en naar wie.</p>
-  <p class="small">Laatst aangepast op 12 december 2026. <a href="/anglemort/confidentialite/" lang="fr-BE" hreflang="fr-BE">Français</a> · <a href="/anglemort/support/">Hulp en contact</a></p>
+  <p class="small">Laatst aangepast op 14 december 2026. <a href="/anglemort/confidentialite/" lang="fr-BE" hreflang="fr-BE">Français</a> · <a href="/anglemort/support/">Hulp en contact</a></p>
 
   <h2>Kort samengevat</h2>
   <ul>
     <li>Je hebt geen account nodig. De app vraagt niet naar je naam of je e-mailadres.</li>
-    <li>Je proefexamens en oefenresultaten worden op je iPhone bewaard. Wij krijgen er geen kopie van.</li>
+    <li>Je proefexamens en oefenresultaten worden op je iPhone bewaard, en wij krijgen er geen kopie van. Via de statistieken (zie verder) zien we per proefexamen alleen de score, het resultaat en bij welke vraag het stopte, nooit je antwoorden.</li>
     <li>Koop je de Pass, dan regelt Apple de betaling en controleert RevenueCat de aankoop voor ons.</li>
     <li>Geen reclame, geen advertentie-ID, geen locatie.</li>
-    <li>Gebruiksstatistieken (PostHog) en crashrapporten (Sentry) staan uit in de huidige versie van de app. Verderop staat precies wat er zou worden doorgestuurd als een latere versie ze aanzet.</li>
+    <li>Standaard stuurt de app gebruiksstatistieken (PostHog) en crashrapporten (Sentry) door. Je naam, je e-mailadres en je locatie zitten daar niet bij. Met één schakelaar in de Instellingen van de app zet je ze allebei uit.</li>
   </ul>
 
   <h2>Wie is verantwoordelijk</h2>
@@ -50,32 +50,43 @@
   <p>Waarom: je toegang geven tot de Pass, hem laten herstellen en onze boekhouding bijhouden. Rechtsgrond: de uitvoering van de koopovereenkomst (artikel 6.1.b AVG).</p>
   <p>RevenueCat, Inc. is een Amerikaans bedrijf dat deze gegevens in onze opdracht verwerkt, op servers in de Verenigde Staten. Zie het <a href="https://www.revenuecat.com/privacy">privacybeleid van RevenueCat</a>.</p>
 
-  <h2>Gebruiksstatistieken (PostHog): staan uit</h2>
-  <p>De huidige versie van de app stuurt niets naar PostHog. Zet een latere versie dit aan, dan passen we deze pagina eerst aan. Dit zou dan naar de Europese server van PostHog (eu.i.posthog.com) gaan:</p>
+  <h2>Gebruiksstatistieken (PostHog): staan standaard aan</h2>
+  <p>Om te zien waar mensen vastlopen, stuurt de app een paar meldingen naar PostHog. Die gaan naar de Europese server van PostHog (eu.i.posthog.com, in Frankfurt). Dit is alles wat de app meldt:</p>
   <ul>
-    <li>als het scherm van de Pass opengaat: alleen dat het is opengegaan;</li>
-    <li>als een proefexamen begint: het gewest waar je examen doet en het soort examen;</li>
+    <li>de eerste keer dat je de app opent: alleen dat dat gebeurd is;</li>
+    <li>als je de introductie afrondt: het gewest waar je examen doet en de taal die je koos;</li>
+    <li>bij je eerste antwoord: in welke modus je zit en het gewest;</li>
+    <li>als je begint te oefenen: het thema en het gewest;</li>
+    <li>als een proefexamen begint: het gewest en het soort examen;</li>
     <li>als je een proefexamen stopt: het gewest, het soort examen en bij welke vraag je stopte;</li>
-    <li>als een proefexamen afloopt: het gewest, het soort examen, de score, geslaagd of niet, en waarom het examen eindigde;</li>
+    <li>als een proefexamen afloopt: het gewest, het soort examen, de score, geslaagd of niet, waarom het examen eindigde en hoeveel antwoorden je gaf terwijl de vraag nog werd voorgelezen;</li>
+    <li>als het scherm van de Pass opengaat en als je op de koopknop tikt: alleen dat het gebeurde;</li>
     <li>na een poging om te kopen of te herstellen: hoe die poging afliep.</li>
   </ul>
-  <p>Bij elk van die meldingen voegt PostHog een anonieme, willekeurige code toe die op je iPhone blijft, een sessiecode, de taal van de app, het soort toestel, het model, de versie van het besturingssysteem en de versie van de app. De server ziet het IP-adres van de verbinding, maar de app vraagt PostHog om daar geen locatie uit af te leiden.</p>
-  <p>Wat we niet zouden gebruiken: geen naam, geen e-mail, geen opvolging van schermen, geen opname van sessies, geen meldingen bij het openen van de app. Je antwoorden op de vragen gaan niet mee.</p>
-  <p>Waarom: zien waar mensen vastlopen en de app beter maken. Rechtsgrond: ons gerechtvaardigd belang (artikel 6.1.f AVG). Je kunt daartegen bezwaar maken met een mailtje.</p>
+  <p>Bij elke melding gaan ook mee: een willekeurige code die bij de installatie wordt aangemaakt en op je iPhone blijft, een sessiecode en technische gegevens over je toestel: het model, de versie van iOS, de versie van de app, de taal, de tijdzone, de schermgrootte en het soort verbinding (wifi of mobiel). De server ziet het IP-adres van de verbinding, maar de app vraagt PostHog om daar geen locatie uit af te leiden.</p>
+  <p>Wat er niet meegaat: je naam, je e-mailadres, je locatie of een advertentie-ID. Ook de tekst van de vragen en je antwoorden niet. Wat je op het scherm doet, wordt niet opgenomen. PostHog maakt geen profiel van je aan, en wij koppelen deze gegevens niet aan jou.</p>
+  <p>PostHog verwerkt deze gegevens in onze opdracht. Het bewaart ze één jaar en wist ze daarna. Zie het <a href="https://posthog.com/privacy">privacybeleid van PostHog</a>.</p>
+  <p>Waarom: zien bij welke stap mensen afhaken en de app beter maken. Rechtsgrond: ons gerechtvaardigd belang (artikel 6.1.f AVG).</p>
 
-  <h2>Crashrapporten (Sentry): staan uit</h2>
-  <p>De huidige versie van de app stuurt niets naar Sentry. Zet een latere versie dit aan, dan passen we deze pagina eerst aan. Dit zou dan naar een Sentry-project in de Europese Unie gaan:</p>
+  <h2>Crashrapporten (Sentry): staan standaard aan</h2>
+  <p>Crasht de app, dan stuurt ze een rapport naar Sentry. Zo kunnen we de fout vinden en oplossen. Dit gaat mee:</p>
   <ul>
-    <li>als de app crasht of een fout tegenkomt: de technische beschrijving van die fout;</li>
+    <li>bij een crash of een fout: een technische beschrijving van die fout;</li>
     <li>als een afgewerkt proefexamen niet kon worden bewaard: een foutmelding;</li>
     <li>bij elke start van de app: een technische sessie om crashes te kunnen tellen;</li>
-    <li>daarbij: het model van je toestel, de versie van het besturingssysteem, het geheugen, de taal, de tijdzone, de versie van de app en de laatste technische stappen van de app.</li>
+    <li>daarbij: een willekeurige code van deze installatie, het model van je toestel, de versie van iOS, het geheugen, de taal, de tijdzone en de versie van de app;</li>
+    <li>de laatste technische stappen voor de fout: van scherm wisselen, de app naar de achtergrond sturen, je iPhone draaien en signalen van het toestel (bijvoorbeeld weinig vrij geheugen).</li>
   </ul>
-  <p>De app vraagt Sentry om geen IP-adres of gebruiker te bewaren, en stuurt geen prestatiemetingen door.</p>
-  <p>Waarom: crashes oplossen. Rechtsgrond: ons gerechtvaardigd belang (artikel 6.1.f AVG).</p>
+  <p>Wat er niet meegaat: je naam, je e-mailadres, je locatie, een advertentie-ID, schermafbeeldingen, de opbouw van het scherm of prestatiemetingen. De app vraagt Sentry om je IP-adres niet te bewaren.</p>
+  <p>Sentry (Functional Software, Inc., een Amerikaans bedrijf) verwerkt deze gegevens in onze opdracht. Foutrapporten blijven er hoogstens 90 dagen en worden daarna gewist. Zie het <a href="https://sentry.io/privacy/">privacybeleid van Sentry</a>.</p>
+  <p>Waarom: crashes vinden en oplossen. Rechtsgrond: ons gerechtvaardigd belang (artikel 6.1.f AVG).</p>
+
+  <h2>Zo zet je het uit</h2>
+  <p>Open in de app de Instellingen en zet de schakelaar voor statistieken uit. PostHog en Sentry stoppen meteen: de app stuurt hun niets meer. De rest van de app werkt gewoon verder, ook de Pass.</p>
+  <p>Wat al verstuurd is, blijft bij PostHog en Sentry tot de bewaartermijn hierboven afloopt. Je kunt ook bezwaar maken met een mailtje.</p>
 
   <h2>Hoe lang</h2>
-  <p>Wat op je iPhone staat, blijft daar tot je de app verwijdert. Aankoopgegevens bij RevenueCat laten we op jouw vraag op elk moment wissen. Voor we PostHog of Sentry aanzetten, zetten we hier hoe lang die gegevens bewaard blijven.</p>
+  <p>Wat op je iPhone staat, blijft daar tot je de app verwijdert. Aankoopgegevens bij RevenueCat laten we op jouw vraag op elk moment wissen. Gebruiksstatistieken blijven één jaar bij PostHog. Foutrapporten blijven hoogstens 90 dagen bij Sentry.</p>
 
   <h2>Je rechten</h2>
   <p>Je kunt je gegevens inkijken, laten verbeteren of wissen en de verwerking laten beperken. In bepaalde gevallen kun je je gegevens ook laten overdragen. Mail naar <a href="mailto:ope.kokolabs@gmail.com">ope.kokolabs@gmail.com</a>. We antwoorden binnen één maand. Bij complexe verzoeken kunnen we die termijn met maximaal twee maanden verlengen. We laten je dan binnen de eerste maand weten waarom. Omdat we je naam niet kennen, vragen we je misschien een paar details om je gegevens terug te vinden, zoals de datum van je aankoop.</p>

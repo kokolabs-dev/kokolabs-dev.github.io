@@ -20,15 +20,15 @@
 <main>
   <h1>Vie privée dans Angle Mort</h1>
   <p class="lead">Angle Mort est une appli iPhone pour préparer l’examen théorique du permis B en Belgique. Cette page dit quelles données quittent ton téléphone, quand, et vers qui.</p>
-  <p class="small">Mise à jour le 12 décembre 2026. <a href="/anglemort/nl/privacy/" lang="nl-BE" hreflang="nl-BE">Nederlands</a> · <a href="/anglemort/support/">Aide et contact</a></p>
+  <p class="small">Mise à jour le 14 décembre 2026. <a href="/anglemort/nl/privacy/" lang="nl-BE" hreflang="nl-BE">Nederlands</a> · <a href="/anglemort/support/">Aide et contact</a></p>
 
   <h2>En bref</h2>
   <ul>
     <li>Pas de compte. L’appli ne te demande ni ton nom ni ton adresse e-mail.</li>
-    <li>Ton historique d’examens blancs et d’entraînement est enregistré sur ton téléphone. Nous n’en recevons pas de copie.</li>
+    <li>Ton historique d’examens blancs et d’entraînement est enregistré sur ton téléphone, et nous n’en recevons pas de copie. Par les statistiques (voir plus bas), nous voyons seulement, pour chaque examen blanc, le score, le résultat et la question où il s’est arrêté, jamais tes réponses.</li>
     <li>Si tu achètes le Pass, Apple encaisse le paiement et RevenueCat vérifie l’achat pour nous.</li>
     <li>Pas de publicité, pas d’identifiant publicitaire, pas de localisation.</li>
-    <li>La mesure d’audience (PostHog) et les rapports de plantage (Sentry) sont désactivés dans la version actuelle de l’appli. Plus bas, nous disons exactement ce qui serait envoyé si une future version les activait.</li>
+    <li>Par défaut, l’appli envoie des statistiques d’utilisation (PostHog) et des rapports de plantage (Sentry). Ils ne contiennent ni ton nom, ni ton e-mail, ni ta position. Un seul interrupteur dans les Réglages de l’appli coupe les deux.</li>
   </ul>
 
   <h2>Qui est responsable</h2>
@@ -50,32 +50,43 @@
   <p>Pourquoi&#8239;: te donner accès au Pass, te permettre de le restaurer et tenir nos comptes. Base légale&#8239;: l’exécution du contrat d’achat (article 6.1.b du RGPD).</p>
   <p>RevenueCat, Inc. est une société américaine qui traite ces données pour notre compte, sur des serveurs aux États-Unis. Voir la <a href="https://www.revenuecat.com/privacy">politique de confidentialité de RevenueCat</a>.</p>
 
-  <h2>Mesure d’audience (PostHog)&#8239;: désactivée</h2>
-  <p>La version actuelle de l’appli n’envoie rien à PostHog. Si une future version l’active, nous mettrons cette page à jour avant sa sortie. Voici alors ce qui serait envoyé, vers le serveur européen de PostHog (eu.i.posthog.com)&#8239;:</p>
+  <h2>Statistiques d’utilisation (PostHog)&#8239;: activées par défaut</h2>
+  <p>Pour voir où l’appli bloque, elle envoie quelques événements à PostHog, sur son serveur européen (eu.i.posthog.com, à Francfort). Voici la liste complète&#8239;:</p>
   <ul>
-    <li>quand l’écran du Pass s’ouvre&#8239;: seulement le fait qu’il s’est ouvert&#8239;;</li>
-    <li>quand un examen blanc commence&#8239;: ta Région d’examen et le type d’examen&#8239;;</li>
+    <li>au premier lancement&#8239;: seulement le fait que l’appli a été ouverte une première fois&#8239;;</li>
+    <li>à la fin de l’accueil&#8239;: la Région d’examen et la langue que tu as choisies&#8239;;</li>
+    <li>à ta première réponse&#8239;: le mode utilisé et la Région&#8239;;</li>
+    <li>quand tu commences un entraînement&#8239;: le thème et la Région&#8239;;</li>
+    <li>quand un examen blanc commence&#8239;: la Région et le type d’examen&#8239;;</li>
     <li>quand tu quittes un examen blanc&#8239;: la Région, le type d’examen et le numéro de la question à laquelle tu as quitté&#8239;;</li>
-    <li>quand un examen blanc se termine&#8239;: la Région, le type d’examen, le score, réussi ou non, et la raison de la fin&#8239;;</li>
+    <li>quand un examen blanc se termine&#8239;: la Région, le type d’examen, le score, réussi ou non, la raison de la fin et le nombre de réponses données pendant que la question était encore lue&#8239;;</li>
+    <li>quand l’écran du Pass s’ouvre et quand tu touches son bouton d’achat&#8239;: seulement le fait que c’est arrivé&#8239;;</li>
     <li>après une tentative d’achat ou de restauration&#8239;: le résultat de cette tentative.</li>
   </ul>
-  <p>Avec chaque événement, PostHog ajoute un identifiant anonyme et aléatoire gardé sur ton téléphone, un identifiant de session, la langue de l’appli, le type d’appareil, le modèle, la version du système et la version de l’appli. Le serveur reçoit l’adresse IP de la connexion, mais l’appli lui demande de ne pas en déduire de localisation.</p>
-  <p>Ce que nous n’utiliserions pas&#8239;: ni nom, ni e-mail, ni suivi des écrans, ni enregistrement de session, ni événements d’ouverture de l’appli. Tes réponses aux questions ne sont pas envoyées.</p>
-  <p>Pourquoi&#8239;: voir où l’appli bloque et l’améliorer. Base légale&#8239;: notre intérêt légitime (article 6.1.f du RGPD). Tu pourras t’y opposer en nous écrivant.</p>
+  <p>Avec chaque événement partent aussi un identifiant aléatoire créé à l’installation et gardé sur ton téléphone, un identifiant de session et des informations techniques sur l’appareil&#8239;: le modèle, le système et sa version, la version de l’appli, la langue, le fuseau horaire, la taille de l’écran et le type de connexion (wifi ou mobile). Le serveur voit l’adresse IP de la connexion, mais l’appli lui demande de ne pas en déduire de localisation.</p>
+  <p>Ce qui n’est pas envoyé&#8239;: ni ton nom, ni ton e-mail, ni ta position, ni d’identifiant publicitaire. Ni le texte des questions, ni tes réponses. Pas d’enregistrement de ce que tu fais à l’écran. PostHog ne crée pas de profil à ton nom, et nous ne relions pas ces données à toi.</p>
+  <p>PostHog traite ces données pour notre compte. Il les garde un an, puis les efface. Voir la <a href="https://posthog.com/privacy">politique de confidentialité de PostHog</a>.</p>
+  <p>Pourquoi&#8239;: voir à quelle étape les gens décrochent et améliorer l’appli. Base légale&#8239;: notre intérêt légitime (article 6.1.f du RGPD).</p>
 
-  <h2>Rapports de plantage (Sentry)&#8239;: désactivés</h2>
-  <p>La version actuelle de l’appli n’envoie rien à Sentry. Si une future version l’active, nous mettrons cette page à jour avant sa sortie. Voici alors ce qui serait envoyé, vers un projet Sentry hébergé dans l’Union européenne&#8239;:</p>
+  <h2>Rapports de plantage (Sentry)&#8239;: activés par défaut</h2>
+  <p>Quand l’appli plante, elle envoie un rapport à Sentry pour que nous puissions corriger le problème. Voici ce qui part&#8239;:</p>
   <ul>
     <li>quand l’appli plante ou rencontre une erreur&#8239;: la description technique de l’erreur&#8239;;</li>
     <li>si un examen terminé n’a pas pu être enregistré&#8239;: un rapport d’erreur&#8239;;</li>
     <li>à chaque lancement&#8239;: une session technique qui sert à compter les plantages&#8239;;</li>
-    <li>avec ces envois&#8239;: le modèle de l’appareil, la version du système, la mémoire, la langue, le fuseau horaire, la version de l’appli et la liste des dernières actions techniques de l’appli.</li>
+    <li>avec ces envois&#8239;: un identifiant aléatoire lié à l’installation, le modèle de l’appareil, la version du système, la mémoire, la langue, le fuseau horaire et la version de l’appli&#8239;;</li>
+    <li>les dernières étapes techniques avant l’erreur&#8239;: changement d’écran, passage en arrière-plan, rotation du téléphone et signaux de l’appareil (par exemple mémoire presque pleine).</li>
   </ul>
-  <p>L’appli demande à Sentry de ne pas enregistrer d’adresse IP ni d’utilisateur, et n’envoie pas de mesures de performance.</p>
-  <p>Pourquoi&#8239;: corriger les plantages. Base légale&#8239;: notre intérêt légitime (article 6.1.f du RGPD).</p>
+  <p>Ce qui n’est pas envoyé&#8239;: ni ton nom, ni ton e-mail, ni ta position, ni d’identifiant publicitaire, ni capture d’écran, ni plan de l’écran, ni mesures de performance. L’appli demande à Sentry de ne pas enregistrer ton adresse IP.</p>
+  <p>Sentry (Functional Software, Inc., une société américaine) traite ces données pour notre compte. Il garde les rapports d’erreur 90 jours au plus, puis les efface. Voir la <a href="https://sentry.io/privacy/">politique de confidentialité de Sentry</a>.</p>
+  <p>Pourquoi&#8239;: trouver et corriger les plantages. Base légale&#8239;: notre intérêt légitime (article 6.1.f du RGPD).</p>
+
+  <h2>Couper les statistiques et les rapports</h2>
+  <p>Dans l’appli, ouvre les Réglages et désactive l’interrupteur des statistiques. PostHog et Sentry s’arrêtent tout de suite&#8239;: l’appli ne leur envoie plus rien. Tout le reste marche comme avant, Pass compris.</p>
+  <p>Ce qui a déjà été envoyé reste chez PostHog et Sentry jusqu’à la fin de la durée indiquée plus haut. Tu peux aussi t’opposer à ces envois en nous écrivant.</p>
 
   <h2>Combien de temps</h2>
-  <p>Les données sur ton téléphone restent jusqu’à ce que tu supprimes l’appli. Pour les données d’achat chez RevenueCat, tu peux nous demander de les effacer à tout moment. Avant d’activer PostHog ou Sentry, nous indiquerons ici la durée de conservation.</p>
+  <p>Les données sur ton téléphone restent jusqu’à ce que tu supprimes l’appli. Pour les données d’achat chez RevenueCat, tu peux nous demander de les effacer à tout moment. PostHog garde les statistiques un an. Sentry garde les rapports d’erreur 90 jours au plus.</p>
 
   <h2>Tes droits</h2>
   <p>Tu peux demander l’accès à tes données, leur correction, leur effacement, la limitation de leur traitement ou leur portabilité. Écris à <a href="mailto:ope.kokolabs@gmail.com">ope.kokolabs@gmail.com</a>. Nous répondons dans le mois. Comme nous ne connaissons pas ton nom, nous te demanderons peut-être des détails pour retrouver tes données (par exemple la date de ton achat).</p>

@@ -1,0 +1,499 @@
+{
+  "renderer_version": "3.0",
+  "ok": true,
+  "results": [
+    {
+      "app": "cleanstreak",
+      "id": "cs-ar-r3-f3-7tips-001",
+      "kind": "carousel",
+      "storyboard": "content/cleanstreak/cs-ar-r3-f3-7tips-001/storyboard3.json",
+      "contact_sheet": "cleanstreak-cs-ar-r3-f3-7tips-001.contact.png",
+      "slides": [
+        "media/cleanstreak/cs-ar-r3-f3-7tips-001/slide-01.jpg",
+        "media/cleanstreak/cs-ar-r3-f3-7tips-001/slide-02.jpg",
+        "media/cleanstreak/cs-ar-r3-f3-7tips-001/slide-03.jpg",
+        "media/cleanstreak/cs-ar-r3-f3-7tips-001/slide-04.jpg",
+        "media/cleanstreak/cs-ar-r3-f3-7tips-001/slide-05.jpg",
+        "media/cleanstreak/cs-ar-r3-f3-7tips-001/slide-06.jpg",
+        "media/cleanstreak/cs-ar-r3-f3-7tips-001/slide-07.jpg",
+        "media/cleanstreak/cs-ar-r3-f3-7tips-001/slide-08.jpg",
+        "media/cleanstreak/cs-ar-r3-f3-7tips-001/slide-09.jpg",
+        "media/cleanstreak/cs-ar-r3-f3-7tips-001/slide-10.jpg"
+      ],
+      "poster": "media/cleanstreak/cs-ar-r3-f3-7tips-001/slide-01.jpg",
+      "status": "unchanged"
+    },
+    {
+      "app": "cleanstreak",
+      "id": "cs-ar-r3-f4-ramadan-001",
+      "kind": "video",
+      "storyboard": "content/cleanstreak/cs-ar-r3-f4-ramadan-001/storyboard3.json",
+      "contact_sheet": "cleanstreak-cs-ar-r3-f4-ramadan-001.contact.png",
+      "video": "media/cleanstreak/cs-ar-r3-f4-ramadan-001.mp4",
+      "poster": "media/cleanstreak/cs-ar-r3-f4-ramadan-001.jpg",
+      "size_bytes": 4543805,
+      "duration_s": 14.2,
+      "status": "unchanged"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-ar-d1214-f1-onemore-001",
+      "kind": "video",
+      "storyboard": "content/mishmish/mm-ar-d1214-f1-onemore-001/storyboard3.json",
+      "contact_sheet": "mishmish-mm-ar-d1214-f1-onemore-001.contact.png",
+      "video": "media/mishmish/mm-ar-d1214-f1-onemore-001.mp4",
+      "poster": "media/mishmish/mm-ar-d1214-f1-onemore-001.jpg",
+      "size_bytes": 2462756,
+      "duration_s": 12.0,
+      "lufs": -13.7,
+      "status": "rendered"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-ar-d1214-f3-vote-001",
+      "kind": "carousel",
+      "storyboard": "content/mishmish/mm-ar-d1214-f3-vote-001/storyboard3.json",
+      "contact_sheet": "mishmish-mm-ar-d1214-f3-vote-001.contact.png",
+      "slides": [
+        "media/mishmish/mm-ar-d1214-f3-vote-001/slide-01.jpg",
+        "media/mishmish/mm-ar-d1214-f3-vote-001/slide-02.jpg",
+        "media/mishmish/mm-ar-d1214-f3-vote-001/slide-03.jpg",
+        "media/mishmish/mm-ar-d1214-f3-vote-001/slide-04.jpg",
+        "media/mishmish/mm-ar-d1214-f3-vote-001/slide-05.jpg",
+        "media/mishmish/mm-ar-d1214-f3-vote-001/slide-06.jpg",
+        "media/mishmish/mm-ar-d1214-f3-vote-001/slide-07.jpg",
+        "media/mishmish/mm-ar-d1214-f3-vote-001/slide-08.jpg",
+        "media/mishmish/mm-ar-d1214-f3-vote-001/slide-09.jpg",
+        "media/mishmish/mm-ar-d1214-f3-vote-001/slide-10.jpg"
+      ],
+      "poster": "media/mishmish/mm-ar-d1214-f3-vote-001/slide-01.jpg",
+      "size_bytes": 1773716,
+      "status": "rendered"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-ar-r10-f1-dhuhr-lunch-001",
+      "kind": "video",
+      "storyboard": "content/mishmish/mm-ar-r10-f1-dhuhr-lunch-001/storyboard3.json",
+      "contact_sheet": "mishmish-mm-ar-r10-f1-dhuhr-lunch-001.contact.png",
+      "video": "media/mishmish/mm-ar-r10-f1-dhuhr-lunch-001.mp4",
+      "poster": "media/mishmish/mm-ar-r10-f1-dhuhr-lunch-001.jpg",
+      "size_bytes": 3291614,
+      "duration_s": 14.0,
+      "status": "unchanged"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-ar-r10-f3-which-cat-001",
+      "kind": "carousel",
+      "storyboard": "content/mishmish/mm-ar-r10-f3-which-cat-001/storyboard3.json",
+      "contact_sheet": "mishmish-mm-ar-r10-f3-which-cat-001.contact.png",
+      "slides": [
+        "media/mishmish/mm-ar-r10-f3-which-cat-001/slide-01.jpg",
+        "media/mishmish/mm-ar-r10-f3-which-cat-001/slide-02.jpg",
+        "media/mishmish/mm-ar-r10-f3-which-cat-001/slide-03.jpg",
+        "media/mishmish/mm-ar-r10-f3-which-cat-001/slide-04.jpg",
+        "media/mishmish/mm-ar-r10-f3-which-cat-001/slide-05.jpg",
+        "media/mishmish/mm-ar-r10-f3-which-cat-001/slide-06.jpg",
+        "media/mishmish/mm-ar-r10-f3-which-cat-001/slide-07.jpg",
+        "media/mishmish/mm-ar-r10-f3-which-cat-001/slide-08.jpg",
+        "media/mishmish/mm-ar-r10-f3-which-cat-001/slide-09.jpg",
+        "media/mishmish/mm-ar-r10-f3-which-cat-001/slide-10.jpg"
+      ],
+      "poster": "media/mishmish/mm-ar-r10-f3-which-cat-001/slide-01.jpg",
+      "status": "unchanged"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-ar-r12-f1-isha-dinner-001",
+      "kind": "video",
+      "storyboard": "content/mishmish/mm-ar-r12-f1-isha-dinner-001/storyboard3.json",
+      "contact_sheet": "mishmish-mm-ar-r12-f1-isha-dinner-001.contact.png",
+      "video": "media/mishmish/mm-ar-r12-f1-isha-dinner-001.mp4",
+      "poster": "media/mishmish/mm-ar-r12-f1-isha-dinner-001.jpg",
+      "size_bytes": 2518517,
+      "duration_s": 12.0,
+      "lufs": -14.0,
+      "status": "rendered"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-ar-r12-f2-dhuhr-doubt-001",
+      "kind": "carousel",
+      "storyboard": "content/mishmish/mm-ar-r12-f2-dhuhr-doubt-001/storyboard3.json",
+      "contact_sheet": "mishmish-mm-ar-r12-f2-dhuhr-doubt-001.contact.png",
+      "slides": [
+        "media/mishmish/mm-ar-r12-f2-dhuhr-doubt-001/slide-01.jpg",
+        "media/mishmish/mm-ar-r12-f2-dhuhr-doubt-001/slide-02.jpg"
+      ],
+      "poster": "media/mishmish/mm-ar-r12-f2-dhuhr-doubt-001/slide-01.jpg",
+      "size_bytes": 323340,
+      "status": "rendered"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-ar-r12-f3-adhan-iqama-001",
+      "kind": "carousel",
+      "storyboard": "content/mishmish/mm-ar-r12-f3-adhan-iqama-001/storyboard3.json",
+      "contact_sheet": "mishmish-mm-ar-r12-f3-adhan-iqama-001.contact.png",
+      "slides": [
+        "media/mishmish/mm-ar-r12-f3-adhan-iqama-001/slide-01.jpg",
+        "media/mishmish/mm-ar-r12-f3-adhan-iqama-001/slide-02.jpg",
+        "media/mishmish/mm-ar-r12-f3-adhan-iqama-001/slide-03.jpg",
+        "media/mishmish/mm-ar-r12-f3-adhan-iqama-001/slide-04.jpg",
+        "media/mishmish/mm-ar-r12-f3-adhan-iqama-001/slide-05.jpg",
+        "media/mishmish/mm-ar-r12-f3-adhan-iqama-001/slide-06.jpg",
+        "media/mishmish/mm-ar-r12-f3-adhan-iqama-001/slide-07.jpg",
+        "media/mishmish/mm-ar-r12-f3-adhan-iqama-001/slide-08.jpg",
+        "media/mishmish/mm-ar-r12-f3-adhan-iqama-001/slide-09.jpg",
+        "media/mishmish/mm-ar-r12-f3-adhan-iqama-001/slide-10.jpg"
+      ],
+      "poster": "media/mishmish/mm-ar-r12-f3-adhan-iqama-001/slide-01.jpg",
+      "size_bytes": 1729964,
+      "status": "rendered"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-ar-r12-f4-ramadan-7weeks-001",
+      "kind": "video",
+      "storyboard": "content/mishmish/mm-ar-r12-f4-ramadan-7weeks-001/storyboard3.json",
+      "contact_sheet": "mishmish-mm-ar-r12-f4-ramadan-7weeks-001.contact.png",
+      "video": "media/mishmish/mm-ar-r12-f4-ramadan-7weeks-001.mp4",
+      "poster": "media/mishmish/mm-ar-r12-f4-ramadan-7weeks-001.jpg",
+      "size_bytes": 2385642,
+      "duration_s": 12.4,
+      "lufs": -13.7,
+      "status": "rendered"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-ar-r3-f2-log-001",
+      "kind": "carousel",
+      "storyboard": "content/mishmish/mm-ar-r3-f2-log-001/storyboard3.json",
+      "contact_sheet": "mishmish-mm-ar-r3-f2-log-001.contact.png",
+      "slides": [
+        "media/mishmish/mm-ar-r3-f2-log-001/slide-01.jpg",
+        "media/mishmish/mm-ar-r3-f2-log-001/slide-02.jpg"
+      ],
+      "poster": "media/mishmish/mm-ar-r3-f2-log-001/slide-01.jpg",
+      "status": "unchanged"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-ar-r3-f4-adhkar-count-001",
+      "kind": "video",
+      "storyboard": "content/mishmish/mm-ar-r3-f4-adhkar-count-001/storyboard3.json",
+      "contact_sheet": "mishmish-mm-ar-r3-f4-adhkar-count-001.contact.png",
+      "video": "media/mishmish/mm-ar-r3-f4-adhkar-count-001.mp4",
+      "poster": "media/mishmish/mm-ar-r3-f4-adhkar-count-001.jpg",
+      "size_bytes": 3867090,
+      "duration_s": 12.8,
+      "status": "unchanged"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-ar-r4-f2v-log-001",
+      "kind": "video",
+      "storyboard": "content/mishmish/mm-ar-r4-f2v-log-001/storyboard3.json",
+      "contact_sheet": "mishmish-mm-ar-r4-f2v-log-001.contact.png",
+      "video": "media/mishmish/mm-ar-r4-f2v-log-001.mp4",
+      "poster": "media/mishmish/mm-ar-r4-f2v-log-001.jpg",
+      "size_bytes": 3021280,
+      "duration_s": 11.4,
+      "status": "unchanged"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-ar-r4-f4-adhkar-count-h1",
+      "kind": "video",
+      "storyboard": "content/mishmish/mm-ar-r4-f4-adhkar-count-h1/storyboard3.json",
+      "contact_sheet": "mishmish-mm-ar-r4-f4-adhkar-count-h1.contact.png",
+      "video": "media/mishmish/mm-ar-r4-f4-adhkar-count-h1.mp4",
+      "poster": "media/mishmish/mm-ar-r4-f4-adhkar-count-h1.jpg",
+      "size_bytes": 3802021,
+      "duration_s": 12.8,
+      "status": "unchanged"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-ar-r4-f4-adhkar-count-h2",
+      "kind": "video",
+      "storyboard": "content/mishmish/mm-ar-r4-f4-adhkar-count-h2/storyboard3.json",
+      "contact_sheet": "mishmish-mm-ar-r4-f4-adhkar-count-h2.contact.png",
+      "video": "media/mishmish/mm-ar-r4-f4-adhkar-count-h2.mp4",
+      "poster": "media/mishmish/mm-ar-r4-f4-adhkar-count-h2.jpg",
+      "size_bytes": 3862000,
+      "duration_s": 12.8,
+      "status": "unchanged"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-ar-r4-f4-ramadan-001",
+      "kind": "video",
+      "storyboard": "content/mishmish/mm-ar-r4-f4-ramadan-001/storyboard3.json",
+      "contact_sheet": "mishmish-mm-ar-r4-f4-ramadan-001.contact.png",
+      "video": "media/mishmish/mm-ar-r4-f4-ramadan-001.mp4",
+      "poster": "media/mishmish/mm-ar-r4-f4-ramadan-001.jpg",
+      "size_bytes": 4314853,
+      "duration_s": 13.0,
+      "status": "unchanged"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-ar-r4-f4-scroll-focus-001",
+      "kind": "video",
+      "storyboard": "content/mishmish/mm-ar-r4-f4-scroll-focus-001/storyboard3.json",
+      "contact_sheet": "mishmish-mm-ar-r4-f4-scroll-focus-001.contact.png",
+      "video": "media/mishmish/mm-ar-r4-f4-scroll-focus-001.mp4",
+      "poster": "media/mishmish/mm-ar-r4-f4-scroll-focus-001.jpg",
+      "size_bytes": 4171134,
+      "duration_s": 13.2,
+      "status": "unchanged"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-ar-r6-f3-workday-7ideas-001",
+      "kind": "carousel",
+      "storyboard": "content/mishmish/mm-ar-r6-f3-workday-7ideas-001/storyboard3.json",
+      "contact_sheet": "mishmish-mm-ar-r6-f3-workday-7ideas-001.contact.png",
+      "slides": [
+        "media/mishmish/mm-ar-r6-f3-workday-7ideas-001/slide-01.jpg",
+        "media/mishmish/mm-ar-r6-f3-workday-7ideas-001/slide-02.jpg",
+        "media/mishmish/mm-ar-r6-f3-workday-7ideas-001/slide-03.jpg",
+        "media/mishmish/mm-ar-r6-f3-workday-7ideas-001/slide-04.jpg",
+        "media/mishmish/mm-ar-r6-f3-workday-7ideas-001/slide-05.jpg",
+        "media/mishmish/mm-ar-r6-f3-workday-7ideas-001/slide-06.jpg",
+        "media/mishmish/mm-ar-r6-f3-workday-7ideas-001/slide-07.jpg",
+        "media/mishmish/mm-ar-r6-f3-workday-7ideas-001/slide-08.jpg",
+        "media/mishmish/mm-ar-r6-f3-workday-7ideas-001/slide-09.jpg",
+        "media/mishmish/mm-ar-r6-f3-workday-7ideas-001/slide-10.jpg"
+      ],
+      "poster": "media/mishmish/mm-ar-r6-f3-workday-7ideas-001/slide-01.jpg",
+      "status": "unchanged"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-ar-r6-f4-practice-rain-001",
+      "kind": "video",
+      "storyboard": "content/mishmish/mm-ar-r6-f4-practice-rain-001/storyboard3.json",
+      "contact_sheet": "mishmish-mm-ar-r6-f4-practice-rain-001.contact.png",
+      "video": "media/mishmish/mm-ar-r6-f4-practice-rain-001.mp4",
+      "poster": "media/mishmish/mm-ar-r6-f4-practice-rain-001.jpg",
+      "size_bytes": 2766062,
+      "duration_s": 10.2,
+      "status": "unchanged"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-ar-r8-f3-ramadan-8weeks-001",
+      "kind": "carousel",
+      "storyboard": "content/mishmish/mm-ar-r8-f3-ramadan-8weeks-001/storyboard3.json",
+      "contact_sheet": "mishmish-mm-ar-r8-f3-ramadan-8weeks-001.contact.png",
+      "slides": [
+        "media/mishmish/mm-ar-r8-f3-ramadan-8weeks-001/slide-01.jpg",
+        "media/mishmish/mm-ar-r8-f3-ramadan-8weeks-001/slide-02.jpg",
+        "media/mishmish/mm-ar-r8-f3-ramadan-8weeks-001/slide-03.jpg",
+        "media/mishmish/mm-ar-r8-f3-ramadan-8weeks-001/slide-04.jpg",
+        "media/mishmish/mm-ar-r8-f3-ramadan-8weeks-001/slide-05.jpg",
+        "media/mishmish/mm-ar-r8-f3-ramadan-8weeks-001/slide-06.jpg",
+        "media/mishmish/mm-ar-r8-f3-ramadan-8weeks-001/slide-07.jpg",
+        "media/mishmish/mm-ar-r8-f3-ramadan-8weeks-001/slide-08.jpg",
+        "media/mishmish/mm-ar-r8-f3-ramadan-8weeks-001/slide-09.jpg",
+        "media/mishmish/mm-ar-r8-f3-ramadan-8weeks-001/slide-10.jpg"
+      ],
+      "poster": "media/mishmish/mm-ar-r8-f3-ramadan-8weeks-001/slide-01.jpg",
+      "status": "unchanged"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-ar-r8-f4-fajr-winter-001",
+      "kind": "video",
+      "storyboard": "content/mishmish/mm-ar-r8-f4-fajr-winter-001/storyboard3.json",
+      "contact_sheet": "mishmish-mm-ar-r8-f4-fajr-winter-001.contact.png",
+      "video": "media/mishmish/mm-ar-r8-f4-fajr-winter-001.mp4",
+      "poster": "media/mishmish/mm-ar-r8-f4-fajr-winter-001.jpg",
+      "size_bytes": 3401836,
+      "duration_s": 13.2,
+      "status": "unchanged"
+    },
+    {
+      "storyboard": "content/mishmish/mm-ar-r9-f1-asr-scroll-001/storyboard3.json",
+      "status": "held",
+      "hold": "commit-render-ar-r8-r9-r3 (12 Dec): assets.hand_scroll.declared lacks \"no-logos\", which render3.py requires. The author left it out on purpose (notes: check for third-party logos on the phone screen). Adding it means looking at Pixabay 6945 at 0.0-2.2 s and 6.0-8.0 s. If no readable logo or face shows, add \"no-logos\" and delete this _hold. Otherwise change start or swap the clip.",
+      "schema_check": "would be invalid: assets.hand_scroll.declared must list ['no-identifiable-faces', 'no-logos', 'not-ai-generated'] (checked by looking at the asset page before use)"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-ar-r9-f1-asr-scroll-002",
+      "kind": "video",
+      "storyboard": "content/mishmish/mm-ar-r9-f1-asr-scroll-002/storyboard3.json",
+      "contact_sheet": "mishmish-mm-ar-r9-f1-asr-scroll-002.contact.png",
+      "video": "media/mishmish/mm-ar-r9-f1-asr-scroll-002.mp4",
+      "poster": "media/mishmish/mm-ar-r9-f1-asr-scroll-002.jpg",
+      "size_bytes": 1860266,
+      "duration_s": 12.4,
+      "status": "unchanged"
+    },
+    {
+      "storyboard": "content/mishmish/mm-ar-r9-f3-5adhans-001/storyboard3.json",
+      "status": "held",
+      "hold": "commit-render-ar-r8-r9-r3 (12 Dec): assets.bed_scroll.declared and assets.hand_scroll.declared lack \"no-logos\", which render3.py requires. The author left it out on purpose (notes: check for readable third-party logos). Adding it means looking at Pixabay 295383 at 0.5/3.0/8.0 s and 6945 at 2.0/8.0/14.0 s. If no readable logo or face shows, add \"no-logos\" to both and delete this _hold. Otherwise pick other 'at' values.",
+      "schema_check": "would be invalid: assets.bed_scroll.declared must list ['no-identifiable-faces', 'no-logos', 'not-ai-generated'] (checked by looking at the asset page before use)"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-ar-r9-f3-5adhans-002",
+      "kind": "carousel",
+      "storyboard": "content/mishmish/mm-ar-r9-f3-5adhans-002/storyboard3.json",
+      "contact_sheet": "mishmish-mm-ar-r9-f3-5adhans-002.contact.png",
+      "slides": [
+        "media/mishmish/mm-ar-r9-f3-5adhans-002/slide-01.jpg",
+        "media/mishmish/mm-ar-r9-f3-5adhans-002/slide-02.jpg",
+        "media/mishmish/mm-ar-r9-f3-5adhans-002/slide-03.jpg",
+        "media/mishmish/mm-ar-r9-f3-5adhans-002/slide-04.jpg",
+        "media/mishmish/mm-ar-r9-f3-5adhans-002/slide-05.jpg",
+        "media/mishmish/mm-ar-r9-f3-5adhans-002/slide-06.jpg",
+        "media/mishmish/mm-ar-r9-f3-5adhans-002/slide-07.jpg",
+        "media/mishmish/mm-ar-r9-f3-5adhans-002/slide-08.jpg",
+        "media/mishmish/mm-ar-r9-f3-5adhans-002/slide-09.jpg",
+        "media/mishmish/mm-ar-r9-f3-5adhans-002/slide-10.jpg"
+      ],
+      "poster": "media/mishmish/mm-ar-r9-f3-5adhans-002/slide-01.jpg",
+      "status": "unchanged"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-fr-r11-f1-pov-001",
+      "kind": "video",
+      "storyboard": "content/mishmish/mm-fr-r11-f1-pov-001/storyboard3.json",
+      "contact_sheet": "mishmish-mm-fr-r11-f1-pov-001.contact.png",
+      "video": "media/mishmish/mm-fr-r11-f1-pov-001.mp4",
+      "poster": "media/mishmish/mm-fr-r11-f1-pov-001.jpg",
+      "size_bytes": 3461545,
+      "duration_s": 14.6,
+      "status": "unchanged"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-fr-r11-f3-ramadan-001",
+      "kind": "carousel",
+      "storyboard": "content/mishmish/mm-fr-r11-f3-ramadan-001/storyboard3.json",
+      "contact_sheet": "mishmish-mm-fr-r11-f3-ramadan-001.contact.png",
+      "slides": [
+        "media/mishmish/mm-fr-r11-f3-ramadan-001/slide-01.jpg",
+        "media/mishmish/mm-fr-r11-f3-ramadan-001/slide-02.jpg",
+        "media/mishmish/mm-fr-r11-f3-ramadan-001/slide-03.jpg",
+        "media/mishmish/mm-fr-r11-f3-ramadan-001/slide-04.jpg",
+        "media/mishmish/mm-fr-r11-f3-ramadan-001/slide-05.jpg",
+        "media/mishmish/mm-fr-r11-f3-ramadan-001/slide-06.jpg",
+        "media/mishmish/mm-fr-r11-f3-ramadan-001/slide-07.jpg",
+        "media/mishmish/mm-fr-r11-f3-ramadan-001/slide-08.jpg",
+        "media/mishmish/mm-fr-r11-f3-ramadan-001/slide-09.jpg",
+        "media/mishmish/mm-fr-r11-f3-ramadan-001/slide-10.jpg"
+      ],
+      "poster": "media/mishmish/mm-fr-r11-f3-ramadan-001/slide-01.jpg",
+      "status": "unchanged"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-fr-r12-f1-pov-002",
+      "kind": "video",
+      "storyboard": "content/mishmish/mm-fr-r12-f1-pov-002/storyboard3.json",
+      "contact_sheet": "mishmish-mm-fr-r12-f1-pov-002.contact.png",
+      "video": "media/mishmish/mm-fr-r12-f1-pov-002.mp4",
+      "poster": "media/mishmish/mm-fr-r12-f1-pov-002.jpg",
+      "size_bytes": 2847837,
+      "duration_s": 14.4,
+      "status": "unchanged"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-fr-r12-f1-pov-003",
+      "kind": "video",
+      "storyboard": "content/mishmish/mm-fr-r12-f1-pov-003/storyboard3.json",
+      "contact_sheet": "mishmish-mm-fr-r12-f1-pov-003.contact.png",
+      "video": "media/mishmish/mm-fr-r12-f1-pov-003.mp4",
+      "poster": "media/mishmish/mm-fr-r12-f1-pov-003.jpg",
+      "size_bytes": 2925918,
+      "duration_s": 14.4,
+      "status": "unchanged"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-fr-r12-f2-before-after-001",
+      "kind": "carousel",
+      "storyboard": "content/mishmish/mm-fr-r12-f2-before-after-001/storyboard3.json",
+      "contact_sheet": "mishmish-mm-fr-r12-f2-before-after-001.contact.png",
+      "slides": [
+        "media/mishmish/mm-fr-r12-f2-before-after-001/slide-01.jpg",
+        "media/mishmish/mm-fr-r12-f2-before-after-001/slide-02.jpg"
+      ],
+      "poster": "media/mishmish/mm-fr-r12-f2-before-after-001/slide-01.jpg",
+      "status": "unchanged"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-fr-r13-f1-pov-004",
+      "kind": "video",
+      "storyboard": "content/mishmish/mm-fr-r13-f1-pov-004/storyboard3.json",
+      "contact_sheet": "mishmish-mm-fr-r13-f1-pov-004.contact.png",
+      "video": "media/mishmish/mm-fr-r13-f1-pov-004.mp4",
+      "poster": "media/mishmish/mm-fr-r13-f1-pov-004.jpg",
+      "size_bytes": 2929745,
+      "duration_s": 13.8,
+      "status": "unchanged"
+    },
+    {
+      "storyboard": "content/mishmish/mm-fr-r13-f1-pov-005/storyboard3.json",
+      "status": "held",
+      "hold": "prop:mm:fix-render-r13-line-mechanical:2026-12-13: shots 4-5 (05-personal-practice, captions 'Puis 5 pages de Coran, à ton rythme' / 'Tu valides, ta série continue') cannot pass with a crop. Measured on the live fr 05 screenshot: the rows start at x ~0.18-0.20 while the tilted screen's inner left edge reaches x ~0.20 at the bottom, so a crop wide enough for whole rows ('Lecture du Coran' to 'Valider', x ~0.18-0.79) needs 0.52 of the image height at 9:16 and then also holds the Tasbih row's 'Aucune série en cours' (y ~0.623-0.64), the 'La création de routines est disponible avec Pro' paragraph and the phone edge. A left-column crop (x ~0.17-0.42, without 'Modifier'/'Valider') is ~0.21 tall: every such window either cuts '33 fois par jour' / 'Aucune série en cours' at an edge or includes 'Aucune série en cours' whole, and its band (top third) lands on 'Mes pratiques' / 'Lecture du Coran'. Shot 1 is fixed. Unblock needs a non-mechanical change: another screen for shots 4-5 (for example a recorded practice screen whose rows all have a streak), or a renderer-2 re-cut plus a caption that does not claim 'ta série continue' next to 'Aucune série en cours'. Also scheduled for 20 Dec, so not needed for 14-16 Dec.",
+      "schema_check": "ok"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-fr-r13-f3-holidays-001",
+      "kind": "carousel",
+      "storyboard": "content/mishmish/mm-fr-r13-f3-holidays-001/storyboard3.json",
+      "contact_sheet": "mishmish-mm-fr-r13-f3-holidays-001.contact.png",
+      "slides": [
+        "media/mishmish/mm-fr-r13-f3-holidays-001/slide-01.jpg",
+        "media/mishmish/mm-fr-r13-f3-holidays-001/slide-02.jpg",
+        "media/mishmish/mm-fr-r13-f3-holidays-001/slide-03.jpg",
+        "media/mishmish/mm-fr-r13-f3-holidays-001/slide-04.jpg",
+        "media/mishmish/mm-fr-r13-f3-holidays-001/slide-05.jpg",
+        "media/mishmish/mm-fr-r13-f3-holidays-001/slide-06.jpg",
+        "media/mishmish/mm-fr-r13-f3-holidays-001/slide-07.jpg",
+        "media/mishmish/mm-fr-r13-f3-holidays-001/slide-08.jpg",
+        "media/mishmish/mm-fr-r13-f3-holidays-001/slide-09.jpg",
+        "media/mishmish/mm-fr-r13-f3-holidays-001/slide-10.jpg"
+      ],
+      "poster": "media/mishmish/mm-fr-r13-f3-holidays-001/slide-01.jpg",
+      "status": "unchanged"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-fr-r3-f2-30jours-001",
+      "kind": "carousel",
+      "storyboard": "content/mishmish/mm-fr-r3-f2-30jours-001/storyboard3.json",
+      "contact_sheet": "mishmish-mm-fr-r3-f2-30jours-001.contact.png",
+      "slides": [
+        "media/mishmish/mm-fr-r3-f2-30jours-001/slide-01.jpg",
+        "media/mishmish/mm-fr-r3-f2-30jours-001/slide-02.jpg"
+      ],
+      "poster": "media/mishmish/mm-fr-r3-f2-30jours-001/slide-01.jpg",
+      "status": "unchanged"
+    },
+    {
+      "app": "mishmish",
+      "id": "mm-fr-r3-f4-asr-001",
+      "kind": "video",
+      "storyboard": "content/mishmish/mm-fr-r3-f4-asr-001/storyboard3.json",
+      "contact_sheet": "mishmish-mm-fr-r3-f4-asr-001.contact.png",
+      "video": "media/mishmish/mm-fr-r3-f4-asr-001.mp4",
+      "poster": "media/mishmish/mm-fr-r3-f4-asr-001.jpg",
+      "size_bytes": 5587158,
+      "duration_s": 14.6,
+      "status": "unchanged"
+    }
+  ]
+}

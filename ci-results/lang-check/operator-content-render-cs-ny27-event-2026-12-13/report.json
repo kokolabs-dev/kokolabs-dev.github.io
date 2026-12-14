@@ -4095,7 +4095,9 @@
       "replacements": [
         "تختارنها",
         "تختارانها",
-        "تختارينها"
+        "تختارينها",
+        "تخت ارونها",
+        "تختا رونها"
       ],
       "severity": "blocking",
       "justification": null
@@ -4207,7 +4209,8 @@
       "short_message": "خطأ إملائي",
       "replacements": [
         "الباثو",
-        "البانو"
+        "البانو",
+        "يولبا"
       ],
       "severity": "blocking",
       "justification": null
@@ -8467,8 +8470,8 @@
   "tool": "lang-check",
   "api": "https://api.languagetool.org/v2/check",
   "branch": "operator/content-render-cs-ny27-event-2026-12-13",
-  "commit": "d6b6ca063c538fc8757dadebeb60771c5a3fa90e",
-  "generated_utc": "2026-12-13T23:27:48Z",
+  "commit": "f19efcb9515250e7fa9f321deab8b43bad9c39ee",
+  "generated_utc": "2026-12-14T00:48:06Z",
   "language_map": {
     "fr": "fr-BE",
     "nl": "nl-BE",

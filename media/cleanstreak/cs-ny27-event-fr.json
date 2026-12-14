@@ -5,10 +5,10 @@
   "lang": "fr",
   "format": "IAE-NY27",
   "storyboard": "content/cleanstreak/cs-ny27-event-fr/storyboard3.json",
-  "storyboard_sha256": "f1585e99792c2db6cd53a7c33cab9c4e42948d66adf66fab8da6ee38f4ebdbbc",
+  "storyboard_sha256": "1fdd323c00928d3a8e5b20ee5391bfcc41f7cb7daa7bbfb7689c0d5ceb016a3d",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-13T23:25:17Z",
+  "rendered_at_utc": "2026-12-14T00:45:29Z",
   "rendered_from_branch": "operator/content-render-cs-ny27-event-2026-12-13",
   "assets": [
     {
@@ -21,7 +21,7 @@
       "page_url": "https://apps.apple.com/fr/app/id6759622418",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "2cb0c71f1b6c45143ce728a10dc49b82b5f218645464a50bcb692f614a990944",
+      "sha256": "a043cf7679294e32a07e34bc628a0bc7cde61faf6a5097fe8cbe18929efbbcc7",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -83,7 +83,7 @@
       "at_s": 0.0,
       "crop": [
         0.115,
-        0.245,
+        0.285,
         0.885,
         0.815
       ],
@@ -101,9 +101,9 @@
         0.72
       ],
       "screen_box": [
-        170,
+        142,
         192,
-        910,
+        938,
         1382
       ],
       "label": "Données de démo"

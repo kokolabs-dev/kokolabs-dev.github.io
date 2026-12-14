@@ -5,10 +5,10 @@
   "lang": "en-US",
   "format": "F2",
   "storyboard": "content/cleanstreak/cs-en-r3-ba-001/storyboard3.json",
-  "storyboard_sha256": "16c404a9208c255cabcadf36abdc138635f03ba036353773055c6bae2de0eea1",
+  "storyboard_sha256": "69787e2ba37055d881fd3355ed3e71072951837ebfb14babb66ea34e54d891e2",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-13T10:23:09Z",
+  "rendered_at_utc": "2026-12-14T17:18:35Z",
   "rendered_from_branch": "operator/content-cs-en-r3-001-2026-12-12",
   "assets": [
     {
@@ -77,10 +77,10 @@
       "asset": "counter",
       "at_s": 0.0,
       "crop": [
-        0.1285,
+        0.195,
         0.28,
-        0.8715,
-        0.888
+        0.805,
+        0.78
       ],
       "caption_style": "band",
       "text": "Example screen\nDemo data",

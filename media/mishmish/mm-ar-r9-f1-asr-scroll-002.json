@@ -5,27 +5,12 @@
   "lang": "ar",
   "format": "F1 POV moment + app payoff, screens only",
   "storyboard": "content/mishmish/mm-ar-r9-f1-asr-scroll-002/storyboard3.json",
-  "storyboard_sha256": "fdb4d164d476c8791b89c1c836e75e8ebd8c192e1afd76e512dc93760bb1339c",
+  "storyboard_sha256": "d33ff453afbfc0208b356173ed6512114a759333a3cfbd7f5435a22133ff5a13",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-14T00:45:00Z",
+  "rendered_at_utc": "2026-12-14T04:18:27Z",
   "rendered_from_branch": "operator/content-render-fr-r13-2026-12-12",
   "assets": [
-    {
-      "name": "app_prayers_ar",
-      "type": "image",
-      "source": "app",
-      "title": "",
-      "author": "",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/36/87/82/3687829c-573e-473e-b407-1eaafa1f1d59/MM-baseline-ar-iphone-01-prayer-times.png/1290x2796bb.jpg",
-      "page_url": "https://apps.apple.com/sa/app/id6788795610",
-      "licence": "own app: public store screenshot (demo data)",
-      "licence_url": null,
-      "sha256": "0ef86b9a59b19108534ba34249ae16d14b65cd7b23aca1c7ff2191acebf46ba0",
-      "width": 1287,
-      "height": 2796,
-      "duration_s": null
-    },
     {
       "name": "app_focus_ar",
       "type": "image",
@@ -36,7 +21,7 @@
       "page_url": "https://apps.apple.com/sa/app/id6788795610",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "cf87cd0e82b53997f666cb4d53da4e818fae9669a7322a27a88e32e062565876",
+      "sha256": "a3c26c0c6467d75bd29a9c63e926c6b744e1140e51797b402273f6dfca908daa",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -92,7 +77,7 @@
     "duration_s": 12.4,
     "video_codec": "h264",
     "audio_codec": "aac",
-    "size_bytes": 1906275,
+    "size_bytes": 2012067,
     "crf": 20,
     "integrated_lufs": -13.8
   },
@@ -111,14 +96,14 @@
   },
   "shots": [
     {
-      "asset": "app_prayers_ar",
+      "asset": "app_focus_ar",
       "duration_s": 2.4,
       "start_s": 0.0,
       "crop": [
-        0.444,
-        0.487,
-        0.81,
-        0.787
+        0.39,
+        0.43,
+        0.597,
+        0.6
       ],
       "push_in": 0.0,
       "caption_style": "band",
@@ -227,7 +212,7 @@
         {
           "text": "وقطّ صغير يرافقك كل يوم",
           "at": 0.0,
-          "until": 2.4,
+          "until": 2.3,
           "pop": "none",
           "px": 92,
           "lines": [

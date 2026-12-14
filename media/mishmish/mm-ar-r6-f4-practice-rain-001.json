@@ -5,10 +5,10 @@
   "lang": "ar",
   "format": "F4 text hook + app demo",
   "storyboard": "content/mishmish/mm-ar-r6-f4-practice-rain-001/storyboard3.json",
-  "storyboard_sha256": "233321f9a34e4dc0b1dc118628624acac0699f83e870ac9a447939148126acfd",
+  "storyboard_sha256": "dcaa90bada8a4a1913589dbb243e9bfe2d7ebfeeac864acdd8d831e3e9b78c03",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-14T00:44:39Z",
+  "rendered_at_utc": "2026-12-14T04:17:59Z",
   "rendered_from_branch": "operator/content-render-fr-r13-2026-12-12",
   "assets": [
     {
@@ -36,7 +36,7 @@
       "page_url": "https://apps.apple.com/sa/app/id6788795610",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "cf87cd0e82b53997f666cb4d53da4e818fae9669a7322a27a88e32e062565876",
+      "sha256": "a3c26c0c6467d75bd29a9c63e926c6b744e1140e51797b402273f6dfca908daa",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -86,7 +86,7 @@
     "slot_utc": {
       "tiktok": "2026-12-12T16:30:00Z",
       "instagram_reel": "2026-12-12T17:00:00Z",
-      "fallback": "2026-12-14 same times",
+      "fallback": "none: posted 2026-12-12 TT @mishmish548 + IG @mishmishprayer (70 / 132 views); do not repost",
       "gate": "only after the re-render, the -m1 SFX remix and a new pre-posting score >= 8/10"
     }
   },
@@ -97,7 +97,7 @@
     "duration_s": 10.2,
     "video_codec": "h264",
     "audio_codec": "aac",
-    "size_bytes": 2766062,
+    "size_bytes": 2768842,
     "crf": 20,
     "integrated_lufs": -13.6
   },

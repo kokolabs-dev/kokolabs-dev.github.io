@@ -5,10 +5,10 @@
   "lang": "ar",
   "format": "F3 POV story carousel, app screens only",
   "storyboard": "content/mishmish/mm-ar-r9-f3-5adhans-002/storyboard3.json",
-  "storyboard_sha256": "859939a7811caa7a43cc877a9c0bb640bd157fff8456b410cd78e83d2c23ced2",
+  "storyboard_sha256": "89ed831565f8fcde09bffeab9ac90a635665854c2138eb6c22b06124559aefee",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-14T00:45:17Z",
+  "rendered_at_utc": "2026-12-14T04:18:52Z",
   "rendered_from_branch": "operator/content-render-fr-r13-2026-12-12",
   "assets": [
     {
@@ -36,7 +36,7 @@
       "page_url": "https://apps.apple.com/sa/app/id6788795610",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "cf87cd0e82b53997f666cb4d53da4e818fae9669a7322a27a88e32e062565876",
+      "sha256": "a3c26c0c6467d75bd29a9c63e926c6b744e1140e51797b402273f6dfca908daa",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -66,7 +66,7 @@
       "page_url": "https://apps.apple.com/sa/app/id6788795610",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "bc8c7c4325e53b72f1bd565547446f6abfb50f49a3ff17fe4917fc0a94ad86dd",
+      "sha256": "2e56d66a10d8dcf5cf6336864a72bfcf8fa4bde259af08f520129a4a49aee9cc",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -99,13 +99,13 @@
   "slides": [
     {
       "slide": "slide-01.jpg",
-      "asset": "app_prayers_ar",
+      "asset": "app_focus_ar",
       "at_s": 0.0,
       "crop": [
-        0.444,
-        0.487,
-        0.81,
-        0.787
+        0.39,
+        0.43,
+        0.597,
+        0.6
       ],
       "caption_style": "band",
       "text": "أذاناتي الخمسة",

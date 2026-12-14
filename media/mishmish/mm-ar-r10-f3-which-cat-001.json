@@ -5,11 +5,11 @@
   "lang": "ar",
   "format": "F3 identity-quiz story carousel",
   "storyboard": "content/mishmish/mm-ar-r10-f3-which-cat-001/storyboard3.json",
-  "storyboard_sha256": "9d3881dc92e26532ce36935ebec9529e56e44a0ec6db1ef8d0e2eb9bdf5c846a",
+  "storyboard_sha256": "71b16d6c3e345e2a946b6afa71b5c4de2f4165713cffb3c5e601004c7e4df992",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-13T06:47:49Z",
-  "rendered_from_branch": "operator/content-render-fr-r13-2026-12-12",
+  "rendered_at_utc": "2026-12-14T12:56:19Z",
+  "rendered_from_branch": "operator/content-render-mm-which-cat-r14-2026-12-14",
   "assets": [
     {
       "name": "app_companions_ar",
@@ -21,7 +21,7 @@
       "page_url": "https://apps.apple.com/sa/app/id6788795610",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "1915bf7ad43f544f03235a0dfb0a1275d21c944fa3f61555d318395576c16697",
+      "sha256": "a9f3812d4dff383f62a2ed10da0663a44fa301a32308aaec272eaf7b65959a09",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -36,7 +36,7 @@
       "page_url": "https://apps.apple.com/sa/app/id6788795610",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "9b243e9b4d33cdde375554147cd55c327cabc67fab497e35b19ef67f7defefec",
+      "sha256": "5ec81865c748e4ec5559225698887752e396aad0a303b5f233e3487767941651",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -105,19 +105,18 @@
       "asset": "app_companion_ar",
       "at_s": 0.0,
       "crop": [
-        0.2,
+        0.2414,
         0.4,
-        0.79,
-        0.88
+        0.7486,
+        0.815
       ],
       "caption_style": "band",
-      "text": "رفاق مشمش يرافقون يومك وصلاتك",
+      "text": "رفاق مشمش يرافقون صلاتك",
       "sub": "واحد منهم فقط يشبهك. اكتب اسمه في التعليقات",
       "px": 96,
       "lines": [
         "رفاق مشمش",
-        "يرافقون يومك",
-        "وصلاتك"
+        "يرافقون صلاتك"
       ],
       "sub_layout": {
         "px": 56,
@@ -171,10 +170,10 @@
       "asset": "app_companions_ar",
       "at_s": 0.0,
       "crop": [
-        0.165,
-        0.485,
-        0.465,
-        0.675
+        0.2005,
+        0.4935,
+        0.418,
+        0.6715
       ],
       "caption_style": "outline",
       "text": "أناقة الجمعة طوال الأسبوع",
@@ -191,10 +190,10 @@
       "asset": "app_companions_ar",
       "at_s": 0.0,
       "crop": [
-        0.54,
-        0.485,
-        0.84,
-        0.675
+        0.5823,
+        0.4985,
+        0.7693,
+        0.6515
       ],
       "caption_style": "outline",
       "text": "أذكار الصباح قبل القهوة",
@@ -269,10 +268,10 @@
       "asset": "app_companion_ar",
       "at_s": 0.0,
       "crop": [
-        0.2,
-        0.36,
-        0.79,
-        0.843
+        0.2445,
+        0.39,
+        0.7455,
+        0.8
       ],
       "caption_style": "band",
       "text": "اختر رفيقك في مشمش",

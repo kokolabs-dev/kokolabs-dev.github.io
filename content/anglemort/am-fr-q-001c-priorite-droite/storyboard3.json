@@ -1,0 +1,68 @@
+{
+  "schema": 3,
+  "kind": "carousel",
+  "variant": "quiz",
+  "prelaunch": true,
+  "app": "anglemort",
+  "id": "am-fr-q-001c-priorite-droite",
+  "lang": "fr-BE",
+  "format": "S-c16-quiz photo-quiz carousel",
+  "notes": "Carousel version of am-fr-q-001-priorite-droite (video), built from its _carousel_plan. Bank item c16-fr-001 (questions-fr-BE.v1.json, bank c16-fr-BE-v1), legal_ref art. 12.3.1 Code de la route (AR 1975), https://www.codedelaroute.be/fr/reglementation/1975120109~hra8v386pu#o8jnpzpdda. Correct answer B. Changes from the plan: slide 2 answers are 3 separate lines (answers), C reads 'Je passe si j'arrive avant elle.' as in the video; slide 3 citation moved to cite (the plan's sub had 13 words, over the 12-word limit); slide 4 is a prelaunch brand slide on Ink #1B1F2A (taken from the C16 icon tile in research/c16-critique-v2.md; confirm against BRAND.md). Same Pexels photo as the video, crops near 9:16. Review on the contact sheet: no readable street signs, plates or faces; band on slide 2 legible; brand slide store line on 3 lines.",
+  "assets": {
+    "crossroads": {
+      "type": "image",
+      "source": "pexels",
+      "url": "https://images.pexels.com/photos/35340227/pexels-photo-35340227.jpeg?auto=compress&cs=tinysrgb&w=2400",
+      "page_url": "https://www.pexels.com/photo/rural-road-intersection-with-bare-winter-trees-35340227/",
+      "licence_url": "https://www.pexels.com/license/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "title": "Rural Road Intersection with Bare Winter Trees",
+      "author": "Sergej (SK Strannik) (https://www.pexels.com/@strannik-sk/)",
+      "notes": "r1d 2026-12-13, replaces Pexels 25037492 (no-entry sign C1, double yellow lines, UK/IE). Same photo as the video am-fr-q-001-priorite-droite (notes copied from its r1d storyboard3.json, applied to q-001c on 2026-12-14). Landscape 6192x4128, Nikon D850, taken 20 Dec 2025; page read 2026-12-13: no AI label, no location stated (same author's Münsterland/Coesfeld series, Germany). LOOKED AT BY EYE 2026-12-13 at 500 px and 1400 px: misty winter crossroads in flat farmland; worn wet asphalt with puddles and cracks, NO painted lines anywhere; a road crosses left-right and a branch curves off to the right along a row of bare trees; green fields, distant wind turbines. No people, no vehicles, no plates, no logos. Traffic objects, ALL OUTSIDE THE CROP BAND: a street-name post with two blue name plates and a small square sign at x 0.39-0.43; black-white delineator posts at x 0.00-0.10 (foreground left) and x 0.85; red-white chevron beacons at x 0.89-0.93. Every slide crops inside x 0.45-0.825 (a full-height 9:16 band = 0.375 of the width), so none of them shows; slides 2 and 3 only zoom further in. No vehicle in the photo: the van exists only in the question text. Fetched at w=2400 (band upscaled about 1.2x)."
+    }
+  },
+  "slides": [
+    {
+      "asset": "crossroads",
+      "crop": [0.45, 0.0, 0.825, 1.0],
+      "caption_style": "outline",
+      "text": "Camionnette à droite.\nTa rue est plus large.",
+      "sub": "Pas de panneau, pas de marquage. Qui passe ?"
+    },
+    {
+      "asset": "crossroads",
+      "crop": [0.46, 0.1, 0.82, 0.95],
+      "caption_style": "band",
+      "text": "A, B ou C ?",
+      "answers": [
+        "A. Je passe, ma rue est plus large.",
+        "B. Je la laisse passer.",
+        "C. Je passe si j'arrive avant elle."
+      ]
+    },
+    {
+      "asset": "crossroads",
+      "crop": [0.47, 0.15, 0.815, 0.95],
+      "caption_style": "outline",
+      "text": "B : tu la laisses passer.",
+      "sub": "Sans panneau ni marquage : priorité de droite.",
+      "cite": "Code de la route, art. 12.3.1"
+    },
+    {
+      "type": "brand",
+      "bg": "#1B1F2A",
+      "text": "Angle Mort",
+      "sub": "Bientôt sur l'App Store.\n12,99 €, une seule fois.\nPas d'abonnement."
+    }
+  ],
+  "post_caption": "Pas de panneau, pas de marquage. Une camionnette arrive à ta droite, ta rue est plus large. Tu fais quoi ?\n\nRéponse B : tu la laisses passer. Sans panneau ni marquage, c'est la priorité de droite. La largeur de la rue et qui arrive en premier ne changent rien (Code de la route, art. 12.3.1).\n\nQuestion écrite par nous à partir du Code de la route. Ce n'est pas une question de l'examen.\nAngle Mort arrive bientôt sur l'App Store. 12,99 €, une seule fois. Pas d'abonnement.\n\n#permistheorique #codedelaroute #permisB #belgique #bruxelles #wallonie",
+  "_tracking": {
+    "post_id": "am-fr-q-001c",
+    "ct": "tiktok-am-fr-q-001c",
+    "strategy": "S-c16-quiz",
+    "strategy_tags": {"hook": "situation-question", "format": "photo-quiz-carousel", "language": "fr-BE", "bank_item": "c16-fr-001", "serious_fault": false, "pair": "am-fr-q-001 (same question as a video: format test)"},
+    "account": {"tiktok": "tiktok:@anglemort.be (to be created by Karim)", "instagram": "instagram:@anglemort.be (to be created by Karim)"},
+    "slot": "unassigned: the coordinator schedules it next to the video version so the two formats can be compared",
+    "ai_media": false
+  }
+}

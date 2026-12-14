@@ -35,7 +35,7 @@ Status when written (8 Dec 2026): written, not yet run (the authoring session ha
 
 Usage:
   python3 -I render3.py --repo <repo root> --work <temp dir> --report <dir>
-                        [--branch <name>] [--force] [--only <storyboard id>]
+                        [--branch <name>] [--force] [--only <storyboard id>] [--lint report|enforce]
 """
 from __future__ import annotations
 
@@ -58,6 +58,8 @@ RENDERER3_VERSION = "3.0"
 
 W, H, FPS = 1080, 1920, 30
 SS = 2                                   # supersampling before a push-in (smooth zoom)
+END_FADE = 0.35
+INK, EDGE = (255, 255, 255, 255), (0, 0, 0, 255)
 MAX_BYTES = 8 * 1024 * 1024              # per video (binaries are committed to git)
 BUDGET_BYTES = int(7.2 * 1024 * 1024)
 MAX_VIDEO_DL = 400 * 1024 * 1024
@@ -441,8 +443,8 @@ def validate(sb, sb_path: pathlib.Path, repo: pathlib.Path) -> dict:
                  "title": text_field(snd.get("title"), "sound.title", 200, True),
                  "author": text_field(snd.get("author"), "sound.author", 200, False),
                  "start": number(snd.get("start", 0.0), "sound.start", 0, 3600)}
-        frames = [max(2, round(s["duration"] * FPS)) for s in shots]
-        total = (sum(frames) + max(2, round(end["duration"] * FPS))) / FPS
+        frames = [frame_count(s["duration"]) for s in shots]
+        total = (sum(frames) + frame_count(end["duration"])) / FPS
         if not 6.0 <= total <= 60.0:
             raise StoryboardError(f"total duration {total:.1f}s must be between 6 and 60 seconds")
         spec.update(shots=shots, end=end, sound=sound, total=total)
@@ -710,12 +712,10 @@ class TextEngine:
         gap = int(fs * 0.12)
         return asc, desc, asc + desc + gap, gap
 
-    def layer(self, blocks: list[tuple[list[str], int]], style: str, what: str,
-              reveal: int | None = None, centre_y: int = CAP_CY, top_min: int = CAP_TOP,
-              bottom_max: int = CAP_BOTTOM, scrim: bool = True, band_alpha: int = BAND_ALPHA):
-        """Full-frame RGBA layer: text blocks (lines, size) stacked and centred on centre_y.
-        reveal = number of words of the first block to show (word pops); layout never moves.
-        band_alpha only matters for style "band" (default BAND_ALPHA; 255 for "band": "solid")."""
+    def layout(self, blocks, what, reveal=None, centre_y=CAP_CY, top_min=CAP_TOP,
+               bottom_max=CAP_BOTTOM):
+        """Return band geometry and positioned text runs shared by drawing and lint.
+        Reveal limits visible words in the first block without moving the layout."""
         geo = []
         total = 0
         for k, (lines, fs) in enumerate(blocks):
@@ -727,6 +727,31 @@ class TextEngine:
         if top + total > bottom_max:
             raise StoryboardError(f"{what}: the caption block is {total}px tall; it does not fit between "
                                   f"y={top_min} and y={bottom_max}; shorten it")
+        runs = []
+        y, budget = top, reveal
+        for k, (lines, fs) in enumerate(blocks):
+            asc, pitch, h = geo[k]
+            for li, ln in enumerate(lines):
+                show = ln
+                if k == 0 and budget is not None:
+                    ws = ln.split(" ")
+                    show = " ".join(ws[:max(0, budget)])
+                    budget -= len(ws)
+                if show:
+                    f, di = self.pick(show, fs, what)
+                    runs.append(((CX, y + asc + li * pitch), show,
+                                 dict(font=f, anchor="ms", stroke_width=self.stroke(fs), **self.kw(di))))
+            y += h + 28
+        return top, total, runs
+
+    def boxes(self, blocks, what, **position):
+        draw = self.ImageDraw.Draw(self.Image.new("L", (1, 1)))
+        return [{"bbox": draw.textbbox(base, text, **kw), "family": kw["font"].getname()[0],
+                 "palette": (INK, EDGE)}
+                for base, text, kw in self.layout(blocks, what, **position)[2]]
+
+    def layer(self, blocks, style, what, scrim=True, band_alpha=BAND_ALPHA, **position):
+        top, total, runs = self.layout(blocks, what, **position)
         img = self.Image.new("RGBA", (W, H), (0, 0, 0, 0))
         if style == "band":
             band = self.Image.new("RGBA", (W, total + 72), (0, 0, 0, band_alpha))
@@ -739,25 +764,10 @@ class TextEngine:
         text_l = self.Image.new("RGBA", (W, H), (255, 255, 255, 0))
         shadow = self.Image.new("RGBA", (W, H), (0, 0, 0, 0))
         dt_, ds = self.ImageDraw.Draw(text_l), self.ImageDraw.Draw(shadow)
-        y = top
-        budget = reveal
-        for k, (lines, fs) in enumerate(blocks):
-            asc, pitch, h = geo[k]
-            sw = self.stroke(fs)
-            for li, ln in enumerate(lines):
-                show = ln
-                if k == 0 and budget is not None:
-                    ws = ln.split(" ")
-                    show = " ".join(ws[:max(0, budget)])
-                    budget -= len(ws)
-                if show:
-                    f, di = self.pick(show, fs, what)
-                    base = (CX, y + asc + li * pitch)
-                    ds.text((base[0], base[1] + 5), show, font=f, fill=(0, 0, 0, 150), anchor="ms",
-                            stroke_width=sw, stroke_fill=(0, 0, 0, 150), **self.kw(di))
-                    dt_.text(base, show, font=f, fill=(255, 255, 255, 255), anchor="ms",
-                             stroke_width=sw, stroke_fill=(0, 0, 0, 255), **self.kw(di))
-            y += h + 28
+        for base, show, kw in runs:
+            ds.text((base[0], base[1] + 5), show, fill=(0, 0, 0, 150),
+                    stroke_fill=(0, 0, 0, 150), **kw)
+            dt_.text(base, show, fill=INK, stroke_fill=EDGE, **kw)
         img.alpha_composite(shadow.filter(self.ImageFilter.GaussianBlur(4)))
         img.alpha_composite(text_l)
         return img
@@ -765,11 +775,29 @@ class TextEngine:
 
 # --------------------------------------------------------------------------- video
 
-def base_chain(crop, push: float, n: int) -> str:
+def crop_fractions(crop):
     x0, y0, x1, y1 = crop
+    return f"{x1 - x0:.5f}", f"{y1 - y0:.5f}"
+
+
+def crop_filter(crop):
+    w, h = crop_fractions(crop)
+    return f"crop=w=trunc(iw*{w}/2)*2:h=trunc(ih*{h}/2)*2:x=iw*{crop[0]:.5f}:y=ih*{crop[1]:.5f}"
+
+
+def crop_pixels(crop, width, height):
+    return tuple(int(size * float(frac) / 2) * 2
+                 for size, frac in zip((width, height), crop_fractions(crop)))
+
+
+def frame_count(duration):
+    return max(2, round(duration * FPS))
+
+
+def base_chain(crop, push: float, n: int) -> str:
     sw, sh = (W * SS, H * SS) if push > 0 else (W, H)
     c = (f"setpts=PTS-STARTPTS,fps={FPS},"
-         f"crop=w=trunc(iw*{x1 - x0:.5f}/2)*2:h=trunc(ih*{y1 - y0:.5f}/2)*2:x=iw*{x0:.5f}:y=ih*{y0:.5f},"
+         f"{crop_filter(crop)},"
          f"scale={sw}:{sh}:force_original_aspect_ratio=increase:flags=lanczos,crop={sw}:{sh},setsar=1")
     if push > 0:  # gentle push-in over the whole shot, from the centre
         c += (f",zoompan=z='1+{push:.4f}*on/{n}':x='iw/2-iw/zoom/2':y='ih/2-ih/zoom/2'"
@@ -783,10 +811,7 @@ def asset_input(asset: dict, path: pathlib.Path, start: float, dur: float) -> li
     return ["-loop", "1", "-framerate", str(FPS), "-t", f"{dur + 1:.3f}", "-i", str(path)]
 
 
-def caption_stages(caps: list[dict], style: str, te: TextEngine, work: pathlib.Path, tag: str,
-                   band_alpha: int = BAND_ALPHA) -> list[tuple]:
-    """(png, t0, t1) overlays for one shot. Word pops: one PNG per revealed word, same layout."""
-    stages = []
+def caption_layouts(caps, te, tag):
     for ci, c in enumerate(caps):
         what = f"shot {tag} caption {ci + 1}"
         fs, lines = te.fit(c["text"], CAPTION_SIZES, CAPTION_MAX_LINES, what)
@@ -796,19 +821,25 @@ def caption_stages(caps: list[dict], style: str, te: TextEngine, work: pathlib.P
             for k in range(1, n + 1):
                 t0 = c["at"] + (k - 1) * POP_STEP
                 t1 = c["at"] + k * POP_STEP if k < n else c["until"]
-                png = work / f"cap-{tag}-{ci}-{k}.png"
-                te.layer([(lines, fs)], style, what, reveal=k, band_alpha=band_alpha).save(png)
-                stages.append((png, t0, t1))
+                yield ci, k, t0, t1, [(lines, fs)], what
         else:
-            png = work / f"cap-{tag}-{ci}.png"
-            te.layer([(lines, fs)], style, what, band_alpha=band_alpha).save(png)
-            stages.append((png, c["at"], c["until"]))
+            yield ci, None, c["at"], c["until"], [(lines, fs)], what
+
+
+def caption_stages(caps: list[dict], style: str, te: TextEngine, work: pathlib.Path, tag: str,
+                   band_alpha: int = BAND_ALPHA) -> list[tuple]:
+    stages = []
+    for ci, reveal, t0, t1, blocks, what in caption_layouts(caps, te, tag):
+        suffix = f"-{reveal}" if reveal else ""
+        png = work / f"cap-{tag}-{ci}{suffix}.png"
+        te.layer(blocks, style, what, reveal=reveal, band_alpha=band_alpha).save(png)
+        stages.append((png, t0, t1))
     return stages
 
 
 def render_shot(i: int, shot: dict, asset: dict, path: pathlib.Path, te: TextEngine,
                 work: pathlib.Path) -> tuple[pathlib.Path, int]:
-    n = max(2, round(shot["duration"] * FPS))
+    n = frame_count(shot["duration"])
     if asset["type"] == "video":
         have = asset["fetched"]["duration_s"]
         if shot["start"] + n / FPS > have - 0.05:
@@ -830,13 +861,7 @@ def render_shot(i: int, shot: dict, asset: dict, path: pathlib.Path, te: TextEng
     return clip, n
 
 
-def render_end_card(end: dict, last_clip: pathlib.Path, te: TextEngine, work: pathlib.Path) -> tuple[pathlib.Path, int]:
-    """Full-bleed end card: the last shot's final frame, blurred and darkened, with the app name and
-    the subscription line (no empty dark frame)."""
-    n = max(2, round(end["duration"] * FPS))
-    still = work / "end-bg.png"
-    run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-sseof", "-0.1", "-i", str(last_clip),
-         "-frames:v", "1", "-update", "1", str(still)])
+def end_layout(end, te):
     blocks = []
     name_fs, name_lines = te.fit(end["app_name"], (104, 96, 88), 1, "end_card.app_name")
     blocks.append((name_lines, name_fs))
@@ -845,16 +870,24 @@ def render_end_card(end: dict, last_clip: pathlib.Path, te: TextEngine, work: pa
     if end["url_line"]:
         u_fs, u_lines = te.fit(end["url_line"], (46, 42), 1, "end_card.url_line")
         blocks.append((u_lines, u_fs))
+    return blocks, dict(centre_y=860, top_min=SAFE_T, bottom_max=H - SAFE_B)
+
+
+def render_end_card(end: dict, last_clip: pathlib.Path, te: TextEngine, work: pathlib.Path) -> tuple[pathlib.Path, int]:
+    n = frame_count(end["duration"])
+    still = work / "end-bg.png"
+    run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-sseof", "-0.1", "-i", str(last_clip),
+         "-frames:v", "1", "-update", "1", str(still)])
+    blocks, position = end_layout(end, te)
     png = work / "end-text.png"
-    te.layer(blocks, "outline", "end card", centre_y=860, top_min=SAFE_T, bottom_max=H - SAFE_B,
-             scrim=False).save(png)
+    te.layer(blocks, "outline", "end card", scrim=False, **position).save(png)
     clip = work / "clip-end.mp4"
     run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y",
          "-loop", "1", "-framerate", str(FPS), "-t", f"{n / FPS + 1:.3f}", "-i", str(still),
          "-loop", "1", "-framerate", str(FPS), "-t", f"{n / FPS + 1:.3f}", "-i", str(png),
          "-filter_complex",
          "[0:v]gblur=sigma=30,eq=brightness=-0.2:saturation=0.75[bg];"
-         "[1:v]format=rgba,fade=t=in:st=0:d=0.35:alpha=1[t];[bg][t]overlay=0:0,format=yuv420p[out]",
+         f"[1:v]format=rgba,fade=t=in:st=0:d={END_FADE}:alpha=1[t];[bg][t]overlay=0:0,format=yuv420p[out]",
          "-map", "[out]", "-frames:v", str(n), "-r", str(FPS), "-an",
          "-c:v", "libx264", "-preset", "veryfast", "-crf", "14", "-pix_fmt", "yuv420p", str(clip)])
     return clip, n
@@ -951,8 +984,7 @@ def write_video_sheet(mp4: pathlib.Path, frames: list[int], end_n: int, out: pat
 # --------------------------------------------------------------------------- carousel
 
 def slide_base(asset: dict, path: pathlib.Path, at: float, crop, out: pathlib.Path) -> None:
-    x0, y0, x1, y1 = crop
-    vf = (f"crop=w=trunc(iw*{x1 - x0:.5f}/2)*2:h=trunc(ih*{y1 - y0:.5f}/2)*2:x=iw*{x0:.5f}:y=ih*{y0:.5f},"
+    vf = (f"{crop_filter(crop)},"
           f"scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},setsar=1,format=rgb24")
     pre = ["-ss", f"{at:.3f}"] if asset["type"] == "video" else []
     if asset["type"] == "video" and at > asset["fetched"]["duration_s"] - 0.05:
@@ -979,6 +1011,15 @@ def write_carousel_sheet(slides: list[pathlib.Path], out: pathlib.Path, te: Text
     sheet.save(out, format="PNG")
     if not out.is_file() or out.stat().st_size == 0:
         raise RuntimeError(f"contact sheet missing after render: {out.name}")
+
+
+def slide_layout(s, te, what):
+    fs, lines = te.fit(s["text"], TITLE_SIZES, CAPTION_MAX_LINES, what + ".text")
+    blocks = [(lines, fs)]
+    if s["sub"]:
+        sfs, slines = te.fit(s["sub"], SUB_SIZES, 2, what + ".sub")
+        blocks.append((slines, sfs))
+    return blocks, dict(bottom_max=1000)
 
 
 # --------------------------------------------------------------------------- per storyboard
@@ -1016,8 +1057,8 @@ def render_storyboard(sb_path: pathlib.Path, repo: pathlib.Path, work_root: path
             cached = False
         if cached:  # still write this run's contact sheet: every review looks
             if kind == "video":
-                write_video_sheet(mp4, [max(2, round(s["duration"] * FPS)) for s in spec["shots"]],
-                                  max(2, round(spec["end"]["duration"] * FPS)), posters / sheet_name)
+                write_video_sheet(mp4, [frame_count(s["duration"]) for s in spec["shots"]],
+                                  frame_count(spec["end"]["duration"]), posters / sheet_name)
                 result.update(size_bytes=mp4.stat().st_size, duration_s=old.get("output", {}).get("duration_s"))
             else:
                 te = TextEngine(False, spec["arabic_font"])
@@ -1100,16 +1141,12 @@ def render_storyboard(sb_path: pathlib.Path, repo: pathlib.Path, work_root: path
             base = work / f"slide-base-{k}.png"
             slide_base(a, a["fetched"]["path"], s["at"], s["crop"], base)
             what = f"slides[{k}]"
-            fs, lines = te.fit(s["text"], TITLE_SIZES, CAPTION_MAX_LINES, what + ".text")
-            blocks = [(lines, fs)]
-            sub_rec = None
-            if s["sub"]:
-                sfs, slines = te.fit(s["sub"], SUB_SIZES, 2, what + ".sub")
-                blocks.append((slines, sfs))
-                sub_rec = {"px": sfs, "lines": slines}
+            blocks, position = slide_layout(s, te, what)
+            lines, fs = blocks[0]
+            sub_rec = {"px": blocks[1][1], "lines": blocks[1][0]} if s["sub"] else None
             from PIL import Image
             img = Image.open(base).convert("RGBA")
-            img.alpha_composite(te.layer(blocks, s["style"], what, bottom_max=1000, band_alpha=s["band_alpha"]))
+            img.alpha_composite(te.layer(blocks, s["style"], what, **position, band_alpha=s["band_alpha"]))
             img.convert("RGB").save(outputs[k], format="JPEG", quality=92, subsampling=0, optimize=True)
             rec.append({"slide": outputs[k].name, "asset": s["asset"], "at_s": s["at"], "crop": list(s["crop"]),
                         "caption_style": s["style"], "text": s["text"], "sub": s["sub"],
@@ -1131,6 +1168,27 @@ def result_poster(first_slide: pathlib.Path, repo: pathlib.Path) -> str:
 
 # --------------------------------------------------------------------------- main
 
+def lint_report(sb, path, repo, posters, result, mode):
+    name = f"{result['app']}-{result['id']}.lint.json"
+    target = posters / name
+    try:
+        target.unlink(missing_ok=True)
+        here = str(pathlib.Path(__file__).resolve().parent)
+        if here not in sys.path:  # python -I
+            sys.path.insert(0, here)
+        import prelint
+        spec = validate(sb, path, repo)
+        meta = repo / "media" / spec["app"] / (spec["id"] + ".json")
+        assets = json.loads(meta.read_text(encoding="utf-8"))["assets"]
+        engine = TextEngine(spec["rtl"], spec["arabic_font"])
+        report = prelint.check(spec, assets, engine)
+        target.write_text(json.dumps(report, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        result.update(lint=report["status"], lint_file=name)
+    except Exception as exc:
+        result.update(lint="ERROR", lint_error=str(exc)[:500])
+    return mode == "report" or result["lint"] == "PASS"
+
+
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--repo", required=True)
@@ -1139,6 +1197,7 @@ def main() -> int:
     ap.add_argument("--branch", default="")
     ap.add_argument("--force", action="store_true")
     ap.add_argument("--only", default="")
+    ap.add_argument("--lint", choices=("report", "enforce"), default="report")
     args = ap.parse_args()
 
     repo = pathlib.Path(args.repo).resolve()
@@ -1189,6 +1248,7 @@ def main() -> int:
                 log(f"  HELD (not rendered): {reason} [schema check: {check}]")
                 continue
             r = render_storyboard(sb_path, repo, work_root, args.force, args.branch, posters)
+            r["lint_ok"] = lint_report(peek, sb_path, repo, posters, r, args.lint)
             log(f"  {r['status']}: {r.get('video') or r.get('slides', [''])[0]} ({r.get('size_bytes', 0)} bytes)")
         except StoryboardError as exc:
             r = {"storyboard": rel, "status": "invalid", "error": str(exc)}
@@ -1216,13 +1276,15 @@ def main() -> int:
         else:
             rows.append(f"| **{r['status']}** | | `{r['storyboard']}` | | | "
                         f"{r.get('error', '').replace('|', '/')[:300]} | |")
-    ok = all(r["status"] in ("rendered", "unchanged", "held") for r in results)
+    ok = all(r["status"] in ("rendered", "unchanged", "held") and r.get("lint_ok", True) for r in results)
     body = ["## render3 (full-bleed shorts and photo carousels)", "",
             f"- Storyboards: {len(results)}; rendered {sum(r['status'] == 'rendered' for r in results)}, "
             f"unchanged {sum(r['status'] == 'unchanged' for r in results)}, "
             f"held {sum(r['status'] == 'held' for r in results)}, "
             f"invalid/failed {sum(r['status'] in ('invalid', 'failed') for r in results)}",
             f"- Result: {'success' if ok else 'failure'}",
+            f"- Lint ({args.lint}): {sum(r.get('lint') == 'FAIL' for r in results)} failed, "
+            f"{sum(r.get('lint') == 'ERROR' for r in results)} errors. See report3.json and artifact posters/.",
             "- Review every contact sheet (content/README-renderer3.md, section Review) before anything is posted.", "",
             "| Status | Kind | Storyboard | Length | Size | Review images | Branch URL |",
             "|---|---|---|---|---|---|---|"] + rows + [""]

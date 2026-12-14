@@ -1,0 +1,176 @@
+{
+  "cs-en-r3-ba-001": {
+    "assets": [
+      {
+        "name": "car_hands",
+        "width": 2732,
+        "height": 1440
+      },
+      {
+        "name": "counter",
+        "width": 1287,
+        "height": 2796
+      }
+    ],
+    "wrap": {
+      "slides[0].text": [
+        2,
+        3,
+        2
+      ],
+      "slides[1].text": [
+        2,
+        2
+      ],
+      "slides[1].sub": [
+        3,
+        3
+      ]
+    }
+  },
+  "mm-ar-r10-f3-which-cat-001": {
+    "assets": [
+      {
+        "name": "app_companions_ar",
+        "width": 1287,
+        "height": 2796
+      },
+      {
+        "name": "app_companion_ar",
+        "width": 1287,
+        "height": 2796
+      }
+    ],
+    "wrap": {
+      "slides[0].text": [
+        4,
+        1
+      ],
+      "slides[0].sub": [
+        5
+      ],
+      "slides[1].text": [
+        2,
+        2,
+        1
+      ],
+      "slides[1].sub": [
+        5,
+        3
+      ],
+      "slides[2].text": [
+        4
+      ],
+      "slides[3].text": [
+        3,
+        1
+      ],
+      "slides[4].text": [
+        3,
+        1
+      ],
+      "slides[5].text": [
+        3,
+        1
+      ],
+      "slides[6].text": [
+        4
+      ],
+      "slides[7].text": [
+        2,
+        1
+      ],
+      "slides[8].text": [
+        3
+      ],
+      "slides[9].text": [
+        3,
+        1
+      ],
+      "slides[9].sub": [
+        5,
+        4
+      ]
+    }
+  },
+  "mm-ar-r9-f3-5adhans-002": {
+    "assets": [
+      {
+        "name": "app_prayers_ar",
+        "width": 1287,
+        "height": 2796
+      },
+      {
+        "name": "app_focus_ar",
+        "width": 1287,
+        "height": 2796
+      },
+      {
+        "name": "app_companion_ar",
+        "width": 1287,
+        "height": 2796
+      },
+      {
+        "name": "app_adhkar_ar",
+        "width": 1287,
+        "height": 2796
+      }
+    ],
+    "wrap": {
+      "slides[0].text": [
+        2
+      ],
+      "slides[1].text": [
+        3,
+        2
+      ],
+      "slides[2].text": [
+        3,
+        3
+      ],
+      "slides[3].text": [
+        3
+      ],
+      "slides[4].text": [
+        3,
+        3
+      ],
+      "slides[5].text": [
+        3
+      ],
+      "slides[6].text": [
+        3,
+        1
+      ],
+      "slides[7].text": [
+        3,
+        1
+      ],
+      "slides[8].text": [
+        3
+      ],
+      "slides[9].text": [
+        2,
+        1
+      ],
+      "slides[9].sub": [
+        5
+      ]
+    }
+  },
+  "mm-fr-r16-f1-calme-priere-001": {
+    "assets": [
+      {
+        "name": "app_room_fr",
+        "width": 1287,
+        "height": 2796
+      },
+      {
+        "name": "app_focus_fr",
+        "width": 1287,
+        "height": 2796
+      }
+    ],
+    "wrap": {}
+  }
+}

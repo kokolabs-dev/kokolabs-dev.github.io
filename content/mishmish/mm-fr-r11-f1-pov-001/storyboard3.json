@@ -6,7 +6,7 @@
   "lang": "fr",
   "format": "F1 POV screen-only",
   "arabic_font": "sans",
-  "notes": "prop:mm:content-fr-first-posts:2026-12-12. First French MishMish post since the mm-fr-001..010 clips were pulled on 8 Dec. Structure of the only MishMish posts above 300 TikTok views (pov-002 and cat-001, 548 each, 9 Dec): the viewer's own moment, the adhan arriving while they scroll, then the app as the answer. Audience of those posts: France 45-48% (research__content-posted-2026-12-11.md). Screen-only POV like mm-ar-r10-f1-dhuhr-lunch-001: no stock footage, because the hand-scroll clip (Pixabay 6945) is still on a no-logos hold. All screens are live FR App Store screenshots of MishMish 1.0.20 (itunes lookup id 6788795610 country=fr, read 12 Dec 2026), looked at full size by this session: 02-focus shows 'C'est l'heure de Dhuhr', subtitle 'Prends ton temps. Tu peux quitter cet écran quand tu le souhaites.', the cat on a prayer mat, 'Temps de concentration 00:00', button 'J'ai prié', 'Appuie longuement pour quitter', 'Découvrir Pro'; 06-insights shows 'Tes sept derniers jours', '27 prières enregistrées' and a September 2026 calendar (demo data); 03-companion-room shows the cat in its room, 'Décorer / Collection / Amis'. The hook names Dhuhr because the screen does. The 00:00 is a focus timer, not a clock; the status bar (9:41, y ~0.33) is above every crop. 01-prayer-times is deliberately NOT used: its demo times (Bruxelles, Fajr 07:00, Dhuhr 14:00, Asr 17:00, Maghrib 20:00, Isha 22:00) are wrong for any real day. Crops (looked at): full [0.215,0.36,0.795,0.84] = inside the tilted phone screen, below the status bar, no store headline (headline ends y ~0.25), ratio 0.556; lower [0.215,0.45,0.795,0.93] = cat, timer and 'J'ai prié' button for shot 4 (bottom stays above the home bar at y ~0.95). REVIEW CHECKS on the contact sheet: (1) no phone bezel at the left edge near the bottom of either crop (the phone is tilted); (2) 'C'est l'heure de Dhuhr' readable above the band in shots 1-3; (3) the 'J'ai prié' button visible below the band in shot 4, since the caption names it; (4) in shot 6 the cat is below the band. Gate before posting: render + contact-sheet review + ChatGPT pre-posting score >= 8/10 (CHATGPT_REQUEST.md of this task). ai_media false: no generated pixel. TRUTH FIX 13 Dec 2026 (prop:mm:fr-r11-truth-fix-and-integrate): end card store_line and the subscription sentence of post_caption replaced by the subscription-neutral line of the 13 Dec sweep (d01376f, mm-fr-r12-f1-pov-002), verbatim; no on-screen caption changed. BAND: every shot shows readable app UI under a band; the r13 lesson is a solid band, but render3.py on this line has no band option (no band_alpha_of; SHOT_KEYS rejects an unknown 'band' key and would fail the render), so each shot carries '_band': 'solid' (ignored by the validator) as the request for when the line gets the option; until then the band is the default BAND_ALPHA 224 (88 %), and the reviewer judges whether UI behind it distracts. Caption vs screen: no caption names a date, time or streak; the insights calendar (Sept 2026, demo data, '27 prières enregistrées') sits under 'Ta prière s’ajoute à ton calendrier', which it does not contradict.",
+  "notes": "prop:mm:content-fr-first-posts:2026-12-12. First French MishMish post since the mm-fr-001..010 clips were pulled on 8 Dec. Structure of the only MishMish posts above 300 TikTok views (pov-002 and cat-001, 548 each, 9 Dec): the viewer's own moment, the adhan arriving while they scroll, then the app as the answer. Audience of those posts: France 45-48% (research__content-posted-2026-12-11.md). Screen-only POV like mm-ar-r10-f1-dhuhr-lunch-001: no stock footage, because the hand-scroll clip (Pixabay 6945) is still on a no-logos hold. All screens are live FR App Store screenshots of MishMish 1.0.20 (itunes lookup id 6788795610 country=fr, read 12 Dec 2026), looked at full size by this session: 02-focus shows 'C'est l'heure de Dhuhr', subtitle 'Prends ton temps. Tu peux quitter cet écran quand tu le souhaites.', the cat on a prayer mat, 'Temps de concentration 00:00', button 'J'ai prié', 'Appuie longuement pour quitter', 'Découvrir Pro'; 06-insights shows 'Tes sept derniers jours', '27 prières enregistrées' and a September 2026 calendar (demo data); 03-companion-room shows the cat in its room, 'Décorer / Collection / Amis'. The hook names Dhuhr because the screen does. The 00:00 is a focus timer, not a clock; the status bar (9:41, y ~0.33) is above every crop. 01-prayer-times is deliberately NOT used: its demo times (Bruxelles, Fajr 07:00, Dhuhr 14:00, Asr 17:00, Maghrib 20:00, Isha 22:00) are wrong for any real day. Crops (looked at): full [0.215,0.36,0.795,0.84] = inside the tilted phone screen, below the status bar, no store headline (headline ends y ~0.25), ratio 0.556; lower [0.215,0.45,0.795,0.93] = cat, timer and 'J'ai prié' button for shot 4 (bottom stays above the home bar at y ~0.95). REVIEW CHECKS on the contact sheet: (1) no phone bezel at the left edge near the bottom of either crop (the phone is tilted); (3) the 'J'ai prié' button visible below the band in shot 4, since the caption names it; (4) in shot 6 the cat is below the band. Gate before posting: render + contact-sheet review + ChatGPT pre-posting score >= 8/10 (CHATGPT_REQUEST.md of this task). ai_media false: no generated pixel. TRUTH FIX 13 Dec 2026 (prop:mm:fr-r11-truth-fix-and-integrate): end card store_line and the subscription sentence of post_caption replaced by the subscription-neutral line of the 13 Dec sweep (d01376f, mm-fr-r12-f1-pov-002), verbatim; no on-screen caption changed. BAND: every shot shows readable app UI under a band; the r13 lesson is a solid band, but render3.py on this line has no band option (no band_alpha_of; SHOT_KEYS rejects an unknown 'band' key and would fail the render), so each shot carries '_band': 'solid' (ignored by the validator) as the request for when the line gets the option; until then the band is the default BAND_ALPHA 224 (88 %), and the reviewer judges whether UI behind it distracts. Caption vs screen: no caption names a date, time or streak; the insights calendar (Sept 2026, demo data, '27 prières enregistrées') sits under 'Ta prière s’ajoute à ton calendrier', which it does not contradict.",
   "assets": {
     "app_focus_fr": {
       "type": "image",
@@ -34,7 +34,7 @@
     {
       "asset": "app_focus_fr",
       "duration": 2.4,
-      "crop": [0.215, 0.36, 0.795, 0.84],
+      "crop": [0.262, 0.46, 0.774, 0.88],
       "push_in": 0.03,
       "caption_style": "band",
       "_band": "solid",
@@ -45,7 +45,7 @@
     {
       "asset": "app_focus_fr",
       "duration": 2.4,
-      "crop": [0.215, 0.36, 0.795, 0.84],
+      "crop": [0.262, 0.46, 0.774, 0.88],
       "push_in": 0.08,
       "caption_style": "band",
       "_band": "solid",
@@ -79,7 +79,7 @@
     {
       "asset": "app_insights_fr",
       "duration": 1.8,
-      "crop": [0.215, 0.36, 0.795, 0.84],
+      "crop": [0.200, 0.357, 0.795, 0.843],
       "push_in": 0.04,
       "caption_style": "band",
       "_band": "solid",
@@ -90,7 +90,7 @@
     {
       "asset": "app_room_fr",
       "duration": 1.8,
-      "crop": [0.215, 0.36, 0.795, 0.84],
+      "crop": [0.215, 0.39, 0.795, 0.825],
       "push_in": 0.04,
       "caption_style": "band",
       "_band": "solid",

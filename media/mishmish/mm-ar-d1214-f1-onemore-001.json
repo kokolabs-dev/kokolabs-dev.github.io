@@ -1,0 +1,262 @@
+{
+  "app": "mishmish",
+  "id": "mm-ar-d1214-f1-onemore-001",
+  "kind": "video",
+  "lang": "ar",
+  "format": "F1 POV self-talk, screen-only",
+  "storyboard": "content/mishmish/mm-ar-d1214-f1-onemore-001/storyboard3.json",
+  "storyboard_sha256": "e7ee33848a8a1498a4d01ffa327d3a46bc9ecf0571ffe046e8fa62494f4624b3",
+  "renderer": "render3.py",
+  "renderer_version": "3.0",
+  "rendered_at_utc": "2026-12-14T00:03:39Z",
+  "rendered_from_branch": "operator/content-render-ar-d1214-2026-12-14",
+  "assets": [
+    {
+      "name": "app_focus_ar",
+      "type": "image",
+      "source": "app",
+      "title": "",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/79/fe/70/79fe70a7-4f31-0641-1065-d433c7286db4/MM-baseline-ar-iphone-02-focus.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "cf87cd0e82b53997f666cb4d53da4e818fae9669a7322a27a88e32e062565876",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "app_insights_ar",
+      "type": "image",
+      "source": "app",
+      "title": "",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cd/7d/d3/cd7dd33e-6bb8-0aa9-3bc7-f720c69dd86b/MM-baseline-ar-iphone-06-insights.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "09aee717454effbf3801ee8dd236b24b9bcea0805842b740b4f2275eb27e5937",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "app_companion_ar",
+      "type": "image",
+      "source": "app",
+      "title": "",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/99/bf/7d99bfa8-bcd9-f3e7-3704-9fe10598ffb7/MM-baseline-ar-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "9b243e9b4d33cdde375554147cd55c327cabc67fab497e35b19ef67f7defefec",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    }
+  ],
+  "post_caption": "«فيديو واحد بعد ثم أصلّي»… وكلنا نعرف كيف تنتهي 🙂\nمشمش ينبّهك عند دخول الوقت، وتسجّل صلاتك بضغطة.\nمشمش برو اشتراك يتجدّد تلقائيًا.\nكم مرة قلتها اليوم؟\n#مشمش #الصلاة #مواقيت_الصلاة #تذكير_بالصلاة #مسلم",
+  "contact_sheet": "mishmish-mm-ar-d1214-f1-onemore-001.contact.png",
+  "_tracking": {
+    "post_id": "mm-ar-d1214-f1-onemore-001",
+    "account": {
+      "tiktok": "@mishmish548",
+      "instagram": "@mishmishprayer",
+      "youtube": null
+    },
+    "strategy": "S-mm-ar-F1-selftalk-humour-onemore",
+    "strategy_tags": {
+      "hook": "self-talk humour (viewer's own excuse in quotes)",
+      "format": "F1 video",
+      "language": "ar-MSA",
+      "mode": "demo as payoff",
+      "angle": "phone delays prayer",
+      "prayer": "any",
+      "footage": "real app screens (store screenshots 02, 06, 03)"
+    },
+    "slot_utc": {
+      "tiktok": "2026-12-23T16:30:00Z",
+      "instagram_reel": "2026-12-23T17:00:00Z"
+    },
+    "ai_media": false,
+    "gate": "render + contact-sheet review (content/REVIEW-RULE.md) -> coordinator SFX remix (-m1) -> ChatGPT pre-posting score >= 8/10"
+  },
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_s": 12.0,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "size_bytes": 2462756,
+    "crf": 20,
+    "integrated_lufs": -13.7
+  },
+  "sound": {
+    "source": "pixabay",
+    "title": "Vocal Mmms",
+    "author": "andrewfai",
+    "url": "https://cdn.pixabay.com/download/audio/2024/05/31/audio_dfcc64f061.mp3?filename=andrewfai-vocal-mmms-213611.mp3",
+    "page_url": "https://pixabay.com/music/vocal-vocal-mmms-213611/",
+    "licence_url": "https://pixabay.com/service/license-summary/",
+    "start": 20.0,
+    "sha256": "d0c41a9c24365d82d3a544f16cf68b3e55765cf090024885b9ea97600232075a",
+    "source_integrated_lufs": -22.79,
+    "source_true_peak_dbtp": -13.07,
+    "target_lufs": -14.0
+  },
+  "shots": [
+    {
+      "asset": "app_focus_ar",
+      "duration_s": 2.6,
+      "start_s": 0.0,
+      "crop": [
+        0.39,
+        0.43,
+        0.597,
+        0.6
+      ],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "band": "solid",
+      "captions": [
+        {
+          "text": "«فيديو واحد بعد… ثم أصلّي»",
+          "at": 0.0,
+          "until": 1.4,
+          "pop": "words",
+          "px": 92,
+          "lines": [
+            "«فيديو واحد بعد…",
+            "ثم أصلّي»"
+          ]
+        },
+        {
+          "text": "بعد عشرين فيديو:",
+          "at": 1.4,
+          "until": 2.6,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "بعد عشرين فيديو:"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_focus_ar",
+      "duration_s": 2.6,
+      "start_s": 0.0,
+      "crop": [
+        0.39,
+        0.43,
+        0.597,
+        0.6
+      ],
+      "push_in": 0.08,
+      "caption_style": "band",
+      "band": "solid",
+      "captions": [
+        {
+          "text": "مشمش ينبّهك عند دخول الوقت",
+          "at": 0.0,
+          "until": 1.3,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "مشمش ينبّهك عند",
+            "دخول الوقت"
+          ]
+        },
+        {
+          "text": "وشاشة هادئة وقت الصلاة",
+          "at": 1.3,
+          "until": 2.6,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "وشاشة هادئة وقت",
+            "الصلاة"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_insights_ar",
+      "duration_s": 2.4,
+      "start_s": 0.0,
+      "crop": [
+        0.2,
+        0.36,
+        0.79,
+        0.843
+      ],
+      "push_in": 0.05,
+      "caption_style": "band",
+      "band": "solid",
+      "captions": [
+        {
+          "text": "صلّيت؟ سجّلها بضغطة",
+          "at": 0.0,
+          "until": 1.2,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "صلّيت؟ سجّلها",
+            "بضغطة"
+          ]
+        },
+        {
+          "text": "وتراها في التقويم",
+          "at": 1.2,
+          "until": 2.4,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "وتراها في التقويم"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_companion_ar",
+      "duration_s": 2.2,
+      "start_s": 0.0,
+      "crop": [
+        0.2,
+        0.36,
+        0.79,
+        0.843
+      ],
+      "push_in": 0.04,
+      "caption_style": "band",
+      "band": "solid",
+      "captions": [
+        {
+          "text": "والفيديو يستطيع أن ينتظر",
+          "at": 0.0,
+          "until": 2.2,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "والفيديو يستطيع أن",
+            "ينتظر"
+          ]
+        }
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "مشمش",
+    "store_line": "على آب ستور وجوجل بلاي · مشمش برو اشتراك يتجدّد تلقائيًا",
+    "url_line": "",
+    "duration": 2.2
+  },
+  "site_url": "https://kokolabs-dev.github.io/media/mishmish/mm-ar-d1214-f1-onemore-001.mp4",
+  "fonts": [
+    "NotoSansArabic-Bold.ttf",
+    "DejaVuSans-Bold.ttf"
+  ]
+}

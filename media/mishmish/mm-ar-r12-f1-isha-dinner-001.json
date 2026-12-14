@@ -1,0 +1,249 @@
+{
+  "app": "mishmish",
+  "id": "mm-ar-r12-f1-isha-dinner-001",
+  "kind": "video",
+  "lang": "ar",
+  "format": "F1 POV screen-only",
+  "storyboard": "content/mishmish/mm-ar-r12-f1-isha-dinner-001/storyboard3.json",
+  "storyboard_sha256": "a65e29dd6c503ee1f07b180c3c6e91657698980e41897631f39c322d89d4e482",
+  "renderer": "render3.py",
+  "renderer_version": "3.0",
+  "rendered_at_utc": "2026-12-14T00:04:04Z",
+  "rendered_from_branch": "operator/content-render-ar-d1214-2026-12-14",
+  "assets": [
+    {
+      "name": "app_focus_ar",
+      "type": "image",
+      "source": "app",
+      "title": "",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/79/fe/70/79fe70a7-4f31-0641-1065-d433c7286db4/MM-baseline-ar-iphone-02-focus.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "cf87cd0e82b53997f666cb4d53da4e818fae9669a7322a27a88e32e062565876",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "app_insights_ar",
+      "type": "image",
+      "source": "app",
+      "title": "",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/cd/7d/d3/cd7dd33e-6bb8-0aa9-3bc7-f720c69dd86b/MM-baseline-ar-iphone-06-insights.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "09aee717454effbf3801ee8dd236b24b9bcea0805842b740b4f2275eb27e5937",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "app_companion_ar",
+      "type": "image",
+      "source": "app",
+      "title": "",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/99/bf/7d99bfa8-bcd9-f3e7-3704-9fe10598ffb7/MM-baseline-ar-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "9b243e9b4d33cdde375554147cd55c327cabc67fab497e35b19ef67f7defefec",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    }
+  ],
+  "post_caption": "العشاء على السفرة، والجوال في يدك، وصلاة العشاء تنتظر.\nمشمش يذكّرك عند دخول وقت الصلاة، ويفتح لك شاشة هادئة، ويوقف التطبيقات التي تختارها على الأجهزة المدعومة. وتُسجَّل صلاتك في تقويمك.\nمشمش Pro اشتراك يتجدد تلقائيًا.\nمتى تصلّي العشاء عادةً، قبل الأكل أم بعده؟ أخبرنا في التعليقات.\n#صلاة_العشاء #تذكير_بالصلاة #الصلاة #مشمش",
+  "contact_sheet": "mishmish-mm-ar-r12-f1-isha-dinner-001.contact.png",
+  "_tracking": {
+    "account": {
+      "tiktok": "@mishmish548",
+      "instagram": "@mishmishprayer",
+      "youtube": "none (no MishMish channel)"
+    },
+    "strategy": "S-mm-ar-F1-screenpov-isha-dinner-msa",
+    "strategy_tags": {
+      "hook": "pov-own-moment",
+      "format": "F1-screen-only",
+      "language": "ar-MSA",
+      "mode": "story+demo",
+      "angle": "isha-after-dinner",
+      "prayer": "isha",
+      "footage": "app-screens-only"
+    },
+    "slot_utc": {
+      "tiktok": "2026-12-21T16:30:00Z",
+      "instagram_reel": "2026-12-21T17:00:00Z"
+    },
+    "ai_media": false,
+    "gate": "render + contact-sheet PASS + -m1 SFX remix + ChatGPT pre-posting score >= 8/10"
+  },
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_s": 12.0,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "size_bytes": 2518517,
+    "crf": 20,
+    "integrated_lufs": -14.0
+  },
+  "sound": {
+    "source": "pixabay",
+    "title": "Vocal Mmms",
+    "author": "andrewfai",
+    "url": "https://cdn.pixabay.com/download/audio/2024/05/31/audio_dfcc64f061.mp3?filename=andrewfai-vocal-mmms-213611.mp3",
+    "page_url": "https://pixabay.com/music/vocal-vocal-mmms-213611/",
+    "licence_url": "https://pixabay.com/service/license-summary/",
+    "start": 45.0,
+    "sha256": "d0c41a9c24365d82d3a544f16cf68b3e55765cf090024885b9ea97600232075a",
+    "source_integrated_lufs": -23.32,
+    "source_true_peak_dbtp": -13.63,
+    "target_lufs": -14.0
+  },
+  "shots": [
+    {
+      "asset": "app_focus_ar",
+      "duration_s": 2.6,
+      "start_s": 0.0,
+      "crop": [
+        0.39,
+        0.43,
+        0.597,
+        0.6
+      ],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "band": "solid",
+      "captions": [
+        {
+          "text": "العشاء على السفرة، وصلاة العشاء؟",
+          "at": 0.0,
+          "until": 1.4,
+          "pop": "words",
+          "px": 92,
+          "lines": [
+            "العشاء على السفرة،",
+            "وصلاة العشاء؟"
+          ]
+        },
+        {
+          "text": "والجوال في يدك منذ ساعة",
+          "at": 1.4,
+          "until": 2.6,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "والجوال في يدك منذ",
+            "ساعة"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_focus_ar",
+      "duration_s": 2.6,
+      "start_s": 0.0,
+      "crop": [
+        0.39,
+        0.43,
+        0.597,
+        0.6
+      ],
+      "push_in": 0.08,
+      "caption_style": "band",
+      "band": "solid",
+      "captions": [
+        {
+          "text": "مشمش يذكّرك عند دخول الوقت",
+          "at": 0.1,
+          "until": 1.4,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "مشمش يذكّرك عند",
+            "دخول الوقت"
+          ]
+        },
+        {
+          "text": "وشاشة هادئة للصلاة",
+          "at": 1.4,
+          "until": 2.5,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "وشاشة هادئة للصلاة"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_insights_ar",
+      "duration_s": 2.4,
+      "start_s": 0.0,
+      "crop": [
+        0.2,
+        0.36,
+        0.79,
+        0.843
+      ],
+      "push_in": 0.05,
+      "caption_style": "band",
+      "band": "solid",
+      "captions": [
+        {
+          "text": "وتُسجَّل صلاتك في تقويمك",
+          "at": 0.2,
+          "until": 2.3,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "وتُسجَّل صلاتك في",
+            "تقويمك"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "app_companion_ar",
+      "duration_s": 2.2,
+      "start_s": 0.0,
+      "crop": [
+        0.2,
+        0.36,
+        0.79,
+        0.843
+      ],
+      "push_in": 0.04,
+      "caption_style": "band",
+      "band": "solid",
+      "captions": [
+        {
+          "text": "ثم سلّم على مشمش",
+          "at": 0.2,
+          "until": 2.1,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "ثم سلّم على مشمش"
+          ]
+        }
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "مشمش",
+    "store_line": "مشمش برو اشتراك يتجدد تلقائيًا.\nآب ستور وجوجل بلاي",
+    "url_line": "",
+    "duration": 2.2
+  },
+  "site_url": "https://kokolabs-dev.github.io/media/mishmish/mm-ar-r12-f1-isha-dinner-001.mp4",
+  "fonts": [
+    "NotoSansArabic-Bold.ttf"
+  ]
+}

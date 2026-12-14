@@ -1,0 +1,315 @@
+{
+  "app": "mishmish",
+  "id": "mm-ar-r12-f3-adhan-iqama-001",
+  "kind": "carousel",
+  "lang": "ar",
+  "format": "F3 story carousel, adhan to iqama",
+  "storyboard": "content/mishmish/mm-ar-r12-f3-adhan-iqama-001/storyboard3.json",
+  "storyboard_sha256": "67bf3e85aa8f38e447b1a073c37c519b0623f53660716082ccba7453dda88558",
+  "renderer": "render3.py",
+  "renderer_version": "3.0",
+  "rendered_at_utc": "2026-12-14T00:04:24Z",
+  "rendered_from_branch": "operator/content-render-ar-d1214-2026-12-14",
+  "assets": [
+    {
+      "name": "app_prayers_ar",
+      "type": "image",
+      "source": "app",
+      "title": "",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/36/87/82/3687829c-573e-473e-b407-1eaafa1f1d59/MM-baseline-ar-iphone-01-prayer-times.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "0ef86b9a59b19108534ba34249ae16d14b65cd7b23aca1c7ff2191acebf46ba0",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "app_focus_ar",
+      "type": "image",
+      "source": "app",
+      "title": "",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/79/fe/70/79fe70a7-4f31-0641-1065-d433c7286db4/MM-baseline-ar-iphone-02-focus.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "cf87cd0e82b53997f666cb4d53da4e818fae9669a7322a27a88e32e062565876",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "app_companion_ar",
+      "type": "image",
+      "source": "app",
+      "title": "",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/99/bf/7d99bfa8-bcd9-f3e7-3704-9fe10598ffb7/MM-baseline-ar-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "9b243e9b4d33cdde375554147cd55c327cabc67fab497e35b19ef67f7defefec",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "app_adhkar_ar",
+      "type": "image",
+      "source": "app",
+      "title": "",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7f/6d/f2/7f6df2ef-597f-4522-a370-9e760ab699f9/MM-baseline-ar-iphone-04-adhkar.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "bc8c7c4325e53b72f1bd565547446f6abfb50f49a3ff17fe4917fc0a94ad86dd",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    }
+  ],
+  "post_caption": "بين الأذان والإقامة دقائق قليلة، وكثيرًا ما تضيع في الجوال.\nسبع عادات صغيرة لهذه الدقائق: ردّد مع المؤذّن، ضع الجوال جانبًا، ادعُ بالدعاء بعد الأذان، توضّأ على مهل، صلِّ ركعتين لمن شاء، ادعُ بين الأذان والإقامة، وسبّح بالعدّاد حتى تُقام الصلاة.\nاحفظ المنشور وارجع إليه.\nفي مشمش: أذكار مع عدّاد، وشاشة هادئة وقت الصلاة، وقطّ يرافقك. مشمش على آب ستور وجوجل بلاي. مشمش Pro اشتراك يتجدد تلقائيًا.\nأيّ عادة منها تبدأ بها اليوم؟\n#الأذان #الإقامة #الصلاة #أذكار #مشمش",
+  "contact_sheet": "mishmish-mm-ar-r12-f3-adhan-iqama-001.contact.png",
+  "_tracking": {
+    "post_id": "mm-r12-iqama01",
+    "strategy": "S-mm-ar-F3-adhan-iqama-7habits-msa",
+    "strategy_tags": {
+      "hook": "question+list",
+      "format": "F3-story-10",
+      "language": "ar-MSA",
+      "mode": "utility+demo",
+      "angle": "minutes-between-adhan-and-iqama",
+      "prayer": "all-unnamed",
+      "footage": "app-screens-only"
+    },
+    "account": {
+      "tiktok": "@mishmish548 (photo mode)",
+      "instagram": "none: carousels die on IG (1-7 views)"
+    },
+    "slot_utc": {
+      "tiktok_photo": "2026-12-22T10:30:00Z"
+    },
+    "ai_media": false,
+    "gate": "render + contact-sheet PASS + ChatGPT pre-posting score >= 8/10"
+  },
+  "variant": "story",
+  "slides": [
+    {
+      "slide": "slide-01.jpg",
+      "asset": "app_focus_ar",
+      "at_s": 0.0,
+      "crop": [
+        0.39,
+        0.43,
+        0.597,
+        0.6
+      ],
+      "caption_style": "band",
+      "text": "ماذا تفعل بين الأذان والإقامة؟",
+      "sub": "",
+      "px": 96,
+      "lines": [
+        "ماذا تفعل بين الأذان",
+        "والإقامة؟"
+      ],
+      "sub_layout": null,
+      "band": "solid"
+    },
+    {
+      "slide": "slide-02.jpg",
+      "asset": "app_prayers_ar",
+      "at_s": 0.0,
+      "crop": [
+        0.444,
+        0.487,
+        0.81,
+        0.787
+      ],
+      "caption_style": "band",
+      "text": "سبع عادات",
+      "sub": "",
+      "px": 96,
+      "lines": [
+        "سبع عادات"
+      ],
+      "sub_layout": null,
+      "band": "solid"
+    },
+    {
+      "slide": "slide-03.jpg",
+      "asset": "app_companion_ar",
+      "at_s": 0.0,
+      "crop": [
+        0.246,
+        0.398,
+        0.766,
+        0.823
+      ],
+      "caption_style": "band",
+      "text": "١. ردّد مع المؤذّن",
+      "sub": "",
+      "px": 96,
+      "lines": [
+        "١. ردّد مع المؤذّن"
+      ],
+      "sub_layout": null,
+      "band": "solid"
+    },
+    {
+      "slide": "slide-04.jpg",
+      "asset": "app_focus_ar",
+      "at_s": 0.0,
+      "crop": [
+        0.39,
+        0.43,
+        0.597,
+        0.6
+      ],
+      "caption_style": "band",
+      "text": "٢. ضع الجوال جانبًا",
+      "sub": "",
+      "px": 96,
+      "lines": [
+        "٢. ضع الجوال جانبًا"
+      ],
+      "sub_layout": null,
+      "band": "solid"
+    },
+    {
+      "slide": "slide-05.jpg",
+      "asset": "app_adhkar_ar",
+      "at_s": 0.0,
+      "crop": [
+        0.356,
+        0.721,
+        0.6,
+        0.921
+      ],
+      "caption_style": "band",
+      "text": "٣. الدعاء بعد الأذان",
+      "sub": "",
+      "px": 96,
+      "lines": [
+        "٣. الدعاء بعد الأذان"
+      ],
+      "sub_layout": null,
+      "band": "solid"
+    },
+    {
+      "slide": "slide-06.jpg",
+      "asset": "app_companion_ar",
+      "at_s": 0.0,
+      "crop": [
+        0.246,
+        0.398,
+        0.766,
+        0.823
+      ],
+      "caption_style": "band",
+      "text": "٤. توضّأ على مهل",
+      "sub": "",
+      "px": 96,
+      "lines": [
+        "٤. توضّأ على مهل"
+      ],
+      "sub_layout": null,
+      "band": "solid"
+    },
+    {
+      "slide": "slide-07.jpg",
+      "asset": "app_companion_ar",
+      "at_s": 0.0,
+      "crop": [
+        0.246,
+        0.398,
+        0.766,
+        0.823
+      ],
+      "caption_style": "band",
+      "text": "٥. صلِّ ركعتين لمن شاء",
+      "sub": "",
+      "px": 96,
+      "lines": [
+        "٥. صلِّ ركعتين لمن",
+        "شاء"
+      ],
+      "sub_layout": null,
+      "band": "solid"
+    },
+    {
+      "slide": "slide-08.jpg",
+      "asset": "app_focus_ar",
+      "at_s": 0.0,
+      "crop": [
+        0.39,
+        0.43,
+        0.597,
+        0.6
+      ],
+      "caption_style": "band",
+      "text": "٦. ادعُ بين الأذان والإقامة",
+      "sub": "",
+      "px": 96,
+      "lines": [
+        "٦. ادعُ بين الأذان",
+        "والإقامة"
+      ],
+      "sub_layout": null,
+      "band": "solid"
+    },
+    {
+      "slide": "slide-09.jpg",
+      "asset": "app_adhkar_ar",
+      "at_s": 0.0,
+      "crop": [
+        0.356,
+        0.721,
+        0.6,
+        0.921
+      ],
+      "caption_style": "band",
+      "text": "٧. سبّح بالعدّاد حتى الإقامة",
+      "sub": "",
+      "px": 96,
+      "lines": [
+        "٧. سبّح بالعدّاد حتى",
+        "الإقامة"
+      ],
+      "sub_layout": null,
+      "band": "solid"
+    },
+    {
+      "slide": "slide-10.jpg",
+      "asset": "app_companion_ar",
+      "at_s": 0.0,
+      "crop": [
+        0.246,
+        0.398,
+        0.766,
+        0.823
+      ],
+      "caption_style": "band",
+      "text": "ومشمش يرافق صلواتك",
+      "sub": "مشمش برو اشتراك يتجدد تلقائيًا.",
+      "px": 96,
+      "lines": [
+        "ومشمش يرافق",
+        "صلواتك"
+      ],
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "مشمش برو اشتراك يتجدد تلقائيًا."
+        ]
+      },
+      "band": "solid"
+    }
+  ],
+  "fonts": [
+    "NotoSansArabic-Bold.ttf"
+  ]
+}

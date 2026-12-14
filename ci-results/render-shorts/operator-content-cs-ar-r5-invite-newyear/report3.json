@@ -244,8 +244,7 @@
       "poster": "media/cleanstreak/cs-ar-r4-f1-decision-001.jpg",
       "size_bytes": 2613350,
       "duration_s": 10.2,
-      "lufs": -13.8,
-      "status": "rendered"
+      "status": "unchanged"
     },
     {
       "app": "cleanstreak",
@@ -258,8 +257,7 @@
         "media/cleanstreak/cs-ar-r4-f2-count-001/slide-02.jpg"
       ],
       "poster": "media/cleanstreak/cs-ar-r4-f2-count-001/slide-01.jpg",
-      "size_bytes": 566451,
-      "status": "rendered"
+      "status": "unchanged"
     },
     {
       "app": "cleanstreak",
@@ -280,8 +278,7 @@
         "media/cleanstreak/cs-ar-r4-f3-money2027-001/slide-10.jpg"
       ],
       "poster": "media/cleanstreak/cs-ar-r4-f3-money2027-001/slide-01.jpg",
-      "size_bytes": 2679553,
-      "status": "rendered"
+      "status": "unchanged"
     },
     {
       "app": "cleanstreak",
@@ -293,8 +290,7 @@
       "poster": "media/cleanstreak/cs-ar-r4-f4-askdays-001.jpg",
       "size_bytes": 3108533,
       "duration_s": 10.4,
-      "lufs": -13.8,
-      "status": "rendered"
+      "status": "unchanged"
     },
     {
       "app": "cleanstreak",
@@ -304,7 +300,7 @@
       "contact_sheet": "cleanstreak-cs-ar-r5-f1-invite-001.contact.png",
       "video": "media/cleanstreak/cs-ar-r5-f1-invite-001.mp4",
       "poster": "media/cleanstreak/cs-ar-r5-f1-invite-001.jpg",
-      "size_bytes": 3343694,
+      "size_bytes": 3362536,
       "duration_s": 11.6,
       "lufs": -13.8,
       "status": "rendered"
@@ -320,7 +316,7 @@
         "media/cleanstreak/cs-ar-r5-f2-newyear-001/slide-02.jpg"
       ],
       "poster": "media/cleanstreak/cs-ar-r5-f2-newyear-001/slide-01.jpg",
-      "size_bytes": 548555,
+      "size_bytes": 554143,
       "status": "rendered"
     },
     {

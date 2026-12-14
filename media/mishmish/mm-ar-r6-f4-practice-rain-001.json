@@ -5,10 +5,10 @@
   "lang": "ar",
   "format": "F4 text hook + app demo",
   "storyboard": "content/mishmish/mm-ar-r6-f4-practice-rain-001/storyboard3.json",
-  "storyboard_sha256": "1dc7e158ac8fe3d2ed46c26a71313541bbb10555c4c4e32fadf17ed5d1d58644",
+  "storyboard_sha256": "233321f9a34e4dc0b1dc118628624acac0699f83e870ac9a447939148126acfd",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-13T12:40:28Z",
+  "rendered_at_utc": "2026-12-14T00:44:39Z",
   "rendered_from_branch": "operator/content-render-fr-r13-2026-12-12",
   "assets": [
     {

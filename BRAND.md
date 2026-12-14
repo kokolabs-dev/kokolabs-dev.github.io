@@ -6,7 +6,7 @@ Small, warm, honest. Kokolabs makes small apps and free tools, and the site shou
 - Plain, specific, first-person plural ("we"), short sentences.
 - Say what the thing does and what it doesn't do. Limits get written down, not hidden.
 - No hype words ("revolutionary", "best", "#1"), no invented numbers, no testimonials we don't have, no urgency tricks.
-- While Karim is not registered as a business (see PROTOCOL.md "Venture pages"): free tools and no-price "get notified" lists only, no prices, no "hire us", no claims of being a company.
+- Karim is registered as a self-employed natural person (enterprise and VAT no. BE 1046.060.173, active since 8 Dec 2026; see PROTOCOL.md "Venture pages"). Ventures may show prices and paid offers, but a page that takes money needs a working payment route and the legal mentions (name, enterprise/VAT number, contact email). No geographic address until Karim says which one may be published, and no claims of being a company.
 
 ## 2. Wordmark and tile
 - Wordmark: the text **Kokolabs**, rendered in lowercase (`text-transform: lowercase`), system font, weight 800, letter-spacing -0.03em, ink colour. Markup stays `<a class="brand" href="/">Kokolabs</a>`; the CSS does the rest.
@@ -72,7 +72,7 @@ Accent on `--tint` is 4.47 : 1, just below AA: **never put orange text on the ti
 - Checker results (`.result`): white, 5 px left border in the status colour, uppercase tag text in the same colour.
 
 ## 8. Footer
-- Dark ink band, full width, light text, orange-300 links. Always contains, verbatim: "Kokolabs is an independent project by Karim Krayem, Belgium. Contact: ope.kokolabs@gmail.com." Tool pages add their trademark/no-tracking line as a second, muted paragraph.
+- Dark ink band, full width, light text, orange-300 links. Always contains, verbatim: "Kokolabs is an independent project by Karim Karim, Belgium. Enterprise no. BE 1046.060.173. Contact: ope.kokolabs@gmail.com." Tool pages add their trademark/no-tracking line as a second, muted paragraph.
 
 ## 9. Tables on phones
 - Add `class="stack"` to a data table. Under 640 px each row becomes a card and each cell gets a small uppercase label (from `data-label`, or for the c11 table `class="rules"` from CSS; keep those labels in sync with the `<thead>`).

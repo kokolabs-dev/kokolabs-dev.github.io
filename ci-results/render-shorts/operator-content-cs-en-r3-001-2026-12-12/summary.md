@@ -1,9 +1,9 @@
 # render-shorts: `operator/content-cs-en-r3-001-2026-12-12`
 
 - Branch: `operator/content-cs-en-r3-001-2026-12-12`
-- Storyboard commit: `99c856bef517f2dc4cfcc086dbb24cc0f426fe18` (the rendered media are committed on top of it)
-- Run: https://github.com/kokolabs-dev/kokolabs-dev.github.io/actions/runs/49110592197/attempts/1
-- Time (UTC): 2026-12-13T12:40:39Z
+- Storyboard commit: `97f30304d9c1ba1e6e8b2a86e25f346400eedff8` (the rendered media are committed on top of it)
+- Run: https://github.com/kokolabs-dev/kokolabs-dev.github.io/actions/runs/49345737742/attempts/1
+- Time (UTC): 2026-12-14T17:18:55Z
 
 ## render-shorts
 
@@ -34,7 +34,7 @@
 
 ## render3 (full-bleed shorts and photo carousels)
 
-- Storyboards: 28; rendered 0, unchanged 27, held 1, invalid/failed 0
+- Storyboards: 28; rendered 1, unchanged 26, held 1, invalid/failed 0
 - Result: success
 - Review every contact sheet (content/README-renderer3.md, section Review) before anything is posted.
 
@@ -56,7 +56,7 @@
 | unchanged | carousel | `content/cleanstreak/cs-ar-r3-stills-021/storyboard3.json` | 10 slides | 0.00 MB | [poster](posters/cleanstreak-cs-ar-r3-stills-021.jpg) · [contact sheet](posters/cleanstreak-cs-ar-r3-stills-021.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-cs-en-r3-001-2026-12-12/media/cleanstreak/cs-ar-r3-stills-021/slide-01.jpg |
 | held | | `content/cleanstreak/cs-ar-r3-stills-025/storyboard3.json` | | | Held by prop:cs:content-r3-024-027-commit-render:2026-12-12. (1) traffic_jam declarations not confirmable: the Pixabay page 140078, re-read 12 Dec 2026, is 'Taipei night traffic and historic gate' (MagicTV, Pixabay Content License, no AI label) with Neon Sign / City Gate / Taxi in its terms, so no-l | |
 | unchanged | carousel | `content/cleanstreak/cs-ar-r3-stills-027/storyboard3.json` | 2 slides | 0.00 MB | [poster](posters/cleanstreak-cs-ar-r3-stills-027.jpg) · [contact sheet](posters/cleanstreak-cs-ar-r3-stills-027.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-cs-en-r3-001-2026-12-12/media/cleanstreak/cs-ar-r3-stills-027/slide-01.jpg |
-| unchanged | carousel | `content/cleanstreak/cs-en-r3-ba-001/storyboard3.json` | 2 slides | 0.00 MB | [poster](posters/cleanstreak-cs-en-r3-ba-001.jpg) · [contact sheet](posters/cleanstreak-cs-en-r3-ba-001.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-cs-en-r3-001-2026-12-12/media/cleanstreak/cs-en-r3-ba-001/slide-01.jpg |
+| rendered | carousel | `content/cleanstreak/cs-en-r3-ba-001/storyboard3.json` | 2 slides | 0.53 MB | [poster](posters/cleanstreak-cs-en-r3-ba-001.jpg) · [contact sheet](posters/cleanstreak-cs-en-r3-ba-001.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-cs-en-r3-001-2026-12-12/media/cleanstreak/cs-en-r3-ba-001/slide-01.jpg |
 | unchanged | video | `content/cleanstreak/cs-en-r3-car-001/storyboard3.json` | 12.6 s, None LUFS | 5.00 MB | [poster](posters/cleanstreak-cs-en-r3-car-001.jpg) · [contact sheet](posters/cleanstreak-cs-en-r3-car-001.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-cs-en-r3-001-2026-12-12/media/cleanstreak/cs-en-r3-car-001.mp4 |
 | unchanged | video | `content/cleanstreak/cs-en-r3-coffee-001/storyboard3.json` | 9.8 s, None LUFS | 2.83 MB | [poster](posters/cleanstreak-cs-en-r3-coffee-001.jpg) · [contact sheet](posters/cleanstreak-cs-en-r3-coffee-001.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-cs-en-r3-001-2026-12-12/media/cleanstreak/cs-en-r3-coffee-001.mp4 |
 | unchanged | video | `content/cleanstreak/cs-en-r3-day730-001/storyboard3.json` | 11.6 s, None LUFS | 3.83 MB | [poster](posters/cleanstreak-cs-en-r3-day730-001.jpg) · [contact sheet](posters/cleanstreak-cs-en-r3-day730-001.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-cs-en-r3-001-2026-12-12/media/cleanstreak/cs-en-r3-day730-001.mp4 |

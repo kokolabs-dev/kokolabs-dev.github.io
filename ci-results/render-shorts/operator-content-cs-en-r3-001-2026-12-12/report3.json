@@ -238,7 +238,8 @@
         "media/cleanstreak/cs-en-r3-ba-001/slide-02.jpg"
       ],
       "poster": "media/cleanstreak/cs-en-r3-ba-001/slide-01.jpg",
-      "status": "unchanged"
+      "size_bytes": 553912,
+      "status": "rendered"
     },
     {
       "app": "cleanstreak",

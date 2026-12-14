@@ -5,10 +5,10 @@
   "lang": "ar-SA",
   "format": "F1",
   "storyboard": "content/cleanstreak/cs-ar-r5-f1-invite-001/storyboard3.json",
-  "storyboard_sha256": "045670016e26352bf120f88fb7223bf2a3c535e2d6da76cf97a3cca4be911b05",
+  "storyboard_sha256": "498e2f46425bbf711de271f262e327254aa8c6b3ec45f2cfd44a82c2b92fd80e",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-13T11:26:40Z",
+  "rendered_at_utc": "2026-12-14T10:37:41Z",
   "rendered_from_branch": "operator/content-cs-ar-r5-invite-newyear",
   "assets": [
     {
@@ -51,7 +51,7 @@
       "page_url": "https://apps.apple.com/sa/app/id6759622418",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "7cd13ac101af957e394b556fdb2b47124ad6be59ca5896a1d3fc720560723863",
+      "sha256": "09cca551a91a759c8bc03773fde81f96c5b9f836931403c0a4b76112701f22c3",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -70,7 +70,7 @@
     "duration_s": 11.6,
     "video_codec": "h264",
     "audio_codec": "aac",
-    "size_bytes": 3343694,
+    "size_bytes": 3362536,
     "crf": 20,
     "integrated_lufs": -13.8
   },
@@ -154,14 +154,13 @@
       "caption_style": "band",
       "captions": [
         {
-          "text": "إذا رحت، خذ عدّادك معك\nبيانات تجريبية",
+          "text": "إذا رحت، خذ عدّادك\nبيانات تجريبية",
           "at": 0.0,
           "until": 2.4,
           "pop": "none",
           "px": 92,
           "lines": [
             "إذا رحت، خذ عدّادك",
-            "معك",
             "بيانات تجريبية"
           ]
         }
@@ -181,14 +180,13 @@
       "caption_style": "band",
       "captions": [
         {
-          "text": "وإذا ضاقت، افتح تمرين اليوم\nبيانات تجريبية",
+          "text": "وإذا ضاقت، تنفّس\nبيانات تجريبية",
           "at": 0.0,
           "until": 2.4,
           "pop": "none",
           "px": 92,
           "lines": [
-            "وإذا ضاقت، افتح",
-            "تمرين اليوم",
+            "وإذا ضاقت، تنفّس",
             "بيانات تجريبية"
           ]
         }

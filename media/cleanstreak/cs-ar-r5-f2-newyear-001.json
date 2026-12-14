@@ -5,10 +5,10 @@
   "lang": "ar-SA",
   "format": "F2",
   "storyboard": "content/cleanstreak/cs-ar-r5-f2-newyear-001/storyboard3.json",
-  "storyboard_sha256": "0a2efdcbec9a951c28aef88c96339e9133b7ecdb7c4d5f9a9fca35466becd51b",
+  "storyboard_sha256": "dafb290d9a86fd9fa84d94cefdc900dd127fdf0d5df0c9cf38ec7d90be7f6bdf",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-13T11:27:05Z",
+  "rendered_at_utc": "2026-12-14T10:38:05Z",
   "rendered_from_branch": "operator/content-cs-ar-r5-invite-newyear",
   "assets": [
     {
@@ -86,13 +86,11 @@
         0.892
       ],
       "caption_style": "band",
-      "text": "وتدخل السنة الجديدة وعدّادك شغّال",
+      "text": "٢٠٢٧ وعدّادك شغّال",
       "sub": "CleanStreak\nبيانات تجريبية، يتطلّب اشتراكًا",
       "px": 96,
       "lines": [
-        "وتدخل السنة",
-        "الجديدة وعدّادك",
-        "شغّال"
+        "٢٠٢٧ وعدّادك شغّال"
       ],
       "sub_layout": {
         "px": 56,

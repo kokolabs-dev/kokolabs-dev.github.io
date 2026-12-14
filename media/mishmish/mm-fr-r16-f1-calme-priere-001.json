@@ -5,10 +5,10 @@
   "lang": "fr",
   "format": "F1 POV screen-only",
   "storyboard": "content/mishmish/mm-fr-r16-f1-calme-priere-001/storyboard3.json",
-  "storyboard_sha256": "456c7bb381d07d5d3a085d9c78a80c5b60328cd9554b9c257b3d480e159ed735",
+  "storyboard_sha256": "6165d2f0c7a5d211a23ca91cedfe4c4328a1dc1db0f7a6c3e47d67b919f6c87b",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-14T12:58:30Z",
+  "rendered_at_utc": "2026-12-14T17:31:27Z",
   "rendered_from_branch": "operator/content-render-fr-r16-2026-12-14",
   "assets": [
     {
@@ -21,7 +21,7 @@
       "page_url": "https://apps.apple.com/fr/app/id6788795610",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "a28d965c103a7b6bde1c24b817227c043e1c22bf95c4ae5cea36c4646f21016b",
+      "sha256": "ec80f09282bcca2d96135eeb58c2a960ac23086773265917869e4a0222fe2c9e",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -36,22 +36,7 @@
       "page_url": "https://apps.apple.com/fr/app/id6788795610",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "816f266955f3eefa42dcc116e1c722208ef48cab389b87936640f4206d12c68e",
-      "width": 1287,
-      "height": 2796,
-      "duration_s": null
-    },
-    {
-      "name": "app_insights_fr",
-      "type": "image",
-      "source": "app",
-      "title": "MishMish FR App Store screenshot 06 (insights, demo data), 1.0.20",
-      "author": "",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/84/c6/53/84c65376-e4e6-03d9-6f6e-128d7969345e/MM-baseline-fr-iphone-06-insights.png/1290x2796bb.jpg",
-      "page_url": "https://apps.apple.com/fr/app/id6788795610",
-      "licence": "own app: public store screenshot (demo data)",
-      "licence_url": null,
-      "sha256": "31a1185fae59c4c3ab79bc7a34ccd056eae1fbbdaf6f92a7162aea8249ab97da",
+      "sha256": "3ed5742a19a47c042976809ee33c61cce3a7dd16682bb5a47b994955cd67a0c6",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -91,7 +76,7 @@
     "duration_s": 13.4,
     "video_codec": "h264",
     "audio_codec": "aac",
-    "size_bytes": 2882790,
+    "size_bytes": 2679347,
     "crf": 20,
     "integrated_lufs": -14.0
   },
@@ -152,35 +137,24 @@
       "duration_s": 2.4,
       "start_s": 0.0,
       "crop": [
-        0.215,
-        0.36,
-        0.795,
-        0.84
+        0.19,
+        0.357,
+        0.79,
+        0.848
       ],
       "push_in": 0.05,
       "caption_style": "band",
       "band": "solid",
       "captions": [
         {
-          "text": "Une alerte\nà l’heure",
+          "text": "Tes applis en\npause à l’adhan",
           "at": 0.0,
-          "until": 1.2,
-          "pop": "none",
-          "px": 92,
-          "lines": [
-            "Une alerte",
-            "à l’heure"
-          ]
-        },
-        {
-          "text": "de chaque\nadhan",
-          "at": 1.2,
           "until": 2.4,
           "pop": "none",
           "px": 92,
           "lines": [
-            "de chaque",
-            "adhan"
+            "Tes applis en",
+            "pause à l’adhan"
           ]
         }
       ]
@@ -224,14 +198,14 @@
       ]
     },
     {
-      "asset": "app_insights_fr",
+      "asset": "app_focus_fr",
       "duration_s": 2.0,
       "start_s": 0.0,
       "crop": [
         0.215,
-        0.36,
+        0.46,
         0.795,
-        0.84
+        0.94
       ],
       "push_in": 0.04,
       "caption_style": "band",
@@ -249,14 +223,14 @@
           ]
         },
         {
-          "text": "Retrouve ton\ncalendrier",
+          "text": "Tes prières,\njour après jour",
           "at": 1.0,
           "until": 2.0,
           "pop": "none",
           "px": 92,
           "lines": [
-            "Retrouve ton",
-            "calendrier"
+            "Tes prières,",
+            "jour après jour"
           ]
         }
       ]

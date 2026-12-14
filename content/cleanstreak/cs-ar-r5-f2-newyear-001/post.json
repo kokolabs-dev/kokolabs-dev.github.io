@@ -3,7 +3,7 @@
   "strategy_tag": "cs-s28",
   "strategy_tags": {"hook": "fresh-start date (new year) + pledge comment prompt", "trigger": "new year / fresh start", "format": "F2 before-after TikTok photo", "language": "ar-SA (plain Gulf, MSA-light)", "mode": "demo payoff (counter)"},
   "ai_media": false,
-  "status": "WRITTEN, NOT YET RENDERED (cs:marketing:2026-12-13-h12; committed by prop:cs:content-r5-commit-render:2026-12-13). Do not post until both slides pass review and ChatGPT scores >= 8/10.",
+  "status": "REVISED 14 Dec after contact-sheet FAIL on slide 2 (3-line band, count-001 has 1 line; see storyboard notes), NOT YET RE-RENDERED (prop:cs:review:content-r5-contact-sheets:2026-12-14). Do not post until both slides pass review and ChatGPT scores >= 8/10.",
   "slot": {
     "proposed_by": "cs:marketing:2026-12-13-h12",
     "status": "PROPOSAL: no CleanStreak post.json on the base holds 26 Dec. Check Zernio before queuing. Valid only 26-30 Dec; after 30 Dec the date hook is stale: drop it."

@@ -4,7 +4,7 @@
   "strategy_tag": "cs-s27",
   "strategy_tags": {"hook": "in-person social trigger (istiraha invite) + unresolved decision in second 1, payoff by 3.0 s", "trigger": "friends / gathering", "format": "F1 video", "language": "ar-SA (plain Gulf, MSA-light)", "mode": "demo payoff (counter, workbook) + comment question"},
   "ai_media": false,
-  "status": "WRITTEN, NOT YET RENDERED (cs:marketing:2026-12-13-h12; committed by prop:cs:content-r5-commit-render:2026-12-13). Do not post until the contact sheet passes review, the -m1 sound remix exists and ChatGPT scores >= 8/10.",
+  "status": "REVISED 14 Dec after contact-sheet FAIL (counter + workbook bands were 3 lines; see storyboard notes), NOT YET RE-RENDERED (prop:cs:review:content-r5-contact-sheets:2026-12-14). Do not post until the contact sheet passes review, the -m1 sound remix exists and ChatGPT scores >= 8/10.",
   "slot": {
     "proposed_by": "cs:marketing:2026-12-13-h12",
     "status": "PROPOSAL: no CleanStreak post.json on the base holds 25 Dec. Check Zernio before queuing."

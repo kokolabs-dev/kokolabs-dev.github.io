@@ -7,7 +7,7 @@
   "lang": "ar-SA",
   "format": "F2",
   "arabic_font": "sans",
-  "notes": "Written 13 Dec 2026 (cs:marketing:2026-12-13-h12). Fresh-start date hook 6 days before 2027: don't wait for New Year's night, start counting tonight. Pledge-style comment prompt (type «معك») aimed at comments and follows (CS has 1 follow in total). TikTok photo only (IG carousels get 0-7 views). Slide 1 uses city_night frame 14.0 s (already passed as a still in stills-017); slide 2 copies cs-ar-r4-f2-count-001 slide 2 (counter crop, band, sub). Third TikTok carousel of the 21-27 Dec week after money2027 (21 Dec) and count-001 (23 Dec). Not rendered, not reviewed.",
+  "notes": "Written 13 Dec 2026 (cs:marketing:2026-12-13-h12). Fresh-start date hook 6 days before 2027: don't wait for New Year's night, start counting tonight. Pledge-style comment prompt (type «معك») aimed at comments and follows (CS has 1 follow in total). TikTok photo only (IG carousels get 0-7 views). Slide 1 uses city_night frame 14.0 s (already passed as a still in stills-017); slide 2 copies cs-ar-r4-f2-count-001 slide 2 (counter crop, band, sub). Third TikTok carousel of the 21-27 Dec week after money2027 (21 Dec) and count-001 (23 Dec). Review 14 Dec (prop:cs:review:content-r5-contact-sheets:2026-12-14) of render 2026-12-13T11:27:05Z: slide 1 PASS; slide 2 FAIL on the gate 'same band height as count-001 slide 2': the text 'وتدخل السنة الجديدة وعدّادك شغّال' wrapped to 3 lines at 96 px (band about y=213-925 of 1920), where count-001 has 1 text line. Fix: one-line text '٢٠٢٧ وعدّادك شغّال' (16 glyphs, shorter than count-001's one-line 'وبعدها تعدّ الأيام'; Arabic-Indic digits already drawn without tofu on slide 1). Rewritten, not yet re-rendered.",
   "_strategy": {
     "id": "cs-s28",
     "hook_type": "fresh-start date (new year) + pledge comment prompt",
@@ -61,13 +61,13 @@
       "asset": "counter",
       "crop": [0.035, 0.131, 0.965, 0.892],
       "caption_style": "band",
-      "text": "وتدخل السنة الجديدة وعدّادك شغّال",
+      "text": "٢٠٢٧ وعدّادك شغّال",
       "sub": "CleanStreak\nبيانات تجريبية، يتطلّب اشتراكًا"
     }
   ],
   "post_caption": "لا تنتظر ليلة رأس السنة. ابدأ العدّ الليلة، وتدخل ٢٠٢٧ وعندك أيام محسوبة.\n\nCleanStreak يحسب لك الأيام من يوم وقفت. الشاشة من صفحة التطبيق ببيانات تجريبية. يتطلّب اشتراكًا على آب ستور، وليس علاجًا طبيًا.\n\nبتبدأ معنا؟ اكتب «معك» بالتعليقات.\n\n#ترك_التدخين #الإقلاع_عن_التدخين #بدون_دخان #السعودية #رأس_السنة",
   "_claims": [
     { "on_screen": "لا تنتظر ٢٠٢٧ / ابدأ العدّ الليلة", "basis": "An invitation; no outcome or health claim. Posted 26 Dec, so 2027 is 6 days away." },
-    { "on_screen": "وتدخل السنة الجديدة وعدّادك شغّال", "basis": "Live 3.0.8 ar-SA description: tracks time since quitting (screenshot 01, demo data). No specific day count is promised." }
+    { "on_screen": "٢٠٢٧ وعدّادك شغّال", "basis": "Live 3.0.8 ar-SA description: tracks time since quitting (screenshot 01, demo data). No specific day count is promised." }
   ]
 }

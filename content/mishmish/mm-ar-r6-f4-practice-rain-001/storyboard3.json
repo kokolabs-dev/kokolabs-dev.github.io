@@ -85,7 +85,7 @@
       "app_store": "https://apps.apple.com/sa/app/id6788795610?ct=ig-mm-ar-r6-f4-practice-rain-001",
       "play": "https://play.google.com/store/apps/details?id=com.sahar.app&utm_source=instagram&utm_medium=social&utm_campaign=mm-ar-r6-f4-practice-rain-001"
     },
-    "slot_utc": {"tiktok": "2026-12-12T16:30:00Z", "instagram_reel": "2026-12-12T17:00:00Z", "fallback": "2026-12-14 same times", "gate": "only after the re-render, the -m1 SFX remix and a new pre-posting score >= 8/10"}
+    "slot_utc": {"tiktok": "2026-12-12T16:30:00Z", "instagram_reel": "2026-12-12T17:00:00Z", "fallback": "none: posted 2026-12-12 TT @mishmish548 + IG @mishmishprayer (70 / 132 views); do not repost", "gate": "only after the re-render, the -m1 SFX remix and a new pre-posting score >= 8/10"}
   },
   "_claims": [
     {"text": "هل تسجّلون صلاتكم؟ / يمكنكم مراجعة صلواتكم في التقويم / تسجّلون صلواتكم وتراجعونها في التقويم", "source": "itunes lookup id 6788795610 country=sa lang=ar (live v1.0.4, released 2026-11-04), re-read 10 Dec 2026: prayer logging, calendar and history"},

@@ -1,9 +1,9 @@
 # site-check: `operator/content-cs-ar-r5-invite-newyear`
 
 - Branch: `operator/content-cs-ar-r5-invite-newyear`
-- Commit: `1d83c13232fb85f763a8207a63cbbfbbae8835d2`
-- Run: https://github.com/kokolabs-dev/kokolabs-dev.github.io/actions/runs/49103562777/attempts/1
-- Time (UTC): 2026-12-13T11:25:19Z
+- Commit: `ee1f5e64c07c0d736bcbe5da2a32cd0ff5f3a07e`
+- Run: https://github.com/kokolabs-dev/kokolabs-dev.github.io/actions/runs/49266644629/attempts/1
+- Time (UTC): 2026-12-14T10:36:56Z
 - Job status at summary time: success
 
 ## Pages

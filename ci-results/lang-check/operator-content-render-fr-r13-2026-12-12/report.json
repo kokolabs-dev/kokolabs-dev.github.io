@@ -5,7 +5,7 @@
     "files_checked": 51,
     "files_skipped": 0,
     "files_error": 0,
-    "strings_checked": 420,
+    "strings_checked": 421,
     "requests": 51,
     "blocking": 123,
     "justified": 137,
@@ -329,7 +329,7 @@
       "kind": "storyboard",
       "language": "ar",
       "language_source": "field",
-      "strings": 7,
+      "strings": 8,
       "requests": 1,
       "status": "ok",
       "matches": 10,
@@ -4397,7 +4397,9 @@
       "replacements": [
         "تختارنها",
         "تختارانها",
-        "تختارينها"
+        "تختارينها",
+        "تخت ارونها",
+        "تختا رونها"
       ],
       "severity": "blocking",
       "justification": null
@@ -4675,7 +4677,11 @@
       "message": "وُجد خطأ إملائي محتمل",
       "short_message": "خطأ إملائي",
       "replacements": [
-        "تختارنها"
+        "تختارنها",
+        "تختارانها",
+        "تختارينها",
+        "تخت ارونها",
+        "تختا رونها"
       ],
       "severity": "blocking",
       "justification": null
@@ -4787,7 +4793,8 @@
       "short_message": "خطأ إملائي",
       "replacements": [
         "الباثو",
-        "البانو"
+        "البانو",
+        "يولبا"
       ],
       "severity": "blocking",
       "justification": null
@@ -4858,7 +4865,11 @@
       "message": "وُجد خطأ إملائي محتمل",
       "short_message": "خطأ إملائي",
       "replacements": [
-        "تختارنها"
+        "تختارنها",
+        "تختارانها",
+        "تختارينها",
+        "تخت ارونها",
+        "تختا رونها"
       ],
       "severity": "blocking",
       "justification": null
@@ -8051,8 +8062,8 @@
   "tool": "lang-check",
   "api": "https://api.languagetool.org/v2/check",
   "branch": "operator/content-render-fr-r13-2026-12-12",
-  "commit": "27a452744e08f3572167336ee25e47aad161a29c",
-  "generated_utc": "2026-12-13T15:06:57Z",
+  "commit": "9c9086cc928c734da1c62352073b1cfe434f48a6",
+  "generated_utc": "2026-12-14T00:46:35Z",
   "language_map": {
     "fr": "fr-BE",
     "nl": "nl-BE",

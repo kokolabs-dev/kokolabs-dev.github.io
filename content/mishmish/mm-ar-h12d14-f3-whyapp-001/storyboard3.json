@@ -1,0 +1,71 @@
+{
+  "_commit_14dec": "prop:mm:content-commit-render-ar-h12d14:2026-12-14: the mm:marketing:2026-12-14-h12 draft had 8 slides, but render3 validate() requires exactly 10 for variant 'story' (8 would be INVALID and fail the render-shorts run). Two slides were added (new slide 3 and new slide 5, marked in their notes) using only already-used crops; all other slides, the caption and _tracking are unchanged.",
+  "schema": 3,
+  "kind": "carousel",
+  "variant": "story",
+  "app": "mishmish",
+  "id": "mm-ar-h12d14-f3-whyapp-001",
+  "lang": "ar",
+  "format": "F3 objection carousel, screens only",
+  "arabic_font": "sans",
+  "band": "solid",
+  "notes": "mm:marketing:2026-12-14-h12. Objection-handler carousel (growth-watch w51 tactic 3), TikTok Photo Mode only. Same assets and crops as the PASSED mm-ar-r9-f3-5adhans-002 (14 Dec r6 review), except the soft focus crop [0.39,0.43,0.597,0.60], which is not used. Slide 1 (hook) uses the companion crop: no readable app text besides the caption. Every text <= 8 words. Neutral subscription line only (KNOWN_ISSUES l.45). 10 slides (validate(): story = exactly 10); slides 3 and 5 added at commit time, punctuation kept to the Arabic comma, ؟ and '.' as in 5adhans-002.",
+  "assets": {
+    "app_prayers_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/36/87/82/3687829c-573e-473e-b407-1eaafa1f1d59/MM-baseline-ar-iphone-01-prayer-times.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    },
+    "app_focus_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/79/fe/70/79fe70a7-4f31-0641-1065-d433c7286db4/MM-baseline-ar-iphone-02-focus.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    },
+    "app_companion_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/99/bf/7d99bfa8-bcd9-f3e7-3704-9fe10598ffb7/MM-baseline-ar-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    },
+    "app_adhkar_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7f/6d/f2/7f6df2ef-597f-4522-a370-9e760ab699f9/MM-baseline-ar-iphone-04-adhkar.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    }
+  },
+  "slides": [
+    {"asset": "app_companion_ar", "crop": [0.246, 0.398, 0.766, 0.823], "text": "هل تحتاج تطبيقًا لتصلّي في وقتك؟"},
+    {"asset": "app_focus_ar", "crop": [0.215, 0.432, 0.795, 0.908], "text": "لا. لكن الجوال أعلى صوتًا من الأذان"},
+    {"asset": "app_companion_ar", "crop": [0.246, 0.398, 0.766, 0.823], "text": "مقطع واحد، ثم يفوت الوقت", "notes": "ADDED 14 Dec at commit (10-slide rule). Self-admission beat between the objection answer and the demo; companion crop shows no readable app text."},
+    {"asset": "app_focus_ar", "crop": [0.215, 0.41772, 0.795, 0.89372], "text": "عند الأذان، شاشة هادئة للصلاة"},
+    {"asset": "app_focus_ar", "crop": [0.215, 0.432, 0.795, 0.908], "text": "أصلّي، ثم أسجّل صلاتي بضغطة", "notes": "ADDED 14 Dec at commit (10-slide rule). Truth: the «لقد صلّيت» button is visible on shot 02 (5adhans-002 review) and logging is a listed 1.0.20 feature. No guillemets (not yet proven in carousel renders)."},
+    {"asset": "app_prayers_ar", "crop": [0.444, 0.487, 0.81, 0.787], "text": "وتعرف أيّ صلاة سجّلتها اليوم"},
+    {"asset": "app_adhkar_ar", "crop": [0.356, 0.735, 0.6, 0.935], "text": "وأذكار بعد الصلاة مع عدّاد", "notes": "REVIEW CHECK: in 5adhans-002 the same 5-word text on this crop wrapped to 2 lines and was shortened to «أذكار مع عدّاد» (14 Dec fix). Check the band does not cover the heading «أتممت هذا الذكر»; if it does, use «أذكار مع عدّاد»."},
+    {"asset": "app_companion_ar", "crop": [0.246, 0.398, 0.766, 0.823], "text": "وقطّ صغير يرافق صلواتك"},
+    {"asset": "app_focus_ar", "crop": [0.215, 0.432, 0.795, 0.908], "text": "الصلاة لك، والتطبيق مجرّد تذكير"},
+    {"asset": "app_companion_ar", "crop": [0.246, 0.398, 0.766, 0.823], "text": "ما الذي يؤخّر صلاتك؟ اكتبه في التعليقات", "sub": "مشمش برو اشتراك يتجدد تلقائيًا."}
+  ],
+  "post_caption": "سؤال يتكرّر: هل يحتاج أحد تطبيقًا ليصلّي؟\nلا. لكن الجوال يعرف كيف يأخذ وقتنا.\nمشمش ينبّهك عند الأذان، ويعرض شاشة هادئة، ويحفظ صلواتك وأذكارك.\nوأنت، ما الذي يؤخّر صلاتك؟ اكتبه في التعليقات.\nمشمش على App Store وGoogle Play. مشمش Pro اشتراك يتجدد تلقائيًا.\n#الصلاة #صلاة #مسلم #أذكار #رمضان",
+  "_tracking": {
+    "post_id": "mm-h12d14-whyapp",
+    "strategy_id": "S-mm-ar-F3-objection-handler-comment",
+    "strategy_tags": {
+      "hook": "objection-question",
+      "format": "F3-carousel-8",
+      "language": "ar-msa",
+      "angle": "objection+demo",
+      "cta": "comment-prompt",
+      "media": "app-screens-only"
+    },
+    "ai_media": false,
+    "tiktok_photo": {"account": "@mishmish548", "scheduled_utc": "2026-12-22T10:30:00Z"},
+    "instagram": "not posted (carousels reach 0-8 people on Instagram, content-posted 11 Dec rule 4)",
+    "youtube_shorts": "n/a (photo carousel)",
+    "appstore_tiktok": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=tiktok-mm-h12d14-whyapp&mt=8",
+    "play_tiktok": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dtiktok%26utm_medium%3Dsocial%26utm_campaign%3Dmm-h12d14-whyapp",
+    "slot_rule": "Default Tue 22 Dec 10:30Z TikTok Photo Mode. Backup for any empty Arabic photo slot from 16 Dec. No date-bound claim."
+  }
+}

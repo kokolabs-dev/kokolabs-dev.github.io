@@ -1,0 +1,70 @@
+{
+  "id": "mm-ar-h12d14-f3-whyapp-001",
+  "post_id": "mm-h12d14-whyapp",
+  "app": "mishmish",
+  "lang": "ar",
+  "market": "SA",
+  "strategy": "S-mm-ar-F3-objection-handler-comment",
+  "strategy_tags": {"hook": "objection-question", "format": "F3-carousel-8", "language": "ar-msa", "angle": "objection+demo", "cta": "comment-prompt", "media": "app-screens-only"},
+  "status": "WRITTEN, NOT RENDERED, NOT REVIEWED (14 Dec, mm:marketing:2026-12-14-h12). Do not post or schedule until render3 has produced the 10 slides, the contact-sheet review writes PASS under content/REVIEW-RULE.md (review checks below), ChatGPT scores it >= 8/10 and the real App Store pt replaces MM_PT_PLACEHOLDER. Note: the draft had 8 slides; 2 slides were added at commit time because render3 validate() requires exactly 10 for a story carousel (strategy_tags.format still says F3-carousel-8 because _tracking was kept unchanged).",
+  "kind": "carousel",
+  "slides_dir": "media/mishmish/mm-ar-h12d14-f3-whyapp-001/",
+  "ai_media": false,
+  "ai_media_basis": "all 10 slides are live ar App Store screenshots of MishMish 1.0.20 (01, 02, 03, 04; demo data); no stock, no generated media",
+  "posts": [
+    {"platform": "tiktok_photo", "account": "tiktok:@mishmish548", "scheduled_utc": "2026-12-22T10:30:00Z"}
+  ],
+  "not_posted_on": {"instagram": "carousels reach 0-8 people on Instagram (content-posted 11 Dec, rule 4)", "youtube_shorts": "n/a (photo carousel)"},
+  "fallback_utc": "any empty Arabic photo slot from 16 Dec 2026 (no date-bound claim)",
+  "caption": "سؤال يتكرّر: هل يحتاج أحد تطبيقًا ليصلّي؟\nلا. لكن الجوال يعرف كيف يأخذ وقتنا.\nمشمش ينبّهك عند الأذان، ويعرض شاشة هادئة، ويحفظ صلواتك وأذكارك.\nوأنت، ما الذي يؤخّر صلاتك؟ اكتبه في التعليقات.\nمشمش على App Store وGoogle Play. مشمش Pro اشتراك يتجدد تلقائيًا.",
+  "hashtags": ["#الصلاة", "#صلاة", "#مسلم", "#أذكار", "#رمضان"],
+  "sound": "TikTok Photo Mode needs a sound: a calm library sound without lyrics, picked at posting time.",
+  "truth_check": {
+    "focus": "alert at adhan + calm focus screen: live 1.0.20 description; screenshot 02",
+    "logging": "«ويحفظ صلواتك» / slide 5 «أسجّل صلاتي بضغطة» = prayer logging, a listed feature; «لقد صلّيت» button on screenshot 02",
+    "adhkar": "counter on screenshot 04",
+    "cat": "companion on screenshot 03",
+    "lock": "no blocking claim, so no 'compatible devices' caveat",
+    "pro": "last slide sub «مشمش برو اشتراك يتجدد تلقائيًا.», caption «مشمش Pro اشتراك يتجدد تلقائيًا.»; never free / optional / required",
+    "testimonials": "none"
+  },
+  "review_checks": [
+    "Slide 1 shows no app text besides the caption.",
+    "Slide 2's 7 words fit in at most 2 band lines.",
+    "Slide 7 (adhkar crop): the 5-word text wrapped to 2 lines in 5adhans-002; the band must not cover «أتممت هذا الذكر», else shorten to «أذكار مع عدّاد».",
+    "Slide 10's text plus the sub line fit without clipping.",
+    "Slides 3 and 5 were added at commit time: read them in context of the whole sequence."
+  ],
+  "tracking": {
+    "tiktok": {
+      "ct": "tiktok-mm-h12d14-whyapp",
+      "app_store": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=tiktok-mm-h12d14-whyapp&mt=8",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dtiktok%26utm_medium%3Dsocial%26utm_campaign%3Dmm-h12d14-whyapp"
+    },
+    "note": "Captions can't carry links; attribution via the bio page + post date + this post id. MM_PT_PLACEHOLDER = App Store provider token."
+  },
+  "_tracking": {
+    "post_id": "mm-h12d14-whyapp",
+    "strategy_id": "S-mm-ar-F3-objection-handler-comment",
+    "strategy_tags": {
+      "hook": "objection-question",
+      "format": "F3-carousel-8",
+      "language": "ar-msa",
+      "angle": "objection+demo",
+      "cta": "comment-prompt",
+      "media": "app-screens-only"
+    },
+    "ai_media": false,
+    "tiktok_photo": {"account": "@mishmish548", "scheduled_utc": "2026-12-22T10:30:00Z"},
+    "instagram": "not posted (carousels reach 0-8 people on Instagram, content-posted 11 Dec rule 4)",
+    "youtube_shorts": "n/a (photo carousel)",
+    "appstore_tiktok": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=tiktok-mm-h12d14-whyapp&mt=8",
+    "play_tiktok": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dtiktok%26utm_medium%3Dsocial%26utm_campaign%3Dmm-h12d14-whyapp",
+    "slot_rule": "Default Tue 22 Dec 10:30Z TikTok Photo Mode. Backup for any empty Arabic photo slot from 16 Dec. No date-bound claim."
+  },
+  "decision_rule": {
+    "readout": "48 h after posting; compare with the 43-82 TT carousel floor and 5adhans-002 / vote-001 on dwell (avg watch) and comments",
+    "expand": ">= 3 comments or >= 300 views: make a second objection carousel («أصلّي في المسجد، لماذا أحتاجه؟»)",
+    "stop": "fewer: retire the objection format for MishMish"
+  }
+}

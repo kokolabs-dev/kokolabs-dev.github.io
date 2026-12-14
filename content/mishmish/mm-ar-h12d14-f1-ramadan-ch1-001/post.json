@@ -1,0 +1,83 @@
+{
+  "id": "mm-ar-h12d14-f1-ramadan-ch1-001",
+  "post_id": "mm-h12d14-ramch1",
+  "app": "mishmish",
+  "lang": "ar",
+  "market": "SA",
+  "strategy": "S-mm-ar-F1-series-ramadan-challenge-part1-follow",
+  "strategy_tags": {"hook": "countdown-self-admission", "format": "F1-video-screens-only", "language": "ar-msa", "angle": "story+demo-payoff", "series": "part1+follow-line", "media": "app-screens-only"},
+  "status": "WRITTEN, NOT RENDERED, NOT REVIEWED (14 Dec, mm:marketing:2026-12-14-h12). Do not post or schedule until render3 has produced the MP4, the contact-sheet review writes PASS under content/REVIEW-RULE.md (review checks below), ChatGPT scores it >= 8/10 and the real App Store pt replaces MM_PT_PLACEHOLDER. EXPIRES: never post after 25 Dec 2026 ('about 7 weeks' becomes false).",
+  "kind": "video",
+  "video": "media/mishmish/mm-ar-h12d14-f1-ramadan-ch1-001.mp4",
+  "poster": "media/mishmish/mm-ar-h12d14-f1-ramadan-ch1-001.jpg",
+  "duration_s": 14.6,
+  "ai_media": false,
+  "ai_media_basis": "live ar App Store screenshots of 1.0.20 (03, 01, 02, 04) only; sound Pixabay 'Vocal Mmms' (andrewfai) + SFX",
+  "posts": [
+    {"platform": "tiktok", "account": "tiktok:@mishmish548", "scheduled_utc": "2026-12-22T16:30:00Z"},
+    {"platform": "instagram_reels", "account": "instagram:@mishmishprayer", "scheduled_utc": "2026-12-22T17:00:00Z"}
+  ],
+  "not_posted_on": {"youtube_shorts": "no MishMish channel"},
+  "fallback_utc": "any empty Arabic video slot from 15 to 25 Dec 2026; never after 25 Dec",
+  "valid_until_utc": "2026-12-25T23:59:00Z",
+  "obligation": "The follow line promises a part 2: if this is posted, part 2 must be produced and posted within 3 days.",
+  "caption": "رمضان يقترب، وأريد أن أصل إليه وصلاتي في وقتها.\nهذا الجزء ١ من تحدٍّ صغير: كل صلاة في وقتها حتى رمضان.\nمشمش ينبّهك عند الأذان ويعرض شاشة هادئة، وبعد الصلاة تسجّلها وتكمل أذكارك.\nمن معي؟ اكتب «معك» في التعليقات.\nموعد رمضان المتوقع ٨ فبراير ٢٠٢٧ حسب رؤية الهلال.\nمشمش على App Store وGoogle Play. مشمش Pro اشتراك يتجدد تلقائيًا.",
+  "hashtags": ["#رمضان", "#الصلاة", "#صلاة_في_وقتها", "#تحدي", "#مسلم"],
+  "sound": "Pixabay: Vocal Mmms (andrewfai), from 5.0 s, page https://pixabay.com/music/vocal-vocal-mmms-213611/, licence https://pixabay.com/service/license-summary/",
+  "truth_check": {
+    "focus": "alert at adhan time + calm focus screen: live 1.0.20 description (itunes lookup sa/ar); screenshot 02",
+    "button": "«لقد صلّيت» visible on screenshot 02 (5adhans-002 review, 14 Dec)",
+    "logging": "description; screenshot 01 shows «صلّيت · في وقتها»",
+    "adhkar": "description; screenshot 04",
+    "lock": "end card only, «على الأجهزة المتوافقة» (as in the passed asr-scroll-002)",
+    "date": "Ramadan expected 8 Feb 2027, subject to moon sighting; 'about 7 weeks' only 15-25 Dec",
+    "pro": "end card «مشمش برو اشتراك يتجدد تلقائيًا.», caption «مشمش Pro اشتراك يتجدد تلقائيًا.»; never free / optional / required",
+    "testimonials": "none"
+  },
+  "review_checks": [
+    "The hook cell shows only the caption and no app text (companion crop).",
+    "No ghost caption on the end card (last caption ends at 2.1 of 2.2 s).",
+    "The «الجزء ١» band is not oversized for a 2-word caption.",
+    "Arabic-Indic digits ٧ / ١ / ٢ and the guillemets «» render without fallback boxes."
+  ],
+  "tracking": {
+    "tiktok": {
+      "ct": "tiktok-mm-h12d14-ramch1",
+      "app_store": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=tiktok-mm-h12d14-ramch1&mt=8",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dtiktok%26utm_medium%3Dsocial%26utm_campaign%3Dmm-h12d14-ramch1"
+    },
+    "instagram": {
+      "ct": "instagram-mm-h12d14-ramch1",
+      "app_store": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=instagram-mm-h12d14-ramch1&mt=8",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dmm-h12d14-ramch1"
+    },
+    "note": "TikTok captions are not clickable: links in bio / link sticker. MM_PT_PLACEHOLDER = App Store provider token (coordinator, ASC campaign-link generator)."
+  },
+  "_tracking": {
+    "post_id": "mm-h12d14-ramch1",
+    "strategy_id": "S-mm-ar-F1-series-ramadan-challenge-part1-follow",
+    "strategy_tags": {
+      "hook": "countdown-self-admission",
+      "format": "F1-video-screens-only",
+      "language": "ar-msa",
+      "angle": "story+demo-payoff",
+      "series": "part1+follow-line",
+      "media": "app-screens-only"
+    },
+    "ai_media": false,
+    "tiktok": {"account": "@mishmish548", "scheduled_utc": "2026-12-22T16:30:00Z"},
+    "instagram_reels": {"account": "@mishmishprayer", "scheduled_utc": "2026-12-22T17:00:00Z"},
+    "youtube_shorts": "no MishMish channel",
+    "appstore_tiktok": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=tiktok-mm-h12d14-ramch1&mt=8",
+    "appstore_instagram": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=instagram-mm-h12d14-ramch1&mt=8",
+    "play_tiktok": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dtiktok%26utm_medium%3Dsocial%26utm_campaign%3Dmm-h12d14-ramch1",
+    "play_instagram": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dmm-h12d14-ramch1",
+    "slot_rule": "Default 22 Dec 16:30Z TT / 17:00Z IG. Backup for any empty Arabic video slot 15-25 Dec. Never post after 25 Dec (the '7 weeks' line becomes false). If posted, a part 2 must follow within 3 days (the follow line promises it)."
+  },
+  "decision_rule": {
+    "readout": "48 h after posting",
+    "expand": ">= 300 TT views or >= 1 follow per 100 views: make part 2 and part 3 on the same series frame",
+    "revise": "under 300 views and 0 follows: part 2 still ships once (the promise is kept) with a different hook, then the series stops",
+    "compare": "h00 self-talk piece (23 Dec) and the 5adhans carousel, on follows per 100 views, not only views"
+  }
+}

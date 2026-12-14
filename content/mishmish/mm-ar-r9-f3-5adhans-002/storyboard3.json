@@ -1,4 +1,5 @@
 {
+  "_rerender_14dec": "prop:mm:ar-15-16dec-asr-caption-fix-rerender:2026-12-14: harmless touch (render3 ignores keys starting with _). It changes the storyboard sha256, so the next render-shorts run on operator/content-render-fr-r13-2026-12-12 re-renders this piece on the integrate commit. Content is unchanged.",
   "schema": 3,
   "kind": "carousel",
   "variant": "story",

@@ -5,7 +5,7 @@
     "files_checked": 53,
     "files_skipped": 0,
     "files_error": 0,
-    "strings_checked": 443,
+    "strings_checked": 440,
     "requests": 53,
     "blocking": 123,
     "justified": 149,
@@ -569,7 +569,7 @@
       "kind": "storyboard",
       "language": "fr-BE",
       "language_source": "field",
-      "strings": 11,
+      "strings": 10,
       "requests": 1,
       "status": "ok",
       "matches": 6,
@@ -581,7 +581,7 @@
       "kind": "storyboard",
       "language": "fr-BE",
       "language_source": "field",
-      "strings": 11,
+      "strings": 9,
       "requests": 1,
       "status": "ok",
       "matches": 8,
@@ -4422,7 +4422,9 @@
       "message": "وُجد خطأ إملائي محتمل",
       "short_message": "خطأ إملائي",
       "replacements": [
-        "تختارنها"
+        "تختارنها",
+        "تختارانها",
+        "تختارينها"
       ],
       "severity": "blocking",
       "justification": null
@@ -4533,7 +4535,9 @@
       "message": "وُجد خطأ إملائي محتمل",
       "short_message": "خطأ إملائي",
       "replacements": [
-        "الباثو"
+        "الباثو",
+        "البانو",
+        "يولبا"
       ],
       "severity": "blocking",
       "justification": null
@@ -4651,7 +4655,8 @@
       "short_message": "خطأ إملائي",
       "replacements": [
         "الباثو",
-        "البانو"
+        "البانو",
+        "يولبا"
       ],
       "severity": "blocking",
       "justification": null
@@ -4697,7 +4702,9 @@
       "message": "وُجد خطأ إملائي محتمل",
       "short_message": "خطأ إملائي",
       "replacements": [
-        "تختارنها"
+        "تختارنها",
+        "تختارانها",
+        "تختارينها"
       ],
       "severity": "blocking",
       "justification": null
@@ -4808,7 +4815,9 @@
       "message": "وُجد خطأ إملائي محتمل",
       "short_message": "خطأ إملائي",
       "replacements": [
-        "الباثو"
+        "الباثو",
+        "البانو",
+        "يولبا"
       ],
       "severity": "blocking",
       "justification": null
@@ -4879,7 +4888,11 @@
       "message": "وُجد خطأ إملائي محتمل",
       "short_message": "خطأ إملائي",
       "replacements": [
-        "تختارنها"
+        "تختارنها",
+        "تختارانها",
+        "تختارينها",
+        "تخت ارونها",
+        "تختا رونها"
       ],
       "severity": "blocking",
       "justification": null
@@ -4990,7 +5003,9 @@
       "message": "وُجد خطأ إملائي محتمل",
       "short_message": "خطأ إملائي",
       "replacements": [
-        "الباثو"
+        "الباثو",
+        "البانو",
+        "يولبا"
       ],
       "severity": "blocking",
       "justification": null
@@ -7475,11 +7490,11 @@
     },
     {
       "file": "content/mishmish/mm-fr-r16-f1-calme-priere-001/storyboard3.json",
-      "where": "shots[1].captions[1].text",
+      "where": "shots[1].captions[0].text",
       "language": "fr-BE",
-      "text": "de chaque\nadhan",
+      "text": "Tes applis en\npause à l’adhan",
       "match": "adhan",
-      "offset": 10,
+      "offset": 24,
       "length": 5,
       "rule_id": "FR_SPELLING_RULE",
       "rule_description": "Faute de frappe possible",
@@ -7617,9 +7632,9 @@
       "file": "content/mishmish/mm-fr-r16-f1-hiver-asr-002/storyboard3.json",
       "where": "shots[0].captions[1].text",
       "language": "fr-BE",
-      "text": "Un coup d’œil :\ndéjà Maghrib",
+      "text": "Un coup d’œil,\net déjà Maghrib",
       "match": "Maghrib",
-      "offset": 21,
+      "offset": 23,
       "length": 7,
       "rule_id": "FR_SPELLING_RULE",
       "rule_description": "Faute de frappe possible",
@@ -7636,11 +7651,11 @@
     },
     {
       "file": "content/mishmish/mm-fr-r16-f1-hiver-asr-002/storyboard3.json",
-      "where": "shots[2].captions[1].text",
+      "where": "shots[1].captions[0].text",
       "language": "fr-BE",
-      "text": "de chaque\nadhan",
+      "text": "À l’adhan, tes\napplis en pause",
       "match": "adhan",
-      "offset": 10,
+      "offset": 4,
       "length": 5,
       "rule_id": "FR_SPELLING_RULE",
       "rule_description": "Faute de frappe possible",
@@ -7658,21 +7673,21 @@
     },
     {
       "file": "content/mishmish/mm-fr-r16-f1-hiver-asr-002/storyboard3.json",
-      "where": "shots[3].captions[1].text",
+      "where": "shots[2].captions[0].text",
       "language": "fr-BE",
-      "text": "même les\njours courts",
-      "match": "jours courts",
-      "offset": 9,
-      "length": 12,
-      "rule_id": "PLACE_ADJ",
-      "rule_description": "place adj",
-      "category_id": "CAT_TOURS_CRITIQUES",
-      "category_name": "Tours critiqués divers (barbarismes, impropriétés, solécismes, etc.)",
+      "text": "Tu pries, puis\n« J’ai prié »",
+      "match": "»",
+      "offset": 27,
+      "length": 1,
+      "rule_id": "POINT",
+      "rule_description": "point",
+      "category_id": "PONCTUATION_POINT",
+      "category_name": "Punctuation point",
       "issue_type": "uncategorized",
-      "message": "Cet adjectif précède généralement le nom.",
+      "message": "Un point est requis pour indiquer la fin de cette phrase.",
       "short_message": "",
       "replacements": [
-        "courts jours"
+        "»."
       ],
       "severity": "style",
       "justification": null
@@ -8392,8 +8407,8 @@
   "tool": "lang-check",
   "api": "https://api.languagetool.org/v2/check",
   "branch": "operator/content-render-fr-r16-2026-12-14",
-  "commit": "0f9cba6aa7fe4d4470644c5de9e996294bec6882",
-  "generated_utc": "2026-12-14T13:01:31Z",
+  "commit": "d5aeaa503e39acc27004ab56a9b90d9cdb9c7db8",
+  "generated_utc": "2026-12-14T17:33:28Z",
   "language_map": {
     "fr": "fr-BE",
     "nl": "nl-BE",

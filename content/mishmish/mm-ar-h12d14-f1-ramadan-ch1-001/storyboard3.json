@@ -1,0 +1,137 @@
+{
+  "schema": 3,
+  "kind": "video",
+  "app": "mishmish",
+  "id": "mm-ar-h12d14-f1-ramadan-ch1-001",
+  "lang": "ar",
+  "format": "F1 series part 1, screens only",
+  "arabic_font": "sans",
+  "band": "solid",
+  "notes": "mm:marketing:2026-12-14-h12. Screens only: live 1.0.20 ar App Store screenshots (same mzstatic URLs and crops as mm-ar-r9-f1-asr-scroll-002 and mm-ar-r9-f3-5adhans-002, both PASS on 14 Dec). Deliberately avoids the soft focus crop [0.39,0.43,0.597,0.60] (failed as ~4x upscale in review-render-fr-r15-and-ar-d1214-sheets) and screenshot 06 (demo date/streak). Hook shot uses the companion crop, which shows no readable app text. No 'pop' key (pop:words cut the d1214 hook). Last caption ends 0.1 s before the shot ends so the blurred end card has no ghost caption (asr-scroll-002 r7 fix). Every caption <= 8 words. Ramadan line says 'about 7 weeks': true only when posted 15-25 Dec 2026 (expected 1 Ramadan = 8 Feb 2027).",
+  "assets": {
+    "app_companion_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/99/bf/7d99bfa8-bcd9-f3e7-3704-9fe10598ffb7/MM-baseline-ar-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    },
+    "app_prayers_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/36/87/82/3687829c-573e-473e-b407-1eaafa1f1d59/MM-baseline-ar-iphone-01-prayer-times.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    },
+    "app_focus_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/79/fe/70/79fe70a7-4f31-0641-1065-d433c7286db4/MM-baseline-ar-iphone-02-focus.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    },
+    "app_adhkar_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7f/6d/f2/7f6df2ef-597f-4522-a370-9e760ab699f9/MM-baseline-ar-iphone-04-adhkar.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    }
+  },
+  "shots": [
+    {
+      "asset": "app_companion_ar",
+      "crop": [0.246, 0.398, 0.766, 0.823],
+      "duration": 2.6,
+      "push_in": 0,
+      "caption_style": "band",
+      "captions": [
+        {"text": "رمضان بعد ٧ أسابيع تقريبًا", "at": 0.0, "until": 1.3},
+        {"text": "وأنا ما زلت أؤخّر صلاتي", "at": 1.3, "until": 2.6}
+      ]
+    },
+    {
+      "asset": "app_prayers_ar",
+      "crop": [0.444, 0.487, 0.81, 0.787],
+      "duration": 2.4,
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        {"text": "تحدٍّ حتى رمضان: كل صلاة في وقتها", "at": 0.0, "until": 1.5},
+        {"text": "الجزء ١", "at": 1.5, "until": 2.4}
+      ]
+    },
+    {
+      "asset": "app_focus_ar",
+      "crop": [0.215, 0.432, 0.795, 0.908],
+      "duration": 3.0,
+      "push_in": 0.04,
+      "caption_style": "band",
+      "captions": [
+        {"text": "عند الأذان، شاشة هادئة", "at": 0.0, "until": 1.5},
+        {"text": "أصلّي، ثم أضغط «لقد صلّيت»", "at": 1.5, "until": 3.0}
+      ]
+    },
+    {
+      "asset": "app_adhkar_ar",
+      "crop": [0.356, 0.735, 0.6, 0.935],
+      "duration": 2.0,
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        {"text": "وبعدها أذكار مع عدّاد", "at": 0.0, "until": 2.0}
+      ]
+    },
+    {
+      "asset": "app_companion_ar",
+      "crop": [0.246, 0.398, 0.766, 0.823],
+      "duration": 2.2,
+      "push_in": 0.04,
+      "caption_style": "band",
+      "captions": [
+        {"text": "تابعني لترى الجزء ٢", "at": 0.0, "until": 2.1}
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "مشمش",
+    "store_line": "مشمش برو اشتراك يتجدد تلقائيًا.\nآب ستور وجوجل بلاي",
+    "url_line": "قفل التطبيقات على الأجهزة المتوافقة",
+    "duration": 2.4
+  },
+  "sound": {
+    "source": "pixabay",
+    "url": "https://cdn.pixabay.com/download/audio/2024/05/31/audio_dfcc64f061.mp3?filename=andrewfai-vocal-mmms-213611.mp3",
+    "page_url": "https://pixabay.com/music/vocal-vocal-mmms-213611/",
+    "licence_url": "https://pixabay.com/service/license-summary/",
+    "title": "Vocal Mmms",
+    "author": "andrewfai",
+    "start": 5.0
+  },
+  "_sfx_cues": [
+    {"t": 0.0, "sfx": "soft notification ping"},
+    {"t": 2.6, "sfx": "whoosh"},
+    {"t": 5.0, "sfx": "soft chime (adhan alert feel)"},
+    {"t": 6.5, "sfx": "UI tap"},
+    {"t": 8.0, "sfx": "counter click"},
+    {"t": 10.0, "sfx": "cat meow"}
+  ],
+  "post_caption": "رمضان يقترب، وأريد أن أصل إليه وصلاتي في وقتها.\nهذا الجزء ١ من تحدٍّ صغير: كل صلاة في وقتها حتى رمضان.\nمشمش ينبّهك عند الأذان ويعرض شاشة هادئة، وبعد الصلاة تسجّلها وتكمل أذكارك.\nمن معي؟ اكتب «معك» في التعليقات.\nموعد رمضان المتوقع ٨ فبراير ٢٠٢٧ حسب رؤية الهلال.\nمشمش على App Store وGoogle Play. مشمش Pro اشتراك يتجدد تلقائيًا.\n#رمضان #الصلاة #صلاة_في_وقتها #تحدي #مسلم",
+  "_tracking": {
+    "post_id": "mm-h12d14-ramch1",
+    "strategy_id": "S-mm-ar-F1-series-ramadan-challenge-part1-follow",
+    "strategy_tags": {
+      "hook": "countdown-self-admission",
+      "format": "F1-video-screens-only",
+      "language": "ar-msa",
+      "angle": "story+demo-payoff",
+      "series": "part1+follow-line",
+      "media": "app-screens-only"
+    },
+    "ai_media": false,
+    "tiktok": {"account": "@mishmish548", "scheduled_utc": "2026-12-22T16:30:00Z"},
+    "instagram_reels": {"account": "@mishmishprayer", "scheduled_utc": "2026-12-22T17:00:00Z"},
+    "youtube_shorts": "no MishMish channel",
+    "appstore_tiktok": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=tiktok-mm-h12d14-ramch1&mt=8",
+    "appstore_instagram": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=instagram-mm-h12d14-ramch1&mt=8",
+    "play_tiktok": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dtiktok%26utm_medium%3Dsocial%26utm_campaign%3Dmm-h12d14-ramch1",
+    "play_instagram": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dmm-h12d14-ramch1",
+    "slot_rule": "Default 22 Dec 16:30Z TT / 17:00Z IG. Backup for any empty Arabic video slot 15-25 Dec. Never post after 25 Dec (the '7 weeks' line becomes false). If posted, a part 2 must follow within 3 days (the follow line promises it)."
+  }
+}

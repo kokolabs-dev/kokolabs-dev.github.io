@@ -1,9 +1,9 @@
 # site-check: `operator/content-render-cs-ny27-event-2026-12-13`
 
 - Branch: `operator/content-render-cs-ny27-event-2026-12-13`
-- Commit: `d6b6ca063c538fc8757dadebeb60771c5a3fa90e`
-- Run: https://github.com/kokolabs-dev/kokolabs-dev.github.io/actions/runs/49178490635/attempts/1
-- Time (UTC): 2026-12-13T23:25:09Z
+- Commit: `f19efcb9515250e7fa9f321deab8b43bad9c39ee`
+- Run: https://github.com/kokolabs-dev/kokolabs-dev.github.io/actions/runs/49187035621/attempts/1
+- Time (UTC): 2026-12-14T00:45:45Z
 - Job status at summary time: success
 
 ## Pages

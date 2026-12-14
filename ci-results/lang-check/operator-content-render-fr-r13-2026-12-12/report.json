@@ -8062,8 +8062,8 @@
   "tool": "lang-check",
   "api": "https://api.languagetool.org/v2/check",
   "branch": "operator/content-render-fr-r13-2026-12-12",
-  "commit": "002cb06f90fa30f35ec3b0402208a5c562ac8b79",
-  "generated_utc": "2026-12-14T04:37:25Z",
+  "commit": "7a749835fcf87cfc349d0ef08a8147d7c0335a03",
+  "generated_utc": "2026-12-14T05:40:04Z",
   "language_map": {
     "fr": "fr-BE",
     "nl": "nl-BE",

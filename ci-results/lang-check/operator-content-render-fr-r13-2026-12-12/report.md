@@ -1,8 +1,8 @@
 # lang-check: `operator/content-render-fr-r13-2026-12-12`
 
 - Result: **FAIL (red): spelling/grammar matches to fix or justify**
-- Commit: `002cb06f90fa30f35ec3b0402208a5c562ac8b79`
-- Time (UTC): 2026-12-14T04:37:25Z
+- Commit: `7a749835fcf87cfc349d0ef08a8147d7c0335a03`
+- Time (UTC): 2026-12-14T05:40:04Z
 - Checker: LanguageTool public API (https://api.languagetool.org/v2/check), https://languagetool.org
 - Files: 51 found, 51 checked, 0 skipped (no language), 0 error; 421 strings in 51 requests
 - Matches: **123 blocking**, 137 justified, 63 style (never red)

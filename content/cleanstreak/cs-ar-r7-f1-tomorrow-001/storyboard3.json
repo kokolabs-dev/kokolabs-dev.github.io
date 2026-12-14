@@ -1,0 +1,145 @@
+{
+  "schema": 3,
+  "kind": "video",
+  "app": "cleanstreak",
+  "id": "cs-ar-r7-f1-tomorrow-001",
+  "lang": "ar-SA",
+  "format": "F1",
+  "arabic_font": "sans",
+  "notes": "Written by cs:marketing:2026-12-14-h12 (14 Dec 2026). F1 struggle moment: the 'from tomorrow I quit' habit, typed by the viewer's own hand in second 1. Copied the schema, stock asset, app-screen URLs and crops from cs-ar-r4-f4-askdays-001 (the stock asset and both crops were already used in earlier renders). Every caption line is 17 characters or fewer, and band captions are 1 short line plus the demo label, so nothing wraps to 3 lines (the r4 wrap failure). No ellipsis, arrows or Latin inside the Arabic captions. Not rendered and not reviewed. Committed 14 Dec by prop:cs:content-r7-commit-render:2026-12-14 with no change to any key or on-screen text (static check against render3.py validate()/fit()/pick() in that task's RESULT.md). The last shot uses hand_typing 7.0-8.8 s, a window no earlier PASS piece rendered (clip is 9.44 s long): check it on the contact sheet.",
+  "_pinned_comment": "وش اللي يخليك تأجّل؟ نقرأ كل تعليق.",
+  "post_caption": "إعلان | «من بكرة بوقف» كم مرة قلتها؟ بكرة ما يجي، اليوم موجود. CleanStreak يعدّ أيامك من أول يوم توقف فيه. وش اللي يخليك تأجّل؟ اكتبه بالتعليقات. التطبيق يتطلّب اشتراكًا، وليس علاجًا طبيًا.\n#ترك_التدخين #الإقلاع_عن_التدخين #بدون_دخان #السعودية",
+  "_strategy": {
+    "id": "cs-s31",
+    "hook_type": "procrastination line the viewer says to himself («من بكرة بوقف»), typed by hand in second 1",
+    "trigger": "self-talk / procrastination (not a place or time of day)",
+    "format": "F1 video: hand-typing stock opener, real app screens, comment prompt, end card",
+    "language": "ar-SA (Gulf, plain)",
+    "mode": "demo",
+    "compare_with": [
+      "cs-s21 cs-ar-r3-026-m2 «عندك سيجارة؟» (same hand-typing opener, struggle moment at 2 am, 14 Dec)",
+      "cs-s29 cs-ar-r6-f1-day3-001 (timeline question, 27 Dec)",
+      "cs-s26 cs-ar-r4-f4-askdays-001 (comment question as the hook, 22 Dec)"
+    ]
+  },
+  "_review_focus": [
+    "Hook cell (0.3 s): hook text and hands only; no face, no phone logo, no readable Latin chat text (as checked on 026 and askdays).",
+    "Every caption cell: at most 2 lines. A 3rd line from wrapping is a FAIL (r4 rule 2).",
+    "Counter shot: the band does not cover the ring digits; no UI label sliced by the band.",
+    "Milestones shot: no milestone row cut by the band edges.",
+    "End card: «يتطلّب اشتراكًا على آب ستور» and «ليس علاجًا طبيًا».",
+    "Shot 5 (hand_typing 7.0-8.8 s, not rendered in any earlier piece): no face, logo or readable Latin chat text."
+  ],
+  "_sound_m1": {
+    "source": "pixabay",
+    "licence_url": "https://pixabay.com/service/license-summary/",
+    "notes": "Coordinator remix: a calm licensed Pixabay bed, different from the beds on 026-m2, askdays and day3, at about -14 LUFS. Record the track page in the handoff."
+  },
+  "_tracking": {
+    "tiktok": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-ar-r7-tomorrow&mt=8",
+    "instagram": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=ig-cs-ar-r7-tomorrow&mt=8"
+  },
+  "assets": {
+    "hand_typing": {
+      "type": "video",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2017/06/02/9490-220088148_large.mp4",
+      "page_url": "https://pixabay.com/videos/smartphone-mobile-phone-hand-finger-9490/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "title": "Hands typing a message on a smartphone",
+      "author": "chayka1270"
+    },
+    "counter": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/ab/95/8dab9504-1169-fe51-2893-7a893eee8051/2026-11-16-ar-SA-01-progress.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "title": "CleanStreak ar-SA App Store screenshot 01 (progress counter, demo data)",
+      "author": "CleanStreak"
+    },
+    "milestones": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/d3/dc/6bd3dcfb-8978-eab8-b1be-5fc243b44ab9/2026-11-16-ar-SA-03-milestones.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "title": "CleanStreak ar-SA App Store screenshot 03 (milestones, demo data)",
+      "author": "CleanStreak"
+    }
+  },
+  "shots": [
+    {
+      "asset": "hand_typing",
+      "start": 1.0,
+      "duration": 2.2,
+      "push_in": 0.06,
+      "caption_style": "outline",
+      "captions": [
+        { "text": "من بكرة بوقف\nوكل يوم تقولها؟", "at": 0.0, "until": 2.2 }
+      ]
+    },
+    {
+      "asset": "hand_typing",
+      "start": 5.0,
+      "duration": 1.6,
+      "push_in": 0.04,
+      "caption_style": "outline",
+      "captions": [
+        { "text": "بكرة ما يجي", "at": 0.0, "until": 1.6, "pop": "words" }
+      ]
+    },
+    {
+      "asset": "counter",
+      "duration": 2.4,
+      "crop": [0.035, 0.131, 0.965, 0.892],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        { "text": "خلّه يبدأ اليوم\nبيانات تجريبية", "at": 0.0, "until": 2.4 }
+      ]
+    },
+    {
+      "asset": "milestones",
+      "duration": 1.8,
+      "crop": [0.036, 0.128, 0.964, 0.8875],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        { "text": "كل يوم ينحسب\nبيانات تجريبية", "at": 0.0, "until": 1.8 }
+      ]
+    },
+    {
+      "asset": "hand_typing",
+      "start": 7.0,
+      "duration": 1.8,
+      "push_in": 0.04,
+      "caption_style": "outline",
+      "captions": [
+        { "text": "وش اللي يأجّلك؟\nاكتبه بالتعليقات", "at": 0.0, "until": 1.8 }
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "CleanStreak",
+    "store_line": "يتطلّب اشتراكًا على آب ستور",
+    "url_line": "ليس علاجًا طبيًا",
+    "duration": 2.2
+  },
+  "sound": {
+    "source": "wikimedia-cc0",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/John_Bartmann_-_bee-hive-pad-master_%28audio%29.ogg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:John_Bartmann_-_bee-hive-pad-master_(audio).ogg",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "title": "bee-hive-pad-master (100 Ambient Atmospheric Soundtracks, Straylight Drones Collection)",
+    "author": "John Bartmann",
+    "start": 45.0,
+    "notes": "Render placeholder only (45.0-57.0 s). Publish the coordinator's -m1 Pixabay remix."
+  },
+  "_claims": {
+    "من بكرة بوقف / بكرة ما يجي": "relatable self-talk; no product or health claim",
+    "خلّه يبدأ اليوم (counter)": "live description: tracks time since quitting (screenshot 01, demo data)",
+    "كل يوم ينحسب (milestones)": "live description: milestones (screenshot 03, demo data)",
+    "وش اللي يأجّلك؟": "question to the viewer; the coordinator reads replies at the 24 h check (brand voice, no medical advice)",
+    "end card": "subscription required for new users (live listing, 3.0.8); not medical treatment"
+  }
+}

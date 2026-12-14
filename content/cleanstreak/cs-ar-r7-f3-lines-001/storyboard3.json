@@ -1,0 +1,80 @@
+{
+  "schema": 3,
+  "kind": "carousel",
+  "variant": "story",
+  "app": "cleanstreak",
+  "id": "cs-ar-r7-f3-lines-001",
+  "lang": "ar-SA",
+  "format": "F3",
+  "arabic_font": "sans",
+  "notes": "Written by cs:marketing:2026-12-14-h12 (14 Dec 2026). F3 TikTok photo carousel, 10 slides: things people say to you when you quit smoking (social pressure, the viewer's own moment), then real app screens and a comment prompt. The stock asset, app-screen URLs and crops come from cs-ar-r4-f4-askdays-001. Every text line is 17 characters or fewer. Latin (CleanStreak) sits on its own line. No ×, =, arrows, ellipsis or quote marks on screen. Not rendered and not reviewed. Committed 14 Dec by prop:cs:content-r7-commit-render:2026-12-14, keys aligned with cs-ar-r6-f3-time-001: kind \"stills\" -> \"carousel\" (render3 accepts only video/carousel), added \"variant\": \"story\" (required, 10 slides), added an explicit caption_style on every slide (outline on hand_typing, band on app screens: the same values render3 picks by default, written out as in r6). No text or sub changed. Hand-typing frames 0.5, 4.5, 7.5 and 8.5 s lie outside every earlier rendered window of this clip (026: 1.0-3.6 and 5.0-6.8 s; askdays/day3: 1.0-3.2 and 5.0-6.6 s; time-001: 2.0 and 5.5 s): check those four slides closely on the contact sheet.",
+  "post_caption": "إعلان | أول ما توقف الدخان، الكل صار عنده رأي. «بس وحدة ما تضر»، «أعطيك أسبوع وترجع»… وش أكثر جملة سمعتها؟ اكتبها بالتعليقات. CleanStreak يعدّ أيامك بدون دخان، يتطلّب اشتراكًا، وليس علاجًا طبيًا.\n#ترك_التدخين #الإقلاع_عن_التدخين #بدون_دخان #السعودية",
+  "_strategy": {
+    "id": "cs-s32",
+    "hook_type": "list of lines other people say to you (social pressure), the viewer's own moment",
+    "trigger": "social / friends and family",
+    "format": "F3 TikTok photo carousel, 10 slides, story then demo",
+    "language": "ar-SA (Gulf, plain)",
+    "mode": "story + demo",
+    "compare_with": [
+      "cs-s12 cs-ar-r3-stills-017 «٢٠ ريال باليوم» (number carousel, only follow so far)",
+      "S-cs-ar-F3-number-carousel a-d (17-20 Dec 10:30Z)",
+      "cs-s30 cs-ar-r6-f3-time-001 (time-number carousel, 28 Dec)"
+    ]
+  },
+  "_review_focus": [
+    "Slides 1-7 and 9 (hand-typing frames): no face, no phone logo, no readable Latin chat text; text block centred and not on the phone screen.",
+    "Every slide: headline at most 2 lines and sub at most 2 lines after wrapping.",
+    "Slides 8 and 10: the band does not cover the counter ring digits or cut a milestone row; the demo-data label is visible.",
+    "Slide 10 names the subscription («يتطلّب اشتراكًا») and its sub wraps to 2 lines at most."
+  ],
+  "_tracking": {
+    "tiktok": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-ar-r7-lines&mt=8"
+  },
+  "assets": {
+    "hand_typing": {
+      "type": "video",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2017/06/02/9490-220088148_large.mp4",
+      "page_url": "https://pixabay.com/videos/smartphone-mobile-phone-hand-finger-9490/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
+      "title": "Hands typing a message on a smartphone",
+      "author": "chayka1270"
+    },
+    "counter": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/ab/95/8dab9504-1169-fe51-2893-7a893eee8051/2026-11-16-ar-SA-01-progress.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "title": "CleanStreak ar-SA App Store screenshot 01 (progress counter, demo data)",
+      "author": "CleanStreak"
+    },
+    "milestones": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/d3/dc/6bd3dcfb-8978-eab8-b1be-5fc243b44ab9/2026-11-16-ar-SA-03-milestones.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "title": "CleanStreak ar-SA App Store screenshot 03 (milestones, demo data)",
+      "author": "CleanStreak"
+    }
+  },
+  "slides": [
+    { "asset": "hand_typing", "at": 0.5, "caption_style": "outline", "text": "جمل تسمعها\nلما توقف الدخان", "sub": "تعرف كم وحدة منها؟" },
+    { "asset": "hand_typing", "at": 1.5, "caption_style": "outline", "text": "بس وحدة ما تضر", "sub": "أول جملة تسمعها" },
+    { "asset": "hand_typing", "at": 3.0, "caption_style": "outline", "text": "وش فيك معصّب؟", "sub": "أول أسبوع" },
+    { "asset": "hand_typing", "at": 4.5, "caption_style": "outline", "text": "أعطيك أسبوع وترجع", "sub": "من أقرب ناس لك" },
+    { "asset": "hand_typing", "at": 6.0, "caption_style": "outline", "text": "أنت؟ وقفت؟", "sub": "وبنظرة شك" },
+    { "asset": "hand_typing", "at": 7.5, "caption_style": "outline", "text": "تعال معنا بس", "sub": "ولا تدخن، عادي" },
+    { "asset": "hand_typing", "at": 2.2, "caption_style": "outline", "text": "ما تحتاج ترد", "sub": "خلّ أيامك تتكلم" },
+    { "asset": "milestones", "crop": [0.036, 0.128, 0.964, 0.8875], "caption_style": "band", "text": "يوم بعد يوم", "sub": "بيانات تجريبية" },
+    { "asset": "hand_typing", "at": 8.5, "caption_style": "outline", "text": "وش أكثر جملة\nسمعتها؟", "sub": "اكتبها بالتعليقات" },
+    { "asset": "counter", "crop": [0.035, 0.131, 0.965, 0.892], "caption_style": "band", "text": "CleanStreak\nيعدّ أيامك", "sub": "بيانات تجريبية، يتطلّب اشتراكًا" }
+  ],
+  "_claims": {
+    "slides 1-7, 9": "quoted social lines and a question to the viewer; no product or health claim. «وش فيك معصّب؟» quotes what others say; it does not claim that quitting causes irritability.",
+    "يوم بعد يوم (milestones)": "live description: milestones (screenshot 03, demo data)",
+    "يعدّ أيامك (counter)": "live description: tracks time since quitting (screenshot 01, demo data)",
+    "slide 10 sub": "subscription required for new users (live listing, 3.0.8)"
+  }
+}

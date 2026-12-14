@@ -1,0 +1,44 @@
+{
+  "id": "cs-ar-r7-f3-lines-001",
+  "strategy_tag": "cs-s32",
+  "strategy_tags": {"hook": "lines other people say to you when you quit (social pressure)", "trigger": "social / friends and family", "format": "F3 10-slide story carousel, TikTok photo mode", "language": "ar-SA (Gulf, plain)", "mode": "story + demo", "cta": "comment: which line have you heard most?"},
+  "ai_media": false,
+  "status": "WRITTEN, NOT YET RENDERED (cs:marketing:2026-12-14-h12; committed with aligned keys by prop:cs:content-r7-commit-render:2026-12-14). Do not post until the contact sheet passes review on all 10 slides and ChatGPT scores >= 8/10.",
+  "slot": {
+    "proposed_by": "cs:marketing:2026-12-14-h12",
+    "status": "PROPOSAL: no CleanStreak post.json on the base holds 21 Dec 10:30Z (money2027 holds 21 Dec 18:00Z). The number carousels a-d (17-20 Dec 10:30Z) are not in the base repo: check Zernio before queuing.",
+    "backup_use": "If a number carousel (a-d) fails review, this one may take its 10:30Z slot on 17-20 Dec once it has passed."
+  },
+  "posts": [
+    {
+      "channel": "tiktok_photo",
+      "account": "@cleanstreak8",
+      "scheduled_for": "2026-12-21T10:30:00Z",
+      "local_time": "Mon 21 Dec 13:30 Riyadh / 11:30 Brussels",
+      "music": "same handling as stills-017 / time-001: add a calm instrumental bed from the TikTok commercial library at posting (photo mode has no rendered sound)",
+      "tracking_link": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-ar-r7-lines&mt=8",
+      "disclosure": "TikTok commercial content on"
+    }
+  ],
+  "instagram": "not posted: IG carousels reach 0-8 people (11 Dec rule)",
+  "youtube_shorts": "skip: no CleanStreak channel, and Shorts takes no photo carousels",
+  "caption": "إعلان | أول ما توقف الدخان، الكل صار عنده رأي. «بس وحدة ما تضر»، «أعطيك أسبوع وترجع»… وش أكثر جملة سمعتها؟ اكتبها بالتعليقات. CleanStreak يعدّ أيامك بدون دخان، يتطلّب اشتراكًا، وليس علاجًا طبيًا.",
+  "hashtags": ["#ترك_التدخين", "#الإقلاع_عن_التدخين", "#بدون_دخان", "#السعودية"],
+  "pinned_comment": "وش أكثر جملة سمعتها؟ نقرأها كلها.",
+  "follow_through": "Reply to the first comments within 24 h in the brand voice (short, plain, no medical advice). Never invent a testimonial. Lines quoted from commenters may only be reused credited as «من تعليقاتكم», never by name.",
+  "tracking_note": "pt provider token missing: never post the literal <PT_TOKEN>; replace it or drop the pt parameter.",
+  "readout": "TikTok at 48 h (23 Dec 10:30Z) and 7 days (28 Dec): views, avg dwell, completion, follows, comments. Compare in the 27/28 Dec strategy readout against number carousels a-d and cs-s30 (social vs numbers).",
+  "decision_rules": [
+    "Success: dwell >= 4 s AND (>= 1 follow per 100 views OR >= 3 comments quoting a line) -> part 2 («الجزء ٢») built from the lines commenters wrote.",
+    "Under 300 views at 48 h: no repost; replace the first slide (e.g. a single line as the hook).",
+    "Social vs numbers: keep whichever family wins on follows per 100 views at the 27/28 Dec readout."
+  ],
+  "gates_before_posting": [
+    "render3 renders it (status rendered, not invalid)",
+    "contact sheet PASS on all 10 slides (REVIEW-RULE.md): hand-typing slides 1-7 and 9 show no face, logo or readable Latin chat text (frames 0.5, 4.5, 7.5, 8.5 s were never rendered before); headline and sub at most 2 lines each; slide 8 band cuts no milestone row; slide 10 band leaves the counter digits visible and shows the demo-data + subscription sub",
+    "ChatGPT pre-posting score >= 8/10 (cs:marketing:2026-12-14-h12 CHATGPT_REQUEST.md Q3-Q4)",
+    "<PT_TOKEN> replaced or pt removed",
+    "AI flag false",
+    "caption has no free/مجان (checked 14 Dec against render3.py FORBIDDEN)"
+  ]
+}

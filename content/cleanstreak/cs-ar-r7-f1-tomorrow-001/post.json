@@ -1,0 +1,53 @@
+{
+  "id": "cs-ar-r7-f1-tomorrow-001",
+  "publish_variant": "cs-ar-r7-f1-tomorrow-001-m1",
+  "strategy_tag": "cs-s31",
+  "strategy_tags": {"hook": "procrastination self-talk («من بكرة بوقف»), typed by hand in second 1", "trigger": "self-talk / procrastination", "format": "F1 video", "language": "ar-SA (Gulf, plain)", "mode": "demo", "cta": "comment question"},
+  "ai_media": false,
+  "status": "WRITTEN, NOT YET RENDERED (cs:marketing:2026-12-14-h12; committed by prop:cs:content-r7-commit-render:2026-12-14). Do not post until the contact sheet passes review on every cell, the -m1 sound remix exists and ChatGPT scores >= 8/10.",
+  "slot": {
+    "proposed_by": "cs:marketing:2026-12-14-h12",
+    "status": "PROPOSAL: no CleanStreak post.json on the base holds 29 Dec. Check Zernio before queuing.",
+    "backup_use": "If it passes review sooner, it may take any empty CleanStreak Arabic 18:00Z / 18:30Z slot from 16 to 28 Dec."
+  },
+  "posts": [
+    {
+      "channel": "tiktok",
+      "account": "@cleanstreak8",
+      "scheduled_for": "2026-12-29T18:00:00Z",
+      "local_time": "Tue 29 Dec 21:00 Riyadh / 19:00 Brussels",
+      "tracking_link": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-ar-r7-tomorrow&mt=8",
+      "disclosure": "TikTok brand_organic (commercial content on)"
+    },
+    {
+      "channel": "instagram_reels",
+      "account": "@cleanstreak.sobriety",
+      "scheduled_for": "2026-12-29T18:30:00Z",
+      "local_time": "Tue 29 Dec 21:30 Riyadh / 19:30 Brussels",
+      "note": "Same original MP4 (-m1 remix, no TikTok watermark)",
+      "tracking_link": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=ig-cs-ar-r7-tomorrow&mt=8"
+    }
+  ],
+  "youtube_shorts": "skip: no CleanStreak channel on record",
+  "google_play": "none: CleanStreak is not live on Google Play (rejected 25 Oct)",
+  "caption": "إعلان | «من بكرة بوقف» كم مرة قلتها؟ بكرة ما يجي، اليوم موجود. CleanStreak يعدّ أيامك من أول يوم توقف فيه. وش اللي يخليك تأجّل؟ اكتبه بالتعليقات. التطبيق يتطلّب اشتراكًا، وليس علاجًا طبيًا.",
+  "hashtags": ["#ترك_التدخين", "#الإقلاع_عن_التدخين", "#بدون_دخان", "#السعودية"],
+  "pinned_comment": "وش اللي يخليك تأجّل؟ نقرأ كل تعليق.",
+  "follow_through": "Reply to the first comments within 24 h in the brand voice (short, plain, no medical advice). Never invent a testimonial.",
+  "tracking_note": "pt provider token missing: never post the literal <PT_TOKEN>; replace it or drop the pt parameter. ct is not counted until a real token is appended.",
+  "readout": "Instagram at 24 h, TikTok at 48 h (31 Dec 18:00Z) and 7 days (5 Jan), plus the App Store campaign ct=...-r7-tomorrow once the token works. Compare with cs-s21 (026-m2, same opener) on avg watch and completion.",
+  "decision_rules": [
+    "Expand: cs-s31 beats cs-s21 on avg watch (>= 3 s) or gets >= 3 comments -> one more self-talk piece («آخر علبة وبس»).",
+    "Revise: under 300 views at 48 h -> no repost; change the hook (e.g. «بوقف أول الشهر»), not the cut.",
+    "Stop the hand-typing opener for CleanStreak if both cs-s31 and cs-s21 stay on the ~70-view floor."
+  ],
+  "gates_before_posting": [
+    "render3 renders it (status rendered)",
+    "contact sheet PASS on every cell (REVIEW-RULE.md; a missing sheet is a FAIL): hook cell hands and text only, no face/logo/readable Latin chat text; every caption at most 2 lines; counter band does not cover the ring digits; no milestone row cut by the band; shot 5 (hand_typing 7.0-8.8 s, never rendered before) clean; end card names اشتراك and «ليس علاجًا طبيًا»",
+    "-m1 sound remix at about -14 LUFS with its Pixabay page + licence URL recorded",
+    "ChatGPT pre-posting score >= 8/10 (cs:marketing:2026-12-14-h12 CHATGPT_REQUEST.md Q1-Q2)",
+    "<PT_TOKEN> replaced or pt removed",
+    "AI flag false",
+    "caption has no free/مجان (checked 14 Dec against render3.py FORBIDDEN)"
+  ]
+}

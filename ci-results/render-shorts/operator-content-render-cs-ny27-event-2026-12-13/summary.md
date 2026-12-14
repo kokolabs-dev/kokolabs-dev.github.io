@@ -1,9 +1,9 @@
 # render-shorts: `operator/content-render-cs-ny27-event-2026-12-13`
 
 - Branch: `operator/content-render-cs-ny27-event-2026-12-13`
-- Storyboard commit: `d6b6ca063c538fc8757dadebeb60771c5a3fa90e` (the rendered media are committed on top of it)
-- Run: https://github.com/kokolabs-dev/kokolabs-dev.github.io/actions/runs/49178490775/attempts/1
-- Time (UTC): 2026-12-13T23:25:57Z
+- Storyboard commit: `f19efcb9515250e7fa9f321deab8b43bad9c39ee` (the rendered media are committed on top of it)
+- Run: https://github.com/kokolabs-dev/kokolabs-dev.github.io/actions/runs/49187035665/attempts/1
+- Time (UTC): 2026-12-14T00:46:00Z
 
 ## render-shorts
 

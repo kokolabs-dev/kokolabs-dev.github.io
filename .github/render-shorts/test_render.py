@@ -178,6 +178,98 @@ class Render3BandTest(unittest.TestCase):
                 render3.validate(sb, p, REPO)
 
 
+class Render3PadTest(unittest.TestCase):
+    """Optional slide "fit": "pad" (15 Dec 2026), the one exception to full-bleed. Default stays "cover"."""
+
+    STOCK = {"type": "image", "source": "pexels",
+             "url": "https://images.pexels.com/photos/1/pexels-photo-1.jpeg",
+             "page_url": "https://www.pexels.com/photo/x-1/",
+             "licence_url": "https://www.pexels.com/license/",
+             "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"]}
+
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.repo = pathlib.Path(self.tmp.name)
+        self.sb_path = self.repo / "content" / "mishmish" / "mm-test-r3-001" / "storyboard3.json"
+        self.sb_path.parent.mkdir(parents=True)
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def slides(self, sb: dict) -> list[dict]:
+        return render3.validate(sb, self.sb_path, self.repo)["slides"]
+
+    def test_default_is_cover_and_version_unchanged(self):
+        self.assertEqual(render3.RENDERER3_VERSION, "3.0")
+        self.assertEqual([(s["fit"], s["pad_colour"]) for s in self.slides(copy.deepcopy(R3_BASE))],
+                         [("cover", None), ("cover", None)])
+
+    def test_pad_on_one_app_slide(self):
+        sb = copy.deepcopy(R3_BASE)
+        sb["slides"][1]["fit"] = "pad"
+        self.assertEqual([s["fit"] for s in self.slides(sb)], ["cover", "pad"])
+        sb["slides"][1]["pad_colour"] = "#12AB34"
+        self.assertEqual(self.slides(sb)[1]["pad_colour"], "#12ab34")
+
+    def test_bad_values_are_refused(self):
+        for key, value, msg in (("fit", "contain", r"slides\[1\]\.fit must be"),
+                                ("fit", None, r"slides\[1\]\.fit must be"),
+                                ("fit", "PAD", r"slides\[1\]\.fit must be")):
+            with self.subTest(value=value):
+                sb = copy.deepcopy(R3_BASE)
+                sb["slides"][1][key] = value
+                with self.assertRaisesRegex(render3.StoryboardError, msg):
+                    render3.validate(sb, self.sb_path, self.repo)
+        for colour in ("red", "#12345", "#gggggg", 0x121212):
+            with self.subTest(colour=colour):
+                sb = copy.deepcopy(R3_BASE)
+                sb["slides"][1].update(fit="pad", pad_colour=colour)
+                with self.assertRaisesRegex(render3.StoryboardError, "pad_colour must be"):
+                    render3.validate(sb, self.sb_path, self.repo)
+        sb = copy.deepcopy(R3_BASE)
+        sb["slides"][1]["pad_colour"] = "#121212"
+        with self.assertRaisesRegex(render3.StoryboardError, "only applies with"):
+            render3.validate(sb, self.sb_path, self.repo)
+
+    def test_pad_is_refused_on_stock(self):
+        sb = copy.deepcopy(R3_BASE)
+        sb["assets"]["photo"] = copy.deepcopy(self.STOCK)
+        sb["slides"][0] = {"asset": "photo", "text": "Before", "fit": "pad"}
+        with self.assertRaisesRegex(render3.StoryboardError, "only for app screens"):
+            render3.validate(sb, self.sb_path, self.repo)
+
+    def test_geometry_contains_inside_safe_zone_without_upscale(self):
+        self.assertEqual(render3.PAD_H, 1440)
+        # cs-en-r3-ba-001 slide 2: crop [0.105, 0.28, 0.895, 0.785] of 1290x2796 -> ffmpeg 1018x1410
+        self.assertEqual(render3.pad_geometry(1018, 1410), (1.0, 1018, 1410, 31, 15))
+        # small crop: never upscaled, centred in the 1080x1440 box
+        self.assertEqual(render3.pad_geometry(500, 700), (1.0, 500, 700, 290, 370))
+        # large crop: scaled down to fit the height
+        s, w, h, x, y = render3.pad_geometry(1290, 2796)
+        self.assertAlmostEqual(s, 1440 / 2796)
+        self.assertEqual((h, y), (1440, 0))
+        self.assertLessEqual(x + w, render3.W)
+        # wide crop: limited by the width
+        s, w, h, x, y = render3.pad_geometry(2160, 1000)
+        self.assertEqual((s, w, h, x, y), (0.5, 1080, 500, 0, 470))
+        for cw, ch in ((1018, 1410), (500, 700), (1290, 2796), (2160, 1000), (3000, 3000)):
+            s, w, h, x, y = render3.pad_geometry(cw, ch)
+            self.assertLessEqual(s, 1.0)
+            self.assertGreaterEqual(min(x, y), 0)
+            self.assertLessEqual(y + h, render3.PAD_H)
+            self.assertLessEqual(x + w, render3.W)
+
+    def test_edge_colour_is_bottom_median(self):
+        try:
+            from PIL import Image, ImageDraw
+        except ImportError:
+            self.skipTest("Pillow not installed")
+        im = Image.new("RGB", (100, 50), (200, 0, 0))
+        ImageDraw.Draw(im).rectangle((0, 46, 99, 49), fill=(18, 18, 18))
+        ImageDraw.Draw(im).rectangle((0, 46, 9, 49), fill=(255, 255, 255))  # a glyph foot: minority
+        self.assertEqual(render3.edge_colour(im), "#121212")
+
+
 class RepoStoryboardsTest(unittest.TestCase):
     """Every storyboard in the checkout is either held with a reason or passes validation
     (schema, removed keys, end-card guard). Caption pixel fitting needs the font and is not checked here."""

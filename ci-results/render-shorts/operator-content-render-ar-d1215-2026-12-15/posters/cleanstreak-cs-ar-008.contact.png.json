@@ -1,0 +1,34 @@
+{
+  "mp4": "cs-ar-008.mp4",
+  "duration_s": 12.0,
+  "xfade_s": 0.0,
+  "grid": "4x2",
+  "cell": "540x960",
+  "cells": [
+    {
+      "label": "hook 0.3s",
+      "t": 0.3
+    },
+    {
+      "label": "shot 1",
+      "t": 1.1
+    },
+    {
+      "label": "shot 2",
+      "t": 3.35
+    },
+    {
+      "label": "shot 3",
+      "t": 5.7
+    },
+    {
+      "label": "shot 4",
+      "t": 8.05
+    },
+    {
+      "label": "end card",
+      "t": 10.6
+    }
+  ],
+  "labels_drawn": true
+}

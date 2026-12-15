@@ -402,7 +402,7 @@
         "media/cleanstreak/cs-ar-r8-f3-week1-001/slide-10.jpg"
       ],
       "poster": "media/cleanstreak/cs-ar-r8-f3-week1-001/slide-01.jpg",
-      "size_bytes": 2070886,
+      "size_bytes": 2052857,
       "status": "rendered"
     },
     {
@@ -413,7 +413,7 @@
       "contact_sheet": "cleanstreak-cs-ar-r8-f4-sos-001.contact.png",
       "video": "media/cleanstreak/cs-ar-r8-f4-sos-001.mp4",
       "poster": "media/cleanstreak/cs-ar-r8-f4-sos-001.jpg",
-      "size_bytes": 2547483,
+      "size_bytes": 2543419,
       "duration_s": 8.6,
       "lufs": -13.9,
       "status": "rendered"

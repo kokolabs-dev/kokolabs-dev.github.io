@@ -5,10 +5,10 @@
   "lang": "fr",
   "format": "F1 POV screen-only",
   "storyboard": "content/mishmish/mm-fr-r16-f1-calme-priere-001/storyboard3.json",
-  "storyboard_sha256": "03117d8321409d250db8abea42f7b157cea1e620c1b774b7afee2a59951ab3d1",
+  "storyboard_sha256": "be491be85bcc669d350bd0e3d4b5b699031b60efa9353f2980f375776e23f033",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-15T00:39:21Z",
+  "rendered_at_utc": "2026-12-15T03:03:56Z",
   "rendered_from_branch": "operator/content-render-fr-r16-2026-12-14",
   "assets": [
     {
@@ -42,7 +42,7 @@
       "duration_s": null
     }
   ],
-  "post_caption": "Besoin de calme pour prier, mais le téléphone ne te lâche pas ?\nAvec MishMish, tu reçois une alerte à l’heure de chaque adhan, puis tu ouvres un écran calme pour ta prière. Tu appuies sur « J’ai prié », tu notes tes prières et tu retrouves ton calendrier. Et un petit chat reste à tes côtés.\nEt toi, qu’est-ce qui te déconcentre le plus juste avant de prier ?\nMishMish est sur l’App Store et Google Play. MishMish Pro est un abonnement à renouvellement automatique.\nLien dans la bio",
+  "post_caption": "Besoin de calme pour prier, mais le téléphone ne te lâche pas ?\nAvec MishMish, tu reçois une alerte à l’heure de chaque adhan, puis tu ouvres un écran calme pour ta prière. Sur les appareils compatibles, tu peux aussi choisir des applis à bloquer pendant ce moment. Tu appuies sur « J’ai prié », tu notes tes prières, et un petit chat reste à tes côtés.\nEt toi, qu’est-ce qui te déconcentre le plus juste avant de prier ?\nMishMish est sur l’App Store et Google Play. MishMish Pro est un abonnement à renouvellement automatique.\nLien dans la bio",
   "contact_sheet": "mishmish-mm-fr-r16-f1-calme-priere-001.contact.png",
   "_tracking": {
     "post_id": "mm-fr-r16-calme01",
@@ -73,10 +73,10 @@
     "width": 1080,
     "height": 1920,
     "fps": 30,
-    "duration_s": 13.4,
+    "duration_s": 12.6,
     "video_codec": "h264",
     "audio_codec": "aac",
-    "size_bytes": 2691517,
+    "size_bytes": 2273962,
     "crf": 20,
     "integrated_lufs": -14.0
   },
@@ -89,7 +89,7 @@
     "licence_url": "https://pixabay.com/service/license-summary/",
     "start": 45.0,
     "sha256": "d0c41a9c24365d82d3a544f16cf68b3e55765cf090024885b9ea97600232075a",
-    "source_integrated_lufs": -23.04,
+    "source_integrated_lufs": -23.14,
     "source_true_peak_dbtp": -13.27,
     "target_lufs": -14.0
   },
@@ -134,34 +134,7 @@
     },
     {
       "asset": "app_focus_fr",
-      "duration_s": 2.4,
-      "start_s": 0.0,
-      "crop": [
-        0.19,
-        0.357,
-        0.79,
-        0.848
-      ],
-      "push_in": 0.05,
-      "caption_style": "band",
-      "band": "solid",
-      "captions": [
-        {
-          "text": "Tes applis en\npause à l’adhan",
-          "at": 0.0,
-          "until": 2.4,
-          "pop": "none",
-          "px": 92,
-          "lines": [
-            "Tes applis en",
-            "pause à l’adhan"
-          ]
-        }
-      ]
-    },
-    {
-      "asset": "app_focus_fr",
-      "duration_s": 4.4,
+      "duration_s": 6.0,
       "start_s": 0.0,
       "crop": [
         0.215,
@@ -174,9 +147,20 @@
       "band": "solid",
       "captions": [
         {
-          "text": "Un écran calme\npour ta prière",
+          "text": "Tes applis en\npause à l’adhan",
           "at": 0.0,
-          "until": 1.4,
+          "until": 2.0,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Tes applis en",
+            "pause à l’adhan"
+          ]
+        },
+        {
+          "text": "Un écran calme\npour ta prière",
+          "at": 2.0,
+          "until": 4.0,
           "pop": "none",
           "px": 92,
           "lines": [
@@ -186,24 +170,13 @@
         },
         {
           "text": "Tu pries, puis\n« J’ai prié »",
-          "at": 1.4,
-          "until": 2.8,
+          "at": 4.0,
+          "until": 6.0,
           "pop": "none",
           "px": 92,
           "lines": [
             "Tu pries, puis",
             "« J’ai prié »"
-          ]
-        },
-        {
-          "text": "Tes prières,\njour après jour",
-          "at": 2.8,
-          "until": 4.4,
-          "pop": "none",
-          "px": 92,
-          "lines": [
-            "Tes prières,",
-            "jour après jour"
           ]
         }
       ]
@@ -214,9 +187,9 @@
       "start_s": 0.0,
       "crop": [
         0.215,
-        0.4,
-        0.795,
-        0.88
+        0.398,
+        0.734,
+        0.823
       ],
       "push_in": 0.04,
       "caption_style": "band",

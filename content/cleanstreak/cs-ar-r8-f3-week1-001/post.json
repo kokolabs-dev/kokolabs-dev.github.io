@@ -3,7 +3,7 @@
   "strategy_tag": "cs-s34",
   "strategy_tags": {"hook": "challenge, first 7 days day by day («أول ٧ أيام بدون دخان»)", "trigger": "first week of quitting", "format": "F3 10-slide story carousel, TikTok photo mode", "language": "ar-SA (Saudi everyday wording)", "mode": "demo (each day = one app action)", "cta": "comment a number: which day are you on?"},
   "ai_media": false,
-  "status": "WRITTEN, NOT YET RENDERED (cs:marketing:2026-12-15-h00; committed with keys aligned to render3 by prop:cs:content-r8-commit-render:2026-12-15). Do not post until the contact sheet passes review on all 10 slides (especially the NEW crops of screenshots 02, 04, 06, 07) and ChatGPT scores >= 8.5/10 (owner 14 Dec bar).",
+  "status": "r6 CUT WRITTEN, NOT YET RENDERED (prop:cs:fix-render-ar-r8-r6:2026-12-15, on top of the re-applied r3-r2 cut rendered at ec93d1a). Slides: night 1, 3, 6; crescent 2, 4, 5, 7, 9 (4 and 7 replace workbook 07); milestones 03 check-mark column on 8 (rows 1-5) and 10 (rows 3-9) with band and «بيانات تجريبية». Do not post until the fresh render passes review on all 10 slides and ChatGPT scores >= 8.5/10 (owner 14 Dec bar).",
   "slot": {
     "proposed_by": "cs:marketing:2026-12-15-h00",
     "status": "PROPOSAL: Tue 22 Dec 10:30Z (17-20 Dec 10:30Z are number carousels a-d, 21 Dec 10:30Z is r7 lines). Check Zernio before queuing.",
@@ -22,8 +22,8 @@
   ],
   "instagram": "not posted: IG carousels reach 0-8 people (11 Dec rule)",
   "youtube_shorts": "skip: no CleanStreak channel, and Shorts takes no photo carousels",
-  "caption": "أول أسبوع بدون دخان، يوم بيوم.\nأنت في أي يوم الحين؟ اكتب الرقم بالتعليقات.\nCleanStreak يتطلّب اشتراكًا على آب ستور. ليس علاجًا طبيًا.",
-  "caption_note": "Unchanged from the r8 draft. Unlike r7 it has no leading «إعلان |»; the platform commercial-content toggle is the disclosure. Coordinator: keep r7 consistency in mind (ChatGPT request Q3).",
+  "caption": "إعلان\nأول أسبوع بدون دخان، يوم بيوم.\nأنت في أي يوم الحين؟ اكتب الرقم بالتعليقات.\nCleanStreak يتطلّب اشتراكًا على آب ستور. ليس علاجًا طبيًا.",
+  "caption_note": "15 Dec (prop:cs:review-render-ar-r8-r5): copied verbatim from storyboard3.json post_caption; leading «إعلان» line added to match it. Keep the platform commercial-content toggle on as well.",
   "hashtags": ["#ترك_التدخين", "#الإقلاع_عن_التدخين", "#بدون_دخان", "#السعودية"],
   "pinned_comment": "أنا من فريق CleanStreak. اكتب رقم يومك، ونرد على كل واحد.",
   "follow_through": "Reply to every number comment within 24 h in the brand voice (short, plain, no medical advice): the pinned comment promises it. Never invent a testimonial.",
@@ -37,7 +37,7 @@
   ],
   "gates_before_posting": [
     "render3 renders it (status rendered, not invalid)",
-    "contact sheet PASS on all 10 slides (REVIEW-RULE.md + owner 14 Dec hard-fail list): slides 1 and 9 hands only (no face, logo, readable Latin chat text); text at most 2 lines and sub 1 line; NEW crops on slides 3 (02), 4 (07), 5 and 7 (06), 6 (04) show no store headline, status bar or bezel and the band hides no element the text names; slide 10 band leaves the counter digits visible and shows the demo-data + subscription sub",
+    "contact sheet PASS on all 10 slides (REVIEW-RULE.md + owner 14 Dec hard-fail list), judged on a render whose storyboard commit is the r6 integrate merge or a descendant: no legible logo on the night slides 1, 3, 6 (tower LED billboard, tower-top sign); every title and sub inside x 60-940 / y 220-1440, title at most 2 lines and sub 1 line (slide 6 now breaks «٥ | كلّم شخص / تثق فيه»); slides 8 and 10 (milestones check column) show no readable app text, no header card, no tab-bar labels, nothing ghosting through the band, and are not soft at native size; slide 10 shows the demo-data + subscription sub",
     "ChatGPT pre-posting score >= 8.5/10 on the rendered slides",
     "<PT_TOKEN> replaced or pt removed",
     "AI flag false",

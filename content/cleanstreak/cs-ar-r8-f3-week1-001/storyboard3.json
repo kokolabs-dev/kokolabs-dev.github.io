@@ -18,7 +18,7 @@
     "cta": "comment a number (which day are you on)"
   },
   "_review_focus": [
-    "Check night footage for logos, phone-size contrast and sharpness. Inspect workbook top and bottom at native size, especially the first pixel of the next heading.",
+    "Check night footage for logos, phone-size contrast and sharpness. r6: slides 8 and 10 must show no readable app text (check column only) and must not look soft at native size.",
     "Check demo labels, milestone rows and subscription against platform controls. No approval until final media review."
   ],
   "_tracking": {
@@ -61,14 +61,6 @@
       "title": "Crescent moon and moving clouds",
       "author": "motionstock"
     },
-    "workbook": {
-      "type": "image",
-      "source": "app",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/b0/9a/38b09a9b-ad45-e893-c816-a35dfda84a50/2026-11-16-ar-SA-07-daily-workbook.png/1290x2796bb.png",
-      "page_url": "https://apps.apple.com/sa/app/id6759622418",
-      "title": "CleanStreak ar-SA App Store screenshot 07 (daily workbook exercise, demo data)",
-      "author": "CleanStreak"
-    },
     "milestones": {
       "type": "image",
       "source": "app",
@@ -101,16 +93,11 @@
       "sub": "خلّه قريب منك"
     },
     {
-      "asset": "workbook",
-      "crop": [
-        0.047,
-        0.195,
-        0.887,
-        0.882
-      ],
-      "caption_style": "band",
+      "asset": "crescent",
+      "at": 5,
+      "caption_style": "outline",
       "text": "٣ | جرّب التنفّس",
-      "sub": "بيانات تجريبية"
+      "_r6": "Replaces workbook 07 (no crop keeps readable card text out from under the 88% band). Crescent frame at 5 s, no sub because this is not an app frame."
     },
     {
       "asset": "crescent",
@@ -123,32 +110,28 @@
       "asset": "szr_night",
       "at": 10,
       "caption_style": "outline",
-      "text": "٥ | كلّم شخص تثق فيه",
+      "text": "٥ | كلّم شخص\nتثق فيه",
       "sub": "قل له كيف يساعدك"
     },
     {
-      "asset": "workbook",
-      "crop": [
-        0.047,
-        0.195,
-        0.887,
-        0.882
-      ],
-      "caption_style": "band",
+      "asset": "crescent",
+      "at": 2,
+      "caption_style": "outline",
       "text": "٦ | كرّر التمرين",
-      "sub": "بيانات تجريبية"
+      "_r6": "Replaces workbook 07 (same reason as slide 4). Crescent frame at 2 s, no sub."
     },
     {
       "asset": "milestones",
       "crop": [
-        0.036,
-        0.128,
-        0.964,
-        0.8875
+        0.0,
+        0.266,
+        0.485,
+        0.6638
       ],
       "caption_style": "band",
       "text": "٧ | راجع إنجازاتك",
-      "sub": "بيانات تجريبية"
+      "sub": "بيانات تجريبية",
+      "_r6": "Check-mark column only (rows 1-5), no readable app text, no header card, no Latin 45."
     },
     {
       "asset": "crescent",
@@ -160,17 +143,18 @@
     {
       "asset": "milestones",
       "crop": [
-        0.036,
-        0.128,
-        0.964,
-        0.8875
+        0.0,
+        0.5,
+        0.485,
+        0.8978
       ],
       "caption_style": "band",
+      "_r6": "Check-mark column lower down (rows 3-9), different region from slide 8; ends above the tab-bar labels (y 0.906).",
       "text": "CleanStreak",
       "sub": "بيانات تجريبية، يتطلّب اشتراكًا"
     }
   ],
   "_claims": [
-    "Daily prompts are suggestions. Public demo screenshots 07 and 03 show breathing and milestones. No health or savings prediction. Subscription disclosed on slide 10 and in caption."
+    "Daily prompts are suggestions. Public demo screenshot 03 (check-mark column only) shows milestones. No health or savings prediction. Subscription disclosed on slide 10 and in caption."
   ]
 }

@@ -18,7 +18,7 @@
     "replaces": "cs-ar-hand-car-001 (13 Dec, after-work craving, setup-line opener)"
   },
   "_review_focus": [
-    "Check night footage for logos, phone-size contrast and sharpness. Inspect workbook top and bottom at native size, especially the first pixel of the next heading.",
+    "Check night footage for logos, phone-size contrast and sharpness. r6: shot 3 must show no readable app text (check column only) and must not look soft at native size.",
     "Check demo labels, milestone rows and subscription against platform controls. No approval until final media review.",
     "Check 6.50-6.70 s clean sky, card fade, both sides of cuts and final m1 by ear."
   ],
@@ -29,7 +29,7 @@
     "strategy_tags": {
       "strategy": "cs-s33",
       "hook": "craving-question-on-screen",
-      "format": "F4-app-only-video",
+      "format": "F4-stock-plus-app-demo",
       "lang": "ar-SA",
       "mode": "demo"
     }
@@ -64,14 +64,6 @@
       "title": "Crescent moon and moving clouds",
       "author": "motionstock"
     },
-    "workbook": {
-      "type": "image",
-      "source": "app",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/b0/9a/38b09a9b-ad45-e893-c816-a35dfda84a50/2026-11-16-ar-SA-07-daily-workbook.png/1290x2796bb.png",
-      "page_url": "https://apps.apple.com/sa/app/id6759622418",
-      "title": "CleanStreak ar-SA App Store screenshot 07 (daily workbook exercise, demo data)",
-      "author": "CleanStreak"
-    },
     "milestones": {
       "type": "image",
       "source": "app",
@@ -97,23 +89,19 @@
       "push_in": 0.01
     },
     {
-      "asset": "workbook",
+      "asset": "crescent",
       "duration": 1.8,
-      "caption_style": "band",
+      "caption_style": "outline",
       "captions": [
         {
-          "text": "جرّب تمرين تنفّس\nبيانات تجريبية",
+          "text": "جرّب تمرين تنفّس",
           "at": 0.0,
           "until": 1.8
         }
       ],
-      "crop": [
-        0.047,
-        0.195,
-        0.887,
-        0.882
-      ],
-      "push_in": 0.0
+      "start": 1.0,
+      "push_in": 0.01,
+      "_r6": "Replaces workbook 07: every crop of 07 either leaves readable card text under the 88% band (render3 on this base has no solid band) or cuts or pushes app text into the top UI zone. Crescent frame at 1.0 s, outline caption."
     },
     {
       "asset": "milestones",
@@ -127,12 +115,13 @@
         }
       ],
       "crop": [
-        0.036,
-        0.128,
-        0.964,
-        0.8875
+        0.0,
+        0.266,
+        0.485,
+        0.6638
       ],
-      "push_in": 0.01
+      "push_in": 0.01,
+      "_r6": "Check-mark column only (rows 1-5, left of the row text at x>=0.502, below the header card text that ends at y 0.262). No readable app text in frame, so nothing can ghost through the band or sit in a UI zone. 1.73x scale-up of flat UI: check softness on the native frame."
     },
     {
       "asset": "crescent",
@@ -166,6 +155,6 @@
     "notes": "Placeholder only. Recut the coordinator remix to 8.6 s and check by ear."
   },
   "_claims": [
-    "Breathing and progress shown in public demo screenshots 07 and 03. Remembering a reason is a prompt. No outcome claim. Subscription required for 3.0.8."
+    "Progress shown in public demo screenshot 03 (check-mark column only). Trying a breathing exercise and remembering a reason are prompts (the app has breathing exercises: screenshot 07). No outcome claim. Subscription required for 3.0.8."
   ]
 }

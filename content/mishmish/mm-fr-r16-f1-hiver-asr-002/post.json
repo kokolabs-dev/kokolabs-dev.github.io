@@ -6,50 +6,103 @@
   "lang": "fr",
   "market": "FR (+ BE, Maghreb francophone)",
   "strategy_tag": "S-mm-fr-F1-winter-asr-early",
-  "strategy_tags": {"hook": "pov-own-moment-no-number", "format": "F1-screen-only", "language": "fr", "mode": "story+demo", "angle": "winter-asr-early-missed", "prayer": "asr", "footage": "app-screens-only"},
-  "status": "REVIEW r4 FAIL (15 Dec 2026, run 49430768122): shot 3 nav pill sliced at the bottom edge, compatible-devices line missing. r5 fix applied in storyboard3.json, NOT YET RE-RENDERED. Do not post or schedule until render3 re-renders, the contact-sheet review writes PASS (REVIEW-RULE + owner 14 Dec hard-fail list, scores >= 8.5) and ChatGPT scores it >= 8/10.",
+  "strategy_tags": {
+    "hook": "pov-own-moment-no-number",
+    "format": "F1-screen-only",
+    "language": "fr",
+    "mode": "companion-story",
+    "angle": "winter-asr-early-missed",
+    "prayer": "asr",
+    "footage": "app-screens-only"
+  },
+  "status": "HOLD | r5 FAIL 49451692508. r6 room edit pending fresh render, review of all frames and audio, independent ChatGPT and coordinator approval. No scheduling.",
   "kind": "video",
   "video": "media/mishmish/mm-fr-r16-f1-hiver-asr-002.mp4",
   "poster": "media/mishmish/mm-fr-r16-f1-hiver-asr-002.jpg",
-  "duration_s": 12.8,
+  "duration_s": 9.8,
   "ai_media": false,
-  "ai_media_basis": "no stock and no generated pixel: every shot is a live FR App Store screenshot of MishMish 1.0.20 (03-companion-room, 02-focus lower crop; demo data); sound is Pixabay 'Vocal Mmms' (andrewfai), Pixabay Content License",
-  "caption": "En hiver, Asr tombe si tôt : un coup d’œil à l’heure, et c’est déjà Maghrib.\nAvec MishMish, tu as les horaires de prière de ton lieu et une alerte à l’heure de chaque adhan. Sur les appareils compatibles, tu peux aussi choisir des applis à bloquer pendant ta prière. Tu notes tes prières, même les jours les plus courts, et ton chat t’attend dans sa chambre douillette.\nVérifie toujours l’horaire de ta mosquée : certaines suivent un autre calcul pour Asr.\nEt toi, en hiver, c’est quelle prière qui te file entre les doigts ?\nMishMish est sur l’App Store et Google Play. MishMish Pro est un abonnement à renouvellement automatique.\nLien dans la bio",
-  "hashtags": ["#prière", "#asr", "#hiver", "#musulman", "#muslimtok"],
+  "ai_media_basis": "Own French App Store companion room 03, demo data. Licensed Pixabay Vocal Mmms by andrewfai. No generated media.",
+  "caption": "En hiver, Asr arrive tôt. Tu regardes l’heure et c’est déjà Maghrib.\nMishMish te donne les horaires de prière de ta ville. Vérifie aussi ceux de ta mosquée, car le calcul d’Asr peut varier.\nTu peux recevoir une alerte à chaque adhan. Sur les appareils compatibles, tu peux choisir les applis à bloquer pendant une session.\nEt toi, comment tu fais pour penser à Asr en hiver ?\nMishMish est sur l’App Store et Google Play. MishMish Pro est un abonnement à renouvellement automatique.\nLien dans la bio",
+  "hashtags": [
+    "#prière",
+    "#asr",
+    "#hiver",
+    "#musulman",
+    "#muslimtok"
+  ],
   "hashtags_note": "Separate line after the caption (or first comment), so the caption text ends with « Lien dans la bio ».",
   "on_screen_text": [
-    "En hiver, Asr / tombe si tôt  (hook, 0.0 s)",
+    "En hiver, Asr / tombe si tôt",
     "Un coup d’œil, / et déjà Maghrib",
-    "À l’adhan, tes / applis en pause",
-    "Tu pries, puis / « J’ai prié »",
-    "Tes prières, / même en hiver",
-    "Et ton chat, / au chaud",
+    "Une alerte / pour Asr",
+    "Tu pries, puis / tu le notes.",
+    "Ton chat est là.",
     "End card: MishMish / Pro est un abonnement à renouvellement automatique / App Store et Google Play"
   ],
   "posts": [
-    {"platform": "tiktok", "account": "tiktok:@mishmish548", "scheduled_utc": "2026-12-19T12:00:00Z"},
-    {"platform": "instagram_reels", "account": "instagram:@mishmishprayer (never @mishmishapp)", "scheduled_utc": "2026-12-19T12:30:00Z"}
+    {
+      "platform": "tiktok",
+      "account": "tiktok:@mishmish548",
+      "scheduled_utc": "2026-12-19T12:00:00Z"
+    },
+    {
+      "platform": "instagram_reels",
+      "account": "instagram:@mishmishprayer (never @mishmishapp)",
+      "scheduled_utc": "2026-12-19T12:30:00Z"
+    }
   ],
   "slot_note": "Sat 19 Dec 2026 13:00 Paris (TikTok), 13:30 Paris (IG Reel, +30 min). Second empty French TikTok slot on @mishmish548 in 17-21 Dec (17 Dec 12:00Z goes to mm-fr-r16-f1-calme-priere-001; 18 Dec 12:00Z and 19:30Z are taken). Kept away from 16 Dec (mm-fr-r12-f1-pov-002 is also a winter-Asr story). 13:00 Paris is before Asr (14:39 Standard / 15:11 Hanafi on 19-20 Dec), so the post lands before the moment it describes. No date or time on screen: safe to move to 21 Dec 19:30Z if needed.",
-  "not_posted_on": {"youtube_shorts": "no MishMish channel"},
+  "not_posted_on": {
+    "youtube_shorts": "no MishMish channel"
+  },
   "sound": "Embedded bed: Pixabay 'Vocal Mmms' (andrewfai) from 196.0 s, https://pixabay.com/music/vocal-vocal-mmms-213611/, licence https://pixabay.com/service/license-summary/. Post with the rendered audio, no platform library music.",
   "licences": [
-    {"asset": "app_room_fr / app_focus_fr / app_insights_fr", "source": "own app, public FR App Store screenshots 03, 02, 06 of 1.0.20 (demo data)", "page_url": "https://apps.apple.com/fr/app/id6788795610", "licence_url": null},
-    {"asset": "sound", "source": "Pixabay", "page_url": "https://pixabay.com/music/vocal-vocal-mmms-213611/", "licence_url": "https://pixabay.com/service/license-summary/"}
+    {
+      "asset": "app_room_fr",
+      "source": "Own app, FR App Store 03 companion room (demo)",
+      "page_url": "https://apps.apple.com/fr/app/id6788795610",
+      "licence_url": null
+    },
+    {
+      "asset": "sound",
+      "source": "Pixabay",
+      "page_url": "https://pixabay.com/music/vocal-vocal-mmms-213611/",
+      "licence_url": "https://pixabay.com/service/license-summary/"
+    }
   ],
   "times_source": {
     "printed": "none (no time on screen; 01-prayer-times with its Bruxelles demo times Asr 17:00 is not used)",
     "basis_for_wording": "Paris 16 Dec 2026: Asr 14:38 (school 0) / 15:09 (school 1), Maghrib 16:54 (api.aladhan.com/v1/timingsByCity/16-12-2026?city=Paris&country=France&method=12, read 12 Dec 2026, mm-fr-r12-f1-pov-002); Paris 20 Dec: Asr 14:39 / 15:11 (mm-fr-r13-f1-pov-005). Not re-fetched by this session."
   },
   "truth_table": [
-    {"claim": "«En hiver, Asr tombe si tôt»", "support": "times_source (not an app claim); nothing on screen shows a time or another prayer"},
-    {"claim": "«Un coup d’œil : déjà Maghrib»", "support": "viewer's moment; Asr->Maghrib ~1 h 45 to 2 h 15 in Paris in December"},
-    {"claim": "«À l’adhan, tes applis en pause» (on screen) + caption «Sur les appareils compatibles, tu peux aussi choisir des applis à bloquer pendant ta prière»", "support": "FR description l.9: «Sur les appareils compatibles, tu peux aussi choisir des applications à bloquer pendant une session» + r2 handoff. Open question for ChatGPT/r5: 'à l’adhan' may read as automatic"},
-    {"claim": "«Tu pries, puis « J’ai prié »»", "support": "02-focus screenshot: button «J’ai prié» visible"},
-    {"claim": "«Tes prières, même en hiver» / caption «horaires de prière de ton lieu», «une alerte à l’heure de chaque adhan», «tu notes tes prières»", "support": "FR description: «Consulte les horaires de prière de ton lieu», «reçois une alerte à l’heure de chaque adhan», «note tes prières» (caption only; no times on screen)"},
-    {"claim": "«Et ton chat, au chaud»", "support": "FR description: «Salue ton chat dans sa chambre douillette» + 03-companion-room screenshot"},
-    {"claim": "end card «Pro est un abonnement à renouvellement automatique»", "support": "FR description: «un abonnement facultatif à renouvellement automatique»; «facultatif» deliberately not repeated (KNOWN_ISSUES 13 Dec l.45)"},
-    {"claim": "«App Store et Google Play»", "support": "MishMish is on both (id6788795610, com.sahar.app)"}
+    {
+      "claim": "«En hiver, Asr tombe si tôt»",
+      "support": "times_source (not an app claim); nothing on screen shows a time or another prayer"
+    },
+    {
+      "claim": "«Un coup d’œil : déjà Maghrib»",
+      "support": "viewer's moment; Asr->Maghrib ~1 h 45 to 2 h 15 in Paris in December"
+    },
+    {
+      "claim": "«Et ton chat, au chaud»",
+      "support": "FR description: «Salue ton chat dans sa chambre douillette» + 03-companion-room screenshot"
+    },
+    {
+      "claim": "end card «Pro est un abonnement à renouvellement automatique»",
+      "support": "FR description: «un abonnement facultatif à renouvellement automatique»; «facultatif» deliberately not repeated (KNOWN_ISSUES 13 Dec l.45)"
+    },
+    {
+      "claim": "«App Store et Google Play»",
+      "support": "MishMish is on both (id6788795610, com.sahar.app)"
+    },
+    {
+      "claim": "Alerte, suivi et compagnon",
+      "support": "FR listing 1.0.20 « reçois une alerte à l’heure de chaque adhan », « note tes prières », « Salue ton chat dans sa chambre douillette ». The room is shown. No claim that the alert blocks apps."
+    },
+    {
+      "claim": "Blocage pendant une session",
+      "support": "FR listing « Sur les appareils compatibles, tu peux aussi choisir des applications à bloquer pendant une session ». Caption only."
+    }
   ],
   "listing_source": "https://itunes.apple.com/lookup?id=6788795610&country=fr&lang=fr, version 1.0.20 (released 2026-12-10T00:11:02Z), read 14 Dec 2026",
   "tracking": {

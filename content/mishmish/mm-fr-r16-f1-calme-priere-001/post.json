@@ -6,47 +6,103 @@
   "lang": "fr",
   "market": "FR (+ BE, Maghreb francophone)",
   "strategy_tag": "S-mm-fr-F1-calm-before-prayer",
-  "strategy_tags": {"hook": "question-own-need", "format": "F1-screen-only", "language": "fr", "mode": "story+demo", "angle": "calm-before-prayer", "prayer": "none-named", "footage": "app-screens-only"},
-  "status": "REVIEW r4 FAIL (15 Dec 2026, run 49430768122): shot 2 heading clipped at the top edge, shot 4 nav pill sliced at the bottom edge, compatible-devices line missing. r5 fix applied in storyboard3.json, NOT YET RE-RENDERED. Do not post or schedule until render3 re-renders, the contact-sheet review writes PASS (REVIEW-RULE + owner 14 Dec hard-fail list, scores >= 8.5) and ChatGPT scores it >= 8/10.",
+  "strategy_tags": {
+    "hook": "question-own-need",
+    "format": "F1-screen-only",
+    "language": "fr",
+    "mode": "companion-story",
+    "angle": "calm-before-prayer",
+    "prayer": "none-named",
+    "footage": "app-screens-only"
+  },
+  "status": "HOLD | r5 FAIL 49451692508. r6 room edit pending fresh render, review of all frames and audio, independent ChatGPT and coordinator approval. No scheduling.",
   "kind": "video",
   "video": "media/mishmish/mm-fr-r16-f1-calme-priere-001.mp4",
   "poster": "media/mishmish/mm-fr-r16-f1-calme-priere-001.jpg",
-  "duration_s": 12.6,
+  "duration_s": 9.8,
   "ai_media": false,
-  "ai_media_basis": "no stock and no generated pixel: every shot is a live FR App Store screenshot of MishMish 1.0.20 (03-companion-room, 02-focus; demo data); sound is Pixabay 'Vocal Mmms' (andrewfai), Pixabay Content License",
-  "caption": "Besoin de calme pour prier, mais le téléphone ne te lâche pas ?\nAvec MishMish, tu reçois une alerte à l’heure de chaque adhan, puis tu ouvres un écran calme pour ta prière. Sur les appareils compatibles, tu peux aussi choisir des applis à bloquer pendant ce moment. Tu appuies sur « J’ai prié », tu notes tes prières, et un petit chat reste à tes côtés.\nEt toi, qu’est-ce qui te déconcentre le plus juste avant de prier ?\nMishMish est sur l’App Store et Google Play. MishMish Pro est un abonnement à renouvellement automatique.\nLien dans la bio",
-  "hashtags": ["#prière", "#salat", "#musulman", "#muslimtok", "#concentration"],
+  "ai_media_basis": "Own French App Store companion room 03, demo data. Licensed Pixabay Vocal Mmms by andrewfai. No generated media.",
+  "caption": "Besoin de calme pour prier ? Quand ton téléphone vibre, pas facile de le poser.\nDans MishMish, tu peux ouvrir un écran de concentration à l’heure de la prière. Après ta prière, appuie sur « J’ai prié » pour la noter.\nTu peux recevoir une alerte à chaque adhan. Sur les appareils compatibles, tu peux choisir les applis à bloquer pendant une session.\nQu’est-ce qui te déconcentre le plus avant de prier ?\nMishMish est sur l’App Store et Google Play. MishMish Pro est un abonnement à renouvellement automatique.\nLien dans la bio",
+  "hashtags": [
+    "#prière",
+    "#salat",
+    "#musulman",
+    "#muslimtok",
+    "#concentration"
+  ],
   "hashtags_note": "Separate line after the caption (or first comment), so the caption text ends with « Lien dans la bio ».",
   "on_screen_text": [
-    "Besoin de calme / pour prier ?  (hook, 0.0 s)",
-    "Le téléphone / ne te lâche pas",
-    "Tes applis en / pause à l’adhan",
-    "Un écran calme / pour ta prière",
-    "Tu pries, puis / « J’ai prié »",
-    "Avec un petit / chat à tes côtés",
+    "Besoin de calme / pour prier ?",
+    "Ton téléphone / vibre encore ?",
+    "À l’adhan, / une alerte",
+    "Pose ton / téléphone.",
+    "Ton chat / t’attendra.",
     "End card: MishMish / Pro est un abonnement à renouvellement automatique / App Store et Google Play"
   ],
   "posts": [
-    {"platform": "tiktok", "account": "tiktok:@mishmish548", "scheduled_utc": "2026-12-17T12:00:00Z"},
-    {"platform": "instagram_reels", "account": "instagram:@mishmishprayer (never @mishmishapp)", "scheduled_utc": "2026-12-17T12:30:00Z"}
+    {
+      "platform": "tiktok",
+      "account": "tiktok:@mishmish548",
+      "scheduled_utc": "2026-12-17T12:00:00Z"
+    },
+    {
+      "platform": "instagram_reels",
+      "account": "instagram:@mishmishprayer (never @mishmishapp)",
+      "scheduled_utc": "2026-12-17T12:30:00Z"
+    }
   ],
   "slot_note": "Thu 17 Dec 2026 13:00 Paris (TikTok), 13:30 Paris (IG Reel, +30 min). First empty French TikTok slot on @mishmish548 in 17-21 Dec: French slots are 12:00Z and 19:30Z; 17 Dec 19:30Z = mm-fr-r12-f1-pov-003, 18 Dec 12:00Z = mm-fr-r12-f2-before-after-001, 18 Dec 19:30Z = Arabic mm-ar-r10-f3-which-cat-001, 19 Dec 19:30Z = mm-fr-r13-f1-pov-004, 20 Dec 19:30Z = mm-fr-r13-f1-pov-005 (held), 21 Dec 12:00Z = mm-fr-r13-f3-holidays-001. No date on screen, so any later free French slot works if review is late.",
-  "not_posted_on": {"youtube_shorts": "no MishMish channel"},
+  "not_posted_on": {
+    "youtube_shorts": "no MishMish channel"
+  },
   "sound": "Embedded bed: Pixabay 'Vocal Mmms' (andrewfai) from 45.0 s, https://pixabay.com/music/vocal-vocal-mmms-213611/, licence https://pixabay.com/service/license-summary/. Post with the rendered audio, no platform library music.",
   "licences": [
-    {"asset": "app_room_fr / app_focus_fr / app_insights_fr", "source": "own app, public FR App Store screenshots 03, 02, 06 of 1.0.20 (demo data)", "page_url": "https://apps.apple.com/fr/app/id6788795610", "licence_url": null},
-    {"asset": "sound", "source": "Pixabay", "page_url": "https://pixabay.com/music/vocal-vocal-mmms-213611/", "licence_url": "https://pixabay.com/service/license-summary/"}
+    {
+      "asset": "app_room_fr",
+      "source": "Own app, FR App Store 03 companion room (demo)",
+      "page_url": "https://apps.apple.com/fr/app/id6788795610",
+      "licence_url": null
+    },
+    {
+      "asset": "sound",
+      "source": "Pixabay",
+      "page_url": "https://pixabay.com/music/vocal-vocal-mmms-213611/",
+      "licence_url": "https://pixabay.com/service/license-summary/"
+    }
   ],
   "truth_table": [
-    {"claim": "«Besoin de calme pour prier ?» / «Le téléphone ne te lâche pas»", "support": "question and viewer's moment, no app claim; no time or prayer name on screen"},
-    {"claim": "«Tes applis en pause à l’adhan» (on screen) + caption «Sur les appareils compatibles, tu peux aussi choisir des applis à bloquer pendant ce moment»", "support": "FR description l.9: «Sur les appareils compatibles, tu peux aussi choisir des applications à bloquer pendant une session» + r2 handoff (claim needs the compatible-devices line). Open question for ChatGPT/r5: the description ties blocking to a session the user opens, 'à l’adhan' may read as automatic"},
-    {"claim": "caption «une alerte à l’heure de chaque adhan»", "support": "FR description: «reçois une alerte à l’heure de chaque adhan» (verbatim)"},
-    {"claim": "«Un écran calme pour ta prière»", "support": "FR description: «Ouvre un écran de concentration calme pour la prière.» + 02-focus screenshot"},
-    {"claim": "«Tu pries, puis « J’ai prié »»", "support": "02-focus screenshot: button «J’ai prié» (visible in the lower crop)"},
-    {"claim": "caption «tu notes tes prières»", "support": "FR description: «note tes prières et retrouve ton calendrier»"},
-    {"claim": "«Avec un petit chat à tes côtés»", "support": "FR description: «avec un petit chat à tes côtés» + 03-companion-room screenshot"},
-    {"claim": "end card «Pro est un abonnement à renouvellement automatique»", "support": "FR description: «un abonnement facultatif à renouvellement automatique»; «facultatif» deliberately not repeated (KNOWN_ISSUES 13 Dec l.45)"},
-    {"claim": "«App Store et Google Play»", "support": "MishMish is on both (id6788795610, com.sahar.app)"}
+    {
+      "claim": "caption «une alerte à l’heure de chaque adhan»",
+      "support": "FR description: «reçois une alerte à l’heure de chaque adhan» (verbatim)"
+    },
+    {
+      "claim": "«Un écran calme pour ta prière»",
+      "support": "FR description: «Ouvre un écran de concentration calme pour la prière.» + 02-focus screenshot"
+    },
+    {
+      "claim": "caption «tu notes tes prières»",
+      "support": "FR description: «note tes prières et retrouve ton calendrier»"
+    },
+    {
+      "claim": "end card «Pro est un abonnement à renouvellement automatique»",
+      "support": "FR description: «un abonnement facultatif à renouvellement automatique»; «facultatif» deliberately not repeated (KNOWN_ISSUES 13 Dec l.45)"
+    },
+    {
+      "claim": "«App Store et Google Play»",
+      "support": "MishMish is on both (id6788795610, com.sahar.app)"
+    },
+    {
+      "claim": "Alerte, suivi et compagnon",
+      "support": "FR listing 1.0.20 « reçois une alerte à l’heure de chaque adhan », « note tes prières », « Salue ton chat dans sa chambre douillette ». The room is shown. No claim that the alert blocks apps."
+    },
+    {
+      "claim": "Blocage pendant une session",
+      "support": "FR listing « Sur les appareils compatibles, tu peux aussi choisir des applications à bloquer pendant une session ». Caption only."
+    },
+    {
+      "claim": "Ton téléphone vibre encore ? / Pose ton téléphone.",
+      "support": "Viewer question and suggestion. No product promise."
+    }
   ],
   "listing_source": "https://itunes.apple.com/lookup?id=6788795610&country=fr&lang=fr, version 1.0.20 (released 2026-12-10T00:11:02Z), read 14 Dec 2026",
   "tracking": {

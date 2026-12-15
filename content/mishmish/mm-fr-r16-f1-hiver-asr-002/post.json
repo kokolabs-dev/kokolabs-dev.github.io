@@ -15,7 +15,7 @@
     "prayer": "asr",
     "footage": "app-screens-only"
   },
-  "status": "HOLD | r5 FAIL 49451692508. r6 room edit pending fresh render, review of all frames and audio, independent ChatGPT and coordinator approval. No scheduling.",
+  "status": "HOLD | r6 FAIL run 49460080767 (storyboard 559dd590, rendered 2026-12-15T04:06Z): hard fail 'upscaled frame': source is the 1320x2868 store screenshot, crops enlarge it 1.61x (shot 1 end) to 1.74x (shot 2 end). Needs a native un-framed demo capture of the companion room (room >= 1080 px wide in source). Scores hook 6.5 / rhythm 5 / clarity 5 / finish 6. Do not schedule 19 Dec 12:00Z from this render (prop:mm:review-render-fr-r16-r6:2026-12-15).",
   "kind": "video",
   "video": "media/mishmish/mm-fr-r16-f1-hiver-asr-002.mp4",
   "poster": "media/mishmish/mm-fr-r16-f1-hiver-asr-002.jpg",

@@ -5,10 +5,10 @@
   "lang": "ar",
   "format": "F3 identity-quiz story carousel",
   "storyboard": "content/mishmish/mm-ar-r10-f3-which-cat-001/storyboard3.json",
-  "storyboard_sha256": "13781208f2bca3f4ec66d680ab76743bcafca7941df9f28d560d4baba8de7da2",
+  "storyboard_sha256": "02e4859b9897df2bee1b630071a1c70cc49c7f4c9498442d2067b100f4425d57",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-15T05:15:18Z",
+  "rendered_at_utc": "2026-12-15T06:20:10Z",
   "rendered_from_branch": "operator/content-render-mm-which-cat-r14-2026-12-14",
   "assets": [
     {
@@ -77,31 +77,6 @@
   "slides": [
     {
       "slide": "slide-01.jpg",
-      "asset": "app_companions_ar",
-      "at_s": 0.0,
-      "crop": [
-        0.2211,
-        0.5085,
-        0.7791,
-        0.965
-      ],
-      "caption_style": "outline",
-      "text": "أيّ قطّ في مشمش يشبهك؟",
-      "sub": "اختر واحدًا قبل أن تقلب",
-      "px": 96,
-      "lines": [
-        "أيّ قطّ في مشمش",
-        "يشبهك؟"
-      ],
-      "sub_layout": {
-        "px": 56,
-        "lines": [
-          "اختر واحدًا قبل أن تقلب"
-        ]
-      }
-    },
-    {
-      "slide": "slide-02.jpg",
       "asset": "app_companion_ar",
       "at_s": 0.0,
       "crop": [
@@ -111,118 +86,129 @@
         0.815
       ],
       "caption_style": "band",
-      "text": "رفاق مشمش يرافقون صلاتك",
-      "sub": "واحد منهم فقط يشبهك. اكتب رقمه في التعليقات",
+      "text": "أيّ قطّ يشبهك؟",
+      "sub": "",
       "px": 96,
       "lines": [
-        "رفاق مشمش",
-        "يرافقون صلاتك"
+        "أيّ قطّ يشبهك؟"
+      ],
+      "sub_layout": null,
+      "band": "solid"
+    },
+    {
+      "slide": "slide-02.jpg",
+      "asset": "app_companion_ar",
+      "at_s": 0.0,
+      "crop": [
+        0.295,
+        0.408,
+        0.695,
+        0.735
+      ],
+      "caption_style": "band",
+      "text": "اختر من السبعة",
+      "sub": "اكتب رقمه في التعليقات",
+      "px": 96,
+      "lines": [
+        "اختر من السبعة"
       ],
       "sub_layout": {
         "px": 56,
         "lines": [
-          "واحد منهم فقط يشبهك. اكتب رقمه",
-          "في التعليقات"
+          "اكتب رقمه في التعليقات"
         ]
-      }
+      },
+      "band": "solid"
     },
     {
       "slide": "slide-03.jpg",
       "asset": "app_companions_ar",
       "at_s": 0.0,
       "crop": [
-        0.0,
-        0.235,
-        0.33,
-        0.4645
+        0.011,
+        0.227,
+        0.312,
+        0.473
       ],
       "caption_style": "outline",
-      "text": "أول من يقف للصلاة",
+      "text": "أول المصلّين",
       "sub": "١",
       "px": 96,
       "lines": [
-        "أول من يقف للصلاة"
+        "أول المصلّين"
       ],
       "sub_layout": {
         "px": 56,
         "lines": [
           "١"
         ]
-      }
+      },
+      "band": "solid"
     },
     {
       "slide": "slide-04.jpg",
       "asset": "app_companions_ar",
       "at_s": 0.0,
       "crop": [
-        0.67,
-        0.265,
-        0.98,
-        0.47
+        0.681,
+        0.262,
+        0.938,
+        0.473
       ],
       "caption_style": "outline",
-      "text": "عنده نصيحة لكل موقف",
+      "text": "دائم النصح",
       "sub": "٢",
       "px": 96,
       "lines": [
-        "عنده نصيحة لكل",
-        "موقف"
+        "دائم النصح"
       ],
       "sub_layout": {
         "px": 56,
         "lines": [
           "٢"
         ]
-      }
+      },
+      "band": "solid"
     },
     {
       "slide": "slide-05.jpg",
       "asset": "app_companions_ar",
       "at_s": 0.0,
       "crop": [
-        0.2005,
+        0.181,
         0.4935,
-        0.418,
-        0.6715
+        0.41,
+        0.681
       ],
       "caption_style": "outline",
-      "text": "أناقة الجمعة طوال الأسبوع",
-      "sub": "٣",
+      "text": "٣  أناقة الجمعة",
+      "sub": "",
       "px": 96,
       "lines": [
-        "أناقة الجمعة طوال",
-        "الأسبوع"
+        "٣ أناقة الجمعة"
       ],
-      "sub_layout": {
-        "px": 56,
-        "lines": [
-          "٣"
-        ]
-      }
+      "sub_layout": null,
+      "band": "solid"
     },
     {
       "slide": "slide-06.jpg",
       "asset": "app_companions_ar",
       "at_s": 0.0,
       "crop": [
-        0.565,
-        0.497,
-        0.785,
-        0.677
+        0.547,
+        0.501,
+        0.766,
+        0.68
       ],
       "caption_style": "outline",
-      "text": "أذكار ثم قهوة",
-      "sub": "٤",
+      "text": "٤  أذكار ثم قهوة",
+      "sub": "",
       "px": 96,
       "lines": [
-        "أذكار ثم قهوة"
+        "٤ أذكار ثم قهوة"
       ],
-      "sub_layout": {
-        "px": 56,
-        "lines": [
-          "٤"
-        ]
-      }
+      "sub_layout": null,
+      "band": "solid"
     },
     {
       "slide": "slide-07.jpg",
@@ -230,48 +216,49 @@
       "at_s": 0.0,
       "crop": [
         0.69,
-        0.7,
-        0.97,
-        0.875
+        0.693,
+        0.916,
+        0.878
       ],
       "caption_style": "outline",
-      "text": "كل صلاة في وقتها",
+      "text": "صلاته بوقتها",
       "sub": "٥",
       "px": 96,
       "lines": [
-        "كل صلاة في وقتها"
+        "صلاته بوقتها"
       ],
       "sub_layout": {
         "px": 56,
         "lines": [
           "٥"
         ]
-      }
+      },
+      "band": "solid"
     },
     {
       "slide": "slide-08.jpg",
       "asset": "app_companions_ar",
       "at_s": 0.0,
       "crop": [
-        0.355,
-        0.7,
-        0.635,
-        0.875
+        0.364,
+        0.686,
+        0.598,
+        0.8775
       ],
       "caption_style": "outline",
-      "text": "نعسان، ويصحى للفجر",
+      "text": "يقاوم النعاس",
       "sub": "٦",
       "px": 96,
       "lines": [
-        "نعسان، ويصحى",
-        "للفجر"
+        "يقاوم النعاس"
       ],
       "sub_layout": {
         "px": 56,
         "lines": [
           "٦"
         ]
-      }
+      },
+      "band": "solid"
     },
     {
       "slide": "slide-09.jpg",
@@ -295,7 +282,8 @@
         "lines": [
           "٧"
         ]
-      }
+      },
+      "band": "solid"
     },
     {
       "slide": "slide-10.jpg",
@@ -308,23 +296,24 @@
         0.8
       ],
       "caption_style": "band",
-      "text": "اختر رفيقك في مشمش",
-      "sub": "مشمش برو اشتراك يتجدد تلقائيًا.\nآب ستور وجوجل بلاي",
+      "text": "اختر رفيقك",
+      "sub": "مشمش Pro اشتراك يتجدد تلقائيًا",
       "px": 96,
       "lines": [
-        "اختر رفيقك في",
-        "مشمش"
+        "اختر رفيقك"
       ],
       "sub_layout": {
         "px": 56,
         "lines": [
-          "مشمش برو اشتراك يتجدد تلقائيًا.",
-          "آب ستور وجوجل بلاي"
+          "مشمش Pro اشتراك يتجدد",
+          "تلقائيًا"
         ]
-      }
+      },
+      "band": "solid"
     }
   ],
   "fonts": [
-    "NotoSansArabic-Bold.ttf"
+    "NotoSansArabic-Bold.ttf",
+    "DejaVuSans-Bold.ttf"
   ]
 }

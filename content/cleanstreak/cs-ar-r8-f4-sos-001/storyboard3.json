@@ -6,7 +6,7 @@
   "lang": "ar-SA",
   "format": "F4",
   "arabic_font": "sans",
-  "notes": "cs:marketing:2026-12-15-h00. Strategy cs-s33: app on screen for 100% of the clip (no stock footage), craving moment stated as the hook over the real counter screen at 0.0 s. Replaces the 13 Dec after-work hook (cs-ar-hand-car-001: TT 71 views, 1.23 s avg watch): same trigger (a craving), different opener (app screen + question instead of a scenery setup). Tests growth-watch w51 tactic 1 ('keep the app on screen almost the whole clip'). Assets: live ar-SA App Store screenshots 01/02/03/06/07 (demo data, itunes lookup id 6759622418 country=sa, read 15 Dec 2026, version 3.0.8). Crops for 01 and 03 are copied from rendered pieces (cs-ar-r4-f4-askdays-001 / r7). Crops for 02, 06 and 07 are NEW (same frame as 01): check on the contact sheet that no store headline or status bar shows; if one does, tighten top to 0.14 and re-render only that shot. Committed 15 Dec by prop:cs:content-r8-commit-render:2026-12-15 in the r7 shape: assets list -> object keyed by the former asset id (the 'id' field removed; render3 ASSET_KEYS has no 'id'); each shot's flat caption/at/until -> captions: [{text, at, until}] (render3 SHOT_KEYS has no 'caption'/'at'/'until'). No on-screen text, crop, duration, end card, sound or post caption changed. Not rendered, not reviewed.",
+  "notes": "cs:marketing:2026-12-15-h00. Strategy cs-s33: app on screen for 100% of the clip (no stock footage), craving moment stated as the hook over the real counter screen at 0.0 s. Replaces the 13 Dec after-work hook (cs-ar-hand-car-001: TT 71 views, 1.23 s avg watch): same trigger (a craving), different opener (app screen + question instead of a scenery setup). Tests growth-watch w51 tactic 1 ('keep the app on screen almost the whole clip'). Assets: live ar-SA App Store screenshots 01/03/06/07 (demo data, itunes lookup id 6759622418 country=sa, read 15 Dec 2026, version 3.0.8). 15 Dec r8 review: 02 has no craving control. Use a closer view of 01 for logging. Reframe 07 to clear clipped exercise text and 06 to exclude the clipped top row. Check revised edges, legibility and UI overlays on rerender.",
   "post_caption": "لما تجيك الرغبة، عطها دقيقة قبل لا تقرر: سجّلها، سوّ تمرين اليوم، وارجع لسببك.\nوش أكثر شي يساعدك وقت الرغبة؟ اكتبه تحت.\nCleanStreak يتطلّب اشتراكًا على آب ستور. ليس علاجًا طبيًا.",
   "_strategy": {
     "id": "cs-s33",
@@ -20,7 +20,7 @@
   "_review_focus": [
     "Hook cell (0.3 s): «جتك الرغبة الحين؟» readable, band does not cover the counter ring digits.",
     "Every caption cell: max 2 lines (text + «بيانات تجريبية»); a third line is a FAIL.",
-    "Shots 2, 3, 4 use NEW crops of screenshots 02 (daily), 07 (workbook), 06 (reasons): no store headline, no status bar, no bezel edge; band does not hide the element the caption names.",
+    "Shots 2, 3, 4 use revised crops of screenshots 01 (log detail), 07 (workbook), 06 (reasons): no store headline, no status bar, no bezel edge; band does not hide the element the caption names.",
     "No Latin inside an Arabic caption line; «CleanStreak» only on the end card in its own block.",
     "App screens only for 10.4 s: check the 2 s static-frame rule is met by the push-in (owner 14 Dec hard-fail list)."
   ],
@@ -37,14 +37,6 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/ab/95/8dab9504-1169-fe51-2893-7a893eee8051/2026-11-16-ar-SA-01-progress.png/1290x2796bb.png",
       "page_url": "https://apps.apple.com/sa/app/id6759622418",
       "title": "CleanStreak ar-SA App Store screenshot 01 (progress counter, demo data)",
-      "author": "CleanStreak"
-    },
-    "daily": {
-      "type": "image",
-      "source": "app",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d2/46/68/d24668d0-c098-87ae-b635-5d1ebacea694/2026-11-16-ar-SA-02-daily.png/1290x2796bb.png",
-      "page_url": "https://apps.apple.com/sa/app/id6759622418",
-      "title": "CleanStreak ar-SA App Store screenshot 02 (daily check-in, demo data)",
       "author": "CleanStreak"
     },
     "workbook": {
@@ -84,9 +76,9 @@
       ]
     },
     {
-      "asset": "daily",
+      "asset": "counter",
       "duration": 2.2,
-      "crop": [0.035, 0.131, 0.965, 0.892],
+      "crop": [0.122, 0.274, 0.878, 0.892],
       "push_in": 0.03,
       "caption_style": "band",
       "captions": [
@@ -96,7 +88,7 @@
     {
       "asset": "workbook",
       "duration": 2.2,
-      "crop": [0.035, 0.131, 0.965, 0.892],
+      "crop": [0.097, 0.210, 0.906, 0.872],
       "push_in": 0.03,
       "caption_style": "band",
       "captions": [
@@ -106,8 +98,8 @@
     {
       "asset": "reasons",
       "duration": 2.0,
-      "crop": [0.035, 0.131, 0.965, 0.892],
-      "push_in": 0.03,
+      "crop": [0.082, 0.170, 0.965, 0.892],
+      "push_in": 0.01,
       "caption_style": "band",
       "captions": [
         {"text": "وارجع لسببك\nبيانات تجريبية", "at": 0.0, "until": 2.0}
@@ -142,7 +134,7 @@
   },
   "_claims": [
     "Counter of time since quitting: live ar-SA description + screenshot 01.",
-    "Logging cravings/mood in the daily check-in: live description (mood logging) + screenshot 02.",
+    "Logging a craving: screenshot 01 shows سجّل الرغبة.",
     "Daily exercise: live description (daily exercises) + screenshot 07.",
     "Reasons and savings: screenshot 06 title 'savings-and-reasons' + description (savings estimates).",
     "Milestones: description + screenshot 03.",

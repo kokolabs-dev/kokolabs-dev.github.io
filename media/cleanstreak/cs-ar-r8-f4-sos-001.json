@@ -5,10 +5,10 @@
   "lang": "ar-SA",
   "format": "F4",
   "storyboard": "content/cleanstreak/cs-ar-r8-f4-sos-001/storyboard3.json",
-  "storyboard_sha256": "ae51c0635a6a9b8da3e0d96921cfee96ccbf2145ccb5a85599168c0c6abad6df",
+  "storyboard_sha256": "43e980fe5dd971f3041b1ffb0d1aa1ec22b23a3f1e5cac4b210abc4c89e8c4e4",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-15T00:17:13Z",
+  "rendered_at_utc": "2026-12-15T00:39:14Z",
   "rendered_from_branch": "operator/content-cs-ar-r8-2026-12-15",
   "assets": [
     {
@@ -21,22 +21,7 @@
       "page_url": "https://apps.apple.com/sa/app/id6759622418",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "2df1a08b9bc9f545a2dc4c74ec89b7dc524609e7aa3691867466127028237d52",
-      "width": 1287,
-      "height": 2796,
-      "duration_s": null
-    },
-    {
-      "name": "daily",
-      "type": "image",
-      "source": "app",
-      "title": "CleanStreak ar-SA App Store screenshot 02 (daily check-in, demo data)",
-      "author": "CleanStreak",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d2/46/68/d24668d0-c098-87ae-b635-5d1ebacea694/2026-11-16-ar-SA-02-daily.png/1290x2796bb.png",
-      "page_url": "https://apps.apple.com/sa/app/id6759622418",
-      "licence": "own app: public store screenshot (demo data)",
-      "licence_url": null,
-      "sha256": "fde31aea02076b1f37c41e75f571eb9fd6ad6db1617fb434b21e81a233ebf6ce",
+      "sha256": "cd5dffd9885a9b905afadbb748fd970718acae016f6486b52d4b8f7bfd3bc19b",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -51,7 +36,7 @@
       "page_url": "https://apps.apple.com/sa/app/id6759622418",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "7cd13ac101af957e394b556fdb2b47124ad6be59ca5896a1d3fc720560723863",
+      "sha256": "09cca551a91a759c8bc03773fde81f96c5b9f836931403c0a4b76112701f22c3",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -66,7 +51,7 @@
       "page_url": "https://apps.apple.com/sa/app/id6759622418",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "ae882c4d149aa2f3364dab388bdb7ca623216e5a33cf2833089ba10d38c34341",
+      "sha256": "c2cfd8539d760f2f5180573d094c5f8b432fe1d32ccdc5ed4f2c5f3fbd0a15e6",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -107,7 +92,7 @@
     "duration_s": 12.6,
     "video_codec": "h264",
     "audio_codec": "aac",
-    "size_bytes": 1984675,
+    "size_bytes": 1922376,
     "crf": 20,
     "integrated_lufs": -13.8
   },
@@ -152,13 +137,13 @@
       ]
     },
     {
-      "asset": "daily",
+      "asset": "counter",
       "duration_s": 2.2,
       "start_s": 0.0,
       "crop": [
-        0.035,
-        0.131,
-        0.965,
+        0.122,
+        0.274,
+        0.878,
         0.892
       ],
       "push_in": 0.03,
@@ -182,10 +167,10 @@
       "duration_s": 2.2,
       "start_s": 0.0,
       "crop": [
-        0.035,
-        0.131,
-        0.965,
-        0.892
+        0.097,
+        0.21,
+        0.906,
+        0.872
       ],
       "push_in": 0.03,
       "caption_style": "band",
@@ -208,12 +193,12 @@
       "duration_s": 2.0,
       "start_s": 0.0,
       "crop": [
-        0.035,
-        0.131,
+        0.082,
+        0.17,
         0.965,
         0.892
       ],
-      "push_in": 0.03,
+      "push_in": 0.01,
       "caption_style": "band",
       "captions": [
         {

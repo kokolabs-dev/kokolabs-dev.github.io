@@ -1,9 +1,9 @@
 # render-shorts: `operator/content-render-mm-which-cat-r14-2026-12-14`
 
 - Branch: `operator/content-render-mm-which-cat-r14-2026-12-14`
-- Storyboard commit: `ce2605027412041a325e9b26ed8b39295cc7a864` (the rendered media are committed on top of it)
-- Run: https://github.com/kokolabs-dev/kokolabs-dev.github.io/actions/runs/49291071710/attempts/1
-- Time (UTC): 2026-12-14T12:56:52Z
+- Storyboard commit: `9747d1f0ea51a3bbf304295594c78889caf88bba` (the rendered media are committed on top of it)
+- Run: https://github.com/kokolabs-dev/kokolabs-dev.github.io/actions/runs/49469360580/attempts/1
+- Time (UTC): 2026-12-15T05:15:56Z
 
 ## render-shorts
 
@@ -43,7 +43,7 @@
 | unchanged | carousel | `content/cleanstreak/cs-ar-r3-f3-7tips-001/storyboard3.json` | 10 slides | 0.00 MB | [poster](posters/cleanstreak-cs-ar-r3-f3-7tips-001.jpg) · [contact sheet](posters/cleanstreak-cs-ar-r3-f3-7tips-001.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-render-mm-which-cat-r14-2026-12-14/media/cleanstreak/cs-ar-r3-f3-7tips-001/slide-01.jpg |
 | unchanged | video | `content/cleanstreak/cs-ar-r3-f4-ramadan-001/storyboard3.json` | 14.2 s, None LUFS | 4.33 MB | [poster](posters/cleanstreak-cs-ar-r3-f4-ramadan-001.jpg) · [contact sheet](posters/cleanstreak-cs-ar-r3-f4-ramadan-001.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-render-mm-which-cat-r14-2026-12-14/media/cleanstreak/cs-ar-r3-f4-ramadan-001.mp4 |
 | unchanged | video | `content/mishmish/mm-ar-r10-f1-dhuhr-lunch-001/storyboard3.json` | 14.0 s, None LUFS | 3.14 MB | [poster](posters/mishmish-mm-ar-r10-f1-dhuhr-lunch-001.jpg) · [contact sheet](posters/mishmish-mm-ar-r10-f1-dhuhr-lunch-001.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-render-mm-which-cat-r14-2026-12-14/media/mishmish/mm-ar-r10-f1-dhuhr-lunch-001.mp4 |
-| rendered | carousel | `content/mishmish/mm-ar-r10-f3-which-cat-001/storyboard3.json` | 10 slides | 2.50 MB | [poster](posters/mishmish-mm-ar-r10-f3-which-cat-001.jpg) · [contact sheet](posters/mishmish-mm-ar-r10-f3-which-cat-001.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-render-mm-which-cat-r14-2026-12-14/media/mishmish/mm-ar-r10-f3-which-cat-001/slide-01.jpg |
+| rendered | carousel | `content/mishmish/mm-ar-r10-f3-which-cat-001/storyboard3.json` | 10 slides | 2.49 MB | [poster](posters/mishmish-mm-ar-r10-f3-which-cat-001.jpg) · [contact sheet](posters/mishmish-mm-ar-r10-f3-which-cat-001.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-render-mm-which-cat-r14-2026-12-14/media/mishmish/mm-ar-r10-f3-which-cat-001/slide-01.jpg |
 | unchanged | video | `content/mishmish/mm-ar-r12-f1-isha-dinner-001/storyboard3.json` | 12.0 s, None LUFS | 2.40 MB | [poster](posters/mishmish-mm-ar-r12-f1-isha-dinner-001.jpg) · [contact sheet](posters/mishmish-mm-ar-r12-f1-isha-dinner-001.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-render-mm-which-cat-r14-2026-12-14/media/mishmish/mm-ar-r12-f1-isha-dinner-001.mp4 |
 | unchanged | carousel | `content/mishmish/mm-ar-r12-f2-dhuhr-doubt-001/storyboard3.json` | 2 slides | 0.00 MB | [poster](posters/mishmish-mm-ar-r12-f2-dhuhr-doubt-001.jpg) · [contact sheet](posters/mishmish-mm-ar-r12-f2-dhuhr-doubt-001.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-render-mm-which-cat-r14-2026-12-14/media/mishmish/mm-ar-r12-f2-dhuhr-doubt-001/slide-01.jpg |
 | unchanged | carousel | `content/mishmish/mm-ar-r12-f3-adhan-iqama-001/storyboard3.json` | 10 slides | 0.00 MB | [poster](posters/mishmish-mm-ar-r12-f3-adhan-iqama-001.jpg) · [contact sheet](posters/mishmish-mm-ar-r12-f3-adhan-iqama-001.contact.png) | https://raw.githubusercontent.com/kokolabs-dev/kokolabs-dev.github.io/operator/content-render-mm-which-cat-r14-2026-12-14/media/mishmish/mm-ar-r12-f3-adhan-iqama-001/slide-01.jpg |

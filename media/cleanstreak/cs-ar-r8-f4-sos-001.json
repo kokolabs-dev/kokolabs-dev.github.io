@@ -5,26 +5,41 @@
   "lang": "ar-SA",
   "format": "F4",
   "storyboard": "content/cleanstreak/cs-ar-r8-f4-sos-001/storyboard3.json",
-  "storyboard_sha256": "d7484fd4fe8e213fef7c4dbee5574c7aed5cb0ee2b24208af657d143116d9e08",
+  "storyboard_sha256": "a69d68e3fdf1d82209d8e42dc2c4b118a5104469d615a91f5ca180eb0988d671",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-15T01:28:31Z",
+  "rendered_at_utc": "2026-12-15T03:07:05Z",
   "rendered_from_branch": "operator/content-cs-ar-r8-2026-12-15",
   "assets": [
     {
-      "name": "counter",
-      "type": "image",
-      "source": "app",
-      "title": "CleanStreak ar-SA App Store screenshot 01 (progress counter, demo data)",
-      "author": "CleanStreak",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/ab/95/8dab9504-1169-fe51-2893-7a893eee8051/2026-11-16-ar-SA-01-progress.png/1290x2796bb.png",
-      "page_url": "https://apps.apple.com/sa/app/id6759622418",
-      "licence": "own app: public store screenshot (demo data)",
-      "licence_url": null,
-      "sha256": "2df1a08b9bc9f545a2dc4c74ec89b7dc524609e7aa3691867466127028237d52",
-      "width": 1287,
-      "height": 2796,
-      "duration_s": null
+      "name": "szr_night",
+      "type": "video",
+      "source": "pixabay",
+      "title": "Dubai Sheikh Zayed Road at night (long exposure, light trails)",
+      "author": "engrahmad2653",
+      "url": "https://cdn.pixabay.com/video/2025/08/27/300130_large.mp4",
+      "page_url": "https://pixabay.com/videos/dubai-united-arab-emirates-300130/",
+      "licence": "Pixabay Content License",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "sha256": "cf6a93c908713da6c8b69811bf74378fd86dff5ab7bd97101ca82200ae6f3dd7",
+      "width": 3240,
+      "height": 2160,
+      "duration_s": 21.3
+    },
+    {
+      "name": "crescent",
+      "type": "video",
+      "source": "pixabay",
+      "title": "Crescent moon and moving clouds",
+      "author": "motionstock",
+      "url": "https://cdn.pixabay.com/video/2019/09/24/27186-362518474_large.mp4",
+      "page_url": "https://pixabay.com/videos/crescent-moon-cloud-night-sky-27186/",
+      "licence": "Pixabay Content License",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "sha256": "d2ea684c76e937c8b3000cf7e57e932ce0d5b56d1237a2e120c76eb6803d4e40",
+      "width": 3840,
+      "height": 2160,
+      "duration_s": 10.0
     },
     {
       "name": "workbook",
@@ -36,22 +51,7 @@
       "page_url": "https://apps.apple.com/sa/app/id6759622418",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "7cd13ac101af957e394b556fdb2b47124ad6be59ca5896a1d3fc720560723863",
-      "width": 1287,
-      "height": 2796,
-      "duration_s": null
-    },
-    {
-      "name": "reasons",
-      "type": "image",
-      "source": "app",
-      "title": "CleanStreak ar-SA App Store screenshot 06 (savings and reasons, demo data)",
-      "author": "CleanStreak",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7c/ea/d0/7cead01a-10f9-e90f-0b4e-0e6eb3282572/2026-11-16-ar-SA-06-savings-and-reasons.png/1290x2796bb.png",
-      "page_url": "https://apps.apple.com/sa/app/id6759622418",
-      "licence": "own app: public store screenshot (demo data)",
-      "licence_url": null,
-      "sha256": "ae882c4d149aa2f3364dab388bdb7ca623216e5a33cf2833089ba10d38c34341",
+      "sha256": "09cca551a91a759c8bc03773fde81f96c5b9f836931403c0a4b76112701f22c3",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -72,7 +72,7 @@
       "duration_s": null
     }
   ],
-  "post_caption": "جتك الرغبة تدخّن؟ جرّب تمرين تنفّس، وذكّر نفسك ليه وقفت.\nوش يساعدك وقت الرغبة؟\nCleanStreak يتطلّب اشتراكًا على آب ستور. ليس علاجًا طبيًا.",
+  "post_caption": "إعلان\nجتك الرغبة تدخّن؟ جرّب تمرين تنفّس، وذكّر نفسك ليه وقفت.\nوش يساعدك وقت الرغبة؟\nCleanStreak يتطلّب اشتراكًا على آب ستور. ليس علاجًا طبيًا.",
   "contact_sheet": "cleanstreak-cs-ar-r8-f4-sos-001.contact.png",
   "_tracking": {
     "tiktok": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-ar-r8-sos&mt=8",
@@ -92,7 +92,7 @@
     "duration_s": 8.6,
     "video_codec": "h264",
     "audio_codec": "aac",
-    "size_bytes": 1116156,
+    "size_bytes": 1931853,
     "crf": 20,
     "integrated_lufs": -13.9
   },
@@ -111,27 +111,26 @@
   },
   "shots": [
     {
-      "asset": "counter",
+      "asset": "szr_night",
       "duration_s": 1.6,
-      "start_s": 0.0,
+      "start_s": 3.0,
       "crop": [
-        0.035,
-        0.131,
-        0.965,
-        0.892
+        0.0,
+        0.0,
+        1.0,
+        1.0
       ],
       "push_in": 0.01,
-      "caption_style": "band",
+      "caption_style": "outline",
       "captions": [
         {
-          "text": "جتك رغبة تدخّن؟\nبيانات تجريبية",
+          "text": "جتك رغبة تدخّن؟",
           "at": 0.0,
           "until": 1.6,
           "pop": "none",
           "px": 92,
           "lines": [
-            "جتك رغبة تدخّن؟",
-            "بيانات تجريبية"
+            "جتك رغبة تدخّن؟"
           ]
         }
       ]
@@ -141,12 +140,12 @@
       "duration_s": 1.8,
       "start_s": 0.0,
       "crop": [
-        0.035,
-        0.192,
-        0.901,
-        0.901
+        0.047,
+        0.195,
+        0.887,
+        0.882
       ],
-      "push_in": 0.01,
+      "push_in": 0.0,
       "caption_style": "band",
       "captions": [
         {
@@ -163,34 +162,8 @@
       ]
     },
     {
-      "asset": "reasons",
-      "duration_s": 1.7,
-      "start_s": 0.0,
-      "crop": [
-        0.056,
-        0.17,
-        0.965,
-        0.892
-      ],
-      "push_in": 0.01,
-      "caption_style": "band",
-      "captions": [
-        {
-          "text": "تذكّر ليه وقفت\nبيانات تجريبية",
-          "at": 0.0,
-          "until": 1.7,
-          "pop": "none",
-          "px": 92,
-          "lines": [
-            "تذكّر ليه وقفت",
-            "بيانات تجريبية"
-          ]
-        }
-      ]
-    },
-    {
       "asset": "milestones",
-      "duration_s": 1.6,
+      "duration_s": 1.7,
       "start_s": 0.0,
       "crop": [
         0.036,
@@ -202,14 +175,39 @@
       "caption_style": "band",
       "captions": [
         {
-          "text": "شوف الأيام اللي عدّت\nبيانات تجريبية",
+          "text": "شوف كم يوم عدّى\nبيانات تجريبية",
           "at": 0.0,
-          "until": 1.6,
+          "until": 1.7,
           "pop": "none",
           "px": 92,
           "lines": [
-            "شوف الأيام اللي عدّت",
+            "شوف كم يوم عدّى",
             "بيانات تجريبية"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "crescent",
+      "duration_s": 1.6,
+      "start_s": 6.0,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "push_in": 0.01,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "تذكّر ليه وقفت",
+          "at": 0.0,
+          "until": 1.4,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "تذكّر ليه وقفت"
           ]
         }
       ]

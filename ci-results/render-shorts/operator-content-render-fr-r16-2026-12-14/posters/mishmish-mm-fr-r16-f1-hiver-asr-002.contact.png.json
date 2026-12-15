@@ -1,8 +1,8 @@
 {
   "mp4": "mm-fr-r16-f1-hiver-asr-002.mp4",
-  "duration_s": 9.8,
+  "duration_s": 12.2,
   "xfade_s": 0.0,
-  "grid": "4x1",
+  "grid": "4x2",
   "cell": "540x960",
   "cells": [
     {
@@ -11,15 +11,23 @@
     },
     {
       "label": "shot 1",
-      "t": 1.5
+      "t": 2.1
     },
     {
       "label": "shot 2",
-      "t": 5.4
+      "t": 5.2
+    },
+    {
+      "label": "shot 3",
+      "t": 6.8
+    },
+    {
+      "label": "shot 4",
+      "t": 8.3
     },
     {
       "label": "end card",
-      "t": 8.8
+      "t": 10.7
     }
   ],
   "labels_drawn": true

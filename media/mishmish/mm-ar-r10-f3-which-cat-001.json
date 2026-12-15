@@ -5,10 +5,10 @@
   "lang": "ar",
   "format": "F3 identity-quiz story carousel",
   "storyboard": "content/mishmish/mm-ar-r10-f3-which-cat-001/storyboard3.json",
-  "storyboard_sha256": "71b16d6c3e345e2a946b6afa71b5c4de2f4165713cffb3c5e601004c7e4df992",
+  "storyboard_sha256": "13781208f2bca3f4ec66d680ab76743bcafca7941df9f28d560d4baba8de7da2",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-14T12:56:19Z",
+  "rendered_at_utc": "2026-12-15T05:15:18Z",
   "rendered_from_branch": "operator/content-render-mm-which-cat-r14-2026-12-14",
   "assets": [
     {
@@ -42,7 +42,7 @@
       "duration_s": null
     }
   ],
-  "post_caption": "أيّ قطّ يشبهك؟ أنا أقرب إلى زوزو قبل الفجر.\nاكتب اسم قطّك في التعليقات، والقطّ الأكثر اختيارًا يأخذ الجزء الثاني.\nفي مشمش تختار رفيقًا يرافق صلواتك وعاداتك اليومية. مشمش Pro اشتراك يتجدد تلقائيًا.",
+  "post_caption": "أيّ قطّ يشبهك؟ أنا أشبه القطّ رقم ٦ قبل الفجر.\nاكتب رقم القطّ الذي يشبهك في التعليقات. والجزء الثاني عن القطّ الذي يحصل على أكبر عدد من الأصوات.\nفي مشمش تختار رفيقًا يرافق صلواتك وعاداتك اليومية. مشمش Pro اشتراك يتجدد تلقائيًا.",
   "contact_sheet": "mishmish-mm-ar-r10-f3-which-cat-001.contact.png",
   "_tracking": {
     "account": {
@@ -112,7 +112,7 @@
       ],
       "caption_style": "band",
       "text": "رفاق مشمش يرافقون صلاتك",
-      "sub": "واحد منهم فقط يشبهك. اكتب اسمه في التعليقات",
+      "sub": "واحد منهم فقط يشبهك. اكتب رقمه في التعليقات",
       "px": 96,
       "lines": [
         "رفاق مشمش",
@@ -121,8 +121,8 @@
       "sub_layout": {
         "px": 56,
         "lines": [
-          "واحد منهم فقط يشبهك. اكتب",
-          "اسمه في التعليقات"
+          "واحد منهم فقط يشبهك. اكتب رقمه",
+          "في التعليقات"
         ]
       }
     },
@@ -138,12 +138,17 @@
       ],
       "caption_style": "outline",
       "text": "أول من يقف للصلاة",
-      "sub": "",
+      "sub": "١",
       "px": 96,
       "lines": [
         "أول من يقف للصلاة"
       ],
-      "sub_layout": null
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "١"
+        ]
+      }
     },
     {
       "slide": "slide-04.jpg",
@@ -157,13 +162,18 @@
       ],
       "caption_style": "outline",
       "text": "عنده نصيحة لكل موقف",
-      "sub": "",
+      "sub": "٢",
       "px": 96,
       "lines": [
         "عنده نصيحة لكل",
         "موقف"
       ],
-      "sub_layout": null
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "٢"
+        ]
+      }
     },
     {
       "slide": "slide-05.jpg",
@@ -177,33 +187,42 @@
       ],
       "caption_style": "outline",
       "text": "أناقة الجمعة طوال الأسبوع",
-      "sub": "",
+      "sub": "٣",
       "px": 96,
       "lines": [
         "أناقة الجمعة طوال",
         "الأسبوع"
       ],
-      "sub_layout": null
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "٣"
+        ]
+      }
     },
     {
       "slide": "slide-06.jpg",
       "asset": "app_companions_ar",
       "at_s": 0.0,
       "crop": [
-        0.5823,
-        0.4985,
-        0.7693,
-        0.6515
+        0.565,
+        0.497,
+        0.785,
+        0.677
       ],
       "caption_style": "outline",
-      "text": "أذكار الصباح قبل القهوة",
-      "sub": "",
+      "text": "أذكار ثم قهوة",
+      "sub": "٤",
       "px": 96,
       "lines": [
-        "أذكار الصباح قبل",
-        "القهوة"
+        "أذكار ثم قهوة"
       ],
-      "sub_layout": null
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "٤"
+        ]
+      }
     },
     {
       "slide": "slide-07.jpg",
@@ -217,12 +236,17 @@
       ],
       "caption_style": "outline",
       "text": "كل صلاة في وقتها",
-      "sub": "",
+      "sub": "٥",
       "px": 96,
       "lines": [
         "كل صلاة في وقتها"
       ],
-      "sub_layout": null
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "٥"
+        ]
+      }
     },
     {
       "slide": "slide-08.jpg",
@@ -236,32 +260,42 @@
       ],
       "caption_style": "outline",
       "text": "نعسان، ويصحى للفجر",
-      "sub": "",
+      "sub": "٦",
       "px": 96,
       "lines": [
         "نعسان، ويصحى",
         "للفجر"
       ],
-      "sub_layout": null
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "٦"
+        ]
+      }
     },
     {
       "slide": "slide-09.jpg",
       "asset": "app_companions_ar",
       "at_s": 0.0,
       "crop": [
-        0.03,
-        0.7,
-        0.31,
+        0.022,
+        0.674,
+        0.268,
         0.875
       ],
       "caption_style": "outline",
       "text": "تفرح بكل خطوة",
-      "sub": "",
+      "sub": "٧",
       "px": 96,
       "lines": [
         "تفرح بكل خطوة"
       ],
-      "sub_layout": null
+      "sub_layout": {
+        "px": 56,
+        "lines": [
+          "٧"
+        ]
+      }
     },
     {
       "slide": "slide-10.jpg",

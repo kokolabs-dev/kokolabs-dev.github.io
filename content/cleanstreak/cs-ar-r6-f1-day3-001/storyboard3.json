@@ -106,7 +106,7 @@
     {
       "asset": "counter",
       "duration": 2.4,
-      "crop": [0.035, 0.131, 0.965, 0.892],
+      "crop": [0.1285, 0.285, 0.8715, 0.893],
       "push_in": 0.03,
       "caption_style": "band",
       "captions": [
@@ -116,7 +116,7 @@
     {
       "asset": "workbook",
       "duration": 2.4,
-      "crop": [0.041, 0.0, 1.0, 0.7845],
+      "crop": [0.058, 0.2667, 0.942, 0.9903],
       "push_in": 0.03,
       "caption_style": "band",
       "captions": [
@@ -126,7 +126,7 @@
     {
       "asset": "milestones",
       "duration": 1.8,
-      "crop": [0.036, 0.128, 0.964, 0.8875],
+      "crop": [0.1349, 0.3455, 0.9267, 0.9936],
       "push_in": 0.03,
       "caption_style": "band",
       "captions": [

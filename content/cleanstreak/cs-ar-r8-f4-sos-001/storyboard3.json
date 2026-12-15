@@ -117,11 +117,12 @@
       "crop": [
         0.0,
         0.266,
-        0.485,
-        0.6638
+        0.388,
+        0.58424
       ],
       "push_in": 0.01,
-      "_r6": "Check-mark column only (rows 1-5, left of the row text at x>=0.502, below the header card text that ends at y 0.262). No readable app text in frame, so nothing can ghost through the band or sit in a UI zone. 1.73x scale-up of flat UI: check softness on the native frame."
+      "_r6": "Check-mark column only (rows 1-5, left of the row text at x>=0.502, below the header card text that ends at y 0.262). No readable app text in frame, so nothing can ghost through the band or sit in a UI zone. 1.73x scale-up of flat UI: check softness on the native frame.",
+      "_r6r2": "REJECTED at render 382d80af (prop:cs:review-render-ar-r8-r6-r2): the 88% band (render3 BAND_ALPHA 224, y~208-555 for two 92 px lines) let row-1 check icon (src y 0.376, out y~438) ghost through beside «بيانات تجريبية». New crop = same 9:16 ratio zoomed 1.25x (2.16x upscale, was 1.73x), top kept at 0.266: band now covers src 0.300-0.358, i.e. only the empty gap between the header card edge (0.297) and the row-1 icon top (0.366). Expected: card edge out y~187 (above band), row-1 icon top out y~606 (51 px below band), rows 1-3 visible, row 4 cut at the bottom edge. Re-review: no icon under the band, and native-size sharpness at 2.16x."
     },
     {
       "asset": "crescent",

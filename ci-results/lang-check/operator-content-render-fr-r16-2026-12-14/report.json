@@ -5,7 +5,7 @@
     "files_checked": 53,
     "files_skipped": 0,
     "files_error": 0,
-    "strings_checked": 440,
+    "strings_checked": 438,
     "requests": 53,
     "blocking": 123,
     "justified": 149,
@@ -569,7 +569,7 @@
       "kind": "storyboard",
       "language": "fr-BE",
       "language_source": "field",
-      "strings": 10,
+      "strings": 9,
       "requests": 1,
       "status": "ok",
       "matches": 6,
@@ -581,7 +581,7 @@
       "kind": "storyboard",
       "language": "fr-BE",
       "language_source": "field",
-      "strings": 9,
+      "strings": 8,
       "requests": 1,
       "status": "ok",
       "matches": 8,
@@ -4424,7 +4424,9 @@
       "replacements": [
         "تختارنها",
         "تختارانها",
-        "تختارينها"
+        "تختارينها",
+        "تخت ارونها",
+        "تختا رونها"
       ],
       "severity": "blocking",
       "justification": null
@@ -4704,7 +4706,9 @@
       "replacements": [
         "تختارنها",
         "تختارانها",
-        "تختارينها"
+        "تختارينها",
+        "تخت ارونها",
+        "تختا رونها"
       ],
       "severity": "blocking",
       "justification": null
@@ -7673,7 +7677,7 @@
     },
     {
       "file": "content/mishmish/mm-fr-r16-f1-hiver-asr-002/storyboard3.json",
-      "where": "shots[2].captions[0].text",
+      "where": "shots[1].captions[1].text",
       "language": "fr-BE",
       "text": "Tu pries, puis\n« J’ai prié »",
       "match": "»",
@@ -8407,8 +8411,8 @@
   "tool": "lang-check",
   "api": "https://api.languagetool.org/v2/check",
   "branch": "operator/content-render-fr-r16-2026-12-14",
-  "commit": "d5aeaa503e39acc27004ab56a9b90d9cdb9c7db8",
-  "generated_utc": "2026-12-14T17:33:28Z",
+  "commit": "097d647eed83567b8ddbd200dfe30a8dcf16059a",
+  "generated_utc": "2026-12-15T00:41:00Z",
   "language_map": {
     "fr": "fr-BE",
     "nl": "nl-BE",

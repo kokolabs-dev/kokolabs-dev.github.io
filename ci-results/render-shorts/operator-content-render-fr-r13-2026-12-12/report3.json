@@ -91,7 +91,8 @@
         "media/mishmish/mm-ar-r12-f2-dhuhr-doubt-001/slide-02.jpg"
       ],
       "poster": "media/mishmish/mm-ar-r12-f2-dhuhr-doubt-001/slide-01.jpg",
-      "status": "unchanged"
+      "size_bytes": 390152,
+      "status": "rendered"
     },
     {
       "app": "mishmish",
@@ -112,7 +113,8 @@
         "media/mishmish/mm-ar-r12-f3-adhan-iqama-001/slide-10.jpg"
       ],
       "poster": "media/mishmish/mm-ar-r12-f3-adhan-iqama-001/slide-01.jpg",
-      "status": "unchanged"
+      "size_bytes": 1799683,
+      "status": "rendered"
     },
     {
       "app": "mishmish",
@@ -293,8 +295,7 @@
       "poster": "media/mishmish/mm-ar-r9-f1-asr-scroll-002.jpg",
       "size_bytes": 2010854,
       "duration_s": 12.4,
-      "lufs": -13.8,
-      "status": "rendered"
+      "status": "unchanged"
     },
     {
       "storyboard": "content/mishmish/mm-ar-r9-f3-5adhans-001/storyboard3.json",

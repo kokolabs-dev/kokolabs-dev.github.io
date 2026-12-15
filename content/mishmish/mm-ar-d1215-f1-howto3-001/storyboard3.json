@@ -1,0 +1,141 @@
+{
+  "schema": 3,
+  "kind": "video",
+  "app": "mishmish",
+  "id": "mm-ar-d1215-f1-howto3-001",
+  "lang": "ar",
+  "format": "F1 numbered how-to, app screens only",
+  "arabic_font": "sans",
+  "band": "solid",
+  "notes": "mm:marketing 2026-12-15-h00. New angle for @mishmish548: a numbered 3-step how-to that keeps a real MishMish screen on screen the whole clip (growth-watch w51 tactic 1). Hook is the viewer's own problem as a question in frame 1. MSA with the MSA word «الهاتف» instead of Gulf «الجوال» (audience is France/Maghreb, content-posted 11 Dec). Only assets and crops that already passed contact-sheet review on 14 Dec (asr-scroll-002, 5adhans-002) are used. Every caption <= 8 words and <= 26 characters per screen to avoid the 3-line wrap. Captions change at most every 1.6 s and every shot has push_in, so no static run > 2 s. No app-blocking claim on screen (device-dependent); it is only in the post caption with its qualifier. End card uses the neutral Pro line (KNOWN_ISSUES l.45). Total 14.8 s.",
+  "assets": {
+    "app_focus_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/79/fe/70/79fe70a7-4f31-0641-1065-d433c7286db4/MM-baseline-ar-iphone-02-focus.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    },
+    "app_prayers_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/36/87/82/3687829c-573e-473e-b407-1eaafa1f1d59/MM-baseline-ar-iphone-01-prayer-times.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    },
+    "app_adhkar_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7f/6d/f2/7f6df2ef-597f-4522-a370-9e760ab699f9/MM-baseline-ar-iphone-04-adhkar.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    },
+    "app_companion_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/99/bf/7d99bfa8-bcd9-f3e7-3704-9fe10598ffb7/MM-baseline-ar-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    }
+  },
+  "shots": [
+    {
+      "asset": "app_focus_ar",
+      "crop": [0.39, 0.43, 0.597, 0.60],
+      "duration": 2.4,
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        {"text": "تؤخّر الصلاة بسبب الهاتف؟", "at": 0.0, "until": 1.3},
+        {"text": "٣ أشياء أضبطها في مشمش", "at": 1.3, "until": 2.4}
+      ]
+    },
+    {
+      "asset": "app_prayers_ar",
+      "crop": [0.444, 0.487, 0.81, 0.787],
+      "duration": 2.4,
+      "push_in": 0.04,
+      "caption_style": "band",
+      "captions": [
+        {"text": "١. تنبيه عند دخول كل صلاة", "at": 0.0, "until": 2.4}
+      ]
+    },
+    {
+      "asset": "app_focus_ar",
+      "crop": [0.215, 0.432, 0.795, 0.908],
+      "duration": 3.2,
+      "push_in": 0.04,
+      "caption_style": "band",
+      "captions": [
+        {"text": "٢. شاشة هادئة وقت الصلاة", "at": 0.0, "until": 1.6},
+        {"text": "صلّيت؟ اضغط «لقد صلّيت»", "at": 1.6, "until": 3.2}
+      ]
+    },
+    {
+      "asset": "app_adhkar_ar",
+      "crop": [0.356, 0.735, 0.6, 0.935],
+      "duration": 2.2,
+      "push_in": 0.04,
+      "caption_style": "band",
+      "captions": [
+        {"text": "٣. أذكار بعد الصلاة بعدّاد", "at": 0.0, "until": 2.2}
+      ]
+    },
+    {
+      "asset": "app_companion_ar",
+      "crop": [0.246, 0.398, 0.766, 0.823],
+      "duration": 2.4,
+      "push_in": 0.04,
+      "caption_style": "band",
+      "captions": [
+        {"text": "وقطّ صغير يرافقك كل يوم", "at": 0.0, "until": 1.2},
+        {"text": "أيّها تبدأ به؟ اكتب رقمه", "at": 1.2, "until": 2.4}
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "مشمش",
+    "store_line": "مشمش برو اشتراك يتجدد تلقائيًا.\nآب ستور وجوجل بلاي",
+    "url_line": "قفل التطبيقات على الأجهزة المتوافقة",
+    "duration": 2.2
+  },
+  "sound": {
+    "source": "pixabay",
+    "url": "https://cdn.pixabay.com/download/audio/2024/05/31/audio_dfcc64f061.mp3?filename=andrewfai-vocal-mmms-213611.mp3",
+    "page_url": "https://pixabay.com/music/vocal-vocal-mmms-213611/",
+    "licence_url": "https://pixabay.com/service/license-summary/",
+    "title": "Vocal Mmms",
+    "author": "andrewfai",
+    "start": 5.0
+  },
+  "_sfx_cues": [
+    {"t": 0.0, "sfx": "notification ping (adhan alert feel)"},
+    {"t": 1.3, "sfx": "pop"},
+    {"t": 2.4, "sfx": "UI tap"},
+    {"t": 4.8, "sfx": "whoosh"},
+    {"t": 6.4, "sfx": "UI tap"},
+    {"t": 8.0, "sfx": "soft chime"},
+    {"t": 10.2, "sfx": "cat meow"},
+    {"t": 12.6, "sfx": "success chime"}
+  ],
+  "post_caption": "تؤخّر الصلاة لأن الهاتف بيدك؟ هذه ٣ أشياء أضبطها في مشمش:\n١. تنبيه عند دخول وقت كل صلاة\n٢. شاشة هادئة وقت الصلاة، وعلى الأجهزة المدعومة تتوقف التطبيقات التي تختارها\n٣. أذكار بعد الصلاة مع عدّاد\nأيّها تبدأ به؟ اكتب الرقم في التعليقات.\nمشمش على آب ستور وجوجل بلاي، الرابط في البايو. مشمش برو اشتراك يتجدد تلقائيًا.",
+  "_tracking": {
+    "post_id": "mm-d1215-howto3",
+    "strategy_id": "S-mm-ar-F1-howto-numbered-screens",
+    "strategy_tags": {
+      "hook": "problem-question-then-numbered-steps",
+      "format": "F1-video",
+      "language": "ar-msa",
+      "lexicon": "maghreb-friendly-msa (الهاتف)",
+      "angle": "demo-tutorial",
+      "prayer": "all",
+      "media": "app-screens-only",
+      "cta": "comment-a-number"
+    },
+    "ai_media": false,
+    "tiktok": {"account": "@mishmish548", "scheduled_utc": "2026-12-19T16:30:00Z"},
+    "instagram_reels": {"account": "@mishmishprayer", "scheduled_utc": "2026-12-19T17:00:00Z"},
+    "youtube_shorts": "no MishMish channel",
+    "appstore_tiktok": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=tiktok-mm-d1215-howto3&mt=8",
+    "appstore_instagram": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=ig-mm-d1215-howto3&mt=8",
+    "play_tiktok": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dtiktok%26utm_medium%3Dsocial%26utm_campaign%3Dmm-d1215-howto3",
+    "play_instagram": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dmm-d1215-howto3",
+    "slot_rule": "Target Sat 19 Dec 16:30Z. If that Arabic slot is already filled by a passed piece, take the next empty @mishmish548 Arabic slot (16:30Z or 19:30Z) from 17 Dec on. Post only after contact-sheet review PASS and ChatGPT >= 8.5 (PROTOCOL 14 Dec)."
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "schema": 3,
+  "kind": "carousel",
+  "variant": "story",
+  "app": "mishmish",
+  "id": "mm-ar-d1215-f3-fajrdiff-001",
+  "lang": "ar",
+  "format": "F3 explainer carousel, app screens only",
+  "arabic_font": "sans",
+  "band": "solid",
+  "notes": "mm:marketing 2026-12-15-h00. Explainer carousel answering a question Muslims in Europe really argue about: why two apps (or an app and the mosque) show different Fajr times. Answer: different calculation methods (Fajr sun angle 18 deg = Muslim World League, 15 = ISNA, 12 = UOIF-style; facts to be confirmed by the ChatGPT domain read, Q2). Payoff: MishMish lets you choose the method (live ar description: «بحسب المكان وطريقة الحساب اللذين تختارهما»). No organisation is named on the slides to avoid taking sides; the advice is 'follow your mosque's calendar'. Comment prompt asks for the city: native engagement, no fake comment. Assets and crops only from the 14 Dec PASSED 5adhans-002 carousel. Every slide <= 8 words, one line of text where possible, no Latin, no degree sign (written as «درجة»). TikTok photo mode only (IG carousels reach 0-8 people, content-posted 11 Dec rule 4). No AI media.",
+  "assets": {
+    "app_prayers_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/36/87/82/3687829c-573e-473e-b407-1eaafa1f1d59/MM-baseline-ar-iphone-01-prayer-times.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    },
+    "app_focus_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/79/fe/70/79fe70a7-4f31-0641-1065-d433c7286db4/MM-baseline-ar-iphone-02-focus.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    },
+    "app_companion_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/99/bf/7d99bfa8-bcd9-f3e7-3704-9fe10598ffb7/MM-baseline-ar-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    }
+  },
+  "slides": [
+    {"asset": "app_prayers_ar", "crop": [0.444, 0.487, 0.81, 0.787], "text": "لماذا يختلف وقت الفجر بين تطبيقين؟"},
+    {"asset": "app_focus_ar", "crop": [0.39, 0.43, 0.597, 0.60], "text": "تطبيق يقول ٦:٤٠ والمسجد ٧:١٠؟"},
+    {"asset": "app_prayers_ar", "crop": [0.444, 0.487, 0.81, 0.787], "text": "السبب: طريقة الحساب"},
+    {"asset": "app_focus_ar", "crop": [0.39, 0.43, 0.597, 0.60], "text": "الفجر يُحسب بزاوية الشمس تحت الأفق"},
+    {"asset": "app_prayers_ar", "crop": [0.444, 0.487, 0.81, 0.787], "text": "١٨ أو ١٥ أو ١٢ درجة"},
+    {"asset": "app_focus_ar", "crop": [0.39, 0.43, 0.597, 0.60], "text": "في أوروبا قد يبلغ الفرق عشرات الدقائق"},
+    {"asset": "app_prayers_ar", "crop": [0.444, 0.487, 0.81, 0.787], "text": "الأفضل: اتبع تقويم مسجدك"},
+    {"asset": "app_prayers_ar", "crop": [0.444, 0.487, 0.81, 0.787], "text": "في مشمش تختار طريقة الحساب"},
+    {"asset": "app_focus_ar", "crop": [0.215, 0.432, 0.795, 0.908], "text": "كم دقيقة الفرق عندك؟ اكتب مدينتك"},
+    {"asset": "app_companion_ar", "crop": [0.246, 0.398, 0.766, 0.823], "text": "مشمش يرافق صلاتك", "sub": "مشمش برو اشتراك يتجدد تلقائيًا."}
+  ],
+  "post_caption": "لماذا يختلف وقت الفجر بين تطبيق وآخر، أو بين التطبيق والمسجد؟\nكل تطبيق يحسب الفجر بزاوية للشمس تحت الأفق، والجهات تختلف: ١٨ أو ١٥ أو ١٢ درجة. في أوروبا قد يصل الفرق إلى عشرات الدقائق.\nالأفضل أن تتبع تقويم مسجدك. في مشمش تختار طريقة الحساب التي تناسبه.\nكم دقيقة الفرق عندك؟ اكتب مدينتك في التعليقات.\nمشمش على آب ستور وجوجل بلاي، الرابط في البايو. مشمش برو اشتراك يتجدد تلقائيًا.",
+  "_tracking": {
+    "post_id": "mm-d1215-fajrdiff",
+    "strategy_id": "S-mm-ar-F3-explainer-fajr-methods",
+    "strategy_tags": {
+      "hook": "curiosity-why-question",
+      "format": "F3-carousel-10",
+      "language": "ar-msa",
+      "angle": "education+demo-payoff",
+      "prayer": "fajr",
+      "media": "app-screens-only",
+      "cta": "comment-your-city"
+    },
+    "ai_media": false,
+    "tiktok_photo": {"account": "@mishmish548", "scheduled_utc": "2026-12-20T10:30:00Z"},
+    "instagram": "not posted: IG carousels reach 0-8 people (content-posted 11 Dec, rule 4)",
+    "youtube_shorts": "no MishMish channel",
+    "appstore_tiktok": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=tiktok-mm-d1215-fajrdiff&mt=8",
+    "play_tiktok": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dtiktok%26utm_medium%3Dsocial%26utm_campaign%3Dmm-d1215-fajrdiff",
+    "slot_rule": "Target Sun 20 Dec 10:30Z TikTok photo mode. If taken, next empty 10:30Z @mishmish548 slot from 17 Dec on. Slide 2's example times are illustrative (a question, not a claim about one city); if the ChatGPT domain read (Q2) objects, replace slide 2 with «تطبيقان، وقتان مختلفان للفجر؟». Post only after review PASS and ChatGPT >= 8.5."
+  }
+}

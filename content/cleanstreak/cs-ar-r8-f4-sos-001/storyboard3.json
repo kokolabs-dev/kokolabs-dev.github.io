@@ -6,36 +6,63 @@
   "lang": "ar-SA",
   "format": "F4",
   "arabic_font": "sans",
-  "notes": "cs-s33, 15 Dec r2. Keep the question over the app. Cut directly to an exercise, then a reason and the checked days. Drop the repeated counter zoom and log instruction because the button is in the platform caption area. Recheck the m1 mix against the new 8.6 s cut.",
-  "post_caption": "جتك الرغبة تدخّن؟ جرّب تمرين تنفّس، وذكّر نفسك ليه وقفت.\nوش يساعدك وقت الرغبة؟\nCleanStreak يتطلّب اشتراكًا على آب ستور. ليس علاجًا طبيًا.",
+  "notes": "cs-s33 r4. Night craving, breathing exercise, progress, then return to the night sky. Leave the final 0.2 s of sky clean for the renderer end-card sample.",
+  "post_caption": "إعلان\nجتك الرغبة تدخّن؟ جرّب تمرين تنفّس، وذكّر نفسك ليه وقفت.\nوش يساعدك وقت الرغبة؟\nCleanStreak يتطلّب اشتراكًا على آب ستور. ليس علاجًا طبيًا.",
   "_strategy": {
     "id": "cs-s33",
-    "hook_type": "craving-moment question over the app screen",
-    "format": "F4 app-screen-only video",
+    "hook_type": "night craving question",
+    "format": "F4 night footage and app demo",
     "language": "ar-SA (Saudi everyday wording)",
     "demo_vs_story": "demo",
     "cta": "comment prompt (what helps you at the craving moment)",
     "replaces": "cs-ar-hand-car-001 (13 Dec, after-work craving, setup-line opener)"
   },
   "_review_focus": [
-    "Check the opening question by 0.3 s, then four distinct screens. Keep the demo label visible.",
-    "Check the middle breathing card, green reason and checked days at phone size, including both sides of each cut.",
-    "Check end-card fade and listen to the final remix before clearance."
+    "Check night footage for logos, phone-size contrast and sharpness. Inspect workbook top and bottom at native size, especially the first pixel of the next heading.",
+    "Check demo labels, milestone rows and subscription against platform controls. No approval until final media review.",
+    "Check 6.50-6.70 s clean sky, card fade, both sides of cuts and final m1 by ear."
   ],
   "_sound_m1": "Coordinator remix rule: publish the Pixabay bed + real UI taps/whoosh remix (-13 to -14 LUFS), not the CC0 render placeholder.",
   "_tracking": {
     "tiktok": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-ar-r8-sos&mt=8",
     "instagram": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=ig-cs-ar-r8-sos&mt=8",
-    "strategy_tags": {"strategy": "cs-s33", "hook": "craving-question-on-screen", "format": "F4-app-only-video", "lang": "ar-SA", "mode": "demo"}
+    "strategy_tags": {
+      "strategy": "cs-s33",
+      "hook": "craving-question-on-screen",
+      "format": "F4-app-only-video",
+      "lang": "ar-SA",
+      "mode": "demo"
+    }
   },
   "assets": {
-    "counter": {
-      "type": "image",
-      "source": "app",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/ab/95/8dab9504-1169-fe51-2893-7a893eee8051/2026-11-16-ar-SA-01-progress.png/1290x2796bb.png",
-      "page_url": "https://apps.apple.com/sa/app/id6759622418",
-      "title": "CleanStreak ar-SA App Store screenshot 01 (progress counter, demo data)",
-      "author": "CleanStreak"
+    "szr_night": {
+      "type": "video",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2025/08/27/300130_large.mp4",
+      "page_url": "https://pixabay.com/videos/dubai-united-arab-emirates-300130/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": [
+        "no-identifiable-faces",
+        "no-logos",
+        "not-ai-generated"
+      ],
+      "title": "Dubai Sheikh Zayed Road at night (long exposure, light trails)",
+      "author": "engrahmad2653",
+      "notes": "Page re-read 13 Dec 2026. no-identifiable-faces: high-angle long exposure, cars are light trails, no person tag. no-logos: to be confirmed by looking at the contact sheet (skyscraper rooftop names possible). not-ai-generated: no AI label or AI tag on the page; uploader profile 'Photography lover in Dubai'."
+    },
+    "crescent": {
+      "type": "video",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2019/09/24/27186-362518474_large.mp4",
+      "page_url": "https://pixabay.com/videos/crescent-moon-cloud-night-sky-27186/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": [
+        "no-identifiable-faces",
+        "no-logos",
+        "not-ai-generated"
+      ],
+      "title": "Crescent moon and moving clouds",
+      "author": "motionstock"
     },
     "workbook": {
       "type": "image",
@@ -43,14 +70,6 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/b0/9a/38b09a9b-ad45-e893-c816-a35dfda84a50/2026-11-16-ar-SA-07-daily-workbook.png/1290x2796bb.png",
       "page_url": "https://apps.apple.com/sa/app/id6759622418",
       "title": "CleanStreak ar-SA App Store screenshot 07 (daily workbook exercise, demo data)",
-      "author": "CleanStreak"
-    },
-    "reasons": {
-      "type": "image",
-      "source": "app",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7c/ea/d0/7cead01a-10f9-e90f-0b4e-0e6eb3282572/2026-11-16-ar-SA-06-savings-and-reasons.png/1290x2796bb.png",
-      "page_url": "https://apps.apple.com/sa/app/id6759622418",
-      "title": "CleanStreak ar-SA App Store screenshot 06 (savings and reasons, demo data)",
       "author": "CleanStreak"
     },
     "milestones": {
@@ -63,10 +82,72 @@
     }
   },
   "shots": [
-    {"asset": "counter", "duration": 1.6, "crop": [0.035, 0.131, 0.965, 0.892], "push_in": 0.01, "caption_style": "band", "captions": [{"text": "جتك رغبة تدخّن؟\nبيانات تجريبية", "at": 0.0, "until": 1.6}]},
-    {"asset": "workbook", "duration": 1.8, "crop": [0.035, 0.192, 0.901, 0.901], "push_in": 0.01, "caption_style": "band", "captions": [{"text": "جرّب تمرين تنفّس\nبيانات تجريبية", "at": 0.0, "until": 1.8}]},
-    {"asset": "reasons", "duration": 1.7, "crop": [0.056, 0.17, 0.965, 0.892], "push_in": 0.01, "caption_style": "band", "captions": [{"text": "تذكّر ليه وقفت\nبيانات تجريبية", "at": 0.0, "until": 1.7}]},
-    {"asset": "milestones", "duration": 1.6, "crop": [0.036, 0.128, 0.964, 0.8875], "push_in": 0.01, "caption_style": "band", "captions": [{"text": "شوف الأيام اللي عدّت\nبيانات تجريبية", "at": 0.0, "until": 1.6}]}
+    {
+      "asset": "szr_night",
+      "duration": 1.6,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "جتك رغبة تدخّن؟",
+          "at": 0.0,
+          "until": 1.6
+        }
+      ],
+      "start": 3.0,
+      "push_in": 0.01
+    },
+    {
+      "asset": "workbook",
+      "duration": 1.8,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "جرّب تمرين تنفّس\nبيانات تجريبية",
+          "at": 0.0,
+          "until": 1.8
+        }
+      ],
+      "crop": [
+        0.047,
+        0.195,
+        0.887,
+        0.882
+      ],
+      "push_in": 0.0
+    },
+    {
+      "asset": "milestones",
+      "duration": 1.7,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "شوف كم يوم عدّى\nبيانات تجريبية",
+          "at": 0.0,
+          "until": 1.7
+        }
+      ],
+      "crop": [
+        0.036,
+        0.128,
+        0.964,
+        0.8875
+      ],
+      "push_in": 0.01
+    },
+    {
+      "asset": "crescent",
+      "duration": 1.6,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "تذكّر ليه وقفت",
+          "at": 0.0,
+          "until": 1.4
+        }
+      ],
+      "start": 6.0,
+      "push_in": 0.01
+    }
   ],
   "end_card": {
     "app_name": "CleanStreak",
@@ -85,11 +166,6 @@
     "notes": "Placeholder only. Recut the coordinator remix to 8.6 s and check by ear."
   },
   "_claims": [
-    "Counter of time since quitting: live ar-SA description + screenshot 01.",
-    "Daily exercise: live description (daily exercises) + screenshot 07.",
-    "Reasons and savings: screenshot 06 title 'savings-and-reasons' + description (savings estimates).",
-    "Milestones: description + screenshot 03.",
-    "Subscription: description says new users need Pro to finish setup -> «يتطلّب اشتراكًا» is true for CleanStreak 3.0.8.",
-    "No health outcome, duration-of-craving or success-rate claim anywhere."
+    "Breathing and progress shown in public demo screenshots 07 and 03. Remembering a reason is a prompt. No outcome claim. Subscription required for 3.0.8."
   ]
 }

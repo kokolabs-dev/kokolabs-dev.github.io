@@ -7,32 +7,59 @@
   "lang": "ar-SA",
   "format": "F3",
   "arabic_font": "sans",
-  "notes": "cs-s34, 15 Dec r2. Seven daily prompts, all on app screens. Replace soft landscape hand frames. Use the first reason and the middle breathing card instead of relying on the low log button or top-edge dollar amount. Day 7 asks for a review of progress rather than pointing to the bottom row.",
-  "post_caption": "أول أسبوع بدون دخان، يوم بيوم.\nأنت في أي يوم الحين؟ اكتب الرقم بالتعليقات.\nCleanStreak يتطلّب اشتراكًا على آب ستور. ليس علاجًا طبيًا.",
+  "notes": "cs-s34 r4. Seven prompts. Night scenes separate the exercises. Use real demo rows for the progress check. No hand footage, clipped reasons, library or day-one 45-day counter.",
+  "post_caption": "إعلان\nأول أسبوع بدون دخان، يوم بيوم.\nأنت في أي يوم الحين؟ اكتب الرقم بالتعليقات.\nCleanStreak يتطلّب اشتراكًا على آب ستور. ليس علاجًا طبيًا.",
   "_strategy": {
     "id": "cs-s34",
     "hook_type": "challenge / day-by-day series",
     "format": "F3 10-slide TikTok photo carousel",
     "language": "ar-SA (Saudi everyday wording)",
-    "demo_vs_story": "demo (each day = one app action)",
+    "demo_vs_story": "weekly prompts with exercise and milestone demos",
     "cta": "comment a number (which day are you on)"
   },
   "_review_focus": [
-    "Check all 10 demo labels and subscription on slide 10. Check the first-week hook and number prompt at phone size.",
-    "Verify the middle exercise and first reason. Check the title in the caption against the left book and verify the library under platform controls. Check every crop edge again."
+    "Check night footage for logos, phone-size contrast and sharpness. Inspect workbook top and bottom at native size, especially the first pixel of the next heading.",
+    "Check demo labels, milestone rows and subscription against platform controls. No approval until final media review."
   ],
   "_tracking": {
     "tiktok": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-ar-r8-week1&mt=8",
-    "strategy_tags": {"strategy": "cs-s34", "hook": "challenge-day-by-day", "format": "F3-carousel-10", "lang": "ar-SA", "mode": "demo"}
+    "strategy_tags": {
+      "strategy": "cs-s34",
+      "hook": "challenge-day-by-day",
+      "format": "F3-carousel-10",
+      "lang": "ar-SA",
+      "mode": "demo"
+    }
   },
   "assets": {
-    "counter": {
-      "type": "image",
-      "source": "app",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/ab/95/8dab9504-1169-fe51-2893-7a893eee8051/2026-11-16-ar-SA-01-progress.png/1290x2796bb.png",
-      "page_url": "https://apps.apple.com/sa/app/id6759622418",
-      "title": "CleanStreak ar-SA App Store screenshot 01 (progress counter, demo data)",
-      "author": "CleanStreak"
+    "szr_night": {
+      "type": "video",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2025/08/27/300130_large.mp4",
+      "page_url": "https://pixabay.com/videos/dubai-united-arab-emirates-300130/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": [
+        "no-identifiable-faces",
+        "no-logos",
+        "not-ai-generated"
+      ],
+      "title": "Dubai Sheikh Zayed Road at night (long exposure, light trails)",
+      "author": "engrahmad2653",
+      "notes": "Page re-read 13 Dec 2026. no-identifiable-faces: high-angle long exposure, cars are light trails, no person tag. no-logos: to be confirmed by looking at the contact sheet (skyscraper rooftop names possible). not-ai-generated: no AI label or AI tag on the page; uploader profile 'Photography lover in Dubai'."
+    },
+    "crescent": {
+      "type": "video",
+      "source": "pixabay",
+      "url": "https://cdn.pixabay.com/video/2019/09/24/27186-362518474_large.mp4",
+      "page_url": "https://pixabay.com/videos/crescent-moon-cloud-night-sky-27186/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": [
+        "no-identifiable-faces",
+        "no-logos",
+        "not-ai-generated"
+      ],
+      "title": "Crescent moon and moving clouds",
+      "author": "motionstock"
     },
     "workbook": {
       "type": "image",
@@ -40,22 +67,6 @@
       "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/b0/9a/38b09a9b-ad45-e893-c816-a35dfda84a50/2026-11-16-ar-SA-07-daily-workbook.png/1290x2796bb.png",
       "page_url": "https://apps.apple.com/sa/app/id6759622418",
       "title": "CleanStreak ar-SA App Store screenshot 07 (daily workbook exercise, demo data)",
-      "author": "CleanStreak"
-    },
-    "reasons": {
-      "type": "image",
-      "source": "app",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7c/ea/d0/7cead01a-10f9-e90f-0b4e-0e6eb3282572/2026-11-16-ar-SA-06-savings-and-reasons.png/1290x2796bb.png",
-      "page_url": "https://apps.apple.com/sa/app/id6759622418",
-      "title": "CleanStreak ar-SA App Store screenshot 06 (savings and reasons, demo data)",
-      "author": "CleanStreak"
-    },
-    "books": {
-      "type": "image",
-      "source": "app",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/13/2c/65132c84-e694-3dae-fec1-2849ab2b1b06/2026-11-16-ar-SA-04-books.png/1290x2796bb.png",
-      "page_url": "https://apps.apple.com/sa/app/id6759622418",
-      "title": "CleanStreak ar-SA App Store screenshot 04 (book library, demo data)",
       "author": "CleanStreak"
     },
     "milestones": {
@@ -68,19 +79,98 @@
     }
   },
   "slides": [
-    {"asset": "milestones", "crop": [0.036, 0.128, 0.964, 0.8875], "caption_style": "band", "text": "أول أسبوع بلا دخان\nوش تسوي كل يوم؟", "sub": "بيانات تجريبية"},
-    {"asset": "counter", "crop": [0.035, 0.131, 0.965, 0.892], "caption_style": "band", "text": "اليوم ١\nابدأ العدّ", "sub": "بيانات تجريبية"},
-    {"asset": "reasons", "crop": [0.056, 0.17, 0.965, 0.892], "caption_style": "band", "text": "اليوم ٢\nحدّد سببك", "sub": "بيانات تجريبية"},
-    {"asset": "workbook", "crop": [0.035, 0.192, 0.901, 0.901], "caption_style": "band", "text": "اليوم ٣\nجرّب تمرين تنفّس", "sub": "بيانات تجريبية"},
-    {"asset": "reasons", "crop": [0.056, 0.17, 0.965, 0.892], "caption_style": "band", "text": "اليوم ٤\nاقرأ سببك من جديد", "sub": "بيانات تجريبية"},
-    {"asset": "books", "crop": [0.086, 0.131, 0.965, 0.85], "caption_style": "band", "text": "اليوم ٥\nاقرأ «شجاعة البقاء»", "sub": "بيانات تجريبية"},
-    {"asset": "workbook", "crop": [0.035, 0.192, 0.901, 0.901], "caption_style": "band", "text": "اليوم ٦\nكرّر تمرين التنفّس", "sub": "بيانات تجريبية"},
-    {"asset": "milestones", "crop": [0.036, 0.128, 0.964, 0.8875], "caption_style": "band", "text": "اليوم ٧\nراجع إنجازاتك", "sub": "بيانات تجريبية"},
-    {"asset": "counter", "crop": [0.035, 0.131, 0.965, 0.892], "caption_style": "band", "text": "أي يوم وصلت؟\nاكتب الرقم تحت", "sub": "بيانات تجريبية"},
-    {"asset": "reasons", "crop": [0.056, 0.17, 0.965, 0.892], "caption_style": "band", "text": "CleanStreak\nتذكّر سببك", "sub": "بيانات تجريبية، يتطلّب اشتراكًا"}
+    {
+      "asset": "szr_night",
+      "at": 3,
+      "caption_style": "outline",
+      "text": "أول أسبوع بلا دخان",
+      "sub": "وش تسوي كل يوم؟"
+    },
+    {
+      "asset": "crescent",
+      "at": 1,
+      "caption_style": "outline",
+      "text": "١ | متى تشتهيها؟",
+      "sub": "بعد القهوة؟ قبل النوم؟"
+    },
+    {
+      "asset": "szr_night",
+      "at": 6,
+      "caption_style": "outline",
+      "text": "٢ | اكتب سببك",
+      "sub": "خلّه قريب منك"
+    },
+    {
+      "asset": "workbook",
+      "crop": [
+        0.047,
+        0.195,
+        0.887,
+        0.882
+      ],
+      "caption_style": "band",
+      "text": "٣ | جرّب التنفّس",
+      "sub": "بيانات تجريبية"
+    },
+    {
+      "asset": "crescent",
+      "at": 3,
+      "caption_style": "outline",
+      "text": "٤ | ارجع لسببك",
+      "sub": "اقرأ اللي كتبته"
+    },
+    {
+      "asset": "szr_night",
+      "at": 10,
+      "caption_style": "outline",
+      "text": "٥ | كلّم شخص تثق فيه",
+      "sub": "قل له كيف يساعدك"
+    },
+    {
+      "asset": "workbook",
+      "crop": [
+        0.047,
+        0.195,
+        0.887,
+        0.882
+      ],
+      "caption_style": "band",
+      "text": "٦ | كرّر التمرين",
+      "sub": "بيانات تجريبية"
+    },
+    {
+      "asset": "milestones",
+      "crop": [
+        0.036,
+        0.128,
+        0.964,
+        0.8875
+      ],
+      "caption_style": "band",
+      "text": "٧ | راجع إنجازاتك",
+      "sub": "بيانات تجريبية"
+    },
+    {
+      "asset": "crescent",
+      "at": 7,
+      "caption_style": "outline",
+      "text": "أي يوم وصلت؟",
+      "sub": "اكتب الرقم تحت"
+    },
+    {
+      "asset": "milestones",
+      "crop": [
+        0.036,
+        0.128,
+        0.964,
+        0.8875
+      ],
+      "caption_style": "band",
+      "text": "CleanStreak",
+      "sub": "بيانات تجريبية، يتطلّب اشتراكًا"
+    }
   ],
   "_claims": [
-    "Daily suggestions use the counter, reasons, exercises, books and checked milestones. No predicted outcome or savings amount.",
-    "Each app screen carries the demo label. The last slide names the subscription."
+    "Daily prompts are suggestions. Public demo screenshots 07 and 03 show breathing and milestones. No health or savings prediction. Subscription disclosed on slide 10 and in caption."
   ]
 }

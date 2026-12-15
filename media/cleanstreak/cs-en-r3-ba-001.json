@@ -5,10 +5,10 @@
   "lang": "en-US",
   "format": "F2",
   "storyboard": "content/cleanstreak/cs-en-r3-ba-001/storyboard3.json",
-  "storyboard_sha256": "69787e2ba37055d881fd3355ed3e71072951837ebfb14babb66ea34e54d891e2",
+  "storyboard_sha256": "0c24c33b2099653a3f7d5bfafe152607453c5031d4c2248e5f8a15a3a8df16e2",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-14T17:18:35Z",
+  "rendered_at_utc": "2026-12-15T06:20:45Z",
   "rendered_from_branch": "operator/content-cs-en-r3-001-2026-12-12",
   "assets": [
     {
@@ -36,7 +36,7 @@
       "page_url": "https://apps.apple.com/us/app/id6759622418",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "89d7b89f79c03a24578bf495493237d99da662c6b38cd2c19ad4efb9b6f550eb",
+      "sha256": "0764cb0d629efb970bce50eac1eda7cf4dfb966b54eb55dd1297bbab56e128c0",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -77,10 +77,10 @@
       "asset": "counter",
       "at_s": 0.0,
       "crop": [
-        0.195,
+        0.2115,
         0.28,
-        0.805,
-        0.78
+        0.7885,
+        0.7525
       ],
       "caption_style": "band",
       "text": "Example screen\nDemo data",
@@ -96,7 +96,8 @@
           "Subscription required, auto-renews.",
           "Not medical treatment."
         ]
-      }
+      },
+      "band": "solid"
     }
   ],
   "fonts": [

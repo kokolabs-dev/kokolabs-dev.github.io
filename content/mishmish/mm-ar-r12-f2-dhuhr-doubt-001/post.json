@@ -6,12 +6,12 @@
   "market": "SA",
   "strategy": "S-mm-ar-F2-before-after-did-i-pray",
   "strategy_tags": {"hook": "customer-question", "format": "F2-before-after-2", "language": "ar-msa", "mode": "problem+demo", "angle": "did-i-pray-dhuhr", "prayer": "dhuhr", "footage": "app-screens-only"},
-  "status": "WRITTEN, NOT RENDERED, NOT REVIEWED (13 Dec). Do not post or schedule until render3 has produced the 2 slides, the contact-sheet review writes PASS under content/REVIEW-RULE.md (checks 1-5 in storyboard notes) and ChatGPT scores it >= 8/10.",
+  "status": "14 Dec review (prop:mm:review-render-ar-r12): FAIL (not reviewable, contact sheet not prefetched); slide 1 moved from the 01 prayer-list crop to the 03 room crop, RE-RENDER NEEDED. Earlier: WRITTEN, NOT RENDERED, NOT REVIEWED (13 Dec). Do not post or schedule until render3 has produced the 2 slides, the contact-sheet review writes PASS under content/REVIEW-RULE.md (checks 1-5 in storyboard notes) and ChatGPT scores it >= 8/10.",
   "kind": "carousel",
   "slides_dir": "media/mishmish/mm-ar-r12-f2-dhuhr-doubt-001/",
   "slides": 2,
   "ai_media": false,
-  "ai_media_basis": "live ar App Store screenshots of 1.0.20 only (01, 02); no stock, no generated pixel",
+  "ai_media_basis": "live ar App Store screenshots of 1.0.20 only (03, 02); no stock, no generated pixel",
   "posts": [
     {"platform": "tiktok_photo", "account": "tiktok:@mishmish548", "scheduled_utc": "2026-12-23T10:30:00Z"}
   ],
@@ -24,7 +24,7 @@
     "log": "«كل صلاة تُسجَّل بضغطة» / caption «تضغط لقد صلّيت»: the 'لقد صلّيت' button on live ar screenshot 02 and the logged-prayer view on 06 (same claim as mm-ar-r10-f1-dhuhr-lunch-001)",
     "alert_focus": "caption only: prayer-time alert and focus screen, both in the live ar 1.0.20 description",
     "pro": "caption «مشمش Pro اشتراك يتجدد تلقائيًا.»; no free / optional / مجان / اختياري (a before-after carousel has no end card)",
-    "prayer_times": "none printed or claimed; the 01 crop excludes the demo times",
+    "prayer_times": "none printed or claimed; no prayer-list screen used since the 14 Dec fix",
     "testimonials": "none; the question is the viewer's, not a quoted user"
   },
   "tracking": {

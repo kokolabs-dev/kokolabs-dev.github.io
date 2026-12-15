@@ -1,0 +1,34 @@
+{
+  "mp4": "cs-ar-r4-f1-decision-001.mp4",
+  "duration_s": 10.2,
+  "xfade_s": 0.0,
+  "grid": "4x2",
+  "cell": "540x960",
+  "cells": [
+    {
+      "label": "hook 0.3s",
+      "t": 0.3
+    },
+    {
+      "label": "shot 1",
+      "t": 0.8
+    },
+    {
+      "label": "shot 2",
+      "t": 2.7
+    },
+    {
+      "label": "shot 3",
+      "t": 5.0
+    },
+    {
+      "label": "shot 4",
+      "t": 7.1
+    },
+    {
+      "label": "end card",
+      "t": 9.1
+    }
+  ],
+  "labels_drawn": true
+}

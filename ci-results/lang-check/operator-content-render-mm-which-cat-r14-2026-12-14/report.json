@@ -5,11 +5,11 @@
     "files_checked": 51,
     "files_skipped": 0,
     "files_error": 0,
-    "strings_checked": 421,
+    "strings_checked": 420,
     "requests": 51,
-    "blocking": 123,
-    "justified": 136,
-    "style": 65
+    "blocking": 125,
+    "justified": 132,
+    "style": 67
   },
   "files": [
     {
@@ -125,7 +125,7 @@
       "kind": "storyboard",
       "language": "ar",
       "language_source": "field",
-      "strings": 14,
+      "strings": 13,
       "requests": 1,
       "status": "ok",
       "matches": 7,
@@ -1325,31 +1325,73 @@
     },
     {
       "file": "content/mishmish/mm-ar-r10-f3-which-cat-001/storyboard3.json",
-      "where": "slides[1].sub",
+      "where": "slides[1].text",
       "language": "ar",
-      "text": "واحد منهم فقط يشبهك. اكتب رقمه في التعليقات",
-      "match": "واحد منهم",
-      "offset": 0,
+      "text": "اختر من السبعة",
+      "match": "من السبعة",
+      "offset": 5,
       "length": 9,
-      "rule_id": "syntax_125_mobtadaa_nakira_1",
-      "rule_description": "مبتدأ نكرة بعده حرف جر",
+      "rule_id": "grammar_0000_jar_plural",
+      "rule_description": "جار ومجرور  للجمع",
       "category_id": "TEST_NEW_FEATURES",
       "category_name": "grammar",
       "issue_type": "grammar",
-      "message": "لا يجوز الابتداء بنكرة، فيتقدم الخبر شبه الجملة مثلا \"كتابان عندك\" تصبح \"عندك كتابان\"\n\n: \"منهم واحد\"\n\n      ",
+      "message": ":انتبه لحرف الجر فالجمع المذكر السالم  يُجَرّ بالياء\n        \"من (السبعة)\"\n      ",
       "short_message": "",
       "replacements": [
-        "منهم واحد"
+        "من (السبعة)"
       ],
-      "severity": "justified",
-      "justification": "'واحد منهم فقط يشبهك': indefinite subject specified by منهم, grammatical as a nominal-sentence subject."
+      "severity": "blocking",
+      "justification": null
+    },
+    {
+      "file": "content/mishmish/mm-ar-r10-f3-which-cat-001/storyboard3.json",
+      "where": "slides[4].text",
+      "language": "ar",
+      "text": "٣  أناقة الجمعة",
+      "match": "  ",
+      "offset": 1,
+      "length": 2,
+      "rule_id": "WHITESPACE_RULE",
+      "rule_description": "فراغات متكررة (تنسيق سيئ)",
+      "category_id": "TYPOGRAPHY",
+      "category_name": "أخطاء مطبعية",
+      "issue_type": "whitespace",
+      "message": "خطأ إملائي محتمل: فراغ مكرر",
+      "short_message": "",
+      "replacements": [
+        " "
+      ],
+      "severity": "style",
+      "justification": null
+    },
+    {
+      "file": "content/mishmish/mm-ar-r10-f3-which-cat-001/storyboard3.json",
+      "where": "slides[5].text",
+      "language": "ar",
+      "text": "٤  أذكار ثم قهوة",
+      "match": "  ",
+      "offset": 1,
+      "length": 2,
+      "rule_id": "WHITESPACE_RULE",
+      "rule_description": "فراغات متكررة (تنسيق سيئ)",
+      "category_id": "TYPOGRAPHY",
+      "category_name": "أخطاء مطبعية",
+      "issue_type": "whitespace",
+      "message": "خطأ إملائي محتمل: فراغ مكرر",
+      "short_message": "",
+      "replacements": [
+        " "
+      ],
+      "severity": "style",
+      "justification": null
     },
     {
       "file": "content/mishmish/mm-ar-r10-f3-which-cat-001/storyboard3.json",
       "where": "slides[9].sub",
       "language": "ar",
-      "text": "مشمش برو اشتراك يتجدد تلقائيًا.\nآب ستور وجوجل بلاي",
-      "match": "برو",
+      "text": "مشمش Pro اشتراك يتجدد تلقائيًا",
+      "match": "Pro",
       "offset": 5,
       "length": 3,
       "rule_id": "HUNSPELL_RULE_AR",
@@ -1359,65 +1401,9 @@
       "issue_type": "misspelling",
       "message": "وُجد خطأ إملائي محتمل",
       "short_message": "خطأ إملائي",
-      "replacements": [
-        "ربو",
-        "بور",
-        "ورب",
-        "يرو",
-        "قرو"
-      ],
-      "severity": "justified",
-      "justification": "Transliteration of the subscription name Pro (اشتراك برو), as in the MishMish Arabic store listing; added 12 Dec 2026 for the r10 storyboards."
-    },
-    {
-      "file": "content/mishmish/mm-ar-r10-f3-which-cat-001/storyboard3.json",
-      "where": "slides[9].sub",
-      "language": "ar",
-      "text": "مشمش برو اشتراك يتجدد تلقائيًا.\nآب ستور وجوجل بلاي",
-      "match": "وجوجل",
-      "offset": 40,
-      "length": 5,
-      "rule_id": "HUNSPELL_RULE_AR",
-      "rule_description": "خطأ إملائي محتمل",
-      "category_id": "TYPOS",
-      "category_name": "أخطاء إملائية محتملة",
-      "issue_type": "misspelling",
-      "message": "وُجد خطأ إملائي محتمل",
-      "short_message": "خطأ إملائي",
-      "replacements": [
-        "وحوجل",
-        "لجوجو",
-        "وجودل",
-        "وجول",
-        "ووجل"
-      ],
-      "severity": "justified",
-      "justification": "\"and Google\" (و + جوجل) in the store line 'آب ستور وجوجل بلاي'; added 12 Dec 2026 for the r10 storyboards."
-    },
-    {
-      "file": "content/mishmish/mm-ar-r10-f3-which-cat-001/storyboard3.json",
-      "where": "slides[9].sub",
-      "language": "ar",
-      "text": "مشمش برو اشتراك يتجدد تلقائيًا.\nآب ستور وجوجل بلاي",
-      "match": "بلاي",
-      "offset": 46,
-      "length": 4,
-      "rule_id": "HUNSPELL_RULE_AR",
-      "rule_description": "خطأ إملائي محتمل",
-      "category_id": "TYPOS",
-      "category_name": "أخطاء إملائية محتملة",
-      "issue_type": "misspelling",
-      "message": "وُجد خطأ إملائي محتمل",
-      "short_message": "خطأ إملائي",
-      "replacements": [
-        "لباي",
-        "بالي",
-        "بليا",
-        "لبيا",
-        "بيال"
-      ],
-      "severity": "justified",
-      "justification": "\"Play\" transliterated, as in the Arabic store name Google Play (جوجل بلاي); added 12 Dec 2026 for the r10 storyboards."
+      "replacements": [],
+      "severity": "blocking",
+      "justification": null
     },
     {
       "file": "content/mishmish/mm-ar-r10-f3-which-cat-001/storyboard3.json",
@@ -4180,11 +4166,7 @@
       "message": "وُجد خطأ إملائي محتمل",
       "short_message": "خطأ إملائي",
       "replacements": [
-        "تختارنها",
-        "تختارانها",
-        "تختارينها",
-        "تخت ارونها",
-        "تختا رونها"
+        "تختارنها"
       ],
       "severity": "blocking",
       "justification": null
@@ -4295,9 +4277,7 @@
       "message": "وُجد خطأ إملائي محتمل",
       "short_message": "خطأ إملائي",
       "replacements": [
-        "الباثو",
-        "البانو",
-        "يولبا"
+        "الباثو"
       ],
       "severity": "blocking",
       "justification": null
@@ -4416,9 +4396,7 @@
       "replacements": [
         "تختارنها",
         "تختارانها",
-        "تختارينها",
-        "تخت ارونها",
-        "تختا رونها"
+        "تختارينها"
       ],
       "severity": "blocking",
       "justification": null
@@ -4811,9 +4789,7 @@
       "message": "وُجد خطأ إملائي محتمل",
       "short_message": "خطأ إملائي",
       "replacements": [
-        "الباثو",
-        "البانو",
-        "يولبا"
+        "الباثو"
       ],
       "severity": "blocking",
       "justification": null
@@ -5000,8 +4976,7 @@
       "short_message": "خطأ إملائي",
       "replacements": [
         "الباثو",
-        "البانو",
-        "يولبا"
+        "البانو"
       ],
       "severity": "blocking",
       "justification": null
@@ -8078,6 +8053,12 @@
       "reason": "Name of the afternoon prayer, the usual spelling among French-speaking Muslims; kept as in the MishMish app."
     },
     {
+      "match": "واحد منهم",
+      "lang": "ar",
+      "file": "content/mishmish/mm-ar-r10-f3-which-cat-001/**",
+      "reason": "'واحد منهم فقط يشبهك': indefinite subject specified by منهم, grammatical as a nominal-sentence subject."
+    },
+    {
       "match": "زوزو",
       "lang": "ar",
       "file": "content/mishmish/mm-ar-r10-f3-which-cat-001/**",
@@ -8087,8 +8068,8 @@
   "tool": "lang-check",
   "api": "https://api.languagetool.org/v2/check",
   "branch": "operator/content-render-mm-which-cat-r14-2026-12-14",
-  "commit": "9747d1f0ea51a3bbf304295594c78889caf88bba",
-  "generated_utc": "2026-12-15T05:17:33Z",
+  "commit": "69bf31e6c00ee50423fb52cad98f789f688b66c9",
+  "generated_utc": "2026-12-15T06:22:20Z",
   "language_map": {
     "fr": "fr-BE",
     "nl": "nl-BE",

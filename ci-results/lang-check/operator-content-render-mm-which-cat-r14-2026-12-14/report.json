@@ -8,8 +8,8 @@
     "strings_checked": 421,
     "requests": 51,
     "blocking": 123,
-    "justified": 137,
-    "style": 63
+    "justified": 136,
+    "style": 65
   },
   "files": [
     {
@@ -128,7 +128,7 @@
       "strings": 14,
       "requests": 1,
       "status": "ok",
-      "matches": 6,
+      "matches": 7,
       "warnings": [],
       "error": null
     },
@@ -1327,7 +1327,7 @@
       "file": "content/mishmish/mm-ar-r10-f3-which-cat-001/storyboard3.json",
       "where": "slides[1].sub",
       "language": "ar",
-      "text": "واحد منهم فقط يشبهك. اكتب اسمه في التعليقات",
+      "text": "واحد منهم فقط يشبهك. اكتب رقمه في التعليقات",
       "match": "واحد منهم",
       "offset": 0,
       "length": 9,
@@ -1423,32 +1423,53 @@
       "file": "content/mishmish/mm-ar-r10-f3-which-cat-001/storyboard3.json",
       "where": "post_caption",
       "language": "ar",
-      "text": "أيّ قطّ يشبهك؟ أنا أقرب إلى زوزو قبل الفجر.\nاكتب اسم قطّك في التعليقات، والقطّ الأكثر اختيارًا يأخذ الجزء الثاني.\nفي مشمش تختار رفيقًا يرافق صلواتك وعاداتك اليومية. مشمش Pro اشتراك يتجدد تلقائيًا.",
-      "match": "زوزو",
-      "offset": 28,
-      "length": 4,
-      "rule_id": "HUNSPELL_RULE_AR",
-      "rule_description": "خطأ إملائي محتمل",
-      "category_id": "TYPOS",
-      "category_name": "أخطاء إملائية محتملة",
-      "issue_type": "misspelling",
-      "message": "وُجد خطأ إملائي محتمل",
-      "short_message": "خطأ إملائي",
+      "text": "أيّ قطّ يشبهك؟ أنا أشبه القطّ رقم ٦ قبل الفجر.\nاكتب رقم القطّ الذي يشبهك في التعليقات. والجزء الثاني عن القطّ الذي يحصل على أكبر عدد من الأصوات.\nفي مشمش تختار رفيقًا يرافق صلواتك وعاداتك اليومية. مشمش Pro اشتراك يتجدد تلقائيًا.",
+      "match": "رقم",
+      "offset": 30,
+      "length": 3,
+      "rule_id": "AR_HOMOPHONES_REPLACE",
+      "rule_description": "كلمات متشابهة لفظا للتوضيح، يرجى التحقق منها مثل تشابه الظاء والضاد.",
+      "category_id": "CONFUSED_WORDS",
+      "category_name": "كلمات ملتبسة شائعة",
+      "issue_type": "uncategorized",
+      "message": "لأن الرَّقَم هو جانب الوادي والروضة",
+      "short_message": "كلمات متشابهة لفظا يرجى التحقق منها",
       "replacements": [
-        "وزوز",
-        "عوزو",
-        "لوزو"
+        "رَقَم",
+        "رَقْم"
       ],
-      "severity": "justified",
-      "justification": "Name of a MishMish companion cat, printed under the cat in the app (store screenshot 07-friends)."
+      "severity": "style",
+      "justification": null
     },
     {
       "file": "content/mishmish/mm-ar-r10-f3-which-cat-001/storyboard3.json",
       "where": "post_caption",
       "language": "ar",
-      "text": "أيّ قطّ يشبهك؟ أنا أقرب إلى زوزو قبل الفجر.\nاكتب اسم قطّك في التعليقات، والقطّ الأكثر اختيارًا يأخذ الجزء الثاني.\nفي مشمش تختار رفيقًا يرافق صلواتك وعاداتك اليومية. مشمش Pro اشتراك يتجدد تلقائيًا.",
+      "text": "أيّ قطّ يشبهك؟ أنا أشبه القطّ رقم ٦ قبل الفجر.\nاكتب رقم القطّ الذي يشبهك في التعليقات. والجزء الثاني عن القطّ الذي يحصل على أكبر عدد من الأصوات.\nفي مشمش تختار رفيقًا يرافق صلواتك وعاداتك اليومية. مشمش Pro اشتراك يتجدد تلقائيًا.",
+      "match": "رقم",
+      "offset": 52,
+      "length": 3,
+      "rule_id": "AR_HOMOPHONES_REPLACE",
+      "rule_description": "كلمات متشابهة لفظا للتوضيح، يرجى التحقق منها مثل تشابه الظاء والضاد.",
+      "category_id": "CONFUSED_WORDS",
+      "category_name": "كلمات ملتبسة شائعة",
+      "issue_type": "uncategorized",
+      "message": "لأن الرَّقَم هو جانب الوادي والروضة",
+      "short_message": "كلمات متشابهة لفظا يرجى التحقق منها",
+      "replacements": [
+        "رَقَم",
+        "رَقْم"
+      ],
+      "severity": "style",
+      "justification": null
+    },
+    {
+      "file": "content/mishmish/mm-ar-r10-f3-which-cat-001/storyboard3.json",
+      "where": "post_caption",
+      "language": "ar",
+      "text": "أيّ قطّ يشبهك؟ أنا أشبه القطّ رقم ٦ قبل الفجر.\nاكتب رقم القطّ الذي يشبهك في التعليقات. والجزء الثاني عن القطّ الذي يحصل على أكبر عدد من الأصوات.\nفي مشمش تختار رفيقًا يرافق صلواتك وعاداتك اليومية. مشمش Pro اشتراك يتجدد تلقائيًا.",
       "match": "Pro",
-      "offset": 170,
+      "offset": 201,
       "length": 3,
       "rule_id": "HUNSPELL_RULE_AR",
       "rule_description": "خطأ إملائي محتمل",
@@ -3406,10 +3427,7 @@
       "message": "وُجد خطأ إملائي محتمل",
       "short_message": "خطأ إملائي",
       "replacements": [
-        "وتراجعانها",
-        "وتراجعنها",
-        "وتراجعنانها",
-        "وتراجعينها"
+        "وتراجعنها"
       ],
       "severity": "blocking",
       "justification": null
@@ -4162,7 +4180,11 @@
       "message": "وُجد خطأ إملائي محتمل",
       "short_message": "خطأ إملائي",
       "replacements": [
-        "تختارنها"
+        "تختارنها",
+        "تختارانها",
+        "تختارينها",
+        "تخت ارونها",
+        "تختا رونها"
       ],
       "severity": "blocking",
       "justification": null
@@ -4273,7 +4295,9 @@
       "message": "وُجد خطأ إملائي محتمل",
       "short_message": "خطأ إملائي",
       "replacements": [
-        "الباثو"
+        "الباثو",
+        "البانو",
+        "يولبا"
       ],
       "severity": "blocking",
       "justification": null
@@ -4624,7 +4648,9 @@
       "message": "وُجد خطأ إملائي محتمل",
       "short_message": "خطأ إملائي",
       "replacements": [
-        "الباثو"
+        "الباثو",
+        "البانو",
+        "يولبا"
       ],
       "severity": "blocking",
       "justification": null
@@ -4670,7 +4696,11 @@
       "message": "وُجد خطأ إملائي محتمل",
       "short_message": "خطأ إملائي",
       "replacements": [
-        "تختارنها"
+        "تختارنها",
+        "تختارانها",
+        "تختارينها",
+        "تخت ارونها",
+        "تختا رونها"
       ],
       "severity": "blocking",
       "justification": null
@@ -4781,7 +4811,9 @@
       "message": "وُجد خطأ إملائي محتمل",
       "short_message": "خطأ إملائي",
       "replacements": [
-        "الباثو"
+        "الباثو",
+        "البانو",
+        "يولبا"
       ],
       "severity": "blocking",
       "justification": null
@@ -4852,7 +4884,11 @@
       "message": "وُجد خطأ إملائي محتمل",
       "short_message": "خطأ إملائي",
       "replacements": [
-        "تختارنها"
+        "تختارنها",
+        "تختارانها",
+        "تختارينها",
+        "تخت ارونها",
+        "تختا رونها"
       ],
       "severity": "blocking",
       "justification": null
@@ -4963,7 +4999,9 @@
       "message": "وُجد خطأ إملائي محتمل",
       "short_message": "خطأ إملائي",
       "replacements": [
-        "الباثو"
+        "الباثو",
+        "البانو",
+        "يولبا"
       ],
       "severity": "blocking",
       "justification": null
@@ -8038,13 +8076,19 @@
       "match": "Asr",
       "lang": "fr",
       "reason": "Name of the afternoon prayer, the usual spelling among French-speaking Muslims; kept as in the MishMish app."
+    },
+    {
+      "match": "زوزو",
+      "lang": "ar",
+      "file": "content/mishmish/mm-ar-r10-f3-which-cat-001/**",
+      "reason": "Name of a MishMish companion cat, printed under the cat in the app (store screenshot 07-friends)."
     }
   ],
   "tool": "lang-check",
   "api": "https://api.languagetool.org/v2/check",
   "branch": "operator/content-render-mm-which-cat-r14-2026-12-14",
-  "commit": "ce2605027412041a325e9b26ed8b39295cc7a864",
-  "generated_utc": "2026-12-14T13:00:20Z",
+  "commit": "9747d1f0ea51a3bbf304295594c78889caf88bba",
+  "generated_utc": "2026-12-15T05:17:33Z",
   "language_map": {
     "fr": "fr-BE",
     "nl": "nl-BE",

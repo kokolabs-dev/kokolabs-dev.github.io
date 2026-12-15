@@ -4,11 +4,25 @@
   "app": "mishmish",
   "id": "mm-fr-r16-f1-hiver-asr-002",
   "lang": "fr",
-  "format": "F1 companion room",
+  "format": "F1 prayer list, J'ai prie, room payoff",
   "arabic_font": "sans",
   "band": "solid",
-  "notes": "r6 after run 49451692508. The tilted focus control cannot fit a bezel-free 9:16 crop inside the safe area. Use a continuous companion-room move instead. The second crop continues the first at 1.05. Clear the caption before the end-card sample at -0.1 s. Check seam, native detail and freeze duration before any release. No automatic app blocking claim.",
+  "notes": "r7 rework (ext:mm:fix-render-fr-r16-hiver-chatgpt-r7:2026-12-15) after ChatGPT HOLD 6.9/10 (static room opener, cat never moves, Maghrib-before-Asr chronology). No real FR notification capture exists in the repo (only sfx labels), so shot 1 uses the live FR App Store screenshot 01-prayer-times, no invented UI. Positions measured on media/mishmish/mm-fr-004.jpg (01 at crop [0.06,0.27,0.94,0.96] with the 1.06 punch-in: y = 0.2895 + (Y-650)/1213.5, x = 0.06 + (X-255)/559.9) and media/mishmish/mm-fr-r12-f1-pov-002.jpg (02 at [0.215,0.46,0.795,0.94]). SHOT 1 (01): x 0.205-0.58 keeps the prayer names and statuses and drops every time digit (Fajr time starts x 0.633, Asr 17:00 at x 0.646; the Bruxelles demo times would contradict 'Asr tombe si tôt', the reason mm-fr-010 was retired) and the check circles. y0 0.59 drops the hero (Prochaine prière / 2 h 0 min · 17:00, y 0.40-0.48) and '2 prières sur 5' (y 0.558-0.576). The band (output y 330-610) hides the Dhuhr row (y 0.652-0.683, output 389-579; at push 1.06 still 354-547). Asr / À venir is the first row under the band (output ~722-912), then Maghrib. Fajr / Priée sits whole at output ~58-243 (top UI zone). 2.2x upscale. SHOT 2 (02, the real J'ai prié screen): the 3-line caption makes the band output 276-665 so it hides 'Temps de concentration' (y 0.6195) and '00:00' (bottom y 0.6822); measured output 332-641 at push 1.0, 306-627 at 1.04. The J'ai prié button sits below the band (text ~0.721-0.736, output ~830-900). Unavoidable with this screen: '× Appuie longuement pour quitter' (y 0.766-0.789, x 0.2875-0.752) and 'Découvrir Pro' (y 0.800-0.814) remain whole below the button; x 0.2814-0.7581 keeps both uncut. No crop of 02 can isolate the button: it would need y 0.684-0.762, about 9x upscale. SHOTS 3-4 (payoff with motion): wide room = r6 crop (passed r7 on this asset) with the maximum push 0.12 over 1.2 s, then a punch-in cut to the cat (cat measured at x 0.444-0.552, y 0.597-0.658 on the r6 poster) with push 0.12; the caption ends 0.3 s before the end-card sample. The cat illustration itself is a still: motion is camera only. End card 3.0 s; the 0.35 s title fade is hard-coded in render3.py (not a storyboard key). REVIEW CHECKS: (1) shot 1: no digit, no 'Prochaine prière', no '2 prières sur 5', no Dhuhr text at the band edges at any push, no bezel at the left edge; Asr / À venir whole under the band; (2) shot 2: no 'Temps de concentration' / '00:00' fragments at the band edges; 'J'ai prié' readable; judge whether 'Appuie longuement pour quitter' / 'Découvrir Pro' are acceptable app context or a hard fail (if fail: real FR screen capture needed, no crop can fix it); (3) shot 4: cat whole, softness at ~2x; (4) end card 3 s, no ghost caption. WRITTEN, NOT YET RENDERED. No automatic app-blocking claim.",
   "assets": {
+    "app_times_fr": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2d/e0/bb/2de0bb75-2504-65da-59a8-37a80f8f72fc/MM-baseline-fr-iphone-01-prayer-times.png/3000x6500bb.png",
+      "page_url": "https://apps.apple.com/fr/app/id6788795610",
+      "title": "MishMish FR App Store screenshot 01 (prayer times, demo data), names column only, no times"
+    },
+    "app_focus_fr": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/03/0e/50030e0e-b684-e17d-5de7-4800565d99de/MM-baseline-fr-iphone-02-focus.png/3000x6500bb.png",
+      "page_url": "https://apps.apple.com/fr/app/id6788795610",
+      "title": "MishMish FR App Store screenshot 02 (focus screen with the J'ai prié button, demo data)"
+    },
     "app_room_fr": {
       "type": "image",
       "source": "app",
@@ -19,6 +33,54 @@
   },
   "shots": [
     {
+      "asset": "app_times_fr",
+      "crop": [
+        0.205,
+        0.59,
+        0.58,
+        0.8968
+      ],
+      "duration": 4.2,
+      "push_in": 0.06,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "En hiver, Asr\ntombe si tôt",
+          "at": 0,
+          "until": 1.4
+        },
+        {
+          "text": "Peur de rater\nAsr ?",
+          "at": 1.4,
+          "until": 2.8
+        },
+        {
+          "text": "Une alerte\npour Asr",
+          "at": 2.8,
+          "until": 4.2
+        }
+      ]
+    },
+    {
+      "asset": "app_focus_fr",
+      "crop": [
+        0.2814,
+        0.552,
+        0.7581,
+        0.942
+      ],
+      "duration": 2.0,
+      "push_in": 0.04,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "Après Asr,\nnote\nta prière.",
+          "at": 0,
+          "until": 2.0
+        }
+      ]
+    },
+    {
       "asset": "app_room_fr",
       "crop": [
         0.23637,
@@ -26,48 +88,27 @@
         0.76972,
         0.82708
       ],
-      "duration": 3.0,
-      "push_in": 0.05,
+      "duration": 1.2,
+      "push_in": 0.12,
       "caption_style": "band",
-      "captions": [
-        {
-          "text": "En hiver, Asr\ntombe si tôt",
-          "at": 0,
-          "until": 1.5
-        },
-        {
-          "text": "Un coup d’œil,\net déjà Maghrib",
-          "at": 1.5,
-          "until": 3.0
-        }
-      ]
+      "captions": []
     },
     {
       "asset": "app_room_fr",
       "crop": [
-        0.24849,
-        0.40098,
-        0.75608,
-        0.81663
+        0.2965,
+        0.46,
+        0.6998,
+        0.79
       ],
-      "duration": 4.8,
-      "push_in": 0.08,
+      "duration": 1.8,
+      "push_in": 0.12,
       "caption_style": "band",
       "captions": [
         {
-          "text": "Une alerte\npour Asr",
-          "at": 0,
-          "until": 1.6
-        },
-        {
-          "text": "Tu pries, puis\ntu le notes.",
-          "at": 1.6,
-          "until": 3.2
-        },
-        {
           "text": "Ton chat est là.",
-          "at": 3.2,
-          "until": 4.6
+          "at": 0,
+          "until": 1.5
         }
       ]
     }
@@ -76,7 +117,7 @@
     "app_name": "MishMish",
     "store_line": "Pro est un abonnement\nà renouvellement automatique",
     "url_line": "App Store et Google Play",
-    "duration": 2.0
+    "duration": 3.0
   },
   "sound": {
     "source": "pixabay",
@@ -86,9 +127,9 @@
     "title": "Vocal Mmms",
     "author": "andrewfai",
     "start": 196.0,
-    "notes": "Licensed bed retained. Check the shorter fade and cut by ear after rendering."
+    "notes": "Licensed bed retained (3:37 = 217 s). 196.0 + 12.2 s = 208.2 s, inside the file. The renderer fades in over 0.5 s and out over the last 1.2 s. Check the cut by ear after rendering."
   },
-  "post_caption": "En hiver, Asr arrive tôt. Tu regardes l’heure et c’est déjà Maghrib.\nMishMish te donne les horaires de prière de ta ville. Vérifie aussi ceux de ta mosquée, car le calcul d’Asr peut varier.\nTu peux recevoir une alerte à chaque adhan. Sur les appareils compatibles, tu peux choisir les applis à bloquer pendant une session.\nEt toi, comment tu fais pour penser à Asr en hiver ?\nMishMish est sur l’App Store et Google Play. MishMish Pro est un abonnement à renouvellement automatique.\nLien dans la bio",
+  "post_caption": "En hiver, Asr arrive tôt et la journée file vite. Peur de le rater ?\nMishMish te donne les horaires de prière de ta ville. Vérifie aussi ceux de ta mosquée, car le calcul d’Asr peut varier.\nTu peux recevoir une alerte à chaque adhan. Après la prière, un appui sur « J’ai prié » et elle est notée. Sur les appareils compatibles, tu peux choisir les applis à bloquer pendant une session.\nEt toi, comment tu fais pour penser à Asr en hiver ?\nMishMish est sur l’App Store et Google Play. MishMish Pro est un abonnement à renouvellement automatique.\nLien dans la bio",
   "_tracking": {
     "post_id": "mm-fr-r16-hiver02",
     "ct": "tiktok-mm-fr-r16-2",
@@ -97,7 +138,7 @@
       "hook": "pov-own-moment-no-number",
       "format": "F1-screen-only",
       "language": "fr",
-      "mode": "companion-story",
+      "mode": "problem+demo+companion-payoff",
       "angle": "winter-asr-early-missed",
       "prayer": "asr",
       "footage": "app-screens-only",
@@ -108,10 +149,10 @@
       "instagram": "instagram:@mishmishprayer (never @mishmishapp)"
     },
     "slot_utc": {
-      "tiktok": "2026-12-19T12:00:00Z",
-      "instagram_reel": "2026-12-19T12:30:00Z"
+      "tiktok": "2026-12-17T12:00:00Z",
+      "instagram_reel": "2026-12-17T12:30:00Z"
     },
     "ai_media": false,
-    "gate": "render + contact-sheet review + ChatGPT pre-posting score >= 8/10"
+    "gate": "render + contact-sheet review r8 + ChatGPT pre-posting score >= 8.5/10"
   }
 }

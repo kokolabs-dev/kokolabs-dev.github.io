@@ -180,6 +180,57 @@ stays exact).
 **Cache.** Unchanged storyboards (same sha256 and renderer version, outputs present) are skipped; their
 contact sheet is still written. `force` re-renders.
 
+## Sound design (optional, 15 Dec 2026)
+
+Why: every video had one music bed and nothing else (measured 15 Dec: cs-ar-r3-014-m1 -14.3 LUFS and
+mm-ar-pov-002 -15.7 LUFS, both music only): no hook sound, no hits on cuts or captions, no beat sync.
+Code: `.github/render-shorts/sound_design.py` (its docstring is the full reference), effects:
+`.github/render-shorts/sfx_library.json`, tests: `.github/render-shorts/test_sound_design.py`.
+
+**Opt-in.** A storyboard without the keys below renders exactly as before; `sound_design.py` is not even
+imported for it and `RENDERER3_VERSION` stays `3.0`, so no existing media is re-rendered.
+
+```json
+  "auto_sfx": true,                 // hook hit (peaks at 0.05 s), whoosh on every cut, pop per caption screen
+                                    // (per word only with "pop": "words"), tick per counter step, impact on
+                                    // the payoff shot, the app's signature sound on the end card
+  "snap_cuts_to_beats": true,       // each cut -> nearest beat of the bed within +/-0.25 s; payoff -> downbeat
+  "sfx": [{"at": 3.1, "id": "camera-shutter", "gain_db": 4}],   // by hand: "at" = where the effect's
+                                    // loudest point lands; gain_db = dB above the bed, 3..6 (default per effect)
+  "loop": true,                     // default in sound-design mode: last 0.5 s crossfades into the music just
+                                    // before sound.start, so a replay runs on without a jump
+  "sound": {"start": "auto", ...},  // optional: first strong downbeat of the bed (never a slow intro)
+  "shots": [{"payoff": true, ...},  // the reveal shot (default: the last shot)
+            {"counter": {"at": 0.4, "steps": 6, "every": 0.15}, ...}]   // a number counting up in the footage
+```
+
+Rules the renderer applies:
+- At most about one effect per 0.6 s. When two would collide, the higher one wins: hand-placed > hook >
+  payoff > end card > cut > counter tick > caption pop. Word pops and counter ticks of one caption/counter
+  are a train (0.1 s apart). Everything dropped is listed with its reason.
+- Every effect's loudest 50 ms sits 3-6 dB above the bed at that moment (measured at render).
+- The bed ducks 6 dB under every effect (30 ms attack, 250 ms release). There is no voice track yet; a
+  future one feeds the same ducker.
+- Signatures: MishMish = soft chime (end card) + phone-lock click (payoff); CleanStreak = milestone ding
+  (end card) + counter tick; Angle Mort (`app` "anglemort") = quiz correct (end card) + turn-signal tick;
+  `error-buzz` for a wrong quiz answer by hand. Three of these (lock click, turn-signal tick, quiz correct)
+  have no file URL yet and use a recorded fallback (ui-click, counter-tick, milestone-ding).
+- The renderer refuses the render when: the first 0.4 s measure under -30 LUFS; true peak is above
+  -1.0 dBTP; integrated loudness is outside -14 +/- 2 LU; an `sfx` id is not in the library; two hand-placed
+  effects are closer than 0.6 s; `gain_db` is outside 3-6; the bed start lands on a quiet intro (first
+  second more than 10 dB under the track median); numpy/librosa are missing (fail closed).
+- `report3.json` and the render record get `sound_design`: bed tempo (BPM), beat grid and downbeats in video
+  time, energy per second, the strongest energy rise ("drop", source and video time: put the payoff
+  there), every cut snap with its offset, every effect placed (time, id, file used, dB above bed, gain) or
+  dropped, the ducking depth reached, the loop crossfade and the final loudness checks.
+- Effects come only from `sfx_library.json` (Mixkit Sound Effects Free License; Pixabay Content License
+  also accepted), downloaded at render like the bed and recorded with URL, page, licence and sha256. Once a
+  `sha256` is pinned in the library, a changed file is refused.
+
+Choosing effects: the authoring session could not listen to audio. Effects were chosen by title, category,
+file size (duration) and by where they appear in Mixkit's lists, then checked by an A/B listening review
+(cs-ar-r3-014 vs cs-ar-r3-014-sfx). Treat the library as a first pass until that review is in.
+
 ## Review (before anything is posted)
 
 The coordinator judges each contact sheet (`<app>-<id>.contact.png`): the video sheet holds the frame at

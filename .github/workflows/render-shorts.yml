@@ -66,8 +66,13 @@ jobs:
           # PyPI wheels bundle raqm and load libfribidi at runtime; binary wheels only, pinned.
           sudo python3 -m pip install --quiet --no-cache-dir --only-binary=:all: --break-system-packages 'Pillow==11.0.0' \
             || echo "::warning::Pillow install failed; right-to-left storyboards will fail closed"
+          # Sound design (render3, optional storyboard keys): numpy + librosa for the beat grid. Binary wheels
+          # only, pinned. If this fails, only storyboards that use sound design fail (closed, clear error).
+          sudo python3 -m pip install --quiet --no-cache-dir --only-binary=:all: --break-system-packages 'librosa==0.11.0' \
+            || echo "::warning::librosa install failed; storyboards with sound design (auto_sfx / sfx / snap_cuts_to_beats) will fail closed"
           ffmpeg -hide_banner -version | head -n 1
           python3 -I -c "from PIL import features, __version__ as v; print('Pillow', v, 'raqm:', features.check('raqm'))" || true
+          python3 -I -c "import numpy, librosa; print('numpy', numpy.__version__, 'librosa', librosa.__version__)" || true
 
       - name: Render storyboards
         id: render

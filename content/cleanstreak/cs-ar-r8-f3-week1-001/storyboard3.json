@@ -7,7 +7,7 @@
   "lang": "ar-SA",
   "format": "F3",
   "arabic_font": "sans",
-  "notes": "cs:marketing:2026-12-15-h00. Strategy cs-s34: 'first 7 days, day by day' challenge carousel (growth-watch w51 tactic 3, 'challenge day 1->30' structure), one real app screen per day slide, comment prompt that asks for a number («أنت في أي يوم؟») so replies are easy and countable. Story variant = exactly 10 slides; last slide is an app screen naming the subscription. Hand-typing frames: 8.5 s is the same frame as slide 9 of cs-ar-r7-f3-lines-001; 1.0 s is the first frame of the trim window (1.0-3.2 s) that passed in cs-ar-r3-026 / askdays. 15 Dec r8 review: 02 has no craving control. Use a closer view of 01 for logging. Reframe 07 to clear clipped exercise text and 06 to exclude the clipped top row. Check revised edges, legibility and UI overlays on rerender. Shorter day 5 and 6 headings give the featured book and savings amount room outside the band.",
+  "notes": "cs-s34, 15 Dec r2. Seven daily prompts, all on app screens. Replace soft landscape hand frames. Use the first reason and the middle breathing card instead of relying on the low log button or top-edge dollar amount. Day 7 asks for a review of progress rather than pointing to the bottom row.",
   "post_caption": "أول أسبوع بدون دخان، يوم بيوم.\nأنت في أي يوم الحين؟ اكتب الرقم بالتعليقات.\nCleanStreak يتطلّب اشتراكًا على آب ستور. ليس علاجًا طبيًا.",
   "_strategy": {
     "id": "cs-s34",
@@ -18,27 +18,14 @@
     "cta": "comment a number (which day are you on)"
   },
   "_review_focus": [
-    "Slide 1 hook readable without swiping; hand frame shows no face, logo or Latin chat text.",
-    "Every slide: text max 2 lines, sub 1 line.",
-    "Slides 3-8 band must not hide the UI element the text names (log button, exercise card, reasons list, books list, savings figure, milestone rows).",
-    "Revised crops: slide 3 (01 log detail), slide 4 (07 workbook), slides 5 and 7 (06 reasons/savings), slide 6 (04 books): no store headline, no status bar, no bezel edge.",
-    "Western vs Arabic-Indic digits: «اليوم ١» uses Arabic-Indic, as in earlier ar-SA pieces."
+    "Check all 10 demo labels and subscription on slide 10. Check the first-week hook and number prompt at phone size.",
+    "Verify the middle exercise and first reason. Check the title in the caption against the left book and verify the library under platform controls. Check every crop edge again."
   ],
   "_tracking": {
     "tiktok": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-ar-r8-week1&mt=8",
     "strategy_tags": {"strategy": "cs-s34", "hook": "challenge-day-by-day", "format": "F3-carousel-10", "lang": "ar-SA", "mode": "demo"}
   },
   "assets": {
-    "hand_typing": {
-      "type": "video",
-      "source": "pixabay",
-      "url": "https://cdn.pixabay.com/video/2017/06/02/9490-220088148_large.mp4",
-      "page_url": "https://pixabay.com/videos/smartphone-mobile-phone-hand-finger-9490/",
-      "licence_url": "https://pixabay.com/service/license-summary/",
-      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"],
-      "title": "Hands typing a message on a smartphone",
-      "author": "chayka1270"
-    },
     "counter": {
       "type": "image",
       "source": "app",
@@ -81,20 +68,19 @@
     }
   },
   "slides": [
-    { "asset": "hand_typing", "at": 1.0, "caption_style": "outline", "text": "أول ٧ أيام\nبدون دخان", "sub": "وش تسوي فيها يوم بيوم؟" },
-    { "asset": "counter", "crop": [0.035, 0.131, 0.965, 0.892], "caption_style": "band", "text": "اليوم ١\nتبدأ العدّ", "sub": "بيانات تجريبية" },
-    { "asset": "counter", "crop": [0.122, 0.274, 0.878, 0.892], "caption_style": "band", "text": "اليوم ٢\nسجّل كل رغبة", "sub": "بيانات تجريبية" },
-    { "asset": "workbook", "crop": [0.097, 0.210, 0.906, 0.872], "caption_style": "band", "text": "اليوم ٣\nتمرين يشغلك", "sub": "بيانات تجريبية" },
-    { "asset": "reasons", "crop": [0.082, 0.170, 0.965, 0.892], "caption_style": "band", "text": "اليوم ٤\nاكتب سببك وارجع له", "sub": "بيانات تجريبية" },
-    { "asset": "books", "crop": [0.086, 0.131, 0.965, 0.850], "caption_style": "band", "text": "اليوم ٥: اقرأ شوي", "sub": "بيانات تجريبية" },
-    { "asset": "reasons", "crop": [0.140, 0.209, 0.965, 0.884], "caption_style": "band", "text": "اليوم ٦: كم وفّرت؟", "sub": "بيانات تجريبية" },
-    { "asset": "milestones", "crop": [0.036, 0.128, 0.964, 0.8875], "caption_style": "band", "text": "اليوم ٧\nأول أسبوع", "sub": "بيانات تجريبية" },
-    { "asset": "hand_typing", "at": 8.5, "caption_style": "outline", "text": "وأنت في أي يوم؟", "sub": "اكتب الرقم بالتعليقات" },
-    { "asset": "counter", "crop": [0.035, 0.131, 0.965, 0.892], "caption_style": "band", "text": "CleanStreak\nيعدّ أيامك", "sub": "بيانات تجريبية، يتطلّب اشتراكًا" }
+    {"asset": "milestones", "crop": [0.036, 0.128, 0.964, 0.8875], "caption_style": "band", "text": "أول أسبوع بلا دخان\nوش تسوي كل يوم؟", "sub": "بيانات تجريبية"},
+    {"asset": "counter", "crop": [0.035, 0.131, 0.965, 0.892], "caption_style": "band", "text": "اليوم ١\nابدأ العدّ", "sub": "بيانات تجريبية"},
+    {"asset": "reasons", "crop": [0.056, 0.17, 0.965, 0.892], "caption_style": "band", "text": "اليوم ٢\nحدّد سببك", "sub": "بيانات تجريبية"},
+    {"asset": "workbook", "crop": [0.035, 0.192, 0.901, 0.901], "caption_style": "band", "text": "اليوم ٣\nجرّب تمرين تنفّس", "sub": "بيانات تجريبية"},
+    {"asset": "reasons", "crop": [0.056, 0.17, 0.965, 0.892], "caption_style": "band", "text": "اليوم ٤\nاقرأ سببك من جديد", "sub": "بيانات تجريبية"},
+    {"asset": "books", "crop": [0.086, 0.131, 0.965, 0.85], "caption_style": "band", "text": "اليوم ٥\nاقرأ «شجاعة البقاء»", "sub": "بيانات تجريبية"},
+    {"asset": "workbook", "crop": [0.035, 0.192, 0.901, 0.901], "caption_style": "band", "text": "اليوم ٦\nكرّر تمرين التنفّس", "sub": "بيانات تجريبية"},
+    {"asset": "milestones", "crop": [0.036, 0.128, 0.964, 0.8875], "caption_style": "band", "text": "اليوم ٧\nراجع إنجازاتك", "sub": "بيانات تجريبية"},
+    {"asset": "counter", "crop": [0.035, 0.131, 0.965, 0.892], "caption_style": "band", "text": "أي يوم وصلت؟\nاكتب الرقم تحت", "sub": "بيانات تجريبية"},
+    {"asset": "reasons", "crop": [0.056, 0.17, 0.965, 0.892], "caption_style": "band", "text": "CleanStreak\nتذكّر سببك", "sub": "بيانات تجريبية، يتطلّب اشتراكًا"}
   ],
   "_claims": [
-    "Each day slide names one app action shown on its real screen (counter 01, log button 01, daily exercise 07, reasons/savings 06, books 04, milestones 03), all in the live ar-SA 3.0.8 description/screenshots (itunes lookup 15 Dec 2026).",
-    "The 'day N' lines are suggestions of what to do in the app, not predictions of symptoms or outcomes: no health, craving-duration or success-rate claim.",
-    "Every slide on an app screen (2-8, 10) carries «بيانات تجريبية»."
+    "Daily suggestions use the counter, reasons, exercises, books and checked milestones. No predicted outcome or savings amount.",
+    "Each app screen carries the demo label. The last slide names the subscription."
   ]
 }

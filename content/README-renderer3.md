@@ -97,6 +97,26 @@ Story carousels follow the research template: slide 1 hook, slide 2 second hook,
 **Full-bleed only.** Every shot and slide fills 1080x1920: crop (if any), scale to cover, centre crop.
 There is no "contain", no border, no background colour around an image. App screens are cropped to the
 phone screen first. A wide crop loses its sides when it is made vertical, so choose crops near 9:16.
+The one documented exception is the opt-in padded slide below.
+
+**Padded app-screen slide: the one exception to full-bleed (optional, 15 Dec 2026).** Some store screens
+have their key reading (a counter number, a date) so close to other text that no 9:16 crop can lift it
+above the TikTok bottom UI (y 1440-1920) without showing the next line or upscaling a lot. The case was
+the CleanStreak counter, `cs-en-r3-ba-001` slide 2, rejected by the r4b review. For these screens only,
+a carousel slide may set `"fit": "pad"`:
+- The crop is scaled to fit inside 1080 x 1440 (contain), centred, and **never upscaled** (scale ≤ 1.0).
+  It sits on a solid colour, and y 1440-1920 is left as plain background, so no screen text can sit
+  under the bottom UI.
+- Background: `"pad_colour": "#RRGGBB"` (optional, only with `fit`). The default is the per-channel
+  median of the crop's bottom 4 pixel rows (the screen's own background), so the pad joins the screen
+  without a seam. End the crop in a text-free strip.
+- Only for `"source": "app"` slides, only in carousels (not video shots). The only accepted value is
+  `"pad"`. Anything else, or `pad_colour` without `fit`, refuses the storyboard.
+- Captions and `"band"` work as on any slide (block centred on y 470).
+- Without the key a slide renders exactly as before. `RENDERER3_VERSION` stays `3.0`, so only a
+  storyboard that adds the key is re-rendered. The render record shows `"fit": "pad"` and
+  `"pad": {crop_px, scale, box [x, y, w, h], colour, colour_from}`.
+- The contact sheet still decides. Check the seam between screen and pad, and text cut at the band edges.
 
 **Stock licences.** Only Pixabay (Pixabay Content License), Pexels (Pexels License) and Wikimedia
 Commons files under CC0 1.0: free commercial use and modification, no attribution needed. The file

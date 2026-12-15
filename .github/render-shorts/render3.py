@@ -15,7 +15,10 @@ Both:            <report>/posters/<app>-<id>.contact.png  contact sheet (video: 
 Rules enforced (fail closed):
 - Full-bleed only: every shot/slide fills 1080x1920 (scale to cover + centre crop). No borders, no
   small phone on a background. App screens are cropped to the phone screen first (`crop`, required
-  for App Store screenshots).
+  for App Store screenshots). One documented exception (15 Dec 2026): an app-screen carousel slide
+  may opt in to "fit": "pad" (contain inside y 0..1440, never upscaled, on a solid colour; y 1440-1920
+  stays plain), for screens whose key reading would otherwise sit under the TikTok bottom UI. Without
+  the key the output is unchanged.
 - Stock only from Pixabay, Pexels or Wikimedia Commons CC0, each asset with its page URL and the
   library's licence URL, plus the declarations no-identifiable-faces / no-logos / not-ai-generated.
   A stock URL that cannot be downloaded FAILS that storyboard (no silent fallback).
@@ -79,6 +82,9 @@ MAX_SUB_WORDS = 12
 POP_STEP = 0.15                          # seconds per word for "pop": "words"
 BAND_ALPHA = 224                         # "band" caption style: full-width black band, 88 % (default)
 BAND_SOLID_ALPHA = 255                   # optional "band": "solid" (storyboard, shot or slide): opaque band
+PAD_H = H - SAFE_B                       # optional slide "fit": "pad": the screen fits inside y 0..1440
+PAD_EDGE_ROWS = 4                        # pad colour default: per-channel median of the crop's bottom rows
+HEX_COLOUR = re.compile(r"^#[0-9a-fA-F]{6}$")
 LAUNCH_UA = "kokolabs-render3/1 (+https://github.com/kokolabs-dev)"
 
 TARGET_LUFS, TARGET_TP, TARGET_LRA, LUFS_TOL = -14.0, -1.5, 11.0, 2.0
@@ -115,7 +121,7 @@ TOP_CAROUSEL = {"schema", "kind", "app", "id", "lang", "format", "notes", "arabi
 ASSET_KEYS = {"type", "source", "url", "page_url", "licence_url", "declared", "title", "author", "notes"}
 SHOT_KEYS = {"asset", "duration", "start", "crop", "push_in", "captions", "caption_style", "notes", "band"}
 CAPTION_KEYS = {"text", "at", "until", "pop"}
-SLIDE_KEYS = {"asset", "at", "crop", "text", "sub", "caption_style", "notes", "band"}
+SLIDE_KEYS = {"asset", "at", "crop", "text", "sub", "caption_style", "notes", "band", "fit", "pad_colour"}
 END_KEYS = {"app_name", "store_line", "url_line", "duration"}
 SOUND_KEYS = {"source", "url", "page_url", "licence_url", "title", "author", "start", "notes"}
 
@@ -248,6 +254,46 @@ def band_alpha_of(d: dict, where: str, default: int) -> int:
         raise StoryboardError(f'{where} must be "solid" (opaque caption band) or left out '
                               f"(default: {round(BAND_ALPHA / 255 * 100)} % band); got {d['band']!r}")
     return BAND_SOLID_ALPHA
+
+
+def fit_of(s: dict, asset: dict, where: str) -> tuple[str, str | None]:
+    """Slide layout. Default "cover" (full-bleed, unchanged). Optional "fit": "pad" (15 Dec 2026), app
+    screens only: the crop is scaled to fit inside 1080 x PAD_H (contain, never upscaled) on a solid colour,
+    and y PAD_H..1920 stays plain, so no screen text can sit under the TikTok bottom UI. "pad_colour"
+    ("#RRGGBB", optional, only with "pad"): the background; default = the crop's bottom-edge colour."""
+    if "fit" not in s:
+        if "pad_colour" in s:
+            raise StoryboardError(f'{where}.pad_colour only applies with "fit": "pad"')
+        return "cover", None
+    if s["fit"] != "pad":
+        raise StoryboardError(f'{where}.fit must be "pad" or left out (default: full-bleed cover); '
+                              f"got {s['fit']!r}")
+    if asset["source"] != "app":
+        raise StoryboardError(f'{where}.fit "pad" is only for app screens; stock stays full-bleed')
+    colour = s.get("pad_colour")
+    if colour is not None and not (isinstance(colour, str) and HEX_COLOUR.match(colour)):
+        raise StoryboardError(f'{where}.pad_colour must be "#RRGGBB"; got {colour!r}')
+    return "pad", (colour.lower() if colour else None)
+
+
+def pad_geometry(cw: int, ch: int) -> tuple[float, int, int, int, int]:
+    """(scale, w, h, x, y) for "fit": "pad": contain a cw x ch crop inside 1080 x PAD_H, scale <= 1.0
+    (never upscaled), centred horizontally and inside y 0..PAD_H."""
+    if cw <= 0 or ch <= 0:
+        raise StoryboardError(f"empty crop ({cw}x{ch})")
+    s = min(W / cw, PAD_H / ch, 1.0)
+    w, h = min(W, max(1, round(cw * s))), min(PAD_H, max(1, round(ch * s)))
+    return s, w, h, (W - w) // 2, (PAD_H - h) // 2
+
+
+def edge_colour(img) -> str:
+    """Colour "#rrggbb": per-channel median of the bottom PAD_EDGE_ROWS rows of an RGB Pillow image (the
+    screen background right under the last line of text, so the pad joins it without a visible seam)."""
+    from PIL import ImageStat
+    w, h = img.size
+    strip = img.convert("RGB").crop((0, max(0, h - PAD_EDGE_ROWS), w, h))
+    r, g, b = (int(v) for v in ImageStat.Stat(strip).median[:3])
+    return f"#{r:02x}{g:02x}{b:02x}"
 
 
 # --------------------------------------------------------------------------- validation
@@ -472,7 +518,8 @@ def validate(sb, sb_path: pathlib.Path, repo: pathlib.Path) -> dict:
                 raise StoryboardError(f"{where}.sub has {len(words(sub))} words; at most {MAX_SUB_WORDS}")
             check_forbidden(text + " " + sub, where)
             all_text += [text, sub]
-            slides.append({"asset": a["name"], "at": at,
+            fit, pad_colour = fit_of(s, a, where)
+            slides.append({"asset": a["name"], "at": at, "fit": fit, "pad_colour": pad_colour,
                            "crop": crop_box(s.get("crop"), where, required="mzstatic.com" in host(a["url"])),
                            "text": text, "sub": sub, "style": style_of(s.get("caption_style"), a, where),
                            "band_alpha": band_alpha_of(s, f"{where}.band", band_top)})
@@ -950,15 +997,37 @@ def write_video_sheet(mp4: pathlib.Path, frames: list[int], end_n: int, out: pat
 
 # --------------------------------------------------------------------------- carousel
 
-def slide_base(asset: dict, path: pathlib.Path, at: float, crop, out: pathlib.Path) -> None:
+def slide_base(asset: dict, path: pathlib.Path, at: float, crop, out: pathlib.Path,
+               fit: str = "cover", pad_colour: str | None = None) -> dict | None:
+    """Base image of one slide. "cover" (default): full-bleed, exactly as before; returns None.
+    "pad": crop only in ffmpeg, then contain + solid background in Pillow; returns the layout record."""
     x0, y0, x1, y1 = crop
-    vf = (f"crop=w=trunc(iw*{x1 - x0:.5f}/2)*2:h=trunc(ih*{y1 - y0:.5f}/2)*2:x=iw*{x0:.5f}:y=ih*{y0:.5f},"
-          f"scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},setsar=1,format=rgb24")
+    vf = f"crop=w=trunc(iw*{x1 - x0:.5f}/2)*2:h=trunc(ih*{y1 - y0:.5f}/2)*2:x=iw*{x0:.5f}:y=ih*{y0:.5f},"
+    if fit == "pad":
+        vf += "setsar=1,format=rgb24"
+    else:
+        vf += (f"scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},setsar=1,"
+               "format=rgb24")
     pre = ["-ss", f"{at:.3f}"] if asset["type"] == "video" else []
     if asset["type"] == "video" and at > asset["fetched"]["duration_s"] - 0.05:
         raise StoryboardError(f"frame time {at}s is past the end of {asset['name']}")
     run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y"] + pre + ["-i", str(path), "-frames:v", "1",
                                                                         "-vf", vf, "-update", "1", str(out)])
+    if fit != "pad":
+        return None
+    from PIL import Image
+    with Image.open(out) as src:
+        im = src.convert("RGB")
+    cw, ch = im.size
+    s, w, h, x, y = pad_geometry(cw, ch)
+    colour = pad_colour or edge_colour(im)
+    if (w, h) != (cw, ch):
+        im = im.resize((w, h), Image.Resampling.LANCZOS)
+    canvas = Image.new("RGB", (W, H), tuple(int(colour[k:k + 2], 16) for k in (1, 3, 5)))
+    canvas.paste(im, (x, y))
+    canvas.save(out, format="PNG")
+    return {"crop_px": [cw, ch], "scale": round(s, 4), "box": [x, y, w, h], "colour": colour,
+            "colour_from": "storyboard" if pad_colour else "crop bottom edge (median)"}
 
 
 def write_carousel_sheet(slides: list[pathlib.Path], out: pathlib.Path, te: TextEngine) -> None:
@@ -1098,7 +1167,7 @@ def render_storyboard(sb_path: pathlib.Path, repo: pathlib.Path, work_root: path
         for k, s in enumerate(spec["slides"]):
             a = spec["assets"][s["asset"]]
             base = work / f"slide-base-{k}.png"
-            slide_base(a, a["fetched"]["path"], s["at"], s["crop"], base)
+            pad_rec = slide_base(a, a["fetched"]["path"], s["at"], s["crop"], base, s["fit"], s["pad_colour"])
             what = f"slides[{k}]"
             fs, lines = te.fit(s["text"], TITLE_SIZES, CAPTION_MAX_LINES, what + ".text")
             blocks = [(lines, fs)]
@@ -1114,7 +1183,8 @@ def render_storyboard(sb_path: pathlib.Path, repo: pathlib.Path, work_root: path
             rec.append({"slide": outputs[k].name, "asset": s["asset"], "at_s": s["at"], "crop": list(s["crop"]),
                         "caption_style": s["style"], "text": s["text"], "sub": s["sub"],
                         "px": fs, "lines": lines, "sub_layout": sub_rec,
-                        **({"band": "solid"} if s["band_alpha"] == BAND_SOLID_ALPHA else {})})
+                        **({"band": "solid"} if s["band_alpha"] == BAND_SOLID_ALPHA else {}),
+                        **({"fit": "pad", "pad": pad_rec} if pad_rec else {})})
         write_carousel_sheet(outputs, posters / sheet_name, te)
         meta.update(variant=spec["variant"], slides=rec)
         result["size_bytes"] = sum(p.stat().st_size for p in outputs)

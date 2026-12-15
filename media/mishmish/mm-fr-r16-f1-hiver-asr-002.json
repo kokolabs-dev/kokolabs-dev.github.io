@@ -5,10 +5,10 @@
   "lang": "fr",
   "format": "F1 POV screen-only",
   "storyboard": "content/mishmish/mm-fr-r16-f1-hiver-asr-002/storyboard3.json",
-  "storyboard_sha256": "5c45025c8be6979e5909b7b89fbdde9e6ed58f4fc93f0e64cc9452c74d496225",
+  "storyboard_sha256": "d97007ad0bdc691c3643ae8b98809eed481c733443ee75e06a31863b890be47f",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-14T17:31:50Z",
+  "rendered_at_utc": "2026-12-15T00:39:42Z",
   "rendered_from_branch": "operator/content-render-fr-r16-2026-12-14",
   "assets": [
     {
@@ -21,7 +21,7 @@
       "page_url": "https://apps.apple.com/fr/app/id6788795610",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "ec80f09282bcca2d96135eeb58c2a960ac23086773265917869e4a0222fe2c9e",
+      "sha256": "a28d965c103a7b6bde1c24b817227c043e1c22bf95c4ae5cea36c4646f21016b",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -36,7 +36,7 @@
       "page_url": "https://apps.apple.com/fr/app/id6788795610",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "3ed5742a19a47c042976809ee33c61cce3a7dd16682bb5a47b994955cd67a0c6",
+      "sha256": "816f266955f3eefa42dcc116e1c722208ef48cab389b87936640f4206d12c68e",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -73,10 +73,10 @@
     "width": 1080,
     "height": 1920,
     "fps": 30,
-    "duration_s": 13.6,
+    "duration_s": 12.8,
     "video_codec": "h264",
     "audio_codec": "aac",
-    "size_bytes": 2479473,
+    "size_bytes": 2237303,
     "crf": 20,
     "integrated_lufs": -13.8
   },
@@ -89,7 +89,7 @@
     "licence_url": "https://pixabay.com/service/license-summary/",
     "start": 196.0,
     "sha256": "d0c41a9c24365d82d3a544f16cf68b3e55765cf090024885b9ea97600232075a",
-    "source_integrated_lufs": -22.9,
+    "source_integrated_lufs": -22.92,
     "source_true_peak_dbtp": -12.78,
     "target_lufs": -14.0
   },
@@ -134,7 +134,7 @@
     },
     {
       "asset": "app_focus_fr",
-      "duration_s": 2.4,
+      "duration_s": 6.0,
       "start_s": 0.0,
       "crop": [
         0.215,
@@ -142,84 +142,41 @@
         0.795,
         0.94
       ],
-      "push_in": 0.04,
+      "push_in": 0.1,
       "caption_style": "band",
       "band": "solid",
       "captions": [
         {
           "text": "À l’adhan, tes\napplis en pause",
           "at": 0.0,
-          "until": 2.4,
+          "until": 2.0,
           "pop": "none",
           "px": 92,
           "lines": [
             "À l’adhan, tes",
             "applis en pause"
           ]
-        }
-      ]
-    },
-    {
-      "asset": "app_focus_fr",
-      "duration_s": 2.4,
-      "start_s": 0.0,
-      "crop": [
-        0.215,
-        0.46,
-        0.795,
-        0.94
-      ],
-      "push_in": 0.09,
-      "caption_style": "band",
-      "band": "solid",
-      "captions": [
+        },
         {
           "text": "Tu pries, puis\n« J’ai prié »",
-          "at": 0.0,
-          "until": 2.4,
+          "at": 2.0,
+          "until": 4.0,
           "pop": "none",
           "px": 92,
           "lines": [
             "Tu pries, puis",
             "« J’ai prié »"
           ]
-        }
-      ]
-    },
-    {
-      "asset": "app_focus_fr",
-      "duration_s": 2.0,
-      "start_s": 0.0,
-      "crop": [
-        0.215,
-        0.46,
-        0.795,
-        0.94
-      ],
-      "push_in": 0.04,
-      "caption_style": "band",
-      "band": "solid",
-      "captions": [
-        {
-          "text": "Note tes\nprières",
-          "at": 0.0,
-          "until": 1.0,
-          "pop": "none",
-          "px": 92,
-          "lines": [
-            "Note tes",
-            "prières"
-          ]
         },
         {
-          "text": "Quand les jours\nraccourcissent",
-          "at": 1.0,
-          "until": 2.0,
+          "text": "Tes prières,\nmême en hiver",
+          "at": 4.0,
+          "until": 6.0,
           "pop": "none",
           "px": 92,
           "lines": [
-            "Quand les jours",
-            "raccourcissent"
+            "Tes prières,",
+            "même en hiver"
           ]
         }
       ]

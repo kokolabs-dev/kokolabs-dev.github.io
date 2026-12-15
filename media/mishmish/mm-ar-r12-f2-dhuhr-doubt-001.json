@@ -5,23 +5,23 @@
   "lang": "ar",
   "format": "F2 before/after, app screens",
   "storyboard": "content/mishmish/mm-ar-r12-f2-dhuhr-doubt-001/storyboard3.json",
-  "storyboard_sha256": "be6585a00536a7af1d35fc828226aacee5d2afe6c2e7f05a7974d8281c48d8ab",
+  "storyboard_sha256": "3ff8326cd4eb1e7f203f7fd3af60bc95f9b95da65b1159877c0fe168571cad49",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-13T15:05:03Z",
+  "rendered_at_utc": "2026-12-15T05:08:56Z",
   "rendered_from_branch": "operator/content-render-fr-r13-2026-12-12",
   "assets": [
     {
-      "name": "app_prayers_ar",
+      "name": "app_companion_ar",
       "type": "image",
       "source": "app",
       "title": "",
       "author": "",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/36/87/82/3687829c-573e-473e-b407-1eaafa1f1d59/MM-baseline-ar-iphone-01-prayer-times.png/1290x2796bb.jpg",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/99/bf/7d99bfa8-bcd9-f3e7-3704-9fe10598ffb7/MM-baseline-ar-iphone-03-companion-room.png/1290x2796bb.jpg",
       "page_url": "https://apps.apple.com/sa/app/id6788795610",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "0ef86b9a59b19108534ba34249ae16d14b65cd7b23aca1c7ff2191acebf46ba0",
+      "sha256": "5ec81865c748e4ec5559225698887752e396aad0a303b5f233e3487767941651",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -36,7 +36,7 @@
       "page_url": "https://apps.apple.com/sa/app/id6788795610",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "a3c26c0c6467d75bd29a9c63e926c6b744e1140e51797b402273f6dfca908daa",
+      "sha256": "cf87cd0e82b53997f666cb4d53da4e818fae9669a7322a27a88e32e062565876",
       "width": 1287,
       "height": 2796,
       "duration_s": null
@@ -70,13 +70,13 @@
   "slides": [
     {
       "slide": "slide-01.jpg",
-      "asset": "app_prayers_ar",
+      "asset": "app_companion_ar",
       "at_s": 0.0,
       "crop": [
-        0.444,
-        0.487,
-        0.81,
-        0.787
+        0.246,
+        0.398,
+        0.766,
+        0.823
       ],
       "caption_style": "band",
       "text": "صلّيت الظهر؟",

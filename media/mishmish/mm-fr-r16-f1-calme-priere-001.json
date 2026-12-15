@@ -3,12 +3,12 @@
   "id": "mm-fr-r16-f1-calme-priere-001",
   "kind": "video",
   "lang": "fr",
-  "format": "F1 POV screen-only",
+  "format": "F1 companion room",
   "storyboard": "content/mishmish/mm-fr-r16-f1-calme-priere-001/storyboard3.json",
-  "storyboard_sha256": "be491be85bcc669d350bd0e3d4b5b699031b60efa9353f2980f375776e23f033",
+  "storyboard_sha256": "24922309373afcac8b61af9ad9220bbfc2c81517c87ee9eb887f54644a578dd8",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-15T03:03:56Z",
+  "rendered_at_utc": "2026-12-15T04:05:49Z",
   "rendered_from_branch": "operator/content-render-fr-r16-2026-12-14",
   "assets": [
     {
@@ -17,32 +17,17 @@
       "source": "app",
       "title": "MishMish FR App Store screenshot 03 (companion room), 1.0.20",
       "author": "",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/8b/f4/5d8bf444-295d-03be-b09b-9e408a0e3757/MM-baseline-fr-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/8b/f4/5d8bf444-295d-03be-b09b-9e408a0e3757/MM-baseline-fr-iphone-03-companion-room.png/3000x6500bb.png",
       "page_url": "https://apps.apple.com/fr/app/id6788795610",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "a28d965c103a7b6bde1c24b817227c043e1c22bf95c4ae5cea36c4646f21016b",
-      "width": 1287,
-      "height": 2796,
-      "duration_s": null
-    },
-    {
-      "name": "app_focus_fr",
-      "type": "image",
-      "source": "app",
-      "title": "MishMish FR App Store screenshot 02 (focus screen, demo data), 1.0.20",
-      "author": "",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/03/0e/50030e0e-b684-e17d-5de7-4800565d99de/MM-baseline-fr-iphone-02-focus.png/1290x2796bb.jpg",
-      "page_url": "https://apps.apple.com/fr/app/id6788795610",
-      "licence": "own app: public store screenshot (demo data)",
-      "licence_url": null,
-      "sha256": "816f266955f3eefa42dcc116e1c722208ef48cab389b87936640f4206d12c68e",
-      "width": 1287,
-      "height": 2796,
+      "sha256": "f48bcdb797a3d2593971544014ab6ed0e48f65d2e5fd2bf77fd6cee351eb7509",
+      "width": 1320,
+      "height": 2868,
       "duration_s": null
     }
   ],
-  "post_caption": "Besoin de calme pour prier, mais le téléphone ne te lâche pas ?\nAvec MishMish, tu reçois une alerte à l’heure de chaque adhan, puis tu ouvres un écran calme pour ta prière. Sur les appareils compatibles, tu peux aussi choisir des applis à bloquer pendant ce moment. Tu appuies sur « J’ai prié », tu notes tes prières, et un petit chat reste à tes côtés.\nEt toi, qu’est-ce qui te déconcentre le plus juste avant de prier ?\nMishMish est sur l’App Store et Google Play. MishMish Pro est un abonnement à renouvellement automatique.\nLien dans la bio",
+  "post_caption": "Besoin de calme pour prier ? Quand ton téléphone vibre, pas facile de le poser.\nDans MishMish, tu peux ouvrir un écran de concentration à l’heure de la prière. Après ta prière, appuie sur « J’ai prié » pour la noter.\nTu peux recevoir une alerte à chaque adhan. Sur les appareils compatibles, tu peux choisir les applis à bloquer pendant une session.\nQu’est-ce qui te déconcentre le plus avant de prier ?\nMishMish est sur l’App Store et Google Play. MishMish Pro est un abonnement à renouvellement automatique.\nLien dans la bio",
   "contact_sheet": "mishmish-mm-fr-r16-f1-calme-priere-001.contact.png",
   "_tracking": {
     "post_id": "mm-fr-r16-calme01",
@@ -52,7 +37,7 @@
       "hook": "question-own-need",
       "format": "F1-screen-only",
       "language": "fr",
-      "mode": "story+demo",
+      "mode": "companion-story",
       "angle": "calm-before-prayer",
       "prayer": "none-named",
       "footage": "app-screens-only",
@@ -73,12 +58,12 @@
     "width": 1080,
     "height": 1920,
     "fps": 30,
-    "duration_s": 12.6,
+    "duration_s": 9.8,
     "video_codec": "h264",
     "audio_codec": "aac",
-    "size_bytes": 2273962,
+    "size_bytes": 1837884,
     "crf": 20,
-    "integrated_lufs": -14.0
+    "integrated_lufs": -13.8
   },
   "sound": {
     "source": "pixabay",
@@ -89,29 +74,29 @@
     "licence_url": "https://pixabay.com/service/license-summary/",
     "start": 45.0,
     "sha256": "d0c41a9c24365d82d3a544f16cf68b3e55765cf090024885b9ea97600232075a",
-    "source_integrated_lufs": -23.14,
-    "source_true_peak_dbtp": -13.27,
+    "source_integrated_lufs": -23.75,
+    "source_true_peak_dbtp": -13.63,
     "target_lufs": -14.0
   },
   "shots": [
     {
       "asset": "app_room_fr",
-      "duration_s": 2.4,
+      "duration_s": 3.0,
       "start_s": 0.0,
       "crop": [
-        0.246,
-        0.398,
-        0.766,
-        0.823
+        0.23637,
+        0.39052,
+        0.76972,
+        0.82708
       ],
-      "push_in": 0.03,
+      "push_in": 0.05,
       "caption_style": "band",
       "band": "solid",
       "captions": [
         {
           "text": "Besoin de calme\npour prier ?",
           "at": 0.0,
-          "until": 1.2,
+          "until": 1.5,
           "pop": "none",
           "px": 92,
           "lines": [
@@ -120,90 +105,63 @@
           ]
         },
         {
-          "text": "Le téléphone\nne te lâche pas",
-          "at": 1.2,
-          "until": 2.4,
+          "text": "Ton téléphone\nvibre encore ?",
+          "at": 1.5,
+          "until": 3.0,
           "pop": "none",
           "px": 92,
           "lines": [
-            "Le téléphone",
-            "ne te lâche pas"
-          ]
-        }
-      ]
-    },
-    {
-      "asset": "app_focus_fr",
-      "duration_s": 6.0,
-      "start_s": 0.0,
-      "crop": [
-        0.215,
-        0.46,
-        0.795,
-        0.94
-      ],
-      "push_in": 0.1,
-      "caption_style": "band",
-      "band": "solid",
-      "captions": [
-        {
-          "text": "Tes applis en\npause à l’adhan",
-          "at": 0.0,
-          "until": 2.0,
-          "pop": "none",
-          "px": 92,
-          "lines": [
-            "Tes applis en",
-            "pause à l’adhan"
-          ]
-        },
-        {
-          "text": "Un écran calme\npour ta prière",
-          "at": 2.0,
-          "until": 4.0,
-          "pop": "none",
-          "px": 92,
-          "lines": [
-            "Un écran calme",
-            "pour ta prière"
-          ]
-        },
-        {
-          "text": "Tu pries, puis\n« J’ai prié »",
-          "at": 4.0,
-          "until": 6.0,
-          "pop": "none",
-          "px": 92,
-          "lines": [
-            "Tu pries, puis",
-            "« J’ai prié »"
+            "Ton téléphone",
+            "vibre encore ?"
           ]
         }
       ]
     },
     {
       "asset": "app_room_fr",
-      "duration_s": 1.8,
+      "duration_s": 4.8,
       "start_s": 0.0,
       "crop": [
-        0.215,
-        0.398,
-        0.734,
-        0.823
+        0.24849,
+        0.40098,
+        0.75608,
+        0.81663
       ],
-      "push_in": 0.04,
+      "push_in": 0.08,
       "caption_style": "band",
       "band": "solid",
       "captions": [
         {
-          "text": "Avec un petit\nchat à tes côtés",
+          "text": "À l’adhan,\nune alerte",
           "at": 0.0,
-          "until": 1.8,
+          "until": 1.6,
           "pop": "none",
           "px": 92,
           "lines": [
-            "Avec un petit",
-            "chat à tes côtés"
+            "À l’adhan,",
+            "une alerte"
+          ]
+        },
+        {
+          "text": "Pose ton\ntéléphone.",
+          "at": 1.6,
+          "until": 3.0,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Pose ton",
+            "téléphone."
+          ]
+        },
+        {
+          "text": "Ton chat\nt’attendra.",
+          "at": 3.0,
+          "until": 4.6,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "Ton chat",
+            "t’attendra."
           ]
         }
       ]
@@ -213,7 +171,7 @@
     "app_name": "MishMish",
     "store_line": "Pro est un abonnement\nà renouvellement automatique",
     "url_line": "App Store et Google Play",
-    "duration": 2.4
+    "duration": 2.0
   },
   "site_url": "https://kokolabs-dev.github.io/media/mishmish/mm-fr-r16-f1-calme-priere-001.mp4",
   "fonts": [

@@ -3,12 +3,12 @@
   "id": "mm-fr-r16-f1-hiver-asr-002",
   "kind": "video",
   "lang": "fr",
-  "format": "F1 POV screen-only",
+  "format": "F1 companion room",
   "storyboard": "content/mishmish/mm-fr-r16-f1-hiver-asr-002/storyboard3.json",
-  "storyboard_sha256": "ea0efb09260065d5c2f02b622e4b5e43d253b80d5f7a1aba268d63ef6f28941d",
+  "storyboard_sha256": "0d92806c4c1a09c9f7e6501557e0fa5dde6ad3521689e0f084969a88893f1415",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-15T03:04:15Z",
+  "rendered_at_utc": "2026-12-15T04:06:05Z",
   "rendered_from_branch": "operator/content-render-fr-r16-2026-12-14",
   "assets": [
     {
@@ -17,32 +17,17 @@
       "source": "app",
       "title": "MishMish FR App Store screenshot 03 (companion room), 1.0.20",
       "author": "",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/8b/f4/5d8bf444-295d-03be-b09b-9e408a0e3757/MM-baseline-fr-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/5d/8b/f4/5d8bf444-295d-03be-b09b-9e408a0e3757/MM-baseline-fr-iphone-03-companion-room.png/3000x6500bb.png",
       "page_url": "https://apps.apple.com/fr/app/id6788795610",
       "licence": "own app: public store screenshot (demo data)",
       "licence_url": null,
-      "sha256": "a28d965c103a7b6bde1c24b817227c043e1c22bf95c4ae5cea36c4646f21016b",
-      "width": 1287,
-      "height": 2796,
-      "duration_s": null
-    },
-    {
-      "name": "app_focus_fr",
-      "type": "image",
-      "source": "app",
-      "title": "MishMish FR App Store screenshot 02 (focus screen, demo data), lower crop only, 1.0.20",
-      "author": "",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/50/03/0e/50030e0e-b684-e17d-5de7-4800565d99de/MM-baseline-fr-iphone-02-focus.png/1290x2796bb.jpg",
-      "page_url": "https://apps.apple.com/fr/app/id6788795610",
-      "licence": "own app: public store screenshot (demo data)",
-      "licence_url": null,
-      "sha256": "816f266955f3eefa42dcc116e1c722208ef48cab389b87936640f4206d12c68e",
-      "width": 1287,
-      "height": 2796,
+      "sha256": "f48bcdb797a3d2593971544014ab6ed0e48f65d2e5fd2bf77fd6cee351eb7509",
+      "width": 1320,
+      "height": 2868,
       "duration_s": null
     }
   ],
-  "post_caption": "En hiver, Asr tombe si tôt : un coup d’œil à l’heure, et c’est déjà Maghrib.\nAvec MishMish, tu as les horaires de prière de ton lieu et une alerte à l’heure de chaque adhan. Sur les appareils compatibles, tu peux aussi choisir des applis à bloquer pendant ta prière. Tu notes tes prières, même les jours les plus courts, et ton chat t’attend dans sa chambre douillette.\nVérifie toujours l’horaire de ta mosquée : certaines suivent un autre calcul pour Asr.\nEt toi, en hiver, c’est quelle prière qui te file entre les doigts ?\nMishMish est sur l’App Store et Google Play. MishMish Pro est un abonnement à renouvellement automatique.\nLien dans la bio",
+  "post_caption": "En hiver, Asr arrive tôt. Tu regardes l’heure et c’est déjà Maghrib.\nMishMish te donne les horaires de prière de ta ville. Vérifie aussi ceux de ta mosquée, car le calcul d’Asr peut varier.\nTu peux recevoir une alerte à chaque adhan. Sur les appareils compatibles, tu peux choisir les applis à bloquer pendant une session.\nEt toi, comment tu fais pour penser à Asr en hiver ?\nMishMish est sur l’App Store et Google Play. MishMish Pro est un abonnement à renouvellement automatique.\nLien dans la bio",
   "contact_sheet": "mishmish-mm-fr-r16-f1-hiver-asr-002.contact.png",
   "_tracking": {
     "post_id": "mm-fr-r16-hiver02",
@@ -52,7 +37,7 @@
       "hook": "pov-own-moment-no-number",
       "format": "F1-screen-only",
       "language": "fr",
-      "mode": "story+demo",
+      "mode": "companion-story",
       "angle": "winter-asr-early-missed",
       "prayer": "asr",
       "footage": "app-screens-only",
@@ -73,10 +58,10 @@
     "width": 1080,
     "height": 1920,
     "fps": 30,
-    "duration_s": 12.8,
+    "duration_s": 9.8,
     "video_codec": "h264",
     "audio_codec": "aac",
-    "size_bytes": 2196514,
+    "size_bytes": 1871091,
     "crf": 20,
     "integrated_lufs": -13.8
   },
@@ -89,29 +74,29 @@
     "licence_url": "https://pixabay.com/service/license-summary/",
     "start": 196.0,
     "sha256": "d0c41a9c24365d82d3a544f16cf68b3e55765cf090024885b9ea97600232075a",
-    "source_integrated_lufs": -22.92,
+    "source_integrated_lufs": -23.08,
     "source_true_peak_dbtp": -12.78,
     "target_lufs": -14.0
   },
   "shots": [
     {
       "asset": "app_room_fr",
-      "duration_s": 2.6,
+      "duration_s": 3.0,
       "start_s": 0.0,
       "crop": [
-        0.246,
-        0.398,
-        0.766,
-        0.823
+        0.23637,
+        0.39052,
+        0.76972,
+        0.82708
       ],
-      "push_in": 0.03,
+      "push_in": 0.05,
       "caption_style": "band",
       "band": "solid",
       "captions": [
         {
           "text": "En hiver, Asr\ntombe si tôt",
           "at": 0.0,
-          "until": 1.3,
+          "until": 1.5,
           "pop": "none",
           "px": 92,
           "lines": [
@@ -121,8 +106,8 @@
         },
         {
           "text": "Un coup d’œil,\net déjà Maghrib",
-          "at": 1.3,
-          "until": 2.6,
+          "at": 1.5,
+          "until": 3.0,
           "pop": "none",
           "px": 92,
           "lines": [
@@ -133,77 +118,49 @@
       ]
     },
     {
-      "asset": "app_focus_fr",
-      "duration_s": 6.0,
+      "asset": "app_room_fr",
+      "duration_s": 4.8,
       "start_s": 0.0,
       "crop": [
-        0.215,
-        0.46,
-        0.795,
-        0.94
+        0.24849,
+        0.40098,
+        0.75608,
+        0.81663
       ],
-      "push_in": 0.1,
+      "push_in": 0.08,
       "caption_style": "band",
       "band": "solid",
       "captions": [
         {
-          "text": "À l’adhan, tes\napplis en pause",
+          "text": "Une alerte\npour Asr",
           "at": 0.0,
-          "until": 2.0,
+          "until": 1.6,
           "pop": "none",
           "px": 92,
           "lines": [
-            "À l’adhan, tes",
-            "applis en pause"
+            "Une alerte",
+            "pour Asr"
           ]
         },
         {
-          "text": "Tu pries, puis\n« J’ai prié »",
-          "at": 2.0,
-          "until": 4.0,
+          "text": "Tu pries, puis\ntu le notes.",
+          "at": 1.6,
+          "until": 3.2,
           "pop": "none",
           "px": 92,
           "lines": [
             "Tu pries, puis",
-            "« J’ai prié »"
+            "tu le notes."
           ]
         },
         {
-          "text": "Tes prières,\nmême en hiver",
-          "at": 4.0,
-          "until": 6.0,
+          "text": "Ton chat est là.",
+          "at": 3.2,
+          "until": 4.6,
           "pop": "none",
           "px": 92,
           "lines": [
-            "Tes prières,",
-            "même en hiver"
-          ]
-        }
-      ]
-    },
-    {
-      "asset": "app_room_fr",
-      "duration_s": 1.8,
-      "start_s": 0.0,
-      "crop": [
-        0.215,
-        0.398,
-        0.734,
-        0.823
-      ],
-      "push_in": 0.04,
-      "caption_style": "band",
-      "band": "solid",
-      "captions": [
-        {
-          "text": "Et ton chat,\nau chaud",
-          "at": 0.0,
-          "until": 1.8,
-          "pop": "none",
-          "px": 92,
-          "lines": [
-            "Et ton chat,",
-            "au chaud"
+            "Ton chat est là."
           ]
         }
       ]
@@ -213,7 +170,7 @@
     "app_name": "MishMish",
     "store_line": "Pro est un abonnement\nà renouvellement automatique",
     "url_line": "App Store et Google Play",
-    "duration": 2.4
+    "duration": 2.0
   },
   "site_url": "https://kokolabs-dev.github.io/media/mishmish/mm-fr-r16-f1-hiver-asr-002.mp4",
   "fonts": [

@@ -5,10 +5,10 @@
   "lang": "ar-SA",
   "format": "F3",
   "storyboard": "content/cleanstreak/cs-ar-r8-f3-week1-001/storyboard3.json",
-  "storyboard_sha256": "2a850911a955d976d65ae3dc5e45e6ac0b8a21e2e7f6ae89a68651dc79ab48ea",
+  "storyboard_sha256": "955945abf2f53c3497639a64fd478972abdbe61e45b2e8c1426c778dc08010d8",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-15T03:06:54Z",
+  "rendered_at_utc": "2026-12-15T04:21:16Z",
   "rendered_from_branch": "operator/content-cs-ar-r8-2026-12-15",
   "assets": [
     {
@@ -40,21 +40,6 @@
       "width": 3840,
       "height": 2160,
       "duration_s": 10.0
-    },
-    {
-      "name": "workbook",
-      "type": "image",
-      "source": "app",
-      "title": "CleanStreak ar-SA App Store screenshot 07 (daily workbook exercise, demo data)",
-      "author": "CleanStreak",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/b0/9a/38b09a9b-ad45-e893-c816-a35dfda84a50/2026-11-16-ar-SA-07-daily-workbook.png/1290x2796bb.png",
-      "page_url": "https://apps.apple.com/sa/app/id6759622418",
-      "licence": "own app: public store screenshot (demo data)",
-      "licence_url": null,
-      "sha256": "09cca551a91a759c8bc03773fde81f96c5b9f836931403c0a4b76112701f22c3",
-      "width": 1287,
-      "height": 2796,
-      "duration_s": null
     },
     {
       "name": "milestones",
@@ -160,27 +145,22 @@
     },
     {
       "slide": "slide-04.jpg",
-      "asset": "workbook",
-      "at_s": 0.0,
+      "asset": "crescent",
+      "at_s": 5.0,
       "crop": [
-        0.047,
-        0.195,
-        0.887,
-        0.882
+        0.0,
+        0.0,
+        1.0,
+        1.0
       ],
-      "caption_style": "band",
+      "caption_style": "outline",
       "text": "٣ | جرّب التنفّس",
-      "sub": "بيانات تجريبية",
+      "sub": "",
       "px": 96,
       "lines": [
         "٣ | جرّب التنفّس"
       ],
-      "sub_layout": {
-        "px": 56,
-        "lines": [
-          "بيانات تجريبية"
-        ]
-      }
+      "sub_layout": null
     },
     {
       "slide": "slide-05.jpg",
@@ -217,12 +197,12 @@
         1.0
       ],
       "caption_style": "outline",
-      "text": "٥ | كلّم شخص تثق فيه",
+      "text": "٥ | كلّم شخص\nتثق فيه",
       "sub": "قل له كيف يساعدك",
       "px": 96,
       "lines": [
-        "٥ | كلّم شخص تثق",
-        "فيه"
+        "٥ | كلّم شخص",
+        "تثق فيه"
       ],
       "sub_layout": {
         "px": 56,
@@ -233,37 +213,32 @@
     },
     {
       "slide": "slide-07.jpg",
-      "asset": "workbook",
-      "at_s": 0.0,
+      "asset": "crescent",
+      "at_s": 2.0,
       "crop": [
-        0.047,
-        0.195,
-        0.887,
-        0.882
+        0.0,
+        0.0,
+        1.0,
+        1.0
       ],
-      "caption_style": "band",
+      "caption_style": "outline",
       "text": "٦ | كرّر التمرين",
-      "sub": "بيانات تجريبية",
+      "sub": "",
       "px": 96,
       "lines": [
         "٦ | كرّر التمرين"
       ],
-      "sub_layout": {
-        "px": 56,
-        "lines": [
-          "بيانات تجريبية"
-        ]
-      }
+      "sub_layout": null
     },
     {
       "slide": "slide-08.jpg",
       "asset": "milestones",
       "at_s": 0.0,
       "crop": [
-        0.036,
-        0.128,
-        0.964,
-        0.8875
+        0.0,
+        0.266,
+        0.485,
+        0.6638
       ],
       "caption_style": "band",
       "text": "٧ | راجع إنجازاتك",
@@ -308,10 +283,10 @@
       "asset": "milestones",
       "at_s": 0.0,
       "crop": [
-        0.036,
-        0.128,
-        0.964,
-        0.8875
+        0.0,
+        0.5,
+        0.485,
+        0.8978
       ],
       "caption_style": "band",
       "text": "CleanStreak",

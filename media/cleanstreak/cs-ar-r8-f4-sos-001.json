@@ -5,10 +5,10 @@
   "lang": "ar-SA",
   "format": "F4",
   "storyboard": "content/cleanstreak/cs-ar-r8-f4-sos-001/storyboard3.json",
-  "storyboard_sha256": "a69d68e3fdf1d82209d8e42dc2c4b118a5104469d615a91f5ca180eb0988d671",
+  "storyboard_sha256": "45c17e0144624b35a4dcb57c94443b4d393e9979a0e8e174a82b7edce9239497",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-15T03:07:05Z",
+  "rendered_at_utc": "2026-12-15T04:21:26Z",
   "rendered_from_branch": "operator/content-cs-ar-r8-2026-12-15",
   "assets": [
     {
@@ -42,21 +42,6 @@
       "duration_s": 10.0
     },
     {
-      "name": "workbook",
-      "type": "image",
-      "source": "app",
-      "title": "CleanStreak ar-SA App Store screenshot 07 (daily workbook exercise, demo data)",
-      "author": "CleanStreak",
-      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/b0/9a/38b09a9b-ad45-e893-c816-a35dfda84a50/2026-11-16-ar-SA-07-daily-workbook.png/1290x2796bb.png",
-      "page_url": "https://apps.apple.com/sa/app/id6759622418",
-      "licence": "own app: public store screenshot (demo data)",
-      "licence_url": null,
-      "sha256": "09cca551a91a759c8bc03773fde81f96c5b9f836931403c0a4b76112701f22c3",
-      "width": 1287,
-      "height": 2796,
-      "duration_s": null
-    },
-    {
       "name": "milestones",
       "type": "image",
       "source": "app",
@@ -80,7 +65,7 @@
     "strategy_tags": {
       "strategy": "cs-s33",
       "hook": "craving-question-on-screen",
-      "format": "F4-app-only-video",
+      "format": "F4-stock-plus-app-demo",
       "lang": "ar-SA",
       "mode": "demo"
     }
@@ -92,7 +77,7 @@
     "duration_s": 8.6,
     "video_codec": "h264",
     "audio_codec": "aac",
-    "size_bytes": 1931853,
+    "size_bytes": 2547483,
     "crf": 20,
     "integrated_lufs": -13.9
   },
@@ -136,27 +121,26 @@
       ]
     },
     {
-      "asset": "workbook",
+      "asset": "crescent",
       "duration_s": 1.8,
-      "start_s": 0.0,
+      "start_s": 1.0,
       "crop": [
-        0.047,
-        0.195,
-        0.887,
-        0.882
+        0.0,
+        0.0,
+        1.0,
+        1.0
       ],
-      "push_in": 0.0,
-      "caption_style": "band",
+      "push_in": 0.01,
+      "caption_style": "outline",
       "captions": [
         {
-          "text": "جرّب تمرين تنفّس\nبيانات تجريبية",
+          "text": "جرّب تمرين تنفّس",
           "at": 0.0,
           "until": 1.8,
           "pop": "none",
           "px": 92,
           "lines": [
-            "جرّب تمرين تنفّس",
-            "بيانات تجريبية"
+            "جرّب تمرين تنفّس"
           ]
         }
       ]
@@ -166,10 +150,10 @@
       "duration_s": 1.7,
       "start_s": 0.0,
       "crop": [
-        0.036,
-        0.128,
-        0.964,
-        0.8875
+        0.0,
+        0.266,
+        0.485,
+        0.6638
       ],
       "push_in": 0.01,
       "caption_style": "band",

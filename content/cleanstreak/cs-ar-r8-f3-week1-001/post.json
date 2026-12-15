@@ -1,0 +1,46 @@
+{
+  "id": "cs-ar-r8-f3-week1-001",
+  "strategy_tag": "cs-s34",
+  "strategy_tags": {"hook": "challenge, first 7 days day by day («أول ٧ أيام بدون دخان»)", "trigger": "first week of quitting", "format": "F3 10-slide story carousel, TikTok photo mode", "language": "ar-SA (Saudi everyday wording)", "mode": "demo (each day = one app action)", "cta": "comment a number: which day are you on?"},
+  "ai_media": false,
+  "status": "WRITTEN, NOT YET RENDERED (cs:marketing:2026-12-15-h00; committed with keys aligned to render3 by prop:cs:content-r8-commit-render:2026-12-15). Do not post until the contact sheet passes review on all 10 slides (especially the NEW crops of screenshots 02, 04, 06, 07) and ChatGPT scores >= 8.5/10 (owner 14 Dec bar).",
+  "slot": {
+    "proposed_by": "cs:marketing:2026-12-15-h00",
+    "status": "PROPOSAL: Tue 22 Dec 10:30Z (17-20 Dec 10:30Z are number carousels a-d, 21 Dec 10:30Z is r7 lines). Check Zernio before queuing.",
+    "backup_use": "Any earlier empty CleanStreak 10:30Z carousel slot once it has passed review."
+  },
+  "posts": [
+    {
+      "channel": "tiktok_photo",
+      "account": "@cleanstreak8",
+      "scheduled_for": "2026-12-22T10:30:00Z",
+      "local_time": "Tue 22 Dec 13:30 Riyadh / 11:30 Brussels",
+      "music": "same handling as r7 lines: a calm instrumental Pixabay bed chosen by the coordinator (no trending copyrighted track); photo mode has no rendered sound",
+      "tracking_link": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-ar-r8-week1&mt=8",
+      "disclosure": "TikTok commercial content on"
+    }
+  ],
+  "instagram": "not posted: IG carousels reach 0-8 people (11 Dec rule)",
+  "youtube_shorts": "skip: no CleanStreak channel, and Shorts takes no photo carousels",
+  "caption": "أول أسبوع بدون دخان، يوم بيوم.\nأنت في أي يوم الحين؟ اكتب الرقم بالتعليقات.\nCleanStreak يتطلّب اشتراكًا على آب ستور. ليس علاجًا طبيًا.",
+  "caption_note": "Unchanged from the r8 draft. Unlike r7 it has no leading «إعلان |»; the platform commercial-content toggle is the disclosure. Coordinator: keep r7 consistency in mind (ChatGPT request Q3).",
+  "hashtags": ["#ترك_التدخين", "#الإقلاع_عن_التدخين", "#بدون_دخان", "#السعودية"],
+  "pinned_comment": "أنا من فريق CleanStreak. اكتب رقم يومك، ونرد على كل واحد.",
+  "follow_through": "Reply to every number comment within 24 h in the brand voice (short, plain, no medical advice): the pinned comment promises it. Never invent a testimonial.",
+  "tracking_note": "pt provider token missing: never post the literal <PT_TOKEN>; replace it or drop the pt parameter.",
+  "readout": "TikTok at 48 h (24 Dec 10:30Z) and 7 days (29 Dec): views, avg dwell, completion, follows, comments. Compare with cs-ar-r3-f3-7tips-001 (4.9 s dwell, ~1% completion, 0 comments) and the money carousel (2.4 s, 1 follow). Readout task prop:cs:marketing-readout:cs-s33-s34.",
+  "decision_rules": [
+    "Hypothesis: a day-by-day challenge plus an easy numeric comment prompt gets more swipes and comments than list/tips carousels.",
+    "Success (7 d): completion >= 5% OR >= 3 comments OR >= 1 follow.",
+    "Expand: hit -> weekly series («الأسبوع الثاني», follow line on slide 9).",
+    "Stop: no better than 7tips/017 -> stop text carousels on @cleanstreak8 except the number format, which keeps its own readout."
+  ],
+  "gates_before_posting": [
+    "render3 renders it (status rendered, not invalid)",
+    "contact sheet PASS on all 10 slides (REVIEW-RULE.md + owner 14 Dec hard-fail list): slides 1 and 9 hands only (no face, logo, readable Latin chat text); text at most 2 lines and sub 1 line; NEW crops on slides 3 (02), 4 (07), 5 and 7 (06), 6 (04) show no store headline, status bar or bezel and the band hides no element the text names; slide 10 band leaves the counter digits visible and shows the demo-data + subscription sub",
+    "ChatGPT pre-posting score >= 8.5/10 on the rendered slides",
+    "<PT_TOKEN> replaced or pt removed",
+    "AI flag false",
+    "caption has no free/مجان and names اشتراك (checked 15 Dec against render3.py FORBIDDEN / SUBSCRIPTION_WORDS)"
+  ]
+}

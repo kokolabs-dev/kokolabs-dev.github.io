@@ -1,0 +1,152 @@
+{
+  "schema": 3,
+  "kind": "video",
+  "app": "cleanstreak",
+  "id": "cs-ar-r8-f4-sos-001",
+  "lang": "ar-SA",
+  "format": "F4",
+  "arabic_font": "sans",
+  "notes": "cs:marketing:2026-12-15-h00. Strategy cs-s33: app on screen for 100% of the clip (no stock footage), craving moment stated as the hook over the real counter screen at 0.0 s. Replaces the 13 Dec after-work hook (cs-ar-hand-car-001: TT 71 views, 1.23 s avg watch): same trigger (a craving), different opener (app screen + question instead of a scenery setup). Tests growth-watch w51 tactic 1 ('keep the app on screen almost the whole clip'). Assets: live ar-SA App Store screenshots 01/02/03/06/07 (demo data, itunes lookup id 6759622418 country=sa, read 15 Dec 2026, version 3.0.8). Crops for 01 and 03 are copied from rendered pieces (cs-ar-r4-f4-askdays-001 / r7). Crops for 02, 06 and 07 are NEW (same frame as 01): check on the contact sheet that no store headline or status bar shows; if one does, tighten top to 0.14 and re-render only that shot. Committed 15 Dec by prop:cs:content-r8-commit-render:2026-12-15 in the r7 shape: assets list -> object keyed by the former asset id (the 'id' field removed; render3 ASSET_KEYS has no 'id'); each shot's flat caption/at/until -> captions: [{text, at, until}] (render3 SHOT_KEYS has no 'caption'/'at'/'until'). No on-screen text, crop, duration, end card, sound or post caption changed. Not rendered, not reviewed.",
+  "post_caption": "لما تجيك الرغبة، عطها دقيقة قبل لا تقرر: سجّلها، سوّ تمرين اليوم، وارجع لسببك.\nوش أكثر شي يساعدك وقت الرغبة؟ اكتبه تحت.\nCleanStreak يتطلّب اشتراكًا على آب ستور. ليس علاجًا طبيًا.",
+  "_strategy": {
+    "id": "cs-s33",
+    "hook_type": "craving-moment question over the app screen",
+    "format": "F4 app-screen-only video",
+    "language": "ar-SA (Saudi everyday wording)",
+    "demo_vs_story": "demo",
+    "cta": "comment prompt (what helps you at the craving moment)",
+    "replaces": "cs-ar-hand-car-001 (13 Dec, after-work craving, setup-line opener)"
+  },
+  "_review_focus": [
+    "Hook cell (0.3 s): «جتك الرغبة الحين؟» readable, band does not cover the counter ring digits.",
+    "Every caption cell: max 2 lines (text + «بيانات تجريبية»); a third line is a FAIL.",
+    "Shots 2, 3, 4 use NEW crops of screenshots 02 (daily), 07 (workbook), 06 (reasons): no store headline, no status bar, no bezel edge; band does not hide the element the caption names.",
+    "No Latin inside an Arabic caption line; «CleanStreak» only on the end card in its own block.",
+    "App screens only for 10.4 s: check the 2 s static-frame rule is met by the push-in (owner 14 Dec hard-fail list)."
+  ],
+  "_sound_m1": "Coordinator remix rule: publish the Pixabay bed + real UI taps/whoosh remix (-13 to -14 LUFS), not the CC0 render placeholder.",
+  "_tracking": {
+    "tiktok": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-ar-r8-sos&mt=8",
+    "instagram": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=ig-cs-ar-r8-sos&mt=8",
+    "strategy_tags": {"strategy": "cs-s33", "hook": "craving-question-on-screen", "format": "F4-app-only-video", "lang": "ar-SA", "mode": "demo"}
+  },
+  "assets": {
+    "counter": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/ab/95/8dab9504-1169-fe51-2893-7a893eee8051/2026-11-16-ar-SA-01-progress.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "title": "CleanStreak ar-SA App Store screenshot 01 (progress counter, demo data)",
+      "author": "CleanStreak"
+    },
+    "daily": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d2/46/68/d24668d0-c098-87ae-b635-5d1ebacea694/2026-11-16-ar-SA-02-daily.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "title": "CleanStreak ar-SA App Store screenshot 02 (daily check-in, demo data)",
+      "author": "CleanStreak"
+    },
+    "workbook": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/b0/9a/38b09a9b-ad45-e893-c816-a35dfda84a50/2026-11-16-ar-SA-07-daily-workbook.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "title": "CleanStreak ar-SA App Store screenshot 07 (daily workbook exercise, demo data)",
+      "author": "CleanStreak"
+    },
+    "reasons": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7c/ea/d0/7cead01a-10f9-e90f-0b4e-0e6eb3282572/2026-11-16-ar-SA-06-savings-and-reasons.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "title": "CleanStreak ar-SA App Store screenshot 06 (savings and reasons, demo data)",
+      "author": "CleanStreak"
+    },
+    "milestones": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/d3/dc/6bd3dcfb-8978-eab8-b1be-5fc243b44ab9/2026-11-16-ar-SA-03-milestones.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "title": "CleanStreak ar-SA App Store screenshot 03 (milestones, demo data)",
+      "author": "CleanStreak"
+    }
+  },
+  "shots": [
+    {
+      "asset": "counter",
+      "duration": 2.0,
+      "crop": [0.035, 0.131, 0.965, 0.892],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        {"text": "جتك الرغبة الحين؟\nبيانات تجريبية", "at": 0.0, "until": 2.0}
+      ]
+    },
+    {
+      "asset": "daily",
+      "duration": 2.2,
+      "crop": [0.035, 0.131, 0.965, 0.892],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        {"text": "سجّلها قبل لا تولّع\nبيانات تجريبية", "at": 0.0, "until": 2.2}
+      ]
+    },
+    {
+      "asset": "workbook",
+      "duration": 2.2,
+      "crop": [0.035, 0.131, 0.965, 0.892],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        {"text": "وسوّ تمرين اليوم\nبيانات تجريبية", "at": 0.0, "until": 2.2}
+      ]
+    },
+    {
+      "asset": "reasons",
+      "duration": 2.0,
+      "crop": [0.035, 0.131, 0.965, 0.892],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        {"text": "وارجع لسببك\nبيانات تجريبية", "at": 0.0, "until": 2.0}
+      ]
+    },
+    {
+      "asset": "milestones",
+      "duration": 2.0,
+      "crop": [0.036, 0.128, 0.964, 0.8875],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        {"text": "ويومك ينحسب\nبيانات تجريبية", "at": 0.0, "until": 2.0}
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "CleanStreak",
+    "store_line": "يتطلّب اشتراكًا على آب ستور",
+    "url_line": "ليس علاجًا طبيًا",
+    "duration": 2.2
+  },
+  "sound": {
+    "source": "wikimedia-cc0",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/John_Bartmann_-_bee-hive-pad-master_%28audio%29.ogg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:John_Bartmann_-_bee-hive-pad-master_(audio).ogg",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "title": "bee-hive-pad-master (100 Ambient Atmospheric Soundtracks, Straylight Drones Collection)",
+    "author": "John Bartmann",
+    "start": 45.0,
+    "notes": "Render placeholder only (45.0-57.6 s). Publish the coordinator's -m1 Pixabay remix."
+  },
+  "_claims": [
+    "Counter of time since quitting: live ar-SA description + screenshot 01.",
+    "Logging cravings/mood in the daily check-in: live description (mood logging) + screenshot 02.",
+    "Daily exercise: live description (daily exercises) + screenshot 07.",
+    "Reasons and savings: screenshot 06 title 'savings-and-reasons' + description (savings estimates).",
+    "Milestones: description + screenshot 03.",
+    "Subscription: description says new users need Pro to finish setup -> «يتطلّب اشتراكًا» is true for CleanStreak 3.0.8.",
+    "No health outcome, duration-of-craving or success-rate claim anywhere."
+  ]
+}

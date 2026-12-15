@@ -1,9 +1,9 @@
 # site-check: `operator/content-render-fr-r16-2026-12-14`
 
 - Branch: `operator/content-render-fr-r16-2026-12-14`
-- Commit: `0014e35c405e3b4dfe391e003b410833f96b7205`
-- Run: https://github.com/kokolabs-dev/kokolabs-dev.github.io/actions/runs/49451692553/attempts/1
-- Time (UTC): 2026-12-15T03:03:05Z
+- Commit: `559dd590ec4407c7f1d0980a81341ef4a8b7701c`
+- Run: https://github.com/kokolabs-dev/kokolabs-dev.github.io/actions/runs/49460080853/attempts/1
+- Time (UTC): 2026-12-15T04:05:22Z
 - Job status at summary time: success
 
 ## Pages

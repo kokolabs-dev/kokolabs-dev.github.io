@@ -5,10 +5,10 @@
   "lang": "ar-SA",
   "format": "F3",
   "storyboard": "content/cleanstreak/cs-ar-r8-f3-week1-001/storyboard3.json",
-  "storyboard_sha256": "955945abf2f53c3497639a64fd478972abdbe61e45b2e8c1426c778dc08010d8",
+  "storyboard_sha256": "50142599932793fe261aa62c8a7e604fd8c229a6f232165e5e89d499ec3a8a3e",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-15T04:21:16Z",
+  "rendered_at_utc": "2026-12-15T05:16:06Z",
   "rendered_from_branch": "operator/content-cs-ar-r8-2026-12-15",
   "assets": [
     {
@@ -237,8 +237,8 @@
       "crop": [
         0.0,
         0.266,
-        0.485,
-        0.6638
+        0.35926,
+        0.56067
       ],
       "caption_style": "band",
       "text": "٧ | راجع إنجازاتك",
@@ -284,9 +284,9 @@
       "at_s": 0.0,
       "crop": [
         0.0,
-        0.5,
-        0.485,
-        0.8978
+        0.54441,
+        0.34643,
+        0.82851
       ],
       "caption_style": "band",
       "text": "CleanStreak",

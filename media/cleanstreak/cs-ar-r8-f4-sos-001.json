@@ -5,10 +5,10 @@
   "lang": "ar-SA",
   "format": "F4",
   "storyboard": "content/cleanstreak/cs-ar-r8-f4-sos-001/storyboard3.json",
-  "storyboard_sha256": "45c17e0144624b35a4dcb57c94443b4d393e9979a0e8e174a82b7edce9239497",
+  "storyboard_sha256": "84fc8c3030571ebc6cf913716378f7eff14f9a6e1180e67620e56e674d823992",
   "renderer": "render3.py",
   "renderer_version": "3.0",
-  "rendered_at_utc": "2026-12-15T04:21:26Z",
+  "rendered_at_utc": "2026-12-15T05:16:16Z",
   "rendered_from_branch": "operator/content-cs-ar-r8-2026-12-15",
   "assets": [
     {
@@ -77,7 +77,7 @@
     "duration_s": 8.6,
     "video_codec": "h264",
     "audio_codec": "aac",
-    "size_bytes": 2547483,
+    "size_bytes": 2543419,
     "crf": 20,
     "integrated_lufs": -13.9
   },
@@ -152,8 +152,8 @@
       "crop": [
         0.0,
         0.266,
-        0.485,
-        0.6638
+        0.388,
+        0.58424
       ],
       "push_in": 0.01,
       "caption_style": "band",

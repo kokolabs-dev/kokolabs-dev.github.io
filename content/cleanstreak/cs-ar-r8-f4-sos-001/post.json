@@ -1,0 +1,55 @@
+{
+  "id": "cs-ar-r8-f4-sos-001",
+  "publish_variant": "cs-ar-r8-f4-sos-001-m1",
+  "strategy_tag": "cs-s33",
+  "strategy_tags": {"hook": "craving-moment question over the real counter screen («جتك الرغبة الحين؟») at 0.0 s", "trigger": "craving moment", "format": "F4 app-screen-only video (no stock)", "language": "ar-SA (Saudi everyday wording)", "mode": "demo", "cta": "comment: what helps you at the craving moment"},
+  "ai_media": false,
+  "status": "WRITTEN, NOT YET RENDERED (cs:marketing:2026-12-15-h00; committed with keys aligned to render3 by prop:cs:content-r8-commit-render:2026-12-15). Do not post until the contact sheet passes review on every cell (especially the NEW crops of screenshots 02, 07, 06 in shots 2-4), the -m1 sound remix exists and ChatGPT scores >= 8.5/10 (owner 14 Dec bar).",
+  "slot": {
+    "proposed_by": "cs:marketing:2026-12-15-h00",
+    "status": "PROPOSAL: backup for the first empty @cleanstreak8 18:00Z slot from Wed 16 Dec. If 16-29 Dec are all filled by approved pieces, default Wed 30 Dec 2026 18:00Z TikTok / 18:30Z Instagram Reels. Check Zernio before queuing.",
+    "backup_use": "Any empty CleanStreak Arabic 18:00Z / 18:30Z slot from 16 Dec once it has passed review."
+  },
+  "posts": [
+    {
+      "channel": "tiktok",
+      "account": "@cleanstreak8",
+      "scheduled_for": "2026-12-30T18:00:00Z",
+      "local_time": "Wed 30 Dec 21:00 Riyadh / 19:00 Brussels",
+      "tracking_link": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-ar-r8-sos&mt=8",
+      "disclosure": "TikTok brand_organic (commercial content on)"
+    },
+    {
+      "channel": "instagram_reels",
+      "account": "@cleanstreak.sobriety",
+      "scheduled_for": "2026-12-30T18:30:00Z",
+      "local_time": "Wed 30 Dec 21:30 Riyadh / 19:30 Brussels",
+      "note": "Same original MP4 (-m1 remix, no TikTok watermark)",
+      "tracking_link": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=ig-cs-ar-r8-sos&mt=8"
+    }
+  ],
+  "youtube_shorts": "skip: no CleanStreak channel on record",
+  "google_play": "none: CleanStreak is not live on Google Play (rejected 25 Oct)",
+  "caption": "لما تجيك الرغبة، عطها دقيقة قبل لا تقرر: سجّلها، سوّ تمرين اليوم، وارجع لسببك.\nوش أكثر شي يساعدك وقت الرغبة؟ اكتبه تحت.\nCleanStreak يتطلّب اشتراكًا على آب ستور. ليس علاجًا طبيًا.",
+  "caption_note": "Unchanged from the r8 draft. Unlike r7 it has no leading «إعلان |»; the platform commercial-content toggle is the disclosure. Coordinator: keep r7 consistency in mind (ChatGPT request Q3).",
+  "hashtags": ["#ترك_التدخين", "#الإقلاع_عن_التدخين", "#بدون_دخان", "#السعودية"],
+  "pinned_comment": "أنا من فريق CleanStreak. وش اللي يفيدك أنت لما تجيك الرغبة؟ نقرأ كل رد.",
+  "follow_through": "Reply to the first comments within 24 h in the brand voice (short, plain, no medical advice). Never invent a testimonial.",
+  "tracking_note": "pt provider token missing: never post the literal <PT_TOKEN>; replace it or drop the pt parameter. ct is not counted until a real token is appended.",
+  "readout": "Instagram at 24 h, TikTok at 7 days: views, avg watch, completion, follows, profile visits, comments. Readout task prop:cs:marketing-readout:cs-s33-s34.",
+  "decision_rules": [
+    "Hypothesis: an app-screen opener with the craving stated in words holds viewers longer than the scenery/hand opener (13 Dec hand-car: 1.23 s avg watch, 71 TT views).",
+    "Success (TikTok 7 d): avg watch >= 3 s AND >= 100 views, or any follow / profile visit. IG 24 h: skip < 60%.",
+    "Expand: beats the hand-POV average watch (1.2-2.0 s) -> app-on-screen whole clip becomes the default CleanStreak video format for 2 weeks.",
+    "Revise/investigate: <= 2 s avg watch at ~70 views like every format so far -> the floor is account-level distribution, not the hook; next test is the language/market test, not another hook."
+  ],
+  "gates_before_posting": [
+    "render3 renders it (status rendered, not invalid)",
+    "contact sheet PASS on every cell (REVIEW-RULE.md + owner 14 Dec hard-fail list): hook readable at 0.3 s, band not over the counter ring digits; every caption at most 2 lines; shots 2-4 (NEW crops of 02 daily, 07 workbook, 06 reasons) show no store headline, status bar or bezel; end card names اشتراك and «ليس علاجًا طبيًا»",
+    "-m1 sound remix at -13 to -14 LUFS with its Pixabay page + licence URL recorded",
+    "ChatGPT pre-posting score >= 8.5/10 on the rendered contact sheet",
+    "<PT_TOKEN> replaced or pt removed",
+    "AI flag false",
+    "caption has no free/مجان and names اشتراك (checked 15 Dec against render3.py FORBIDDEN / SUBSCRIPTION_WORDS)"
+  ]
+}

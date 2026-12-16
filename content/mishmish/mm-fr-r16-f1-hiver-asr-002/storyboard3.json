@@ -117,6 +117,7 @@
     "app_name": "MishMish",
     "store_line": "Pro est un abonnement\nà renouvellement automatique",
     "url_line": "App Store et Google Play",
+    "title_fade": 0,
     "duration": 3.0
   },
   "sound": {

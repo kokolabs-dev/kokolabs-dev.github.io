@@ -11,6 +11,7 @@ import pathlib
 import sys
 import tempfile
 import unittest
+from unittest import mock
 
 HERE = pathlib.Path(__file__).resolve().parent
 if str(HERE) not in sys.path:  # `python3 -I` does not put the script's folder on sys.path
@@ -123,6 +124,44 @@ R3_BASE = {
                {"asset": "screen", "crop": [0.2, 0.4, 0.8, 0.85], "text": "After"}],
     "post_caption": "MishMish Pro is an auto-renewing subscription.",
 }
+
+
+class Render3TitleFadeTest(unittest.TestCase):
+    def setUp(self):
+        self.path = REPO / "content" / "mishmish" / "mm-test-r3-001" / "storyboard3.json"
+        self.sb = copy.deepcopy(R3_BASE)
+        shots = self.sb.pop("slides")
+        for shot in shots:
+            shot["captions"] = [{"text": shot.pop("text")}]
+        del self.sb["variant"]
+        self.sb.update(kind="video", shots=shots, end_card=BASE["end_card"].copy(),
+                       sound={"source": "pixabay", "title": "Test",
+                              "url": "https://cdn.pixabay.com/test.mp3",
+                              "page_url": "https://pixabay.com/music/test/",
+                              "licence_url": "https://pixabay.com/service/license-summary/"})
+
+    def test_title_fade_range(self):
+        for value in (-0.01, 0.51, False, "0", None):
+            with self.subTest(value=value), self.assertRaisesRegex(render3.StoryboardError, r"end_card\.title_fade"):
+                self.sb["end_card"]["title_fade"] = value
+                render3.validate(self.sb, self.path, REPO)
+
+    def test_title_fade_filter(self):
+        te = mock.Mock()
+        te.fit.return_value = (52, ["Text"])
+        for options, expected in [({}, ",fade=t=in:st=0:d=0.35:alpha=1"),
+                                  ({"title_fade": 0}, ""),
+                                  ({"title_fade": 0.00001}, ",fade=t=in:st=0:d=0.00001:alpha=1"),
+                                  ({"title_fade": 0.5}, ",fade=t=in:st=0:d=0.5:alpha=1")]:
+            with self.subTest(options=options), mock.patch.object(render3, "run") as run:
+                self.sb["end_card"].update(options)
+                end = render3.validate(self.sb, self.path, REPO)["end"]
+                self.assertEqual(end.get("title_fade"), options.get("title_fade"))
+                render3.render_end_card(end, pathlib.Path("last.mp4"), te, self.path.parent)
+                cmd = run.call_args.args[0]
+                self.assertEqual(cmd[cmd.index("-filter_complex") + 1],
+                                 "[0:v]gblur=sigma=30,eq=brightness=-0.2:saturation=0.75[bg];"
+                                 f"[1:v]format=rgba{expected}[t];[bg][t]overlay=0:0,format=yuv420p[out]")
 
 
 class Render3BandTest(unittest.TestCase):

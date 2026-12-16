@@ -75,6 +75,11 @@ captions, a licensed sound bed, and Photo Mode carousels built from the same ass
 }
 ```
 
+For video, `end_card.title_fade` sets the fade-in time for all end-card text
+in seconds (0 to 0.5 inclusive). Omit it for the original 0.35-second fade
+or set it to `0` for fully visible text from the first frame. The fade runs
+within `duration`. The render record includes `title_fade` when supplied.
+
 Carousel (`"kind": "carousel"`): no `shots`, `end_card` or `sound`; instead
 
 ```json

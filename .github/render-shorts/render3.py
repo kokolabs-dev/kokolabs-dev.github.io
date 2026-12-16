@@ -116,7 +116,7 @@ ASSET_KEYS = {"type", "source", "url", "page_url", "licence_url", "declared", "t
 SHOT_KEYS = {"asset", "duration", "start", "crop", "push_in", "captions", "caption_style", "notes", "band"}
 CAPTION_KEYS = {"text", "at", "until", "pop"}
 SLIDE_KEYS = {"asset", "at", "crop", "text", "sub", "caption_style", "notes", "band"}
-END_KEYS = {"app_name", "store_line", "url_line", "duration"}
+END_KEYS = {"app_name", "store_line", "url_line", "duration", "title_fade"}
 SOUND_KEYS = {"source", "url", "page_url", "licence_url", "title", "author", "start", "notes"}
 
 FONT_DIR = "/usr/share/fonts/truetype/noto"
@@ -416,6 +416,9 @@ def validate(sb, sb_path: pathlib.Path, repo: pathlib.Path) -> dict:
                "store_line": text_field(e.get("store_line"), "end_card.store_line", 80, True),
                "url_line": text_field(e.get("url_line"), "end_card.url_line", 60, False),
                "duration": number(e.get("duration", 2.0), "end_card.duration", 1.5, 4.0)}
+        # Preserve the original render record when the option is omitted.
+        if "title_fade" in e:
+            end["title_fade"] = number(e["title_fade"], "end_card.title_fade", 0, 0.5)
         end_text = " ".join([end["app_name"], end["store_line"], end["url_line"]])
         check_forbidden(end_text, "end_card")
         check_subscription(end_text, lang, "end_card")
@@ -849,12 +852,16 @@ def render_end_card(end: dict, last_clip: pathlib.Path, te: TextEngine, work: pa
     te.layer(blocks, "outline", "end card", centre_y=860, top_min=SAFE_T, bottom_max=H - SAFE_B,
              scrim=False).save(png)
     clip = work / "clip-end.mp4"
+    fade = end.get("title_fade", 0.35)
+    # FFmpeg durations use decimal seconds, including for very small values.
+    seconds = f"{fade:.6f}".rstrip("0").rstrip(".")
+    fade_filter = f",fade=t=in:st=0:d={seconds}:alpha=1" if fade else ""
     run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y",
          "-loop", "1", "-framerate", str(FPS), "-t", f"{n / FPS + 1:.3f}", "-i", str(still),
          "-loop", "1", "-framerate", str(FPS), "-t", f"{n / FPS + 1:.3f}", "-i", str(png),
          "-filter_complex",
          "[0:v]gblur=sigma=30,eq=brightness=-0.2:saturation=0.75[bg];"
-         "[1:v]format=rgba,fade=t=in:st=0:d=0.35:alpha=1[t];[bg][t]overlay=0:0,format=yuv420p[out]",
+         f"[1:v]format=rgba{fade_filter}[t];[bg][t]overlay=0:0,format=yuv420p[out]",
          "-map", "[out]", "-frames:v", str(n), "-r", str(FPS), "-an",
          "-c:v", "libx264", "-preset", "veryfast", "-crf", "14", "-pix_fmt", "yuv420p", str(clip)])
     return clip, n
@@ -1086,7 +1093,7 @@ def render_storyboard(sb_path: pathlib.Path, repo: pathlib.Path, work_root: path
                             "captions": [{"text": c["text"], "at": c["at"], "until": c["until"], "pop": c["pop"],
                                           "px": c.get("fs"), "lines": c.get("lines")} for c in s["captions"]]}
                            for s in spec["shots"]],
-                    end_card={k: spec["end"][k] for k in ("app_name", "store_line", "url_line", "duration")},
+                    end_card=spec["end"].copy(),
                     site_url=f"{SITE_BASE}/media/{app}/{sid}.mp4")
         result.update(size_bytes=size, duration_s=output["duration_s"], lufs=round(lufs, 1))
     else:

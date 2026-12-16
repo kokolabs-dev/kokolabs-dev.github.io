@@ -1,0 +1,144 @@
+{
+  "schema": 3,
+  "kind": "video",
+  "app": "cleanstreak",
+  "id": "cs-ar-r10-wait-001",
+  "lang": "ar-SA",
+  "format": "F1",
+  "arabic_font": "sans",
+  "notes": "Order queue · situational question to exercise and craving log. Use the separate picture windows in post.json for the finishing pass. Preserve demo labels. No AI or real account data.",
+  "post_caption": "إعلان\nتنتظر طلبك وتفكّر بسيجارة؟ جرّب تمرين التنفّس المربّع وأنت تنتظر. تقدر تسجّل الرغبة في التطبيق.\nالمثال من تطبيقنا CleanStreak. إكمال الإعداد للمستخدمين الجدد يتطلّب اشتراكًا. التطبيق ليس علاجًا طبيًا.",
+  "_strategy": {
+    "id": "cs-s37",
+    "hook_type": "Order queue · situational question to exercise and craving log",
+    "language": "ar-SA",
+    "format": "F1",
+    "demo_vs_story": "demo"
+  },
+  "_tracking": {
+    "tiktok": "https://apps.apple.com/app/id6759622418?ct=tt-cs-ar-r10-wait-001&mt=8",
+    "instagram": "https://apps.apple.com/app/id6759622418?ct=ig-cs-ar-r10-wait-001&mt=8"
+  },
+  "assets": {
+    "counter": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/ab/95/8dab9504-1169-fe51-2893-7a893eee8051/2026-11-16-ar-SA-01-progress.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "title": "CleanStreak ar-SA · counter · demo",
+      "author": "CleanStreak"
+    },
+    "workbook": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/b0/9a/38b09a9b-ad45-e893-c816-a35dfda84a50/2026-11-16-ar-SA-07-daily-workbook.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "title": "CleanStreak ar-SA · workbook · demo",
+      "author": "CleanStreak"
+    }
+  },
+  "shots": [
+    {
+      "asset": "counter",
+      "duration": 2,
+      "crop": [
+        0.1285,
+        0.285,
+        0.8715,
+        0.893
+      ],
+      "push_in": 0.045,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "سيجارة لين يجهز طلبك؟\nبيانات تجريبية",
+          "at": 0,
+          "until": 2
+        }
+      ],
+      "notes": "Day count and cigarette label, motion from frame one. Specified strip has no ring."
+    },
+    {
+      "asset": "workbook",
+      "duration": 1.8,
+      "crop": [
+        0.03,
+        0.01,
+        0.97,
+        0.779
+      ],
+      "push_in": 0.015,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "عندك ٥ دقايق؟\nبيانات تجريبية",
+          "at": 0,
+          "until": 1.8
+        }
+      ],
+      "notes": "First exercise card and 5-minute chip"
+    },
+    {
+      "asset": "workbook",
+      "duration": 2,
+      "crop": [
+        0.03,
+        0.01,
+        0.97,
+        0.779
+      ],
+      "push_in": 0.015,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "جرّب التنفّس المربّع\nبيانات تجريبية",
+          "at": 0,
+          "until": 2
+        }
+      ],
+      "notes": "Continuous gentle push to التنفس المربع, no simulated exercise or tap"
+    },
+    {
+      "asset": "counter",
+      "duration": 2,
+      "crop": [
+        0.1285,
+        0.285,
+        0.8715,
+        0.893
+      ],
+      "push_in": 0.015,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "وسجّل الرغبة\nبيانات تجريبية",
+          "at": 0,
+          "until": 2
+        }
+      ],
+      "notes": "Reveal سجّل الرغبة, never press reset"
+    }
+  ],
+  "end_card": {
+    "app_name": "CleanStreak",
+    "store_line": "للمستخدمين الجدد: يلزم اشتراك لإكمال الإعداد",
+    "url_line": "ليس علاجًا طبيًا",
+    "duration": 2.4
+  },
+  "sound": {
+    "source": "wikimedia-cc0",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/John_Bartmann_-_bee-hive-pad-master_%28audio%29.ogg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:John_Bartmann_-_bee-hive-pad-master_(audio).ogg",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "title": "bee-hive-pad-master",
+    "author": "John Bartmann",
+    "start": 45,
+    "notes": "Guide only. Replace completely per post.json finishing."
+  },
+  "_review_focus": [
+    "Day count and cigarette label, motion from frame one. Specified strip has no ring.",
+    "First exercise card and 5-minute chip",
+    "Continuous gentle push to التنفس المربع, no simulated exercise or tap",
+    "Reveal سجّل الرغبة, never press reset"
+  ]
+}

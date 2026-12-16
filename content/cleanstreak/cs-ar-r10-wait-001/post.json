@@ -1,0 +1,126 @@
+{
+  "id": "cs-ar-r10-wait-001",
+  "publish_variant": "cs-ar-r10-wait-001-m1",
+  "status": "HOLD pending protected master, licensed mix, independent final A/V and coordinator review",
+  "strategy_tag": "cs-s37",
+  "strategy_tags": {
+    "id": "cs-s37",
+    "hook_type": "Order queue · situational question to exercise and craving log",
+    "language": "ar-SA",
+    "format": "F1",
+    "demo_vs_story": "demo"
+  },
+  "ai_media": false,
+  "slot": {
+    "status": "Proposal only. Check each account in Zernio. One Arabic post per day. Preserve withdrawals and pauses.",
+    "fallback": "20 Dec same UTC times if 17 Dec filled and 20 Dec clear"
+  },
+  "posts": [
+    {
+      "channel": "tiktok",
+      "account": "@cleanstreak8",
+      "scheduled_for": "2026-12-17T18:00:00Z",
+      "tracking_link": "https://apps.apple.com/app/id6759622418?ct=tt-cs-ar-r10-wait-001&mt=8",
+      "disclosure": "Enable brand commercial disclosure"
+    },
+    {
+      "channel": "instagram_reels",
+      "account": "@cleanstreak.sobriety",
+      "scheduled_for": "2026-12-17T18:30:00Z",
+      "tracking_link": "https://apps.apple.com/app/id6759622418?ct=ig-cs-ar-r10-wait-001&mt=8",
+      "disclosure": "Enable brand commercial disclosure"
+    }
+  ],
+  "caption": "إعلان\nتنتظر طلبك وتفكّر بسيجارة؟ جرّب تمرين التنفّس المربّع وأنت تنتظر. تقدر تسجّل الرغبة في التطبيق.\nالمثال من تطبيقنا CleanStreak. إكمال الإعداد للمستخدمين الجدد يتطلّب اشتراكًا. التطبيق ليس علاجًا طبيًا.",
+  "hashtags": [
+    "#ترك_التدخين",
+    "#تمارين_التنفس",
+    "#CleanStreak"
+  ],
+  "tracking_note": "Verify listing and real ASC provider token before using ct. Record missing attribution.",
+  "sources": {
+    "counter": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/ab/95/8dab9504-1169-fe51-2893-7a893eee8051/2026-11-16-ar-SA-01-progress.png/1290x2796bb.png",
+      "sha256": "c8631cfef27e6cf67482fa106237781274cd81417a64d6c9a2eef58e80b962da",
+      "pixels": [
+        1287,
+        2796
+      ]
+    },
+    "workbook": {
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/b0/9a/38b09a9b-ad45-e893-c816-a35dfda84a50/2026-11-16-ar-SA-07-daily-workbook.png/1290x2796bb.png",
+      "sha256": "acee164b3b8512b1ad1d0170ed401caf49760b830cdc007b90f8b6f4f22e108f",
+      "pixels": [
+        1287,
+        2796
+      ]
+    }
+  },
+  "finishing": {
+    "fps": 30,
+    "frames": 306,
+    "canvas": [
+      1080,
+      1920
+    ],
+    "picture": "Match the dark app background. Keep white Arabic type and بيانات تجريبية above the picture, with the right rail and bottom fifth clear. Use full-width source strips fitted inside x=80–900, centered at y=1000, no stretch. Source y bounds in original 2796 px PNGs, in order, are 1500–2110, 735–1240, 735–1240, 1500–2340. Keep repeated source shots continuous across caption changes. These windows supersede any proof crop that puts the band over UI. No fake controls or device chrome.",
+    "motion": "Continuous workbook push across frame 114.",
+    "mix": "Short order bell at 0.0, dry tap at 2.0, soft brush on the title at 3.8, log reveal click at 5.8, resolve at 7.8. Use licensed library effects and a restrained royalty-free bed, duck 5 dB under cues. Replace guide audio, match the last beat to the opening, check for clipping and masking on a phone. No voice.",
+    "timeline": [
+      {
+        "frame": 0,
+        "asset": "counter",
+        "source_y": [
+          1500,
+          2110
+        ],
+        "cue": "short order bell",
+        "continuation": false,
+        "focus": "Day count and cigarette label, motion from frame one. Specified strip has no ring."
+      },
+      {
+        "frame": 60,
+        "asset": "workbook",
+        "source_y": [
+          735,
+          1240
+        ],
+        "cue": "dry tap",
+        "continuation": false,
+        "focus": "First exercise card and 5-minute chip"
+      },
+      {
+        "frame": 114,
+        "asset": "workbook",
+        "source_y": [
+          735,
+          1240
+        ],
+        "cue": "soft brush",
+        "continuation": true,
+        "focus": "Continuous gentle push to التنفس المربع, no simulated exercise or tap"
+      },
+      {
+        "frame": 174,
+        "asset": "counter",
+        "source_y": [
+          1500,
+          2340
+        ],
+        "cue": "log reveal click",
+        "continuation": false,
+        "focus": "Reveal سجّل الرغبة, never press reset"
+      },
+      {
+        "frame": 234,
+        "cue": "resolve",
+        "focus": "All disclosure lines at once through last frame. Keep subtle motion behind, no text ghost."
+      }
+    ]
+  },
+  "gates_before_posting": [
+    "Never use render3 guide output. Check master and full-size frames with sound on phone.",
+    "ChatGPT final MP4 and sheet review then coordinator. Exact stem POST review_ref, target >=8.5, zero hard fails. New stem and fresh review after edits, max two fixes.",
+    "No dispatch authorized here. Keep original draft and r1 paused."
+  ]
+}

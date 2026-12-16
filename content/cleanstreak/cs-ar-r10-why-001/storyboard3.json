@@ -1,0 +1,152 @@
+{
+  "schema": 3,
+  "kind": "video",
+  "app": "cleanstreak",
+  "id": "cs-ar-r10-why-001",
+  "lang": "ar-SA",
+  "format": "F4",
+  "arabic_font": "sans",
+  "notes": "Question and number reveal · day count to personal motivation. Use the separate picture windows in post.json for the finishing pass. Preserve demo labels. No AI or real account data.",
+  "post_caption": "إعلان\nالعدّاد يقول ٤٥ يوم. بس وش اللي خلّاك تبدأ؟ يمكن ودّك تقضي وقت أكثر مع أهلك. اكتب سببك لنفسك وارجع له متى ما حبيت.\nالمثال من تطبيقنا CleanStreak. إكمال الإعداد للمستخدمين الجدد يتطلّب اشتراكًا. التطبيق ليس علاجًا طبيًا.",
+  "_strategy": {
+    "id": "cs-s38",
+    "hook_type": "Question and number reveal · day count to personal motivation",
+    "language": "ar-SA",
+    "format": "F4",
+    "demo_vs_story": "story"
+  },
+  "_tracking": {
+    "tiktok": "https://apps.apple.com/app/id6759622418?ct=tt-cs-ar-r10-why-001&mt=8",
+    "instagram": "https://apps.apple.com/app/id6759622418?ct=ig-cs-ar-r10-why-001&mt=8"
+  },
+  "assets": {
+    "milestones": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/d3/dc/6bd3dcfb-8978-eab8-b1be-5fc243b44ab9/2026-11-16-ar-SA-03-milestones.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "title": "CleanStreak ar-SA · milestones · demo",
+      "author": "CleanStreak"
+    },
+    "counter": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/ab/95/8dab9504-1169-fe51-2893-7a893eee8051/2026-11-16-ar-SA-01-progress.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "title": "CleanStreak ar-SA · counter · demo",
+      "author": "CleanStreak"
+    },
+    "reasons": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7c/ea/d0/7cead01a-10f9-e90f-0b4e-0e6eb3282572/2026-11-16-ar-SA-06-savings-and-reasons.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "title": "CleanStreak ar-SA · reasons · demo",
+      "author": "CleanStreak"
+    }
+  },
+  "shots": [
+    {
+      "asset": "milestones",
+      "duration": 1.8,
+      "crop": [
+        0.015,
+        0.001,
+        0.985,
+        0.795
+      ],
+      "push_in": 0.045,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "وش ما يبيّنه العدّاد؟\nبيانات تجريبية",
+          "at": 0,
+          "until": 1.8
+        }
+      ],
+      "notes": "Day 45 milestone header, including the 50-day target"
+    },
+    {
+      "asset": "counter",
+      "duration": 1.8,
+      "crop": [
+        0.1285,
+        0.285,
+        0.8715,
+        0.893
+      ],
+      "push_in": 0.015,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "يحسب لك الأيام\nبيانات تجريبية",
+          "at": 0,
+          "until": 1.8
+        }
+      ],
+      "notes": "45 days without cigarettes"
+    },
+    {
+      "asset": "reasons",
+      "duration": 2.4,
+      "crop": [
+        0.03,
+        0.168,
+        0.97,
+        0.937
+      ],
+      "push_in": 0.015,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "بس سببك أنت تكتبه\nبيانات تجريبية",
+          "at": 0,
+          "until": 2.4
+        }
+      ],
+      "notes": "Show لماذا أتوقف؟ and first example, no dollar card"
+    },
+    {
+      "asset": "reasons",
+      "duration": 2,
+      "crop": [
+        0.03,
+        0.168,
+        0.97,
+        0.937
+      ],
+      "push_in": 0.015,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "مثلاً: وقت مع أهلي\nبيانات تجريبية",
+          "at": 0,
+          "until": 2
+        }
+      ],
+      "notes": "Continue down to the family reason as an example, no testimonial"
+    }
+  ],
+  "end_card": {
+    "app_name": "CleanStreak",
+    "store_line": "للمستخدمين الجدد: يلزم اشتراك لإكمال الإعداد",
+    "url_line": "ليس علاجًا طبيًا",
+    "duration": 2.4
+  },
+  "sound": {
+    "source": "wikimedia-cc0",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/John_Bartmann_-_bee-hive-pad-master_%28audio%29.ogg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:John_Bartmann_-_bee-hive-pad-master_(audio).ogg",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "title": "bee-hive-pad-master",
+    "author": "John Bartmann",
+    "start": 45,
+    "notes": "Guide only. Replace completely per post.json finishing."
+  },
+  "_review_focus": [
+    "Day 45 milestone header, including the 50-day target",
+    "45 days without cigarettes",
+    "Show لماذا أتوقف؟ and first example, no dollar card",
+    "Continue down to the family reason as an example, no testimonial"
+  ]
+}

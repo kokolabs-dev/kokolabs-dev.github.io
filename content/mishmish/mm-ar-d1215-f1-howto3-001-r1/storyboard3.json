@@ -2,12 +2,12 @@
   "schema": 3,
   "kind": "video",
   "app": "mishmish",
-  "id": "mm-ar-d1215-f1-howto3-001",
+  "id": "mm-ar-d1215-f1-howto3-001-r1",
   "lang": "ar",
   "format": "F1 numbered how-to, app screens only",
   "arabic_font": "sans",
   "band": "solid",
-  "notes": "mm:marketing 2026-12-15-h00. New angle for @mishmish548: a numbered 3-step how-to that keeps a real MishMish screen on screen the whole clip (growth-watch w51 tactic 1). Hook is the viewer's own problem as a question in frame 1. MSA with the MSA word «الهاتف» instead of Gulf «الجوال» (audience is France/Maghreb, content-posted 11 Dec). Only assets and crops that already passed contact-sheet review on 14 Dec (asr-scroll-002, 5adhans-002) are used. Every caption <= 8 words and <= 26 characters per screen to avoid the 3-line wrap. Captions change at most every 1.6 s and every shot has push_in, so no static run > 2 s. No app-blocking claim on screen (device-dependent); it is only in the post caption with its qualifier. End card uses the neutral Pro line (KNOWN_ISSUES l.45). Total 14.8 s.",
+  "notes": "mm:marketing 2026-12-15-h00. New angle for @mishmish548: a numbered 3-step how-to that keeps a real MishMish screen on screen the whole clip (growth-watch w51 tactic 1). Hook is the viewer's own problem as a question in frame 1. MSA with the MSA word «الهاتف» instead of Gulf «الجوال» (audience is France/Maghreb, content-posted 11 Dec). Only assets and crops that already passed contact-sheet review on 14 Dec (asr-scroll-002, 5adhans-002) are used. Check caption wrapping and push-in motion on the final render. No app-blocking claim on screen (device-dependent); it is only in the post caption with its qualifier. End card uses the neutral Pro line (KNOWN_ISSUES l.45). R1 removes the blocking line and caps the end card at 2.0 s. Total 14.6 s.",
   "assets": {
     "app_focus_ar": {
       "type": "image",
@@ -92,8 +92,8 @@
   "end_card": {
     "app_name": "مشمش",
     "store_line": "مشمش برو اشتراك يتجدد تلقائيًا.\nآب ستور وجوجل بلاي",
-    "url_line": "قفل التطبيقات على الأجهزة المتوافقة",
-    "duration": 2.2
+    "url_line": "",
+    "duration": 2.0
   },
   "sound": {
     "source": "pixabay",

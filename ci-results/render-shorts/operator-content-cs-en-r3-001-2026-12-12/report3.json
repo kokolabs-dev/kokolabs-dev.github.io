@@ -28,6 +28,434 @@
     },
     {
       "app": "cleanstreak",
+      "id": "cs-ar-r3-014-sfx",
+      "kind": "video",
+      "storyboard": "content/cleanstreak/cs-ar-r3-014-sfx/storyboard3.json",
+      "contact_sheet": "cleanstreak-cs-ar-r3-014-sfx.contact.png",
+      "video": "media/cleanstreak/cs-ar-r3-014-sfx.mp4",
+      "poster": "media/cleanstreak/cs-ar-r3-014-sfx.jpg",
+      "size_bytes": 4060396,
+      "duration_s": 14.567,
+      "lufs": -14.0,
+      "sound_design": {
+        "library": "sfx_library.json",
+        "auto_sfx": true,
+        "snap_cuts_to_beats": true,
+        "loop": true,
+        "payoff_shot": 4,
+        "bed": {
+          "tempo_bpm": 287.1,
+          "start_s": 120.0,
+          "start_mode": "storyboard",
+          "beats_s": [
+            0.024,
+            0.233,
+            0.442,
+            0.651,
+            0.86,
+            1.069,
+            1.278,
+            1.487,
+            1.696,
+            1.905,
+            2.114,
+            2.323,
+            2.532,
+            2.741,
+            2.95,
+            3.159,
+            3.368,
+            3.577,
+            3.786,
+            3.995,
+            4.204,
+            4.413,
+            4.621,
+            4.83,
+            5.039,
+            5.248,
+            5.457,
+            5.666,
+            5.875,
+            6.084,
+            6.293,
+            6.502,
+            6.711,
+            6.92,
+            7.129,
+            7.338,
+            7.547,
+            7.756,
+            7.965,
+            8.174,
+            8.383,
+            8.592,
+            8.801,
+            9.01,
+            9.219,
+            9.428,
+            9.637,
+            9.846,
+            10.055,
+            10.264,
+            10.473,
+            10.682,
+            10.891,
+            11.1,
+            11.309,
+            11.518,
+            11.727,
+            11.936,
+            12.145,
+            12.354,
+            12.563,
+            12.772,
+            12.981,
+            13.19,
+            13.399,
+            13.608,
+            13.817,
+            14.026,
+            14.235,
+            14.444
+          ],
+          "downbeats_s": [
+            0.233,
+            1.069,
+            1.905,
+            2.741,
+            3.577,
+            4.413,
+            5.248,
+            6.084,
+            6.92,
+            7.756,
+            8.592,
+            9.428,
+            10.264,
+            11.1,
+            11.936,
+            12.772,
+            13.608,
+            14.444
+          ],
+          "energy_db_per_s": [
+            -9.1,
+            -10.5,
+            -8.8,
+            -10.6,
+            -10.4,
+            -10.7,
+            -8.2,
+            -10.8,
+            -10.9,
+            -8.8,
+            -9.6,
+            -9.9,
+            -11.2,
+            -8.6,
+            -10.8
+          ],
+          "strongest_change": {
+            "source_s": 1,
+            "delta_db": 25.8,
+            "video_s": null
+          },
+          "bed_duration_s": 244.01,
+          "track_median_db": -10.4
+        },
+        "snaps": [
+          {
+            "cut": 1,
+            "into": "shot 2",
+            "from_s": 2.4,
+            "to_s": 2.333,
+            "offset_s": -0.067,
+            "grid": "beat"
+          },
+          {
+            "cut": 2,
+            "into": "shot 3",
+            "from_s": 4.6,
+            "to_s": 4.633,
+            "offset_s": 0.033,
+            "grid": "beat"
+          },
+          {
+            "cut": 3,
+            "into": "shot 4",
+            "from_s": 7.4,
+            "to_s": 7.333,
+            "offset_s": -0.067,
+            "grid": "beat"
+          },
+          {
+            "cut": 4,
+            "into": "shot 5",
+            "from_s": 10.0,
+            "to_s": 10.067,
+            "offset_s": 0.067,
+            "grid": "beat"
+          },
+          {
+            "cut": 5,
+            "into": "end card",
+            "from_s": 12.4,
+            "to_s": 12.367,
+            "offset_s": -0.033,
+            "grid": "beat"
+          }
+        ],
+        "cuts_s": [
+          2.333,
+          4.633,
+          7.333,
+          10.067,
+          12.367
+        ],
+        "planned": [
+          {
+            "t": 0.05,
+            "role": "hook",
+            "id": "hit-subtle",
+            "rel_db": 5.0
+          },
+          {
+            "t": 2.3333333333333335,
+            "role": "cut",
+            "id": "whoosh-quick",
+            "rel_db": 3.5
+          },
+          {
+            "t": 4.633333333333334,
+            "role": "cut",
+            "id": "whoosh-air",
+            "rel_db": 3.5
+          },
+          {
+            "t": 7.333333333333333,
+            "role": "cut",
+            "id": "whoosh-quick",
+            "rel_db": 3.5
+          },
+          {
+            "t": 10.066666666666666,
+            "role": "payoff",
+            "id": "impact-deep",
+            "rel_db": 5.5
+          },
+          {
+            "t": 12.716666666666667,
+            "role": "end",
+            "id": "milestone-ding",
+            "rel_db": 4.5
+          }
+        ],
+        "dropped": [
+          {
+            "t": 10.066666666666666,
+            "role": "cut",
+            "id": "whoosh-air",
+            "rel_db": 3.5,
+            "reason": "within 0.6s of payoff impact-deep at 10.07s"
+          },
+          {
+            "t": 0.0,
+            "role": "caption",
+            "id": "pop-long",
+            "group": "caption-0-0",
+            "rel_db": 3.0,
+            "reason": "within 0.6s of hook hit-subtle at 0.05s"
+          },
+          {
+            "t": 0.15,
+            "role": "caption",
+            "id": "pop-long",
+            "group": "caption-0-0",
+            "rel_db": 3.0,
+            "reason": "within 0.6s of hook hit-subtle at 0.05s"
+          },
+          {
+            "t": 0.3,
+            "role": "caption",
+            "id": "pop-long",
+            "group": "caption-0-0",
+            "rel_db": 3.0,
+            "reason": "within 0.6s of hook hit-subtle at 0.05s"
+          },
+          {
+            "t": 2.3333333333333335,
+            "role": "caption",
+            "id": "pop-message",
+            "rel_db": 3.0,
+            "reason": "within 0.6s of cut whoosh-quick at 2.33s"
+          },
+          {
+            "t": 4.633333333333334,
+            "role": "caption",
+            "id": "pop-long",
+            "rel_db": 3.0,
+            "reason": "within 0.6s of cut whoosh-air at 4.63s"
+          },
+          {
+            "t": 7.333333333333333,
+            "role": "caption",
+            "id": "pop-message",
+            "rel_db": 3.0,
+            "reason": "within 0.6s of cut whoosh-quick at 7.33s"
+          },
+          {
+            "t": 10.066666666666666,
+            "role": "caption",
+            "id": "pop-long",
+            "rel_db": 3.0,
+            "reason": "within 0.6s of payoff impact-deep at 10.07s"
+          }
+        ],
+        "files": {
+          "hit-subtle": {
+            "title": "Deep cinematic subtle drum impact",
+            "author": "Mixkit",
+            "url": "https://assets.mixkit.co/active_storage/sfx/549/549-preview.mp3",
+            "page_url": "https://mixkit.co/free-sound-effects/",
+            "licence_url": "https://mixkit.co/license/#sfxFree",
+            "licence": "Mixkit Sound Effects Free License",
+            "sha256": "c4f8b69331a5b24b5e072c6514adb43b2023ff3c2e8b87b153346b37620b0221",
+            "pinned": false,
+            "duration_s": 4.545
+          },
+          "whoosh-quick": {
+            "title": "Quick air woosh",
+            "author": "Mixkit",
+            "url": "https://assets.mixkit.co/active_storage/sfx/2605/2605-preview.mp3",
+            "page_url": "https://mixkit.co/free-sound-effects/",
+            "licence_url": "https://mixkit.co/license/#sfxFree",
+            "licence": "Mixkit Sound Effects Free License",
+            "sha256": "faa42dd877dcdbbd0362e9623a22c847dffd5392d1389274a5607be47bfcdc26",
+            "pinned": false,
+            "duration_s": 1.541
+          },
+          "whoosh-air": {
+            "title": "Air woosh",
+            "author": "Mixkit",
+            "url": "https://assets.mixkit.co/active_storage/sfx/1489/1489-preview.mp3",
+            "page_url": "https://mixkit.co/free-sound-effects/whoosh/",
+            "licence_url": "https://mixkit.co/license/#sfxFree",
+            "licence": "Mixkit Sound Effects Free License",
+            "sha256": "8af9843a636d3b4961f0c8b3545a21e674bd43d59f97d5c38d3f9a3f04674fd2",
+            "pinned": false,
+            "duration_s": 2.351
+          },
+          "impact-deep": {
+            "title": "Drum deep impact",
+            "author": "Mixkit",
+            "url": "https://assets.mixkit.co/active_storage/sfx/563/563-preview.mp3",
+            "page_url": "https://mixkit.co/free-sound-effects/",
+            "licence_url": "https://mixkit.co/license/#sfxFree",
+            "licence": "Mixkit Sound Effects Free License",
+            "sha256": "a8497fc2f1afd4b09bf7c9d91e0017bb91483e54c6a0ddf683b77a216269a1f8",
+            "pinned": false,
+            "duration_s": 5.538
+          },
+          "milestone-ding": {
+            "title": "Achievement bell",
+            "author": "Mixkit",
+            "url": "https://assets.mixkit.co/active_storage/sfx/600/600-preview.mp3",
+            "page_url": "https://mixkit.co/free-sound-effects/bell/",
+            "licence_url": "https://mixkit.co/license/#sfxFree",
+            "licence": "Mixkit Sound Effects Free License",
+            "sha256": "f9ad8bc90064e3873756900265d4a36f48014214bd0a1a6c4e61317a6eb7473e",
+            "pinned": false,
+            "duration_s": 2.429
+          }
+        },
+        "mix": {
+          "bed_loudnorm": {
+            "input_i": -9.7,
+            "input_tp": -0.65
+          },
+          "mix_loudnorm": {
+            "input_i": -14.59,
+            "input_tp": 1.53
+          },
+          "events": [
+            {
+              "t_s": 0.05,
+              "role": "hook",
+              "id": "hit-subtle",
+              "file_id": "hit-subtle",
+              "rel_db": 5.0,
+              "gain_db": 2.1,
+              "bed_db": -13.8
+            },
+            {
+              "t_s": 2.333,
+              "role": "cut",
+              "id": "whoosh-quick",
+              "file_id": "whoosh-quick",
+              "rel_db": 3.5,
+              "gain_db": -0.4,
+              "bed_db": -14.2
+            },
+            {
+              "t_s": 4.633,
+              "role": "cut",
+              "id": "whoosh-air",
+              "file_id": "whoosh-air",
+              "rel_db": 3.5,
+              "gain_db": -3.1,
+              "bed_db": -16.3
+            },
+            {
+              "t_s": 7.333,
+              "role": "cut",
+              "id": "whoosh-quick",
+              "file_id": "whoosh-quick",
+              "rel_db": 3.5,
+              "gain_db": -2.5,
+              "bed_db": -16.3
+            },
+            {
+              "t_s": 10.067,
+              "role": "payoff",
+              "id": "impact-deep",
+              "file_id": "impact-deep",
+              "rel_db": 5.5,
+              "gain_db": 1.5,
+              "bed_db": -15.1
+            },
+            {
+              "t_s": 12.717,
+              "role": "end",
+              "id": "milestone-ding",
+              "file_id": "milestone-ding",
+              "rel_db": 4.5,
+              "gain_db": -0.6,
+              "bed_db": -16.6
+            }
+          ],
+          "loop": {
+            "crossfade_s": 0.5,
+            "into": "music before sound.start"
+          },
+          "ducking": {
+            "depth_db": -6.0,
+            "attack_ms": 30.0,
+            "release_ms": 250.0,
+            "key": "sound effects (no voice track in render3 yet)",
+            "min_bed_gain_db": -6.0
+          }
+        },
+        "checks": {
+          "integrated_lufs": -14.0,
+          "true_peak_dbtp": -1.8,
+          "first_0_4s_lufs": -14.3
+        }
+      },
+      "status": "rendered"
+    },
+    {
+      "app": "cleanstreak",
       "id": "cs-ar-r3-016",
       "kind": "video",
       "storyboard": "content/cleanstreak/cs-ar-r3-016/storyboard3.json",
@@ -238,8 +666,7 @@
         "media/cleanstreak/cs-en-r3-ba-001/slide-02.jpg"
       ],
       "poster": "media/cleanstreak/cs-en-r3-ba-001/slide-01.jpg",
-      "size_bytes": 469992,
-      "status": "rendered"
+      "status": "unchanged"
     },
     {
       "app": "cleanstreak",

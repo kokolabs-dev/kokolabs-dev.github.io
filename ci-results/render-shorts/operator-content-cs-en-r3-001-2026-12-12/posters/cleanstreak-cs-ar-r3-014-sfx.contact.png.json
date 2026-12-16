@@ -1,0 +1,38 @@
+{
+  "mp4": "cs-ar-r3-014-sfx.mp4",
+  "duration_s": 14.567,
+  "xfade_s": 0.0,
+  "grid": "4x2",
+  "cell": "540x960",
+  "cells": [
+    {
+      "label": "hook 0.3s",
+      "t": 0.3
+    },
+    {
+      "label": "shot 1",
+      "t": 1.167
+    },
+    {
+      "label": "shot 2",
+      "t": 3.483
+    },
+    {
+      "label": "shot 3",
+      "t": 5.983
+    },
+    {
+      "label": "shot 4",
+      "t": 8.7
+    },
+    {
+      "label": "shot 5",
+      "t": 11.217
+    },
+    {
+      "label": "end card",
+      "t": 13.467
+    }
+  ],
+  "labels_drawn": true
+}

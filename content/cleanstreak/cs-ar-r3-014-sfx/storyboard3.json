@@ -1,0 +1,127 @@
+{
+  "schema": 3,
+  "kind": "video",
+  "app": "cleanstreak",
+  "id": "cs-ar-r3-014-sfx",
+  "lang": "ar-SA",
+  "format": "F4",
+  "arabic_font": "sans",
+  "notes": "SOUND DESIGN A/B DEMO ONLY, NOT FOR POSTING (ext:ops:render3-sound-design:2026-12-15). Identical to content/cleanstreak/cs-ar-r3-014/storyboard3.json (same shots, captions, end card, bed, post caption; their notes and claims apply) plus three sound-design keys: auto_sfx, snap_cuts_to_beats and shot 5 marked as the payoff (already the default). A = media/cleanstreak/cs-ar-r3-014.mp4 (music bed only), B = media/cleanstreak/cs-ar-r3-014-sfx.mp4. No post.json and no _tracking on purpose: this file is a listening test, the copy that may be posted is cs-ar-r3-014.",
+  "auto_sfx": true,
+  "snap_cuts_to_beats": true,
+  "assets": {
+    "city_night": {
+      "type": "video",
+      "source": "pixabay",
+      "title": "Nighttime cityscape",
+      "author": "Life-Of-Vids",
+      "url": "https://cdn.pixabay.com/video/2016/05/12/3134-166335905_large.mp4",
+      "page_url": "https://pixabay.com/videos/city-night-cityscape-skyline-3134/",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": ["no-identifiable-faces", "no-logos", "not-ai-generated"]
+    },
+    "workbook": {
+      "type": "image",
+      "source": "app",
+      "title": "CleanStreak ar-SA store screenshot 07 daily workbook",
+      "author": "CleanStreak",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/b0/9a/38b09a9b-ad45-e893-c816-a35dfda84a50/2026-11-16-ar-SA-07-daily-workbook.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "licence_url": "https://apps.apple.com/sa/app/id6759622418"
+    },
+    "savings": {
+      "type": "image",
+      "source": "app",
+      "title": "CleanStreak ar-SA store screenshot 06 savings and reasons",
+      "author": "CleanStreak",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7c/ea/d0/7cead01a-10f9-e90f-0b4e-0e6eb3282572/2026-11-16-ar-SA-06-savings-and-reasons.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "licence_url": "https://apps.apple.com/sa/app/id6759622418"
+    },
+    "counter": {
+      "type": "image",
+      "source": "app",
+      "title": "CleanStreak ar-SA store screenshot 01 progress",
+      "author": "CleanStreak",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/ab/95/8dab9504-1169-fe51-2893-7a893eee8051/2026-11-16-ar-SA-01-progress.png/1290x2796bb.png",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "licence_url": "https://apps.apple.com/sa/app/id6759622418"
+    }
+  },
+  "shots": [
+    {
+      "asset": "city_night",
+      "start": 2.0,
+      "duration": 2.4,
+      "push_in": 0.05,
+      "caption_style": "outline",
+      "captions": [
+        { "text": "الويكند\nأصعب وقت؟", "at": 0.0, "until": 2.4, "pop": "words" }
+      ]
+    },
+    {
+      "asset": "city_night",
+      "start": 8.0,
+      "duration": 2.2,
+      "push_in": 0.04,
+      "caption_style": "outline",
+      "captions": [
+        { "text": "طلعات وسهر\nووقت فراغ", "at": 0.0, "until": 2.2 }
+      ]
+    },
+    {
+      "asset": "workbook",
+      "duration": 2.8,
+      "crop": [0, 0.07, 1, 0.88],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        { "text": "جرّب تمارين يومية\nعملية", "at": 0.0, "until": 2.8 }
+      ]
+    },
+    {
+      "asset": "savings",
+      "duration": 2.6,
+      "crop": [0, 0.07, 1, 0.88],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        { "text": "وتذكّر أسبابك\nوكم وفّرت تقريبًا", "at": 0.0, "until": 2.6 }
+      ]
+    },
+    {
+      "asset": "counter",
+      "duration": 2.4,
+      "crop": [0, 0.07, 1, 0.88],
+      "push_in": 0.03,
+      "caption_style": "band",
+      "payoff": true,
+      "captions": [
+        { "text": "وشوف كم صار لك\nبدون دخان", "at": 0.0, "until": 2.4 }
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "CleanStreak",
+    "store_line": "يتطلب اشتراكًا عبر\nApp Store",
+    "url_line": "ليس علاجًا طبيًا",
+    "duration": 2.2
+  },
+  "sound": {
+    "source": "wikimedia-cc0",
+    "title": "bee-hive-pad-master",
+    "author": "John Bartmann",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/John_Bartmann_-_bee-hive-pad-master_%28audio%29.ogg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:John_Bartmann_-_bee-hive-pad-master_(audio).ogg",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "start": 120.0
+  },
+  "post_caption": "الويكند أصعب وقت عندك؟\nوش أكثر شي يخليك تفكّر بالدخان؟ السهر، الطلعات ولا الفراغ؟ علّمنا بالتعليقات.\n\nفي CleanStreak تلقى تمارين يومية عملية، وتتذكّر أسبابك، وتشوف تقريبًا كم وفّرت حسب المبلغ اللي تكتبه، وتتابع المدة من يوم وقفت.\nالشاشات في الفيديو أمثلة من صفحة المتجر.\nالتطبيق يتطلب اشتراكًا عبر App Store، وهو ليس علاجًا طبيًا.\n\n#ترك_التدخين #الإقلاع_عن_التدخين #الويكند #السعودية #بدون_دخان",
+  "_strategy": {
+    "id": "ops-sound-ab",
+    "hook": "relatable-question",
+    "format": "F4-video-fullbleed",
+    "lang": "ar-SA",
+    "mode": "demo-not-for-posting"
+  }
+}

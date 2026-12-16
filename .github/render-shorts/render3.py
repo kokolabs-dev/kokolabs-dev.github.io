@@ -30,6 +30,11 @@ Rules enforced (fail closed):
   key the output is unchanged.
 - Sound bed (video): downloaded from its royalty-free source, licence URL recorded, two-pass loudnorm
   to -14 LUFS integrated / -1.5 dBTP; the final file is measured and refused outside -14 +/- 2 LU.
+- Sound design (optional, 15 Dec 2026; see sound_design.py, section "Sound design"): top-level "sfx",
+  "auto_sfx", "snap_cuts_to_beats", "loop", shot keys "payoff" / "counter", sound.start "auto". Effects from
+  sfx_library.json, bed ducked under them, cuts snapped to the bed's beats, loop crossfade, extra refusals
+  (first 0.4 s under -30 LUFS, true peak over -1.0 dBTP). Without these keys the output is unchanged and
+  sound_design.py is never imported.
 - Truth: no free / gratuit / مجان anywhere; the end card, the post caption and the last slide of a
   story carousel name the subscription.
 
@@ -46,6 +51,7 @@ import argparse
 import datetime as dt
 import hashlib
 import json
+import math
 import os
 import pathlib
 import re
@@ -115,11 +121,13 @@ SUBSCRIPTION_WORDS = {"en": ("subscription",), "fr": ("abonnement",), "ar": ("ا
 FORBIDDEN = (re.compile(r"\bfree\b", re.IGNORECASE), re.compile("gratuit", re.IGNORECASE), re.compile("مجان"))
 
 TOP_VIDEO = {"schema", "kind", "app", "id", "lang", "format", "notes", "arabic_font", "assets", "shots",
-             "end_card", "sound", "post_caption", "band"}
+             "end_card", "sound", "post_caption", "band",
+             "sfx", "auto_sfx", "snap_cuts_to_beats", "loop"}           # sound design (optional, 15 Dec 2026)
 TOP_CAROUSEL = {"schema", "kind", "app", "id", "lang", "format", "notes", "arabic_font", "assets", "variant",
                 "slides", "post_caption", "band"}
 ASSET_KEYS = {"type", "source", "url", "page_url", "licence_url", "declared", "title", "author", "notes"}
-SHOT_KEYS = {"asset", "duration", "start", "crop", "push_in", "captions", "caption_style", "notes", "band"}
+SHOT_KEYS = {"asset", "duration", "start", "crop", "push_in", "captions", "caption_style", "notes", "band",
+             "payoff", "counter"}                                        # sound design (optional)
 CAPTION_KEYS = {"text", "at", "until", "pop"}
 SLIDE_KEYS = {"asset", "at", "crop", "text", "sub", "caption_style", "notes", "band", "fit", "pad_colour"}
 END_KEYS = {"app_name", "store_line", "url_line", "duration"}
@@ -134,6 +142,15 @@ FC_FAMILIES = {"latin": "Noto Sans:bold", "sans": "Noto Sans Arabic:bold", "nask
 
 class StoryboardError(Exception):
     """The storyboard is invalid; nothing was rendered for it."""
+
+
+def sound_design_module():
+    """sound_design.py next to this file; imported only for storyboards that use sound design."""
+    here = str(pathlib.Path(__file__).resolve().parent)
+    if here not in sys.path:
+        sys.path.insert(0, here)
+    import sound_design  # noqa: E402
+    return sound_design
 
 
 # --------------------------------------------------------------------------- helpers
@@ -486,12 +503,31 @@ def validate(sb, sb_path: pathlib.Path, repo: pathlib.Path) -> dict:
         sound = {"source": snd["source"], "url": surl, "page_url": spage, "licence_url": slic,
                  "title": text_field(snd.get("title"), "sound.title", 200, True),
                  "author": text_field(snd.get("author"), "sound.author", 200, False),
-                 "start": number(snd.get("start", 0.0), "sound.start", 0, 3600)}
+                 "start": "auto" if snd.get("start") == "auto" else number(snd.get("start", 0.0), "sound.start",
+                                                                             0, 3600)}
         frames = [max(2, round(s["duration"] * FPS)) for s in shots]
         total = (sum(frames) + max(2, round(end["duration"] * FPS))) / FPS
         if not 6.0 <= total <= 60.0:
             raise StoryboardError(f"total duration {total:.1f}s must be between 6 and 60 seconds")
-        spec.update(shots=shots, end=end, sound=sound, total=total)
+        # Sound design (optional): only storyboards that use one of its keys load sound_design.py.
+        sd = None
+        uses_sd = (any(k in sb for k in ("sfx", "auto_sfx", "snap_cuts_to_beats", "loop"))
+                   or any(isinstance(s, dict) and ("payoff" in s or "counter" in s) for s in shots_in))
+        if uses_sd or sound["start"] == "auto":
+            sdm = sound_design_module()
+            try:
+                sd = sdm.parse(sb, shots)
+            except sdm.SoundDesignError as exc:
+                raise StoryboardError(str(exc))
+            if sd is None and sound["start"] == "auto":
+                raise StoryboardError('sound.start "auto" needs sound design ("auto_sfx", "snap_cuts_to_beats" '
+                                      'or "sfx")')
+            if sd is not None:
+                for ev in sd["manual"]:
+                    if ev["t"] >= total:
+                        raise StoryboardError(f"sfx {ev['id']} at {ev['t']}s is after the end of the video "
+                                              f"({total:.2f}s)")
+        spec.update(shots=shots, end=end, sound=sound, total=total, sound_design=sd)
     else:
         variant = sb.get("variant")
         want = {"before-after": 2, "story": 10}.get(variant)
@@ -1050,6 +1086,88 @@ def write_carousel_sheet(slides: list[pathlib.Path], out: pathlib.Path, te: Text
         raise RuntimeError(f"contact sheet missing after render: {out.name}")
 
 
+# --------------------------------------------------------------------------- sound design (optional)
+
+def sound_design_prepare(spec: dict, bed_path: pathlib.Path, cache: pathlib.Path) -> tuple[dict, dict]:
+    """Before any shot is rendered: analyse the bed (tempo, beats, energy, start), snap cuts to beats (this
+    changes shot durations and captions in spec), plan the effects and download their files.
+    Returns (record for report3.json / the render record, {library id: local file})."""
+    sdm = sound_design_module()
+    sdm.require_libs()
+    sd = spec["sound_design"]
+    lib = sd["library"]
+    shots = spec["shots"]
+    end_n = max(2, round(spec["end"]["duration"] * FPS))
+    frames = [max(2, round(s["duration"] * FPS)) for s in shots]
+    total = (sum(frames) + end_n) / FPS
+    margin = sdm.SNAP_TOL * len(shots) if sd["snap"] else 0.0
+    bed = sdm.analyze_bed(bed_path, spec["sound"]["start"], total + margin)
+    snaps = []
+    if sd["snap"]:
+        bounds = sdm.bounds_of(frames, FPS)
+        min_d = [sdm.shot_min_duration(s, sd["counters"].get(i)) for i, s in enumerate(shots)]
+        max_d = []
+        for s in shots:
+            a = spec["assets"][s["asset"]]
+            m = 6.0
+            if a["type"] == "video":
+                m = min(m, a["fetched"]["duration_s"] - 0.05 - s["start"] - 1.0 / FPS)
+            max_d.append(m)
+        k = sd["payoff_shot"] if sd["payoff_shot"] is not None else len(shots) - 1
+        new, snaps = sdm.snap_cuts(bounds, bed["beats_s"], bed["downbeats_s"], k if k > 0 else None,
+                                   min_d, max_d, FPS)
+        for i, s in enumerate(shots):
+            nd = round(new[i + 1] - new[i], 4)
+            if abs(nd - s["duration"]) > 1e-6:
+                sdm.adjust_captions(s["captions"], s["duration"], nd)
+                s["duration"] = nd
+        frames = [max(2, round(s["duration"] * FPS)) for s in shots]
+        total = (sum(frames) + end_n) / FPS
+        if not 6.0 <= total <= 60.0:
+            raise StoryboardError(f"after snapping to beats the video is {total:.1f}s (must be 6-60 s)")
+        spec["total"] = total
+        bed["beats_s"] = [b for b in bed["beats_s"] if b <= total]
+        bed["downbeats_s"] = [b for b in bed["downbeats_s"] if b <= total]
+        bed["energy_db_per_s"] = bed["energy_db_per_s"][:int(math.ceil(total))]
+    bounds = sdm.bounds_of(frames, FPS)
+    events = list(sd["manual"])
+    if sd["auto"]:
+        events += sdm.plan_auto(spec["app"], shots, bounds, end_n / FPS, sd["payoff_shot"], sd["counters"], lib)
+    kept, dropped = sdm.thin(events, total)
+    files, paths = {}, {}
+    for e in kept:
+        used, note = sdm.resolve(lib, e["id"])
+        if used["id"] in paths:
+            continue
+        f = fetch_asset({"url": used["url"], "type": "audio", "source": None}, cache)
+        if used.get("sha256") and used["sha256"] != f["sha256"]:
+            raise RuntimeError(f"sfx {used['id']}: {used['url']} changed (sha256 {f['sha256']}, pinned "
+                               f"{used['sha256']}); check the file and update sfx_library.json")
+        paths[used["id"]] = f["path"]
+        files[used["id"]] = {"title": used["title"], "author": used["author"], "url": used["url"],
+                             "page_url": used["page_url"], "licence_url": used["licence_url"],
+                             "licence": sdm.SFX_SOURCES[used["source"]]["name"], "sha256": f["sha256"],
+                             "pinned": bool(used.get("sha256")), "duration_s": f.get("duration_s")}
+        log(f"  sfx {used['id']}: {used['url']} ({f['bytes']} bytes)" + (f" [{note}]" if note else ""))
+    rec = {"library": "sfx_library.json", "auto_sfx": sd["auto"], "snap_cuts_to_beats": sd["snap"],
+           "loop": sd["loop"], "payoff_shot": sd["payoff_shot"] if sd["payoff_shot"] is not None else len(shots) - 1,
+           "bed": bed, "snaps": snaps, "cuts_s": [round(b, 3) for b in bounds[1:]],
+           "planned": kept, "dropped": dropped, "files": files}
+    return rec, paths
+
+
+def sound_design_mix(spec: dict, rec: dict, sfx_paths: dict, bed_path: pathlib.Path, frames: list[int],
+                     total: float, work: pathlib.Path) -> tuple[pathlib.Path, dict]:
+    sdm = sound_design_module()
+    if abs(sdm.bounds_of(frames[:-1], FPS)[-1] - (rec["cuts_s"][-1] if rec["cuts_s"] else 0)) > 1e-3:
+        raise RuntimeError("internal: rendered shot lengths differ from the sound-design plan")
+    wav, mrec = sdm.mix(bed_path, rec["bed"]["start_s"], total, rec["planned"], sfx_paths,
+                        spec["sound_design"]["library"], spec["sound_design"]["loop"], work)
+    rec["mix"] = mrec
+    return wav, {"source_integrated_lufs": mrec["bed_loudnorm"]["input_i"],
+                 "source_true_peak_dbtp": mrec["bed_loudnorm"]["input_tp"]}
+
+
 # --------------------------------------------------------------------------- per storyboard
 
 def render_storyboard(sb_path: pathlib.Path, repo: pathlib.Path, work_root: pathlib.Path, force: bool,
@@ -1085,7 +1203,10 @@ def render_storyboard(sb_path: pathlib.Path, repo: pathlib.Path, work_root: path
             cached = False
         if cached:  # still write this run's contact sheet: every review looks
             if kind == "video":
-                write_video_sheet(mp4, [max(2, round(s["duration"] * FPS)) for s in spec["shots"]],
+                shot_s = [s["duration"] for s in spec["shots"]]
+                if spec.get("sound_design") is not None and old.get("shots"):  # cuts may have been snapped
+                    shot_s = [s["duration_s"] for s in old["shots"]]
+                write_video_sheet(mp4, [max(2, round(d * FPS)) for d in shot_s],
                                   max(2, round(spec["end"]["duration"] * FPS)), posters / sheet_name)
                 result.update(size_bytes=mp4.stat().st_size, duration_s=old.get("output", {}).get("duration_s"))
             else:
@@ -1122,6 +1243,10 @@ def render_storyboard(sb_path: pathlib.Path, repo: pathlib.Path, work_root: path
         sound = dict(spec["sound"])
         sfetch = fetch_asset({**sound, "type": "audio"}, cache)
         log(f"  sound: {sound['url']} ({sfetch['bytes']} bytes)")
+        sd_rec = None
+        if spec.get("sound_design") is not None:
+            sd_rec, sfx_paths = sound_design_prepare(spec, sfetch["path"], cache)
+            sound["start"] = sd_rec["bed"]["start_s"]
         clips = []
         for i, shot in enumerate(spec["shots"]):
             a = spec["assets"][shot["asset"]]
@@ -1129,13 +1254,24 @@ def render_storyboard(sb_path: pathlib.Path, repo: pathlib.Path, work_root: path
             clips.append(render_shot(i, shot, a, a["fetched"]["path"], te, work))
         clips.append(render_end_card(spec["end"], clips[-1][0], te, work))
         total = sum(n for _, n in clips) / FPS
-        bed, bed_meas = sound_bed(sfetch["path"], sound["start"], total, work)
+        if sd_rec is None:
+            bed, bed_meas = sound_bed(sfetch["path"], sound["start"], total, work)
+        else:
+            bed, bed_meas = sound_design_mix(spec, sd_rec, sfx_paths, sfetch["path"], [n for _, n in clips],
+                                             total, work)
         out = work / "out.mp4"
         total, size, crf = assemble(clips, bed, out)
         output = verify(out, total)
         lufs = measure_lufs(out)
         if abs(lufs - TARGET_LUFS) > LUFS_TOL:
             raise RuntimeError(f"sound measured {lufs:.1f} LUFS, target {TARGET_LUFS} +/- {LUFS_TOL}")
+        if sd_rec is not None:
+            sdm = sound_design_module()
+            checks = sdm.measure(out)
+            sd_rec["checks"] = checks
+            bad = sdm.refusals(checks)
+            if bad:
+                raise RuntimeError("SOUND CHECK refused the render: " + "; ".join(bad))
         poster = work / "poster.jpg"
         t_poster = max(0.3, clips[0][1] / FPS - 0.2)
         run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-y", "-ss", f"{t_poster:.3f}", "-i", str(out),
@@ -1158,6 +1294,9 @@ def render_storyboard(sb_path: pathlib.Path, repo: pathlib.Path, work_root: path
                     end_card={k: spec["end"][k] for k in ("app_name", "store_line", "url_line", "duration")},
                     site_url=f"{SITE_BASE}/media/{app}/{sid}.mp4")
         result.update(size_bytes=size, duration_s=output["duration_s"], lufs=round(lufs, 1))
+        if sd_rec is not None:  # only sound-design storyboards get the key (legacy records are unchanged)
+            meta["sound_design"] = sd_rec
+            result["sound_design"] = sd_rec
     else:
         sdir = media / sid
         if sdir.exists():

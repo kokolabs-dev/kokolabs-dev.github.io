@@ -1,0 +1,38 @@
+{
+  "mp4": "cs-ar-r9-f4-count-msa-001.mp4",
+  "duration_s": 12.6,
+  "xfade_s": 0.0,
+  "grid": "4x2",
+  "cell": "540x960",
+  "cells": [
+    {
+      "label": "hook 0.3s",
+      "t": 0.3
+    },
+    {
+      "label": "shot 1",
+      "t": 1.0
+    },
+    {
+      "label": "shot 2",
+      "t": 2.9
+    },
+    {
+      "label": "shot 3",
+      "t": 4.8
+    },
+    {
+      "label": "shot 4",
+      "t": 7.0
+    },
+    {
+      "label": "shot 5",
+      "t": 9.3
+    },
+    {
+      "label": "end card",
+      "t": 11.5
+    }
+  ],
+  "labels_drawn": true
+}

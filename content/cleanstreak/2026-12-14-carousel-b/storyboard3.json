@@ -71,6 +71,7 @@
       "_claim": "the counter shows 30 days (capture); 600 follows from the 20-a-day basis stated on slide 2. The app is NOT claimed to count cigarettes."
     }
   ],
+  "_hold": "Missing FX-B1 showing 30 days.",
   "_render_gate": "Slide 6 needs FX-B1. Slide 1 needs text-only frame support in still mode.",
   "_tracking": {
     "ct": "cs-ar-num-b-tt",

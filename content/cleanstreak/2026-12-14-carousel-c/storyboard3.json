@@ -78,6 +78,7 @@
       "_claim": "the counter shows 30 days (capture); comment prompt, no claim"
     }
   ],
+  "_hold": "Missing FX-C1, FX-C2 and FX-B1. The day-1 fallback cannot verify day 7 or day 30.",
   "_render_gate": "Slides 4 and 7 need FX-C2/FX-B1; slide 2 needs FX-C1 or the ar-SA-03 day-1 fallback. Slide 1 needs text-only frame support in still mode.",
   "_tracking": {
     "ct": "cs-ar-num-c-tt",

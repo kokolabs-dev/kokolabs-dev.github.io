@@ -72,6 +72,7 @@
     }
   ],
   "_do_not_use": "ar-SA-06 savings screenshot: it shows a dollar amount (cs-ar-r3-012 failed on a riyal caption over a dollar screen, OPERATOR_LOG 9 Dec). ar-SA-05 AI coach: privacy precedent (cs-ar-stills-001).",
+  "_hold": "Missing FX-A1 and FX-A2. Verify 20 SAR/day and 7300 SAR after 365 days.",
   "_render_gate": "Slides 2 and 6 need fixture captures FX-A1/FX-A2 committed under content/cleanstreak/screens/number-carousels/. If the app cannot show SAR, or the yearly figure is not 7300, HOLD this carousel (do not swap in a dollar screen). Slide 1 needs text-only frame support in still mode (not in render.py today: every frame requires an image).",
   "_tracking": {
     "ct": "cs-ar-num-a-tt",

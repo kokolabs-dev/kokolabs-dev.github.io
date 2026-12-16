@@ -1215,7 +1215,8 @@ def render_storyboard(sb_path: pathlib.Path, repo: pathlib.Path, work_root: path
 # path (rtl_caption_items). Still mode always needs Pillow with raqm; without it the set fails closed.
 
 STILL_SET_FILE = "still-set.json"
-STILL_RENDERER_VERSION = "still-1"
+STILL_RENDERER_VERSION = "still-2"
+STILL_TEXT_ONLY_SIZES = (96, 88, 80)
 STILL_SET_KEYS = {"schema", "app", "id", "lang", "brand", "footer", "sizes", "notes"}
 STILL_FRAME_KEYS = {"schema", "image", "crop", "text", "notes"}
 STILL_MAX_FRAMES = 10   # App Store accepts up to 10 screenshots per device size
@@ -1399,9 +1400,14 @@ def validate_still_set(set_path: pathlib.Path, repo: pathlib.Path) -> tuple[dict
         check_keys(f, STILL_FRAME_KEYS, fp.name)
         if f.get("schema", 1) != 1:
             raise StoryboardError(f'{fp.name}: "schema" must be 1')
-        image = text_field(f.get("image"), f"{fp.name}.image", 2000, True)
         text = text_field(f.get("text"), f"{fp.name}.text", 140, True)
         check_still_claims(text, f"{fp.name}.text")
+        if "image" not in f and sizes == ["carousel916"]:
+            if "crop" in f:
+                raise StoryboardError(f"{fp.name}.crop requires an image")
+            frames.append({"name": name, "file": fp, "image": None, "text": text, "crop": None, "fit": {}})
+            continue
+        image = text_field(f.get("image"), f"{fp.name}.image", 2000, True)
         crop = f.get("crop")
         if crop is None:
             if is_store_screenshot(image):
@@ -1420,7 +1426,7 @@ def validate_still_set(set_path: pathlib.Path, repo: pathlib.Path) -> tuple[dict
     return spec, still_set_sha(set_path, frame_paths)
 
 
-def render_still(frame: dict, img: pathlib.Path, size: str, spec: dict, rt: RtlText,
+def render_still(frame: dict, img: pathlib.Path | None, size: str, spec: dict, rt: RtlText,
                  work: pathlib.Path):
     """One frame at one size as an RGB Pillow image."""
     Image, ImageDraw = rt.Image, rt.ImageDraw
@@ -1432,26 +1438,31 @@ def render_still(frame: dict, img: pathlib.Path, size: str, spec: dict, rt: RtlT
     brand = spec["brand"]
     canvas = Image.new("RGBA", (fw, fh), hex_rgb(brand["bg"]) + (255,))
 
-    # Image area: below the caption band, above the footer strip; source cropped, `contain`, rounded.
-    ax, top, aw, ah = g["image"]
-    with Image.open(img) as src:
-        src = src.convert("RGB")
-        x0, y0, x1, y1 = frame["crop"]
-        sw, sh = src.size
-        src = src.crop((round(x0 * sw), round(y0 * sh), round(x1 * sw), round(y1 * sh)))
-    scale = min(aw / src.width, ah / src.height)
-    nw, nh = max(1, round(src.width * scale)), max(1, round(src.height * scale))
-    src = src.resize((nw, nh), Image.Resampling.LANCZOS)
-    mask = Image.new("L", (nw, nh), 0)
-    ImageDraw.Draw(mask).rounded_rectangle((0, 0, nw - 1, nh - 1), radius=L["radius"], fill=255)
-    canvas.paste(src, (ax + (aw - nw) // 2, top + (ah - nh) // 2), mask)
+    if img is None:
+        _, sy0, _, sy1 = still_safe_rect(size)
+        band = (sy0, sy1)
+    else:
+        band = L["band"]
+        # Image area: below the caption band, above the footer strip; source cropped, `contain`, rounded.
+        ax, top, aw, ah = g["image"]
+        with Image.open(img) as src:
+            src = src.convert("RGB")
+            x0, y0, x1, y1 = frame["crop"]
+            sw, sh = src.size
+            src = src.crop((round(x0 * sw), round(y0 * sh), round(x1 * sw), round(y1 * sh)))
+        scale = min(aw / src.width, ah / src.height)
+        nw, nh = max(1, round(src.width * scale)), max(1, round(src.height * scale))
+        src = src.resize((nw, nh), Image.Resampling.LANCZOS)
+        mask = Image.new("L", (nw, nh), 0)
+        ImageDraw.Draw(mask).rounded_rectangle((0, 0, nw - 1, nh - 1), radius=L["radius"], fill=255)
+        canvas.paste(src, (ax + (aw - nw) // 2, top + (ah - nh) // 2), mask)
 
     # Caption: same shaped-PNG path as the video (rtl_caption_items), centred in text_x (the frame
     # centre for appstore/carousel, the safe-area centre for carousel916).
     fs, lines = frame["fit"][size]
     tag = f"{frame['name']}-{size}"
     text_boxes = []  # ink boxes (without the transparent END_PAD margin) for the safe-area check
-    for it in rtl_caption_items(lines, fs, L["band"], rt, work, tag, max_w=tw, cx=tcx, min_x=tx0):
+    for it in rtl_caption_items(lines, fs, band, rt, work, tag, max_w=tw, cx=tcx, min_x=tx0):
         with Image.open(it["png"]) as layer:
             pos = (max(0, it["x"]), max(0, it["y"]))
             canvas.alpha_composite(layer.convert("RGBA"), pos)
@@ -1542,8 +1553,9 @@ def render_still_set(set_path: pathlib.Path, repo: pathlib.Path, work_root: path
         for size in spec["sizes"]:
             L = STILL_LAYOUTS[size]
             tx0, tx1 = still_geometry(size)["text_x"]  # carousel916: 920 px inside the safe area
+            sizes = STILL_TEXT_ONLY_SIZES if fr["image"] is None else L["caption"]
             fr["fit"][size] = fit_caption(fr["text"], measure, f"{fr['file'].name}.text ({size})",
-                                          sizes=L["caption"], max_w=tx1 - tx0)
+                                          sizes=sizes, max_w=tx1 - tx0)
 
     cached = False
     if not force and rec_path.exists() and all((out_dir / n).is_file() for n in names):
@@ -1562,7 +1574,9 @@ def render_still_set(set_path: pathlib.Path, repo: pathlib.Path, work_root: path
         cache.mkdir(exist_ok=True)
         rendered, sources = {}, []
         for fr in spec["frames"]:
-            img, src = fetch_image(fr["image"], set_path.parent, repo, cache)
+            img, src = None, None
+            if fr["image"] is not None:
+                img, src = fetch_image(fr["image"], set_path.parent, repo, cache)
             sources.append(src)
             for size in spec["sizes"]:
                 log(f"  still {fr['name']} {size}")
@@ -1579,7 +1593,7 @@ def render_still_set(set_path: pathlib.Path, repo: pathlib.Path, work_root: path
             "rendered_from_branch": branch, "fonts": rt.used, "text_engine": "pillow-raqm",
             "footer": spec["footer"],
             "sizes": {s: "x".join(map(str, STILL_LAYOUTS[s]["size"])) for s in spec["sizes"]},
-            "frames": [{"name": fr["name"], "source": src, "text": fr["text"], "crop": list(fr["crop"]),
+            "frames": [{"name": fr["name"], "source": src, "text": fr["text"], "crop": fr["crop"],
                         "caption": {s: {"px": fr["fit"][s][0], "lines": fr["fit"][s][1]} for s in spec["sizes"]},
                         "files": [still_file(fr["name"], s) for s in spec["sizes"]]}
                        for fr, src in zip(spec["frames"], sources)],

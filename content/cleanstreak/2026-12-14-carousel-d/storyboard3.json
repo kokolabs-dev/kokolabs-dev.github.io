@@ -71,6 +71,7 @@
       "_gloss": "Day 1. And that's enough for today."
     }
   ],
+  "_hold": "Missing FX-D1 and FX-D2. Restart behavior is unverified. The day-1 fallback cannot verify slide 2.",
   "_render_gate": "Slide 2 needs FX-D1 AND a verified description of what the app does after a slip; if the app has no slip/reset flow that restarts at day 1, rewrite slide 2 to what it really does or HOLD the carousel. Slide 1 needs text-only frame support.",
   "_tracking": {
     "ct": "cs-ar-num-d-tt",

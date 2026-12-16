@@ -150,6 +150,30 @@ class StillSetTest(unittest.TestCase):
         self.assertEqual(spec["sizes"], ["appstore", "carousel"])
         self.assertEqual(len(sha), 64)
 
+    def test_text_only_carousel916(self):
+        path = self.write()
+        frame = self.dir / "frame-01.json"
+        hook = {"text": "٦٠٠ سيجارة\nفي ٣٠ يوم"}
+        frame.write_text(json.dumps(hook), encoding="utf-8")
+        with self.assertRaisesRegex(render.StoryboardError, "image is required"):
+            render.validate_still_set(path, self.repo)
+        settings = json.loads(path.read_text(encoding="utf-8"))
+        settings["sizes"] = ["carousel916"]
+        path.write_text(json.dumps(settings), encoding="utf-8")
+        spec, _ = render.validate_still_set(path, self.repo)
+        self.assertIsNone(spec["frames"][0]["image"])
+        self.assertIsNone(spec["frames"][0]["crop"])
+        self.assertEqual(render.STILL_TEXT_ONLY_SIZES, (96, 88, 80))
+        with self.assertRaises(render.StoryboardError):
+            render.fit_caption("word", lambda line, fs: 12 * fs, "hook",
+                               sizes=render.STILL_TEXT_ONLY_SIZES, max_w=920)
+        for extra, error in [({"text": "تمارين يومية"}, "truth guard"),
+                             ({"crop": [0, 0, 1, 1]}, "requires an image"),
+                             ({"image": ""}, "image is required")]:
+            frame.write_text(json.dumps({**hook, **extra}), encoding="utf-8")
+            with self.subTest(extra=extra), self.assertRaisesRegex(render.StoryboardError, error):
+                render.validate_still_set(path, self.repo)
+
     def test_daily_claim_refused(self):
         for text in ("تمارين يومية", "تمارين يوميًا", "كل يوم إنجاز", "Daily exercises", "every day"):
             with self.subTest(text=text), self.assertRaisesRegex(render.StoryboardError, "truth guard"):
@@ -299,6 +323,37 @@ class Carousel916Test(unittest.TestCase):
             self.assertEqual(rec["bytes"], out.stat().st_size)
             self.assertLessEqual(rec["bytes"], 20 * 1024 * 1024)
 
+    def test_text_only_layout_and_footer(self):
+        if not _pillow():
+            self.skipTest("needs Pillow")
+        from PIL import Image, ImageChops, ImageDraw
+        from unittest.mock import Mock
+
+        # Fixed ink metrics isolate placement from system fonts and shaping support.
+        rt = Mock(Image=Image, ImageDraw=ImageDraw)
+        rt.pick.return_value = (None, "rtl")
+        rt.ink_box.return_value = (0, -72, 300, 16)
+
+        def write_png(path, line, font, direction, size, pos, color, **kwargs):
+            layer = Image.new("RGBA", size)
+            layer.paste(color + (255,), (render.END_PAD, render.END_PAD,
+                                         render.END_PAD + 300, render.END_PAD + 88))
+            layer.save(path)
+
+        rt.write_png.side_effect = write_png
+        frame = {"name": "frame-01", "fit": {self.SIZE: (96, ["٦٠٠ سيجارة", "في ٣٠ يوم"])}}
+        spec = {"brand": dict(render.DEFAULT_BRAND), "footer": "يلزم اشتراك للمستخدمين الجدد"}
+        with tempfile.TemporaryDirectory() as tmp:
+            im = render.render_still(frame, None, self.SIZE, spec, rt, pathlib.Path(tmp))
+        bg = Image.new("RGB", im.size, render.hex_rgb(spec["brand"]["bg"]))
+        diff = ImageChops.difference(im, bg)
+        top, bottom = render.still_geometry(self.SIZE)["footer"]
+        self.assertIsNotNone(diff.crop((0, top, 1080, bottom)).getbbox())
+        x0, y0, x1, y1 = diff.crop((0, 0, 1080, top)).getbbox()
+        self.assertEqual((x0 + x1) // 2, 500)
+        self.assertAlmostEqual((y0 + y1) // 2, 840, delta=24)
+        self.assertTrue(render.box_in_safe(self.SIZE, diff.getbbox()))
+
     def test_full_render_keeps_text_inside_safe_area(self):
         if not _pillow() or not render.pillow_raqm_available():
             self.skipTest("needs Pillow with raqm")
@@ -336,6 +391,11 @@ class Carousel916Test(unittest.TestCase):
                     self.assertEqual(colours and [c for _, c in colours], [bg])
             rec = render.save_still(im, work / "frame-01-carousel916.jpg", self.SIZE)
             self.assertEqual((rec["format"], rec["width"], rec["height"]), ("JPEG", 1080, 1920))
+            hook = {"name": "frame-02", "fit": {self.SIZE: render.fit_caption(
+                "٦٠٠ سيجارة\nفي ٣٠ يوم", measure, "hook", sizes=render.STILL_TEXT_ONLY_SIZES, max_w=tx1 - tx0)}}
+            slide = render.render_still(hook, None, self.SIZE, spec, rt, work)
+            self.assertEqual(slide.crop((0, 0, 1080, 500)).getcolors(), [(1080 * 500, bg)])
+            self.assertNotEqual(slide.crop((40, 650, 960, 1030)).getcolors(), [(920 * 380, bg)])
 
 
 if __name__ == "__main__":

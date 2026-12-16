@@ -48,7 +48,7 @@
     },
     {
       "asset": "app_prayers_ar",
-      "crop": [0.444, 0.487, 0.81, 0.787],
+      "crop": [0.427, 0.5251, 0.809, 0.838],
       "duration": 2.4,
       "push_in": 0.03,
       "caption_style": "band",
@@ -70,7 +70,7 @@
     },
     {
       "asset": "app_adhkar_ar",
-      "crop": [0.356, 0.735, 0.6, 0.935],
+      "crop": [0.347, 0.7118, 0.61, 0.9264],
       "duration": 2.0,
       "push_in": 0.03,
       "caption_style": "band",

@@ -42,13 +42,13 @@
     {"asset": "app_companion_ar", "crop": [0.246, 0.398, 0.766, 0.823], "text": "مقطع واحد، ثم يفوت الوقت", "notes": "ADDED 14 Dec at commit (10-slide rule). Self-admission beat between the objection answer and the demo; companion crop shows no readable app text."},
     {"asset": "app_focus_ar", "crop": [0.215, 0.41772, 0.795, 0.89372], "text": "عند الأذان، شاشة هادئة للصلاة"},
     {"asset": "app_focus_ar", "crop": [0.215, 0.432, 0.795, 0.908], "text": "أصلّي، ثم أسجّل صلاتي بضغطة", "notes": "ADDED 14 Dec at commit (10-slide rule). Truth: the «لقد صلّيت» button is visible on shot 02 (5adhans-002 review) and logging is a listed 1.0.20 feature. No guillemets (not yet proven in carousel renders)."},
-    {"asset": "app_prayers_ar", "crop": [0.444, 0.487, 0.81, 0.787], "text": "وتعرف أيّ صلاة سجّلتها اليوم"},
-    {"asset": "app_adhkar_ar", "crop": [0.356, 0.735, 0.6, 0.935], "text": "وأذكار بعد الصلاة مع عدّاد", "notes": "REVIEW CHECK: in 5adhans-002 the same 5-word text on this crop wrapped to 2 lines and was shortened to «أذكار مع عدّاد» (14 Dec fix). Check the band does not cover the heading «أتممت هذا الذكر»; if it does, use «أذكار مع عدّاد»."},
+    {"asset": "app_prayers_ar", "crop": [0.427, 0.5251, 0.809, 0.838], "text": "وتعرف أيّ صلاة سجّلتها اليوم"},
+    {"asset": "app_adhkar_ar", "crop": [0.347, 0.7118, 0.61, 0.9264], "text": "وأذكار بعد الصلاة مع عدّاد", "notes": "REVIEW CHECK: in 5adhans-002 the same 5-word text on this crop wrapped to 2 lines and was shortened to «أذكار مع عدّاد» (14 Dec fix). Check the band does not cover the heading «أتممت هذا الذكر»; if it does, use «أذكار مع عدّاد»."},
     {"asset": "app_companion_ar", "crop": [0.246, 0.398, 0.766, 0.823], "text": "وقطّ صغير يرافق صلواتك"},
     {"asset": "app_focus_ar", "crop": [0.215, 0.432, 0.795, 0.908], "text": "الصلاة لك، والتطبيق مجرّد تذكير"},
-    {"asset": "app_companion_ar", "crop": [0.246, 0.398, 0.766, 0.823], "text": "ما الذي يؤخّر صلاتك؟ اكتبه في التعليقات", "sub": "مشمش برو اشتراك يتجدد تلقائيًا."}
+    {"asset": "app_companion_ar", "crop": [0.246, 0.398, 0.766, 0.823], "text": "ما الذي يؤخّر صلاتك؟", "sub": "مشمش برو اشتراك يتجدد تلقائيًا."}
   ],
-  "post_caption": "سؤال يتكرّر: هل يحتاج أحد تطبيقًا ليصلّي؟\nلا. لكن الجوال يعرف كيف يأخذ وقتنا.\nمشمش ينبّهك عند الأذان، ويعرض شاشة هادئة، ويحفظ صلواتك وأذكارك.\nوأنت، ما الذي يؤخّر صلاتك؟ اكتبه في التعليقات.\nمشمش على App Store وGoogle Play. مشمش Pro اشتراك يتجدد تلقائيًا.\n#الصلاة #صلاة #مسلم #أذكار #رمضان",
+  "post_caption": "سؤال يتكرّر: هل يحتاج أحد تطبيقًا ليصلّي؟\nلا. لكن الجوال يعرف كيف يأخذ وقتنا.\nمشمش ينبّهك عند الأذان، ويعرض شاشة هادئة، ويحفظ صلواتك وأذكارك.\nوأنت، ما الذي يؤخّر صلاتك؟\nمشمش على App Store وGoogle Play. مشمش Pro اشتراك يتجدد تلقائيًا.\n#الصلاة #صلاة #مسلم #أذكار #رمضان\nاكتبه في التعليقات",
   "_tracking": {
     "post_id": "mm-h12d14-whyapp",
     "strategy_id": "S-mm-ar-F3-objection-handler-comment",

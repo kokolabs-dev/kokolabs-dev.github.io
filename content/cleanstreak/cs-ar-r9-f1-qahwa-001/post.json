@@ -1,0 +1,61 @@
+{
+  "id": "cs-ar-r9-f1-qahwa-001",
+  "publish_variant": "cs-ar-r9-f1-qahwa-001",
+  "strategy_tag": "cs-s35",
+  "strategy_tags": {
+    "hook": "trigger-ritual question (morning coffee), motion in frame 1",
+    "trigger": "morning coffee",
+    "format": "F1 struggle moment + app payoff (video)",
+    "language": "ar Gulf dialect",
+    "mode": "story opener, demo payoff (counter + savings)",
+    "cta": "قهوتك الصبح مع إيش؟ قلّي بالتعليقات"
+  },
+  "ai_media": false,
+  "status": "HOLD pending render, final video and sound review, and coordinator approval.",
+  "slot": {
+    "proposed_by": "cs:marketing:2026-12-15-h12",
+    "status": "Proposed only. Check availability before scheduling.",
+    "backup_use": "If the render or review misses 17 Dec 11:00Z, use the first free Arabic 18:00Z slot: 19, 20, 23 or 24 Dec. (Taken: 16 Dec sos backup, 18 Dec = asset 2, 21 Dec lines carousel, 22 Dec week1 carousel 10:30Z, 25-29 Dec r5/r6/r7, 30 Dec sos if not used on 16 Dec.)"
+  },
+  "posts": [
+    {
+      "channel": "tiktok",
+      "account": "@cleanstreak8",
+      "scheduled_for": "2026-12-17T18:00:00Z",
+      "local_time": "Thu 17 Dec 21:00 Riyadh / 19:00 Brussels",
+      "tracking_link": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-ar-r9-f1-qahwa-001&mt=8",
+      "disclosure": "TikTok brand_organic (commercial content on)"
+    },
+    {
+      "channel": "instagram_reels",
+      "account": "@cleanstreak.sobriety",
+      "scheduled_for": "2026-12-17T18:30:00Z",
+      "local_time": "Thu 17 Dec 21:30 Riyadh / 19:30 Brussels",
+      "tracking_link": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=instagram-cs-ar-r9-f1-qahwa-001&mt=8",
+      "note": "Same original MP4 without TikTok watermark"
+    }
+  ],
+  "youtube_shorts": "Skip. No CleanStreak channel.",
+  "google_play": "None. CleanStreak is not live on Play.",
+  "caption": "أول قهوة بالصبح، واليد تدوّر السيجارة.\nإذا هذي لحظتك، خلّ عدّادك قدامك وشوف كم وفّرت.\n\nCleanStreak يعدّ أيامك بدون دخان ويحسب اللي وفّرته. يتطلب اشتراك على App Store، وليس علاجًا طبيًا.\n\nقهوتك الصبح مع إيش؟ قلّي بالتعليقات",
+  "caption_note": "Append hashtags once. Verify commercial disclosure before publication.",
+  "hashtags": [
+    "#ترك_التدخين",
+    "#بدون_دخان",
+    "#قهوة_الصباح",
+    "#السعودية",
+    "#CleanStreak"
+  ],
+  "pinned_comment": "وش أصعب لحظة عندك: القهوة، بعد الأكل، ولا مع الربع؟",
+  "follow_through": "Review comments at 24 h. Keep replies non-medical and respect privacy.",
+  "tracking_note": "Replace <PT_TOKEN> or omit pt before use. Attribution is unverified without a valid token.",
+  "readout": "IG at 24 h (18 Dec 18:30Z); TikTok at 48 h (19 Dec 18:00Z) against the 300-view replace rule; 7 days (24 Dec) against the quality bar (TT avg >= 4 s, completion >= 10%, IG skip < 40%, 1 follow or profile visit per 100 views).",
+  "decision_rules": [
+    "What would change the decision: if 3-s hold is above 24% (the 2 am piece's level) and avg watch is above 2.04 s, a moving first frame is the opener rule for the next 5 CleanStreak videos. If it is at or below the 1.2-2.0 s floor, the opener is not the only problem: the next test drops stock footage and opens on the app screen itself (the cs-s33 sos result decides between them)."
+  ],
+  "gates_before_posting": [
+    "Verify fresh render and inspect every cut, all demo labels, crops and end card.",
+    "Apply PROTOCOL visual and sound hard fails to the final MP4. Require exact-ID ChatGPT POST review and coordinator approval. Target 8.5/10. Re-review any edit under a new ID.",
+    "Resolve tracking placeholder, disclosure and slot availability."
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "cs-ar-r9-f4-count-msa-001",
+  "publish_variant": "cs-ar-r9-f4-count-msa-001",
+  "strategy_tag": "cs-s36",
+  "strategy_tags": {
+    "hook": "count question to the viewer («كم سيجارة دخّنتَ اليوم؟»), motion in frame 1",
+    "trigger": "daily cigarette count",
+    "format": "F4 text hook over footage + app payoff (video)",
+    "language": "ar Modern Standard Arabic (language test: the 11 Dec readout found @cleanstreak8 is served mostly to the Netherlands/Belgium, not the Gulf, and recommended MSA over Gulf dialect until tested)",
+    "mode": "demo payoff showing the in-app book library, a feature no CleanStreak post has shown yet",
+    "cta": "كم يومًا مضى على آخر سيجارة؟ اكتب الرقم في التعليقات"
+  },
+  "ai_media": false,
+  "status": "HOLD pending render, final video and sound review, and coordinator approval.",
+  "slot": {
+    "proposed_by": "cs:marketing:2026-12-15-h12",
+    "status": "Proposed only. Check availability before scheduling.",
+    "backup_use": "Fallback if not passed by 18 Dec 11:00Z: the next free Arabic 18:00Z slot (19, 20, 23 or 24 Dec), never the same day as asset 1, so the two strategies are read under similar conditions."
+  },
+  "posts": [
+    {
+      "channel": "tiktok",
+      "account": "@cleanstreak8",
+      "scheduled_for": "2026-12-18T18:00:00Z",
+      "local_time": "Fri 18 Dec 21:00 Riyadh / 19:00 Brussels",
+      "tracking_link": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=tiktok-cs-ar-r9-f4-count-msa-001&mt=8",
+      "disclosure": "TikTok brand_organic (commercial content on)"
+    },
+    {
+      "channel": "instagram_reels",
+      "account": "@cleanstreak.sobriety",
+      "scheduled_for": "2026-12-18T18:30:00Z",
+      "local_time": "Fri 18 Dec 21:30 Riyadh / 19:30 Brussels",
+      "tracking_link": "https://apps.apple.com/sa/app/id6759622418?pt=<PT_TOKEN>&ct=instagram-cs-ar-r9-f4-count-msa-001&mt=8",
+      "note": "Same original MP4 without TikTok watermark"
+    }
+  ],
+  "youtube_shorts": "Skip. No CleanStreak channel.",
+  "google_play": "None. CleanStreak is not live on Play.",
+  "caption": "كم مرة قلتَ «هذه آخر سيجارة»؟\nابدأ العدّ من اليوم، وحين تشتدّ الرغبة اقرأ صفحة بدل أن تُشعل واحدة.\n\nCleanStreak يعدّ أيامك بلا تدخين، وفيه مكتبة كتب وتمارين يومية. يتطلب اشتراكًا على App Store، وليس علاجًا طبيًا.\n\nكم يومًا مضى على آخر سيجارة؟ اكتب الرقم في التعليقات",
+  "caption_note": "Append hashtags once. Verify commercial disclosure before publication.",
+  "hashtags": [
+    "#الإقلاع_عن_التدخين",
+    "#ترك_التدخين",
+    "#بدون_دخان",
+    "#عادات_صحية",
+    "#CleanStreak"
+  ],
+  "pinned_comment": "لو بدأت اليوم، ما أصعب يوم تتوقعه: الأول أم الثالث؟",
+  "follow_through": "Review comments at 24 h. Keep replies non-medical and respect privacy.",
+  "tracking_note": "Replace <PT_TOKEN> or omit pt before use. Attribution is unverified without a valid token.",
+  "readout": "IG at 24 h (19 Dec 18:30Z); TikTok at 48 h (20 Dec 18:00Z) for the 300-view rule; 7 days (25 Dec) for the quality bar.",
+  "decision_rules": [
+    "Language readout: compare the Zernio audience-country split and avg watch with cs-s35 (Gulf). If the MSA post holds viewers at least as well (avg watch within 0.3 s or better) and gets a larger share from NL/BE/Maghreb, switch @cleanstreak8 hooks to MSA for the next 7 posts. If Gulf wins on both, keep Gulf dialect. If they split, run one more pair before deciding: one pair is a small sample."
+  ],
+  "gates_before_posting": [
+    "Verify fresh render and inspect every cut, all demo labels, crops and end card.",
+    "Apply PROTOCOL visual and sound hard fails to the final MP4. Require exact-ID ChatGPT POST review and coordinator approval. Target 8.5/10. Re-review any edit under a new ID.",
+    "Resolve tracking placeholder, disclosure and slot availability."
+  ]
+}

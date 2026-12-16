@@ -1,0 +1,68 @@
+{
+  "id": "mm-ar-d1215h12-f1-lastvideo-001",
+  "post_id": "mm-d1215h12-lastvid",
+  "app": "mishmish",
+  "lang": "ar",
+  "market": null,
+  "strategy": "S-mm-ar-F1-meta-selftalk-fastcut-screens",
+  "strategy_tags": {
+    "hook": "meta-selftalk-this-video",
+    "format": "F1-video-11s-fastcut-open",
+    "language": "ar-msa",
+    "angle": "procrastination-scroll",
+    "prayer": "any",
+    "media": "app-screens-only"
+  },
+  "status": "WRITTEN, NOT RENDERED, NOT REVIEWED. Do not post until the contact sheet has a PASS and the -m1 SFX remix is done. Hold for contact-sheet PASS and independent review.",
+  "kind": "video",
+  "video": "media/mishmish/mm-ar-d1215h12-f1-lastvideo-001.mp4",
+  "poster": "media/mishmish/mm-ar-d1215h12-f1-lastvideo-001.jpg",
+  "duration_s": 10.9,
+  "ai_media": false,
+  "ai_media_basis": "App Store screenshots 02, 03 and 06 from the Arabic listing.",
+  "posts": [
+    {
+      "platform": "tiktok",
+      "account": "tiktok:@mishmish548",
+      "scheduled_utc": "2026-12-18T16:30:00Z"
+    },
+    {
+      "platform": "instagram_reels",
+      "account": "instagram:@mishmishprayer",
+      "scheduled_utc": "2026-12-18T17:00:00Z"
+    }
+  ],
+  "not_posted_on": {
+    "youtube_shorts": "n/a: MishMish has no YouTube channel (data/ shows none)"
+  },
+  "fallback_utc": "Needs a contact-sheet PASS by 17 Dec 18:00Z and the coordinator's -m1 SFX remix. If 18 Dec 16:30Z is already taken by a passed Arabic video, take the first empty Arabic video slot (16:30Z TT / 17:00Z IG). Never post the same cut twice to the same account.",
+  "caption": "كم مرّة قلت «بعد هذا الفيديو» وفاتك أول الوقت؟\nاعتبر هذا هو الأخير، وقم صلِّ.\n\nمشمش ينبّهك عند دخول الوقت، ويعطيك شاشة هادئة للصلاة، وقطّ صغير ينتظرك بعدها.\n\nأيّ صلاة تؤخّرها أكثر؟ اكتبها في التعليقات.\n\nمشمش برو اشتراك يتجدد تلقائيًا.",
+  "hashtags": [
+    "#صلاة",
+    "#مواقيت_الصلاة",
+    "#تذكير",
+    "#مسلمين_فرنسا",
+    "#مشمش"
+  ],
+  "sound": "Pixabay Vocal Mmms by andrewfai from 5 s. https://pixabay.com/music/vocal-vocal-mmms-213611/ https://pixabay.com/service/license-summary/ Use the -m1 remix.",
+  "truth_check": {
+    "app": "Source handoff cites Arabic listing 1.0.20 for prayer alerts, focus screen, prayer log and companion.",
+    "pro": "Auto-renewal disclosed in caption and end card."
+  },
+  "tracking": {
+    "tiktok": {
+      "app_store": "https://apps.apple.com/app/id6788795610?pt=MM_PT_PLACEHOLDER&ct=tiktok-mm-d1215h12-lastvid&mt=8",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&utm_source=tiktok&utm_medium=social&utm_campaign=mm-d1215h12-lastvid"
+    },
+    "instagram": {
+      "app_store": "https://apps.apple.com/app/id6788795610?pt=MM_PT_PLACEHOLDER&ct=ig-mm-d1215h12-lastvid&mt=8",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&utm_source=instagram&utm_medium=social&utm_campaign=mm-d1215h12-lastvid"
+    },
+    "note": "Coordinator to replace MM_PT_PLACEHOLDER before use."
+  },
+  "decision_rule": {
+    "readout": "(readout at 48 h TikTok / 24 h IG)",
+    "expand": "TikTok average watch above 2.5 s (the best MM figure so far is 2.24 s), or 3-second retention above 20%: the fast-cut moving opener works. Reuse it on the next 2 POV pieces. 300+ views: make a variant with the same structure and a different prayer.",
+    "stop": "Under 100 views and average watch under 2 s: the meta hook is dead. Stop it."
+  }
+}

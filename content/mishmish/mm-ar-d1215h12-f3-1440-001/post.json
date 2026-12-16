@@ -1,0 +1,60 @@
+{
+  "id": "mm-ar-d1215h12-f3-1440-001",
+  "post_id": "mm-d1215h12-1440",
+  "app": "mishmish",
+  "lang": "ar",
+  "market": null,
+  "strategy": "S-mm-ar-F3-number-hook-1440-reflection",
+  "strategy_tags": {
+    "hook": "concrete-number-1440",
+    "format": "F3-carousel-10",
+    "language": "ar-msa",
+    "angle": "screen-time-vs-prayer-time",
+    "prayer": "all-five",
+    "media": "app-screens-only"
+  },
+  "status": "WRITTEN, NOT RENDERED, NOT REVIEWED. Hold for contact-sheet PASS and independent review.",
+  "kind": "carousel",
+  "slides_dir": "media/mishmish/mm-ar-d1215h12-f3-1440-001/",
+  "slides": 10,
+  "ai_media": false,
+  "ai_media_basis": "App Store screenshots 02, 03 and 06 from the Arabic listing.",
+  "posts": [
+    {
+      "platform": "tiktok_photo",
+      "account": "tiktok:@mishmish548",
+      "scheduled_utc": "2026-12-18T19:30:00Z"
+    }
+  ],
+  "not_posted_on": {
+    "youtube_shorts": "n/a (photo carousel)",
+    "instagram": "not posted: carousels reach 0-8 people on IG (11-13 Dec readouts); IG gets Reels only"
+  },
+  "fallback_utc": "Takes the 18 Dec 19:30Z TikTok photo slot vacated by mm-ar-r10-f3-which-cat-001 (HOLD/REJECT, 15 Dec 07:52) if it has a contact-sheet PASS by 17 Dec 18:00Z. Otherwise the first empty TikTok photo slot after 20 Dec (the fajrdiff carousel holds 20 Dec 10:30Z and adhan-iqama holds 22 Dec 10:30Z).",
+  "caption": "يومك ١٤٤٠ دقيقة، والصلوات الخمس كلها أقل من ساعة منها.\n\nمشمش ينبّهك عند دخول الوقت، ويعطيك شاشة هادئة للصلاة، وقطّ صغير يرافقك.\n\nكم ساعة قضيت على هاتفك اليوم؟ اكتب الرقم بصراحة.\n\nمشمش برو اشتراك يتجدد تلقائيًا.",
+  "hashtags": [
+    "#صلاة",
+    "#مواقيت_الصلاة",
+    "#وقت_الشاشة",
+    "#مسلمين_فرنسا",
+    "#مشمش"
+  ],
+  "sound": "TikTok photo mode, no rendered sound bed.",
+  "truth_check": {
+    "app": "Source handoff cites Arabic listing 1.0.20 for prayer alerts, focus screen, prayer log and companion.",
+    "pro": "Auto-renewal disclosed in caption and slide 10.",
+    "religious": "Review the under-an-hour wording before use. Prayer duration varies."
+  },
+  "tracking": {
+    "tiktok": {
+      "app_store": "https://apps.apple.com/app/id6788795610?pt=MM_PT_PLACEHOLDER&ct=tiktok-mm-d1215h12-1440&mt=8",
+      "play": "https://play.google.com/store/apps/details?id=com.sahar.app&utm_source=tiktok&utm_medium=social&utm_campaign=mm-d1215h12-1440"
+    },
+    "note": "Coordinator to replace MM_PT_PLACEHOLDER before use."
+  },
+  "decision_rule": {
+    "readout": "Read at 7 days against the MM carousel baseline (r3-f2-log carousel: 70 views).",
+    "expand": "The success signal is comments with a number, or 1+ follow. Either one means the number-hook carousel works, and we make a second one (e.g. «٥ أذانات، ٥ فرص»).",
+    "stop": "Under 70 views with 0 comments: stop number hooks for MishMish."
+  }
+}

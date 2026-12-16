@@ -10,68 +10,102 @@
   "size": "carousel916",
   "band": "solid",
   "caption_band": "top",
-  "brand": {"bg": "#1c1917", "accent": "#c2410c", "text": "#ffffff", "muted": "#a8a29e"},
+  "brand": {
+    "bg": "#1c1917",
+    "accent": "#c2410c",
+    "text": "#ffffff",
+    "muted": "#a8a29e"
+  },
   "footer": "يلزم اشتراك للمستخدمين الجدد",
   "ai_media": false,
   "strategy_tag": "S-cs-ar-F3-number-carousel",
   "variant": "d-objection-tried-before",
   "max_words_per_slide": 8,
-  "tone_rule": "no shame copy: no «فشلت», «ضعيف», «خسرت كل شي», no counting lost days; the slip is said once, plainly, and the rest is about the next day 1",
+  "tone_rule": "No shame or lost-day tally. Encourage another attempt without promising a counter value or retained history.",
   "privacy_rule": "no private recovery data: demo account only; no journal or note text, no relapse reason, no AI-coach chat, no name or photo on any screen",
   "slides": [
     {
-      "n": 1, "kind": "text_only",
-      "text": "جرّبت وما ضبطت؟\nيوم ١ من جديد",
-      "words": 6,
-      "_gloss": "Tried and it didn't work out? Day 1, again.",
-      "_number": "day 1",
-      "_hook_variants": "CHATGPT_REQUEST.md Q4"
+      "n": 1,
+      "kind": "text_only",
+      "text": "رجعت تدخّن؟\nخذها ساعة بساعة",
+      "words": 5,
+      "_gloss": "Smoking again? Take it an hour at a time.",
+      "_claim": "Encouragement, no reset value or outcome."
     },
     {
-      "n": 2, "kind": "screen", "source": "fixture",
+      "n": 2,
+      "kind": "screen",
+      "source": "fixture",
       "image": "/content/cleanstreak/screens/number-carousels/fx-d1-after-slip.png",
-      "fixture": "FX-D1: the screen the app shows right after the user records a slip / resets the counter, demo account, no note text visible. If the app keeps the previous streak (e.g. a best-streak figure), keep it in frame; if it does not, do not imply it.",
-      "text": "زلّيت؟ العداد يبدأ\nمن يوم ١",
-      "words": 5,
-      "_gloss": "Slipped? The counter starts again from day 1.",
-      "_claim": "app behaviour after a slip: TO VERIFY in code/capture (not in the listing)"
+      "fixture": "FX-D1 HELD until the missing demo PNG and code confirm the immediate reset state without private data.",
+      "text": "تقدر تبدأ من جديد",
+      "words": 4,
+      "_gloss": "You can start again.",
+      "_claim": "Encouragement. Verify the immediate post-reset screen separately.",
+      "_status": "HELD"
     },
     {
-      "n": 3, "kind": "screen", "source": "store",
+      "n": 3,
+      "kind": "screen",
+      "source": "store",
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d2/46/68/d24668d0-c098-87ae-b635-5d1ebacea694/2026-11-16-ar-SA-02-daily.png/1290x2796bb.jpg",
-      "crop": [0.0, 0.065, 1.0, 0.88],
-      "text": "سجّل وش صار\nومتى جات الرغبة",
-      "words": 6,
-      "_gloss": "Note what happened and when the craving came.",
-      "_claim": "listing: log mood and notes, record cravings and their intensity"
-    },
-    {
-      "n": 4, "kind": "screen", "source": "store",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/b0/9a/38b09a9b-ad45-e893-c816-a35dfda84a50/2026-11-16-ar-SA-07-daily-workbook.png/1290x2796bb.jpg",
-      "crop": [0.0, 0.065, 1.0, 0.88],
-      "text": "دفتر تمارين عملية\nضمن الاشتراك",
-      "words": 4,
-      "_gloss": "A practical exercise workbook, in the subscription.",
-      "_claim": "listing: practical exercises; workbook is Pro (same caption as cs-ar-stills-001 frame-06)"
-    },
-    {
-      "n": 5, "kind": "screen", "source": "store",
-      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/d3/dc/6bd3dcfb-8978-eab8-b1be-5fc243b44ab9/2026-11-16-ar-SA-03-milestones.png/1290x2796bb.jpg",
-      "crop": [0.0, 0.065, 1.0, 0.88],
-      "text": "وكل مرحلة جديدة\nتظهر في إنجازاتك",
+      "crop": [
+        0.0,
+        0.065,
+        1.0,
+        0.88
+      ],
+      "text": "سجّل الرغبة\nواكتب وش صار",
       "words": 5,
-      "_gloss": "And every new milestone shows in your achievements."
+      "_gloss": "Log the craving and write what happened.",
+      "_claim": "Listing, cravings and notes."
     },
     {
-      "n": 6, "kind": "screen", "source": "fixture", "role": "counter_at_same_number",
+      "n": 4,
+      "kind": "screen",
+      "source": "store",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/38/b0/9a/38b09a9b-ad45-e893-c816-a35dfda84a50/2026-11-16-ar-SA-07-daily-workbook.png/1290x2796bb.jpg",
+      "crop": [
+        0.0,
+        0.065,
+        1.0,
+        0.88
+      ],
+      "text": "دفتر تمارين عملية\nضمن الاشتراك",
+      "words": 5,
+      "_gloss": "Practical workbook included in the subscription.",
+      "_claim": "Listing, Pro workbook."
+    },
+    {
+      "n": 5,
+      "kind": "screen",
+      "source": "store",
+      "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/d3/dc/6bd3dcfb-8978-eab8-b1be-5fc243b44ab9/2026-11-16-ar-SA-03-milestones.png/1290x2796bb.jpg",
+      "crop": [
+        0.0,
+        0.065,
+        1.0,
+        0.88
+      ],
+      "text": "شوف إنجازاتك",
+      "words": 2,
+      "_gloss": "See your milestones.",
+      "_claim": "Listing, general milestones only. No continuity claim."
+    },
+    {
+      "n": 6,
+      "kind": "screen",
+      "source": "fixture",
       "image": "/content/cleanstreak/screens/number-carousels/fx-d2-counter-day-1-after-restart.png",
-      "fixture": "FX-D2: progress screen of the same demo account one day after the restart, counter at day 1. Fallback: ar-SA-03 cropped to the «اليوم ١ … تم الوصول إليه» row (same as carousel c slide 2 fallback).",
-      "text": "يوم ١.\nوهذا يكفي اليوم",
+      "fixture": "FX-D2 HELD until the missing demo PNG shows the same demo account one full day after reset. A milestone cannot prove that sequence.",
+      "text": "ركّز على الساعة الجاية",
       "words": 4,
-      "_gloss": "Day 1. And that's enough for today."
+      "_gloss": "Focus on the next hour.",
+      "_claim": "Encouragement. The image requires a later capture from the same demo reset.",
+      "_status": "HELD"
     }
   ],
-  "_render_gate": "Slide 2 needs FX-D1 AND a verified description of what the app does after a slip; if the app has no slip/reset flow that restarts at day 1, rewrite slide 2 to what it really does or HOLD the carousel. Slide 1 needs text-only frame support.",
+  "_render_gate": "FX-D1 HELD until the missing demo PNG and code confirm the immediate reset state without private data. FX-D2 HELD until the missing demo PNG shows the same demo account one full day after reset. A milestone cannot prove that sequence. Verify text-only hook support, sources and all crops before approval.",
   "_tracking": {
     "ct": "cs-ar-num-d-tt",
     "src": "cs-ar-num-d-tt",

@@ -10,7 +10,12 @@
   "size": "carousel916",
   "band": "solid",
   "caption_band": "top",
-  "brand": {"bg": "#1c1917", "accent": "#c2410c", "text": "#ffffff", "muted": "#a8a29e"},
+  "brand": {
+    "bg": "#1c1917",
+    "accent": "#c2410c",
+    "text": "#ffffff",
+    "muted": "#a8a29e"
+  },
   "footer": "يلزم اشتراك للمستخدمين الجدد",
   "ai_media": false,
   "strategy_tag": "S-cs-ar-F3-number-carousel",
@@ -18,60 +23,91 @@
   "max_words_per_slide": 8,
   "slides": [
     {
-      "n": 1, "kind": "text_only",
-      "text": "٦٠٠ سيجارة\nفي ٣٠ يوم",
-      "words": 5,
-      "_gloss": "600 cigarettes in 30 days.",
-      "_number": "600 cigarettes, on the stated basis of 20 a day (slide 2)",
-      "_hook_variants": "CHATGPT_REQUEST.md Q2"
+      "n": 1,
+      "kind": "text_only",
+      "text": "٢٠ سيجارة باليوم؟\nكم في ٣٠ يوم؟",
+      "words": 7,
+      "_gloss": "20 cigarettes a day? How many in 30 days?",
+      "_claim": "Conditional example, no average consumption claim."
     },
     {
-      "n": 2, "kind": "screen", "source": "store",
+      "n": 2,
+      "kind": "screen",
+      "source": "store",
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/ab/95/8dab9504-1169-fe51-2893-7a893eee8051/2026-11-16-ar-SA-01-progress.png/1290x2796bb.jpg",
-      "crop": [0.0, 0.065, 1.0, 0.88],
+      "crop": [
+        0.0,
+        0.065,
+        1.0,
+        0.88
+      ],
       "text": "٢٠ باليوم في ٣٠ يوم\nيعني ٦٠٠ سيجارة",
       "words": 8,
-      "_gloss": "20 a day times 30 days is 600 cigarettes.",
-      "_claim": "arithmetic: 20 x 30 = 600; 20 a day is the stated assumption, not a statistic"
+      "_gloss": "20 per day for 30 days is 600 cigarettes.",
+      "_claim": "Our arithmetic, 20 × 30 = 600."
     },
     {
-      "n": 3, "kind": "screen", "source": "store",
+      "n": 3,
+      "kind": "screen",
+      "source": "store",
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d2/46/68/d24668d0-c098-87ae-b635-5d1ebacea694/2026-11-16-ar-SA-02-daily.png/1290x2796bb.jpg",
-      "crop": [0.0, 0.065, 1.0, 0.88],
-      "text": "يوم ١:\nسجّل مزاجك ورغباتك",
-      "words": 4,
-      "_gloss": "Day 1: log your mood and cravings.",
-      "_claim": "listing: log mood and notes, record cravings"
+      "crop": [
+        0.0,
+        0.065,
+        1.0,
+        0.88
+      ],
+      "text": "سجّل مزاجك ورغباتك",
+      "words": 3,
+      "_gloss": "Log your mood and cravings.",
+      "_claim": "Listing, mood and craving log."
     },
     {
-      "n": 4, "kind": "screen", "source": "store",
+      "n": 4,
+      "kind": "screen",
+      "source": "store",
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/65/13/2c/65132c84-e694-3dae-fec1-2849ab2b1b06/2026-11-16-ar-SA-04-books.png/1290x2796bb.jpg",
-      "crop": [0.0, 0.065, 1.0, 0.88],
+      "crop": [
+        0.0,
+        0.065,
+        1.0,
+        0.88
+      ],
       "text": "كتاب يرافقك\nأول ٣٠ يوم",
       "words": 5,
-      "_gloss": "A book that walks with you through the first 30 days.",
-      "_claim": "screen ar-SA-04: «اليوم الأول وما بعده»، «أول 30 يومًا لك، فكرة واحدة في كل مرة» (passed in cs-ar-003); the full library is Pro (footer names the subscription)"
+      "_gloss": "A book for the first 30 days.",
+      "_claim": "ar-SA-04 book description, full library requires Pro."
     },
     {
-      "n": 5, "kind": "screen", "source": "store",
+      "n": 5,
+      "kind": "screen",
+      "source": "store",
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/d3/dc/6bd3dcfb-8978-eab8-b1be-5fc243b44ab9/2026-11-16-ar-SA-03-milestones.png/1290x2796bb.jpg",
-      "crop": [0.0, 0.065, 1.0, 0.88],
-      "text": "كل مرحلة توصلها\nتظهر في إنجازاتك",
-      "words": 5,
-      "_gloss": "Every milestone you reach shows in your achievements.",
-      "_claim": "listing: celebrate milestones; screen ar-SA-03"
+      "crop": [
+        0.0,
+        0.065,
+        1.0,
+        0.88
+      ],
+      "text": "شوف إنجازاتك",
+      "words": 2,
+      "_gloss": "See your milestones.",
+      "_claim": "Listing, milestones."
     },
     {
-      "n": 6, "kind": "screen", "source": "fixture", "role": "counter_at_same_number",
+      "n": 6,
+      "kind": "screen",
+      "source": "fixture",
       "image": "/content/cleanstreak/screens/number-carousels/fx-b1-counter-30-days.png",
-      "fixture": "FX-B1: progress screen of a demo account quit exactly 30 days before the capture, counter reading 30 days (shared with carousel c slide 7)",
-      "text": "٣٠ يوم\nيعني ٦٠٠ سيجارة أقل",
+      "fixture": "FX-B1 HELD until the missing demo PNG shows 30 elapsed days.",
+      "text": "هدفك ٣٠ يوم\nبدون دخان؟",
       "words": 5,
-      "_gloss": "30 days = 600 fewer cigarettes.",
-      "_claim": "the counter shows 30 days (capture); 600 follows from the 20-a-day basis stated on slide 2. The app is NOT claimed to count cigarettes."
+      "_gloss": "Is your goal 30 smoke-free days?",
+      "_claim": "Viewer goal. Demo must show 30 days elapsed. No cigarette total attributed to the app.",
+      "_status": "HELD"
     }
   ],
-  "_render_gate": "Slide 6 needs FX-B1. Slide 1 needs text-only frame support in still mode.",
+  "_render_gate": "FX-B1 HELD until the missing demo PNG shows 30 elapsed days. Verify text-only hook support, sources and all crops before approval.",
   "_tracking": {
     "ct": "cs-ar-num-b-tt",
     "src": "cs-ar-num-b-tt",

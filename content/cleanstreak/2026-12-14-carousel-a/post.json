@@ -7,9 +7,9 @@
   "platform": "tiktok",
   "media_type": "photo_carousel",
   "account": "tiktok:@cleanstreak8",
-  "status": "draft: do not post or schedule until (1) the contact-sheet review writes PASS for every slide, (2) ChatGPT scores the final carousel >= 8/10, (3) the truth table rows marked TO VERIFY are verified. The coordinator posts; sessions never post.",
-  "slot": "2026-12-17T10:30:00Z",
-  "slot_local": "17 Dec 2026 13:30 Riyadh (morning slot; the evening video slots stay as planned)",
+  "status": "HELD: Entire carousel including FX-A1 and FX-A2 HELD until a build with a currency setting is live in Saudi Arabia and fresh demo captures verify SAR selection, 20 SAR/day and 7,300 SAR after 365 days. No dollar substitution or edited amounts. No scheduling or posting. Require source verification, contact-sheet PASS for every slide, final ChatGPT score >= 8/10 and coordinator clearance.",
+  "slot": null,
+  "slot_local": null,
   "strategy_tag": "S-cs-ar-F3-number-carousel",
   "variant": "a-money-per-year",
   "ai_media": false,
@@ -21,10 +21,15 @@
     "media/cleanstreak/stills/cs-ar-num-a-money/frame-05-carousel916.jpg",
     "media/cleanstreak/stills/cs-ar-num-a-money/frame-06-carousel916.jpg"
   ],
-  "hook": "٢٠ ريال باليوم؟ يعني ٧٣٠٠ ريال بالسنة",
-  "caption": "٢٠ ريال باليوم ما تبان كثير، بس بالسنة تصير ٧٣٠٠ ريال.\nالحسبة: ٢٠ ريال في ٣٦٥ يوم. مصروفك غير؟ حط رقمك في التطبيق ويقدّر لك كم وفّرت.\n\nلقطات من التطبيق ببيانات توضيحية.\nCleanStreak على App Store، الرابط في البايو.\nيتطلب اشتراك لإكمال الإعداد للمستخدمين الجدد، مع تجربة 3 أيام للمشتركين الجدد المؤهلين في الخطة السنوية. يتجدد الاشتراك تلقائيًا ما لم يُلغَ.",
-  "_caption_gloss": "20 riyals a day doesn't look like much, but in a year it's 7,300 riyals. The sum: 20 riyals times 365 days. Spend a different amount? Put your number in the app and it estimates what you saved. / App screens with demo data. / CleanStreak on the App Store, link in bio. / Subscription disclosure.",
-  "hashtags": ["#ترك_التدخين", "#الإقلاع_عن_التدخين", "#بدون_دخان", "#السعودية"],
+  "hook": "تصرف ٢٠ ريال باليوم؟ كم بالسنة؟",
+  "caption": "لو تصرف ٢٠ ريال باليوم على الدخان، كم تصرف بالسنة؟\nاضرب ٢٠ في ٣٦٥. تطلع ٧٣٠٠ ريال. جرّب تحسبها على مصروفك.\n\nلقطات من التطبيق ببيانات توضيحية.\nCleanStreak على App Store، الرابط في البايو.\nيتطلب اشتراك لإكمال الإعداد للمستخدمين الجدد، مع تجربة 3 أيام للمشتركين الجدد المؤهلين في الخطة السنوية. يتجدد الاشتراك تلقائيًا ما لم يُلغَ.",
+  "_caption_gloss": "If you spend 20 riyals a day on cigarettes, how much is that a year? Multiply 20 by 365. That comes to 7,300 riyals. Try it with your own spending. / Demo data, App Store link in bio and subscription terms.",
+  "hashtags": [
+    "#ترك_التدخين",
+    "#الإقلاع_عن_التدخين",
+    "#بدون_دخان",
+    "#السعودية"
+  ],
   "cta": "الرابط في البايو",
   "disclosure": "يتطلب اشتراك لإكمال الإعداد للمستخدمين الجدد، مع تجربة 3 أيام للمشتركين الجدد المؤهلين في الخطة السنوية. يتجدد الاشتراك تلقائيًا ما لم يُلغَ.",
   "tracking": {
@@ -33,5 +38,5 @@
     "link": "https://apps.apple.com/sa/app/apple-store/id6759622418?pt={PROVIDER_TOKEN}&ct=cs-ar-num-a-tt&mt=8"
   },
   "truth_table": "content/cleanstreak/2026-12-14-carousel-a/truth.md",
-  "readout": "7-day read on 24 Dec 2026 (TikTok Studio / Zernio analytics): views, avg dwell per post, follows; see content-cs-ar-number-carousels.md"
+  "readout": "Seven days after any authorized publication."
 }

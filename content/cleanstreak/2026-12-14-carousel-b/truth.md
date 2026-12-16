@@ -1,16 +1,32 @@
-# Truth table: cs-ar-num-b-cigarettes (carousel b, cigarettes in 30 days)
+# cs-ar-num-b-cigarettes | Draft with held slides
 
-Listing source: https://itunes.apple.com/lookup?id=6759622418&country=sa&lang=ar, read 2026-12-14 (live 3.0.8).
+FX-B1 HELD until the missing demo PNG shows 30 elapsed days.
 
-| # | Claim | Type | Basis / source | Status |
-|---|---|---|---|---|
-| 1 | «٦٠٠ سيجارة في ٣٠ يوم» | arithmetic on a stated assumption | 20 a day x 30 days = 600. "20 a day" is stated on slide 2 and in the caption as the viewer's "if" («لو تدخن ٢٠ سيجارة باليوم»). No claim about average Saudi consumption and no pack-size claim. | VERIFIED |
-| 2 | «يوم ١: سجّل مزاجك ورغباتك» | app feature | Listing: log mood and notes, record cravings and their intensity; ar-SA-02 | VERIFIED |
-| 3 | «كتاب يرافقك أول ٣٠ يوم» | app feature (Pro content) | Screen ar-SA-04 shows «اليوم الأول وما بعده» / «أول 30 يومًا لك» (passed in cs-ar-003). Full library is Pro; the footer names the subscription. | VERIFIED |
-| 4 | «كل مرحلة توصلها تظهر في إنجازاتك» | app feature | Listing: celebrate milestones; ar-SA-03 | VERIFIED |
-| 5 | Slide 6 counter reads 30 days | app screen, demo data | Fixture FX-B1 | TO VERIFY (capture) |
-| 6 | «٦٠٠ سيجارة أقل» on slide 6 | arithmetic | Follows from row 1. The app is NOT claimed to count cigarettes (the listing names time, milestones and money, not cigarettes). If the capture happens to show a cigarettes field with another number, change the caption, never the capture. | VERIFIED (wording); check at review |
-| 7 | Caption «التطبيق يعدّ الأيام من يوم وقفت» | app feature | Listing: tracks time since you quit | VERIFIED |
-| 8 | Footer + disclosure | subscription | Listing (as carousel a, row 9); «مجانية» not used | VERIFIED |
+**Source check pending.** BRIEF.md:72 supplies the restrictions. The 15 Dec captures-and-facts RESULT.md, “Caption check”, was absent. App code file:line citations remain TO VERIFY. The local lines below identify copy and image inputs only.
 
-Health claims: none, so no official health source URL is needed. "600 fewer cigarettes" is a count, not a health outcome. ai_media false.
+Listing evidence inherited from the 14 Dec draft (Saudi 3.0.8), [Apple lookup](https://itunes.apple.com/lookup?id=6759622418&country=sa&lang=ar). Recheck the live listing and actual crops before release. Demo data only. No private entries, names, photos or coach conversations.
+
+| Slide | Arabic copy | Evidence and limits | Status |
+|---|---|---|---|
+| 1 · storyboard3.json:28 | ٢٠ سيجارة باليوم؟ كم في ٣٠ يوم؟ | Conditional example, no average consumption claim.  | Editorial |
+| 2 · storyboard3.json:44 | ٢٠ باليوم في ٣٠ يوم يعني ٦٠٠ سيجارة | ar-SA-01 (storyboard3.json:37). Our arithmetic, 20 × 30 = 600.  | TO VERIFY |
+| 3 · storyboard3.json:60 | سجّل مزاجك ورغباتك | ar-SA-02 (storyboard3.json:53). Listing, mood and craving log.  | TO VERIFY |
+| 4 · storyboard3.json:76 | كتاب يرافقك أول ٣٠ يوم | ar-SA-04 (storyboard3.json:69). ar-SA-04 book description, full library requires Pro.  | TO VERIFY |
+| 5 · storyboard3.json:92 | شوف إنجازاتك | ar-SA-03 (storyboard3.json:85). Listing, milestones.  | TO VERIFY |
+| 6 · storyboard3.json:103 | هدفك ٣٠ يوم بدون دخان؟ | Viewer goal. Demo must show 30 days elapsed. No cigarette total attributed to the app. FX-B1 HELD until the missing demo PNG shows 30 elapsed days. | HELD |
+
+**Caption and hook** (post.json:24–25)  
+لو تدخّن ٢٠ سيجارة باليوم، كم سيجارة في ٣٠ يوم؟  
+٢٠ في ٣٠ تطلع ٦٠٠ سيجارة. هذي حسبتنا. وفي التطبيق تقدر تتابع كم لك من يوم وقفت.
+
+Slides 1–2 supply the calculation. The listing supports elapsed time since quitting.
+
+**All slides** (storyboard3.json:19) · يلزم اشتراك للمستخدمين الجدد
+
+**Shared caption ending** (post.json:25, disclosure at post.json:34)
+
+لقطات من التطبيق ببيانات توضيحية.  
+CleanStreak على App Store، الرابط في البايو.  
+يتطلب اشتراك لإكمال الإعداد للمستخدمين الجدد، مع تجربة 3 أيام للمشتركين الجدد المؤهلين في الخطة السنوية. يتجدد الاشتراك تلقائيًا ما لم يُلغَ.
+
+TO VERIFY against the Saudi listing for new-user setup, eligible annual trial, renewal and availability. Check the actual bio destination and demo-only images before clearance. No visual PASS recorded.

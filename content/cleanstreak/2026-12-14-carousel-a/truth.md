@@ -1,18 +1,32 @@
-# Truth table: cs-ar-num-a-money (carousel a, money per year)
+# cs-ar-num-a-money | HELD
 
-Listing source: https://itunes.apple.com/lookup?id=6759622418&country=sa&lang=ar, read 2026-12-14 (live version 3.0.8, released 2026-12-03).
-Status values: VERIFIED (checked against a source here) | TO VERIFY (must be checked at capture/review; the post stays draft until then).
+Entire carousel including FX-A1 and FX-A2 HELD until a build with a currency setting is live in Saudi Arabia and fresh demo captures verify SAR selection, 20 SAR/day and 7,300 SAR after 365 days. No dollar substitution or edited amounts.
 
-| # | On-screen / caption claim | Type | Basis / source | Status |
-|---|---|---|---|---|
-| 1 | «٢٠ ريال باليوم» | viewer's own spend (conditional, not a fact about smokers) | Same basis as the 12 Dec «٢٠ ريال باليوم» carousel, which passed claim check `cs:ar-carousels-claimcheck`. That claim-check file is NOT in this session's inputs, so the review must open it and confirm the basis is exactly "if you spend 20 SAR a day". No pack-price or average-spend fact is claimed. | TO VERIFY (claim-check file) |
-| 2 | «٧٣٠٠ ريال بالسنة» / «٢٠ ريال في ٣٦٥ يوم يعني ٧٣٠٠ ريال» | arithmetic | 20 x 365 = 7300 (shown on slide 2 and in the caption) | VERIFIED |
-| 3 | «التطبيق يعدّ المدة من يوم وقفت» | app feature | Listing: tracks time since you quit; screen ar-SA-01 | VERIFIED |
-| 4 | «وكل مرحلة توصلها تظهر في إنجازاتك» | app feature | Listing: celebrate milestones; screen ar-SA-03 (same claim passed in cs-ar-003) | VERIFIED |
-| 5 | «وسجّل الرغبة لما تجيك» | app feature | Listing: record cravings and their intensity; ar-SA-02 (used for the same claim in cs-ar-stills-001 frame-04) | VERIFIED (listing); the reviewer checks ar-SA-02 visibly shows the mood/craving log |
-| 6 | Slide 6: savings card shows ٧٣٠٠ ريال | app screen, demo data | Fixture FX-A2. Unknown from my inputs: whether live 3.0.8 shows savings in SAR (the store shot ar-SA-06 shows dollars) and whether the figure equals days x daily cost. | TO VERIFY (capture) |
-| 7 | Caption «حط رقمك في التطبيق ويقدّر لك كم وفّرت» | app feature | Listing: estimates money saved | VERIFIED (listing); user-set daily cost confirmed at capture (FX-A1) |
-| 8 | Caption «لقطات من التطبيق ببيانات توضيحية» | disclosure | All screens are store shots (demo data) or fixture captures | VERIFIED by construction; the review confirms no real-user capture |
-| 9 | Footer «يلزم اشتراك للمستخدمين الجدد» and caption disclosure | subscription | Listing: subscription required to finish setup for new users; 3-day trial for eligible new annual subscribers; auto-renewal. The word «مجانية» is not used. | VERIFIED |
+**Source check pending.** BRIEF.md:72 supplies the restrictions. The 15 Dec captures-and-facts RESULT.md, “Caption check”, was absent. App code file:line citations remain TO VERIFY. The local lines below identify copy and image inputs only.
 
-Health claims: none (no lungs, breathing, heart or "healthier" wording), so no official health source URL is needed. Not used: "free"/«مجاني». AI media: none (ai_media false).
+Listing evidence inherited from the 14 Dec draft (Saudi 3.0.8), [Apple lookup](https://itunes.apple.com/lookup?id=6759622418&country=sa&lang=ar). Recheck the live listing and actual crops before release. Demo data only. No private entries, names, photos or coach conversations.
+
+| Slide | Arabic copy | Evidence and limits | Status |
+|---|---|---|---|
+| 1 · storyboard3.json:28 | تصرف ٢٠ ريال باليوم؟ كم بالسنة؟ | Hypothetical personal spending, no market price.  | HELD |
+| 2 · storyboard3.json:40 | ٢٠ ريال في ٣٦٥ يوم يعني ٧٣٠٠ ريال | Example only. 20 × 365 = 7,300. FX-A1 HELD until a build with a currency setting is live in Saudi Arabia and fresh demo captures verify SAR selection, 20 SAR/day and 7,300 SAR after 365 days. No dollar substitution or edited amounts. | HELD |
+| 3 · storyboard3.json:57 | تابع كم لك من يوم وقفت | ar-SA-01 (storyboard3.json:50). Listing, elapsed time.  | HELD |
+| 4 · storyboard3.json:74 | شوف إنجازاتك | ar-SA-03 (storyboard3.json:67). Listing, milestones.  | HELD |
+| 5 · storyboard3.json:91 | وسجّل الرغبة لما تجيك | ar-SA-02 (storyboard3.json:84). Listing, craving log.  | HELD |
+| 6 · storyboard3.json:103 | ٧٣٠٠ ريال بالسنة على هالحسبة | Same hypothetical sum as slide 2. No current in-app SAR claim. FX-A2 HELD until a build with a currency setting is live in Saudi Arabia and fresh demo captures verify SAR selection, 20 SAR/day and 7,300 SAR after 365 days. No dollar substitution or edited amounts. | HELD |
+
+**Caption and hook** (post.json:24–25)  
+لو تصرف ٢٠ ريال باليوم على الدخان، كم تصرف بالسنة؟  
+اضرب ٢٠ في ٣٦٥. تطلع ٧٣٠٠ ريال. جرّب تحسبها على مصروفك.
+
+Slides 1–2 and 6 supply the conditional calculation. No app currency claim.
+
+**All slides** (storyboard3.json:19) · يلزم اشتراك للمستخدمين الجدد
+
+**Shared caption ending** (post.json:25, disclosure at post.json:34)
+
+لقطات من التطبيق ببيانات توضيحية.  
+CleanStreak على App Store، الرابط في البايو.  
+يتطلب اشتراك لإكمال الإعداد للمستخدمين الجدد، مع تجربة 3 أيام للمشتركين الجدد المؤهلين في الخطة السنوية. يتجدد الاشتراك تلقائيًا ما لم يُلغَ.
+
+TO VERIFY against the Saudi listing for new-user setup, eligible annual trial, renewal and availability. Check the actual bio destination and demo-only images before clearance. No visual PASS recorded.

@@ -7,7 +7,7 @@
   "platform": "tiktok",
   "media_type": "photo_carousel",
   "account": "tiktok:@cleanstreak8",
-  "status": "draft: do not post or schedule until (1) the contact-sheet review writes PASS for every slide, (2) ChatGPT scores the final carousel >= 8/10, (3) the truth table rows marked TO VERIFY are verified. The coordinator posts; sessions never post.",
+  "status": "draft: FX-C2 HELD until the missing demo PNG shows seven elapsed days. FX-B1 HELD until the missing demo PNG shows 30 elapsed days. No scheduling or posting. Require source verification, contact-sheet PASS for every slide, final ChatGPT score >= 8/10 and coordinator clearance.",
   "slot": "2026-12-19T10:30:00Z",
   "slot_local": "19 Dec 2026 13:30 Riyadh (morning slot; the evening video slots stay as planned)",
   "strategy_tag": "S-cs-ar-F3-number-carousel",
@@ -23,9 +23,14 @@
     "media/cleanstreak/stills/cs-ar-num-c-challenge/frame-07-carousel916.jpg"
   ],
   "hook": "تحدّي ٣٠ يوم بدون دخان",
-  "caption": "يوم ١، بعدين ٧، بعدين ٣٠.\nشغّل العداد وارجع هنا قل لنا وين وصلت. وش رقمك الحين؟\n\nلقطات من التطبيق ببيانات توضيحية.\nCleanStreak على App Store، الرابط في البايو.\nيتطلب اشتراك لإكمال الإعداد للمستخدمين الجدد، مع تجربة 3 أيام للمشتركين الجدد المؤهلين في الخطة السنوية. يتجدد الاشتراك تلقائيًا ما لم يُلغَ.",
-  "_caption_gloss": "Day 1, then 7, then 30. Start the counter and come back here to tell us where you got to. What's your number now? / demo data / link in bio / subscription disclosure.",
-  "hashtags": ["#ترك_التدخين", "#تحدي_30_يوم", "#بدون_دخان", "#السعودية"],
+  "caption": "وش رايك تجرّب ٣٠ يوم بدون دخان؟\nابدأ بيوم. بعدها خلّ هدفك أسبوع، ثم ٣٠ يوم. وفي التطبيق تقدر تتعهّد لسبعة أيام.\n\nلقطات من التطبيق ببيانات توضيحية.\nCleanStreak على App Store، الرابط في البايو.\nيتطلب اشتراك لإكمال الإعداد للمستخدمين الجدد، مع تجربة 3 أيام للمشتركين الجدد المؤهلين في الخطة السنوية. يتجدد الاشتراك تلقائيًا ما لم يُلغَ.",
+  "_caption_gloss": "How about trying 30 days without smoking? Start with a day, then aim for a week, then 30 days. The app offers a seven-day pledge. / Demo data, App Store link in bio and subscription terms.",
+  "hashtags": [
+    "#ترك_التدخين",
+    "#تحدي_30_يوم",
+    "#بدون_دخان",
+    "#السعودية"
+  ],
   "cta": "الرابط في البايو",
   "disclosure": "يتطلب اشتراك لإكمال الإعداد للمستخدمين الجدد، مع تجربة 3 أيام للمشتركين الجدد المؤهلين في الخطة السنوية. يتجدد الاشتراك تلقائيًا ما لم يُلغَ.",
   "tracking": {

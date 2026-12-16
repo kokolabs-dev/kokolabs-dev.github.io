@@ -10,7 +10,12 @@
   "size": "carousel916",
   "band": "solid",
   "caption_band": "top",
-  "brand": {"bg": "#1c1917", "accent": "#c2410c", "text": "#ffffff", "muted": "#a8a29e"},
+  "brand": {
+    "bg": "#1c1917",
+    "accent": "#c2410c",
+    "text": "#ffffff",
+    "muted": "#a8a29e"
+  },
   "footer": "يلزم اشتراك للمستخدمين الجدد",
   "ai_media": false,
   "strategy_tag": "S-cs-ar-F3-number-carousel",
@@ -18,61 +23,92 @@
   "max_words_per_slide": 8,
   "slides": [
     {
-      "n": 1, "kind": "text_only",
-      "text": "٢٠ ريال باليوم؟\nيعني ٧٣٠٠ ريال بالسنة",
-      "words": 7,
-      "_gloss": "20 riyals a day? That's 7,300 riyals a year.",
-      "_number": "7300 SAR per year, on the viewer's own basis of 20 SAR a day (same basis as the 12 Dec «٢٠ ريال باليوم» carousel)",
-      "_hook_variants": "3 more from ChatGPT (CHATGPT_REQUEST.md Q1); the review picks one >= 8/10"
+      "n": 1,
+      "kind": "text_only",
+      "text": "تصرف ٢٠ ريال باليوم؟\nكم بالسنة؟",
+      "words": 6,
+      "_gloss": "Spend 20 riyals a day? How much per year?",
+      "_claim": "Hypothetical personal spending, no market price.",
+      "_status": "HELD"
     },
     {
-      "n": 2, "kind": "screen", "source": "fixture",
+      "n": 2,
+      "kind": "screen",
+      "source": "fixture",
       "image": "/content/cleanstreak/screens/number-carousels/fx-a1-cost-20-sar.png",
-      "fixture": "FX-A1: the savings / daily-cost setting with 20 SAR per day entered, currency SAR, demo account",
+      "fixture": "FX-A1 HELD until a build with a currency setting is live in Saudi Arabia and fresh demo captures verify SAR selection, 20 SAR/day and 7,300 SAR after 365 days. No dollar substitution or edited amounts.",
       "text": "٢٠ ريال في ٣٦٥ يوم\nيعني ٧٣٠٠ ريال",
       "words": 8,
-      "_gloss": "20 riyals times 365 days is 7,300 riyals. (في = 'times' as said aloud in Saudi speech; no × sign: Noto Sans Arabic may lack it)",
-      "_claim": "arithmetic: 20 x 365 = 7300"
+      "_gloss": "20 riyals times 365 days is 7,300 riyals.",
+      "_claim": "Example only. 20 × 365 = 7,300.",
+      "_status": "HELD"
     },
     {
-      "n": 3, "kind": "screen", "source": "store",
+      "n": 3,
+      "kind": "screen",
+      "source": "store",
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/ab/95/8dab9504-1169-fe51-2893-7a893eee8051/2026-11-16-ar-SA-01-progress.png/1290x2796bb.jpg",
-      "crop": [0.0, 0.065, 1.0, 0.88],
-      "text": "التطبيق يعدّ المدة\nمن يوم وقفت",
-      "words": 5,
-      "_gloss": "The app counts the time since the day you stopped.",
-      "_claim": "listing: tracks time since you quit"
+      "crop": [
+        0.0,
+        0.065,
+        1.0,
+        0.88
+      ],
+      "text": "تابع كم لك\nمن يوم وقفت",
+      "words": 6,
+      "_gloss": "Track how long since you quit.",
+      "_claim": "Listing, elapsed time.",
+      "_status": "HELD"
     },
     {
-      "n": 4, "kind": "screen", "source": "store",
+      "n": 4,
+      "kind": "screen",
+      "source": "store",
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6b/d3/dc/6bd3dcfb-8978-eab8-b1be-5fc243b44ab9/2026-11-16-ar-SA-03-milestones.png/1290x2796bb.jpg",
-      "crop": [0.0, 0.065, 1.0, 0.88],
-      "text": "وكل مرحلة توصلها\nتظهر في إنجازاتك",
-      "words": 5,
-      "_gloss": "And every milestone you reach shows in your achievements.",
-      "_claim": "listing: celebrate milestones; screen ar-SA-03"
+      "crop": [
+        0.0,
+        0.065,
+        1.0,
+        0.88
+      ],
+      "text": "شوف إنجازاتك",
+      "words": 2,
+      "_gloss": "See your milestones.",
+      "_claim": "Listing, milestones.",
+      "_status": "HELD"
     },
     {
-      "n": 5, "kind": "screen", "source": "store",
+      "n": 5,
+      "kind": "screen",
+      "source": "store",
       "image": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d2/46/68/d24668d0-c098-87ae-b635-5d1ebacea694/2026-11-16-ar-SA-02-daily.png/1290x2796bb.jpg",
-      "crop": [0.0, 0.065, 1.0, 0.88],
+      "crop": [
+        0.0,
+        0.065,
+        1.0,
+        0.88
+      ],
       "text": "وسجّل الرغبة\nلما تجيك",
       "words": 4,
-      "_gloss": "And log the craving when it comes.",
-      "_claim": "listing: record cravings and their intensity; ar-SA-02 used for the same claim in cs-ar-stills-001 frame-04"
+      "_gloss": "Log a craving when it comes.",
+      "_claim": "Listing, craving log.",
+      "_status": "HELD"
     },
     {
-      "n": 6, "kind": "screen", "source": "fixture", "role": "counter_at_same_number",
+      "n": 6,
+      "kind": "screen",
+      "source": "fixture",
       "image": "/content/cleanstreak/screens/number-carousels/fx-a2-saved-7300-sar.png",
-      "fixture": "FX-A2: the savings card of a demo account quit 365 days before the capture date at 20 SAR/day, showing 7300 SAR (in whatever digit style the app uses)",
-      "text": "بعد سنة:\n٧٣٠٠ ريال",
-      "words": 4,
-      "_gloss": "After a year: 7,300 riyals.",
-      "_claim": "the app's own savings figure on the demo account; must read 7300 SAR on the capture, else this slide is refused"
+      "fixture": "FX-A2 HELD until a build with a currency setting is live in Saudi Arabia and fresh demo captures verify SAR selection, 20 SAR/day and 7,300 SAR after 365 days. No dollar substitution or edited amounts.",
+      "text": "٧٣٠٠ ريال بالسنة\nعلى هالحسبة",
+      "words": 5,
+      "_gloss": "By this calculation, 7,300 riyals a year.",
+      "_claim": "Same hypothetical sum as slide 2. No current in-app SAR claim.",
+      "_status": "HELD"
     }
   ],
   "_do_not_use": "ar-SA-06 savings screenshot: it shows a dollar amount (cs-ar-r3-012 failed on a riyal caption over a dollar screen, OPERATOR_LOG 9 Dec). ar-SA-05 AI coach: privacy precedent (cs-ar-stills-001).",
-  "_render_gate": "Slides 2 and 6 need fixture captures FX-A1/FX-A2 committed under content/cleanstreak/screens/number-carousels/. If the app cannot show SAR, or the yearly figure is not 7300, HOLD this carousel (do not swap in a dollar screen). Slide 1 needs text-only frame support in still mode (not in render.py today: every frame requires an image).",
+  "_render_gate": "Entire carousel including FX-A1 and FX-A2 HELD until a build with a currency setting is live in Saudi Arabia and fresh demo captures verify SAR selection, 20 SAR/day and 7,300 SAR after 365 days. No dollar substitution or edited amounts. Verify text-only hook support, sources and all crops before approval.",
   "_tracking": {
     "ct": "cs-ar-num-a-tt",
     "src": "cs-ar-num-a-tt",

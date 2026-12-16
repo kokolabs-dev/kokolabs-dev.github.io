@@ -1,0 +1,157 @@
+{
+  "schema": 3,
+  "app": "mishmish",
+  "lang": "ar",
+  "arabic_font": "sans",
+  "band": "solid",
+  "assets": {
+    "focus": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/79/fe/70/79fe70a7-4f31-0641-1065-d433c7286db4/MM-baseline-ar-iphone-02-focus.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    },
+    "room": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/99/bf/7d99bfa8-bcd9-f3e7-3704-9fe10598ffb7/MM-baseline-ar-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    }
+  },
+  "id": "mm-ar-d1216-room-002-r2",
+  "kind": "carousel",
+  "variant": "story",
+  "format": "F3 Arabic room quiz, five pairs",
+  "slides": [
+    {
+      "asset": "room",
+      "crop": [
+        0.129,
+        0.277,
+        0.849,
+        0.867
+      ],
+      "text": "احفظ الغرفة في ثلاث ثوانٍ"
+    },
+    {
+      "asset": "focus",
+      "crop": [
+        0.39,
+        0.43,
+        0.597,
+        0.6
+      ],
+      "text": "الآن، من دون أن ترجع..."
+    },
+    {
+      "asset": "focus",
+      "crop": [
+        0.215,
+        0.432,
+        0.795,
+        0.908
+      ],
+      "text": "أين كان الكرسي؟"
+    },
+    {
+      "asset": "focus",
+      "crop": [
+        0.39,
+        0.43,
+        0.597,
+        0.6
+      ],
+      "text": "يمين الصورة أم يسارها؟"
+    },
+    {
+      "asset": "room",
+      "crop": [
+        0.129,
+        0.277,
+        0.849,
+        0.867
+      ],
+      "text": "على اليسار"
+    },
+    {
+      "asset": "focus",
+      "crop": [
+        0.39,
+        0.43,
+        0.597,
+        0.6
+      ],
+      "text": "وماذا بجانب الكرسي؟"
+    },
+    {
+      "asset": "focus",
+      "crop": [
+        0.215,
+        0.432,
+        0.795,
+        0.908
+      ],
+      "text": "مصباح أم سلّة؟"
+    },
+    {
+      "asset": "room",
+      "crop": [
+        0.129,
+        0.277,
+        0.849,
+        0.867
+      ],
+      "text": "المصباح، والسلّة على اليمين"
+    },
+    {
+      "asset": "focus",
+      "crop": [
+        0.39,
+        0.43,
+        0.597,
+        0.6
+      ],
+      "text": "هنا مشمش على سجّادته"
+    },
+    {
+      "asset": "room",
+      "crop": [
+        0.246,
+        0.398,
+        0.766,
+        0.823
+      ],
+      "text": "وهذه غرفته في تطبيق مشمش",
+      "sub": "مشمش برو اشتراك يتجدّد تلقائيًا."
+    }
+  ],
+  "post_caption": "إعلان | أين كان الكرسي؟ وماذا كان بجانبه؟ كم إجابة صحيحة من اثنتين؟\nهذه غرفة القطّ في تطبيق مشمش لمواقيت الصلاة.\nمشمش برو اشتراك يتجدّد تلقائيًا.\n#مشمش #اختبار_الذاكرة #قطط #مواقيت_الصلاة",
+  "_preview": {
+    "beats_seconds": [
+      3.8,
+      2.1,
+      2.1,
+      2.1,
+      2.9
+    ],
+    "total_seconds": 13,
+    "mode": "Five pairs of stills. Native photo mode is viewer-paced."
+  },
+  "_tracking": {
+    "post_id": "mm1612room",
+    "strategy_id": "S-mm-ar-F3-room-memory-companion",
+    "strategy_tags": {
+      "language": "ar-msa",
+      "hook": "visual recall",
+      "format": "carousel",
+      "angle": "character game"
+    },
+    "tiktok_photo": {
+      "account": "@mishmish548",
+      "scheduled_utc": "2026-12-17T10:30:00Z"
+    },
+    "youtube_shorts": "No verified brand channel supplied",
+    "appstore_tiktok": "https://apps.apple.com/app/apple-store/id6788795610?ct=tiktok-mm1612room&mt=8",
+    "play_tiktok": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dtiktok%26utm_medium%3Dsocial%26utm_campaign%3Dmm1612room"
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "app": "cleanstreak",
+  "id": "cs-ar-r9-f1-qahwa-001",
+  "kind": "video",
+  "lang": "ar-SA",
+  "format": "",
+  "storyboard": "content/cleanstreak/cs-ar-r9-f1-qahwa-001/storyboard3.json",
+  "storyboard_sha256": "a98d39d0033cb7fa9a197244c336e34a6fc32c15c55903799d7410fc79157357",
+  "renderer": "render3.py",
+  "renderer_version": "3.0",
+  "rendered_at_utc": "2026-12-16T01:32:43Z",
+  "rendered_from_branch": "operator/content-cs-ar-r9-2026-12-15",
+  "assets": [
+    {
+      "name": "cezve_pour",
+      "type": "video",
+      "source": "pixabay",
+      "title": "",
+      "author": "",
+      "url": "https://cdn.pixabay.com/video/2021/03/30/69435-531102111_large.mp4",
+      "page_url": "https://pixabay.com/videos/coffee-turkish-coffee-cezve-69435/",
+      "licence": "Pixabay Content License",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "sha256": "2f55576a14418a9063b49db99e1238d3e11250f9389f6bf0887a591cb805f411",
+      "width": 1920,
+      "height": 1080,
+      "duration_s": 9.685
+    },
+    {
+      "name": "cup_hand",
+      "type": "video",
+      "source": "pixabay",
+      "title": "",
+      "author": "",
+      "url": "https://cdn.pixabay.com/video/2015/08/09/180-135788610_large.mp4",
+      "page_url": "https://pixabay.com/videos/coffee-cup-ceramic-hand-beverage-180/",
+      "licence": "Pixabay Content License",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "sha256": "027bdca099575541ebfc8ad0caee4c4e93107208a9dbe97605345833b77a48b9",
+      "width": 1920,
+      "height": 1080,
+      "duration_s": 5.76
+    },
+    {
+      "name": "counter",
+      "type": "image",
+      "source": "app",
+      "title": "",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/ab/95/8dab9504-1169-fe51-2893-7a893eee8051/2026-11-16-ar-SA-01-progress.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "0d0964188dc53b7ebd428f322a9ee6034193605b2ca3d1fea296d31cc85d0b0c",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    },
+    {
+      "name": "savings",
+      "type": "image",
+      "source": "app",
+      "title": "",
+      "author": "",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7c/ea/d0/7cead01a-10f9-e90f-0b4e-0e6eb3282572/2026-11-16-ar-SA-06-savings-and-reasons.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "licence": "own app: public store screenshot (demo data)",
+      "licence_url": null,
+      "sha256": "ef0a9e86353cfef88ec2e13e97daa999325b7d99fe8bd7fd0d79ba7dfe774bd9",
+      "width": 1287,
+      "height": 2796,
+      "duration_s": null
+    }
+  ],
+  "post_caption": "أول قهوة بالصبح، واليد تدوّر السيجارة.\nإذا هذي لحظتك، خلّ عدّادك قدامك وشوف كم وفّرت.\n\nCleanStreak يعدّ أيامك بدون دخان ويحسب اللي وفّرته. يتطلب اشتراك على App Store، وليس علاجًا طبيًا.\n\nقهوتك الصبح مع إيش؟ قلّي بالتعليقات\n\n#ترك_التدخين #بدون_دخان #قهوة_الصباح #السعودية #CleanStreak",
+  "contact_sheet": "cleanstreak-cs-ar-r9-f1-qahwa-001.contact.png",
+  "_tracking": null,
+  "output": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 30,
+    "duration_s": 10.6,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "size_bytes": 2921348,
+    "crf": 20,
+    "integrated_lufs": -13.7
+  },
+  "sound": {
+    "source": "wikimedia-cc0",
+    "title": "John Bartmann - bee-hive-pad-master",
+    "author": "",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/John_Bartmann_-_bee-hive-pad-master_%28audio%29.ogg",
+    "page_url": "https://commons.wikimedia.org/wiki/File:John_Bartmann_-_bee-hive-pad-master_(audio).ogg",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "start": 0.0,
+    "sha256": "d09c38977a5a28873d1adbd5a5fadd6fee37b6abf5cc64ac29ea16d2f7763c2f",
+    "source_integrated_lufs": -12.24,
+    "source_true_peak_dbtp": -2.93,
+    "target_lufs": -14.0
+  },
+  "shots": [
+    {
+      "asset": "cezve_pour",
+      "duration_s": 2.0,
+      "start_s": 0.3,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "push_in": 0.04,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "قهوة الصبح بدون سيجارة؟",
+          "at": 0.0,
+          "until": 2.0,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "قهوة الصبح بدون",
+            "سيجارة؟"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "cup_hand",
+      "duration_s": 1.8,
+      "start_s": 0.5,
+      "crop": [
+        0.0,
+        0.0,
+        1.0,
+        1.0
+      ],
+      "push_in": 0.03,
+      "caption_style": "outline",
+      "captions": [
+        {
+          "text": "صعبة، صح؟",
+          "at": 0.1,
+          "until": 1.8,
+          "pop": "words",
+          "px": 92,
+          "lines": [
+            "صعبة، صح؟"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "counter",
+      "duration_s": 2.2,
+      "start_s": 0.0,
+      "crop": [
+        0.035,
+        0.131,
+        0.965,
+        0.892
+      ],
+      "push_in": 0.05,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "خلّ عدّادك قدام عينك\nبيانات تجريبية",
+          "at": 0.0,
+          "until": 2.2,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "خلّ عدّادك قدام عينك",
+            "بيانات تجريبية"
+          ]
+        }
+      ]
+    },
+    {
+      "asset": "savings",
+      "duration_s": 2.4,
+      "start_s": 0.0,
+      "crop": [
+        0.035,
+        0.131,
+        0.965,
+        0.892
+      ],
+      "push_in": 0.04,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "وشوف كم وفّرت من الدخان\nبيانات تجريبية",
+          "at": 0.0,
+          "until": 2.4,
+          "pop": "none",
+          "px": 92,
+          "lines": [
+            "وشوف كم وفّرت من",
+            "الدخان",
+            "بيانات تجريبية"
+          ]
+        }
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "CleanStreak",
+    "store_line": "إقلاع وتعافي\nيتطلب اشتراك على آب ستور",
+    "url_line": "ليس علاجًا طبيًا",
+    "duration": 2.2
+  },
+  "site_url": "https://kokolabs-dev.github.io/media/cleanstreak/cs-ar-r9-f1-qahwa-001.mp4",
+  "fonts": [
+    "NotoSansArabic-Bold.ttf",
+    "NotoSans-Bold.ttf"
+  ]
+}

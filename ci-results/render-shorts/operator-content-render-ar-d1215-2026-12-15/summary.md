@@ -1,9 +1,9 @@
 # render-shorts: `operator/content-render-ar-d1215-2026-12-15`
 
 - Branch: `operator/content-render-ar-d1215-2026-12-15`
-- Storyboard commit: `4ad927221af4c3f66c6fdb704e9fcd2281a8df56` (the rendered media are committed on top of it)
-- Run: https://github.com/kokolabs-dev/kokolabs-dev.github.io/actions/runs/49434848741/attempts/1
-- Time (UTC): 2026-12-15T01:05:01Z
+- Storyboard commit: `ad84db35634be4083d8ef3317c0e2939300281cf` (the rendered media are committed on top of it)
+- Run: https://github.com/kokolabs-dev/kokolabs-dev.github.io/actions/runs/49687311785/attempts/1
+- Time (UTC): 2026-12-16T00:53:20Z
 
 ## render-shorts
 

@@ -1,0 +1,147 @@
+{
+  "schema": 3,
+  "kind": "video",
+  "app": "cleanstreak",
+  "id": "cs-ar-r9-f1-qahwa-001",
+  "lang": "ar-SA",
+  "_strategy": {
+    "id": "cs-s35",
+    "hook_type": "trigger-ritual question (morning coffee), motion in frame 1",
+    "format": "F1 struggle moment + app payoff (video)",
+    "language": "ar Gulf dialect",
+    "demo_vs_story": "story opener, demo payoff (counter + savings)",
+    "compare_with": "cs-s21 (2 am text, 14 Dec: TT 83 views, 2.04 s, 24% held at 3 s), cs-ar-hand-car-001 (13 Dec: 71 views, 1.23 s)",
+    "lesson_applied": "15 Dec readout: both 14 Dec openers started on a still frame and lost ~40% in second 1. This opener is a pour already in motion at 0.0 s, with the trigger moment named in the hook."
+  },
+  "_notes": [
+    "Desk storyboard written 15 Dec 2026 (cs:marketing h12). NOT rendered, NOT reviewed, render3 validate() NOT run (no shell in this session).",
+    "The commit-render task copies this to repo/content/cleanstreak/cs-ar-r9-f1-qahwa-001/storyboard3.json and fixes key names only where render3.validate() requires it. Report every change.",
+    "Stock trims reuse windows that already passed review: Pixabay 69435 0.3-2.9 s and Pixabay 180 0.5-2.7 s (cs-en-r3-coffee-001 shots 1-2, PASS).",
+    "Counter crop = the rendered CleanStreak crop [0.035,0.131,0.965,0.892] (cs-ar-r5-f1-invite-001). The savings crop (screen 06) has NOT been proven by any earlier render: check it on the contact sheet. Band must not cut the savings figure or the reason rows in half.",
+    "All app screens are public ar-SA App Store screenshots of the live 3.0.8 listing (demo data, itunes lookup id=6759622418 country=sa, read 15 Dec 2026). The «بيانات تجريبية» pill must be visible on both app shots.",
+    "REVIEW CHECKS: frame 0 already shows the pour moving; hook readable by 1.5 s; no face, logo or readable Latin text in stock frames; max 2 caption lines per cell; nothing under the TikTok right rail or bottom caption zone; end card shows the subscription line and «ليس علاجًا طبيًا»."
+  ],
+  "assets": {
+    "cezve_pour": {
+      "type": "video",
+      "source": "pixabay",
+      "page_url": "https://pixabay.com/videos/coffee-turkish-coffee-cezve-69435/",
+      "url": "https://cdn.pixabay.com/video/2021/03/30/69435-531102111_large.mp4",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": [
+        "no-identifiable-faces",
+        "no-logos",
+        "not-ai-generated"
+      ]
+    },
+    "cup_hand": {
+      "type": "video",
+      "source": "pixabay",
+      "page_url": "https://pixabay.com/videos/coffee-cup-ceramic-hand-beverage-180/",
+      "url": "https://cdn.pixabay.com/video/2015/08/09/180-135788610_large.mp4",
+      "licence_url": "https://pixabay.com/service/license-summary/",
+      "declared": [
+        "no-identifiable-faces",
+        "no-logos",
+        "not-ai-generated"
+      ]
+    },
+    "counter": {
+      "type": "image",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/8d/ab/95/8dab9504-1169-fe51-2893-7a893eee8051/2026-11-16-ar-SA-01-progress.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "source": "app"
+    },
+    "savings": {
+      "type": "image",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7c/ea/d0/7cead01a-10f9-e90f-0b4e-0e6eb3282572/2026-11-16-ar-SA-06-savings-and-reasons.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6759622418",
+      "source": "app"
+    }
+  },
+  "shots": [
+    {
+      "asset": "cezve_pour",
+      "start": 0.3,
+      "duration": 2.0,
+      "push_in": 0.04,
+      "captions": [
+        {
+          "text": "قهوة الصبح بدون سيجارة؟",
+          "at": 0.0,
+          "until": 2.0
+        }
+      ],
+      "caption_style": "outline"
+    },
+    {
+      "asset": "cup_hand",
+      "start": 0.5,
+      "duration": 1.8,
+      "push_in": 0.03,
+      "captions": [
+        {
+          "text": "صعبة، صح؟",
+          "at": 0.1,
+          "until": 1.8,
+          "pop": "words"
+        }
+      ],
+      "caption_style": "outline"
+    },
+    {
+      "asset": "counter",
+      "crop": [
+        0.035,
+        0.131,
+        0.965,
+        0.892
+      ],
+      "duration": 2.2,
+      "push_in": 0.05,
+      "captions": [
+        {
+          "text": "خلّ عدّادك قدام عينك\nبيانات تجريبية",
+          "at": 0.0,
+          "until": 2.2
+        }
+      ],
+      "caption_style": "band"
+    },
+    {
+      "asset": "savings",
+      "crop": [
+        0.035,
+        0.131,
+        0.965,
+        0.892
+      ],
+      "duration": 2.4,
+      "push_in": 0.04,
+      "captions": [
+        {
+          "text": "وشوف كم وفّرت من الدخان\nبيانات تجريبية",
+          "at": 0.0,
+          "until": 2.4
+        }
+      ],
+      "caption_style": "band"
+    }
+  ],
+  "end_card": {
+    "app_name": "CleanStreak",
+    "store_line": "إقلاع وتعافي\nيتطلب اشتراك على آب ستور",
+    "duration": 2.2,
+    "url_line": "ليس علاجًا طبيًا"
+  },
+  "sound": {
+    "source": "wikimedia-cc0",
+    "title": "John Bartmann - bee-hive-pad-master",
+    "start": 0.0,
+    "page_url": "https://commons.wikimedia.org/wiki/File:John_Bartmann_-_bee-hive-pad-master_(audio).ogg",
+    "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/John_Bartmann_-_bee-hive-pad-master_%28audio%29.ogg"
+  },
+  "post_caption": "أول قهوة بالصبح، واليد تدوّر السيجارة.\nإذا هذي لحظتك، خلّ عدّادك قدامك وشوف كم وفّرت.\n\nCleanStreak يعدّ أيامك بدون دخان ويحسب اللي وفّرته. يتطلب اشتراك على App Store، وليس علاجًا طبيًا.\n\nقهوتك الصبح مع إيش؟ قلّي بالتعليقات\n\n#ترك_التدخين #بدون_دخان #قهوة_الصباح #السعودية #CleanStreak",
+  "_ai_media": false
+}

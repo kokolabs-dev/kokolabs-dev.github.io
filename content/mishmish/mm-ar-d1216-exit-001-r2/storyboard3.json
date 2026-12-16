@@ -1,0 +1,182 @@
+{
+  "schema": 3,
+  "app": "mishmish",
+  "lang": "ar",
+  "arabic_font": "sans",
+  "band": "solid",
+  "assets": {
+    "focus": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/79/fe/70/79fe70a7-4f31-0641-1065-d433c7286db4/MM-baseline-ar-iphone-02-focus.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    }
+  },
+  "id": "mm-ar-d1216-exit-001-r2",
+  "kind": "video",
+  "format": "F1 Arabic exit walkthrough",
+  "shots": [
+    {
+      "asset": "focus",
+      "crop": [
+        0.388,
+        0.43,
+        0.599,
+        0.6
+      ],
+      "duration": 1.6,
+      "push_in": 0.035,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "كيف أخرج من شاشة التركيز؟",
+          "at": 0,
+          "until": 1.6
+        }
+      ]
+    },
+    {
+      "asset": "focus",
+      "crop": [
+        0.407,
+        0.453,
+        0.578,
+        0.593
+      ],
+      "duration": 1.3,
+      "push_in": 0.03,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "ضغطة واحدة؟",
+          "at": 0,
+          "until": 1.3
+        }
+      ]
+    },
+    {
+      "asset": "focus",
+      "crop": [
+        0.215,
+        0.432,
+        0.795,
+        0.908
+      ],
+      "duration": 4.4,
+      "push_in": 0,
+      "caption_style": "band",
+      "captions": [
+        {
+          "text": "انظر تحت الزرّ الأصفر",
+          "at": 0,
+          "until": 1.6
+        },
+        {
+          "text": "هنا، على السطر الصغير",
+          "at": 1.6,
+          "until": 3
+        },
+        {
+          "text": "اضغط مطوّلًا للخروج",
+          "at": 3,
+          "until": 4.4
+        }
+      ]
+    }
+  ],
+  "end_card": {
+    "app_name": "مشمش",
+    "store_line": "مشمش برو اشتراك يتجدّد تلقائيًا.\nآب ستور وجوجل بلاي",
+    "url_line": "شاشة التركيز وقت الصلاة",
+    "duration": 2
+  },
+  "sound": {
+    "source": "pixabay",
+    "url": "https://cdn.pixabay.com/download/audio/2024/05/31/audio_dfcc64f061.mp3?filename=andrewfai-vocal-mmms-213611.mp3",
+    "page_url": "https://pixabay.com/music/vocal-vocal-mmms-213611/",
+    "licence_url": "https://pixabay.com/service/license-summary/",
+    "title": "Vocal Mmms",
+    "author": "andrewfai",
+    "start": 5
+  },
+  "_sfx_cues": [
+    {
+      "t": 0,
+      "sfx": "soft tap"
+    },
+    {
+      "t": 1.6,
+      "sfx": "short click"
+    },
+    {
+      "t": 5.9,
+      "sfx": "soft sustained tone, fade before end card"
+    }
+  ],
+  "post_caption": "إعلان | كيف تخرج من شاشة التركيز في مشمش؟ تحت زرّ «لقد صلّيت» سطر صغير للخروج. اضغط عليه مطوّلًا.\nمشمش برو اشتراك يتجدّد تلقائيًا.\n#مشمش #وقت_الصلاة #التركيز",
+  "_tracking": {
+    "post_id": "mm1612exit",
+    "strategy_id": "S-mm-ar-F1-exit-control-howto",
+    "strategy_tags": {
+      "language": "ar-msa",
+      "hook": "exit question",
+      "format": "video",
+      "angle": "UI how-to"
+    },
+    "tiktok": {
+      "account": "@mishmish548",
+      "scheduled_utc": "2026-12-17T16:30:00Z"
+    },
+    "instagram_reels": {
+      "account": "@mishmishprayer",
+      "scheduled_utc": "2026-12-17T17:00:00Z"
+    },
+    "youtube_shorts": "No verified brand channel supplied",
+    "appstore_tiktok": "https://apps.apple.com/app/apple-store/id6788795610?ct=tiktok-mm1612exit&mt=8",
+    "play_tiktok": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dtiktok%26utm_medium%3Dsocial%26utm_campaign%3Dmm1612exit",
+    "appstore_instagram": "https://apps.apple.com/app/apple-store/id6788795610?ct=ig-mm1612exit&mt=8",
+    "play_instagram": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dinstagram%26utm_medium%3Dsocial%26utm_campaign%3Dmm1612exit"
+  },
+  "notes": "HOLD. Final master requires local finishing pass for safe demo framing and synced original nonmusical effects. Raw render is not approved.",
+  "_hold": "Source pause. Raw render omits finishing. Exact final master needs reference, rights, listening, matching POST review_ref, coordinator and slot clearance.",
+  "_finish": {
+    "script": "finish.py",
+    "source_pixel_boxes": [
+      [
+        414,
+        1205,
+        861,
+        1678
+      ],
+      [
+        237,
+        1866,
+        1074,
+        2183
+      ],
+      [
+        415,
+        2060,
+        905,
+        2186
+      ]
+    ],
+    "cut_frames": [
+      0,
+      48,
+      87,
+      135,
+      177,
+      219
+    ],
+    "cues_s": [
+      0.04,
+      1.6,
+      2.9,
+      4.5,
+      5.9,
+      7.3
+    ],
+    "audio": "Vocal Mmms + original non-pitched noise transients and sustained friction at the hold. No instrument added."
+  }
+}

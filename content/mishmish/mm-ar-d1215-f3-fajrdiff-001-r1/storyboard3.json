@@ -1,0 +1,157 @@
+{
+  "schema": 3,
+  "kind": "carousel",
+  "variant": "story",
+  "app": "mishmish",
+  "id": "mm-ar-d1215-f3-fajrdiff-001-r1",
+  "lang": "ar",
+  "format": "F3 explainer carousel, app screens only",
+  "arabic_font": "sans",
+  "band": "solid",
+  "notes": "Angles are examples. No city time comparison. The app screens illustrate the product, not two calculations.",
+  "assets": {
+    "app_prayers_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/36/87/82/3687829c-573e-473e-b407-1eaafa1f1d59/MM-baseline-ar-iphone-01-prayer-times.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    },
+    "app_focus_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/79/fe/70/79fe70a7-4f31-0641-1065-d433c7286db4/MM-baseline-ar-iphone-02-focus.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    },
+    "app_companion_ar": {
+      "type": "image",
+      "source": "app",
+      "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7d/99/bf/7d99bfa8-bcd9-f3e7-3704-9fe10598ffb7/MM-baseline-ar-iphone-03-companion-room.png/1290x2796bb.jpg",
+      "page_url": "https://apps.apple.com/sa/app/id6788795610"
+    }
+  },
+  "slides": [
+    {
+      "asset": "app_prayers_ar",
+      "crop": [
+        0.15,
+        0.305,
+        0.858,
+        0.886
+      ],
+      "text": "لماذا يختلف وقت الفجر بين تطبيقين؟"
+    },
+    {
+      "asset": "app_focus_ar",
+      "crop": [
+        0.19,
+        0.265,
+        0.818,
+        0.78
+      ],
+      "text": "نفس المدينة، ووقتان للفجر؟"
+    },
+    {
+      "asset": "app_prayers_ar",
+      "crop": [
+        0.15,
+        0.305,
+        0.858,
+        0.886
+      ],
+      "text": "من الأسباب اختلاف طريقة الحساب"
+    },
+    {
+      "asset": "app_focus_ar",
+      "crop": [
+        0.19,
+        0.265,
+        0.818,
+        0.78
+      ],
+      "text": "تختلف زاوية الشمس المعتمدة لحساب الفجر"
+    },
+    {
+      "asset": "app_prayers_ar",
+      "crop": [
+        0.15,
+        0.305,
+        0.858,
+        0.886
+      ],
+      "text": "مثلًا ١٨ أو ١٥ أو ١٢ درجة"
+    },
+    {
+      "asset": "app_focus_ar",
+      "crop": [
+        0.19,
+        0.265,
+        0.818,
+        0.78
+      ],
+      "text": "قد يصل الفرق إلى عشرات الدقائق"
+    },
+    {
+      "asset": "app_prayers_ar",
+      "crop": [
+        0.15,
+        0.305,
+        0.858,
+        0.886
+      ],
+      "text": "قارن التوقيت بتقويم مسجدك"
+    },
+    {
+      "asset": "app_prayers_ar",
+      "crop": [
+        0.15,
+        0.305,
+        0.858,
+        0.886
+      ],
+      "text": "في مشمش تختار طريقة الحساب"
+    },
+    {
+      "asset": "app_focus_ar",
+      "crop": [
+        0.19,
+        0.265,
+        0.818,
+        0.78
+      ],
+      "text": "كم دقيقة بين التوقيتين في مدينتك؟"
+    },
+    {
+      "asset": "app_companion_ar",
+      "crop": [
+        0.246,
+        0.398,
+        0.766,
+        0.823
+      ],
+      "text": "مشمش يرافق صلاتك"
+    }
+  ],
+  "post_caption": "لماذا يختلف وقت الفجر بين تطبيقين؟ من الأسباب اختلاف طريقة الحساب، وقد تؤثر إعدادات الموقع والتعديلات اليدوية أيضًا. قارن المواقيت بتقويم مسجدك، وراجع طريقة الحساب في مشمش. كم دقيقة بين التوقيتين في مدينتك؟\n#صلاة_الفجر #الفجر #مواقيت_الصلاة #islamfrance",
+  "_tracking": {
+    "post_id": "mm-d1215-fajrdiff",
+    "strategy_id": "S-mm-ar-F3-explainer-fajr-methods",
+    "strategy_tags": {
+      "hook": "curiosity-why-question",
+      "format": "F3-carousel-10",
+      "language": "ar-msa",
+      "angle": "education+demo-payoff",
+      "prayer": "fajr",
+      "media": "app-screens-only",
+      "cta": "comment-minute-difference"
+    },
+    "ai_media": false,
+    "tiktok_photo": {
+      "account": "@mishmish548"
+    },
+    "instagram": "not posted: IG carousels reach 0-8 people (content-posted 11 Dec, rule 4)",
+    "youtube_shorts": "no MishMish channel",
+    "appstore_tiktok": "https://apps.apple.com/app/apple-store/id6788795610?pt=MM_PT_PLACEHOLDER&ct=tiktok-mm-d1215-fajrdiff&mt=8",
+    "play_tiktok": "https://play.google.com/store/apps/details?id=com.sahar.app&referrer=utm_source%3Dtiktok%26utm_medium%3Dsocial%26utm_campaign%3Dmm-d1215-fajrdiff",
+    "slot_rule": "Review only. Publication paused."
+  }
+}

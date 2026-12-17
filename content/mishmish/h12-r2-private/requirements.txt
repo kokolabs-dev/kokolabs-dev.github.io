@@ -1,0 +1,5 @@
+Pillow==13.0.0
+numpy==2.5.5
+imageio-ffmpeg==0.8.2
+uharfbuzz==0.57.0
+freetype-py==2.5.1

@@ -36,6 +36,8 @@ def ink(line,size):
         if m.width:
             patch=Image.frombytes('L',(m.width,m.rows),bytes(m.buffer))
             pos=(round(x+t.x_offset/64)+s.bitmap_left,240-round(t.y_offset/64)-s.bitmap_top)
+            if not (0<=pos[0]<=mask.width-m.width and 0<=pos[1]<=mask.height-m.rows):
+                raise ValueError('glyph buffer overflow')
             layer=Image.new('L',mask.size)
             layer.paste(patch,pos)
             mask=ImageChops.lighter(mask,layer)
@@ -50,12 +52,34 @@ rects={'sun':('app_companion_ar',(246,1112,994,1650)),
        'focus':('app_focus_ar',(416,1252,840,1676)),
        'day':('app_companion_ar',(496,1122,882,1508)),
        'old':('app_insights_ar',(286,1580,1034,2240))}
+# Reviewed native RGB interiors: artwork only. Reject any unclassified UI.
+artwork={
+    "sun": "dd5d4b52a5f3386551193a6f7c3ffb2fbf76ea0f0d1ae54f4059333349ac130b",
+    "room": "5a13abbef62d0ba4df41186205b373a5a54926e2715e12a872bcb763f3ac198a",
+    "rug": "a9be0f12fe1e6867ab253845fc055cff76d9a9a11e704515b520c042b7727640",
+    "friend": "32cedeb0f0e610a61f28615722f5818ea9f279518f667cde9f5a8f4a526d3ea6",
+    "focus": "9be2631640f9411312f096869022b75e3fb322fa15dfaacedc380a3ab9b676ec",
+    "day": "060fb5fe48855f94508a266c2f8825dd1c506171ff562c5166b9b99d20324a63"
+}
+def safe_box(mask,x,y):
+    # All nonzero coverage, before canvas clipping, in half-open coordinates.
+    l,t,r,b=mask.getbbox()
+    box=(x+l,y+t,x+r,y+b)
+    if box[0]<65 or box[1]<270 or box[2]>1016 or box[3]>1241:
+        raise ValueError(f'unsafe ink {box}')
+    return box
+
+def paint(im,color,mask,x,y,boxes):
+    boxes.append(safe_box(mask,x,y))
+    im.paste(color,(x,y,x+mask.width,y+mask.height),mask)
+
 bounds={}
 gold='#edc686'
 @functools.lru_cache(None)
 def page(text):
     im=Image.new('RGB',(1080,1920),'#132c45')
     d=ImageDraw.Draw(im)
+    layers={'glyph':[], 'stroke':[], 'controls':[]}
     lines=text.split('|')
     for size in range(110,66,-1):
         masks=[ink(line,146 if line=='مشمش' else size) for line in lines]
@@ -66,16 +90,21 @@ def page(text):
         bounds.setdefault(text,[]).append([x,y,x+m.width,y+m.height])
         shadow=Image.new('L',(m.width+18,m.height+18))
         shadow.paste(m,(9,9))
-        im.paste('#07192b',(x-9,y-5,x+m.width+9,y+m.height+13),shadow.filter(ImageFilter.MaxFilter(11)))
-        im.paste('white',(x,y,x+m.width,y+m.height),m)
-    return im
+        paint(im,'#07192b',shadow.filter(ImageFilter.MaxFilter(11)),x-9,y-5,layers['stroke'])
+        paint(im,'white',m,x,y,layers['glyph'])
+    return im,layers
 def star(d,x,y,r):
     d.polygon([(x,y-r),(x+r*.23,y-r*.22),(x+r*.75,y),(x+r*.23,y+r*.22),(x,y+r),(x-r*.23,y+r*.22),(x-r*.75,y),(x-r*.23,y-r*.22)],fill=gold)
-def render(text,key,u=.65):
-    im=page(text).copy()
+def render(text,key,u=.65,evidence=None):
+    template,layers=page(text)
+    im=template.copy()
     d=ImageDraw.Draw(im)
     name,box=rects[key]
     pic=imgs[name].crop(box)
+    if hashlib.sha256(pic.tobytes()).hexdigest()!=artwork.get(key):
+        raise ValueError('Unreviewed crop: '+key)
+    if evidence is not None:
+        evidence.update(layers,crop=key)
     w,h=pic.size
     circle=w==h
     # Uniform subpixel camera move within a stationary aperture
@@ -110,10 +139,10 @@ video=['كم مرّة قلت:|بعد هذا الفيديو؟','هذا هو|ال�
 vk=['focus','rug','focus','sun','room','focus']
 slides=['يومك فيه|١٤٤٠ دقيقة','الصلوات الخمس:|١٧ ركعة','كم دقيقة|تخصّص للصلاة؟','فأين تذهب|بقية الدقائق؟',video[2],'وشاشة هادئة|حتى تصلّي','وترى صلواتك|يومًا بيوم','وقطّ صغير|يرافقك','كم ساعة|على هاتفك اليوم؟','اكتب الرقم|في التعليقات']
 pk=['focus','room','day','rug','sun','focus','sun','friend','focus','room']
-def frame(i):
+def frame(i,evidence=None):
     j=sum(i>=k for k in cuts)-1
     u=(i-cuts[j])/(cuts[j+1]-cuts[j]-1)
-    return render(video[j],vk[j],u if j!=5 else 1-u)
+    return render(video[j],vk[j],u if j!=5 else 1-u,evidence)
 def sound():
     rate=48000
     rng=np.random.default_rng(1215)
